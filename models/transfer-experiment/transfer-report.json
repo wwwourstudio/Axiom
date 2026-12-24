@@ -1,0 +1,98 @@
+{
+  "runs": 360,
+  "stepsPerChild": 20,
+  "results": {
+    "scratch": {
+      "0": {
+        "retiredTopicScore": 0.37222222354676987,
+        "retiredOtherTopicRetention": 0.3519841331574652
+      },
+      "1": {
+        "retiredTopicScore": 0.6250000013245477,
+        "retiredOtherTopicRetention": 0.5220238174001376
+      },
+      "5": {
+        "retiredTopicScore": 0.7601851854059432,
+        "retiredOtherTopicRetention": 0.7158730217152172
+      },
+      "10": {
+        "retiredTopicScore": 0.7638888888888888,
+        "retiredOtherTopicRetention": 0.7436507989962896
+      },
+      "20": {
+        "retiredTopicScore": 0.7555555555555555,
+        "retiredOtherTopicRetention": 0.7539682586987814
+      }
+    },
+    "base-warm": {
+      "0": {
+        "retiredTopicScore": 1.0,
+        "retiredOtherTopicRetention": 1.0
+      },
+      "1": {
+        "retiredTopicScore": 1.0,
+        "retiredOtherTopicRetention": 1.0
+      },
+      "5": {
+        "retiredTopicScore": 1.0,
+        "retiredOtherTopicRetention": 1.0
+      },
+      "10": {
+        "retiredTopicScore": 1.0,
+        "retiredOtherTopicRetention": 1.0
+      },
+      "20": {
+        "retiredTopicScore": 1.0,
+        "retiredOtherTopicRetention": 1.0
+      }
+    },
+    "evolved-warm": {
+      "0": {
+        "retiredTopicScore": 1.0,
+        "retiredOtherTopicRetention": 1.0
+      },
+      "1": {
+        "retiredTopicScore": 1.0,
+        "retiredOtherTopicRetention": 1.0
+      },
+      "5": {
+        "retiredTopicScore": 1.0,
+        "retiredOtherTopicRetention": 1.0
+      },
+      "10": {
+        "retiredTopicScore": 1.0,
+        "retiredOtherTopicRetention": 1.0
+      },
+      "20": {
+        "retiredTopicScore": 1.0,
+        "retiredOtherTopicRetention": 1.0
+      }
+    },
+    "evolved-distill": {
+      "0": {
+        "retiredTopicScore": 0.37222222354676987,
+        "retiredOtherTopicRetention": 0.3519841331574652
+      },
+      "1": {
+        "retiredTopicScore": 0.6222222235467699,
+        "retiredOtherTopicRetention": 0.522023817565706
+      },
+      "5": {
+        "retiredTopicScore": 0.7611111114422481,
+        "retiredOtherTopicRetention": 0.6966269900401433
+      },
+      "10": {
+        "retiredTopicScore": 0.7722222222222223,
+        "retiredOtherTopicRetention": 0.7494047669900789
+      },
+      "20": {
+        "retiredTopicScore": 0.7777777777777778,
+        "retiredOtherTopicRetention": 0.785714291036129
+      }
+    }
+  },
+  "data": "old 42-theorem core outcome bank, train topics only, retired test families exploratory",
+  "eligibleForRelease": false,
+  "baseHash": "1dc48e5468cab84c8eb50246006d28864c49017498577893fa12d793a08af25a",
+  "evolvedHash": "878de60290f3f28ef76a81d352a56e75aa27c3c67e5accf2c7f1a9c6c3d5c84c"
+}

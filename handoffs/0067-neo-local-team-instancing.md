@@ -1,0 +1,12 @@
+# Local Neo team instancing — December 24
+Author / curriculum direction: Uncle Ted.
+
+Verified: 16 original lemma dependencies compiled together cleanly; Q17 split into seven smaller requirements and then accepted by the four-route council (forward rewrite 1.047s, total 2.989s; approved axioms only). Earlier cloud workspace subsequently reset; its detailed Q17 evidence is not in this archive. The observed result and contemporaneous teaching decision notes are recorded, without claiming the missing raw proof log survives.
+
+Local Mac: Apple M1 8 GPU cores, installed isolated Python 3.12.16, MLX 0.33.0, NumPy 2.5.5, Lean 4.37.0-rc2 and 2321 matching Mathlib modules. Shared frozen checkpoint float32 inference matches 40/40 cloud choices. Four instances 0.378ms median; ten 0.505ms; 100 logically separate sampled proposals chose identical action under ordinary sampling (diversity failure), process peak RSS 50,593,792 bytes. These measure tiny proof-action model inference, not independent full reasoning or proof-checker capacity. Native local Lean can use >1GB RSS per checker; limit concurrency to two.
+
+Teaching protocol: **instancing**, not swarm. One master, team per problem, peer proposal and review before submission; one finalist per team, deduplicate before Lean grading. Fork existing team and inherit notes, deliberately try different routes. Split failed composite steps before 100 examples. Only drill unresolved atomic steps. No arbitrary lemma-count cap; choose maximal hardness of a single useful proof operation, validate actual statements before grading. Give teams a focused topic, not independent unrelated agendas. No billion-instance or production capability claim.
+
+First local team run: 100 proposals and 1000 reviews, 5 distinct submissions; teacher's malformed Lean exponent expression caused all failures, not learner mistakes. Corrected statement and single team passed Q18a. Local recursive team test for Q18: 7 sublemmas (a-g) and original conjunction accepted by Lean; two distinct successful final submissions. First-choice failures of Q18g and Q18 triggered inherited team forks. Peer dialogue in the prototype is structured algorithmic proposals/rankings, not an independently conversational LLM; JEPA's autonomous teacher training remains unproven.
+
+Evidence archive SHA256: 3d3bfe08a3e7b1f2f9ce4fc468a76c36ddf0bd7a84c31b34563dfad611260378. Contains the local source, original failure, whiteboards, and verified final Q18 proof records. No customer content or credentials.

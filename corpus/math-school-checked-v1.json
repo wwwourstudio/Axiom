@@ -1,0 +1,1183 @@
+{
+  "compiler": "Lean 4.37.0-rc2 commit 97c12b4b3a30da846df0acb6ea9bedffa21428ea",
+  "runnerRevision": "ce2823ae26daadcf08a6eb0f7293dc97df6e9186",
+  "originalRunnerRevision": "e9153d179d214774f411d3e69547cb6830221c2d",
+  "notes": "Original bool-true and bool-false excluded from training after precedence audit; corrected v2 statements checked independently. 88 total observed attempts, 80 current revision rows (18 unchanged tasks + 2 corrected), 40 accepted, 20 solved. Distinct task families, not novel theorem proof; no simulated outcomes.",
+  "attempts": [
+    {
+      "id": "nat-add-zero",
+      "family": "Nat",
+      "split": "train",
+      "statement": "∀ n : Nat, n + 0 = n",
+      "tactic": "rfl",
+      "status": "rejected",
+      "axioms": null,
+      "sourceHash": "dd0a6b89b688c41e555d6ee5286f06c9fb2b44db928fbb5451d6a39092c273f1",
+      "statementHash": "bdb47f9dc7199f64b3dcbfb6c8ea221346ded339b5edc51c86f2e81755cbc675",
+      "ms": 1152
+    },
+    {
+      "id": "nat-add-zero",
+      "family": "Nat",
+      "split": "train",
+      "statement": "∀ n : Nat, n + 0 = n",
+      "tactic": "simp",
+      "status": "verified",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "sourceHash": "07a1a88e7f14734dc8264020acd32df00620c5d2b076400479276e18a2e2f04e",
+      "statementHash": "bdb47f9dc7199f64b3dcbfb6c8ea221346ded339b5edc51c86f2e81755cbc675",
+      "ms": 1230
+    },
+    {
+      "id": "nat-add-zero",
+      "family": "Nat",
+      "split": "train",
+      "statement": "∀ n : Nat, n + 0 = n",
+      "tactic": "intros; omega",
+      "status": "verified",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "sourceHash": "07b85a1ef31343c43bc0aa9d007134d1c8e8827459dbc5d351e0d27a5117f681",
+      "statementHash": "bdb47f9dc7199f64b3dcbfb6c8ea221346ded339b5edc51c86f2e81755cbc675",
+      "ms": 1213
+    },
+    {
+      "id": "nat-add-zero",
+      "family": "Nat",
+      "split": "train",
+      "statement": "∀ n : Nat, n + 0 = n",
+      "tactic": "decide",
+      "status": "rejected",
+      "axioms": null,
+      "sourceHash": "36018e4e39c891c43eaef827e29c001906529e61fab2bbd2acd49404cdfa6f22",
+      "statementHash": "bdb47f9dc7199f64b3dcbfb6c8ea221346ded339b5edc51c86f2e81755cbc675",
+      "ms": 1428
+    },
+    {
+      "id": "nat-zero-add",
+      "family": "Nat",
+      "split": "train",
+      "statement": "∀ n : Nat, 0 + n = n",
+      "tactic": "rfl",
+      "status": "rejected",
+      "axioms": null,
+      "sourceHash": "4c5c57461b184952f22fa125eec6d6ff477dc7fcb460899665c09153656cbe67",
+      "statementHash": "d31b0bb89327a95e2870c95fae1c0ab360ca287ad157781333b0b3a4b7c5d664",
+      "ms": 1328
+    },
+    {
+      "id": "nat-zero-add",
+      "family": "Nat",
+      "split": "train",
+      "statement": "∀ n : Nat, 0 + n = n",
+      "tactic": "simp",
+      "status": "verified",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "sourceHash": "33cc7a6e76de8b0c3df59470a2afe0de1317f4349376434178c7b297daf45053",
+      "statementHash": "d31b0bb89327a95e2870c95fae1c0ab360ca287ad157781333b0b3a4b7c5d664",
+      "ms": 1090
+    },
+    {
+      "id": "nat-zero-add",
+      "family": "Nat",
+      "split": "train",
+      "statement": "∀ n : Nat, 0 + n = n",
+      "tactic": "intros; omega",
+      "status": "verified",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "sourceHash": "4440f26c3a79fae4f78da06056dd63a820216ae3b18f3513362e7ae3ea6b3783",
+      "statementHash": "d31b0bb89327a95e2870c95fae1c0ab360ca287ad157781333b0b3a4b7c5d664",
+      "ms": 1108
+    },
+    {
+      "id": "nat-zero-add",
+      "family": "Nat",
+      "split": "train",
+      "statement": "∀ n : Nat, 0 + n = n",
+      "tactic": "decide",
+      "status": "rejected",
+      "axioms": null,
+      "sourceHash": "e43db35303952d48a0c6d96ea5bed1bf6b6b83a4df713021c4afe0efea060aea",
+      "statementHash": "d31b0bb89327a95e2870c95fae1c0ab360ca287ad157781333b0b3a4b7c5d664",
+      "ms": 1012
+    },
+    {
+      "id": "nat-order",
+      "family": "Nat",
+      "split": "train",
+      "statement": "∀ n m : Nat, n ≤ m → n + 2 ≤ m + 2",
+      "tactic": "rfl",
+      "status": "rejected",
+      "axioms": null,
+      "sourceHash": "bb35a7e2b69845ae271219a863264097daf51db1c3834aefe8dbfc2c0836074a",
+      "statementHash": "ccfac4c7b8bc33fa9ed765fe23523f6841c830bde4622dda10c00c41a00cf1b9",
+      "ms": 1477
+    },
+    {
+      "id": "nat-order",
+      "family": "Nat",
+      "split": "train",
+      "statement": "∀ n m : Nat, n ≤ m → n + 2 ≤ m + 2",
+      "tactic": "simp",
+      "status": "verified",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "sourceHash": "140a6f2a797953a29330fdcf9c40affa70e3e109723b73ab96e870a7f0742e5e",
+      "statementHash": "ccfac4c7b8bc33fa9ed765fe23523f6841c830bde4622dda10c00c41a00cf1b9",
+      "ms": 1033
+    },
+    {
+      "id": "nat-order",
+      "family": "Nat",
+      "split": "train",
+      "statement": "∀ n m : Nat, n ≤ m → n + 2 ≤ m + 2",
+      "tactic": "intros; omega",
+      "status": "verified",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "sourceHash": "cb2ea070bfe994c5cca7d1d9842ae4e9194f1b81f2f1bc864746467c30e43abf",
+      "statementHash": "ccfac4c7b8bc33fa9ed765fe23523f6841c830bde4622dda10c00c41a00cf1b9",
+      "ms": 1447
+    },
+    {
+      "id": "nat-order",
+      "family": "Nat",
+      "split": "train",
+      "statement": "∀ n m : Nat, n ≤ m → n + 2 ≤ m + 2",
+      "tactic": "decide",
+      "status": "rejected",
+      "axioms": null,
+      "sourceHash": "d6dda36e57718409b536736ca366a73952367944016ff6077e1818e252ecbc62",
+      "statementHash": "ccfac4c7b8bc33fa9ed765fe23523f6841c830bde4622dda10c00c41a00cf1b9",
+      "ms": 852
+    },
+    {
+      "id": "nat-succ-injective",
+      "family": "Nat",
+      "split": "train",
+      "statement": "∀ n m : Nat, n + 1 = m + 1 → n = m",
+      "tactic": "rfl",
+      "status": "rejected",
+      "axioms": null,
+      "sourceHash": "ec6c11eea9a42dd4e00046eba4a5d5c9ec270ed99a2062c48efe7c08041723a6",
+      "statementHash": "14e5f534ce091c5b2350492a7f88826224f252529461f5fb7f55fa42416f5bdd",
+      "ms": 992
+    },
+    {
+      "id": "nat-succ-injective",
+      "family": "Nat",
+      "split": "train",
+      "statement": "∀ n m : Nat, n + 1 = m + 1 → n = m",
+      "tactic": "simp",
+      "status": "verified",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "sourceHash": "bc3f6f879572530874f74354a421385508590d28b9599660b141fb096c621612",
+      "statementHash": "14e5f534ce091c5b2350492a7f88826224f252529461f5fb7f55fa42416f5bdd",
+      "ms": 896
+    },
+    {
+      "id": "nat-succ-injective",
+      "family": "Nat",
+      "split": "train",
+      "statement": "∀ n m : Nat, n + 1 = m + 1 → n = m",
+      "tactic": "intros; omega",
+      "status": "verified",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "sourceHash": "1ae9f476c10d5856276a535094c1dca5efb3d9c3ad03b6cc9c580590ef865f8d",
+      "statementHash": "14e5f534ce091c5b2350492a7f88826224f252529461f5fb7f55fa42416f5bdd",
+      "ms": 995
+    },
+    {
+      "id": "nat-succ-injective",
+      "family": "Nat",
+      "split": "train",
+      "statement": "∀ n m : Nat, n + 1 = m + 1 → n = m",
+      "tactic": "decide",
+      "status": "rejected",
+      "axioms": null,
+      "sourceHash": "f268bdc065ff87ab25067863abb510dd8a98c260528504a0d6c1fdf9cfeebb5e",
+      "statementHash": "14e5f534ce091c5b2350492a7f88826224f252529461f5fb7f55fa42416f5bdd",
+      "ms": 854
+    },
+    {
+      "id": "nat-concrete",
+      "family": "Nat",
+      "split": "train",
+      "statement": "(12 : Nat) + 31 = 43",
+      "tactic": "rfl",
+      "status": "verified",
+      "axioms": [],
+      "sourceHash": "93c53eaff00a38cdca746dbd0aff5f8e29868917ccf41d5b888af4af91e448da",
+      "statementHash": "cca256549fcb6cd79d51994c664412c1e7c3ec71198293c78f3aa764c346465d",
+      "ms": 935
+    },
+    {
+      "id": "nat-concrete",
+      "family": "Nat",
+      "split": "train",
+      "statement": "(12 : Nat) + 31 = 43",
+      "tactic": "simp",
+      "status": "verified",
+      "axioms": [
+        "propext"
+      ],
+      "sourceHash": "c9b9dbd83114d13a41950464a3fb352b3059c968603ed597573f1b89a9beb483",
+      "statementHash": "cca256549fcb6cd79d51994c664412c1e7c3ec71198293c78f3aa764c346465d",
+      "ms": 966
+    },
+    {
+      "id": "nat-concrete",
+      "family": "Nat",
+      "split": "train",
+      "statement": "(12 : Nat) + 31 = 43",
+      "tactic": "intros; omega",
+      "status": "verified",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "sourceHash": "4bd1b059836800f370718cb4a93e0137ece2dda64aac33c9899d8d66142141eb",
+      "statementHash": "cca256549fcb6cd79d51994c664412c1e7c3ec71198293c78f3aa764c346465d",
+      "ms": 1121
+    },
+    {
+      "id": "nat-concrete",
+      "family": "Nat",
+      "split": "train",
+      "statement": "(12 : Nat) + 31 = 43",
+      "tactic": "decide",
+      "status": "verified",
+      "axioms": [],
+      "sourceHash": "f7a1a80ea5ac0ef77a35c8806e6789da5a3dedc36a33e6bc6ac60e8c9da80371",
+      "statementHash": "cca256549fcb6cd79d51994c664412c1e7c3ec71198293c78f3aa764c346465d",
+      "ms": 968
+    },
+    {
+      "id": "int-zero",
+      "family": "Int",
+      "split": "train",
+      "statement": "∀ n : Int, n + 0 = n",
+      "tactic": "rfl",
+      "status": "rejected",
+      "axioms": null,
+      "sourceHash": "852c9670b48e9145ff8931d7e99d1fd2460279402f7fb88d05c85fe70960623c",
+      "statementHash": "bbb5474dd5c90006a8b06e52f27acd710bba88fc721fe4f20f0e49483206e9ee",
+      "ms": 1242
+    },
+    {
+      "id": "int-zero",
+      "family": "Int",
+      "split": "train",
+      "statement": "∀ n : Int, n + 0 = n",
+      "tactic": "simp",
+      "status": "verified",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "sourceHash": "b8874669a89b31fd2942ed60a559314728be16cca529a619f6bca372503f0052",
+      "statementHash": "bbb5474dd5c90006a8b06e52f27acd710bba88fc721fe4f20f0e49483206e9ee",
+      "ms": 874
+    },
+    {
+      "id": "int-zero",
+      "family": "Int",
+      "split": "train",
+      "statement": "∀ n : Int, n + 0 = n",
+      "tactic": "intros; omega",
+      "status": "verified",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "sourceHash": "fdadc2c135ada12c81db904113a2e038cfe62fa206fc6e0840f9252e3b1320ab",
+      "statementHash": "bbb5474dd5c90006a8b06e52f27acd710bba88fc721fe4f20f0e49483206e9ee",
+      "ms": 752
+    },
+    {
+      "id": "int-zero",
+      "family": "Int",
+      "split": "train",
+      "statement": "∀ n : Int, n + 0 = n",
+      "tactic": "decide",
+      "status": "rejected",
+      "axioms": null,
+      "sourceHash": "caa6463da4334c20e617d7bb4e8112e634f572ebd5ea825d053a64da54e42c8e",
+      "statementHash": "bbb5474dd5c90006a8b06e52f27acd710bba88fc721fe4f20f0e49483206e9ee",
+      "ms": 837
+    },
+    {
+      "id": "int-cancel",
+      "family": "Int",
+      "split": "train",
+      "statement": "∀ n m : Int, n + 7 = m + 7 → n = m",
+      "tactic": "rfl",
+      "status": "rejected",
+      "axioms": null,
+      "sourceHash": "e8ce961e46e85f9dfd1527eeacb9fb709f9a58f0daf1ba71356bd8de8338e340",
+      "statementHash": "4d3f46cf32d761817895f283a2e9ebc3d0b0c702c9d863bad1ef403f8ac8c06b",
+      "ms": 740
+    },
+    {
+      "id": "int-cancel",
+      "family": "Int",
+      "split": "train",
+      "statement": "∀ n m : Int, n + 7 = m + 7 → n = m",
+      "tactic": "simp",
+      "status": "verified",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "sourceHash": "4aba5354ed8cc2714725dfedb2aba2dbfda4a06e1a66a582f41b257fb8a7602a",
+      "statementHash": "4d3f46cf32d761817895f283a2e9ebc3d0b0c702c9d863bad1ef403f8ac8c06b",
+      "ms": 843
+    },
+    {
+      "id": "int-cancel",
+      "family": "Int",
+      "split": "train",
+      "statement": "∀ n m : Int, n + 7 = m + 7 → n = m",
+      "tactic": "intros; omega",
+      "status": "verified",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "sourceHash": "94e0584777a3ee89b5fe0de215770b537957a629c6ae40b6996ca657b3497595",
+      "statementHash": "4d3f46cf32d761817895f283a2e9ebc3d0b0c702c9d863bad1ef403f8ac8c06b",
+      "ms": 813
+    },
+    {
+      "id": "int-cancel",
+      "family": "Int",
+      "split": "train",
+      "statement": "∀ n m : Int, n + 7 = m + 7 → n = m",
+      "tactic": "decide",
+      "status": "rejected",
+      "axioms": null,
+      "sourceHash": "962412295b6a824c2efb128d0b5297fe22b3f9692a0a06046a5e7733b5b6b94e",
+      "statementHash": "4d3f46cf32d761817895f283a2e9ebc3d0b0c702c9d863bad1ef403f8ac8c06b",
+      "ms": 785
+    },
+    {
+      "id": "int-order",
+      "family": "Int",
+      "split": "train",
+      "statement": "∀ n m : Int, n < m → n - 1 < m - 1",
+      "tactic": "rfl",
+      "status": "rejected",
+      "axioms": null,
+      "sourceHash": "b5940c45e0c42b913c82bac41eb5b38c0c3cfe2f046ce4c3f059e2cc8d0c68a1",
+      "statementHash": "7c07824dea84ed85ed07ea967904c13ac625281ca17c0bc62b103cee08d498d2",
+      "ms": 697
+    },
+    {
+      "id": "int-order",
+      "family": "Int",
+      "split": "train",
+      "statement": "∀ n m : Int, n < m → n - 1 < m - 1",
+      "tactic": "simp",
+      "status": "verified",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "sourceHash": "f5b3bffcb715f0133815e1ff4777f7470d95e5a2b270122ecff3faf38a0589e0",
+      "statementHash": "7c07824dea84ed85ed07ea967904c13ac625281ca17c0bc62b103cee08d498d2",
+      "ms": 747
+    },
+    {
+      "id": "int-order",
+      "family": "Int",
+      "split": "train",
+      "statement": "∀ n m : Int, n < m → n - 1 < m - 1",
+      "tactic": "intros; omega",
+      "status": "verified",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "sourceHash": "37d70a6b254a0353764fff7a578ed482bfba12cf9e7fd020a9bd6d95cc084344",
+      "statementHash": "7c07824dea84ed85ed07ea967904c13ac625281ca17c0bc62b103cee08d498d2",
+      "ms": 922
+    },
+    {
+      "id": "int-order",
+      "family": "Int",
+      "split": "train",
+      "statement": "∀ n m : Int, n < m → n - 1 < m - 1",
+      "tactic": "decide",
+      "status": "rejected",
+      "axioms": null,
+      "sourceHash": "25623dd8660183a4077b2fa69236968023c683d8cc282f3a91a936746dc1da74",
+      "statementHash": "7c07824dea84ed85ed07ea967904c13ac625281ca17c0bc62b103cee08d498d2",
+      "ms": 796
+    },
+    {
+      "id": "int-concrete",
+      "family": "Int",
+      "split": "train",
+      "statement": "(-12 : Int) + 19 = 7",
+      "tactic": "rfl",
+      "status": "verified",
+      "axioms": [],
+      "sourceHash": "d0b63d0bd72973efeddd33e2dbba459e4fd59a1b9588d8db3291c4867b5bbc62",
+      "statementHash": "e468114eeb0bf4b89a4946cabece3e4c9ba9873bbeb53a6252b28253fbcc4e23",
+      "ms": 902
+    },
+    {
+      "id": "int-concrete",
+      "family": "Int",
+      "split": "train",
+      "statement": "(-12 : Int) + 19 = 7",
+      "tactic": "simp",
+      "status": "verified",
+      "axioms": [
+        "propext"
+      ],
+      "sourceHash": "fb6e3b06ead79c5fa6b0c2dadbd717e3197f2c101921a9f6bd123a00f29c6724",
+      "statementHash": "e468114eeb0bf4b89a4946cabece3e4c9ba9873bbeb53a6252b28253fbcc4e23",
+      "ms": 668
+    },
+    {
+      "id": "int-concrete",
+      "family": "Int",
+      "split": "train",
+      "statement": "(-12 : Int) + 19 = 7",
+      "tactic": "intros; omega",
+      "status": "verified",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "sourceHash": "b413c8a471a1f85b5a221b0ab59ece53e31cc3f71952aecb2245aa01897cc3dd",
+      "statementHash": "e468114eeb0bf4b89a4946cabece3e4c9ba9873bbeb53a6252b28253fbcc4e23",
+      "ms": 807
+    },
+    {
+      "id": "int-concrete",
+      "family": "Int",
+      "split": "train",
+      "statement": "(-12 : Int) + 19 = 7",
+      "tactic": "decide",
+      "status": "verified",
+      "axioms": [],
+      "sourceHash": "e9126b1512dcaf6a6ceac1ebe86e4ddc51c681c15fbe060fcf3b8e48d1de7e10",
+      "statementHash": "e468114eeb0bf4b89a4946cabece3e4c9ba9873bbeb53a6252b28253fbcc4e23",
+      "ms": 1147
+    },
+    {
+      "id": "bool-not-not",
+      "family": "Bool",
+      "split": "train",
+      "statement": "∀ b : Bool, !(!b) = b",
+      "tactic": "rfl",
+      "status": "rejected",
+      "axioms": null,
+      "sourceHash": "55d6fb17ceff592cdf04abeb503327e9d2552dffe64d2255f8d5d2d289667f10",
+      "statementHash": "62f12014c95485d67073aa44e308cea10648410be9e2d50ecdc388e4cc394caa",
+      "ms": 943
+    },
+    {
+      "id": "bool-not-not",
+      "family": "Bool",
+      "split": "train",
+      "statement": "∀ b : Bool, !(!b) = b",
+      "tactic": "simp",
+      "status": "verified",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "sourceHash": "73bb46c239c2be25523026289c65875c14ee9ac99819a1ef3ab01c415081f50c",
+      "statementHash": "62f12014c95485d67073aa44e308cea10648410be9e2d50ecdc388e4cc394caa",
+      "ms": 1168
+    },
+    {
+      "id": "bool-not-not",
+      "family": "Bool",
+      "split": "train",
+      "statement": "∀ b : Bool, !(!b) = b",
+      "tactic": "intros; omega",
+      "status": "rejected",
+      "axioms": null,
+      "sourceHash": "8541efd02f31a1ce8eba9b4d729d0ad41f7730b817df432b3d827be1dfcd7bda",
+      "statementHash": "62f12014c95485d67073aa44e308cea10648410be9e2d50ecdc388e4cc394caa",
+      "ms": 968
+    },
+    {
+      "id": "bool-not-not",
+      "family": "Bool",
+      "split": "train",
+      "statement": "∀ b : Bool, !(!b) = b",
+      "tactic": "decide",
+      "status": "verified",
+      "axioms": [],
+      "sourceHash": "465830f735b806dc8557770248a80b1556182b5b0917994b33dfb93fbfe58b8c",
+      "statementHash": "62f12014c95485d67073aa44e308cea10648410be9e2d50ecdc388e4cc394caa",
+      "ms": 970
+    },
+    {
+      "id": "list-nil",
+      "family": "List",
+      "split": "test",
+      "statement": "∀ xs : List Nat, xs ++ [] = xs",
+      "tactic": "rfl",
+      "status": "rejected",
+      "axioms": null,
+      "sourceHash": "dd4c5c55c7c01d66284f67a6c26062057b6119aa5da00be03b8a9c783d64938f",
+      "statementHash": "d62efb9266373b6584504d1185f703b7679a7d01798092fb46013745c9c7314d",
+      "ms": 831
+    },
+    {
+      "id": "list-nil",
+      "family": "List",
+      "split": "test",
+      "statement": "∀ xs : List Nat, xs ++ [] = xs",
+      "tactic": "simp",
+      "status": "verified",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "sourceHash": "8e5e0eaf7d0c70ce51928f6de5d66fed7a3000934f8760e089d01b496e9d1785",
+      "statementHash": "d62efb9266373b6584504d1185f703b7679a7d01798092fb46013745c9c7314d",
+      "ms": 804
+    },
+    {
+      "id": "list-nil",
+      "family": "List",
+      "split": "test",
+      "statement": "∀ xs : List Nat, xs ++ [] = xs",
+      "tactic": "intros; omega",
+      "status": "rejected",
+      "axioms": null,
+      "sourceHash": "7bda5593d489cb85bd34307367d5b6b856982a22c2cbb92eceea5a18f74c9a52",
+      "statementHash": "d62efb9266373b6584504d1185f703b7679a7d01798092fb46013745c9c7314d",
+      "ms": 890
+    },
+    {
+      "id": "list-nil",
+      "family": "List",
+      "split": "test",
+      "statement": "∀ xs : List Nat, xs ++ [] = xs",
+      "tactic": "decide",
+      "status": "rejected",
+      "axioms": null,
+      "sourceHash": "ff457bbba674d9f1711c2d45fd66d2ff1e33ea26248dd49ab75353c4108fd6c6",
+      "statementHash": "d62efb9266373b6584504d1185f703b7679a7d01798092fb46013745c9c7314d",
+      "ms": 768
+    },
+    {
+      "id": "list-length",
+      "family": "List",
+      "split": "test",
+      "statement": "∀ x : Nat, ([x] : List Nat).length = 1",
+      "tactic": "rfl",
+      "status": "rejected",
+      "axioms": null,
+      "sourceHash": "b9d2521bf7f4d65cc4639034129579c202ffb2c5483951a6d1d5972a8185600a",
+      "statementHash": "0cad5bbc9e6b1c164107653248ea2ae0046dce0e64505f75a448311afbb8e723",
+      "ms": 999
+    },
+    {
+      "id": "list-length",
+      "family": "List",
+      "split": "test",
+      "statement": "∀ x : Nat, ([x] : List Nat).length = 1",
+      "tactic": "simp",
+      "status": "verified",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "sourceHash": "345c0e5a467a98ef1c7f735d1881a2f45d8c6316aca839d405400dc7e146d720",
+      "statementHash": "0cad5bbc9e6b1c164107653248ea2ae0046dce0e64505f75a448311afbb8e723",
+      "ms": 913
+    },
+    {
+      "id": "list-length",
+      "family": "List",
+      "split": "test",
+      "statement": "∀ x : Nat, ([x] : List Nat).length = 1",
+      "tactic": "intros; omega",
+      "status": "rejected",
+      "axioms": null,
+      "sourceHash": "1d10a8739c6e54093d28e7269cfaba9c2990368a287eef57cd9be6dc7bdb8608",
+      "statementHash": "0cad5bbc9e6b1c164107653248ea2ae0046dce0e64505f75a448311afbb8e723",
+      "ms": 1071
+    },
+    {
+      "id": "list-length",
+      "family": "List",
+      "split": "test",
+      "statement": "∀ x : Nat, ([x] : List Nat).length = 1",
+      "tactic": "decide",
+      "status": "rejected",
+      "axioms": null,
+      "sourceHash": "b657810cc2ad477d16688236955077f58b6a97106f38b0981dfd6b825625ebb0",
+      "statementHash": "0cad5bbc9e6b1c164107653248ea2ae0046dce0e64505f75a448311afbb8e723",
+      "ms": 1017
+    },
+    {
+      "id": "list-map-id",
+      "family": "List",
+      "split": "test",
+      "statement": "∀ xs : List Nat, xs.map id = xs",
+      "tactic": "rfl",
+      "status": "rejected",
+      "axioms": null,
+      "sourceHash": "21e28a092f9bfd4ec1770c9ca6de579e04478a1167806efad4f46305364cdcfb",
+      "statementHash": "3843cd077a4e78fbb2e6d62a8d4494e7cc4da7f7ee782ec99e30d48bc0171a7e",
+      "ms": 957
+    },
+    {
+      "id": "list-map-id",
+      "family": "List",
+      "split": "test",
+      "statement": "∀ xs : List Nat, xs.map id = xs",
+      "tactic": "simp",
+      "status": "verified",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "sourceHash": "7c9eaa175ea59abeee22134ff824059e29140c038b305b9c84c7633b3fa223c7",
+      "statementHash": "3843cd077a4e78fbb2e6d62a8d4494e7cc4da7f7ee782ec99e30d48bc0171a7e",
+      "ms": 963
+    },
+    {
+      "id": "list-map-id",
+      "family": "List",
+      "split": "test",
+      "statement": "∀ xs : List Nat, xs.map id = xs",
+      "tactic": "intros; omega",
+      "status": "rejected",
+      "axioms": null,
+      "sourceHash": "e5444c96bc9864a0a0a40e1ce6c3aa4578041f276662f83c0d26ab08d0c6aea4",
+      "statementHash": "3843cd077a4e78fbb2e6d62a8d4494e7cc4da7f7ee782ec99e30d48bc0171a7e",
+      "ms": 981
+    },
+    {
+      "id": "list-map-id",
+      "family": "List",
+      "split": "test",
+      "statement": "∀ xs : List Nat, xs.map id = xs",
+      "tactic": "decide",
+      "status": "rejected",
+      "axioms": null,
+      "sourceHash": "b21438f9b7b6867e00c9b89eb61c5876182dc281b6b658de6bf4bd9621a9b91f",
+      "statementHash": "3843cd077a4e78fbb2e6d62a8d4494e7cc4da7f7ee782ec99e30d48bc0171a7e",
+      "ms": 921
+    },
+    {
+      "id": "list-reverse",
+      "family": "List",
+      "split": "test",
+      "statement": "∀ xs : List Nat, xs.reverse.reverse = xs",
+      "tactic": "rfl",
+      "status": "rejected",
+      "axioms": null,
+      "sourceHash": "5a6dbbcd86003c218bc76281a36ce5c9f5883bc563490921f7ddeab74350dc10",
+      "statementHash": "bab5ef26ed416a28bfd1c051a4c0f2fa00981c2045e9628465fa46b84b936d9a",
+      "ms": 797
+    },
+    {
+      "id": "list-reverse",
+      "family": "List",
+      "split": "test",
+      "statement": "∀ xs : List Nat, xs.reverse.reverse = xs",
+      "tactic": "simp",
+      "status": "verified",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "sourceHash": "6ca6b502c10c2289dc69b5bef41b4df724ead54337c42ccb2a5a8d2d1b23db1f",
+      "statementHash": "bab5ef26ed416a28bfd1c051a4c0f2fa00981c2045e9628465fa46b84b936d9a",
+      "ms": 809
+    },
+    {
+      "id": "list-reverse",
+      "family": "List",
+      "split": "test",
+      "statement": "∀ xs : List Nat, xs.reverse.reverse = xs",
+      "tactic": "intros; omega",
+      "status": "rejected",
+      "axioms": null,
+      "sourceHash": "d127e2e3c790a0eab50bd0d71b67d7fb9c024747c7bd58fcb55dc20a042799bf",
+      "statementHash": "bab5ef26ed416a28bfd1c051a4c0f2fa00981c2045e9628465fa46b84b936d9a",
+      "ms": 888
+    },
+    {
+      "id": "list-reverse",
+      "family": "List",
+      "split": "test",
+      "statement": "∀ xs : List Nat, xs.reverse.reverse = xs",
+      "tactic": "decide",
+      "status": "rejected",
+      "axioms": null,
+      "sourceHash": "21182c1d90b3441865d21fd347cde79768503cbf087ff76b9ff9e2cf864193d6",
+      "statementHash": "bab5ef26ed416a28bfd1c051a4c0f2fa00981c2045e9628465fa46b84b936d9a",
+      "ms": 1103
+    },
+    {
+      "id": "option-some",
+      "family": "Option",
+      "split": "test",
+      "statement": "∀ x : Nat, (some x : Option Nat).isSome = true",
+      "tactic": "rfl",
+      "status": "rejected",
+      "axioms": null,
+      "sourceHash": "cfbedec940d8f2310677903be10a2d064ae305e8b6d95f9c1ad29a159274c454",
+      "statementHash": "825bac32a5e974b8686b2253f1b1ddde145da86f77cf33c2b4f583c51edca5ea",
+      "ms": 812
+    },
+    {
+      "id": "option-some",
+      "family": "Option",
+      "split": "test",
+      "statement": "∀ x : Nat, (some x : Option Nat).isSome = true",
+      "tactic": "simp",
+      "status": "verified",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "sourceHash": "9d97f3e568e6e57dda2d41147498140b4654565e3bed1b66699eb527e77904bb",
+      "statementHash": "825bac32a5e974b8686b2253f1b1ddde145da86f77cf33c2b4f583c51edca5ea",
+      "ms": 875
+    },
+    {
+      "id": "option-some",
+      "family": "Option",
+      "split": "test",
+      "statement": "∀ x : Nat, (some x : Option Nat).isSome = true",
+      "tactic": "intros; omega",
+      "status": "rejected",
+      "axioms": null,
+      "sourceHash": "657454d3374fe8d8686091640727d48a95b579938d5738906de20a7146f0aec6",
+      "statementHash": "825bac32a5e974b8686b2253f1b1ddde145da86f77cf33c2b4f583c51edca5ea",
+      "ms": 1044
+    },
+    {
+      "id": "option-some",
+      "family": "Option",
+      "split": "test",
+      "statement": "∀ x : Nat, (some x : Option Nat).isSome = true",
+      "tactic": "decide",
+      "status": "rejected",
+      "axioms": null,
+      "sourceHash": "fb112e6f924f3fe6e6291300c3a13239b0be41c6aaf6600262189d49241521b3",
+      "statementHash": "825bac32a5e974b8686b2253f1b1ddde145da86f77cf33c2b4f583c51edca5ea",
+      "ms": 948
+    },
+    {
+      "id": "option-none",
+      "family": "Option",
+      "split": "test",
+      "statement": "(none : Option Nat).isSome = false",
+      "tactic": "rfl",
+      "status": "verified",
+      "axioms": [],
+      "sourceHash": "e8e7910337963ca2b20b54279c0152f5c694291527d7c56941f8b29c18e25170",
+      "statementHash": "bdbf80aa57c58464cf7f60b71b268da89758dd72a204a1f0907758b626f9a5d9",
+      "ms": 988
+    },
+    {
+      "id": "option-none",
+      "family": "Option",
+      "split": "test",
+      "statement": "(none : Option Nat).isSome = false",
+      "tactic": "simp",
+      "status": "verified",
+      "axioms": [
+        "propext"
+      ],
+      "sourceHash": "c27f6d362215ce2394cf55ac21c39b52498ec3d3dc9b893b24638d36b0da0ce7",
+      "statementHash": "bdbf80aa57c58464cf7f60b71b268da89758dd72a204a1f0907758b626f9a5d9",
+      "ms": 1012
+    },
+    {
+      "id": "option-none",
+      "family": "Option",
+      "split": "test",
+      "statement": "(none : Option Nat).isSome = false",
+      "tactic": "intros; omega",
+      "status": "rejected",
+      "axioms": null,
+      "sourceHash": "3e136818235e483f8035c41a7c8631d613a0393a8294e1f9e754d6de2d755cec",
+      "statementHash": "bdbf80aa57c58464cf7f60b71b268da89758dd72a204a1f0907758b626f9a5d9",
+      "ms": 875
+    },
+    {
+      "id": "option-none",
+      "family": "Option",
+      "split": "test",
+      "statement": "(none : Option Nat).isSome = false",
+      "tactic": "decide",
+      "status": "verified",
+      "axioms": [],
+      "sourceHash": "c69a6668b828a348e92e74d23e8c7a084fd9ba3ec86966e7a949553727e40007",
+      "statementHash": "bdbf80aa57c58464cf7f60b71b268da89758dd72a204a1f0907758b626f9a5d9",
+      "ms": 1004
+    },
+    {
+      "id": "option-map",
+      "family": "Option",
+      "split": "test",
+      "statement": "∀ x : Nat, (some x : Option Nat).map id = some x",
+      "tactic": "rfl",
+      "status": "rejected",
+      "axioms": null,
+      "sourceHash": "b9e452f80e445801fd80876261802e5ecec9cc523c51daacd7cedfe395f7d020",
+      "statementHash": "7c53044308ef0bb9892b2de1ce28729382812076e3b3043a1674e7e27f806fe8",
+      "ms": 978
+    },
+    {
+      "id": "option-map",
+      "family": "Option",
+      "split": "test",
+      "statement": "∀ x : Nat, (some x : Option Nat).map id = some x",
+      "tactic": "simp",
+      "status": "verified",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "sourceHash": "2c3de17e45fe0a33e648b640d4d620bea50974ef83e193c6b75a60e9b981091c",
+      "statementHash": "7c53044308ef0bb9892b2de1ce28729382812076e3b3043a1674e7e27f806fe8",
+      "ms": 785
+    },
+    {
+      "id": "option-map",
+      "family": "Option",
+      "split": "test",
+      "statement": "∀ x : Nat, (some x : Option Nat).map id = some x",
+      "tactic": "intros; omega",
+      "status": "rejected",
+      "axioms": null,
+      "sourceHash": "318ec3b607e6f069548d38663f0bcd8d01ca10ab1bbfb8fb57950b2de073d858",
+      "statementHash": "7c53044308ef0bb9892b2de1ce28729382812076e3b3043a1674e7e27f806fe8",
+      "ms": 1437
+    },
+    {
+      "id": "option-map",
+      "family": "Option",
+      "split": "test",
+      "statement": "∀ x : Nat, (some x : Option Nat).map id = some x",
+      "tactic": "decide",
+      "status": "rejected",
+      "axioms": null,
+      "sourceHash": "810d4dd25b508966be8ac1d8953d78f80f30919022eeed969fd52ca560a2b7a6",
+      "statementHash": "7c53044308ef0bb9892b2de1ce28729382812076e3b3043a1674e7e27f806fe8",
+      "ms": 1012
+    },
+    {
+      "id": "option-concrete",
+      "family": "Option",
+      "split": "test",
+      "statement": "(some 3 : Option Nat).getD 2 = 3",
+      "tactic": "rfl",
+      "status": "verified",
+      "axioms": [],
+      "sourceHash": "ac52d64b40151f90e755fdcfacd7282cb495f84eb7dfeabd02c86119eeb832e6",
+      "statementHash": "08696dd58603da40645cb517730b278717549e985625aa5457f44a2de227c6ff",
+      "ms": 956
+    },
+    {
+      "id": "option-concrete",
+      "family": "Option",
+      "split": "test",
+      "statement": "(some 3 : Option Nat).getD 2 = 3",
+      "tactic": "simp",
+      "status": "verified",
+      "axioms": [
+        "propext"
+      ],
+      "sourceHash": "0597a56b98d126ad6db1376acd8a3f4cd2861c8e5d7673717ca48e48ece8462e",
+      "statementHash": "08696dd58603da40645cb517730b278717549e985625aa5457f44a2de227c6ff",
+      "ms": 1089
+    },
+    {
+      "id": "option-concrete",
+      "family": "Option",
+      "split": "test",
+      "statement": "(some 3 : Option Nat).getD 2 = 3",
+      "tactic": "intros; omega",
+      "status": "rejected",
+      "axioms": null,
+      "sourceHash": "0f8b47548511e847bd6f201a048be10bd5a941161c37e7785691224f4beecc36",
+      "statementHash": "08696dd58603da40645cb517730b278717549e985625aa5457f44a2de227c6ff",
+      "ms": 913
+    },
+    {
+      "id": "option-concrete",
+      "family": "Option",
+      "split": "test",
+      "statement": "(some 3 : Option Nat).getD 2 = 3",
+      "tactic": "decide",
+      "status": "verified",
+      "axioms": [],
+      "sourceHash": "f9dec2c7d6f695292bef19b0d41b4c8943b8b13bfc76a0f3e444bcbcdb75d379",
+      "statementHash": "08696dd58603da40645cb517730b278717549e985625aa5457f44a2de227c6ff",
+      "ms": 784
+    },
+    {
+      "id": "bool-true-v2",
+      "family": "Bool",
+      "split": "train",
+      "statement": "∀ b : Bool, (b && true) = b",
+      "tactic": "rfl",
+      "status": "rejected",
+      "axioms": null,
+      "sourceHash": "5cc8e1b9fad374322ca3aeba6d66ead11e5d98fe1242f68a210a51d2ec28c756",
+      "statementHash": "62f35e1cc77abc5bc0a7e636336f91176f778a04852825eaea24b220428ea90a",
+      "ms": 1158
+    },
+    {
+      "id": "bool-true-v2",
+      "family": "Bool",
+      "split": "train",
+      "statement": "∀ b : Bool, (b && true) = b",
+      "tactic": "simp",
+      "status": "verified",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "sourceHash": "cffaafdd2ac6470151921a7975c05dd3ec717897de42ce14a602f7a3de215b9e",
+      "statementHash": "62f35e1cc77abc5bc0a7e636336f91176f778a04852825eaea24b220428ea90a",
+      "ms": 956
+    },
+    {
+      "id": "bool-true-v2",
+      "family": "Bool",
+      "split": "train",
+      "statement": "∀ b : Bool, (b && true) = b",
+      "tactic": "intros; omega",
+      "status": "rejected",
+      "axioms": null,
+      "sourceHash": "5210fff834001c293d66f290ae7d5d4a0146226f81b700852165b9823ecfb3b0",
+      "statementHash": "62f35e1cc77abc5bc0a7e636336f91176f778a04852825eaea24b220428ea90a",
+      "ms": 874
+    },
+    {
+      "id": "bool-true-v2",
+      "family": "Bool",
+      "split": "train",
+      "statement": "∀ b : Bool, (b && true) = b",
+      "tactic": "decide",
+      "status": "verified",
+      "axioms": [],
+      "sourceHash": "103fc87d909c1d7ef075330720607d905fca3e487ea080121a643acb4cc7b31a",
+      "statementHash": "62f35e1cc77abc5bc0a7e636336f91176f778a04852825eaea24b220428ea90a",
+      "ms": 882
+    },
+    {
+      "id": "bool-false-v2",
+      "family": "Bool",
+      "split": "train",
+      "statement": "∀ b : Bool, (b || false) = b",
+      "tactic": "rfl",
+      "status": "rejected",
+      "axioms": null,
+      "sourceHash": "6db4b4f1ed56946635b9aa62cdaf80c3e91956e1f07950e1c5930233604573fc",
+      "statementHash": "ed768557678426d78d5b9f8b2d86dd61456b61d814bbb9ab65fa861bf8a350ca",
+      "ms": 810
+    },
+    {
+      "id": "bool-false-v2",
+      "family": "Bool",
+      "split": "train",
+      "statement": "∀ b : Bool, (b || false) = b",
+      "tactic": "simp",
+      "status": "verified",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "sourceHash": "1703b4408f6a6a490a7a278564b054faf6f3c00ee87c42aae15564a9bf4e79d1",
+      "statementHash": "ed768557678426d78d5b9f8b2d86dd61456b61d814bbb9ab65fa861bf8a350ca",
+      "ms": 848
+    },
+    {
+      "id": "bool-false-v2",
+      "family": "Bool",
+      "split": "train",
+      "statement": "∀ b : Bool, (b || false) = b",
+      "tactic": "intros; omega",
+      "status": "rejected",
+      "axioms": null,
+      "sourceHash": "aee27f4f013bfb6bb51100ae32eb5922af5d593a95a0018cdab5df23c516c339",
+      "statementHash": "ed768557678426d78d5b9f8b2d86dd61456b61d814bbb9ab65fa861bf8a350ca",
+      "ms": 985
+    },
+    {
+      "id": "bool-false-v2",
+      "family": "Bool",
+      "split": "train",
+      "statement": "∀ b : Bool, (b || false) = b",
+      "tactic": "decide",
+      "status": "verified",
+      "axioms": [],
+      "sourceHash": "62e6335bbbb951386ca5634b67d3a92090b26762efaa7b6cd4f95e9379891d48",
+      "statementHash": "ed768557678426d78d5b9f8b2d86dd61456b61d814bbb9ab65fa861bf8a350ca",
+      "ms": 1020
+    }
+  ],
+  "retiredBooleanAttempts": [
+    {
+      "id": "bool-true",
+      "family": "Bool",
+      "split": "train",
+      "statement": "∀ b : Bool, b && true = b",
+      "tactic": "rfl",
+      "status": "rejected",
+      "axioms": null,
+      "sourceHash": "d2f5e4ed3a80b1c3f5a6b4458ca06df680c62de689cd535a1b5d816aa00d26e3",
+      "statementHash": "0f8de8554b741299acc765452ac9c9116b4a27763a12c2ed9a59b33da8d0744a",
+      "ms": 870
+    },
+    {
+      "id": "bool-true",
+      "family": "Bool",
+      "split": "train",
+      "statement": "∀ b : Bool, b && true = b",
+      "tactic": "simp",
+      "status": "rejected",
+      "axioms": null,
+      "sourceHash": "7293a32a9b8446a318e2f242ae08ef81669444176b360db0b31fe277b01b7b44",
+      "statementHash": "0f8de8554b741299acc765452ac9c9116b4a27763a12c2ed9a59b33da8d0744a",
+      "ms": 1158
+    },
+    {
+      "id": "bool-true",
+      "family": "Bool",
+      "split": "train",
+      "statement": "∀ b : Bool, b && true = b",
+      "tactic": "intros; omega",
+      "status": "rejected",
+      "axioms": null,
+      "sourceHash": "0b64876d3f27f20c867f70e5c7d4c64fce01004bde047c488be132f48c442ff7",
+      "statementHash": "0f8de8554b741299acc765452ac9c9116b4a27763a12c2ed9a59b33da8d0744a",
+      "ms": 1005
+    },
+    {
+      "id": "bool-true",
+      "family": "Bool",
+      "split": "train",
+      "statement": "∀ b : Bool, b && true = b",
+      "tactic": "decide",
+      "status": "rejected",
+      "axioms": null,
+      "sourceHash": "0eea0e56b9402ff1d608d4bb5228f8372cf4ed43c75c396dcfe63922c7354f0b",
+      "statementHash": "0f8de8554b741299acc765452ac9c9116b4a27763a12c2ed9a59b33da8d0744a",
+      "ms": 1023
+    },
+    {
+      "id": "bool-false",
+      "family": "Bool",
+      "split": "train",
+      "statement": "∀ b : Bool, b || false = b",
+      "tactic": "rfl",
+      "status": "rejected",
+      "axioms": null,
+      "sourceHash": "1bec5d59f15089c90c046a7deb58c53d9e6efab6d6749ba01831726e4a2dfd5b",
+      "statementHash": "bff7c876c4fd327ebeae1cb8d12924a4ff238ae12e11fcebdcf711165e234a12",
+      "ms": 982
+    },
+    {
+      "id": "bool-false",
+      "family": "Bool",
+      "split": "train",
+      "statement": "∀ b : Bool, b || false = b",
+      "tactic": "simp",
+      "status": "verified",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "sourceHash": "692a9f70098d36e2f46bd86bdd5a8b6b00564b1ae94dd8f2a89f5646071bd9e6",
+      "statementHash": "bff7c876c4fd327ebeae1cb8d12924a4ff238ae12e11fcebdcf711165e234a12",
+      "ms": 968
+    },
+    {
+      "id": "bool-false",
+      "family": "Bool",
+      "split": "train",
+      "statement": "∀ b : Bool, b || false = b",
+      "tactic": "intros; omega",
+      "status": "rejected",
+      "axioms": null,
+      "sourceHash": "7b678ccbf7f77c78ba3a4064d0fbc0dc700d5e68533c3769641e95512ee78603",
+      "statementHash": "bff7c876c4fd327ebeae1cb8d12924a4ff238ae12e11fcebdcf711165e234a12",
+      "ms": 944
+    },
+    {
+      "id": "bool-false",
+      "family": "Bool",
+      "split": "train",
+      "statement": "∀ b : Bool, b || false = b",
+      "tactic": "decide",
+      "status": "verified",
+      "axioms": [],
+      "sourceHash": "76322c132997d4da9cf636b5e8166d782164d517985fe5a125c696c168f8f322",
+      "statementHash": "bff7c876c4fd327ebeae1cb8d12924a4ff238ae12e11fcebdcf711165e234a12",
+      "ms": 927
+    }
+  ],
+  "retiredDiagnostics": [
+    {
+      "id": "bool-true",
+      "tactic": "rfl",
+      "diagnostic": "Task.lean:5:2: error: Tactic `rfl` failed: Expected the goal to be a binary relation\n\nHint: Reflexivity tactics can only be used on goals of the form `x ~ x` or `R x x`\n\n⊢ ∀ (b : Bool), (b && decide (true = b)) = true\n'axiom_task' depends on axioms: [sorryAx]"
+    },
+    {
+      "id": "bool-true",
+      "tactic": "simp",
+      "diagnostic": "Task.lean:4:50: error: unsolved goals\n⊢ False\n'axiom_task' depends on axioms: [propext, sorryAx, Quot.sound]"
+    },
+    {
+      "id": "bool-true",
+      "tactic": "intros; omega",
+      "diagnostic": "Task.lean:5:10: error: omega could not prove the goal:\nNo usable constraints found. You may need to unfold definitions so `omega` can see linear arithmetic facts about `Nat` and `Int`, which may also involve multiplication, division, and modular remainder by constants.\n'axiom_task' depends on axioms: [sorryAx]"
+    },
+    {
+      "id": "bool-true",
+      "tactic": "decide",
+      "diagnostic": "Task.lean:5:2: error: Tactic `decide` proved that the proposition\n  ∀ (b : Bool), (b && decide (true = b)) = true\nis false\n'axiom_task' depends on axioms: [sorryAx]"
+    }
+  ]
+}

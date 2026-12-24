@@ -1,0 +1,3617 @@
+{
+  "scope": "Fresh authored math curriculum split before native checks; test labels sealed from candidate selection; failed reference quarantined",
+  "tasks": [
+    {
+      "id": "neo3-01",
+      "split": "train",
+      "family": "Nat",
+      "statement": "∀ a b c : Nat, a + 2*b ≤ c → a + b ≤ c",
+      "reference": "intro a b c h; omega"
+    },
+    {
+      "id": "neo3-02",
+      "split": "train",
+      "family": "Nat",
+      "statement": "∀ a b : Nat, 3*a + 2*b = 17 → a ≤ 5",
+      "reference": "intro a b h; omega"
+    },
+    {
+      "id": "neo3-03",
+      "split": "train",
+      "family": "Nat",
+      "statement": "∀ x y : Nat, x ≤ y → y < x + 4 → y - x ≤ 3",
+      "reference": "intro x y h1 h2; omega"
+    },
+    {
+      "id": "neo3-04",
+      "split": "train",
+      "family": "Nat",
+      "statement": "∀ a b : Nat, a + b = 2*a → b = a",
+      "reference": "intro a b h; omega"
+    },
+    {
+      "id": "neo3-05",
+      "split": "train",
+      "family": "Nat",
+      "statement": "∀ x y z : Nat, x + y ≤ z ∧ z ≤ x + y → z = x + y",
+      "reference": "intro x y z h; omega"
+    },
+    {
+      "id": "neo3-06",
+      "split": "train",
+      "family": "Nat",
+      "statement": "∀ x : Nat, x % 4 < 4",
+      "reference": "intro x; omega"
+    },
+    {
+      "id": "neo3-07",
+      "split": "train",
+      "family": "Nat",
+      "statement": "∀ a b : Nat, a ≤ b → (b-a)+a=b",
+      "reference": "intro a b h; omega"
+    },
+    {
+      "id": "neo3-08",
+      "split": "train",
+      "family": "Nat",
+      "statement": "∀ a b c : Nat, a < b → b < c → a + 2 ≤ c",
+      "reference": "intro a b c h1 h2; omega"
+    },
+    {
+      "id": "neo3-09",
+      "split": "train",
+      "family": "Int",
+      "statement": "∀ x y : Int, x+y=0 → x = -y",
+      "reference": "intro x y h; omega"
+    },
+    {
+      "id": "neo3-10",
+      "split": "train",
+      "family": "Int",
+      "statement": "∀ x y z : Int, 2*x+y=z → y=z-2*x",
+      "reference": "intro x y z h; omega"
+    },
+    {
+      "id": "neo3-11",
+      "split": "train",
+      "family": "Int",
+      "statement": "∀ x y : Int, x ≤ y → -y ≤ -x",
+      "reference": "intro x y h; omega"
+    },
+    {
+      "id": "neo3-12",
+      "split": "train",
+      "family": "Int",
+      "statement": "∀ x : Int, x ≥ 0 → 3*x + 2 ≥ 2",
+      "reference": "intro x h; omega"
+    },
+    {
+      "id": "neo3-13",
+      "split": "train",
+      "family": "Int",
+      "statement": "∀ a b : Int, 2*a ≤ 2*b + 1 → a ≤ b",
+      "reference": "intro a b h; omega"
+    },
+    {
+      "id": "neo3-14",
+      "split": "train",
+      "family": "Int",
+      "statement": "∀ x y : Int, x < y → x + 1 ≤ y",
+      "reference": "intro x y h; omega"
+    },
+    {
+      "id": "neo3-15",
+      "split": "train",
+      "family": "List",
+      "statement": "∀ xs ys : List Nat, (xs ++ ys).length = xs.length + ys.length",
+      "reference": "intro xs ys; simp"
+    },
+    {
+      "id": "neo3-16",
+      "split": "train",
+      "family": "List",
+      "statement": "∀ xs : List Nat, xs.reverse.reverse = xs",
+      "reference": "intro xs; simp"
+    },
+    {
+      "id": "neo3-17",
+      "split": "train",
+      "family": "List",
+      "statement": "∀ xs : List Nat, (xs ++ []).reverse = xs.reverse",
+      "reference": "intro xs; simp"
+    },
+    {
+      "id": "neo3-18",
+      "split": "train",
+      "family": "List",
+      "statement": "∀ xs ys zs : List Nat, ((xs ++ ys) ++ zs).length = xs.length + ys.length + zs.length",
+      "reference": "intro xs ys zs; simp"
+    },
+    {
+      "id": "neo3-19",
+      "split": "train",
+      "family": "List",
+      "statement": "∀ xs : List Nat, (0 :: xs).length = xs.length + 1",
+      "reference": "intro xs; rfl"
+    },
+    {
+      "id": "neo3-20",
+      "split": "train",
+      "family": "List",
+      "statement": "∀ xs : List Nat, (xs.map id).length = xs.length",
+      "reference": "intro xs; simp"
+    },
+    {
+      "id": "neo3-21",
+      "split": "validation",
+      "family": "Nat",
+      "statement": "∀ a b : Nat, a + 3 ≤ b → b - a ≥ 3",
+      "reference": "intro a b h; omega"
+    },
+    {
+      "id": "neo3-22",
+      "split": "validation",
+      "family": "Nat",
+      "statement": "∀ a b c : Nat, a + b = c → b ≤ c",
+      "reference": "intro a b c h; omega"
+    },
+    {
+      "id": "neo3-23",
+      "split": "validation",
+      "family": "Int",
+      "statement": "∀ a b c : Int, a - b = c → c + b = a",
+      "reference": "intro a b c h; omega"
+    },
+    {
+      "id": "neo3-24",
+      "split": "validation",
+      "family": "Int",
+      "statement": "∀ a b : Int, 3*a < 3*b → a < b",
+      "reference": "intro a b h; omega"
+    },
+    {
+      "id": "neo3-25",
+      "split": "validation",
+      "family": "List",
+      "statement": "∀ xs ys : List Nat, (xs ++ ys).reverse.length = ys.length + xs.length",
+      "reference": "intro xs ys; simp [Nat.add_comm]"
+    },
+    {
+      "id": "neo3-26",
+      "split": "validation",
+      "family": "List",
+      "statement": "∀ xs ys : List Nat, (xs ++ ys).map id = xs ++ ys",
+      "reference": "intro xs ys; simp"
+    },
+    {
+      "id": "neo3-27",
+      "split": "validation",
+      "family": "Nat",
+      "statement": "∀ x : Nat, 2*x + 1 ≠ 2*x",
+      "reference": "intro x; omega"
+    },
+    {
+      "id": "neo3-28",
+      "split": "validation",
+      "family": "Int",
+      "statement": "∀ a b : Int, a + 4 ≤ b → b - a ≥ 4",
+      "reference": "intro a b h; omega"
+    },
+    {
+      "id": "neo3-29",
+      "split": "test",
+      "family": "Bool",
+      "statement": "∀ a b : Bool, (a && b) = true → a = true",
+      "reference": "intro a b h; cases a <;> cases b <;> simp_all"
+    },
+    {
+      "id": "neo3-30",
+      "split": "test",
+      "family": "Bool",
+      "statement": "∀ a : Bool, (!(!a)) = a",
+      "reference": "intro a; cases a <;> rfl"
+    },
+    {
+      "id": "neo3-31",
+      "split": "test",
+      "family": "Bool",
+      "statement": "∀ a b : Bool, (a || b) = false → b = false",
+      "reference": "intro a b h; cases a <;> cases b <;> simp_all"
+    },
+    {
+      "id": "neo3-32",
+      "split": "test",
+      "family": "Option",
+      "statement": "∀ a b : Nat, some a = some b → a = b",
+      "reference": "intro a b h; cases h; rfl"
+    },
+    {
+      "id": "neo3-33",
+      "split": "test",
+      "family": "Option",
+      "statement": "∀ a : Nat, (some a : Option Nat) ≠ none",
+      "reference": "intro a; simp"
+    },
+    {
+      "id": "neo3-34",
+      "split": "test",
+      "family": "Prod",
+      "statement": "∀ p : Nat × Nat, (p.1,p.2) = p",
+      "reference": "intro p; cases p; rfl"
+    },
+    {
+      "id": "neo3-35",
+      "split": "test",
+      "family": "Prod",
+      "statement": "∀ a b : Nat, ((a,b).2,(a,b).1) = (b,a)",
+      "reference": "intro a b; rfl"
+    },
+    {
+      "id": "neo3-36",
+      "split": "test",
+      "family": "Fin",
+      "statement": "∀ x : Fin 9, x.val ≤ 8",
+      "reference": "intro x; omega"
+    }
+  ],
+  "development": [
+    {
+      "id": "neo3-01",
+      "split": "train",
+      "family": "Nat",
+      "statement": "∀ a b c : Nat, a + 2*b ≤ c → a + b ≤ c",
+      "reference": "intro a b c h; omega",
+      "control": {
+        "tactic": "intro a b c h; omega",
+        "status": "verified",
+        "ms": 652.6,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "sourceHash": "1f312c632d30ac01e1c4ceab1df3d9e07927c8b26fdbdbfb51e21ad0553aaf20",
+        "diagnostic": "'neo_fresh_task' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      },
+      "attempts": [
+        {
+          "tactic": "rfl",
+          "status": "rejected",
+          "ms": 382.6,
+          "axioms": [
+            "sorryAx"
+          ],
+          "sourceHash": "031c02b7438c59b404d9b3835c01ed94aefdab39b8af3715e005e04a23f81bf8",
+          "diagnostic": "/tmp/neo-fresh3/tmpbsx8a1xc/Task.lean:6:2: error: Tactic `rfl` failed: Expected the goal to be a binary relation\n\nHint: Reflexivity tactics can only be used on goals of the form `x ~ x` or `R x x`\n\n⊢ ∀ (a b c : Nat), a + 2 * b ≤ c → a + b ≤ c\n'neo_fresh_task' depends on axioms: [sorryAx]"
+        },
+        {
+          "tactic": "simp",
+          "status": "rejected",
+          "ms": 595,
+          "axioms": [
+            "sorryAx"
+          ],
+          "sourceHash": "5a26033ba56a54278d1f4ead43f95a64d897f0f4942c369d84fcb16e53bb455c",
+          "diagnostic": "/tmp/neo-fresh3/tmp3ahqsmq3/Task.lean:6:2: error: `simp` made no progress\n'neo_fresh_task' depends on axioms: [sorryAx]"
+        },
+        {
+          "tactic": "intros; omega",
+          "status": "verified",
+          "ms": 465.3,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "sourceHash": "3f55ba11f1e43f0e6df658893091d00a472d720354d9b4b38630565984542a93",
+          "diagnostic": "'neo_fresh_task' depends on axioms: [propext, Classical.choice, Quot.sound]"
+        },
+        {
+          "tactic": "decide",
+          "status": "rejected",
+          "ms": 406,
+          "axioms": [
+            "sorryAx"
+          ],
+          "sourceHash": "0031afbd73054143604c712b9a2ab49755d19ab860f551fa835d7e98b552a988",
+          "diagnostic": "/tmp/neo-fresh3/tmpps47y3op/Task.lean:6:2: error: failed to synthesize\n  Decidable (∀ (a b c : Nat), a + 2 * b ≤ c → a + b ≤ c)\n\nHint: Additional diagnostic information may be available using the `set_option diagnostics true` command.\n'neo_fresh_task' depends on axioms: [sorryAx]"
+        },
+        {
+          "tactic": "simp_all; omega",
+          "status": "rejected",
+          "ms": 482.7,
+          "axioms": [
+            "sorryAx"
+          ],
+          "sourceHash": "e927a72ff5902cc954f94638d57760950de9650b07b81255ee0c0dc6f105e5ea",
+          "diagnostic": "/tmp/neo-fresh3/tmpctxa3ymi/Task.lean:6:2: error: simp_all made no progress\n'neo_fresh_task' depends on axioms: [sorryAx]"
+        },
+        {
+          "tactic": "exact?",
+          "status": "rejected",
+          "ms": 2226.7,
+          "axioms": [
+            "sorryAx"
+          ],
+          "sourceHash": "d334c1d058f02ed67188b61fd9c3fb0003efa461ab469bf4d5d2fc4e6d020897",
+          "diagnostic": "/tmp/neo-fresh3/tmppxf69tap/Task.lean:6:2: error: `exact?` could not close the goal. Try `apply?` to see partial suggestions.\n'neo_fresh_task' depends on axioms: [sorryAx]"
+        },
+        {
+          "tactic": "grind",
+          "status": "verified",
+          "ms": 454.5,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "sourceHash": "51ad0a45eed2d33ce95491f74e9a1890a0ebb1da3e0b5971da56aa13946d0415",
+          "diagnostic": "'neo_fresh_task' depends on axioms: [propext, Classical.choice, Quot.sound]"
+        }
+      ],
+      "admitted": true
+    },
+    {
+      "id": "neo3-02",
+      "split": "train",
+      "family": "Nat",
+      "statement": "∀ a b : Nat, 3*a + 2*b = 17 → a ≤ 5",
+      "reference": "intro a b h; omega",
+      "control": {
+        "tactic": "intro a b h; omega",
+        "status": "verified",
+        "ms": 646.2,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "sourceHash": "1ae65d660d00387dc9e02feeb0e0c31e10f99bd089d82c1ef0789b677734fd44",
+        "diagnostic": "'neo_fresh_task' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      },
+      "attempts": [
+        {
+          "tactic": "rfl",
+          "status": "rejected",
+          "ms": 455.2,
+          "axioms": [
+            "sorryAx"
+          ],
+          "sourceHash": "e4cdecf963ed7e15d6b577d1cded4736d20adc82d553395e5e81f58202421fca",
+          "diagnostic": "/tmp/neo-fresh3/tmpel4m7b8b/Task.lean:6:2: error: Tactic `rfl` failed: Expected the goal to be a binary relation\n\nHint: Reflexivity tactics can only be used on goals of the form `x ~ x` or `R x x`\n\n⊢ ∀ (a b : Nat), 3 * a + 2 * b = 17 → a ≤ 5\n'neo_fresh_task' depends on axioms: [sorryAx]"
+        },
+        {
+          "tactic": "simp",
+          "status": "rejected",
+          "ms": 554.2,
+          "axioms": [
+            "sorryAx"
+          ],
+          "sourceHash": "bff1bc2ce4f27391745ef0f7c6f59c266052f8c243710b16ec8843cc07397f69",
+          "diagnostic": "/tmp/neo-fresh3/tmp_i5sws0s/Task.lean:6:2: error: `simp` made no progress\n'neo_fresh_task' depends on axioms: [sorryAx]"
+        },
+        {
+          "tactic": "intros; omega",
+          "status": "verified",
+          "ms": 446.7,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "sourceHash": "17fe48ab40ef7b694ddf3c7bba9225bdc3d5938fa84f6dd76907a775a26515a6",
+          "diagnostic": "'neo_fresh_task' depends on axioms: [propext, Classical.choice, Quot.sound]"
+        },
+        {
+          "tactic": "decide",
+          "status": "rejected",
+          "ms": 394.4,
+          "axioms": [
+            "sorryAx"
+          ],
+          "sourceHash": "531673eed59f5c67625a380f63131ce6be03615ffaf7203a29baf980ad5669fa",
+          "diagnostic": "/tmp/neo-fresh3/tmp8k4h0y0d/Task.lean:6:2: error: failed to synthesize\n  Decidable (∀ (a b : Nat), 3 * a + 2 * b = 17 → a ≤ 5)\n\nHint: Additional diagnostic information may be available using the `set_option diagnostics true` command.\n'neo_fresh_task' depends on axioms: [sorryAx]"
+        },
+        {
+          "tactic": "simp_all; omega",
+          "status": "rejected",
+          "ms": 487.2,
+          "axioms": [
+            "sorryAx"
+          ],
+          "sourceHash": "4723be685a4069d1ff8011a3e6635fb42d432edcdaaf5845c9c42274859e0e76",
+          "diagnostic": "/tmp/neo-fresh3/tmpwsd39ly0/Task.lean:6:2: error: simp_all made no progress\n'neo_fresh_task' depends on axioms: [sorryAx]"
+        },
+        {
+          "tactic": "exact?",
+          "status": "rejected",
+          "ms": 2205.8,
+          "axioms": [
+            "sorryAx"
+          ],
+          "sourceHash": "4a7076f2c78cb3b0cc803bf57e2996196886d2f872a28c0788849f1fcc384d08",
+          "diagnostic": "/tmp/neo-fresh3/tmp02zhq53y/Task.lean:6:2: error: `exact?` could not close the goal. Try `apply?` to see partial suggestions.\n'neo_fresh_task' depends on axioms: [sorryAx]"
+        },
+        {
+          "tactic": "grind",
+          "status": "verified",
+          "ms": 526.6,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "sourceHash": "9e524a85a8e8c98cfa7ba87562da2eacc8504664e553c4a303f5d818e06688c4",
+          "diagnostic": "'neo_fresh_task' depends on axioms: [propext, Classical.choice, Quot.sound]"
+        }
+      ],
+      "admitted": true
+    },
+    {
+      "id": "neo3-03",
+      "split": "train",
+      "family": "Nat",
+      "statement": "∀ x y : Nat, x ≤ y → y < x + 4 → y - x ≤ 3",
+      "reference": "intro x y h1 h2; omega",
+      "control": {
+        "tactic": "intro x y h1 h2; omega",
+        "status": "verified",
+        "ms": 586.5,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "sourceHash": "59d24d1bf91e864ca3ba6253f9c2db3a0e6b42da1d450dd808a64077118bd900",
+        "diagnostic": "'neo_fresh_task' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      },
+      "attempts": [
+        {
+          "tactic": "rfl",
+          "status": "rejected",
+          "ms": 512.6,
+          "axioms": [
+            "sorryAx"
+          ],
+          "sourceHash": "9148fe8e45f5e5f38eb4a615e575f1120da6049173cc9af3c309ea3905a2314b",
+          "diagnostic": "/tmp/neo-fresh3/tmpv8ppil5p/Task.lean:6:2: error: Tactic `rfl` failed: Expected the goal to be a binary relation\n\nHint: Reflexivity tactics can only be used on goals of the form `x ~ x` or `R x x`\n\n⊢ ∀ (x y : Nat), x ≤ y → y < x + 4 → y - x ≤ 3\n'neo_fresh_task' depends on axioms: [sorryAx]"
+        },
+        {
+          "tactic": "simp",
+          "status": "rejected",
+          "ms": 537.5,
+          "axioms": [
+            "propext",
+            "sorryAx",
+            "Quot.sound"
+          ],
+          "sourceHash": "51ea77426a3d2a6619c8be25c41d1b3278be4122d2700ce5fa5134108ee058c3",
+          "diagnostic": "/tmp/neo-fresh3/tmp7_sknzj6/Task.lean:5:71: error: unsolved goals\n⊢ ∀ (x y : Nat), x ≤ y → y < x + 4 → y ≤ 3 + x\n'neo_fresh_task' depends on axioms: [propext, sorryAx, Quot.sound]"
+        },
+        {
+          "tactic": "intros; omega",
+          "status": "verified",
+          "ms": 441.4,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "sourceHash": "61943ea3cc480d6c2305b5c4da7980e4fa51f140ee69e52e2cb709468e8bc3d6",
+          "diagnostic": "'neo_fresh_task' depends on axioms: [propext, Classical.choice, Quot.sound]"
+        },
+        {
+          "tactic": "decide",
+          "status": "rejected",
+          "ms": 431.7,
+          "axioms": [
+            "sorryAx"
+          ],
+          "sourceHash": "0900dab6ed2fb7bebc2725f5b92cac735bc019c21b4930d43d83938c44994e59",
+          "diagnostic": "/tmp/neo-fresh3/tmpk9e8lof5/Task.lean:6:2: error: failed to synthesize\n  Decidable (∀ (x y : Nat), x ≤ y → y < x + 4 → y - x ≤ 3)\n\nHint: Additional diagnostic information may be available using the `set_option diagnostics true` command.\n'neo_fresh_task' depends on axioms: [sorryAx]"
+        },
+        {
+          "tactic": "simp_all; omega",
+          "status": "verified",
+          "ms": 493.2,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "sourceHash": "dd306f71b7ca7782dc60dd61553dcd416e1fd72d6d43e45dba51ed40a83e68ce",
+          "diagnostic": "'neo_fresh_task' depends on axioms: [propext, Classical.choice, Quot.sound]"
+        },
+        {
+          "tactic": "exact?",
+          "status": "rejected",
+          "ms": 2172.4,
+          "axioms": [
+            "sorryAx"
+          ],
+          "sourceHash": "d19aba4e3a3a1c251cff2d1e6c38e8cea7d9a3424b2d1875327031588204716b",
+          "diagnostic": "/tmp/neo-fresh3/tmpkb2aq2sv/Task.lean:6:2: error: `exact?` could not close the goal. Try `apply?` to see partial suggestions.\n'neo_fresh_task' depends on axioms: [sorryAx]"
+        },
+        {
+          "tactic": "grind",
+          "status": "verified",
+          "ms": 536.8,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "sourceHash": "07b182dbe34c8dd31ba3e3821bbd5b48127ec299fd3c2621742d05255423bbea",
+          "diagnostic": "'neo_fresh_task' depends on axioms: [propext, Classical.choice, Quot.sound]"
+        }
+      ],
+      "admitted": true
+    },
+    {
+      "id": "neo3-04",
+      "split": "train",
+      "family": "Nat",
+      "statement": "∀ a b : Nat, a + b = 2*a → b = a",
+      "reference": "intro a b h; omega",
+      "control": {
+        "tactic": "intro a b h; omega",
+        "status": "verified",
+        "ms": 648.2,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "sourceHash": "bb2e2f45f81e8d07b44df6951c2e63dabe22ecccc0eb4e1922f260d94696b82e",
+        "diagnostic": "'neo_fresh_task' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      },
+      "attempts": [
+        {
+          "tactic": "rfl",
+          "status": "rejected",
+          "ms": 384.8,
+          "axioms": [
+            "sorryAx"
+          ],
+          "sourceHash": "1e4a85f6238e2b4c1794cf4107312e5f0d0f2b457488c9bedc38d26b53d525d4",
+          "diagnostic": "/tmp/neo-fresh3/tmp8byz80is/Task.lean:6:2: error: Tactic `rfl` failed: Expected the goal to be a binary relation\n\nHint: Reflexivity tactics can only be used on goals of the form `x ~ x` or `R x x`\n\n⊢ ∀ (a b : Nat), a + b = 2 * a → b = a\n'neo_fresh_task' depends on axioms: [sorryAx]"
+        },
+        {
+          "tactic": "simp",
+          "status": "rejected",
+          "ms": 603.8,
+          "axioms": [
+            "sorryAx"
+          ],
+          "sourceHash": "c53af417573fe8a9f6b7050065b4c30a98a312590ea0c79cd01225008dd4a956",
+          "diagnostic": "/tmp/neo-fresh3/tmpyeutb71b/Task.lean:6:2: error: `simp` made no progress\n'neo_fresh_task' depends on axioms: [sorryAx]"
+        },
+        {
+          "tactic": "intros; omega",
+          "status": "verified",
+          "ms": 458.6,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "sourceHash": "99a960441c39a73528471a059627fac2389aab128563184e91650cf60aa4bb3c",
+          "diagnostic": "'neo_fresh_task' depends on axioms: [propext, Classical.choice, Quot.sound]"
+        },
+        {
+          "tactic": "decide",
+          "status": "rejected",
+          "ms": 398.5,
+          "axioms": [
+            "sorryAx"
+          ],
+          "sourceHash": "137a79fddc67d49db9531ecdd8597abce5cab7830f7435ddba591b95f6c0e635",
+          "diagnostic": "/tmp/neo-fresh3/tmpz8xnzuvf/Task.lean:6:2: error: failed to synthesize\n  Decidable (∀ (a b : Nat), a + b = 2 * a → b = a)\n\nHint: Additional diagnostic information may be available using the `set_option diagnostics true` command.\n'neo_fresh_task' depends on axioms: [sorryAx]"
+        },
+        {
+          "tactic": "simp_all; omega",
+          "status": "rejected",
+          "ms": 483.1,
+          "axioms": [
+            "sorryAx"
+          ],
+          "sourceHash": "ef65caf93a4cc43fa7fa9a166e32c339b28c52b3e39f9008f310163c1bf5c7c7",
+          "diagnostic": "/tmp/neo-fresh3/tmpnq7g96nb/Task.lean:6:2: error: simp_all made no progress\n'neo_fresh_task' depends on axioms: [sorryAx]"
+        },
+        {
+          "tactic": "exact?",
+          "status": "rejected",
+          "ms": 2262,
+          "axioms": [
+            "sorryAx"
+          ],
+          "sourceHash": "f5d6cbe599754c8ad39392b14cf20ccddc566cccdcfd034f052d911da9e6391c",
+          "diagnostic": "/tmp/neo-fresh3/tmpe3pdshcy/Task.lean:6:2: error: `exact?` could not close the goal. Try `apply?` to see partial suggestions.\n'neo_fresh_task' depends on axioms: [sorryAx]"
+        },
+        {
+          "tactic": "grind",
+          "status": "verified",
+          "ms": 466.5,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "sourceHash": "95c993de3dbf9f5b1ecf5c7bdaec26b139d3b365be7c0072a143d2db95cffb3f",
+          "diagnostic": "'neo_fresh_task' depends on axioms: [propext, Classical.choice, Quot.sound]"
+        }
+      ],
+      "admitted": true
+    },
+    {
+      "id": "neo3-05",
+      "split": "train",
+      "family": "Nat",
+      "statement": "∀ x y z : Nat, x + y ≤ z ∧ z ≤ x + y → z = x + y",
+      "reference": "intro x y z h; omega",
+      "control": {
+        "tactic": "intro x y z h; omega",
+        "status": "verified",
+        "ms": 500.7,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "sourceHash": "59cc1b1455de71c8a1c3de40f39ea3a590e187983713daa5314cae2365eabe4e",
+        "diagnostic": "'neo_fresh_task' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      },
+      "attempts": [
+        {
+          "tactic": "rfl",
+          "status": "rejected",
+          "ms": 410,
+          "axioms": [
+            "sorryAx"
+          ],
+          "sourceHash": "5c2791db6b8440a4bceb27be43e2474c5ef59be80fbd4cb675fbbbed8a8587d4",
+          "diagnostic": "/tmp/neo-fresh3/tmpndg2jhzh/Task.lean:6:2: error: Tactic `rfl` failed: Expected the goal to be a binary relation\n\nHint: Reflexivity tactics can only be used on goals of the form `x ~ x` or `R x x`\n\n⊢ ∀ (x y z : Nat), x + y ≤ z ∧ z ≤ x + y → z = x + y\n'neo_fresh_task' depends on axioms: [sorryAx]"
+        },
+        {
+          "tactic": "simp",
+          "status": "rejected",
+          "ms": 447.1,
+          "axioms": [
+            "propext",
+            "sorryAx",
+            "Quot.sound"
+          ],
+          "sourceHash": "1ba9fc666016ebfc7f8fa49a2773bbb0b4d2a859e5ccb1f45e1612c0e39815ac",
+          "diagnostic": "/tmp/neo-fresh3/tmp1n_kdhjk/Task.lean:5:77: error: unsolved goals\n⊢ ∀ (x y z : Nat), x + y ≤ z → z ≤ x + y → z = x + y\n'neo_fresh_task' depends on axioms: [propext, sorryAx, Quot.sound]"
+        },
+        {
+          "tactic": "intros; omega",
+          "status": "verified",
+          "ms": 398.7,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "sourceHash": "25155c145b5f5d7d912074cd5889cab35514f3f22dff734256b9bc9333980be9",
+          "diagnostic": "'neo_fresh_task' depends on axioms: [propext, Classical.choice, Quot.sound]"
+        },
+        {
+          "tactic": "decide",
+          "status": "rejected",
+          "ms": 440,
+          "axioms": [
+            "sorryAx"
+          ],
+          "sourceHash": "79c3815f920799ce85b7cda9c28b96e74cb95299f4c3bbd70e1dd9e7492beba4",
+          "diagnostic": "/tmp/neo-fresh3/tmpu40k7093/Task.lean:6:2: error: failed to synthesize\n  Decidable (∀ (x y z : Nat), x + y ≤ z ∧ z ≤ x + y → z = x + y)\n\nHint: Additional diagnostic information may be available using the `set_option diagnostics true` command.\n'neo_fresh_task' depends on axioms: [sorryAx]"
+        },
+        {
+          "tactic": "simp_all; omega",
+          "status": "verified",
+          "ms": 495.4,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "sourceHash": "5e16a25968d0e92540db584df4da2c0d2a61aa73a552de228378fb7f46eb7890",
+          "diagnostic": "'neo_fresh_task' depends on axioms: [propext, Classical.choice, Quot.sound]"
+        },
+        {
+          "tactic": "exact?",
+          "status": "verified",
+          "ms": 1969.7,
+          "axioms": [],
+          "sourceHash": "bebdeeb5c70477c2d3d0ffe530f41d4f5ec289bed37d693cdfff351169c1daa7",
+          "diagnostic": "Try this:\n  [apply] exact fun x y z a => Eq.symm ((fun {a b} => Nat.eq_iff_le_and_ge.mpr) a)\n'neo_fresh_task' does not depend on any axioms"
+        },
+        {
+          "tactic": "grind",
+          "status": "verified",
+          "ms": 418.8,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "sourceHash": "79ddd77c375f20a24679257d5b55343f6931b0cd72abf4f3f0a6d980cc4cfde3",
+          "diagnostic": "'neo_fresh_task' depends on axioms: [propext, Classical.choice, Quot.sound]"
+        }
+      ],
+      "admitted": true
+    },
+    {
+      "id": "neo3-06",
+      "split": "train",
+      "family": "Nat",
+      "statement": "∀ x : Nat, x % 4 < 4",
+      "reference": "intro x; omega",
+      "control": {
+        "tactic": "intro x; omega",
+        "status": "verified",
+        "ms": 411.4,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "sourceHash": "675c2a8d10245d00186ae1d0df2ba7e1cd1d8c327a342e707b92fa4a5911b072",
+        "diagnostic": "'neo_fresh_task' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      },
+      "attempts": [
+        {
+          "tactic": "rfl",
+          "status": "rejected",
+          "ms": 404.1,
+          "axioms": [
+            "sorryAx"
+          ],
+          "sourceHash": "4a58f732880ac3748f91cb39196ff44d7c4ea786e7b172143f8e6da10e464344",
+          "diagnostic": "/tmp/neo-fresh3/tmp886fks37/Task.lean:6:2: error: Tactic `rfl` failed: Expected the goal to be a binary relation\n\nHint: Reflexivity tactics can only be used on goals of the form `x ~ x` or `R x x`\n\n⊢ ∀ (x : Nat), x % 4 < 4\n'neo_fresh_task' depends on axioms: [sorryAx]"
+        },
+        {
+          "tactic": "simp",
+          "status": "rejected",
+          "ms": 396.4,
+          "axioms": [
+            "sorryAx"
+          ],
+          "sourceHash": "ee2e857be878c24029bdf63fb692e9c788642ae93b257a40bc04a428c921fa62",
+          "diagnostic": "/tmp/neo-fresh3/tmp73gxojr_/Task.lean:6:2: error: `simp` made no progress\n'neo_fresh_task' depends on axioms: [sorryAx]"
+        },
+        {
+          "tactic": "intros; omega",
+          "status": "verified",
+          "ms": 440.8,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "sourceHash": "2222901d8eef898786692ea10d0b5e4b53fd3f9c3a1594d70862cf10f4fe1cf7",
+          "diagnostic": "'neo_fresh_task' depends on axioms: [propext, Classical.choice, Quot.sound]"
+        },
+        {
+          "tactic": "decide",
+          "status": "rejected",
+          "ms": 426.6,
+          "axioms": [
+            "sorryAx"
+          ],
+          "sourceHash": "31c5ca359efb1d6fe695e56152ae45ba589af4a04f78bb65e8e6100ad28ab048",
+          "diagnostic": "/tmp/neo-fresh3/tmpbft4lps8/Task.lean:6:2: error: failed to synthesize\n  Decidable (∀ (x : Nat), x % 4 < 4)\n\nHint: Additional diagnostic information may be available using the `set_option diagnostics true` command.\n'neo_fresh_task' depends on axioms: [sorryAx]"
+        },
+        {
+          "tactic": "simp_all; omega",
+          "status": "rejected",
+          "ms": 454.4,
+          "axioms": [
+            "sorryAx"
+          ],
+          "sourceHash": "f18dbf4a1b3c6c0afaa7e4eeac00ad715f2faaa7baf71a9ecb2af966573d3859",
+          "diagnostic": "/tmp/neo-fresh3/tmpj78n92od/Task.lean:6:2: error: simp_all made no progress\n'neo_fresh_task' depends on axioms: [sorryAx]"
+        },
+        {
+          "tactic": "exact?",
+          "status": "rejected",
+          "ms": 1954.5,
+          "axioms": [
+            "sorryAx"
+          ],
+          "sourceHash": "43b38f44baf53ede622b7bba7cda945d2e5b34db0d0a0b536d61b94699f05987",
+          "diagnostic": "/tmp/neo-fresh3/tmp129us3e0/Task.lean:6:2: error: `exact?` could not close the goal. Try `apply?` to see partial suggestions.\n'neo_fresh_task' depends on axioms: [sorryAx]"
+        },
+        {
+          "tactic": "grind",
+          "status": "verified",
+          "ms": 455.1,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "sourceHash": "10ef7eb03e284c6e99e8800e8901daa37c772b9b86da0da290732e670da4610b",
+          "diagnostic": "'neo_fresh_task' depends on axioms: [propext, Classical.choice, Quot.sound]"
+        }
+      ],
+      "admitted": true
+    },
+    {
+      "id": "neo3-07",
+      "split": "train",
+      "family": "Nat",
+      "statement": "∀ a b : Nat, a ≤ b → (b-a)+a=b",
+      "reference": "intro a b h; omega",
+      "control": {
+        "tactic": "intro a b h; omega",
+        "status": "verified",
+        "ms": 435.2,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "sourceHash": "88e7bcb58a29556d4c6b4442a93f483eb2577a2c434fff37a2f31e0efee76e64",
+        "diagnostic": "'neo_fresh_task' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      },
+      "attempts": [
+        {
+          "tactic": "rfl",
+          "status": "rejected",
+          "ms": 376.5,
+          "axioms": [
+            "sorryAx"
+          ],
+          "sourceHash": "4089f429ba70ed08f5494151c90cf20e6e96626625a00043c2a7424f549e1221",
+          "diagnostic": "/tmp/neo-fresh3/tmpz3r7n5qw/Task.lean:6:2: error: Tactic `rfl` failed: Expected the goal to be a binary relation\n\nHint: Reflexivity tactics can only be used on goals of the form `x ~ x` or `R x x`\n\n⊢ ∀ (a b : Nat), a ≤ b → b - a + a = b\n'neo_fresh_task' depends on axioms: [sorryAx]"
+        },
+        {
+          "tactic": "simp",
+          "status": "rejected",
+          "ms": 457.7,
+          "axioms": [
+            "sorryAx"
+          ],
+          "sourceHash": "ae568412fbe6d4452b97f2fe37993a28d7c1bcf7a2ff50b282cceb895d16d793",
+          "diagnostic": "/tmp/neo-fresh3/tmpkcfibll9/Task.lean:6:2: error: `simp` made no progress\n'neo_fresh_task' depends on axioms: [sorryAx]"
+        },
+        {
+          "tactic": "intros; omega",
+          "status": "verified",
+          "ms": 419.9,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "sourceHash": "db8a8e740a4ef8507500bd00513c2cff1ccc49fb82d49bb6c2db67e40c53575c",
+          "diagnostic": "'neo_fresh_task' depends on axioms: [propext, Classical.choice, Quot.sound]"
+        },
+        {
+          "tactic": "decide",
+          "status": "rejected",
+          "ms": 425,
+          "axioms": [
+            "sorryAx"
+          ],
+          "sourceHash": "d5a2a0adce1d75dc8d29cccc1cd6e06f3086e251a0de5b0417741f4dfa455264",
+          "diagnostic": "/tmp/neo-fresh3/tmpf0ymjtu5/Task.lean:6:2: error: failed to synthesize\n  Decidable (∀ (a b : Nat), a ≤ b → b - a + a = b)\n\nHint: Additional diagnostic information may be available using the `set_option diagnostics true` command.\n'neo_fresh_task' depends on axioms: [sorryAx]"
+        },
+        {
+          "tactic": "simp_all; omega",
+          "status": "rejected",
+          "ms": 410,
+          "axioms": [
+            "propext",
+            "Quot.sound"
+          ],
+          "sourceHash": "1a5922547f40c3979946e4cbb250b7ad5b862c130dda8ecca7185e51ae273e03",
+          "diagnostic": "/tmp/neo-fresh3/tmph57sztaf/Task.lean:6:12: error: No goals to be solved\n'neo_fresh_task' depends on axioms: [propext, Quot.sound]"
+        },
+        {
+          "tactic": "exact?",
+          "status": "verified",
+          "ms": 1840.5,
+          "axioms": [
+            "propext"
+          ],
+          "sourceHash": "b3863abd42476a044b239e0ba6edb612057ad6342d5c395b8ce58a3075f97c61",
+          "diagnostic": "Try this:\n  [apply] exact fun a b a_1 => Nat.sub_add_cancel a_1\n'neo_fresh_task' depends on axioms: [propext]"
+        },
+        {
+          "tactic": "grind",
+          "status": "verified",
+          "ms": 520.2,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "sourceHash": "ff0b5c8fe465df1406824afc9dbbfd22921ec2950876e0901754a22c53b4c7f4",
+          "diagnostic": "'neo_fresh_task' depends on axioms: [propext, Classical.choice, Quot.sound]"
+        }
+      ],
+      "admitted": true
+    },
+    {
+      "id": "neo3-08",
+      "split": "train",
+      "family": "Nat",
+      "statement": "∀ a b c : Nat, a < b → b < c → a + 2 ≤ c",
+      "reference": "intro a b c h1 h2; omega",
+      "control": {
+        "tactic": "intro a b c h1 h2; omega",
+        "status": "verified",
+        "ms": 431.1,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "sourceHash": "85dbaecd677dd7a6d2cbc690b7f71d915d7bfe1886d638933df9b525ae9e532f",
+        "diagnostic": "'neo_fresh_task' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      },
+      "attempts": [
+        {
+          "tactic": "rfl",
+          "status": "rejected",
+          "ms": 373.7,
+          "axioms": [
+            "sorryAx"
+          ],
+          "sourceHash": "9e6ab355a83c53e4ace7f490acddc8ce3abc1178f11dd79111299babf3917dd9",
+          "diagnostic": "/tmp/neo-fresh3/tmp_03np7b3/Task.lean:6:2: error: Tactic `rfl` failed: Expected the goal to be a binary relation\n\nHint: Reflexivity tactics can only be used on goals of the form `x ~ x` or `R x x`\n\n⊢ ∀ (a b c : Nat), a < b → b < c → a + 2 ≤ c\n'neo_fresh_task' depends on axioms: [sorryAx]"
+        },
+        {
+          "tactic": "simp",
+          "status": "rejected",
+          "ms": 400.7,
+          "axioms": [
+            "sorryAx"
+          ],
+          "sourceHash": "a2a6e2d68949e57de36a71cfb463b73dca664f7e8dbce309c5793be1dded3fd0",
+          "diagnostic": "/tmp/neo-fresh3/tmp7_998whv/Task.lean:6:2: error: `simp` made no progress\n'neo_fresh_task' depends on axioms: [sorryAx]"
+        },
+        {
+          "tactic": "intros; omega",
+          "status": "verified",
+          "ms": 439.1,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "sourceHash": "5b215d9911f5c7bba7f76981deb049ad050d49549a6dc4795377fc836197ea66",
+          "diagnostic": "'neo_fresh_task' depends on axioms: [propext, Classical.choice, Quot.sound]"
+        },
+        {
+          "tactic": "decide",
+          "status": "rejected",
+          "ms": 425,
+          "axioms": [
+            "sorryAx"
+          ],
+          "sourceHash": "831bf8929f1c985fc1d3775e93f42848c5b965c3326144a05e7580d8bd484eb2",
+          "diagnostic": "/tmp/neo-fresh3/tmp3zm5han_/Task.lean:6:2: error: failed to synthesize\n  Decidable (∀ (a b c : Nat), a < b → b < c → a + 2 ≤ c)\n\nHint: Additional diagnostic information may be available using the `set_option diagnostics true` command.\n'neo_fresh_task' depends on axioms: [sorryAx]"
+        },
+        {
+          "tactic": "simp_all; omega",
+          "status": "rejected",
+          "ms": 413,
+          "axioms": [
+            "sorryAx"
+          ],
+          "sourceHash": "152586f9f692608c36c23da702e9837de6554652e87d2d3c033b1561ea4eb257",
+          "diagnostic": "/tmp/neo-fresh3/tmpuf5_cybo/Task.lean:6:2: error: simp_all made no progress\n'neo_fresh_task' depends on axioms: [sorryAx]"
+        },
+        {
+          "tactic": "exact?",
+          "status": "rejected",
+          "ms": 1968.1,
+          "axioms": [
+            "sorryAx"
+          ],
+          "sourceHash": "2fdb04529236ff100033c0e02a69b86a7437cd3402d937b903eba460b17773b4",
+          "diagnostic": "/tmp/neo-fresh3/tmp914fcajy/Task.lean:6:2: error: `exact?` could not close the goal. Try `apply?` to see partial suggestions.\n'neo_fresh_task' depends on axioms: [sorryAx]"
+        },
+        {
+          "tactic": "grind",
+          "status": "verified",
+          "ms": 440.6,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "sourceHash": "f3766697119282bb6cb109a52455832b6edaef7c6d92c2b0d6226f82fac9d4e1",
+          "diagnostic": "'neo_fresh_task' depends on axioms: [propext, Classical.choice, Quot.sound]"
+        }
+      ],
+      "admitted": true
+    },
+    {
+      "id": "neo3-09",
+      "split": "train",
+      "family": "Int",
+      "statement": "∀ x y : Int, x+y=0 → x = -y",
+      "reference": "intro x y h; omega",
+      "control": {
+        "tactic": "intro x y h; omega",
+        "status": "verified",
+        "ms": 469.9,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "sourceHash": "aa3c63fdf5706338722d941431b41c6d95ffea96915c490767d91a61ee7cf12f",
+        "diagnostic": "'neo_fresh_task' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      },
+      "attempts": [
+        {
+          "tactic": "rfl",
+          "status": "rejected",
+          "ms": 388.8,
+          "axioms": [
+            "sorryAx"
+          ],
+          "sourceHash": "e640fac0d5bf0465444ee43578ea310833128f1d521e5ce7689a04a763296ff3",
+          "diagnostic": "/tmp/neo-fresh3/tmpkuskqrez/Task.lean:6:2: error: Tactic `rfl` failed: Expected the goal to be a binary relation\n\nHint: Reflexivity tactics can only be used on goals of the form `x ~ x` or `R x x`\n\n⊢ ∀ (x y : Int), x + y = 0 → x = -y\n'neo_fresh_task' depends on axioms: [sorryAx]"
+        },
+        {
+          "tactic": "simp",
+          "status": "rejected",
+          "ms": 544.7,
+          "axioms": [
+            "sorryAx"
+          ],
+          "sourceHash": "3927daf73acb63cb16164c04208cf56a50bcccabceab60800064565a82988bda",
+          "diagnostic": "/tmp/neo-fresh3/tmpvh5z6kqm/Task.lean:6:2: error: `simp` made no progress\n'neo_fresh_task' depends on axioms: [sorryAx]"
+        },
+        {
+          "tactic": "intros; omega",
+          "status": "verified",
+          "ms": 440.4,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "sourceHash": "a881589e5d32012ac15d0bda7855413307841196828c54a1ec42f6a8aa3d5f62",
+          "diagnostic": "'neo_fresh_task' depends on axioms: [propext, Classical.choice, Quot.sound]"
+        },
+        {
+          "tactic": "decide",
+          "status": "rejected",
+          "ms": 400.9,
+          "axioms": [
+            "sorryAx"
+          ],
+          "sourceHash": "a9ac831de438a3580458570e1eb9d2e796e6fa143f95b8868e0010e4289093a7",
+          "diagnostic": "/tmp/neo-fresh3/tmpyzfmmhua/Task.lean:6:2: error: failed to synthesize\n  Decidable (∀ (x y : Int), x + y = 0 → x = -y)\n\nHint: Additional diagnostic information may be available using the `set_option diagnostics true` command.\n'neo_fresh_task' depends on axioms: [sorryAx]"
+        },
+        {
+          "tactic": "simp_all; omega",
+          "status": "rejected",
+          "ms": 530,
+          "axioms": [
+            "sorryAx"
+          ],
+          "sourceHash": "be612587f80e5ac81961e566a02f5fc8c9ed533fbfde1ce7dbefe6fb43ca736f",
+          "diagnostic": "/tmp/neo-fresh3/tmp0039d9st/Task.lean:6:2: error: simp_all made no progress\n'neo_fresh_task' depends on axioms: [sorryAx]"
+        },
+        {
+          "tactic": "exact?",
+          "status": "rejected",
+          "ms": 2010.8,
+          "axioms": [
+            "sorryAx"
+          ],
+          "sourceHash": "69417ce3ab10cd829aba6b8bb7c21119f3f7516e0d161efb338def5bd642e1e1",
+          "diagnostic": "/tmp/neo-fresh3/tmpge090ikt/Task.lean:6:2: error: `exact?` could not close the goal. Try `apply?` to see partial suggestions.\n'neo_fresh_task' depends on axioms: [sorryAx]"
+        },
+        {
+          "tactic": "grind",
+          "status": "verified",
+          "ms": 523.2,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "sourceHash": "760acef8989e9ff0f67158ead8108058092505b5e2edab3d827a967d3e317c2c",
+          "diagnostic": "'neo_fresh_task' depends on axioms: [propext, Classical.choice, Quot.sound]"
+        }
+      ],
+      "admitted": true
+    },
+    {
+      "id": "neo3-10",
+      "split": "train",
+      "family": "Int",
+      "statement": "∀ x y z : Int, 2*x+y=z → y=z-2*x",
+      "reference": "intro x y z h; omega",
+      "control": {
+        "tactic": "intro x y z h; omega",
+        "status": "verified",
+        "ms": 465,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "sourceHash": "2d20de78bfd5f677df5cd35ac71e90fbf5ace60def2878d052fe1dbf43212957",
+        "diagnostic": "'neo_fresh_task' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      },
+      "attempts": [
+        {
+          "tactic": "rfl",
+          "status": "rejected",
+          "ms": 446.9,
+          "axioms": [
+            "sorryAx"
+          ],
+          "sourceHash": "387e23fac0618747f5393da500e7ed1e0cfebf206ff14588ab1940ec6be0fdc0",
+          "diagnostic": "/tmp/neo-fresh3/tmpcge7uxgy/Task.lean:6:2: error: Tactic `rfl` failed: Expected the goal to be a binary relation\n\nHint: Reflexivity tactics can only be used on goals of the form `x ~ x` or `R x x`\n\n⊢ ∀ (x y z : Int), 2 * x + y = z → y = z - 2 * x\n'neo_fresh_task' depends on axioms: [sorryAx]"
+        },
+        {
+          "tactic": "simp",
+          "status": "rejected",
+          "ms": 493.5,
+          "axioms": [
+            "propext",
+            "sorryAx",
+            "Quot.sound"
+          ],
+          "sourceHash": "8e334242fcedfc58dcf8d064f08072bebcb00579a017eec72d4a09847f927b3c",
+          "diagnostic": "/tmp/neo-fresh3/tmp6_g8g84i/Task.lean:5:61: error: unsolved goals\n⊢ ∀ (x y : Int), y = 2 * x + y - 2 * x\n'neo_fresh_task' depends on axioms: [propext, sorryAx, Quot.sound]"
+        },
+        {
+          "tactic": "intros; omega",
+          "status": "verified",
+          "ms": 427.9,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "sourceHash": "f8399fbe1bb75eae3d74369d7f57b50c77bab249142147aaeaf3cd7276571b9e",
+          "diagnostic": "'neo_fresh_task' depends on axioms: [propext, Classical.choice, Quot.sound]"
+        },
+        {
+          "tactic": "decide",
+          "status": "rejected",
+          "ms": 399.9,
+          "axioms": [
+            "sorryAx"
+          ],
+          "sourceHash": "08efc6548aec0d94b862fbd141cf3ae49724b67021ba2c473c9876a5a0935ab6",
+          "diagnostic": "/tmp/neo-fresh3/tmpc8hn6tgh/Task.lean:6:2: error: failed to synthesize\n  Decidable (∀ (x y z : Int), 2 * x + y = z → y = z - 2 * x)\n\nHint: Additional diagnostic information may be available using the `set_option diagnostics true` command.\n'neo_fresh_task' depends on axioms: [sorryAx]"
+        },
+        {
+          "tactic": "simp_all; omega",
+          "status": "verified",
+          "ms": 499.7,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "sourceHash": "b7943c1d128388311fce4b6878b2cdb47da7b08010be8b78c86ead1946f7c5cc",
+          "diagnostic": "'neo_fresh_task' depends on axioms: [propext, Classical.choice, Quot.sound]"
+        },
+        {
+          "tactic": "exact?",
+          "status": "verified",
+          "ms": 1957.7,
+          "axioms": [
+            "propext"
+          ],
+          "sourceHash": "472386180830e08eb2935f773b648b237462ccbe33c3f6f03ced4fc82515f948",
+          "diagnostic": "Try this:\n  [apply] exact fun x y z a => Eq.symm ((fun {b a c} => Int.sub_eq_iff_eq_add'.mpr) (id (Eq.symm a)))\n'neo_fresh_task' depends on axioms: [propext]"
+        },
+        {
+          "tactic": "grind",
+          "status": "verified",
+          "ms": 411.3,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "sourceHash": "019450cbc913c52060cb75caeb22c2457ff320c952d57d197fc508ac3ec77efb",
+          "diagnostic": "'neo_fresh_task' depends on axioms: [propext, Classical.choice, Quot.sound]"
+        }
+      ],
+      "admitted": true
+    },
+    {
+      "id": "neo3-11",
+      "split": "train",
+      "family": "Int",
+      "statement": "∀ x y : Int, x ≤ y → -y ≤ -x",
+      "reference": "intro x y h; omega",
+      "control": {
+        "tactic": "intro x y h; omega",
+        "status": "verified",
+        "ms": 516,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "sourceHash": "c380ce02109327ac07c91300a780bbc66d018a709366ac3d64c7431a42189139",
+        "diagnostic": "'neo_fresh_task' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      },
+      "attempts": [
+        {
+          "tactic": "rfl",
+          "status": "rejected",
+          "ms": 517.7,
+          "axioms": [
+            "sorryAx"
+          ],
+          "sourceHash": "db747a779ecdb1aad6fa877820de063dabf8fc69874fc412a93fd6f047bcd266",
+          "diagnostic": "/tmp/neo-fresh3/tmpor4w68vf/Task.lean:6:2: error: Tactic `rfl` failed: Expected the goal to be a binary relation\n\nHint: Reflexivity tactics can only be used on goals of the form `x ~ x` or `R x x`\n\n⊢ ∀ (x y : Int), x ≤ y → -y ≤ -x\n'neo_fresh_task' depends on axioms: [sorryAx]"
+        },
+        {
+          "tactic": "simp",
+          "status": "verified",
+          "ms": 511.1,
+          "axioms": [
+            "propext",
+            "Quot.sound"
+          ],
+          "sourceHash": "8ae8a3b880b0b620e9ae918f43e381832b92ef8f27d8d156dd430be067bddc87",
+          "diagnostic": "'neo_fresh_task' depends on axioms: [propext, Quot.sound]"
+        },
+        {
+          "tactic": "intros; omega",
+          "status": "verified",
+          "ms": 440.2,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "sourceHash": "42c69c7421576f0f02c6f08fb9c642c74c77b1690db96db6f55fcd775d0c9995",
+          "diagnostic": "'neo_fresh_task' depends on axioms: [propext, Classical.choice, Quot.sound]"
+        },
+        {
+          "tactic": "decide",
+          "status": "rejected",
+          "ms": 390.5,
+          "axioms": [
+            "sorryAx"
+          ],
+          "sourceHash": "02fee4dc0fc7041ba7e541caa300bccc7aecd80e42650a602c2602a700c78094",
+          "diagnostic": "/tmp/neo-fresh3/tmplal4mhfw/Task.lean:6:2: error: failed to synthesize\n  Decidable (∀ (x y : Int), x ≤ y → -y ≤ -x)\n\nHint: Additional diagnostic information may be available using the `set_option diagnostics true` command.\n'neo_fresh_task' depends on axioms: [sorryAx]"
+        },
+        {
+          "tactic": "simp_all; omega",
+          "status": "rejected",
+          "ms": 470,
+          "axioms": [
+            "propext",
+            "Quot.sound"
+          ],
+          "sourceHash": "f2cbf2aef8a213067df6c8b955bb94c5e4db6c77f7b4f43419dce60b798622a3",
+          "diagnostic": "/tmp/neo-fresh3/tmpnv7h_zb5/Task.lean:6:12: error: No goals to be solved\n'neo_fresh_task' depends on axioms: [propext, Quot.sound]"
+        },
+        {
+          "tactic": "exact?",
+          "status": "verified",
+          "ms": 1808.2,
+          "axioms": [
+            "propext"
+          ],
+          "sourceHash": "26c4d5310097026c935c04991f682328ec28198003e7280c29e8c74d2a2911df",
+          "diagnostic": "Try this:\n  [apply] exact fun x y a => Int.neg_le_neg a\n'neo_fresh_task' depends on axioms: [propext]"
+        },
+        {
+          "tactic": "grind",
+          "status": "verified",
+          "ms": 418,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "sourceHash": "a215155bb105abd0b620b5da5b797165845e40855b82707772b091362cb3fd93",
+          "diagnostic": "'neo_fresh_task' depends on axioms: [propext, Classical.choice, Quot.sound]"
+        }
+      ],
+      "admitted": true
+    },
+    {
+      "id": "neo3-12",
+      "split": "train",
+      "family": "Int",
+      "statement": "∀ x : Int, x ≥ 0 → 3*x + 2 ≥ 2",
+      "reference": "intro x h; omega",
+      "control": {
+        "tactic": "intro x h; omega",
+        "status": "verified",
+        "ms": 532,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "sourceHash": "1f76c66145745f301b8ff5610a2f00ac4d47439c630c713c985d082246953ed7",
+        "diagnostic": "'neo_fresh_task' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      },
+      "attempts": [
+        {
+          "tactic": "rfl",
+          "status": "rejected",
+          "ms": 457.3,
+          "axioms": [
+            "sorryAx"
+          ],
+          "sourceHash": "70c90754fb54e1f771a44810a16f6a50b986969945b2d11ef7fb53c50f6a4a15",
+          "diagnostic": "/tmp/neo-fresh3/tmp_kwd209k/Task.lean:6:2: error: Tactic `rfl` failed: Expected the goal to be a binary relation\n\nHint: Reflexivity tactics can only be used on goals of the form `x ~ x` or `R x x`\n\n⊢ ∀ (x : Int), x ≥ 0 → 3 * x + 2 ≥ 2\n'neo_fresh_task' depends on axioms: [sorryAx]"
+        },
+        {
+          "tactic": "simp",
+          "status": "rejected",
+          "ms": 543.9,
+          "axioms": [
+            "propext",
+            "sorryAx",
+            "Quot.sound"
+          ],
+          "sourceHash": "c2260a1080a002bbf92ef195a8d7ee4b32ed9d27f8b821dce075b3db1e721225",
+          "diagnostic": "/tmp/neo-fresh3/tmpmit5_gov/Task.lean:5:59: error: unsolved goals\n⊢ ∀ (x : Int), 0 ≤ x → 2 ≤ 3 * x + 2\n'neo_fresh_task' depends on axioms: [propext, sorryAx, Quot.sound]"
+        },
+        {
+          "tactic": "intros; omega",
+          "status": "verified",
+          "ms": 412.8,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "sourceHash": "bbaae23161b4aeffadd3e9cc0d47c882dcc7b097720e22465bb5667fc3d2016e",
+          "diagnostic": "'neo_fresh_task' depends on axioms: [propext, Classical.choice, Quot.sound]"
+        },
+        {
+          "tactic": "decide",
+          "status": "rejected",
+          "ms": 437.8,
+          "axioms": [
+            "sorryAx"
+          ],
+          "sourceHash": "68917a2d27aa66ed6722173f806fdb5fdc952dc587801bc01572bf218facf805",
+          "diagnostic": "/tmp/neo-fresh3/tmpwjrogykm/Task.lean:6:2: error: failed to synthesize\n  Decidable (∀ (x : Int), x ≥ 0 → 3 * x + 2 ≥ 2)\n\nHint: Additional diagnostic information may be available using the `set_option diagnostics true` command.\n'neo_fresh_task' depends on axioms: [sorryAx]"
+        },
+        {
+          "tactic": "simp_all; omega",
+          "status": "verified",
+          "ms": 535.2,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "sourceHash": "2b1d1fbba2708da4b60c2ea818f1104a0cf87cb78799d418a0844a236b133b25",
+          "diagnostic": "'neo_fresh_task' depends on axioms: [propext, Classical.choice, Quot.sound]"
+        },
+        {
+          "tactic": "exact?",
+          "status": "rejected",
+          "ms": 2080.5,
+          "axioms": [
+            "sorryAx"
+          ],
+          "sourceHash": "4a67050e997a53d737b821e201d2682d34b4d79d577d78e1c9269271edc4ac84",
+          "diagnostic": "/tmp/neo-fresh3/tmpxtkpjmk8/Task.lean:6:2: error: `exact?` could not close the goal. Try `apply?` to see partial suggestions.\n'neo_fresh_task' depends on axioms: [sorryAx]"
+        },
+        {
+          "tactic": "grind",
+          "status": "verified",
+          "ms": 444.5,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "sourceHash": "e287a78e471dc4c457dc4bf37718e6657184c35156db16577a4d64643d23c4c6",
+          "diagnostic": "'neo_fresh_task' depends on axioms: [propext, Classical.choice, Quot.sound]"
+        }
+      ],
+      "admitted": true
+    },
+    {
+      "id": "neo3-13",
+      "split": "train",
+      "family": "Int",
+      "statement": "∀ a b : Int, 2*a ≤ 2*b + 1 → a ≤ b",
+      "reference": "intro a b h; omega",
+      "control": {
+        "tactic": "intro a b h; omega",
+        "status": "verified",
+        "ms": 468.4,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "sourceHash": "b018f11119e26c6b3f7a907df3103da0d592cc079661812aaea8cc9d82738a98",
+        "diagnostic": "'neo_fresh_task' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      },
+      "attempts": [
+        {
+          "tactic": "rfl",
+          "status": "rejected",
+          "ms": 393.7,
+          "axioms": [
+            "sorryAx"
+          ],
+          "sourceHash": "9caf9f55c3dde060a310bbe21b04d7173a4582d86846aba56eb8aaaa49c82afe",
+          "diagnostic": "/tmp/neo-fresh3/tmp2gh6h_ge/Task.lean:6:2: error: Tactic `rfl` failed: Expected the goal to be a binary relation\n\nHint: Reflexivity tactics can only be used on goals of the form `x ~ x` or `R x x`\n\n⊢ ∀ (a b : Int), 2 * a ≤ 2 * b + 1 → a ≤ b\n'neo_fresh_task' depends on axioms: [sorryAx]"
+        },
+        {
+          "tactic": "simp",
+          "status": "rejected",
+          "ms": 460.6,
+          "axioms": [
+            "sorryAx"
+          ],
+          "sourceHash": "553f767a5b0f98572792d508830189864ad400d87de330fa31ca17a35883c42c",
+          "diagnostic": "/tmp/neo-fresh3/tmpoc2k1wch/Task.lean:6:2: error: `simp` made no progress\n'neo_fresh_task' depends on axioms: [sorryAx]"
+        },
+        {
+          "tactic": "intros; omega",
+          "status": "verified",
+          "ms": 415.6,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "sourceHash": "cd093488f27b1e068dd9d0a20753991e77416e3ad6ce30c72d9611f97d4bc2c7",
+          "diagnostic": "'neo_fresh_task' depends on axioms: [propext, Classical.choice, Quot.sound]"
+        },
+        {
+          "tactic": "decide",
+          "status": "rejected",
+          "ms": 463.5,
+          "axioms": [
+            "sorryAx"
+          ],
+          "sourceHash": "5a241f35de6af19275eaf7cd152847b9f68202c662e31103a08b355096264b4c",
+          "diagnostic": "/tmp/neo-fresh3/tmpucak8q_4/Task.lean:6:2: error: failed to synthesize\n  Decidable (∀ (a b : Int), 2 * a ≤ 2 * b + 1 → a ≤ b)\n\nHint: Additional diagnostic information may be available using the `set_option diagnostics true` command.\n'neo_fresh_task' depends on axioms: [sorryAx]"
+        },
+        {
+          "tactic": "simp_all; omega",
+          "status": "rejected",
+          "ms": 413.7,
+          "axioms": [
+            "sorryAx"
+          ],
+          "sourceHash": "9e0a32296851b44606b10d80bfb5a1f549df82d06d3f59c7cd60a2b58cdfd7a2",
+          "diagnostic": "/tmp/neo-fresh3/tmpk6k1w_go/Task.lean:6:2: error: simp_all made no progress\n'neo_fresh_task' depends on axioms: [sorryAx]"
+        },
+        {
+          "tactic": "exact?",
+          "status": "rejected",
+          "ms": 2151.4,
+          "axioms": [
+            "sorryAx"
+          ],
+          "sourceHash": "97bd43909227ae742923172889af3951a9a5ef5a31023fd781ca8dc17ae3bb52",
+          "diagnostic": "/tmp/neo-fresh3/tmp3o3vqv2e/Task.lean:6:2: error: `exact?` could not close the goal. Try `apply?` to see partial suggestions.\n'neo_fresh_task' depends on axioms: [sorryAx]"
+        },
+        {
+          "tactic": "grind",
+          "status": "verified",
+          "ms": 443.8,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "sourceHash": "346444541526b6eefdf2b47053c236d3cf6954e1434da8da2809a6171cd6b577",
+          "diagnostic": "'neo_fresh_task' depends on axioms: [propext, Classical.choice, Quot.sound]"
+        }
+      ],
+      "admitted": true
+    },
+    {
+      "id": "neo3-14",
+      "split": "train",
+      "family": "Int",
+      "statement": "∀ x y : Int, x < y → x + 1 ≤ y",
+      "reference": "intro x y h; omega",
+      "control": {
+        "tactic": "intro x y h; omega",
+        "status": "verified",
+        "ms": 471.9,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "sourceHash": "a83f085979d9d4be8a8681615950eceb69e59545491af4b54906d93a45fddec0",
+        "diagnostic": "'neo_fresh_task' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      },
+      "attempts": [
+        {
+          "tactic": "rfl",
+          "status": "rejected",
+          "ms": 459.4,
+          "axioms": [
+            "sorryAx"
+          ],
+          "sourceHash": "9a5c1a700ed88c904b73d1a77faa4487df20cef0dc79810c3e2e335947ee894a",
+          "diagnostic": "/tmp/neo-fresh3/tmpxy98qm_p/Task.lean:6:2: error: Tactic `rfl` failed: Expected the goal to be a binary relation\n\nHint: Reflexivity tactics can only be used on goals of the form `x ~ x` or `R x x`\n\n⊢ ∀ (x y : Int), x < y → x + 1 ≤ y\n'neo_fresh_task' depends on axioms: [sorryAx]"
+        },
+        {
+          "tactic": "simp",
+          "status": "rejected",
+          "ms": 429.9,
+          "axioms": [
+            "sorryAx"
+          ],
+          "sourceHash": "7cfe1ae270ef38d2be3310bdd24640c6b087675b3ee2f21ef1c429c6ca8a798c",
+          "diagnostic": "/tmp/neo-fresh3/tmpq2bq0ief/Task.lean:6:2: error: `simp` made no progress\n'neo_fresh_task' depends on axioms: [sorryAx]"
+        },
+        {
+          "tactic": "intros; omega",
+          "status": "verified",
+          "ms": 418.6,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "sourceHash": "7617949bd8569ef410a2abb42c8ad99713bc73aea2a0d7c8b1a468ed47d31b35",
+          "diagnostic": "'neo_fresh_task' depends on axioms: [propext, Classical.choice, Quot.sound]"
+        },
+        {
+          "tactic": "decide",
+          "status": "rejected",
+          "ms": 421.3,
+          "axioms": [
+            "sorryAx"
+          ],
+          "sourceHash": "de80c7083eb7419b77fc0ee6fdb48f85db49a5af0e2099a8002f8dba4c22f7b0",
+          "diagnostic": "/tmp/neo-fresh3/tmpial6heya/Task.lean:6:2: error: failed to synthesize\n  Decidable (∀ (x y : Int), x < y → x + 1 ≤ y)\n\nHint: Additional diagnostic information may be available using the `set_option diagnostics true` command.\n'neo_fresh_task' depends on axioms: [sorryAx]"
+        },
+        {
+          "tactic": "simp_all; omega",
+          "status": "rejected",
+          "ms": 394.7,
+          "axioms": [
+            "sorryAx"
+          ],
+          "sourceHash": "d4d7d998004553922ace6578fb8d176a2257a90d6221fbaadfbdb9c08c38bea3",
+          "diagnostic": "/tmp/neo-fresh3/tmp5fwn23bg/Task.lean:6:2: error: simp_all made no progress\n'neo_fresh_task' depends on axioms: [sorryAx]"
+        },
+        {
+          "tactic": "exact?",
+          "status": "verified",
+          "ms": 1822.5,
+          "axioms": [],
+          "sourceHash": "c14f29a75fa0f179f2e0e8d96db3448e6ea25b4e8f4d0d2e66fe26b666e720b0",
+          "diagnostic": "Try this:\n  [apply] exact fun x y a => Int.add_one_le_of_lt a\n'neo_fresh_task' does not depend on any axioms"
+        },
+        {
+          "tactic": "grind",
+          "status": "verified",
+          "ms": 401.2,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "sourceHash": "8334fda76273a6b0a9f4edd49e23593012ca3c537192931e8a3b0156aba2929a",
+          "diagnostic": "'neo_fresh_task' depends on axioms: [propext, Classical.choice, Quot.sound]"
+        }
+      ],
+      "admitted": true
+    },
+    {
+      "id": "neo3-15",
+      "split": "train",
+      "family": "List",
+      "statement": "∀ xs ys : List Nat, (xs ++ ys).length = xs.length + ys.length",
+      "reference": "intro xs ys; simp",
+      "control": {
+        "tactic": "intro xs ys; simp",
+        "status": "verified",
+        "ms": 435.6,
+        "axioms": [
+          "propext"
+        ],
+        "sourceHash": "7ce714f47252a599c9255d64ef371e73769936e7bb03657146fea7c85e2d4a62",
+        "diagnostic": "'neo_fresh_task' depends on axioms: [propext]"
+      },
+      "attempts": [
+        {
+          "tactic": "rfl",
+          "status": "rejected",
+          "ms": 410,
+          "axioms": [
+            "sorryAx"
+          ],
+          "sourceHash": "a1515e7c82108fb220b3f178dc81cf4c01ceece4edc8f029b46b4d634d86fc37",
+          "diagnostic": "/tmp/neo-fresh3/tmpl67a5vhv/Task.lean:6:2: error: Tactic `rfl` failed: Expected the goal to be a binary relation\n\nHint: Reflexivity tactics can only be used on goals of the form `x ~ x` or `R x x`\n\n⊢ ∀ (xs ys : List Nat), (xs ++ ys).length = xs.length + ys.length\n'neo_fresh_task' depends on axioms: [sorryAx]"
+        },
+        {
+          "tactic": "simp",
+          "status": "verified",
+          "ms": 393.4,
+          "axioms": [
+            "propext",
+            "Quot.sound"
+          ],
+          "sourceHash": "70eb06b105210eaa76233f2e58b29bd1eb0ac16664118fbff27fabf214808870",
+          "diagnostic": "'neo_fresh_task' depends on axioms: [propext, Quot.sound]"
+        },
+        {
+          "tactic": "intros; omega",
+          "status": "rejected",
+          "ms": 412.5,
+          "axioms": [
+            "sorryAx"
+          ],
+          "sourceHash": "7426c60616b4e1327dbdb084a7ca2e22be6c4acc4dd6969fd451664db177e923",
+          "diagnostic": "/tmp/neo-fresh3/tmppj6bcmro/Task.lean:6:10: error: omega could not prove the goal:\na possible counterexample may satisfy the constraints\n  c ≥ 0\n  b ≥ 0\n  a ≥ 0\n  a + b - c ≥ 1\nwhere\n a := ↑xs✝.length\n b := ↑ys✝.length\n c := ↑(xs✝ ++ ys✝).length\n'neo_fresh_task' depends on axioms: [sorryAx]"
+        },
+        {
+          "tactic": "decide",
+          "status": "rejected",
+          "ms": 430.8,
+          "axioms": [
+            "sorryAx"
+          ],
+          "sourceHash": "f90246d263d7fa2dc17cb38e877563426691c17cfda99ebca10f07655afa00fc",
+          "diagnostic": "/tmp/neo-fresh3/tmpxd2aqrc1/Task.lean:6:2: error: failed to synthesize\n  Decidable (∀ (xs ys : List Nat), (xs ++ ys).length = xs.length + ys.length)\n\nHint: Additional diagnostic information may be available using the `set_option diagnostics true` command.\n'neo_fresh_task' depends on axioms: [sorryAx]"
+        },
+        {
+          "tactic": "simp_all; omega",
+          "status": "rejected",
+          "ms": 420.4,
+          "axioms": [
+            "propext",
+            "Quot.sound"
+          ],
+          "sourceHash": "11e9526dabeb86a409dae3f40aaf991776ade67ae80997eb9ecbc2940ee5fc08",
+          "diagnostic": "/tmp/neo-fresh3/tmprtczrn7n/Task.lean:6:12: error: No goals to be solved\n'neo_fresh_task' depends on axioms: [propext, Quot.sound]"
+        },
+        {
+          "tactic": "exact?",
+          "status": "verified",
+          "ms": 1898.9,
+          "axioms": [
+            "propext"
+          ],
+          "sourceHash": "891c5bcbb5675f5ab861ad3791ea3c9fe9b3817057d3496766f3b79223896870",
+          "diagnostic": "Try this:\n  [apply] exact fun xs ys => List.length_append\n'neo_fresh_task' depends on axioms: [propext]"
+        },
+        {
+          "tactic": "grind",
+          "status": "verified",
+          "ms": 440,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "sourceHash": "1bbf12f7350f4039ddeccd8603c812b8c947f6f51e4d9fa51a9c10c407ea79ab",
+          "diagnostic": "'neo_fresh_task' depends on axioms: [propext, Classical.choice, Quot.sound]"
+        }
+      ],
+      "admitted": true
+    },
+    {
+      "id": "neo3-16",
+      "split": "train",
+      "family": "List",
+      "statement": "∀ xs : List Nat, xs.reverse.reverse = xs",
+      "reference": "intro xs; simp",
+      "control": {
+        "tactic": "intro xs; simp",
+        "status": "verified",
+        "ms": 404.3,
+        "axioms": [
+          "propext"
+        ],
+        "sourceHash": "b58a53e3b6b3b1f32aee58c3cbe32cdda55a35d8a853cb4d38afea85b7e3e589",
+        "diagnostic": "'neo_fresh_task' depends on axioms: [propext]"
+      },
+      "attempts": [
+        {
+          "tactic": "rfl",
+          "status": "rejected",
+          "ms": 394,
+          "axioms": [
+            "sorryAx"
+          ],
+          "sourceHash": "1d99c7b5934c5ac91d2067f73b62530fd5e4dde7aeac575f41fd11a7e7625b99",
+          "diagnostic": "/tmp/neo-fresh3/tmpqzbw5ktc/Task.lean:6:2: error: Tactic `rfl` failed: Expected the goal to be a binary relation\n\nHint: Reflexivity tactics can only be used on goals of the form `x ~ x` or `R x x`\n\n⊢ ∀ (xs : List Nat), xs.reverse.reverse = xs\n'neo_fresh_task' depends on axioms: [sorryAx]"
+        },
+        {
+          "tactic": "simp",
+          "status": "verified",
+          "ms": 390.6,
+          "axioms": [
+            "propext",
+            "Quot.sound"
+          ],
+          "sourceHash": "29e8d56d92cb89f741b7a61563188127e13373f755227a7a264d1bfd1311bc9e",
+          "diagnostic": "'neo_fresh_task' depends on axioms: [propext, Quot.sound]"
+        },
+        {
+          "tactic": "intros; omega",
+          "status": "rejected",
+          "ms": 401.7,
+          "axioms": [
+            "sorryAx"
+          ],
+          "sourceHash": "fb763b9f40a7acda5548b9716434235d18d165c8541b03ba1fa12ea2f714fb63",
+          "diagnostic": "/tmp/neo-fresh3/tmpclh6fyzv/Task.lean:6:10: error: omega could not prove the goal:\nNo usable constraints found. You may need to unfold definitions so `omega` can see linear arithmetic facts about `Nat` and `Int`, which may also involve multiplication, division, and modular remainder by constants.\n'neo_fresh_task' depends on axioms: [sorryAx]"
+        },
+        {
+          "tactic": "decide",
+          "status": "rejected",
+          "ms": 408.6,
+          "axioms": [
+            "sorryAx"
+          ],
+          "sourceHash": "1e91f61bf6c4101c2d791ba8b571ef5610d23bcf6412b2a6303f9dbe09b8ea35",
+          "diagnostic": "/tmp/neo-fresh3/tmpg0gre_0_/Task.lean:6:2: error: failed to synthesize\n  Decidable (∀ (xs : List Nat), xs.reverse.reverse = xs)\n\nHint: Additional diagnostic information may be available using the `set_option diagnostics true` command.\n'neo_fresh_task' depends on axioms: [sorryAx]"
+        },
+        {
+          "tactic": "simp_all; omega",
+          "status": "rejected",
+          "ms": 415,
+          "axioms": [
+            "propext",
+            "Quot.sound"
+          ],
+          "sourceHash": "e3e9f2cff887fac64c8f5cccdafae9c8da265de895d4b125fe401cc3f1817004",
+          "diagnostic": "/tmp/neo-fresh3/tmp7066wuvm/Task.lean:6:12: error: No goals to be solved\n'neo_fresh_task' depends on axioms: [propext, Quot.sound]"
+        },
+        {
+          "tactic": "exact?",
+          "status": "verified",
+          "ms": 1768,
+          "axioms": [
+            "propext"
+          ],
+          "sourceHash": "4cbede32a86172374c1b99b6b6d0d9ab227fbd13df32fe5aa19d1080e780354d",
+          "diagnostic": "Try this:\n  [apply] exact fun xs => List.reverse_reverse xs\n'neo_fresh_task' depends on axioms: [propext]"
+        },
+        {
+          "tactic": "grind",
+          "status": "verified",
+          "ms": 463.2,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "sourceHash": "50f604fc7009fc81d2cc068b65e65c36a4db7b63caed06b34fe3c63ef824d254",
+          "diagnostic": "'neo_fresh_task' depends on axioms: [propext, Classical.choice, Quot.sound]"
+        }
+      ],
+      "admitted": true
+    },
+    {
+      "id": "neo3-17",
+      "split": "train",
+      "family": "List",
+      "statement": "∀ xs : List Nat, (xs ++ []).reverse = xs.reverse",
+      "reference": "intro xs; simp",
+      "control": {
+        "tactic": "intro xs; simp",
+        "status": "verified",
+        "ms": 471.9,
+        "axioms": [
+          "propext"
+        ],
+        "sourceHash": "1242b86468f030e6cad85b974c643147f9d50e443d687725f216a8fd011b4343",
+        "diagnostic": "'neo_fresh_task' depends on axioms: [propext]"
+      },
+      "attempts": [
+        {
+          "tactic": "rfl",
+          "status": "rejected",
+          "ms": 439.8,
+          "axioms": [
+            "sorryAx"
+          ],
+          "sourceHash": "99fbacfb9078492862b7df50f15da63d76a91cb2fb660d10f94411e81fd1cc32",
+          "diagnostic": "/tmp/neo-fresh3/tmpoklal3eu/Task.lean:6:2: error: Tactic `rfl` failed: Expected the goal to be a binary relation\n\nHint: Reflexivity tactics can only be used on goals of the form `x ~ x` or `R x x`\n\n⊢ ∀ (xs : List Nat), (xs ++ []).reverse = xs.reverse\n'neo_fresh_task' depends on axioms: [sorryAx]"
+        },
+        {
+          "tactic": "simp",
+          "status": "verified",
+          "ms": 490.2,
+          "axioms": [
+            "propext",
+            "Quot.sound"
+          ],
+          "sourceHash": "4ce41d70fec1208981ae990b1cb80fefbe8d97420ddff721e69eed2ea8c503df",
+          "diagnostic": "'neo_fresh_task' depends on axioms: [propext, Quot.sound]"
+        },
+        {
+          "tactic": "intros; omega",
+          "status": "rejected",
+          "ms": 469.7,
+          "axioms": [
+            "sorryAx"
+          ],
+          "sourceHash": "1f0acd01178a9f94c950b47b536279a13c9047919153d62a5b67927cc59b4979",
+          "diagnostic": "/tmp/neo-fresh3/tmp4qa8ze3e/Task.lean:6:10: error: omega could not prove the goal:\nNo usable constraints found. You may need to unfold definitions so `omega` can see linear arithmetic facts about `Nat` and `Int`, which may also involve multiplication, division, and modular remainder by constants.\n'neo_fresh_task' depends on axioms: [sorryAx]"
+        },
+        {
+          "tactic": "decide",
+          "status": "rejected",
+          "ms": 455.9,
+          "axioms": [
+            "sorryAx"
+          ],
+          "sourceHash": "fd6fccb269f964bafdf7195499d6d0eea49d27dc276cb45eae9b89717bcee615",
+          "diagnostic": "/tmp/neo-fresh3/tmpxdvxy6oz/Task.lean:6:2: error: failed to synthesize\n  Decidable (∀ (xs : List Nat), (xs ++ []).reverse = xs.reverse)\n\nHint: Additional diagnostic information may be available using the `set_option diagnostics true` command.\n'neo_fresh_task' depends on axioms: [sorryAx]"
+        },
+        {
+          "tactic": "simp_all; omega",
+          "status": "rejected",
+          "ms": 476.1,
+          "axioms": [
+            "propext",
+            "Quot.sound"
+          ],
+          "sourceHash": "675e3ef3a3676a276dbc6a23852d2c9dda28ea958615e8809e0c9981916fb8c0",
+          "diagnostic": "/tmp/neo-fresh3/tmpm1k0p4xz/Task.lean:6:12: error: No goals to be solved\n'neo_fresh_task' depends on axioms: [propext, Quot.sound]"
+        },
+        {
+          "tactic": "exact?",
+          "status": "rejected",
+          "ms": 1964.6,
+          "axioms": [
+            "sorryAx"
+          ],
+          "sourceHash": "548ced02af5dc72b30bb768bd672bfca990bde27bcc19d95a2351a9ea60678ef",
+          "diagnostic": "/tmp/neo-fresh3/tmpq9j525sr/Task.lean:6:2: error: `exact?` could not close the goal. Try `apply?` to see partial suggestions.\n'neo_fresh_task' depends on axioms: [sorryAx]"
+        },
+        {
+          "tactic": "grind",
+          "status": "verified",
+          "ms": 442.6,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "sourceHash": "f74d68e16ab8178b76fdf4a0c3dc81cae3c68bb540fa497fa808cc201ba73f68",
+          "diagnostic": "'neo_fresh_task' depends on axioms: [propext, Classical.choice, Quot.sound]"
+        }
+      ],
+      "admitted": true
+    },
+    {
+      "id": "neo3-18",
+      "split": "train",
+      "family": "List",
+      "statement": "∀ xs ys zs : List Nat, ((xs ++ ys) ++ zs).length = xs.length + ys.length + zs.length",
+      "reference": "intro xs ys zs; simp",
+      "control": {
+        "tactic": "intro xs ys zs; simp",
+        "status": "rejected",
+        "ms": 451.7,
+        "axioms": [
+          "propext",
+          "sorryAx"
+        ],
+        "sourceHash": "ede44b4d9bdce347d2c32e4d618d04fe9981ad90ce6a314b8f9f0b941bed18e2",
+        "diagnostic": "/tmp/neo-fresh3/tmpish58wru/Task.lean:5:113: error: unsolved goals\nxs ys zs : List Nat\n⊢ xs.length + (ys.length + zs.length) = xs.length + ys.length + zs.length\n'neo_fresh_task' depends on axioms: [propext, sorryAx]"
+      },
+      "attempts": [],
+      "admitted": false
+    },
+    {
+      "id": "neo3-19",
+      "split": "train",
+      "family": "List",
+      "statement": "∀ xs : List Nat, (0 :: xs).length = xs.length + 1",
+      "reference": "intro xs; rfl",
+      "control": {
+        "tactic": "intro xs; rfl",
+        "status": "verified",
+        "ms": 421.6,
+        "axioms": [],
+        "sourceHash": "37fea4e13463a3c12c214ecad57d5f822e27977861f9ef0675c7f9b72a7a607f",
+        "diagnostic": "'neo_fresh_task' does not depend on any axioms"
+      },
+      "attempts": [
+        {
+          "tactic": "rfl",
+          "status": "rejected",
+          "ms": 448,
+          "axioms": [
+            "sorryAx"
+          ],
+          "sourceHash": "a715a2e29190a35a995f8d01347785f974d9a43263e9e3e68d2dd8742d01e9a2",
+          "diagnostic": "/tmp/neo-fresh3/tmpg8iqr_sw/Task.lean:6:2: error: Tactic `rfl` failed: Expected the goal to be a binary relation\n\nHint: Reflexivity tactics can only be used on goals of the form `x ~ x` or `R x x`\n\n⊢ ∀ (xs : List Nat), (0 :: xs).length = xs.length + 1\n'neo_fresh_task' depends on axioms: [sorryAx]"
+        },
+        {
+          "tactic": "simp",
+          "status": "verified",
+          "ms": 547.8,
+          "axioms": [
+            "propext",
+            "Quot.sound"
+          ],
+          "sourceHash": "fe517d51c6c79d26ea123bdd06af48df1464e3012f1fc1c041ccddd226689a40",
+          "diagnostic": "'neo_fresh_task' depends on axioms: [propext, Quot.sound]"
+        },
+        {
+          "tactic": "intros; omega",
+          "status": "rejected",
+          "ms": 458.5,
+          "axioms": [
+            "sorryAx"
+          ],
+          "sourceHash": "14644617048a315be511a1058e08362185797066be7a334c4b90bedb8154a4f1",
+          "diagnostic": "/tmp/neo-fresh3/tmpjsm_zw11/Task.lean:6:10: error: omega could not prove the goal:\na possible counterexample may satisfy the constraints\n  b ≥ 0\n  a ≥ 0\n  a - b ≥ 0\nwhere\n a := ↑xs✝.length\n b := ↑(0 :: xs✝).length\n'neo_fresh_task' depends on axioms: [sorryAx]"
+        },
+        {
+          "tactic": "decide",
+          "status": "rejected",
+          "ms": 440.3,
+          "axioms": [
+            "sorryAx"
+          ],
+          "sourceHash": "ffdb877e9e0d4d9f5512c4e0af4d7d880860583d8ae382ca941629c813abf60d",
+          "diagnostic": "/tmp/neo-fresh3/tmp68iucypo/Task.lean:6:2: error: failed to synthesize\n  Decidable (∀ (xs : List Nat), (0 :: xs).length = xs.length + 1)\n\nHint: Additional diagnostic information may be available using the `set_option diagnostics true` command.\n'neo_fresh_task' depends on axioms: [sorryAx]"
+        },
+        {
+          "tactic": "simp_all; omega",
+          "status": "rejected",
+          "ms": 437.2,
+          "axioms": [
+            "propext",
+            "Quot.sound"
+          ],
+          "sourceHash": "c2cb25fd884f44d262b7220b5dd9adcf92e2e2a8c5206f8122dabb1c4e7d732e",
+          "diagnostic": "/tmp/neo-fresh3/tmppx46gktn/Task.lean:6:12: error: No goals to be solved\n'neo_fresh_task' depends on axioms: [propext, Quot.sound]"
+        },
+        {
+          "tactic": "exact?",
+          "status": "verified",
+          "ms": 1844,
+          "axioms": [],
+          "sourceHash": "09bc5038a0a70426e0da128fee5f1d25c63a297f38644b174c4599efcbcb624f",
+          "diagnostic": "Try this:\n  [apply] exact fun xs => Eq.symm (Nat.add_succ xs.length 0)\n'neo_fresh_task' does not depend on any axioms"
+        },
+        {
+          "tactic": "grind",
+          "status": "verified",
+          "ms": 443.5,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "sourceHash": "7806244b564a4bf2b3bdd2117746e732e7f1d2c4894a8d82079e02f6293d1472",
+          "diagnostic": "'neo_fresh_task' depends on axioms: [propext, Classical.choice, Quot.sound]"
+        }
+      ],
+      "admitted": true
+    },
+    {
+      "id": "neo3-20",
+      "split": "train",
+      "family": "List",
+      "statement": "∀ xs : List Nat, (xs.map id).length = xs.length",
+      "reference": "intro xs; simp",
+      "control": {
+        "tactic": "intro xs; simp",
+        "status": "verified",
+        "ms": 424.7,
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "sourceHash": "a6b63a52a790cbeff7909fb31c69c7aaa63405e58573509ecfb6a17cf380048b",
+        "diagnostic": "'neo_fresh_task' depends on axioms: [propext, Quot.sound]"
+      },
+      "attempts": [
+        {
+          "tactic": "rfl",
+          "status": "rejected",
+          "ms": 390,
+          "axioms": [
+            "sorryAx"
+          ],
+          "sourceHash": "12ac4114f28f208118136bbc0ef897d6337e4f51da12888e233fb6cb0f8996e3",
+          "diagnostic": "/tmp/neo-fresh3/tmpiyn0qnzs/Task.lean:6:2: error: Tactic `rfl` failed: Expected the goal to be a binary relation\n\nHint: Reflexivity tactics can only be used on goals of the form `x ~ x` or `R x x`\n\n⊢ ∀ (xs : List Nat), (List.map id xs).length = xs.length\n'neo_fresh_task' depends on axioms: [sorryAx]"
+        },
+        {
+          "tactic": "simp",
+          "status": "verified",
+          "ms": 449.9,
+          "axioms": [
+            "propext",
+            "Quot.sound"
+          ],
+          "sourceHash": "6558e44b33dc3dbc6754ccd729faaebc72b01e728922e057f62abc6adac14bbc",
+          "diagnostic": "'neo_fresh_task' depends on axioms: [propext, Quot.sound]"
+        },
+        {
+          "tactic": "intros; omega",
+          "status": "rejected",
+          "ms": 427.6,
+          "axioms": [
+            "sorryAx"
+          ],
+          "sourceHash": "078195754da5ec0beacdf1417bc63b4048bb5e39c25f7f5c7d65cf1e274ce861",
+          "diagnostic": "/tmp/neo-fresh3/tmpt9w3ptwv/Task.lean:6:10: error: omega could not prove the goal:\na possible counterexample may satisfy the constraints\n  b ≥ 0\n  a ≥ 0\n  a - b ≥ 1\nwhere\n a := ↑xs✝.length\n b := ↑(List.map id xs✝).length\n'neo_fresh_task' depends on axioms: [sorryAx]"
+        },
+        {
+          "tactic": "decide",
+          "status": "rejected",
+          "ms": 400.2,
+          "axioms": [
+            "sorryAx"
+          ],
+          "sourceHash": "28f211328909ceccea11501ae1067d8c197b8fe8381888eaee69407f1cacf053",
+          "diagnostic": "/tmp/neo-fresh3/tmpszuetkej/Task.lean:6:2: error: failed to synthesize\n  Decidable (∀ (xs : List Nat), (List.map id xs).length = xs.length)\n\nHint: Additional diagnostic information may be available using the `set_option diagnostics true` command.\n'neo_fresh_task' depends on axioms: [sorryAx]"
+        },
+        {
+          "tactic": "simp_all; omega",
+          "status": "rejected",
+          "ms": 436,
+          "axioms": [
+            "propext",
+            "Quot.sound"
+          ],
+          "sourceHash": "bf0b1ab6e742d0bbda1da439d020258ee7b7275515f4dd3c0a359190c2446fc7",
+          "diagnostic": "/tmp/neo-fresh3/tmpdii62_xc/Task.lean:6:12: error: No goals to be solved\n'neo_fresh_task' depends on axioms: [propext, Quot.sound]"
+        },
+        {
+          "tactic": "exact?",
+          "status": "verified",
+          "ms": 1743.9,
+          "axioms": [
+            "propext"
+          ],
+          "sourceHash": "a257d60dc0aee2817ec6ef294964c32894b01f48fde3cbd22570d876a95cca40",
+          "diagnostic": "Try this:\n  [apply] exact fun xs => List.length_map id\n'neo_fresh_task' depends on axioms: [propext]"
+        },
+        {
+          "tactic": "grind",
+          "status": "verified",
+          "ms": 478.5,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "sourceHash": "abf8a65d91233b1498b252e53b8f52bc730bea748a22ac461e1bdcf36a053c62",
+          "diagnostic": "'neo_fresh_task' depends on axioms: [propext, Classical.choice, Quot.sound]"
+        }
+      ],
+      "admitted": true
+    },
+    {
+      "id": "neo3-21",
+      "split": "validation",
+      "family": "Nat",
+      "statement": "∀ a b : Nat, a + 3 ≤ b → b - a ≥ 3",
+      "reference": "intro a b h; omega",
+      "control": {
+        "tactic": "intro a b h; omega",
+        "status": "verified",
+        "ms": 434.8,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "sourceHash": "d647306ea1ae38ca4dcb4271b4230de248c1df4a3b83058b14bdfac27f167671",
+        "diagnostic": "'neo_fresh_task' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      },
+      "attempts": [
+        {
+          "tactic": "rfl",
+          "status": "rejected",
+          "ms": 443.7,
+          "axioms": [
+            "sorryAx"
+          ],
+          "sourceHash": "73716eb61d8cf60913f52aeb6330660926f5823dd188392773e8235ab4527c74",
+          "diagnostic": "/tmp/neo-fresh3/tmpubf6ycyp/Task.lean:6:2: error: Tactic `rfl` failed: Expected the goal to be a binary relation\n\nHint: Reflexivity tactics can only be used on goals of the form `x ~ x` or `R x x`\n\n⊢ ∀ (a b : Nat), a + 3 ≤ b → b - a ≥ 3\n'neo_fresh_task' depends on axioms: [sorryAx]"
+        },
+        {
+          "tactic": "simp",
+          "status": "rejected",
+          "ms": 471.4,
+          "axioms": [
+            "propext",
+            "sorryAx",
+            "Quot.sound"
+          ],
+          "sourceHash": "bd6f9e10575f21a2f83f58cc06aa48fb713c27917943470e9cb831f8da316a75",
+          "diagnostic": "/tmp/neo-fresh3/tmpk4w8hm3e/Task.lean:5:63: error: unsolved goals\n⊢ ∀ (a b : Nat), a + 3 ≤ b → 3 ≤ b - a\n'neo_fresh_task' depends on axioms: [propext, sorryAx, Quot.sound]"
+        },
+        {
+          "tactic": "intros; omega",
+          "status": "verified",
+          "ms": 443.5,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "sourceHash": "4b2f82d40ba2ce3ac0b9bf1544e66e638bd8157368ef33554d197f2c8c7a57dc",
+          "diagnostic": "'neo_fresh_task' depends on axioms: [propext, Classical.choice, Quot.sound]"
+        },
+        {
+          "tactic": "decide",
+          "status": "rejected",
+          "ms": 459.2,
+          "axioms": [
+            "sorryAx"
+          ],
+          "sourceHash": "3cd6d7a7d588c5852001488e91e2a96d2d991637f0b8dcbb92ad4c59a989a043",
+          "diagnostic": "/tmp/neo-fresh3/tmpsyasr9zi/Task.lean:6:2: error: failed to synthesize\n  Decidable (∀ (a b : Nat), a + 3 ≤ b → b - a ≥ 3)\n\nHint: Additional diagnostic information may be available using the `set_option diagnostics true` command.\n'neo_fresh_task' depends on axioms: [sorryAx]"
+        },
+        {
+          "tactic": "simp_all; omega",
+          "status": "verified",
+          "ms": 507.7,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "sourceHash": "abdd4235ada9dcdd79e528e833896abe66d4e4088a3d60814df1b5c397535ac8",
+          "diagnostic": "'neo_fresh_task' depends on axioms: [propext, Classical.choice, Quot.sound]"
+        },
+        {
+          "tactic": "exact?",
+          "status": "verified",
+          "ms": 1981.2,
+          "axioms": [
+            "propext"
+          ],
+          "sourceHash": "40e53b1c61c82d2eb30b0b321ee3a7635e4cf955a0d7830e41d0663da6ad3634",
+          "diagnostic": "Try this:\n  [apply] exact fun a b a_1 => Nat.le_sub_of_add_le' a_1\n'neo_fresh_task' depends on axioms: [propext]"
+        },
+        {
+          "tactic": "grind",
+          "status": "verified",
+          "ms": 484.1,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "sourceHash": "1c639aa119ff93d3e14ff50cd988ece5959da2c972ff84dd7ae2ae46b3e7481d",
+          "diagnostic": "'neo_fresh_task' depends on axioms: [propext, Classical.choice, Quot.sound]"
+        }
+      ],
+      "admitted": true
+    },
+    {
+      "id": "neo3-22",
+      "split": "validation",
+      "family": "Nat",
+      "statement": "∀ a b c : Nat, a + b = c → b ≤ c",
+      "reference": "intro a b c h; omega",
+      "control": {
+        "tactic": "intro a b c h; omega",
+        "status": "verified",
+        "ms": 465.4,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "sourceHash": "7577a35eb9f9e5b17893d4ddc3663c2ceba8f869a01bbb2843ccf274256e3f64",
+        "diagnostic": "'neo_fresh_task' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      },
+      "attempts": [
+        {
+          "tactic": "rfl",
+          "status": "rejected",
+          "ms": 422.3,
+          "axioms": [
+            "sorryAx"
+          ],
+          "sourceHash": "1de39fece2b32b36b8b6ac98dae07f7849962bc69271eb6e1a8cfbc5dddcf458",
+          "diagnostic": "/tmp/neo-fresh3/tmpmct0r70x/Task.lean:6:2: error: Tactic `rfl` failed: Expected the goal to be a binary relation\n\nHint: Reflexivity tactics can only be used on goals of the form `x ~ x` or `R x x`\n\n⊢ ∀ (a b c : Nat), a + b = c → b ≤ c\n'neo_fresh_task' depends on axioms: [sorryAx]"
+        },
+        {
+          "tactic": "simp",
+          "status": "verified",
+          "ms": 405.5,
+          "axioms": [
+            "propext",
+            "Quot.sound"
+          ],
+          "sourceHash": "babd15d5cc50d5109260aa1290359214f0806c86cbd26b972357c0942a907e7e",
+          "diagnostic": "'neo_fresh_task' depends on axioms: [propext, Quot.sound]"
+        },
+        {
+          "tactic": "intros; omega",
+          "status": "verified",
+          "ms": 423.9,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "sourceHash": "f70bc639f11815e40fe724bd5a7cf5de93d08ca266342bf3b144a9439ffb930b",
+          "diagnostic": "'neo_fresh_task' depends on axioms: [propext, Classical.choice, Quot.sound]"
+        },
+        {
+          "tactic": "decide",
+          "status": "rejected",
+          "ms": 468,
+          "axioms": [
+            "sorryAx"
+          ],
+          "sourceHash": "f590b71d4bf3fb21cf389c03be82aa702deed837ae5bebc5050e05835f08075e",
+          "diagnostic": "/tmp/neo-fresh3/tmpkjwx8zsw/Task.lean:6:2: error: failed to synthesize\n  Decidable (∀ (a b c : Nat), a + b = c → b ≤ c)\n\nHint: Additional diagnostic information may be available using the `set_option diagnostics true` command.\n'neo_fresh_task' depends on axioms: [sorryAx]"
+        },
+        {
+          "tactic": "simp_all; omega",
+          "status": "rejected",
+          "ms": 435.2,
+          "axioms": [
+            "propext",
+            "Quot.sound"
+          ],
+          "sourceHash": "baac817f8e5464963478df7ffc179307a85da7a1475dfdca9f544f3b2e444b06",
+          "diagnostic": "/tmp/neo-fresh3/tmpv8llbouh/Task.lean:6:12: error: No goals to be solved\n'neo_fresh_task' depends on axioms: [propext, Quot.sound]"
+        },
+        {
+          "tactic": "exact?",
+          "status": "rejected",
+          "ms": 2068,
+          "axioms": [
+            "sorryAx"
+          ],
+          "sourceHash": "b2d9e65a60f51589abf942516180e654079ccb0877d8cefac375ac7b0f24c1db",
+          "diagnostic": "/tmp/neo-fresh3/tmp57hut320/Task.lean:6:2: error: `exact?` could not close the goal. Try `apply?` to see partial suggestions.\n'neo_fresh_task' depends on axioms: [sorryAx]"
+        },
+        {
+          "tactic": "grind",
+          "status": "verified",
+          "ms": 414.8,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "sourceHash": "5a026da2e79e757ad8391f8f31b1508af53cc8ef709088270747cb7d61e50067",
+          "diagnostic": "'neo_fresh_task' depends on axioms: [propext, Classical.choice, Quot.sound]"
+        }
+      ],
+      "admitted": true
+    },
+    {
+      "id": "neo3-23",
+      "split": "validation",
+      "family": "Int",
+      "statement": "∀ a b c : Int, a - b = c → c + b = a",
+      "reference": "intro a b c h; omega",
+      "control": {
+        "tactic": "intro a b c h; omega",
+        "status": "verified",
+        "ms": 490.5,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "sourceHash": "ad9d5c1e6d6b65770226ba84056a7a81e1b8d5760d8a4e2e3481e8debb6fd06f",
+        "diagnostic": "'neo_fresh_task' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      },
+      "attempts": [
+        {
+          "tactic": "rfl",
+          "status": "rejected",
+          "ms": 394,
+          "axioms": [
+            "sorryAx"
+          ],
+          "sourceHash": "99bc54770c373490bcec3e24bcd43014dae0f1dc9e7c8fdb578ef8190c7893b5",
+          "diagnostic": "/tmp/neo-fresh3/tmpo_gg4x2_/Task.lean:6:2: error: Tactic `rfl` failed: Expected the goal to be a binary relation\n\nHint: Reflexivity tactics can only be used on goals of the form `x ~ x` or `R x x`\n\n⊢ ∀ (a b c : Int), a - b = c → c + b = a\n'neo_fresh_task' depends on axioms: [sorryAx]"
+        },
+        {
+          "tactic": "simp",
+          "status": "verified",
+          "ms": 423.7,
+          "axioms": [
+            "propext",
+            "Quot.sound"
+          ],
+          "sourceHash": "876456b223b8ad55300c89d97ad4a27087a241ee32d99da8225fa6562774f61e",
+          "diagnostic": "'neo_fresh_task' depends on axioms: [propext, Quot.sound]"
+        },
+        {
+          "tactic": "intros; omega",
+          "status": "verified",
+          "ms": 434.6,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "sourceHash": "0085106abfc4cda8dece5fa4c2b9ba94242f1833de39db5010e34282adc7f5f1",
+          "diagnostic": "'neo_fresh_task' depends on axioms: [propext, Classical.choice, Quot.sound]"
+        },
+        {
+          "tactic": "decide",
+          "status": "rejected",
+          "ms": 409.5,
+          "axioms": [
+            "sorryAx"
+          ],
+          "sourceHash": "24ffd5e81d2bdbe75b0a6957084cf2ce025947ce85018f31a34d3e1ee98268c7",
+          "diagnostic": "/tmp/neo-fresh3/tmp_kpss7wy/Task.lean:6:2: error: failed to synthesize\n  Decidable (∀ (a b c : Int), a - b = c → c + b = a)\n\nHint: Additional diagnostic information may be available using the `set_option diagnostics true` command.\n'neo_fresh_task' depends on axioms: [sorryAx]"
+        },
+        {
+          "tactic": "simp_all; omega",
+          "status": "rejected",
+          "ms": 462.6,
+          "axioms": [
+            "propext",
+            "Quot.sound"
+          ],
+          "sourceHash": "f8db06ca686fc4a0e58f2e933a20990549a231fb8c143d293ebca77e38dcac4e",
+          "diagnostic": "/tmp/neo-fresh3/tmpygtyk9nm/Task.lean:6:12: error: No goals to be solved\n'neo_fresh_task' depends on axioms: [propext, Quot.sound]"
+        },
+        {
+          "tactic": "exact?",
+          "status": "rejected",
+          "ms": 1742.5,
+          "axioms": [
+            "propext"
+          ],
+          "sourceHash": "0bc2c97d0235ea1d8e240b97d1f9dd3d69ca813f9f14cd1559f9ccd5ffc324cd",
+          "diagnostic": "/tmp/neo-fresh3/tmp6hcfejd1/Task.lean:6:2: error: found a proof, but the corresponding tactic failed:\n  (expose_names; exact fun a b c a_1 => Eq.symm ((fun {b a c} => Int.sub_eq_iff_eq_add.mp) a_1))\n\nIt may be possible to correct this proof by adding type annotations, explicitly specifying implicit arguments, or eliminating unnecessary function abstractions.\n'neo_fresh_task' depends on axioms: [propext]"
+        },
+        {
+          "tactic": "grind",
+          "status": "verified",
+          "ms": 572,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "sourceHash": "025f2303e3f5b5fbaca1d791b9beeb2e78ad84a6b18332f4a1d3abd7245434b1",
+          "diagnostic": "'neo_fresh_task' depends on axioms: [propext, Classical.choice, Quot.sound]"
+        }
+      ],
+      "admitted": true
+    },
+    {
+      "id": "neo3-24",
+      "split": "validation",
+      "family": "Int",
+      "statement": "∀ a b : Int, 3*a < 3*b → a < b",
+      "reference": "intro a b h; omega",
+      "control": {
+        "tactic": "intro a b h; omega",
+        "status": "verified",
+        "ms": 531.8,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "sourceHash": "62811e74c33e33817848a9ab7e183c3a31a8199584755eeefa553d872a1ea314",
+        "diagnostic": "'neo_fresh_task' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      },
+      "attempts": [
+        {
+          "tactic": "rfl",
+          "status": "rejected",
+          "ms": 404.4,
+          "axioms": [
+            "sorryAx"
+          ],
+          "sourceHash": "883c957d94485a887e07383c57bfc9327cadccb302e873de2b587de676907bd6",
+          "diagnostic": "/tmp/neo-fresh3/tmpjirq6ozp/Task.lean:6:2: error: Tactic `rfl` failed: Expected the goal to be a binary relation\n\nHint: Reflexivity tactics can only be used on goals of the form `x ~ x` or `R x x`\n\n⊢ ∀ (a b : Int), 3 * a < 3 * b → a < b\n'neo_fresh_task' depends on axioms: [sorryAx]"
+        },
+        {
+          "tactic": "simp",
+          "status": "verified",
+          "ms": 405.5,
+          "axioms": [
+            "propext",
+            "Quot.sound"
+          ],
+          "sourceHash": "7a372a295ee0c04ae63239012e5be32acf219456cdabe0a4aeb2d06891a1f701",
+          "diagnostic": "'neo_fresh_task' depends on axioms: [propext, Quot.sound]"
+        },
+        {
+          "tactic": "intros; omega",
+          "status": "verified",
+          "ms": 509.7,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "sourceHash": "c4013c0239707e61067d1c7ff1a4c0c5b872c508f3c2537b6d3b561cf3812ac1",
+          "diagnostic": "'neo_fresh_task' depends on axioms: [propext, Classical.choice, Quot.sound]"
+        },
+        {
+          "tactic": "decide",
+          "status": "rejected",
+          "ms": 442.3,
+          "axioms": [
+            "sorryAx"
+          ],
+          "sourceHash": "b1ac0998c05d7263cae6c54886348ad9ba4b9b9f33943455ebe6e80e48f233f7",
+          "diagnostic": "/tmp/neo-fresh3/tmpzqe9iy0d/Task.lean:6:2: error: failed to synthesize\n  Decidable (∀ (a b : Int), 3 * a < 3 * b → a < b)\n\nHint: Additional diagnostic information may be available using the `set_option diagnostics true` command.\n'neo_fresh_task' depends on axioms: [sorryAx]"
+        },
+        {
+          "tactic": "simp_all; omega",
+          "status": "rejected",
+          "ms": 438.7,
+          "axioms": [
+            "propext",
+            "Quot.sound"
+          ],
+          "sourceHash": "32133b6d0acaf53fb70ea60c83e7238549c78dc6c815c469164ea3ca3db42fbc",
+          "diagnostic": "/tmp/neo-fresh3/tmpjlca1u_r/Task.lean:6:12: error: No goals to be solved\n'neo_fresh_task' depends on axioms: [propext, Quot.sound]"
+        },
+        {
+          "tactic": "exact?",
+          "status": "rejected",
+          "ms": 2073.1,
+          "axioms": [
+            "sorryAx"
+          ],
+          "sourceHash": "b376d46d136da6276a201a2b71a3eddba6069685f33f0ede96632395a915c7c2",
+          "diagnostic": "/tmp/neo-fresh3/tmpqop5cdj9/Task.lean:6:2: error: `exact?` could not close the goal. Try `apply?` to see partial suggestions.\n'neo_fresh_task' depends on axioms: [sorryAx]"
+        },
+        {
+          "tactic": "grind",
+          "status": "verified",
+          "ms": 415.4,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "sourceHash": "a80e6eed4bb4e4cd34ac80955fdadc26d230bbe51146e4660452895db13b0943",
+          "diagnostic": "'neo_fresh_task' depends on axioms: [propext, Classical.choice, Quot.sound]"
+        }
+      ],
+      "admitted": true
+    },
+    {
+      "id": "neo3-25",
+      "split": "validation",
+      "family": "List",
+      "statement": "∀ xs ys : List Nat, (xs ++ ys).reverse.length = ys.length + xs.length",
+      "reference": "intro xs ys; simp [Nat.add_comm]",
+      "control": {
+        "tactic": "intro xs ys; simp [Nat.add_comm]",
+        "status": "verified",
+        "ms": 437.3,
+        "axioms": [
+          "propext"
+        ],
+        "sourceHash": "e253886b8685a8a14b2b4bf3ffb0bd4334b43dd59cff52cdb4eb4c273f707006",
+        "diagnostic": "'neo_fresh_task' depends on axioms: [propext]"
+      },
+      "attempts": [
+        {
+          "tactic": "rfl",
+          "status": "rejected",
+          "ms": 401.4,
+          "axioms": [
+            "sorryAx"
+          ],
+          "sourceHash": "ee88f82a4027aff4d2c0a5c2e0c472cdeff23f4270eb7c1b53bd9f0e048a66f3",
+          "diagnostic": "/tmp/neo-fresh3/tmp5d33xxl8/Task.lean:6:2: error: Tactic `rfl` failed: Expected the goal to be a binary relation\n\nHint: Reflexivity tactics can only be used on goals of the form `x ~ x` or `R x x`\n\n⊢ ∀ (xs ys : List Nat), (xs ++ ys).reverse.length = ys.length + xs.length\n'neo_fresh_task' depends on axioms: [sorryAx]"
+        },
+        {
+          "tactic": "simp",
+          "status": "verified",
+          "ms": 459.3,
+          "axioms": [
+            "propext",
+            "Quot.sound"
+          ],
+          "sourceHash": "92d727472526534f8e0db699a58e7341483acc867831782fe52bc3c9e78e1b0e",
+          "diagnostic": "'neo_fresh_task' depends on axioms: [propext, Quot.sound]"
+        },
+        {
+          "tactic": "intros; omega",
+          "status": "rejected",
+          "ms": 443.9,
+          "axioms": [
+            "sorryAx"
+          ],
+          "sourceHash": "fc394bc0d62ed353c003d6378d119f8b74a85c012bcf18cdd8b92374e4a15cb5",
+          "diagnostic": "/tmp/neo-fresh3/tmp5vaovg3d/Task.lean:6:10: error: omega could not prove the goal:\na possible counterexample may satisfy the constraints\n  c ≥ 0\n  b ≥ 0\n  a ≥ 0\n  a + b - c ≥ 1\nwhere\n a := ↑ys✝.length\n b := ↑xs✝.length\n c := ↑(xs✝ ++ ys✝).reverse.length\n'neo_fresh_task' depends on axioms: [sorryAx]"
+        },
+        {
+          "tactic": "decide",
+          "status": "rejected",
+          "ms": 460.5,
+          "axioms": [
+            "sorryAx"
+          ],
+          "sourceHash": "9f2e85a9b570a9c8e8847d00c2eec7c317e7875ce38aaaef90d634ea7f554d0c",
+          "diagnostic": "/tmp/neo-fresh3/tmp8v1eqxq7/Task.lean:6:2: error: failed to synthesize\n  Decidable (∀ (xs ys : List Nat), (xs ++ ys).reverse.length = ys.length + xs.length)\n\nHint: Additional diagnostic information may be available using the `set_option diagnostics true` command.\n'neo_fresh_task' depends on axioms: [sorryAx]"
+        },
+        {
+          "tactic": "simp_all; omega",
+          "status": "rejected",
+          "ms": 521.2,
+          "axioms": [
+            "propext",
+            "Quot.sound"
+          ],
+          "sourceHash": "5febf648d51b558ed49baaf21801b7b8ca832476668b22115b8edc6c0fd9e1d0",
+          "diagnostic": "/tmp/neo-fresh3/tmpjtrt_kh6/Task.lean:6:12: error: No goals to be solved\n'neo_fresh_task' depends on axioms: [propext, Quot.sound]"
+        },
+        {
+          "tactic": "exact?",
+          "status": "rejected",
+          "ms": 1951.9,
+          "axioms": [
+            "sorryAx"
+          ],
+          "sourceHash": "6b279e0c11fcd39b09fcbe31eeb2269c02d0c2adc1db5f0497100dbb4c8b20c3",
+          "diagnostic": "/tmp/neo-fresh3/tmpdsiv0t6g/Task.lean:6:2: error: `exact?` could not close the goal. Try `apply?` to see partial suggestions.\n'neo_fresh_task' depends on axioms: [sorryAx]"
+        },
+        {
+          "tactic": "grind",
+          "status": "verified",
+          "ms": 443.1,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "sourceHash": "94b1a8c76af241864cc9d68f7ae4e112c5e6ae3274d050618318578933d0b7c3",
+          "diagnostic": "'neo_fresh_task' depends on axioms: [propext, Classical.choice, Quot.sound]"
+        }
+      ],
+      "admitted": true
+    },
+    {
+      "id": "neo3-26",
+      "split": "validation",
+      "family": "List",
+      "statement": "∀ xs ys : List Nat, (xs ++ ys).map id = xs ++ ys",
+      "reference": "intro xs ys; simp",
+      "control": {
+        "tactic": "intro xs ys; simp",
+        "status": "verified",
+        "ms": 383.8,
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "sourceHash": "6ef10bd3e20a1e3fffc7d0c88e726bc4d65240529c21b542211ed54b8ac67412",
+        "diagnostic": "'neo_fresh_task' depends on axioms: [propext, Quot.sound]"
+      },
+      "attempts": [
+        {
+          "tactic": "rfl",
+          "status": "rejected",
+          "ms": 440.5,
+          "axioms": [
+            "sorryAx"
+          ],
+          "sourceHash": "73d1e5d3e9cde78e2d83d296669aeffad4de31a0d88d1ceb00c7794c01b6a97d",
+          "diagnostic": "/tmp/neo-fresh3/tmpowb88a4m/Task.lean:6:2: error: Tactic `rfl` failed: Expected the goal to be a binary relation\n\nHint: Reflexivity tactics can only be used on goals of the form `x ~ x` or `R x x`\n\n⊢ ∀ (xs ys : List Nat), List.map id (xs ++ ys) = xs ++ ys\n'neo_fresh_task' depends on axioms: [sorryAx]"
+        },
+        {
+          "tactic": "simp",
+          "status": "verified",
+          "ms": 475.7,
+          "axioms": [
+            "propext",
+            "Quot.sound"
+          ],
+          "sourceHash": "f53b25ef7e9aca089f81283f9aa529d648e9a5bf623a66e2d6e24dcca97362c5",
+          "diagnostic": "'neo_fresh_task' depends on axioms: [propext, Quot.sound]"
+        },
+        {
+          "tactic": "intros; omega",
+          "status": "rejected",
+          "ms": 473.7,
+          "axioms": [
+            "sorryAx"
+          ],
+          "sourceHash": "a07f8d6687f38cc526d2cb6c0962c9b7dc1128a049550271e359a1602f2dfc40",
+          "diagnostic": "/tmp/neo-fresh3/tmpkdjqsk9o/Task.lean:6:10: error: omega could not prove the goal:\nNo usable constraints found. You may need to unfold definitions so `omega` can see linear arithmetic facts about `Nat` and `Int`, which may also involve multiplication, division, and modular remainder by constants.\n'neo_fresh_task' depends on axioms: [sorryAx]"
+        },
+        {
+          "tactic": "decide",
+          "status": "rejected",
+          "ms": 494,
+          "axioms": [
+            "sorryAx"
+          ],
+          "sourceHash": "83809628408c4f22f4a3c8e633e22a5782511d9ee9abb31446f87649385705b5",
+          "diagnostic": "/tmp/neo-fresh3/tmpwrj3v5px/Task.lean:6:2: error: failed to synthesize\n  Decidable (∀ (xs ys : List Nat), List.map id (xs ++ ys) = xs ++ ys)\n\nHint: Additional diagnostic information may be available using the `set_option diagnostics true` command.\n'neo_fresh_task' depends on axioms: [sorryAx]"
+        },
+        {
+          "tactic": "simp_all; omega",
+          "status": "rejected",
+          "ms": 435.2,
+          "axioms": [
+            "propext",
+            "Quot.sound"
+          ],
+          "sourceHash": "6ce00c1bc17d6b24de5248b99063c73104581d4017d531e462b0f7b2ae8eb9ae",
+          "diagnostic": "/tmp/neo-fresh3/tmpcn_dn2ec/Task.lean:6:12: error: No goals to be solved\n'neo_fresh_task' depends on axioms: [propext, Quot.sound]"
+        },
+        {
+          "tactic": "exact?",
+          "status": "verified",
+          "ms": 2070.9,
+          "axioms": [
+            "propext",
+            "Quot.sound"
+          ],
+          "sourceHash": "9acb4ec995f317a33b9fc79880f9b8b94d8bf1896c3bbc61c22c45fca0b181c7",
+          "diagnostic": "Try this:\n  [apply] exact fun xs ys => List.map_id (xs ++ ys)\n'neo_fresh_task' depends on axioms: [propext, Quot.sound]"
+        },
+        {
+          "tactic": "grind",
+          "status": "rejected",
+          "ms": 457.5,
+          "axioms": [
+            "sorryAx"
+          ],
+          "sourceHash": "ced94f97763e21385aa6aeef08dd5b434204098e837ab659765c12d2cc65c979",
+          "diagnostic": "/tmp/neo-fresh3/tmp9aru5ewg/Task.lean:6:2: error: `grind` has failed, use `+verbose` to obtain diagnostic information\n'neo_fresh_task' depends on axioms: [sorryAx]"
+        }
+      ],
+      "admitted": true
+    },
+    {
+      "id": "neo3-27",
+      "split": "validation",
+      "family": "Nat",
+      "statement": "∀ x : Nat, 2*x + 1 ≠ 2*x",
+      "reference": "intro x; omega",
+      "control": {
+        "tactic": "intro x; omega",
+        "status": "verified",
+        "ms": 481.8,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "sourceHash": "6bc8003bd49df7e3dae6d6aad4b6571c407fbaf4c48d54f05b1ff3dec347db9e",
+        "diagnostic": "'neo_fresh_task' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      },
+      "attempts": [
+        {
+          "tactic": "rfl",
+          "status": "rejected",
+          "ms": 419.3,
+          "axioms": [
+            "sorryAx"
+          ],
+          "sourceHash": "8ffe7d167bf42fd3ab35e3f0bb05d81d64174171d56ee9db022535de8ca4ff74",
+          "diagnostic": "/tmp/neo-fresh3/tmpqn42wdki/Task.lean:6:2: error: Tactic `rfl` failed: Expected the goal to be a binary relation\n\nHint: Reflexivity tactics can only be used on goals of the form `x ~ x` or `R x x`\n\n⊢ ∀ (x : Nat), 2 * x + 1 ≠ 2 * x\n'neo_fresh_task' depends on axioms: [sorryAx]"
+        },
+        {
+          "tactic": "simp",
+          "status": "verified",
+          "ms": 409,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "sourceHash": "ca530573f97a61448fd49c61d809725cdac404834c23e03918923e54842b80eb",
+          "diagnostic": "'neo_fresh_task' depends on axioms: [propext, Classical.choice, Quot.sound]"
+        },
+        {
+          "tactic": "intros; omega",
+          "status": "verified",
+          "ms": 450,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "sourceHash": "5b5e04a65964c604419f61b58cf92c63641f1912b490fc87390a80ed27fe4b5c",
+          "diagnostic": "'neo_fresh_task' depends on axioms: [propext, Classical.choice, Quot.sound]"
+        },
+        {
+          "tactic": "decide",
+          "status": "rejected",
+          "ms": 441.5,
+          "axioms": [
+            "sorryAx"
+          ],
+          "sourceHash": "17bf0d31e40b0b78310c0922c6e7abd8d7b12283231a9f3d8d56d9128d2490cf",
+          "diagnostic": "/tmp/neo-fresh3/tmp9adaiwlt/Task.lean:6:2: error: failed to synthesize\n  Decidable (∀ (x : Nat), 2 * x + 1 ≠ 2 * x)\n\nHint: Additional diagnostic information may be available using the `set_option diagnostics true` command.\n'neo_fresh_task' depends on axioms: [sorryAx]"
+        },
+        {
+          "tactic": "simp_all; omega",
+          "status": "rejected",
+          "ms": 624.2,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "sourceHash": "826d6f57668ce3c3745ff7c918a2e688c6b9384fe3fca64ee8f380ae504c4820",
+          "diagnostic": "/tmp/neo-fresh3/tmpsr5qexcd/Task.lean:6:12: error: No goals to be solved\n'neo_fresh_task' depends on axioms: [propext, Classical.choice, Quot.sound]"
+        },
+        {
+          "tactic": "exact?",
+          "status": "verified",
+          "ms": 1688.1,
+          "axioms": [
+            "propext"
+          ],
+          "sourceHash": "4fcdf1229c581ad6764ad0806cbf49199dcb29b236b166cd055c58b9bdc5a3ff",
+          "diagnostic": "Try this:\n  [apply] exact fun x => Ne.symm (Nat.ne_add_one (2 * x))\n'neo_fresh_task' depends on axioms: [propext]"
+        },
+        {
+          "tactic": "grind",
+          "status": "verified",
+          "ms": 727.5,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "sourceHash": "3de0cb451e1b3b7584f7b3878ffb6712a2a3046a68aed4d3a9b63fcf2ce720c7",
+          "diagnostic": "'neo_fresh_task' depends on axioms: [propext, Classical.choice, Quot.sound]"
+        }
+      ],
+      "admitted": true
+    },
+    {
+      "id": "neo3-28",
+      "split": "validation",
+      "family": "Int",
+      "statement": "∀ a b : Int, a + 4 ≤ b → b - a ≥ 4",
+      "reference": "intro a b h; omega",
+      "control": {
+        "tactic": "intro a b h; omega",
+        "status": "verified",
+        "ms": 438.6,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "sourceHash": "68409f18a04314ef0576712d1753b8ab40b8d16b67315217f880e3e9d08e4d40",
+        "diagnostic": "'neo_fresh_task' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      },
+      "attempts": [
+        {
+          "tactic": "rfl",
+          "status": "rejected",
+          "ms": 392.8,
+          "axioms": [
+            "sorryAx"
+          ],
+          "sourceHash": "306ccacceaa886d3d08e1f116c0bae8d2c8d064a1b06fd02e940adbdcae18619",
+          "diagnostic": "/tmp/neo-fresh3/tmpl_vfbcev/Task.lean:6:2: error: Tactic `rfl` failed: Expected the goal to be a binary relation\n\nHint: Reflexivity tactics can only be used on goals of the form `x ~ x` or `R x x`\n\n⊢ ∀ (a b : Int), a + 4 ≤ b → b - a ≥ 4\n'neo_fresh_task' depends on axioms: [sorryAx]"
+        },
+        {
+          "tactic": "simp",
+          "status": "rejected",
+          "ms": 658.6,
+          "axioms": [
+            "propext",
+            "sorryAx",
+            "Quot.sound"
+          ],
+          "sourceHash": "493c40124a037ad0eccd88a6aa85f4b408eddc64e6f70f153857718ab1ab25d2",
+          "diagnostic": "/tmp/neo-fresh3/tmpzlh8s48d/Task.lean:5:63: error: unsolved goals\n⊢ ∀ (a b : Int), a + 4 ≤ b → 4 ≤ b - a\n'neo_fresh_task' depends on axioms: [propext, sorryAx, Quot.sound]"
+        },
+        {
+          "tactic": "intros; omega",
+          "status": "verified",
+          "ms": 489.1,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "sourceHash": "89eaff2c8172d0ba66f1f05e2b8c95ad4c2c3b8f5180127daa88a63b1c55af57",
+          "diagnostic": "'neo_fresh_task' depends on axioms: [propext, Classical.choice, Quot.sound]"
+        },
+        {
+          "tactic": "decide",
+          "status": "rejected",
+          "ms": 423,
+          "axioms": [
+            "sorryAx"
+          ],
+          "sourceHash": "9c202b4ee48fb1d67b6ca74d82487f5b2b5efc361e4c2de6cb7654eff9de4359",
+          "diagnostic": "/tmp/neo-fresh3/tmp_qqw0vey/Task.lean:6:2: error: failed to synthesize\n  Decidable (∀ (a b : Int), a + 4 ≤ b → b - a ≥ 4)\n\nHint: Additional diagnostic information may be available using the `set_option diagnostics true` command.\n'neo_fresh_task' depends on axioms: [sorryAx]"
+        },
+        {
+          "tactic": "simp_all; omega",
+          "status": "verified",
+          "ms": 476.9,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "sourceHash": "eae750a662ce4ba7de68787e0d611f4c218a0fe0ae441789654458b286802c6d",
+          "diagnostic": "'neo_fresh_task' depends on axioms: [propext, Classical.choice, Quot.sound]"
+        },
+        {
+          "tactic": "exact?",
+          "status": "verified",
+          "ms": 1666,
+          "axioms": [
+            "propext"
+          ],
+          "sourceHash": "d1ac70bdc6b8dae2202a2e22ab669f7ab8e8a8fdb8bf7017a9e2c2009d79b300",
+          "diagnostic": "Try this:\n  [apply] exact fun a b a_1 => Int.le_sub_left_of_add_le a_1\n'neo_fresh_task' depends on axioms: [propext]"
+        },
+        {
+          "tactic": "grind",
+          "status": "verified",
+          "ms": 507.9,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "sourceHash": "9db432ff6e115c798b9058b41bf5270066d6bb4cffd00d7197216b7da793bc96",
+          "diagnostic": "'neo_fresh_task' depends on axioms: [propext, Classical.choice, Quot.sound]"
+        }
+      ],
+      "admitted": true
+    }
+  ],
+  "test": [
+    {
+      "id": "neo3-29",
+      "split": "test",
+      "family": "Bool",
+      "statement": "∀ a b : Bool, (a && b) = true → a = true",
+      "reference": "intro a b h; cases a <;> cases b <;> simp_all",
+      "control": {
+        "tactic": "intro a b h; cases a <;> cases b <;> simp_all",
+        "status": "verified",
+        "ms": 484.4,
+        "axioms": [
+          "propext"
+        ],
+        "sourceHash": "103eb702ac1eeeed5e45ce1e3d862f9783fa978e03117df6c260844098f5cd0d",
+        "diagnostic": "'neo_fresh_task' depends on axioms: [propext]"
+      },
+      "attempts": [
+        {
+          "tactic": "rfl",
+          "status": "rejected",
+          "ms": 412.5,
+          "axioms": [
+            "sorryAx"
+          ],
+          "sourceHash": "d538758f4e64f82fd3266be07c08e8b74fd5108f413318c15bf2086ffd0c1f5f",
+          "diagnostic": "/tmp/neo-fresh3/tmp6tmdl_uq/Task.lean:6:2: error: Tactic `rfl` failed: Expected the goal to be a binary relation\n\nHint: Reflexivity tactics can only be used on goals of the form `x ~ x` or `R x x`\n\n⊢ ∀ (a b : Bool), (a && b) = true → a = true\n'neo_fresh_task' depends on axioms: [sorryAx]"
+        },
+        {
+          "tactic": "simp",
+          "status": "verified",
+          "ms": 398.8,
+          "axioms": [
+            "propext",
+            "Quot.sound"
+          ],
+          "sourceHash": "f789c2e1709f0ddd2d0dbac2435e2db8df8cf9d9e0fe94664f907db212d057c1",
+          "diagnostic": "'neo_fresh_task' depends on axioms: [propext, Quot.sound]"
+        },
+        {
+          "tactic": "intros; omega",
+          "status": "rejected",
+          "ms": 411.7,
+          "axioms": [
+            "sorryAx"
+          ],
+          "sourceHash": "b094df785bb9b1e0f7a5c543f604b7cae8769f0312293988109b3c36b81cfb14",
+          "diagnostic": "/tmp/neo-fresh3/tmpzg8vw_j4/Task.lean:6:10: error: omega could not prove the goal:\nNo usable constraints found. You may need to unfold definitions so `omega` can see linear arithmetic facts about `Nat` and `Int`, which may also involve multiplication, division, and modular remainder by constants.\n'neo_fresh_task' depends on axioms: [sorryAx]"
+        },
+        {
+          "tactic": "decide",
+          "status": "verified",
+          "ms": 403.1,
+          "axioms": [],
+          "sourceHash": "105cb9a71b67e9eb10846ef60d964eda75290b573fb3ac91e4c147adfa417dc5",
+          "diagnostic": "'neo_fresh_task' does not depend on any axioms"
+        },
+        {
+          "tactic": "simp_all; omega",
+          "status": "rejected",
+          "ms": 449,
+          "axioms": [
+            "propext",
+            "Quot.sound"
+          ],
+          "sourceHash": "1cb3ec051c8963f0885eb814a085f87044d05eeadb525cd45b456711a008ece2",
+          "diagnostic": "/tmp/neo-fresh3/tmp5t2l1fmj/Task.lean:6:12: error: No goals to be solved\n'neo_fresh_task' depends on axioms: [propext, Quot.sound]"
+        },
+        {
+          "tactic": "exact?",
+          "status": "verified",
+          "ms": 1984.6,
+          "axioms": [
+            "propext"
+          ],
+          "sourceHash": "6e9bb1d1148c41efea37b7f16480aeaffbe8916933142b3ff2301138343fb2f4",
+          "diagnostic": "Try this:\n  [apply] exact fun a b a_1 => Bool.left_eq_true_of_and_eq_true a_1\n'neo_fresh_task' depends on axioms: [propext]"
+        },
+        {
+          "tactic": "grind",
+          "status": "verified",
+          "ms": 450.6,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "sourceHash": "3dbb96c6f3fbd8fbdb8e7d3df590037bce30f19a6efa8107776fe3181a0da451",
+          "diagnostic": "'neo_fresh_task' depends on axioms: [propext, Classical.choice, Quot.sound]"
+        }
+      ],
+      "admitted": true
+    },
+    {
+      "id": "neo3-30",
+      "split": "test",
+      "family": "Bool",
+      "statement": "∀ a : Bool, (!(!a)) = a",
+      "reference": "intro a; cases a <;> rfl",
+      "control": {
+        "tactic": "intro a; cases a <;> rfl",
+        "status": "verified",
+        "ms": 456.4,
+        "axioms": [],
+        "sourceHash": "4357a0daac76979784a19fd2a8d71f444435a25ad13b78914a5e7f36830ee2c6",
+        "diagnostic": "'neo_fresh_task' does not depend on any axioms"
+      },
+      "attempts": [
+        {
+          "tactic": "rfl",
+          "status": "rejected",
+          "ms": 467.8,
+          "axioms": [
+            "sorryAx"
+          ],
+          "sourceHash": "78520c3ce1223d87fc9fcf58c27790a320a7cac1382608eb25feb912a8567624",
+          "diagnostic": "/tmp/neo-fresh3/tmpjke_npy6/Task.lean:6:2: error: Tactic `rfl` failed: Expected the goal to be a binary relation\n\nHint: Reflexivity tactics can only be used on goals of the form `x ~ x` or `R x x`\n\n⊢ ∀ (a : Bool), (!!a) = a\n'neo_fresh_task' depends on axioms: [sorryAx]"
+        },
+        {
+          "tactic": "simp",
+          "status": "verified",
+          "ms": 431,
+          "axioms": [
+            "propext",
+            "Quot.sound"
+          ],
+          "sourceHash": "ec85d0fab2065eafd24c7b4781dcb0e6a2aeecbcd9e8087293aedcce03a8ef6c",
+          "diagnostic": "'neo_fresh_task' depends on axioms: [propext, Quot.sound]"
+        },
+        {
+          "tactic": "intros; omega",
+          "status": "rejected",
+          "ms": 416.9,
+          "axioms": [
+            "sorryAx"
+          ],
+          "sourceHash": "89c94663400456706a8acf4bef41ed4d45a7a37aa941d73441844f6229519475",
+          "diagnostic": "/tmp/neo-fresh3/tmp1o_u2czd/Task.lean:6:10: error: omega could not prove the goal:\nNo usable constraints found. You may need to unfold definitions so `omega` can see linear arithmetic facts about `Nat` and `Int`, which may also involve multiplication, division, and modular remainder by constants.\n'neo_fresh_task' depends on axioms: [sorryAx]"
+        },
+        {
+          "tactic": "decide",
+          "status": "verified",
+          "ms": 440,
+          "axioms": [],
+          "sourceHash": "b6f047a2a5280ffd9deeb9c1b2130348e53c25130fd1e11f19f16f488b2a2af6",
+          "diagnostic": "'neo_fresh_task' does not depend on any axioms"
+        },
+        {
+          "tactic": "simp_all; omega",
+          "status": "rejected",
+          "ms": 475.8,
+          "axioms": [
+            "propext",
+            "Quot.sound"
+          ],
+          "sourceHash": "674141d0d67393c39587ee1d0a5e2edcd736b779a64c75da28e374847f1b8311",
+          "diagnostic": "/tmp/neo-fresh3/tmpz0vf99a5/Task.lean:6:12: error: No goals to be solved\n'neo_fresh_task' depends on axioms: [propext, Quot.sound]"
+        },
+        {
+          "tactic": "exact?",
+          "status": "verified",
+          "ms": 1916.8,
+          "axioms": [],
+          "sourceHash": "bb549947b8e020e2fcd16be3d36499181118c3868d267506a0fe849b7498b31c",
+          "diagnostic": "Try this:\n  [apply] exact fun a => Bool.not_not a\n'neo_fresh_task' does not depend on any axioms"
+        },
+        {
+          "tactic": "grind",
+          "status": "verified",
+          "ms": 443.2,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "sourceHash": "18443daf52ee0069222cc2ef9d8e8dbfc14a2d934518605482f972cedcf98df6",
+          "diagnostic": "'neo_fresh_task' depends on axioms: [propext, Classical.choice, Quot.sound]"
+        }
+      ],
+      "admitted": true
+    },
+    {
+      "id": "neo3-31",
+      "split": "test",
+      "family": "Bool",
+      "statement": "∀ a b : Bool, (a || b) = false → b = false",
+      "reference": "intro a b h; cases a <;> cases b <;> simp_all",
+      "control": {
+        "tactic": "intro a b h; cases a <;> cases b <;> simp_all",
+        "status": "verified",
+        "ms": 436.4,
+        "axioms": [
+          "propext"
+        ],
+        "sourceHash": "ae5d7f4f79f210eadeb19be81d05cdda37cf045ab97d6899d648e4742e747c36",
+        "diagnostic": "'neo_fresh_task' depends on axioms: [propext]"
+      },
+      "attempts": [
+        {
+          "tactic": "rfl",
+          "status": "rejected",
+          "ms": 459.7,
+          "axioms": [
+            "sorryAx"
+          ],
+          "sourceHash": "f8c642c1164740f81fbb4191069ad4239f0687434088772e1b16ea2bb4ea3bd4",
+          "diagnostic": "/tmp/neo-fresh3/tmp_opiunft/Task.lean:6:2: error: Tactic `rfl` failed: Expected the goal to be a binary relation\n\nHint: Reflexivity tactics can only be used on goals of the form `x ~ x` or `R x x`\n\n⊢ ∀ (a b : Bool), (a || b) = false → b = false\n'neo_fresh_task' depends on axioms: [sorryAx]"
+        },
+        {
+          "tactic": "simp",
+          "status": "verified",
+          "ms": 467.6,
+          "axioms": [
+            "propext",
+            "Quot.sound"
+          ],
+          "sourceHash": "64c439eb5eed12efd0016fe8d3aad0ad20c285a500fd35f7db61f84b9b4fa763",
+          "diagnostic": "'neo_fresh_task' depends on axioms: [propext, Quot.sound]"
+        },
+        {
+          "tactic": "intros; omega",
+          "status": "rejected",
+          "ms": 382.4,
+          "axioms": [
+            "sorryAx"
+          ],
+          "sourceHash": "ee35c1a0976047decfef9e565309bb0f2260247a9cf2c08faf44be6a662f650e",
+          "diagnostic": "/tmp/neo-fresh3/tmp22w41mxw/Task.lean:6:10: error: omega could not prove the goal:\nNo usable constraints found. You may need to unfold definitions so `omega` can see linear arithmetic facts about `Nat` and `Int`, which may also involve multiplication, division, and modular remainder by constants.\n'neo_fresh_task' depends on axioms: [sorryAx]"
+        },
+        {
+          "tactic": "decide",
+          "status": "verified",
+          "ms": 416.5,
+          "axioms": [],
+          "sourceHash": "bb015ece75bf9774979b80f724f5d45e2e7f77dad37d8569f1239860a9bc9a86",
+          "diagnostic": "'neo_fresh_task' does not depend on any axioms"
+        },
+        {
+          "tactic": "simp_all; omega",
+          "status": "rejected",
+          "ms": 405.1,
+          "axioms": [
+            "propext",
+            "Quot.sound"
+          ],
+          "sourceHash": "2f3d221c91e92aa0fed3785a4d4915808b6c7d7747ed27cc808844533ecd94e9",
+          "diagnostic": "/tmp/neo-fresh3/tmp11m32ahq/Task.lean:6:12: error: No goals to be solved\n'neo_fresh_task' depends on axioms: [propext, Quot.sound]"
+        },
+        {
+          "tactic": "exact?",
+          "status": "rejected",
+          "ms": 2101.8,
+          "axioms": [
+            "sorryAx"
+          ],
+          "sourceHash": "cf0d54dbfffa7122c4f642661cf6e3fca9ddd2ef31b87c41faaeb7a1c3672548",
+          "diagnostic": "/tmp/neo-fresh3/tmpynhvo5cq/Task.lean:6:2: error: `exact?` could not close the goal. Try `apply?` to see partial suggestions.\n'neo_fresh_task' depends on axioms: [sorryAx]"
+        },
+        {
+          "tactic": "grind",
+          "status": "verified",
+          "ms": 395,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "sourceHash": "0d0af9218b8ca86d3d56f44bdbc74e3fae6ad411ef43b930305b0e73bface19b",
+          "diagnostic": "'neo_fresh_task' depends on axioms: [propext, Classical.choice, Quot.sound]"
+        }
+      ],
+      "admitted": true
+    },
+    {
+      "id": "neo3-32",
+      "split": "test",
+      "family": "Option",
+      "statement": "∀ a b : Nat, some a = some b → a = b",
+      "reference": "intro a b h; cases h; rfl",
+      "control": {
+        "tactic": "intro a b h; cases h; rfl",
+        "status": "verified",
+        "ms": 484.1,
+        "axioms": [],
+        "sourceHash": "e256b170ee13d471b93eda5486a23b474ab1b501bd3f2271569b9c6aec2dffa3",
+        "diagnostic": "'neo_fresh_task' does not depend on any axioms"
+      },
+      "attempts": [
+        {
+          "tactic": "rfl",
+          "status": "rejected",
+          "ms": 447.9,
+          "axioms": [
+            "sorryAx"
+          ],
+          "sourceHash": "adef74c85589767664685489b989ad261ea764bc4a26ac485d0fe04b3071ac49",
+          "diagnostic": "/tmp/neo-fresh3/tmp5in4z31k/Task.lean:6:2: error: Tactic `rfl` failed: Expected the goal to be a binary relation\n\nHint: Reflexivity tactics can only be used on goals of the form `x ~ x` or `R x x`\n\n⊢ ∀ (a b : Nat), some a = some b → a = b\n'neo_fresh_task' depends on axioms: [sorryAx]"
+        },
+        {
+          "tactic": "simp",
+          "status": "verified",
+          "ms": 459.5,
+          "axioms": [
+            "propext",
+            "Quot.sound"
+          ],
+          "sourceHash": "4c8f74feec6f647d5ed61a9587a33ae21c21c7e829b5d41699d6101349a3bd12",
+          "diagnostic": "'neo_fresh_task' depends on axioms: [propext, Quot.sound]"
+        },
+        {
+          "tactic": "intros; omega",
+          "status": "rejected",
+          "ms": 409.9,
+          "axioms": [
+            "sorryAx"
+          ],
+          "sourceHash": "7ba76358003550a644f6fd7f4bb01c5e029ba1108af82bd33daacbbf134ae4c5",
+          "diagnostic": "/tmp/neo-fresh3/tmpymw1k12i/Task.lean:6:10: error: omega could not prove the goal:\na possible counterexample may satisfy the constraints\n  b ≥ 0\n  a ≥ 0\n  a - b ≥ 1\nwhere\n a := ↑b✝\n b := ↑a✝²\n'neo_fresh_task' depends on axioms: [sorryAx]"
+        },
+        {
+          "tactic": "decide",
+          "status": "rejected",
+          "ms": 364.3,
+          "axioms": [
+            "sorryAx"
+          ],
+          "sourceHash": "46f01d0e416fd366d93eb3da1f39c95be773699346caab2694f9a897ea65a953",
+          "diagnostic": "/tmp/neo-fresh3/tmp01q3fvnd/Task.lean:6:2: error: failed to synthesize\n  Decidable (∀ (a b : Nat), some a = some b → a = b)\n\nHint: Additional diagnostic information may be available using the `set_option diagnostics true` command.\n'neo_fresh_task' depends on axioms: [sorryAx]"
+        },
+        {
+          "tactic": "simp_all; omega",
+          "status": "rejected",
+          "ms": 403.1,
+          "axioms": [
+            "propext",
+            "Quot.sound"
+          ],
+          "sourceHash": "9067af58f19285be20c4b7a4ab0fa090e59ad06b4d5746b940cd352dd632c658",
+          "diagnostic": "/tmp/neo-fresh3/tmp1tvyi3by/Task.lean:6:12: error: No goals to be solved\n'neo_fresh_task' depends on axioms: [propext, Quot.sound]"
+        },
+        {
+          "tactic": "exact?",
+          "status": "rejected",
+          "ms": 2212.7,
+          "axioms": [
+            "sorryAx"
+          ],
+          "sourceHash": "d1bd3a98ca7136a17b4148d8a04be9bec44dc35301585981f99ae5e189875d54",
+          "diagnostic": "/tmp/neo-fresh3/tmpcyt52w4d/Task.lean:6:2: error: `exact?` could not close the goal. Try `apply?` to see partial suggestions.\n'neo_fresh_task' depends on axioms: [sorryAx]"
+        },
+        {
+          "tactic": "grind",
+          "status": "verified",
+          "ms": 391.4,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "sourceHash": "4487bb35c2a6ab46e39bc4f5885f02a66afa2161f9d124214031ab4aa7a4b3e8",
+          "diagnostic": "'neo_fresh_task' depends on axioms: [propext, Classical.choice, Quot.sound]"
+        }
+      ],
+      "admitted": true
+    },
+    {
+      "id": "neo3-33",
+      "split": "test",
+      "family": "Option",
+      "statement": "∀ a : Nat, (some a : Option Nat) ≠ none",
+      "reference": "intro a; simp",
+      "control": {
+        "tactic": "intro a; simp",
+        "status": "verified",
+        "ms": 421.4,
+        "axioms": [
+          "propext"
+        ],
+        "sourceHash": "e6ae9d18d9beae6569a70f204cb2f5a2db3a29391936e9a731507e1c38b63cfa",
+        "diagnostic": "'neo_fresh_task' depends on axioms: [propext]"
+      },
+      "attempts": [
+        {
+          "tactic": "rfl",
+          "status": "rejected",
+          "ms": 391.9,
+          "axioms": [
+            "sorryAx"
+          ],
+          "sourceHash": "9cbabbc9db17963e4c80918eff15ef77e47393ca3cfc70f05bfd7c0fcccd1133",
+          "diagnostic": "/tmp/neo-fresh3/tmpqpaixq2h/Task.lean:6:2: error: Tactic `rfl` failed: Expected the goal to be a binary relation\n\nHint: Reflexivity tactics can only be used on goals of the form `x ~ x` or `R x x`\n\n⊢ ∀ (a : Nat), some a ≠ none\n'neo_fresh_task' depends on axioms: [sorryAx]"
+        },
+        {
+          "tactic": "simp",
+          "status": "verified",
+          "ms": 444.3,
+          "axioms": [
+            "propext",
+            "Quot.sound"
+          ],
+          "sourceHash": "5cd0837b9d31861b47a42b28956edfe6e0b9ebb8cc80af7915f4b1a30c9fa189",
+          "diagnostic": "'neo_fresh_task' depends on axioms: [propext, Quot.sound]"
+        },
+        {
+          "tactic": "intros; omega",
+          "status": "rejected",
+          "ms": 427.8,
+          "axioms": [
+            "sorryAx"
+          ],
+          "sourceHash": "154e2f9cc95a8ae7aba0e977d3a75eb1cdc6d1eb91072d223b66985ca96ffc77",
+          "diagnostic": "/tmp/neo-fresh3/tmphtl3k1b4/Task.lean:6:10: error: omega could not prove the goal:\nNo usable constraints found. You may need to unfold definitions so `omega` can see linear arithmetic facts about `Nat` and `Int`, which may also involve multiplication, division, and modular remainder by constants.\n'neo_fresh_task' depends on axioms: [sorryAx]"
+        },
+        {
+          "tactic": "decide",
+          "status": "rejected",
+          "ms": 463.2,
+          "axioms": [
+            "sorryAx"
+          ],
+          "sourceHash": "2de7f62ab67442af68cd56a5633e639959b01c003e2af356217f500c5cc5a802",
+          "diagnostic": "/tmp/neo-fresh3/tmp6m6xucpq/Task.lean:6:2: error: failed to synthesize\n  Decidable (∀ (a : Nat), some a ≠ none)\n\nHint: Additional diagnostic information may be available using the `set_option diagnostics true` command.\n'neo_fresh_task' depends on axioms: [sorryAx]"
+        },
+        {
+          "tactic": "simp_all; omega",
+          "status": "rejected",
+          "ms": 403.2,
+          "axioms": [
+            "propext",
+            "Quot.sound"
+          ],
+          "sourceHash": "09da1fa4312cd9656482c679bf44502a529755e785ae7ce20ecf4a20f037452e",
+          "diagnostic": "/tmp/neo-fresh3/tmp_n_m4jlo/Task.lean:6:12: error: No goals to be solved\n'neo_fresh_task' depends on axioms: [propext, Quot.sound]"
+        },
+        {
+          "tactic": "exact?",
+          "status": "verified",
+          "ms": 1741.5,
+          "axioms": [],
+          "sourceHash": "7aa979d8ef61358684e74dffee1ecf978abbb472f21bbd2aa3c6dc72881e4aa6",
+          "diagnostic": "Try this:\n  [apply] exact fun a => Option.some_ne_none a\n'neo_fresh_task' does not depend on any axioms"
+        },
+        {
+          "tactic": "grind",
+          "status": "verified",
+          "ms": 508.5,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "sourceHash": "a38e355c2771390a59e8aacea403764797faae855da2c9c5d146aa9dbcef41e2",
+          "diagnostic": "'neo_fresh_task' depends on axioms: [propext, Classical.choice, Quot.sound]"
+        }
+      ],
+      "admitted": true
+    },
+    {
+      "id": "neo3-34",
+      "split": "test",
+      "family": "Prod",
+      "statement": "∀ p : Nat × Nat, (p.1,p.2) = p",
+      "reference": "intro p; cases p; rfl",
+      "control": {
+        "tactic": "intro p; cases p; rfl",
+        "status": "verified",
+        "ms": 448.3,
+        "axioms": [],
+        "sourceHash": "d227e0e962f33d2346c76c68b7d2bd18fc154bf0f3744898f666dab1eb1f1973",
+        "diagnostic": "'neo_fresh_task' does not depend on any axioms"
+      },
+      "attempts": [
+        {
+          "tactic": "rfl",
+          "status": "rejected",
+          "ms": 420.3,
+          "axioms": [
+            "sorryAx"
+          ],
+          "sourceHash": "ba54c4fc7bd1d9a4e6c0edf6c7c4579adb4e922241c0859baae9f2c8bb2fbeee",
+          "diagnostic": "/tmp/neo-fresh3/tmp4o6wqy20/Task.lean:6:2: error: Tactic `rfl` failed: Expected the goal to be a binary relation\n\nHint: Reflexivity tactics can only be used on goals of the form `x ~ x` or `R x x`\n\n⊢ ∀ (p : Nat × Nat), (p.fst, p.snd) = p\n'neo_fresh_task' depends on axioms: [sorryAx]"
+        },
+        {
+          "tactic": "simp",
+          "status": "verified",
+          "ms": 391.3,
+          "axioms": [
+            "propext",
+            "Quot.sound"
+          ],
+          "sourceHash": "7bc7158d01149fe162c947369a37ba3fcebeb175c15d07442bae64d79eb850e3",
+          "diagnostic": "'neo_fresh_task' depends on axioms: [propext, Quot.sound]"
+        },
+        {
+          "tactic": "intros; omega",
+          "status": "rejected",
+          "ms": 420.4,
+          "axioms": [
+            "sorryAx"
+          ],
+          "sourceHash": "6dbc318a2e879d0ee9b4b89127b5583a96a0e185ff7b547d78a1fa1756ebec90",
+          "diagnostic": "/tmp/neo-fresh3/tmpwtvq7a45/Task.lean:6:10: error: omega could not prove the goal:\nNo usable constraints found. You may need to unfold definitions so `omega` can see linear arithmetic facts about `Nat` and `Int`, which may also involve multiplication, division, and modular remainder by constants.\n'neo_fresh_task' depends on axioms: [sorryAx]"
+        },
+        {
+          "tactic": "decide",
+          "status": "rejected",
+          "ms": 415.1,
+          "axioms": [
+            "sorryAx"
+          ],
+          "sourceHash": "c41e98e713b6d65d66088f778f29891ecc77e6f282e4253bbd361d3b3f91aa60",
+          "diagnostic": "/tmp/neo-fresh3/tmp1i9pjnzl/Task.lean:6:2: error: failed to synthesize\n  Decidable (∀ (p : Nat × Nat), (p.fst, p.snd) = p)\n\nHint: Additional diagnostic information may be available using the `set_option diagnostics true` command.\n'neo_fresh_task' depends on axioms: [sorryAx]"
+        },
+        {
+          "tactic": "simp_all; omega",
+          "status": "rejected",
+          "ms": 402.1,
+          "axioms": [
+            "propext",
+            "Quot.sound"
+          ],
+          "sourceHash": "a464c5d89bb3d4ce5f6c76564a1153531ba4b270c8cb1b504cb85e568bb33980",
+          "diagnostic": "/tmp/neo-fresh3/tmpdjalpwjf/Task.lean:6:12: error: No goals to be solved\n'neo_fresh_task' depends on axioms: [propext, Quot.sound]"
+        },
+        {
+          "tactic": "exact?",
+          "status": "verified",
+          "ms": 1799.6,
+          "axioms": [],
+          "sourceHash": "b0449bb22d51d30f2032973a1edd41947aa2b73c6e3c4136a215d099cfa25316",
+          "diagnostic": "Try this:\n  [apply] exact fun p => Prod.eta p\n'neo_fresh_task' does not depend on any axioms"
+        },
+        {
+          "tactic": "grind",
+          "status": "verified",
+          "ms": 498.4,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "sourceHash": "2cfd6fc631302779b524ab0a5b5d4d0c91bcdda928bac8048e7c2278ee18f3b2",
+          "diagnostic": "'neo_fresh_task' depends on axioms: [propext, Classical.choice, Quot.sound]"
+        }
+      ],
+      "admitted": true
+    },
+    {
+      "id": "neo3-35",
+      "split": "test",
+      "family": "Prod",
+      "statement": "∀ a b : Nat, ((a,b).2,(a,b).1) = (b,a)",
+      "reference": "intro a b; rfl",
+      "control": {
+        "tactic": "intro a b; rfl",
+        "status": "verified",
+        "ms": 466.7,
+        "axioms": [],
+        "sourceHash": "de3a9cbfa08f33b32276a185c31c587e71d2eacd7e3ae97782858c28ab807a39",
+        "diagnostic": "'neo_fresh_task' does not depend on any axioms"
+      },
+      "attempts": [
+        {
+          "tactic": "rfl",
+          "status": "rejected",
+          "ms": 385.8,
+          "axioms": [
+            "sorryAx"
+          ],
+          "sourceHash": "cbb6c17844defe4dee05bf548842c40c02490c262f702976066aa8de59746bcd",
+          "diagnostic": "/tmp/neo-fresh3/tmp75s5re0b/Task.lean:6:2: error: Tactic `rfl` failed: Expected the goal to be a binary relation\n\nHint: Reflexivity tactics can only be used on goals of the form `x ~ x` or `R x x`\n\n⊢ ∀ (a b : Nat), ((a, b).snd, (a, b).fst) = (b, a)\n'neo_fresh_task' depends on axioms: [sorryAx]"
+        },
+        {
+          "tactic": "simp",
+          "status": "verified",
+          "ms": 458.5,
+          "axioms": [
+            "propext",
+            "Quot.sound"
+          ],
+          "sourceHash": "0b1d197148b88594ed9f275dd4d908698e665b1cf005d2c09b2eaac065a353d3",
+          "diagnostic": "'neo_fresh_task' depends on axioms: [propext, Quot.sound]"
+        },
+        {
+          "tactic": "intros; omega",
+          "status": "rejected",
+          "ms": 408.4,
+          "axioms": [
+            "sorryAx"
+          ],
+          "sourceHash": "99718d59a867d2ed4eb78260c2da8df3b283df820be3827a6153c73bdc3e6c6e",
+          "diagnostic": "/tmp/neo-fresh3/tmpa7d4a8ka/Task.lean:6:10: error: omega could not prove the goal:\nNo usable constraints found. You may need to unfold definitions so `omega` can see linear arithmetic facts about `Nat` and `Int`, which may also involve multiplication, division, and modular remainder by constants.\n'neo_fresh_task' depends on axioms: [sorryAx]"
+        },
+        {
+          "tactic": "decide",
+          "status": "rejected",
+          "ms": 391.7,
+          "axioms": [
+            "sorryAx"
+          ],
+          "sourceHash": "9cdb0d643381a97e1fc54015d9fdf6fbe4d3af6014bd140b784c0016a7be05c8",
+          "diagnostic": "/tmp/neo-fresh3/tmpj4yp3o8i/Task.lean:6:2: error: failed to synthesize\n  Decidable (∀ (a b : Nat), ((a, b).snd, (a, b).fst) = (b, a))\n\nHint: Additional diagnostic information may be available using the `set_option diagnostics true` command.\n'neo_fresh_task' depends on axioms: [sorryAx]"
+        },
+        {
+          "tactic": "simp_all; omega",
+          "status": "rejected",
+          "ms": 431.2,
+          "axioms": [
+            "propext",
+            "Quot.sound"
+          ],
+          "sourceHash": "33de666ff4c473214265f08cbae1d553937d2e714a3f083352b48c5cd5b02190",
+          "diagnostic": "/tmp/neo-fresh3/tmpi6y17bd_/Task.lean:6:12: error: No goals to be solved\n'neo_fresh_task' depends on axioms: [propext, Quot.sound]"
+        },
+        {
+          "tactic": "exact?",
+          "status": "verified",
+          "ms": 1704.3,
+          "axioms": [],
+          "sourceHash": "3fa35f0a37cca9e91ff019767b8f15d9fb5cc2e92317ad1e69ddafa0c09b37c9",
+          "diagnostic": "Try this:\n  [apply] exact fun a b => Prod.ext rfl rfl\n'neo_fresh_task' does not depend on any axioms"
+        },
+        {
+          "tactic": "grind",
+          "status": "verified",
+          "ms": 493.2,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "sourceHash": "52961f86fb09d8fea43402eb409e6603d94db5aaf3594b92bb24ef7f1e13180c",
+          "diagnostic": "'neo_fresh_task' depends on axioms: [propext, Classical.choice, Quot.sound]"
+        }
+      ],
+      "admitted": true
+    },
+    {
+      "id": "neo3-36",
+      "split": "test",
+      "family": "Fin",
+      "statement": "∀ x : Fin 9, x.val ≤ 8",
+      "reference": "intro x; omega",
+      "control": {
+        "tactic": "intro x; omega",
+        "status": "verified",
+        "ms": 421.7,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "sourceHash": "dd4d28c95b98aaec6fdd17c6fa86790ec24ec29f73bd0bb10497c54de3a95653",
+        "diagnostic": "'neo_fresh_task' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      },
+      "attempts": [
+        {
+          "tactic": "rfl",
+          "status": "rejected",
+          "ms": 492.6,
+          "axioms": [
+            "sorryAx"
+          ],
+          "sourceHash": "554282576087213ce4b52d474c8a46f9df07746c203a9b25f3a8af5a92e148d2",
+          "diagnostic": "/tmp/neo-fresh3/tmp8a7aspfx/Task.lean:6:2: error: Tactic `rfl` failed: Expected the goal to be a binary relation\n\nHint: Reflexivity tactics can only be used on goals of the form `x ~ x` or `R x x`\n\n⊢ ∀ (x : Fin 9), ↑x ≤ 8\n'neo_fresh_task' depends on axioms: [sorryAx]"
+        },
+        {
+          "tactic": "simp",
+          "status": "rejected",
+          "ms": 444,
+          "axioms": [
+            "sorryAx"
+          ],
+          "sourceHash": "17129d2cdf1e0f8e9a83146b212f1a7b9da3c4e6b058d7011eaf95564eae50b9",
+          "diagnostic": "/tmp/neo-fresh3/tmp71les5im/Task.lean:6:2: error: `simp` made no progress\n'neo_fresh_task' depends on axioms: [sorryAx]"
+        },
+        {
+          "tactic": "intros; omega",
+          "status": "verified",
+          "ms": 497,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "sourceHash": "fb7640d4e23b24a1b5165dacb6c35862f63cdc1a3cd96a37094a1a96a7a51949",
+          "diagnostic": "'neo_fresh_task' depends on axioms: [propext, Classical.choice, Quot.sound]"
+        },
+        {
+          "tactic": "decide",
+          "status": "verified",
+          "ms": 434.8,
+          "axioms": [],
+          "sourceHash": "cc95ca89dbd047ccf258a0d06e40687797dc1a85173e01db1d225d6b55091fc0",
+          "diagnostic": "'neo_fresh_task' does not depend on any axioms"
+        },
+        {
+          "tactic": "simp_all; omega",
+          "status": "rejected",
+          "ms": 439.9,
+          "axioms": [
+            "sorryAx"
+          ],
+          "sourceHash": "f2c02a022ca711e7bfdbf32ab80c90b93c26cc582c7b4f841c7257d1d43535a1",
+          "diagnostic": "/tmp/neo-fresh3/tmpo5_6j0gu/Task.lean:6:2: error: simp_all made no progress\n'neo_fresh_task' depends on axioms: [sorryAx]"
+        },
+        {
+          "tactic": "exact?",
+          "status": "verified",
+          "ms": 1878.2,
+          "axioms": [],
+          "sourceHash": "620f53dfc45380af9b9e1a75c16c530947b00ffc92b13a6b8749bac617a7f3f1",
+          "diagnostic": "Try this:\n  [apply] exact fun x => Fin.is_le x\n'neo_fresh_task' does not depend on any axioms"
+        },
+        {
+          "tactic": "grind",
+          "status": "verified",
+          "ms": 448.7,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "sourceHash": "acbe4cd51f1abda16e35c02d5fc69f8042becf92d5949fe28d55f67e43313716",
+          "diagnostic": "'neo_fresh_task' depends on axioms: [propext, Classical.choice, Quot.sound]"
+        }
+      ],
+      "admitted": true
+    }
+  ]
+}

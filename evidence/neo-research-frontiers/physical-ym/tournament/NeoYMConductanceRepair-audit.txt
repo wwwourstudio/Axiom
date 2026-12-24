@@ -1,0 +1,158 @@
+/Users/nathandelle/NeoRuntime/NeoYMConductanceRepair.lean:10:23: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+/Users/nathandelle/NeoRuntime/NeoYMConductanceRepair.lean:12:6: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+/Users/nathandelle/NeoRuntime/NeoYMConductanceRepair.lean:13:6: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+/Users/nathandelle/NeoRuntime/NeoYMConductanceRepair.lean:14:6: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+/Users/nathandelle/NeoRuntime/NeoYMConductanceRepair.lean:10:15: warning: Unused tactic linter: `gcongr` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/Users/nathandelle/NeoRuntime/NeoYMConductanceRepair.lean:10:23: warning: Unused tactic linter: `done` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/Users/nathandelle/NeoRuntime/NeoYMConductanceRepair.lean:11:25: warning: Unused tactic linter: there are no goals left for `done`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/Users/nathandelle/NeoRuntime/NeoYMConductanceRepair.lean:12:6: warning: Unused tactic linter: `(intros; nlinarith; done)` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/Users/nathandelle/NeoRuntime/NeoYMConductanceRepair.lean:13:6: warning: Unused tactic linter: `(intros; positivity; done)` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/Users/nathandelle/NeoRuntime/NeoYMConductanceRepair.lean:14:6: warning: Unused tactic linter: `(intros; ring; done)` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'NeoYMConductanceRepair.neo_complement_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+/Users/nathandelle/NeoRuntime/NeoYMConductanceRepair.lean:21:6: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+/Users/nathandelle/NeoRuntime/NeoYMConductanceRepair.lean:22:6: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+/Users/nathandelle/NeoRuntime/NeoYMConductanceRepair.lean:23:6: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+/Users/nathandelle/NeoRuntime/NeoYMConductanceRepair.lean:24:6: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+/Users/nathandelle/NeoRuntime/NeoYMConductanceRepair.lean:20:27: warning: Unused tactic linter: there are no goals left for `done`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/Users/nathandelle/NeoRuntime/NeoYMConductanceRepair.lean:21:6: warning: Unused tactic linter: `(intros; ring; done)` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/Users/nathandelle/NeoRuntime/NeoYMConductanceRepair.lean:22:6: warning: Unused tactic linter: `(intros; gcongr; done)` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/Users/nathandelle/NeoRuntime/NeoYMConductanceRepair.lean:23:6: warning: Unused tactic linter: `(intros; linarith; done)` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/Users/nathandelle/NeoRuntime/NeoYMConductanceRepair.lean:24:6: warning: Unused tactic linter: `(intros; nlinarith; done)` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'NeoYMConductanceRepair.neo_product_nonnegative' depends on axioms: [propext, Classical.choice, Quot.sound]
+/Users/nathandelle/NeoRuntime/NeoYMConductanceRepair.lean:30:23: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+/Users/nathandelle/NeoRuntime/NeoYMConductanceRepair.lean:31:25: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+/Users/nathandelle/NeoRuntime/NeoYMConductanceRepair.lean:33:6: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+/Users/nathandelle/NeoRuntime/NeoYMConductanceRepair.lean:34:6: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+/Users/nathandelle/NeoRuntime/NeoYMConductanceRepair.lean:30:15: warning: Unused tactic linter: `gcongr` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/Users/nathandelle/NeoRuntime/NeoYMConductanceRepair.lean:30:23: warning: Unused tactic linter: `done` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/Users/nathandelle/NeoRuntime/NeoYMConductanceRepair.lean:31:15: warning: Unused tactic linter: `linarith` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/Users/nathandelle/NeoRuntime/NeoYMConductanceRepair.lean:31:25: warning: Unused tactic linter: `done` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/Users/nathandelle/NeoRuntime/NeoYMConductanceRepair.lean:32:26: warning: Unused tactic linter: there are no goals left for `done`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/Users/nathandelle/NeoRuntime/NeoYMConductanceRepair.lean:33:6: warning: Unused tactic linter: `(intros; positivity; done)` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/Users/nathandelle/NeoRuntime/NeoYMConductanceRepair.lean:34:6: warning: Unused tactic linter: `(intros; ring; done)` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'NeoYMConductanceRepair.neo_monotone_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+/Users/nathandelle/NeoRuntime/NeoYMConductanceRepair.lean:40:23: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+/Users/nathandelle/NeoRuntime/NeoYMConductanceRepair.lean:41:27: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+/Users/nathandelle/NeoRuntime/NeoYMConductanceRepair.lean:43:6: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+/Users/nathandelle/NeoRuntime/NeoYMConductanceRepair.lean:44:6: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+/Users/nathandelle/NeoRuntime/NeoYMConductanceRepair.lean:40:15: warning: Unused tactic linter: `gcongr` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/Users/nathandelle/NeoRuntime/NeoYMConductanceRepair.lean:40:23: warning: Unused tactic linter: `done` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/Users/nathandelle/NeoRuntime/NeoYMConductanceRepair.lean:41:15: warning: Unused tactic linter: `positivity` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/Users/nathandelle/NeoRuntime/NeoYMConductanceRepair.lean:41:27: warning: Unused tactic linter: `done` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/Users/nathandelle/NeoRuntime/NeoYMConductanceRepair.lean:42:25: warning: Unused tactic linter: there are no goals left for `done`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/Users/nathandelle/NeoRuntime/NeoYMConductanceRepair.lean:43:6: warning: Unused tactic linter: `(intros; nlinarith; done)` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/Users/nathandelle/NeoRuntime/NeoYMConductanceRepair.lean:44:6: warning: Unused tactic linter: `(intros; ring; done)` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'NeoYMConductanceRepair.neo_half_reassociate' depends on axioms: [propext, Classical.choice, Quot.sound]
+/Users/nathandelle/NeoRuntime/NeoYMConductanceRepair.lean:50:23: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+/Users/nathandelle/NeoRuntime/NeoYMConductanceRepair.lean:52:6: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+/Users/nathandelle/NeoRuntime/NeoYMConductanceRepair.lean:53:6: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+/Users/nathandelle/NeoRuntime/NeoYMConductanceRepair.lean:54:6: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+/Users/nathandelle/NeoRuntime/NeoYMConductanceRepair.lean:50:15: warning: Unused tactic linter: `gcongr` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/Users/nathandelle/NeoRuntime/NeoYMConductanceRepair.lean:50:23: warning: Unused tactic linter: `done` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/Users/nathandelle/NeoRuntime/NeoYMConductanceRepair.lean:51:25: warning: Unused tactic linter: there are no goals left for `done`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/Users/nathandelle/NeoRuntime/NeoYMConductanceRepair.lean:52:6: warning: Unused tactic linter: `(intros; nlinarith; done)` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/Users/nathandelle/NeoRuntime/NeoYMConductanceRepair.lean:53:6: warning: Unused tactic linter: `(intros; positivity; done)` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/Users/nathandelle/NeoRuntime/NeoYMConductanceRepair.lean:54:6: warning: Unused tactic linter: `(intros; ring; done)` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'NeoYMConductanceRepair.neo_flow_chain' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,4 @@
+YangMillsPhysicalConductanceTarget.UniformCutEscape.{u_1, u_2, u_3} {I : Type u_1} {X : I → Type u_2}
+  {Cell : I → Type u_3} [(i : I) → MeasurableSpace (X i)] (F : SliceFamily) : Prop
+YangMillsPhysicalConductanceTarget.UniformCrossMinorization.{u_1, u_2, u_3} {I : Type u_1} {X : I → Type u_2}
+  {Cell : I → Type u_3} [(i : I) → MeasurableSpace (X i)] (F : SliceFamily) : Prop

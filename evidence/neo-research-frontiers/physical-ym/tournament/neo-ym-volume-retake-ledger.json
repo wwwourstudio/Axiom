@@ -1,0 +1,64 @@
+{
+  "checkpoint": "711be30503480132536b5e0fcd8188a1430af025314537c36bd821fef31367ab",
+  "inheritedDiagnostic": "l.choice, Quot.sound]\n/Users/nathandelle/NeoRuntime/NeoYMVolumeObstruction.lean:45:15: error: `grind` has failed, use `+verbose` to obtain diagnostic information\n'NeoYMVolumeObstruction.neo_no_uniform_floor' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n/Users/nathandelle/NeoRuntime/NeoYMVolumeObstruction.lean:51:27: warning: this tactic is never executed\n\nNote: This linter can be disabled with `set_option linter.unreachableTactic false`\n/Users/nathandelle/NeoRuntime/NeoYMVolumeObstruction.lean:53:26: warning: this tactic is never executed\n\nNote: This linter can be disabled with `set_option linter.unreachableTactic false`\n/Users/nathandelle/NeoRuntime/NeoYMVolumeObstruction.lean:56:6: warning: this tactic is never executed\n\nNote: This linter can be disabled with `set_option linter.unreachableTactic false`\n/Users/nathandelle/NeoRuntime/NeoYMVolumeObstruction.lean:57:6: warning: this tactic is never executed\n\nNote: This linter can be disabled with `set_option linter.unreachableTactic false`\n/Users/nathandelle/NeoRuntime/NeoYMVolumeObstruction.lean:58:6: warning: this tactic is never executed\n\nNote: This linter can be disabled with `set_option linter.unreachableTactic false`\n/Users/nathandelle/NeoRuntime/NeoYMVolumeObstruction.lean:51:15: warning: Unused tactic linter: `positivity` does not change the goal.\n\nNote: This linter can be disabled with `set_option linter.unusedTactic false`\n/Users/nathandelle/NeoRuntime/NeoYMVolumeObstruction.lean:51:27: warning: Unused tactic linter: `done` is never executed.\n\nNote: This linter can be disabled with `set_option linter.unusedTactic false`\n/Users/nathandelle/NeoRuntime/NeoYMVolumeObstruction.lean:53:15: warning: Unused tactic linter: `nlinarith` does not change the goal.\n\nNote: This linter can be disabled with `set_option linter.unusedTactic false`\n/Users/nathandelle/NeoRuntime/NeoYMVolumeObstruction.lean:53:26: warning: Unused tactic linter: `done` is never executed.\n\nNote: This linter can be disabled with `set_option linter.unusedTactic false`\n/Users/nathandelle/NeoRuntime/NeoYMVolumeObstruction.lean:55:41: warning: Unused tactic linter: there are no goals left for `done`.\n\nNote: This linter can be disabled with `set_option linter.unusedTactic false`\n/Users/nathandelle/NeoRuntime/NeoYMVolumeObstruction.lean:56:6: warning: Unused tactic linter: `(intros; grind; done)` is never executed.\n\nNote: This linter can be disabled with `set_option linter.unusedTactic false`\n/Users/nathandelle/NeoRuntime/NeoYMVolumeObstruction.lean:57:6: warning: Unused tactic linter: `(exact?; done)` is never executed.\n\nNote: This linter can be disabled with `set_option linter.unusedTactic false`\n/Users/nathandelle/NeoRuntime/NeoYMVolumeObstruction.lean:58:6: warning: Unused tactic linter: `(intros; exact?; done)` is never executed.\n\nNote: This linter can be disabled with `set_option linter.unusedTactic false`\n'NeoYMVolumeObstruction.neo_ratio_formula' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+  "drafts": [
+    {
+      "goal": "no_uniform_floor",
+      "parentTeam": 3,
+      "declaration": "retry_no_uniform_floor_0",
+      "tactic": "intros; solve_by_elim",
+      "modelScore": 1.228043556213379,
+      "verified": false,
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "goal": "no_uniform_floor",
+      "parentTeam": 3,
+      "declaration": "retry_no_uniform_floor_1",
+      "tactic": "intros; aesop",
+      "modelScore": 1.228043556213379,
+      "verified": false,
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "goal": "no_uniform_floor",
+      "parentTeam": 3,
+      "declaration": "retry_no_uniform_floor_2",
+      "tactic": "intros; apply?",
+      "modelScore": 1.0824726819992065,
+      "verified": false,
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "goal": "no_uniform_floor",
+      "parentTeam": 3,
+      "declaration": "retry_no_uniform_floor_3",
+      "tactic": "intros; norm_num at *; exact?",
+      "modelScore": 1.0824726819992065,
+      "verified": false,
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    }
+  ],
+  "scope": "diagnostic only; no physical Wilson claim",
+  "verifiedRetakes": 0
+}

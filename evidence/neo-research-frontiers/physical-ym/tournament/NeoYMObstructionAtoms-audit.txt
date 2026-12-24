@@ -1,0 +1,242 @@
+Try this:
+  [apply] (expose_names; exact Tendsto.eventually_lt_const h_1 h)
+/Users/nathandelle/NeoRuntime/NeoYMObstructionAtoms.lean:13:30: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+/Users/nathandelle/NeoRuntime/NeoYMObstructionAtoms.lean:16:6: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+/Users/nathandelle/NeoRuntime/NeoYMObstructionAtoms.lean:17:6: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+/Users/nathandelle/NeoRuntime/NeoYMObstructionAtoms.lean:18:6: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+/Users/nathandelle/NeoRuntime/NeoYMObstructionAtoms.lean:19:6: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+/Users/nathandelle/NeoRuntime/NeoYMObstructionAtoms.lean:20:6: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+/Users/nathandelle/NeoRuntime/NeoYMObstructionAtoms.lean:13:30: warning: Unused tactic linter: `done` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/Users/nathandelle/NeoRuntime/NeoYMObstructionAtoms.lean:15:47: warning: Unused tactic linter: there are no goals left for `done`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/Users/nathandelle/NeoRuntime/NeoYMObstructionAtoms.lean:16:6: warning: Unused tactic linter: `(intros; exact?; done)` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/Users/nathandelle/NeoRuntime/NeoYMObstructionAtoms.lean:17:6: warning: Unused tactic linter: `(intros; apply?; done)` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/Users/nathandelle/NeoRuntime/NeoYMObstructionAtoms.lean:18:6: warning: Unused tactic linter: `(intros;
+  first
+  | exact?
+  | assumption; done)` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/Users/nathandelle/NeoRuntime/NeoYMObstructionAtoms.lean:19:6: warning: Unused tactic linter: `(intros; grind; done)` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/Users/nathandelle/NeoRuntime/NeoYMObstructionAtoms.lean:20:6: warning: Unused tactic linter: `(intros; simp_all; done)` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'NeoYMObstructionAtoms.neo_threshold_eventual' depends on axioms: [propext, Classical.choice, Quot.sound]
+Try this:
+  [apply] refine Nat.or_exists_add_one.mp ?_
+  -- Remaining subgoals:
+  -- ⊢ P 0 ∨ ∃ n, P (n + 1)
+Try this:
+  [apply] refine Subtype.exists_of_subtype ?_
+  -- Remaining subgoals:
+  -- ⊢ { x // P x }
+Try this:
+  [apply] refine Exists.intro ?_ ?_
+  -- Remaining subgoals:
+  -- ⊢ ℕ
+  -- ⊢ P ?_
+Try this:
+  [apply] refine Exists.of_psigma_prop ?_
+  -- Remaining subgoals:
+  -- ⊢ (x : ℕ) ×' P x
+found a partial proof, but the corresponding tactic failed:
+  (expose_names; refine Exists.imp (fun a => ?_) ?_)
+
+It may be possible to correct this proof by adding type annotations, explicitly specifying implicit arguments, or eliminating unnecessary function abstractions.
+found a partial proof, but the corresponding tactic failed:
+  (expose_names; refine (exists_congr fun a => ?_).mp ?_)
+
+It may be possible to correct this proof by adding type annotations, explicitly specifying implicit arguments, or eliminating unnecessary function abstractions.
+found a partial proof, but the corresponding tactic failed:
+  (expose_names; refine (exists_congr fun a => ?_).mpr ?_)
+
+It may be possible to correct this proof by adding type annotations, explicitly specifying implicit arguments, or eliminating unnecessary function abstractions.
+found a partial proof, but the corresponding tactic failed:
+  (expose_names; refine Exists.imp' ?_ (fun a => ?_) ?_)
+
+It may be possible to correct this proof by adding type annotations, explicitly specifying implicit arguments, or eliminating unnecessary function abstractions.
+Try this:
+  [apply] refine Decidable.not_forall_not.mp ?_
+  -- Remaining subgoals:
+  -- ⊢ Decidable (∃ x, P x)
+  -- ⊢ ¬∀ (x : ℕ), ¬P x
+Try this:
+  [apply] refine Classical.not_forall_not.mp ?_
+  -- Remaining subgoals:
+  -- ⊢ ¬∀ (x : ℕ), ¬P x
+Try this:
+  [apply] refine IsEmpty.exists_iff.mpr ?_
+  -- Remaining subgoals:
+  -- ⊢ IsEmpty ℕ
+  -- ⊢ False
+Try this:
+  [apply] refine existsUnique_iff_exists.mp ?_
+  -- Remaining subgoals:
+  -- ⊢ Subsingleton ℕ
+  -- ⊢ ∃! x, P x
+Try this:
+  [apply] refine ExistsUnique.exists ?_
+  -- Remaining subgoals:
+  -- ⊢ ∃! x, P x
+Try this:
+  [apply] refine not_forall_not.mp ?_
+  -- Remaining subgoals:
+  -- ⊢ ¬∀ (x : ℕ), ¬P x
+found a partial proof, but the corresponding tactic failed:
+  (expose_names; refine exists_of_exists_mem ?_)
+
+It may be possible to correct this proof by adding type annotations, explicitly specifying implicit arguments, or eliminating unnecessary function abstractions.
+Try this:
+  [apply] refine nonempty_subtype.mp ?_
+  -- Remaining subgoals:
+  -- ⊢ Nonempty (Subtype P)
+found a partial proof, but the corresponding tactic failed:
+  (expose_names; refine (Function.Surjective.exists fun b => ?_).mpr ?_)
+
+It may be possible to correct this proof by adding type annotations, explicitly specifying implicit arguments, or eliminating unnecessary function abstractions.
+Try this:
+  [apply] refine Unique.exists_iff.mpr ?_
+  -- Remaining subgoals:
+  -- ⊢ Unique ℕ
+  -- ⊢ P default
+found a partial proof, but the corresponding tactic failed:
+  (expose_names; refine (Equiv.exists_congr_left ?_).mpr ?_)
+
+It may be possible to correct this proof by adding type annotations, explicitly specifying implicit arguments, or eliminating unnecessary function abstractions.
+found a partial proof, but the corresponding tactic failed:
+  (expose_names; refine (Equiv.exists_congr_right ?_).mp ?_)
+
+It may be possible to correct this proof by adding type annotations, explicitly specifying implicit arguments, or eliminating unnecessary function abstractions.
+found a partial proof, but the corresponding tactic failed:
+  (expose_names; refine (Equiv.exists_congr ?_ fun a => ?_).mp ?_)
+
+It may be possible to correct this proof by adding type annotations, explicitly specifying implicit arguments, or eliminating unnecessary function abstractions.
+found a partial proof, but the corresponding tactic failed:
+  (expose_names; refine (Equiv.exists_congr ?_ fun a => ?_).mpr ?_)
+
+It may be possible to correct this proof by adding type annotations, explicitly specifying implicit arguments, or eliminating unnecessary function abstractions.
+found a partial proof, but the corresponding tactic failed:
+  (expose_names; refine (Equiv.exists_congr' ?_ fun b => ?_).mp ?_)
+
+It may be possible to correct this proof by adding type annotations, explicitly specifying implicit arguments, or eliminating unnecessary function abstractions.
+found a partial proof, but the corresponding tactic failed:
+  (expose_names; refine (Equiv.exists_congr' ?_ fun b => ?_).mpr ?_)
+
+It may be possible to correct this proof by adding type annotations, explicitly specifying implicit arguments, or eliminating unnecessary function abstractions.
+found a partial proof, but the corresponding tactic failed:
+  (expose_names; refine (Equiv.exists_subtype_congr ?_).mp ?_)
+
+It may be possible to correct this proof by adding type annotations, explicitly specifying implicit arguments, or eliminating unnecessary function abstractions.
+found a partial proof, but the corresponding tactic failed:
+  (expose_names; refine (Equiv.exists_subtype_congr ?_).mpr ?_)
+
+It may be possible to correct this proof by adding type annotations, explicitly specifying implicit arguments, or eliminating unnecessary function abstractions.
+found a partial proof, but the corresponding tactic failed:
+  (expose_names; refine (exists_le_and_iff_exists ?_).mp ?_)
+
+It may be possible to correct this proof by adding type annotations, explicitly specifying implicit arguments, or eliminating unnecessary function abstractions.
+found a partial proof, but the corresponding tactic failed:
+  (expose_names; refine (exists_ge_and_iff_exists ?_).mp ?_)
+
+It may be possible to correct this proof by adding type annotations, explicitly specifying implicit arguments, or eliminating unnecessary function abstractions.
+Try this:
+  [apply] refine Set.exists_mem_univ.mp ?_
+  -- Remaining subgoals:
+  -- ⊢ ∃ x ∈ Set.univ, P x
+found a partial proof, but the corresponding tactic failed:
+  (expose_names; refine Frequently.exists fun a => ?_)
+
+It may be possible to correct this proof by adding type annotations, explicitly specifying implicit arguments, or eliminating unnecessary function abstractions.
+found a partial proof, but the corresponding tactic failed:
+  (expose_names; refine Eventually.exists ?_)
+
+It may be possible to correct this proof by adding type annotations, explicitly specifying implicit arguments, or eliminating unnecessary function abstractions.
+Try this:
+  [apply] refine frequently_top.mp ?_
+  -- Remaining subgoals:
+  -- ⊢ ∃ᶠ (x : ℕ) in ⊤, P x
+found a partial proof, but the corresponding tactic failed:
+  (expose_names; refine HasBasis.ex_mem ?_)
+
+It may be possible to correct this proof by adding type annotations, explicitly specifying implicit arguments, or eliminating unnecessary function abstractions.
+found a partial proof, but the corresponding tactic failed:
+  (expose_names; refine IsBasis.nonempty ?_)
+
+It may be possible to correct this proof by adding type annotations, explicitly specifying implicit arguments, or eliminating unnecessary function abstractions.
+/Users/nathandelle/NeoRuntime/NeoYMObstructionAtoms.lean:24:8: warning: declaration uses `sorry`
+/Users/nathandelle/NeoRuntime/NeoYMObstructionAtoms.lean:26:23: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+/Users/nathandelle/NeoRuntime/NeoYMObstructionAtoms.lean:28:6: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+/Users/nathandelle/NeoRuntime/NeoYMObstructionAtoms.lean:29:6: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+/Users/nathandelle/NeoRuntime/NeoYMObstructionAtoms.lean:30:6: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+/Users/nathandelle/NeoRuntime/NeoYMObstructionAtoms.lean:31:6: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+/Users/nathandelle/NeoRuntime/NeoYMObstructionAtoms.lean:32:6: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+/Users/nathandelle/NeoRuntime/NeoYMObstructionAtoms.lean:33:6: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+/Users/nathandelle/NeoRuntime/NeoYMObstructionAtoms.lean:26:15: warning: Unused tactic linter: `exact?` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/Users/nathandelle/NeoRuntime/NeoYMObstructionAtoms.lean:26:23: warning: Unused tactic linter: `done` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/Users/nathandelle/NeoRuntime/NeoYMObstructionAtoms.lean:27:23: warning: Unused tactic linter: there are no goals left for `done`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/Users/nathandelle/NeoRuntime/NeoYMObstructionAtoms.lean:28:6: warning: Unused tactic linter: `(intros;
+  first
+  | exact?
+  | assumption; done)` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/Users/nathandelle/NeoRuntime/NeoYMObstructionAtoms.lean:29:6: warning: Unused tactic linter: `(intros; solve_by_elim; done)` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/Users/nathandelle/NeoRuntime/NeoYMObstructionAtoms.lean:30:6: warning: Unused tactic linter: `(intros; aesop; done)` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/Users/nathandelle/NeoRuntime/NeoYMObstructionAtoms.lean:31:6: warning: Unused tactic linter: `(intros;
+  first
+  | solve_by_elim
+  | exact?; done)` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/Users/nathandelle/NeoRuntime/NeoYMObstructionAtoms.lean:32:6: warning: Unused tactic linter: `(intros; grind; done)` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/Users/nathandelle/NeoRuntime/NeoYMObstructionAtoms.lean:33:6: warning: Unused tactic linter: `(intros; simp_all; done)` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'NeoYMObstructionAtoms.neo_eventual_witness' depends on axioms: [propext, sorryAx, Quot.sound]

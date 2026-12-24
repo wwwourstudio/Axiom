@@ -1,0 +1,209 @@
+{
+  "checkpoint": "711be30503480132536b5e0fcd8188a1430af025314537c36bd821fef31367ab",
+  "teams": 2,
+  "instances": 16,
+  "drafts": [
+    {
+      "goal": "threshold_eventual",
+      "statement": "\u2200 (f : \u2115 \u2192 \u211d) (e : \u211d), Tendsto f atTop (\ud835\udcdd 0) \u2192 0 < e \u2192 \u2200\u1da0 n in atTop, f n < e",
+      "ranked": [
+        {
+          "instance": 2,
+          "parentInstance": 2,
+          "tactic": "intros; solve_by_elim",
+          "score": 1.4031789302825928,
+          "inheritedNotes": true
+        },
+        {
+          "instance": 3,
+          "parentInstance": 3,
+          "tactic": "intros; aesop",
+          "score": 1.4031789302825928,
+          "inheritedNotes": true
+        },
+        {
+          "instance": 7,
+          "parentInstance": 3,
+          "tactic": "intros; first | solve_by_elim | exact?",
+          "score": 1.4031789302825928,
+          "inheritedNotes": true
+        },
+        {
+          "instance": 0,
+          "parentInstance": 0,
+          "tactic": "intros; exact?",
+          "score": 1.1014922857284546,
+          "inheritedNotes": true
+        },
+        {
+          "instance": 1,
+          "parentInstance": 1,
+          "tactic": "intros; apply?",
+          "score": 1.1014922857284546,
+          "inheritedNotes": true
+        },
+        {
+          "instance": 6,
+          "parentInstance": 2,
+          "tactic": "intros; first | exact? | assumption",
+          "score": 1.1014922857284546,
+          "inheritedNotes": true
+        },
+        {
+          "instance": 5,
+          "parentInstance": 1,
+          "tactic": "intros; grind",
+          "score": -0.9207651019096375,
+          "inheritedNotes": true
+        },
+        {
+          "instance": 4,
+          "parentInstance": 0,
+          "tactic": "intros; simp_all",
+          "score": -1.1692008972167969,
+          "inheritedNotes": true
+        }
+      ],
+      "declaration": "neo_threshold_eventual",
+      "inheritedFrom": "no_uniform_floor",
+      "verified": true,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "goal": "eventual_witness",
+      "statement": "\u2200 (P : \u2115 \u2192 Prop), (\u2200\u1da0 n in atTop, P n) \u2192 \u2203 n, P n",
+      "ranked": [
+        {
+          "instance": 0,
+          "parentInstance": 0,
+          "tactic": "intros; exact?",
+          "score": 1.1344610452651978,
+          "inheritedNotes": true
+        },
+        {
+          "instance": 1,
+          "parentInstance": 1,
+          "tactic": "intros; apply?",
+          "score": 1.1344610452651978,
+          "inheritedNotes": true
+        },
+        {
+          "instance": 6,
+          "parentInstance": 2,
+          "tactic": "intros; first | exact? | assumption",
+          "score": 1.1344610452651978,
+          "inheritedNotes": true
+        },
+        {
+          "instance": 2,
+          "parentInstance": 2,
+          "tactic": "intros; solve_by_elim",
+          "score": 1.108776330947876,
+          "inheritedNotes": true
+        },
+        {
+          "instance": 3,
+          "parentInstance": 3,
+          "tactic": "intros; aesop",
+          "score": 1.108776330947876,
+          "inheritedNotes": true
+        },
+        {
+          "instance": 7,
+          "parentInstance": 3,
+          "tactic": "intros; first | solve_by_elim | exact?",
+          "score": 1.108776330947876,
+          "inheritedNotes": true
+        },
+        {
+          "instance": 5,
+          "parentInstance": 1,
+          "tactic": "intros; grind",
+          "score": -0.8268119096755981,
+          "inheritedNotes": true
+        },
+        {
+          "instance": 4,
+          "parentInstance": 0,
+          "tactic": "intros; simp_all",
+          "score": -0.9790220260620117,
+          "inheritedNotes": true
+        }
+      ],
+      "declaration": "neo_eventual_witness",
+      "inheritedFrom": "no_uniform_floor",
+      "verified": false,
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Quot.sound"
+      ]
+    }
+  ],
+  "parent": [
+    {
+      "goal": "no_uniform_floor",
+      "parentTeam": 3,
+      "declaration": "retry_no_uniform_floor_0",
+      "tactic": "intros; solve_by_elim",
+      "modelScore": 1.228043556213379,
+      "verified": false,
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "goal": "no_uniform_floor",
+      "parentTeam": 3,
+      "declaration": "retry_no_uniform_floor_1",
+      "tactic": "intros; aesop",
+      "modelScore": 1.228043556213379,
+      "verified": false,
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "goal": "no_uniform_floor",
+      "parentTeam": 3,
+      "declaration": "retry_no_uniform_floor_2",
+      "tactic": "intros; apply?",
+      "modelScore": 1.0824726819992065,
+      "verified": false,
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "goal": "no_uniform_floor",
+      "parentTeam": 3,
+      "declaration": "retry_no_uniform_floor_3",
+      "tactic": "intros; norm_num at *; exact?",
+      "modelScore": 1.0824726819992065,
+      "verified": false,
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    }
+  ],
+  "scope": "scalar diagnostic only, not Wilson theorem",
+  "verifiedGoals": [
+    "threshold_eventual"
+  ]
+}

@@ -1,0 +1,230 @@
+{
+  "checkpoint": "711be30503480132536b5e0fcd8188a1430af025314537c36bd821fef31367ab",
+  "teams": 4,
+  "logicalInstances": 32,
+  "drafts": [
+    {
+      "goal": "positive_each",
+      "team": 1,
+      "statement": "\u2200 n : \u2115, 0 < (1/2:\u211d)^n",
+      "ranked": [
+        {
+          "family": "positivity",
+          "tactic": "intros; positivity",
+          "score": 4.742120742797852
+        },
+        {
+          "family": "normalization",
+          "tactic": "intros; norm_num",
+          "score": 4.742120742797852
+        },
+        {
+          "family": "simplification",
+          "tactic": "intros; simp",
+          "score": 0.5472883582115173
+        },
+        {
+          "family": "rewrite",
+          "tactic": "intros; rw [\u2190 div_pow]; norm_num",
+          "score": 0.5472883582115173
+        },
+        {
+          "family": "automation",
+          "tactic": "intros; grind",
+          "score": 0.42867517471313477
+        },
+        {
+          "family": "nonlinear",
+          "tactic": "intros; nlinarith",
+          "score": 0.16207575798034668
+        },
+        {
+          "family": "retrieval",
+          "tactic": "exact?",
+          "score": -0.6722240447998047
+        },
+        {
+          "family": "introduction",
+          "tactic": "intros; exact?",
+          "score": -0.6722240447998047
+        }
+      ],
+      "declaration": "neo_positive_each",
+      "verified": true,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "goal": "vanishing_ratio",
+      "team": 2,
+      "statement": "Tendsto (fun n : \u2115 => (1/2:\u211d)^n) atTop (\ud835\udcdd 0)",
+      "ranked": [
+        {
+          "family": "automation",
+          "tactic": "intros; grind",
+          "score": 0.8507959246635437
+        },
+        {
+          "family": "nonlinear",
+          "tactic": "intros; nlinarith",
+          "score": 0.433085560798645
+        },
+        {
+          "family": "positivity",
+          "tactic": "intros; positivity",
+          "score": 0.07121998071670532
+        },
+        {
+          "family": "normalization",
+          "tactic": "intros; norm_num",
+          "score": 0.07121998071670532
+        },
+        {
+          "family": "retrieval",
+          "tactic": "exact?",
+          "score": -1.16708242893219
+        },
+        {
+          "family": "introduction",
+          "tactic": "intros; exact?",
+          "score": -1.16708242893219
+        },
+        {
+          "family": "simplification",
+          "tactic": "intros; simp",
+          "score": -2.328622579574585
+        },
+        {
+          "family": "rewrite",
+          "tactic": "intros; rw [\u2190 div_pow]; norm_num",
+          "score": -2.328622579574585
+        }
+      ],
+      "declaration": "neo_vanishing_ratio",
+      "verified": true,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "goal": "no_uniform_floor",
+      "team": 3,
+      "statement": "\u2200 e : \u211d, 0 < e \u2192 \u2203 n : \u2115, (1/2:\u211d)^n < e",
+      "ranked": [
+        {
+          "family": "simplification",
+          "tactic": "intros; simp",
+          "score": 2.1914305686950684
+        },
+        {
+          "family": "rewrite",
+          "tactic": "intros; rw [\u2190 div_pow]; norm_num",
+          "score": 2.1914305686950684
+        },
+        {
+          "family": "positivity",
+          "tactic": "intros; positivity",
+          "score": 0.6420184373855591
+        },
+        {
+          "family": "normalization",
+          "tactic": "intros; norm_num",
+          "score": 0.6420184373855591
+        },
+        {
+          "family": "retrieval",
+          "tactic": "exact?",
+          "score": -0.1423358917236328
+        },
+        {
+          "family": "introduction",
+          "tactic": "intros; exact?",
+          "score": -0.1423358917236328
+        },
+        {
+          "family": "nonlinear",
+          "tactic": "intros; nlinarith",
+          "score": -0.4566304683685303
+        },
+        {
+          "family": "automation",
+          "tactic": "intros; grind",
+          "score": -1.145919680595398
+        }
+      ],
+      "declaration": "neo_no_uniform_floor",
+      "verified": false,
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "goal": "ratio_formula",
+      "team": 4,
+      "statement": "\u2200 n : \u2115, (1/4:\u211d)^n / (1/2:\u211d)^n = (1/2:\u211d)^n",
+      "ranked": [
+        {
+          "family": "positivity",
+          "tactic": "intros; positivity",
+          "score": 2.321169376373291
+        },
+        {
+          "family": "normalization",
+          "tactic": "intros; norm_num",
+          "score": 2.321169376373291
+        },
+        {
+          "family": "nonlinear",
+          "tactic": "intros; nlinarith",
+          "score": 2.2099621295928955
+        },
+        {
+          "family": "simplification",
+          "tactic": "intros; simp",
+          "score": 0.4095080494880676
+        },
+        {
+          "family": "rewrite",
+          "tactic": "intros; rw [\u2190 div_pow]; norm_num",
+          "score": 0.4095080494880676
+        },
+        {
+          "family": "automation",
+          "tactic": "intros; grind",
+          "score": -1.091515064239502
+        },
+        {
+          "family": "retrieval",
+          "tactic": "exact?",
+          "score": -1.7056910991668701
+        },
+        {
+          "family": "introduction",
+          "tactic": "intros; exact?",
+          "score": -1.7056910991668701
+        }
+      ],
+      "declaration": "neo_ratio_formula",
+      "verified": true,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    }
+  ],
+  "scope": "diagnostic product-chain obstruction to a generic proof route, not a Wilson counterexample",
+  "verifiedGoals": [
+    "positive_each",
+    "vanishing_ratio",
+    "ratio_formula"
+  ]
+}

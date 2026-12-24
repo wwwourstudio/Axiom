@@ -1,0 +1,386 @@
+{
+  "checkpoint": "711be30503480132536b5e0fcd8188a1430af025314537c36bd821fef31367ab",
+  "parents": [
+    {
+      "team": 1,
+      "file": "NeoYMConductanceFinalist1.lean",
+      "diagnostic": "Try this:\n  [apply] refine max_eq_left_iff.mp ?_\n  -- Remaining subgoals:\n  -- \u22a2 max flow (e / 2 * p) = flow\nTry this:\n  [apply] refine max_eq_right_iff.mp ?_\n  -- Remaining subgoals:\n  -- \u22a2 max (e / 2 * p) flow = flow\nTry this:\n  [apply] refine min_eq_left_iff.mp ?_\n  -- Remaining subgoals:\n  -- \u22a2 min (e / 2 * p) flow = e / 2 * p\nfound a partial proof, but the corresponding tactic failed:\n  (expose_names; refine le_of_le_min_left ?_)\n\nIt may be possible to correct this proof by adding type annotations, explicitly specifying implicit arguments, or eliminating unnecessary function abstractions.\nfound a partial proof, but the corresponding tactic failed:\n  (expose_names; refine le_of_max_le_right ?_)\n\nIt may be possible to correct this proof by adding type annotations, explicitly specifying implicit arguments, or eliminating unnecessary function abstractions.\nfound a partial proof, but the corresponding tactic failed:\n  (expose_names; refine le_of_max_le_left ?_)\n\nIt may be possible to correct this proof by adding type annotations, explicitly specifying implicit arguments, or eliminating unnecessary function abstractions.\nfound a partial proof, but the corresponding tactic failed:\n  (expose_names; refine le_of_le_min_right ?_)\n\nIt may be possible to correct this proof by adding type annotations, explicitly specifying implicit arguments, or eliminating unnecessary function abstractions.\nTry this:\n  [apply] refine Set.mem_Iic.mp ?_\n  -- Remaining subgoals:\n  -- \u22a2 e / 2 * p \u2208 Set.Iic flow\nTry this:\n  [apply] refine Set.mem_Ici.mp ?_\n  -- Remaining subgoals:\n  -- \u22a2 flow \u2208 Set.Ici (e / 2 * p)\n/Users/nathandelle/NeoRuntime/NeoYMConductanceFinalist1.lean:6:0: error: (deterministic) timeout at `whnf`, maximum number of heartbeats (100000) has been reached\n\nNote: Use `set_option maxHeartbeats <num>` to set the limit.\n\nHint: Additional diagnostic information may be available using the `set_option diagnostics true` command.\n'neo_conductance_team_1' does not depend on any axioms\n"
+    },
+    {
+      "team": 3,
+      "file": "NeoYMConductanceFinalist3.lean",
+      "diagnostic": "ial proof, but the corresponding tactic failed:\n  (expose_names; refine le_of_max_le_left ?_)\n\nIt may be possible to correct this proof by adding type annotations, explicitly specifying implicit arguments, or eliminating unnecessary function abstractions.\nfound a partial proof, but the corresponding tactic failed:\n  (expose_names; refine le_of_le_min_right ?_)\n\nIt may be possible to correct this proof by adding type annotations, explicitly specifying implicit arguments, or eliminating unnecessary function abstractions.\nTry this:\n  [apply] refine Set.mem_Iic.mp ?_\n  -- Remaining subgoals:\n  -- \u22a2 e / 2 * p \u2208 Set.Iic flow\nTry this:\n  [apply] refine Set.mem_Ici.mp ?_\n  -- Remaining subgoals:\n  -- \u22a2 flow \u2208 Set.Ici (e / 2 * p)\nfound a partial proof, but the corresponding tactic failed:\n  (expose_names; refine DirectedOn.is_top_of_is_max (fun x => ?_) ?_ ?_ (e / 2 * p) ?_)\n\nIt may be possible to correct this proof by adding type annotations, explicitly specifying implicit arguments, or eliminating unnecessary function abstractions.\nfound a partial proof, but the corresponding tactic failed:\n  (expose_names; refine DirectedOn.is_bot_of_is_min (fun x => ?_) ?_ ?_ flow ?_)\n\nIt may be possible to correct this proof by adding type annotations, explicitly specifying implicit arguments, or eliminating unnecessary function abstractions.\nfound a partial proof, but the corresponding tactic failed:\n  (expose_names; refine List.head_le_of_lt ?_)\n\nIt may be possible to correct this proof by adding type annotations, explicitly specifying implicit arguments, or eliminating unnecessary function abstractions.\n/Users/nathandelle/NeoRuntime/NeoYMConductanceFinalist3.lean:6:0: error: (deterministic) timeout at `whnf`, maximum number of heartbeats (100000) has been reached\n\nNote: Use `set_option maxHeartbeats <num>` to set the limit.\n\nHint: Additional diagnostic information may be available using the `set_option diagnostics true` command.\n'neo_conductance_team_3' does not depend on any axioms\n"
+    },
+    {
+      "team": 4,
+      "file": "NeoYMConductanceFinalist4.lean",
+      "diagnostic": " [apply] refine min_eq_right_iff.mp ?_\n  -- Remaining subgoals:\n  -- \u22a2 min flow (e / 2 * p) = e / 2 * p\nTry this:\n  [apply] refine max_eq_left_iff.mp ?_\n  -- Remaining subgoals:\n  -- \u22a2 max flow (e / 2 * p) = flow\nTry this:\n  [apply] refine max_eq_right_iff.mp ?_\n  -- Remaining subgoals:\n  -- \u22a2 max (e / 2 * p) flow = flow\nTry this:\n  [apply] refine min_eq_left_iff.mp ?_\n  -- Remaining subgoals:\n  -- \u22a2 min (e / 2 * p) flow = e / 2 * p\nfound a partial proof, but the corresponding tactic failed:\n  (expose_names; refine le_of_le_min_left ?_)\n\nIt may be possible to correct this proof by adding type annotations, explicitly specifying implicit arguments, or eliminating unnecessary function abstractions.\nfound a partial proof, but the corresponding tactic failed:\n  (expose_names; refine le_of_max_le_right ?_)\n\nIt may be possible to correct this proof by adding type annotations, explicitly specifying implicit arguments, or eliminating unnecessary function abstractions.\nfound a partial proof, but the corresponding tactic failed:\n  (expose_names; refine le_of_max_le_left ?_)\n\nIt may be possible to correct this proof by adding type annotations, explicitly specifying implicit arguments, or eliminating unnecessary function abstractions.\nfound a partial proof, but the corresponding tactic failed:\n  (expose_names; refine le_of_le_min_right ?_)\n\nIt may be possible to correct this proof by adding type annotations, explicitly specifying implicit arguments, or eliminating unnecessary function abstractions.\nTry this:\n  [apply] refine Set.mem_Iic.mp ?_\n  -- Remaining subgoals:\n  -- \u22a2 e / 2 * p \u2208 Set.Iic flow\n/Users/nathandelle/NeoRuntime/NeoYMConductanceFinalist4.lean:6:0: error: (deterministic) timeout at `whnf`, maximum number of heartbeats (100000) has been reached\n\nNote: Use `set_option maxHeartbeats <num>` to set the limit.\n\nHint: Additional diagnostic information may be available using the `set_option diagnostics true` command.\n'neo_conductance_team_4' does not depend on any axioms\n"
+    }
+  ],
+  "teams": 5,
+  "proposals": 30,
+  "drafts": [
+    {
+      "goal": "complement_half",
+      "statement": "\u2200 p q : \u211d, p \u2264 1/2 \u2192 q = 1-p \u2192 1/2 \u2264 q",
+      "team": 0,
+      "ranked": [
+        {
+          "family": "structural",
+          "tactic": "intros; gcongr",
+          "score": 1.994619369506836
+        },
+        {
+          "family": "retrieval",
+          "tactic": "intros; exact?",
+          "score": 0.5486294031143188
+        },
+        {
+          "family": "arithmetic",
+          "tactic": "intros; linarith",
+          "score": -0.45883625745773315
+        },
+        {
+          "family": "nonlinear",
+          "tactic": "intros; nlinarith",
+          "score": -0.45883625745773315
+        },
+        {
+          "family": "positivity",
+          "tactic": "intros; positivity",
+          "score": -1.1895610094070435
+        },
+        {
+          "family": "rewrite",
+          "tactic": "intros; ring",
+          "score": -1.5282225608825684
+        }
+      ],
+      "submitted": [
+        {
+          "family": "structural",
+          "tactic": "intros; gcongr",
+          "score": 1.994619369506836
+        },
+        {
+          "family": "arithmetic",
+          "tactic": "intros; linarith",
+          "score": -0.45883625745773315
+        },
+        {
+          "family": "nonlinear",
+          "tactic": "intros; nlinarith",
+          "score": -0.45883625745773315
+        },
+        {
+          "family": "positivity",
+          "tactic": "intros; positivity",
+          "score": -1.1895610094070435
+        },
+        {
+          "family": "rewrite",
+          "tactic": "intros; ring",
+          "score": -1.5282225608825684
+        }
+      ],
+      "declaration": "neo_complement_half",
+      "verified": true,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "goal": "product_nonnegative",
+      "statement": "\u2200 e p : \u211d, 0 < e \u2192 0 \u2264 p \u2192 0 \u2264 e*p",
+      "team": 1,
+      "ranked": [
+        {
+          "family": "retrieval",
+          "tactic": "intros; exact?",
+          "score": 0.14846506714820862
+        },
+        {
+          "family": "positivity",
+          "tactic": "intros; positivity",
+          "score": -0.013911426067352295
+        },
+        {
+          "family": "rewrite",
+          "tactic": "intros; ring",
+          "score": -0.3202401399612427
+        },
+        {
+          "family": "structural",
+          "tactic": "intros; gcongr",
+          "score": -0.3858300447463989
+        },
+        {
+          "family": "arithmetic",
+          "tactic": "intros; linarith",
+          "score": -0.6256162524223328
+        },
+        {
+          "family": "nonlinear",
+          "tactic": "intros; nlinarith",
+          "score": -0.6256162524223328
+        }
+      ],
+      "submitted": [
+        {
+          "family": "positivity",
+          "tactic": "intros; positivity",
+          "score": -0.013911426067352295
+        },
+        {
+          "family": "rewrite",
+          "tactic": "intros; ring",
+          "score": -0.3202401399612427
+        },
+        {
+          "family": "structural",
+          "tactic": "intros; gcongr",
+          "score": -0.3858300447463989
+        },
+        {
+          "family": "arithmetic",
+          "tactic": "intros; linarith",
+          "score": -0.6256162524223328
+        },
+        {
+          "family": "nonlinear",
+          "tactic": "intros; nlinarith",
+          "score": -0.6256162524223328
+        }
+      ],
+      "declaration": "neo_product_nonnegative",
+      "verified": true,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "goal": "monotone_half",
+      "statement": "\u2200 r q : \u211d, 0 \u2264 r \u2192 1/2 \u2264 q \u2192 r/2 \u2264 r*q",
+      "team": 2,
+      "ranked": [
+        {
+          "family": "structural",
+          "tactic": "intros; gcongr",
+          "score": 1.126810908317566
+        },
+        {
+          "family": "arithmetic",
+          "tactic": "intros; linarith",
+          "score": 0.32980889081954956
+        },
+        {
+          "family": "nonlinear",
+          "tactic": "intros; nlinarith",
+          "score": 0.32980889081954956
+        },
+        {
+          "family": "positivity",
+          "tactic": "intros; positivity",
+          "score": -0.8508214354515076
+        },
+        {
+          "family": "retrieval",
+          "tactic": "intros; exact?",
+          "score": -0.9394320249557495
+        },
+        {
+          "family": "rewrite",
+          "tactic": "intros; ring",
+          "score": -2.095562219619751
+        }
+      ],
+      "submitted": [
+        {
+          "family": "structural",
+          "tactic": "intros; gcongr",
+          "score": 1.126810908317566
+        },
+        {
+          "family": "arithmetic",
+          "tactic": "intros; linarith",
+          "score": 0.32980889081954956
+        },
+        {
+          "family": "nonlinear",
+          "tactic": "intros; nlinarith",
+          "score": 0.32980889081954956
+        },
+        {
+          "family": "positivity",
+          "tactic": "intros; positivity",
+          "score": -0.8508214354515076
+        },
+        {
+          "family": "rewrite",
+          "tactic": "intros; ring",
+          "score": -2.095562219619751
+        }
+      ],
+      "declaration": "neo_monotone_half",
+      "verified": true,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "goal": "half_reassociate",
+      "statement": "\u2200 e p : \u211d, (e/2)*p = (e*p)/2",
+      "team": 3,
+      "ranked": [
+        {
+          "family": "retrieval",
+          "tactic": "intros; exact?",
+          "score": 0.40567514300346375
+        },
+        {
+          "family": "structural",
+          "tactic": "intros; gcongr",
+          "score": 0.29866427183151245
+        },
+        {
+          "family": "positivity",
+          "tactic": "intros; positivity",
+          "score": -0.23637786507606506
+        },
+        {
+          "family": "arithmetic",
+          "tactic": "intros; linarith",
+          "score": -1.3758200407028198
+        },
+        {
+          "family": "nonlinear",
+          "tactic": "intros; nlinarith",
+          "score": -1.3758200407028198
+        },
+        {
+          "family": "rewrite",
+          "tactic": "intros; ring",
+          "score": -3.0660338401794434
+        }
+      ],
+      "submitted": [
+        {
+          "family": "structural",
+          "tactic": "intros; gcongr",
+          "score": 0.29866427183151245
+        },
+        {
+          "family": "positivity",
+          "tactic": "intros; positivity",
+          "score": -0.23637786507606506
+        },
+        {
+          "family": "arithmetic",
+          "tactic": "intros; linarith",
+          "score": -1.3758200407028198
+        },
+        {
+          "family": "nonlinear",
+          "tactic": "intros; nlinarith",
+          "score": -1.3758200407028198
+        },
+        {
+          "family": "rewrite",
+          "tactic": "intros; ring",
+          "score": -3.0660338401794434
+        }
+      ],
+      "declaration": "neo_half_reassociate",
+      "verified": true,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "goal": "flow_chain",
+      "statement": "\u2200 a b c : \u211d, a \u2264 b \u2192 b \u2264 c \u2192 a \u2264 c",
+      "team": 4,
+      "ranked": [
+        {
+          "family": "structural",
+          "tactic": "intros; gcongr",
+          "score": 3.110642194747925
+        },
+        {
+          "family": "arithmetic",
+          "tactic": "intros; linarith",
+          "score": 1.8916162252426147
+        },
+        {
+          "family": "nonlinear",
+          "tactic": "intros; nlinarith",
+          "score": 1.8916162252426147
+        },
+        {
+          "family": "retrieval",
+          "tactic": "intros; exact?",
+          "score": 0.21350985765457153
+        },
+        {
+          "family": "positivity",
+          "tactic": "intros; positivity",
+          "score": -1.4229321479797363
+        },
+        {
+          "family": "rewrite",
+          "tactic": "intros; ring",
+          "score": -1.5903133153915405
+        }
+      ],
+      "submitted": [
+        {
+          "family": "structural",
+          "tactic": "intros; gcongr",
+          "score": 3.110642194747925
+        },
+        {
+          "family": "arithmetic",
+          "tactic": "intros; linarith",
+          "score": 1.8916162252426147
+        },
+        {
+          "family": "nonlinear",
+          "tactic": "intros; nlinarith",
+          "score": 1.8916162252426147
+        },
+        {
+          "family": "positivity",
+          "tactic": "intros; positivity",
+          "score": -1.4229321479797363
+        },
+        {
+          "family": "rewrite",
+          "tactic": "intros; ring",
+          "score": -1.5903133153915405
+        }
+      ],
+      "declaration": "neo_flow_chain",
+      "verified": true,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    }
+  ],
+  "verifiedGoals": [
+    "complement_half",
+    "product_nonnegative",
+    "monotone_half",
+    "half_reassociate",
+    "flow_chain"
+  ]
+}

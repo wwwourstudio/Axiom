@@ -1,0 +1,88 @@
+{
+  "checkpoint": "711be30503480132536b5e0fcd8188a1430af025314537c36bd821fef31367ab",
+  "candidatePlans": 1000000,
+  "groups": [
+    {
+      "team": 1,
+      "plansEvaluated": 250000,
+      "selectedPlanIndex": 3738,
+      "routeGrammar": [
+        "nlinarith",
+        "nlinarith [mul_nonneg (mul_nonneg he.le hp) (sub_nonneg.mpr hp2)]",
+        "exact?",
+        "apply?",
+        "grind",
+        "positivity"
+      ],
+      "modelReviewScore": 16.908966064453125,
+      "file": "NeoYMConductanceFinalist1.lean",
+      "declaration": "neo_conductance_team_1",
+      "verified": false,
+      "axioms": [],
+      "diagnostic": "orrect this proof by adding type annotations, explicitly specifying implicit arguments, or eliminating unnecessary function abstractions.\nfound a partial proof, but the corresponding tactic failed:\n  (expose_names; refine le_of_le_min_right ?_)\n\nIt may be possible to correct this proof by adding type annotations, explicitly specifying implicit arguments, or eliminating unnecessary function abstractions.\nTry this:\n  [apply] refine Set.mem_Iic.mp ?_\n  -- Remaining subgoals:\n  -- \u22a2 e / 2 * p \u2208 Set.Iic flow\nTry this:\n  [apply] refine Set.mem_Ici.mp ?_\n  -- Remaining subgoals:\n  -- \u22a2 flow \u2208 Set.Ici (e / 2 * p)\n/Users/nathandelle/NeoRuntime/NeoYMConductanceFinalist1.lean:6:0: error: (deterministic) timeout at `whnf`, maximum number of heartbeats (100000) has been reached\n\nNote: Use `set_option maxHeartbeats <num>` to set the limit.\n\nHint: Additional diagnostic information may be available using the `set_option diagnostics true` command.\n'neo_conductance_team_1' does not depend on any axioms\n"
+    },
+    {
+      "team": 2,
+      "plansEvaluated": 250000,
+      "selectedPlanIndex": 3741,
+      "routeGrammar": [
+        "ring_nf at *; linarith",
+        "rw [hq] at *; nlinarith [mul_nonneg (mul_nonneg he.le hp) (sub_nonneg.mpr hp2)]",
+        "exact?",
+        "apply?",
+        "grind",
+        "positivity"
+      ],
+      "modelReviewScore": 15.24563217163086,
+      "file": "NeoYMConductanceFinalist2.lean",
+      "declaration": "neo_conductance_team_2",
+      "verified": true,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "diagnostic": ""
+    },
+    {
+      "team": 3,
+      "plansEvaluated": 250000,
+      "selectedPlanIndex": 3740,
+      "routeGrammar": [
+        "solve_by_elim",
+        "have hz : 0 \u2264 e*p := by positivity; have hq2 : 1/2 \u2264 q := by linarith; nlinarith [mul_le_mul_of_nonneg_left hq2 hz]",
+        "exact?",
+        "apply?",
+        "grind",
+        "positivity"
+      ],
+      "modelReviewScore": 16.86807632446289,
+      "file": "NeoYMConductanceFinalist3.lean",
+      "declaration": "neo_conductance_team_3",
+      "verified": false,
+      "axioms": [],
+      "diagnostic": "ating unnecessary function abstractions.\nfound a partial proof, but the corresponding tactic failed:\n  (expose_names; refine DirectedOn.is_bot_of_is_min (fun x => ?_) ?_ ?_ flow ?_)\n\nIt may be possible to correct this proof by adding type annotations, explicitly specifying implicit arguments, or eliminating unnecessary function abstractions.\nfound a partial proof, but the corresponding tactic failed:\n  (expose_names; refine List.head_le_of_lt ?_)\n\nIt may be possible to correct this proof by adding type annotations, explicitly specifying implicit arguments, or eliminating unnecessary function abstractions.\n/Users/nathandelle/NeoRuntime/NeoYMConductanceFinalist3.lean:6:0: error: (deterministic) timeout at `whnf`, maximum number of heartbeats (100000) has been reached\n\nNote: Use `set_option maxHeartbeats <num>` to set the limit.\n\nHint: Additional diagnostic information may be available using the `set_option diagnostics true` command.\n'neo_conductance_team_3' does not depend on any axioms\n"
+    },
+    {
+      "team": 4,
+      "plansEvaluated": 250000,
+      "selectedPlanIndex": 3739,
+      "routeGrammar": [
+        "grind",
+        "have hz : 0 \u2264 e*p := by positivity; nlinarith [mul_nonneg hz (sub_nonneg.mpr hp2)]",
+        "exact?",
+        "apply?",
+        "positivity"
+      ],
+      "modelReviewScore": 16.908966064453125,
+      "file": "NeoYMConductanceFinalist4.lean",
+      "declaration": "neo_conductance_team_4",
+      "verified": false,
+      "axioms": [],
+      "diagnostic": " the corresponding tactic failed:\n  (expose_names; refine le_of_max_le_left ?_)\n\nIt may be possible to correct this proof by adding type annotations, explicitly specifying implicit arguments, or eliminating unnecessary function abstractions.\nfound a partial proof, but the corresponding tactic failed:\n  (expose_names; refine le_of_le_min_right ?_)\n\nIt may be possible to correct this proof by adding type annotations, explicitly specifying implicit arguments, or eliminating unnecessary function abstractions.\nTry this:\n  [apply] refine Set.mem_Iic.mp ?_\n  -- Remaining subgoals:\n  -- \u22a2 e / 2 * p \u2208 Set.Iic flow\n/Users/nathandelle/NeoRuntime/NeoYMConductanceFinalist4.lean:6:0: error: (deterministic) timeout at `whnf`, maximum number of heartbeats (100000) has been reached\n\nNote: Use `set_option maxHeartbeats <num>` to set the limit.\n\nHint: Additional diagnostic information may be available using the `set_option diagnostics true` command.\n'neo_conductance_team_4' does not depend on any axioms\n"
+    }
+  ],
+  "candidateSeconds": 1.4241035840241238,
+  "verifiedFinalists": 1,
+  "scope": "Conditional scalar consequence of uniform minorization, not the physical Wilson bound. Ordered tactic alternatives are not independent intelligent agents; structural review is programmed."
+}

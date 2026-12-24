@@ -1,0 +1,181 @@
+{
+  "cpuLogicalCount": 8,
+  "device": "Apple M1",
+  "report": [
+    {
+      "candidates": 1,
+      "cpuParallelMs": [
+        1.058667,
+        1.162584,
+        1.22675
+      ],
+      "cpuSerialMs": [
+        1.05875,
+        1.140041,
+        1.243708
+      ],
+      "gpuCommandMs": [
+        5.281124962493777,
+        6.03299995418638,
+        4.9237500643357635
+      ],
+      "gpuMs": [
+        5.761208,
+        6.251625,
+        5.439084
+      ],
+      "maxCpuGpuDiff": [
+        5.364418029785156e-7,
+        5.364418029785156e-7,
+        5.364418029785156e-7
+      ],
+      "maxCpuParallelDiff": [
+        0,
+        0,
+        0
+      ],
+      "updates": 10080
+    },
+    {
+      "candidates": 16,
+      "cpuParallelMs": [
+        4.605583,
+        3.100292,
+        3.713917
+      ],
+      "cpuSerialMs": [
+        18.941625,
+        17.835292,
+        17.563666
+      ],
+      "gpuCommandMs": [
+        6.461708340793848,
+        5.3001249907538295,
+        5.523791769519448
+      ],
+      "gpuMs": [
+        7.330584,
+        6.8865,
+        5.868833
+      ],
+      "maxCpuGpuDiff": [
+        0.0000011920928955078125,
+        0.0000011920928955078125,
+        0.0000011920928955078125
+      ],
+      "maxCpuParallelDiff": [
+        0,
+        0,
+        0
+      ],
+      "updates": 161280
+    },
+    {
+      "candidates": 64,
+      "cpuParallelMs": [
+        11.873333,
+        12.543416,
+        13.753417
+      ],
+      "cpuSerialMs": [
+        66.641792,
+        66.161083,
+        66.107166
+      ],
+      "gpuCommandMs": [
+        5.159916705451906,
+        5.857375101186335,
+        5.122583359479904
+      ],
+      "gpuMs": [
+        6.0685,
+        6.327833,
+        6.722208
+      ],
+      "maxCpuGpuDiff": [
+        0.0000011920928955078125,
+        0.0000011920928955078125,
+        0.0000011920928955078125
+      ],
+      "maxCpuParallelDiff": [
+        0,
+        0,
+        0
+      ],
+      "updates": 645120
+    },
+    {
+      "candidates": 128,
+      "cpuParallelMs": [
+        27.43075,
+        26.837958,
+        27.019
+      ],
+      "cpuSerialMs": [
+        129.862792,
+        132.137,
+        127.605917
+      ],
+      "gpuCommandMs": [
+        8.869749959558249,
+        7.458249921910465,
+        8.214875007979572
+      ],
+      "gpuMs": [
+        10.312167,
+        7.883542,
+        8.603042
+      ],
+      "maxCpuGpuDiff": [
+        0.0000011920928955078125,
+        0.0000011920928955078125,
+        0.0000011920928955078125
+      ],
+      "maxCpuParallelDiff": [
+        0,
+        0,
+        0
+      ],
+      "updates": 1290240
+    }
+  ],
+  "summary": [
+    {
+      "candidates": 1,
+      "updates": 10080,
+      "serialMs": 1.140041,
+      "multicoreMs": 1.162584,
+      "metalMs": 5.761208,
+      "speedup": 0.20179517906661243,
+      "maxWeightDiff": 5.364418029785156e-7
+    },
+    {
+      "candidates": 16,
+      "updates": 161280,
+      "serialMs": 17.835292,
+      "multicoreMs": 3.713917,
+      "metalMs": 6.8865,
+      "speedup": 0.5393040005808466,
+      "maxWeightDiff": 0.0000011920928955078125
+    },
+    {
+      "candidates": 64,
+      "updates": 645120,
+      "serialMs": 66.161083,
+      "multicoreMs": 12.543416,
+      "metalMs": 6.327833,
+      "speedup": 1.9822609098565023,
+      "maxWeightDiff": 0.0000011920928955078125
+    },
+    {
+      "candidates": 128,
+      "updates": 1290240,
+      "serialMs": 129.862792,
+      "multicoreMs": 27.019,
+      "metalMs": 8.603042,
+      "speedup": 3.140633278321784,
+      "maxWeightDiff": 0.0000011920928955078125
+    }
+  ],
+  "scope": "Actual M1 GPU vs optimized Swift serial and DispatchQueue multicore CPU, warmed median of 3. Bounded candidate alternatives using same 48 prior true native labels; no promotion, no new agents, no new held-out training."
+}

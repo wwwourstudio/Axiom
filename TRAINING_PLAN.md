@@ -110,3 +110,8 @@ Read latest handoff, select exactly one controlled intervention to improve teach
 
 ## First measured result
 See handoffs/0001.md. The first model is a fresh-weight neural ranker, not JEPA. Next advance is verified transitions and then training the predictive teacher itself.
+
+
+## Owner-directed lifelong physics → math curriculum loop (Dec 24)
+
+After all independently measured research-level doctoral curriculum gates have passed, freeze and preserve Neo's strongest qualified checkpoint and its evidence, then restart the curriculum with physics observation first and harder fresh worlds, followed by increasingly difficult mathematics. Keep the learned weights, not a reset to the immature model. Each loop has new whole-world, proof-family, retention and transfer tests and a higher challenge than the last, not repeated identical exams. No accredited-degree or general intelligence claims. Use one persistent Neo and one JEPA teacher; train the teacher from real verified lesson transitions, promote only when it outperforms the independent simple baseline. Keep the first-five-failure sequential rule: exactly 100 independent native Lean passes per missed lemma, first up to five misses before retaking the whole test. No teacher proof fixes during exams. The original Mathlib retake is now 24/24 first attempts, but the previous transfer set remains 11/24, so independent transfer gates are not yet cleared. Refer to handoffs/0053-third-mathlib-retake-jepa-adaptation.md for measured evidence and limitations.

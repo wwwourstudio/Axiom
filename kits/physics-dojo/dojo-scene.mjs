@@ -3,13 +3,19 @@ export const sceneKinds=['pendulum','spring','circular','rolling','counterweight
 const finite=x=>typeof x==='number'&&Number.isFinite(x);
 const clamp=(x,a,b)=>Math.max(a,Math.min(b,x));
 function seeded(seed){let s=seed>>>0;return()=>{s=(Math.imul(s,1664525)+1013904223)>>>0;return s/4294967296}}
-export function createTrajectory(kind,seed=1){
+const physicsBounds={pendulum:{frequency:[.85,1.7]},spring:{frequency:[.85,1.7]},circular:{frequency:[.85,1.7]},rolling:{acceleration:[.16,.48]},counterweight:{acceleration:[.16,.48]},collision:{restitution:[.3,.9]},fluid:{maxFlow:[.3,.65]},particles:{diffusion:[.0015,.0045]},balloon:{terminalVelocity:[.24,.49],dragRate:[1.25,2.25]},wind:{windSpeed:[.18,.43]},ballDrop:{dropHeight:[.6,1.8],gravity:[9.5,10.1],restitution:[.3,.9]}};
+for(const v of Object.values(physicsBounds)){for(const range of Object.values(v))Object.freeze(range);Object.freeze(v)}
+export const PHYSICS_BOUNDS=Object.freeze(physicsBounds);
+export function checkedPhysics(kind,proposal={}){if(!sceneKinds.includes(kind)||proposal===null||typeof proposal!=='object'||Array.isArray(proposal))throw Error('invalid scene recipe');const bounds=PHYSICS_BOUNDS[kind],out={};for(const [key,v] of Object.entries(proposal)){const b=bounds[key];if(!Object.hasOwn(bounds,key)||!Array.isArray(b)||!finite(v)||v<b[0]||v>b[1])throw Error('unsupported physics parameter: '+key);out[key]=v}return out;}
+export function createTrajectory(kind,seed=1,physics={}){
  if(!sceneKinds.includes(kind)||!Number.isSafeInteger(seed))throw Error('invalid scene');
- const r=seeded(seed),dt=kind==='balloon'?.12:.055,F=kind==='ballDrop'?140:48;
+ const settings=checkedPhysics(kind,physics),r=seeded(seed),dt=kind==='balloon'?.12:.055,F=kind==='ballDrop'?140:48;
  let w=.85+.85*r(),a=.25+.35*r(),phase=r()*Math.PI*2,param=.16+.32*r(),points=[];
+ w=settings.frequency??w;param=settings.acceleration??param;
  const normal=()=>Math.sqrt(-2*Math.log(Math.max(r(),1e-12)))*Math.cos(2*Math.PI*r());
  let particles=Array.from({length:9},(_,k)=>[(k%3-1)*.7,0,(Math.floor(k/3)-1)*.7]);
- const diff=.0015+.003*r(),maxFlow=.3+.35*r(),wind=.18+.25*r(),limit=.24+.25*r(),rate=1.25+r(),e=.3+.6*r(),height=.6+1.2*r(),g=9.81,tImpact=Math.sqrt(2*height/g),bounce=2*e*g*tImpact/g;
+ const defaultDiff=.0015+.003*r(),defaultFlow=.3+.35*r(),defaultWind=.18+.25*r(),defaultLimit=.24+.25*r(),defaultRate=1.25+r(),defaultE=.3+.6*r(),defaultHeight=.6+1.2*r();
+ const diff=settings.diffusion??defaultDiff,maxFlow=settings.maxFlow??defaultFlow,wind=settings.windSpeed??defaultWind,limit=settings.terminalVelocity??defaultLimit,rate=settings.dragRate??defaultRate,e=settings.restitution??defaultE,height=settings.dropHeight??defaultHeight,g=settings.gravity??9.81,tImpact=Math.sqrt(2*height/g),bounce=2*e*g*tImpact/g;
  for(let i=0;i<F;i++){const t=i*dt,k=a*Math.cos(w*t+phase),d=.5*param*t*t+.03*t;
   if(kind==='pendulum')points.push([[.9*Math.sin(k),.7-.9*Math.cos(k),0]]);
   else if(kind==='spring')points.push([[k,0,0]]);
@@ -23,11 +29,11 @@ export function createTrajectory(kind,seed=1){
   else if(kind==='balloon')points.push([[.08*t,-1.3+limit*(t-(1-Math.exp(-rate*t))/rate),.02*t]]);
   else if(kind==='ballDrop'){let h=t<tImpact?height-.5*g*t*t:t<tImpact+bounce?e*g*tImpact*(t-tImpact)-.5*g*(t-tImpact)**2:0;points.push([[0,-1.1+.075+Math.max(0,h),0]])}
  }
- return {kind,seed,dt,points};
+ return {kind,seed,dt,points,physics:settings};
 }
-export function createDojoScene(THREE,{kind='ballDrop',seed=1,width=160,height=120}={}){
+export function createDojoScene(THREE,{kind='ballDrop',seed=1,width=160,height=120,physics={}}={}){
  if(!Number.isSafeInteger(width)||!Number.isSafeInteger(height)||width<32||height<32||width>2048||height>2048)throw Error('invalid render size');
- const trajectory=createTrajectory(kind,seed),scene=new THREE.Scene();
+ const trajectory=createTrajectory(kind,seed,physics),scene=new THREE.Scene();
  scene.background=new THREE.Color(0x111827);
  const camera=new THREE.PerspectiveCamera(45,width/height,.05,30);const target=new THREE.Vector3(0,0,0);
  const colors=[0xf97316,0x22d3ee,0xe879f9,0xfacc15,0xa3e635,0x60a5fa,0xfb7185,0x2dd4bf,0xc084fc];

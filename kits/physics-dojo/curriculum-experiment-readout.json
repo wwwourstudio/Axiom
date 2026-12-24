@@ -1,0 +1,62 @@
+{
+  "fitRows": 1349,
+  "validationRows": 677,
+  "developmentTestRows": 1014,
+  "studentParameters": 12,
+  "teacherParameters": 10,
+  "teacherInterventions": 240,
+  "teacherExtraStudentUpdates": 2880,
+  "studentUpdatesPerPolicy": 2880,
+  "replications": 24,
+  "teacherLearnedGains": {
+    "cloth": 2.600061596637692e-7,
+    "ballDrop": 2.2195183324996205e-8,
+    "pendulum": 6.503096648597922e-7,
+    "spring": 5.962034707711655e-7,
+    "collision": 4.5574464003199765e-7,
+    "particles": 7.064517662747458e-8,
+    "wind": 3.155574393540386e-7,
+    "balloon": -0.000003238414664945716,
+    "fluid": 2.0113300003738542e-7,
+    "counterweight": 0.0000013448496082734087
+  },
+  "chosen": "counterweight",
+  "summary": {
+    "fixed": {
+      "mean": 0.009751009497019432,
+      "min": 0.009705783361188162,
+      "max": 0.009812607888189788,
+      "validationMean": 0.009616499900495108
+    },
+    "random": {
+      "mean": 0.009817369710939767,
+      "min": 0.009714406412347816,
+      "max": 0.010259028899452693,
+      "validationMean": 0.00968129059145995
+    },
+    "learned": {
+      "mean": 0.009751009497019432,
+      "min": 0.009705783361188162,
+      "max": 0.009812607888189788,
+      "validationMean": 0.009616499900495108
+    }
+  },
+  "baselinePersistence": 0.00979134999695588,
+  "baselineVelocity": 0.011148783820251714,
+  "teacherWinsVsFixed": 0,
+  "teacherWinsVsRandom": 19,
+  "teacherCheckpoint": [
+    2.600061596637692e-7,
+    2.2195183324996205e-8,
+    6.503096648597922e-7,
+    5.962034707711655e-7,
+    4.5574464003199765e-7,
+    7.064517662747458e-8,
+    3.155574393540386e-7,
+    -0.000003238414664945716,
+    2.0113300003738542e-7,
+    0.0000013448496082734087
+  ],
+  "elapsedMs": 421,
+  "developmentOnly": true
+}

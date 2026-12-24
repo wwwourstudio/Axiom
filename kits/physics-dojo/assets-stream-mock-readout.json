@@ -1,0 +1,11 @@
+{
+  "passed": 10,
+  "stats": {
+    "resident": 0,
+    "leased": 0,
+    "loads": 3,
+    "hits": 1,
+    "evictions": 3
+  },
+  "test": "mock loader/cache; actual GLB stream integration pending"
+}

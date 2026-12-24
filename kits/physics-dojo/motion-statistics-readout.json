@@ -1,0 +1,402 @@
+{
+  "development": {
+    "fit": 1349,
+    "validation": 677,
+    "developmentTest": 1014,
+    "selected": {
+      "byKind": true,
+      "ridge": 0.001,
+      "validation": 0.008369926979398158
+    },
+    "weights": {
+      "cloth": [
+        0.569575933775817,
+        0.36030063542556634
+      ],
+      "ballDrop": [
+        -0.022067788344306734,
+        0.7688881369275551
+      ],
+      "pendulum": [
+        0.3581374680071777,
+        0.10769150951840176
+      ],
+      "spring": [
+        0.3133998265399882,
+        0.09512872346009348
+      ],
+      "collision": [
+        0.35206967776591147,
+        0.08042249474679385
+      ],
+      "particles": [
+        -0.47127644302793475,
+        -0.20055847177610728
+      ],
+      "wind": [
+        0.09121596114803406,
+        -0.10158217090726002
+      ],
+      "balloon": [
+        0.20780267394355448,
+        0.9228282107819792
+      ],
+      "fluid": [
+        0.08111833595022303,
+        -0.2661081297805231
+      ],
+      "counterweight": [
+        -0.10898443447855612,
+        0.6889559020807224
+      ]
+    },
+    "persistence": 0.00979134999695588,
+    "velocity": 0.011148783820251723,
+    "candidate": 0.00768717668497657,
+    "parameterCount": 20
+  },
+  "fresh": {
+    "worlds": 50,
+    "frames": 1800,
+    "transitions": 1691,
+    "persistence": 0.010071772489558187,
+    "velocity": 0.012902076787723867,
+    "candidate": 0.008256971683356365,
+    "perKind": [
+      {
+        "kind": "cloth",
+        "n": 170,
+        "persistence": 0.0062885437968657485,
+        "candidate": 0.007427795016824938
+      },
+      {
+        "kind": "ballDrop",
+        "n": 170,
+        "persistence": 0.018683198076912648,
+        "candidate": 0.011346383841203072
+      },
+      {
+        "kind": "pendulum",
+        "n": 170,
+        "persistence": 0.0029466662536980722,
+        "candidate": 0.0027491187962419713
+      },
+      {
+        "kind": "spring",
+        "n": 170,
+        "persistence": 0.0030906106879609306,
+        "candidate": 0.0029078571419111888
+      },
+      {
+        "kind": "collision",
+        "n": 170,
+        "persistence": 0.0037321646677559,
+        "candidate": 0.0032909257126340916
+      },
+      {
+        "kind": "particles",
+        "n": 170,
+        "persistence": 0.006593447749460035,
+        "candidate": 0.006280220637737417
+      },
+      {
+        "kind": "wind",
+        "n": 170,
+        "persistence": 0.01442641735235419,
+        "candidate": 0.013896310243022897
+      },
+      {
+        "kind": "balloon",
+        "n": 161,
+        "persistence": 0.00809564597415438,
+        "candidate": 0.0028769869707206686
+      },
+      {
+        "kind": "fluid",
+        "n": 170,
+        "persistence": 0.015460887046264318,
+        "candidate": 0.014609438505959063
+      },
+      {
+        "kind": "counterweight",
+        "n": 170,
+        "persistence": 0.005963248910737887,
+        "candidate": 0.003686082995090081
+      }
+    ]
+  },
+  "fluid": {
+    "fluidWorlds": 12,
+    "n": 432,
+    "p": 372,
+    "oldTracking": 0.11891027691326998,
+    "newTracking": 0.0029006462611315446,
+    "oldNext": 0.118691265983805,
+    "newNext": 0.0032528831602338768,
+    "newSmoothNext": 0.0031469342936547005
+  },
+  "transfer": [
+    {
+      "kind": "ballDrop",
+      "total": 432,
+      "coverageOld": 432,
+      "coverageNew": 432,
+      "n": 432,
+      "p": 372,
+      "oldTracking": 0.006574588328646288,
+      "newTracking": 0.00402250426568641,
+      "oldNext": 0.01778044046876307,
+      "newNext": 0.019673566625699353,
+      "newSmoothNext": 0.024120220381665242
+    },
+    {
+      "kind": "pendulum",
+      "total": 432,
+      "coverageOld": 432,
+      "coverageNew": 432,
+      "n": 432,
+      "p": 372,
+      "oldTracking": 0.007442141297929236,
+      "newTracking": 0.0032891219484729836,
+      "oldNext": 0.00873327608361937,
+      "newNext": 0.00429975067559417,
+      "newSmoothNext": 0.0037086255924216045
+    },
+    {
+      "kind": "spring",
+      "total": 432,
+      "coverageOld": 432,
+      "coverageNew": 432,
+      "n": 432,
+      "p": 372,
+      "oldTracking": 0.007286975530190342,
+      "newTracking": 0.003744349231773065,
+      "oldNext": 0.007693154869733536,
+      "newNext": 0.004877691751058379,
+      "newSmoothNext": 0.0039925731214664004
+    },
+    {
+      "kind": "collision",
+      "total": 432,
+      "coverageOld": 432,
+      "coverageNew": 432,
+      "n": 432,
+      "p": 372,
+      "oldTracking": 0.007217986693220401,
+      "newTracking": 0.0033078787610599848,
+      "oldNext": 0.006926291554776149,
+      "newNext": 0.004499652324478543,
+      "newSmoothNext": 0.003674386800123638
+    },
+    {
+      "kind": "particles",
+      "total": 432,
+      "coverageOld": 432,
+      "coverageNew": 432,
+      "n": 432,
+      "p": 372,
+      "oldTracking": 0.0896145336731327,
+      "newTracking": 0.003558443744955171,
+      "oldNext": 0.08938216860186275,
+      "newNext": 0.004931757273727421,
+      "newSmoothNext": 0.005789176512628033
+    },
+    {
+      "kind": "wind",
+      "total": 432,
+      "coverageOld": 432,
+      "coverageNew": 432,
+      "n": 432,
+      "p": 372,
+      "oldTracking": 0.10234075520747797,
+      "newTracking": 0.0034213375263294197,
+      "oldNext": 0.1030421556440833,
+      "newNext": 0.004322058166881001,
+      "newSmoothNext": 0.0035930831413044525
+    },
+    {
+      "kind": "balloon",
+      "total": 432,
+      "coverageOld": 409,
+      "coverageNew": 411,
+      "n": 409,
+      "p": 349,
+      "oldTracking": 0.008584472417794798,
+      "newTracking": 0.009588080095869849,
+      "oldNext": 0.013760224302953416,
+      "newNext": 0.0037329786810946343,
+      "newSmoothNext": 0.0057870144648004196
+    },
+    {
+      "kind": "fluid",
+      "total": 432,
+      "coverageOld": 432,
+      "coverageNew": 432,
+      "n": 432,
+      "p": 372,
+      "oldTracking": 0.1224269383166663,
+      "newTracking": 0.0032356846613151736,
+      "oldNext": 0.12241192959017,
+      "newNext": 0.003393712103534308,
+      "newSmoothNext": 0.00358654266685079
+    },
+    {
+      "kind": "counterweight",
+      "total": 432,
+      "coverageOld": 431,
+      "coverageNew": 432,
+      "n": 431,
+      "p": 367,
+      "oldTracking": 0.007059904396543128,
+      "newTracking": 0.004092945479457335,
+      "oldNext": 0.0053332415222615915,
+      "newNext": 0.008594307106466902,
+      "newSmoothNext": 0.0045778207819099125
+    }
+  ],
+  "corrected": {
+    "hueLessons": [
+      "pendulum",
+      "spring",
+      "collision",
+      "particles",
+      "wind",
+      "fluid",
+      "counterweight"
+    ],
+    "worlds": 100,
+    "frames": 3600,
+    "observations": 3581,
+    "trackingVersions": [
+      "legacy-v1",
+      "hue-v2"
+    ],
+    "leakedTruth": false,
+    "fit": 1352,
+    "validation": 677,
+    "developmentTest": 1352,
+    "selected": {
+      "byKind": true,
+      "ridge": 0,
+      "validation": 0.005710697554009044
+    },
+    "weights": {
+      "cloth": [
+        0.4270456505996581,
+        -0.723262539266155
+      ],
+      "ballDrop": [
+        -0.5,
+        0.8284596898183392
+      ],
+      "pendulum": [
+        0.8160306872301664,
+        0.5387679531107784
+      ],
+      "spring": [
+        0.8023991136839833,
+        0.005868129793087017
+      ],
+      "collision": [
+        0.6089758670941752,
+        0.332883964460813
+      ],
+      "particles": [
+        -0.018919738671442008,
+        -0.3901281350897322
+      ],
+      "wind": [
+        0.23350455733724967,
+        0.4252619639160336
+      ],
+      "balloon": [
+        0.22890767222001132,
+        0.966516684481922
+      ],
+      "fluid": [
+        0.3718507708047997,
+        0.2337028065801469
+      ],
+      "counterweight": [
+        -0.21432687509230117,
+        0.6185432579972682
+      ]
+    },
+    "persistence": 0.008446272763165452,
+    "velocity": 0.00604022590956126,
+    "candidate": 0.005611417078663813,
+    "parameterCount": 20,
+    "perKind": [
+      {
+        "kind": "cloth",
+        "n": 136,
+        "persistence": 0.006765980624900717,
+        "velocity": 0.00810012106838081,
+        "candidate": 0.008405310028275255
+      },
+      {
+        "kind": "ballDrop",
+        "n": 136,
+        "persistence": 0.023358721771802923,
+        "velocity": 0.014458644482003761,
+        "candidate": 0.013750786945496266
+      },
+      {
+        "kind": "pendulum",
+        "n": 136,
+        "persistence": 0.0019902667783775027,
+        "velocity": 0.002052910750950163,
+        "candidate": 0.0017838718769486873
+      },
+      {
+        "kind": "spring",
+        "n": 136,
+        "persistence": 0.002381815128957811,
+        "velocity": 0.002320406592632553,
+        "candidate": 0.0019997806424025613
+      },
+      {
+        "kind": "collision",
+        "n": 136,
+        "persistence": 0.0027358112602494065,
+        "velocity": 0.0028879688380004363,
+        "candidate": 0.0024365993062609214
+      },
+      {
+        "kind": "particles",
+        "n": 136,
+        "persistence": 0.003697424546679628,
+        "velocity": 0.0059613977991187905,
+        "candidate": 0.003652092752967458
+      },
+      {
+        "kind": "wind",
+        "n": 136,
+        "persistence": 0.002117615524383536,
+        "velocity": 0.0023948567405882963,
+        "candidate": 0.0019823166219498207
+      },
+      {
+        "kind": "balloon",
+        "n": 128,
+        "persistence": 0.007548648435515065,
+        "velocity": 0.0032906625019529004,
+        "candidate": 0.002980368799815227
+      },
+      {
+        "kind": "fluid",
+        "n": 136,
+        "persistence": 0.0017926850446883644,
+        "velocity": 0.0021050838166756284,
+        "candidate": 0.00172691714165162
+      },
+      {
+        "kind": "counterweight",
+        "n": 136,
+        "persistence": 0.005066791832208599,
+        "velocity": 0.003767920726528324,
+        "candidate": 0.003400936498587004
+      }
+    ]
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "name": "axiom-physics-dojo-experimental",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test dojo-scene.test.mjs"
+  },
+  "dependencies": {
+    "three": "0.187.0"
+  }
+}

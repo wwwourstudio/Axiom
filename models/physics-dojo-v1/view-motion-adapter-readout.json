@@ -1,0 +1,1369 @@
+{
+  "platform": "darwin",
+  "arch": "arm64",
+  "trainExamples": 1365,
+  "testExamples": 906,
+  "oodExamples": 342,
+  "updates": 49140,
+  "elapsedMs": 274.87,
+  "test": {
+    "frozen": {
+      "count": 906,
+      "mse": 0.11687535417369754,
+      "positionRMSEpx": 30.36676093899767,
+      "familyRMSEpx": {
+        "pendulum": 30.886597882245653,
+        "spring": 27.48034205582046,
+        "circular": 23.04650015647629,
+        "rolling": 24.024718234395515,
+        "counterweight": 26.117046017607883,
+        "fluid": 31.08556188243749,
+        "balloon": 43.641317565737545,
+        "wind": 32.53262478261783
+      }
+    },
+    "candidate": {
+      "count": 906,
+      "mse": 0.0018019080347045993,
+      "positionRMSEpx": 11.590568035284802,
+      "familyRMSEpx": {
+        "pendulum": 7.948699119707504,
+        "spring": 8.639502993096604,
+        "circular": 10.488890252331593,
+        "rolling": 14.261634321846751,
+        "counterweight": 14.998143452089465,
+        "fluid": 10.971608390444924,
+        "balloon": 12.729545626806285,
+        "wind": 10.844000447653428
+      }
+    },
+    "persistence": {
+      "count": 906,
+      "mse": 0.0008191895739437084,
+      "positionRMSEpx": 4.923767306898102,
+      "familyRMSEpx": {
+        "pendulum": 3.7289291606676036,
+        "spring": 4.056592582958299,
+        "circular": 5.862459626753286,
+        "rolling": 4.498640486200715,
+        "counterweight": 5.6142500038646945,
+        "fluid": 2.639377054103167,
+        "balloon": 8.199953681457256,
+        "wind": 2.349127619706979
+      }
+    },
+    "constantVelocity": {
+      "count": 906,
+      "mse": 0.0006916785595743192,
+      "positionRMSEpx": 2.989636096408743,
+      "familyRMSEpx": {
+        "pendulum": 1.6295355864074925,
+        "spring": 1.5448715341991843,
+        "circular": 2.385874017691366,
+        "rolling": 1.4372499419889917,
+        "counterweight": 1.31026890019073,
+        "fluid": 4.80279569806601,
+        "balloon": 1.7460155463819351,
+        "wind": 5.52821020063329
+      }
+    }
+  },
+  "ood": {
+    "frozen": {
+      "count": 342,
+      "mse": 0.12298544383096227,
+      "positionRMSEpx": 42.47126091530435,
+      "familyRMSEpx": {
+        "collision": 38.440637194684825,
+        "particles": 30.87363440065364,
+        "ballDrop": 54.59450633689225
+      }
+    },
+    "candidate": {
+      "count": 342,
+      "mse": 0.004060309224611274,
+      "positionRMSEpx": 14.188276977207629,
+      "familyRMSEpx": {
+        "collision": 9.074005997641526,
+        "particles": 8.493455550724054,
+        "ballDrop": 21.200123554086208
+      }
+    },
+    "persistence": {
+      "count": 342,
+      "mse": 0.0037471599666237822,
+      "positionRMSEpx": 5.273833165099237,
+      "familyRMSEpx": {
+        "collision": 2.499655040512169,
+        "particles": 1.8439873565270388,
+        "ballDrop": 8.590191154294086
+      }
+    },
+    "constantVelocity": {
+      "count": 342,
+      "mse": 0.004150067448575539,
+      "positionRMSEpx": 7.893223209807316,
+      "familyRMSEpx": {
+        "collision": 1.2665670713070418,
+        "particles": 2.7863025042127867,
+        "ballDrop": 13.324460369126435
+      }
+    }
+  },
+  "notes": [
+    {
+      "kind": "pendulum",
+      "seed": 1001,
+      "split": "train",
+      "frames": 24,
+      "visible": 24,
+      "source": "actual synthetic Three.js raster marker centroid; camera moving",
+      "observations": {
+        "horizontalRangePx": 11.14,
+        "verticalRangePx": 1.05,
+        "netHorizontalPx": 0.92,
+        "netVerticalPx": 0.42,
+        "observedVerticalReversals": 0,
+        "areaProxyRange": 0.0053
+      },
+      "description": "The tracked marker moved across about 11 horizontal and 1 vertical pixels; 0 vertical direction changes exceeded the one-pixel threshold. Camera also moved, so this does not identify the physical force by itself.",
+      "next": "Predict the next marker positions with perspective fixed and then from an unseen camera angle. Compare to actual frames before assigning a physical law."
+    },
+    {
+      "kind": "pendulum",
+      "seed": 1194,
+      "split": "train",
+      "frames": 24,
+      "visible": 24,
+      "source": "actual synthetic Three.js raster marker centroid; camera moving",
+      "observations": {
+        "horizontalRangePx": 10.66,
+        "verticalRangePx": 6.56,
+        "netHorizontalPx": 9.04,
+        "netVerticalPx": -3.06,
+        "observedVerticalReversals": 0,
+        "areaProxyRange": 0.00814
+      },
+      "description": "The tracked marker moved across about 11 horizontal and 7 vertical pixels; 0 vertical direction changes exceeded the one-pixel threshold. Camera also moved, so this does not identify the physical force by itself.",
+      "next": "Predict the next marker positions with perspective fixed and then from an unseen camera angle. Compare to actual frames before assigning a physical law."
+    },
+    {
+      "kind": "pendulum",
+      "seed": 1387,
+      "split": "train",
+      "frames": 24,
+      "visible": 24,
+      "source": "actual synthetic Three.js raster marker centroid; camera moving",
+      "observations": {
+        "horizontalRangePx": 10.92,
+        "verticalRangePx": 3.43,
+        "netHorizontalPx": -8.88,
+        "netVerticalPx": -3.1,
+        "observedVerticalReversals": 0,
+        "areaProxyRange": 0.00354
+      },
+      "description": "The tracked marker moved across about 11 horizontal and 3 vertical pixels; 0 vertical direction changes exceeded the one-pixel threshold. Camera also moved, so this does not identify the physical force by itself.",
+      "next": "Predict the next marker positions with perspective fixed and then from an unseen camera angle. Compare to actual frames before assigning a physical law."
+    },
+    {
+      "kind": "pendulum",
+      "seed": 8301,
+      "split": "test",
+      "frames": 24,
+      "visible": 24,
+      "source": "actual synthetic Three.js raster marker centroid; camera moving",
+      "observations": {
+        "horizontalRangePx": 6.33,
+        "verticalRangePx": 3.73,
+        "netHorizontalPx": 4.33,
+        "netVerticalPx": -3.73,
+        "observedVerticalReversals": 0,
+        "areaProxyRange": 0.00591
+      },
+      "description": "The tracked marker moved across about 6 horizontal and 4 vertical pixels; 0 vertical direction changes exceeded the one-pixel threshold. Camera also moved, so this does not identify the physical force by itself.",
+      "next": "Predict the next marker positions with perspective fixed and then from an unseen camera angle. Compare to actual frames before assigning a physical law."
+    },
+    {
+      "kind": "pendulum",
+      "seed": 8530,
+      "split": "test",
+      "frames": 24,
+      "visible": 24,
+      "source": "actual synthetic Three.js raster marker centroid; camera moving",
+      "observations": {
+        "horizontalRangePx": 32.1,
+        "verticalRangePx": 6.66,
+        "netHorizontalPx": -27.44,
+        "netVerticalPx": 0.14,
+        "observedVerticalReversals": 1,
+        "areaProxyRange": 0.0053
+      },
+      "description": "The tracked marker moved across about 32 horizontal and 7 vertical pixels; 1 vertical direction changes exceeded the one-pixel threshold. Camera also moved, so this does not identify the physical force by itself.",
+      "next": "Predict the next marker positions with perspective fixed and then from an unseen camera angle. Compare to actual frames before assigning a physical law."
+    },
+    {
+      "kind": "spring",
+      "seed": 1001,
+      "split": "train",
+      "frames": 24,
+      "visible": 24,
+      "source": "actual synthetic Three.js raster marker centroid; camera moving",
+      "observations": {
+        "horizontalRangePx": 12.23,
+        "verticalRangePx": 0.7,
+        "netHorizontalPx": 0.63,
+        "netVerticalPx": 0.37,
+        "observedVerticalReversals": 0,
+        "areaProxyRange": 0.00387
+      },
+      "description": "The tracked marker moved across about 12 horizontal and 1 vertical pixels; 0 vertical direction changes exceeded the one-pixel threshold. Camera also moved, so this does not identify the physical force by itself.",
+      "next": "Predict the next marker positions with perspective fixed and then from an unseen camera angle. Compare to actual frames before assigning a physical law."
+    },
+    {
+      "kind": "spring",
+      "seed": 1194,
+      "split": "train",
+      "frames": 24,
+      "visible": 24,
+      "source": "actual synthetic Three.js raster marker centroid; camera moving",
+      "observations": {
+        "horizontalRangePx": 12.54,
+        "verticalRangePx": 5.72,
+        "netHorizontalPx": 10.35,
+        "netVerticalPx": -4.72,
+        "observedVerticalReversals": 0,
+        "areaProxyRange": 0.00722
+      },
+      "description": "The tracked marker moved across about 13 horizontal and 6 vertical pixels; 0 vertical direction changes exceeded the one-pixel threshold. Camera also moved, so this does not identify the physical force by itself.",
+      "next": "Predict the next marker positions with perspective fixed and then from an unseen camera angle. Compare to actual frames before assigning a physical law."
+    },
+    {
+      "kind": "spring",
+      "seed": 1387,
+      "split": "train",
+      "frames": 24,
+      "visible": 24,
+      "source": "actual synthetic Three.js raster marker centroid; camera moving",
+      "observations": {
+        "horizontalRangePx": 12.45,
+        "verticalRangePx": 2.91,
+        "netHorizontalPx": -10.17,
+        "netVerticalPx": -2.17,
+        "observedVerticalReversals": 0,
+        "areaProxyRange": 0.00354
+      },
+      "description": "The tracked marker moved across about 12 horizontal and 3 vertical pixels; 0 vertical direction changes exceeded the one-pixel threshold. Camera also moved, so this does not identify the physical force by itself.",
+      "next": "Predict the next marker positions with perspective fixed and then from an unseen camera angle. Compare to actual frames before assigning a physical law."
+    },
+    {
+      "kind": "spring",
+      "seed": 8301,
+      "split": "test",
+      "frames": 24,
+      "visible": 24,
+      "source": "actual synthetic Three.js raster marker centroid; camera moving",
+      "observations": {
+        "horizontalRangePx": 7.37,
+        "verticalRangePx": 4,
+        "netHorizontalPx": 5,
+        "netVerticalPx": -3.38,
+        "observedVerticalReversals": 0,
+        "areaProxyRange": 0.00609
+      },
+      "description": "The tracked marker moved across about 7 horizontal and 4 vertical pixels; 0 vertical direction changes exceeded the one-pixel threshold. Camera also moved, so this does not identify the physical force by itself.",
+      "next": "Predict the next marker positions with perspective fixed and then from an unseen camera angle. Compare to actual frames before assigning a physical law."
+    },
+    {
+      "kind": "spring",
+      "seed": 8530,
+      "split": "test",
+      "frames": 24,
+      "visible": 24,
+      "source": "actual synthetic Three.js raster marker centroid; camera moving",
+      "observations": {
+        "horizontalRangePx": 36.92,
+        "verticalRangePx": 1.75,
+        "netHorizontalPx": -30.92,
+        "netVerticalPx": -1.1,
+        "observedVerticalReversals": 0,
+        "areaProxyRange": 0.0053
+      },
+      "description": "The tracked marker moved across about 37 horizontal and 2 vertical pixels; 0 vertical direction changes exceeded the one-pixel threshold. Camera also moved, so this does not identify the physical force by itself.",
+      "next": "Predict the next marker positions with perspective fixed and then from an unseen camera angle. Compare to actual frames before assigning a physical law."
+    },
+    {
+      "kind": "circular",
+      "seed": 1001,
+      "split": "train",
+      "frames": 24,
+      "visible": 24,
+      "source": "actual synthetic Three.js raster marker centroid; camera moving",
+      "observations": {
+        "horizontalRangePx": 16.27,
+        "verticalRangePx": 3.48,
+        "netHorizontalPx": -2.67,
+        "netVerticalPx": -2.78,
+        "observedVerticalReversals": 0,
+        "areaProxyRange": 0.00963
+      },
+      "description": "The tracked marker moved across about 16 horizontal and 3 vertical pixels; 0 vertical direction changes exceeded the one-pixel threshold. Camera also moved, so this does not identify the physical force by itself.",
+      "next": "Predict the next marker positions with perspective fixed and then from an unseen camera angle. Compare to actual frames before assigning a physical law."
+    },
+    {
+      "kind": "circular",
+      "seed": 1194,
+      "split": "train",
+      "frames": 24,
+      "visible": 24,
+      "source": "actual synthetic Three.js raster marker centroid; camera moving",
+      "observations": {
+        "horizontalRangePx": 33,
+        "verticalRangePx": 5.33,
+        "netHorizontalPx": 24.84,
+        "netVerticalPx": -2.46,
+        "observedVerticalReversals": 0,
+        "areaProxyRange": 0.01022
+      },
+      "description": "The tracked marker moved across about 33 horizontal and 5 vertical pixels; 0 vertical direction changes exceeded the one-pixel threshold. Camera also moved, so this does not identify the physical force by itself.",
+      "next": "Predict the next marker positions with perspective fixed and then from an unseen camera angle. Compare to actual frames before assigning a physical law."
+    },
+    {
+      "kind": "circular",
+      "seed": 1387,
+      "split": "train",
+      "frames": 24,
+      "visible": 24,
+      "source": "actual synthetic Three.js raster marker centroid; camera moving",
+      "observations": {
+        "horizontalRangePx": 20.56,
+        "verticalRangePx": 3.08,
+        "netHorizontalPx": -14,
+        "netVerticalPx": -0.75,
+        "observedVerticalReversals": 0,
+        "areaProxyRange": 0.00592
+      },
+      "description": "The tracked marker moved across about 21 horizontal and 3 vertical pixels; 0 vertical direction changes exceeded the one-pixel threshold. Camera also moved, so this does not identify the physical force by itself.",
+      "next": "Predict the next marker positions with perspective fixed and then from an unseen camera angle. Compare to actual frames before assigning a physical law."
+    },
+    {
+      "kind": "circular",
+      "seed": 8301,
+      "split": "test",
+      "frames": 24,
+      "visible": 24,
+      "source": "actual synthetic Three.js raster marker centroid; camera moving",
+      "observations": {
+        "horizontalRangePx": 18.85,
+        "verticalRangePx": 4,
+        "netHorizontalPx": -6.62,
+        "netVerticalPx": -3.46,
+        "observedVerticalReversals": 0,
+        "areaProxyRange": 0.00609
+      },
+      "description": "The tracked marker moved across about 19 horizontal and 4 vertical pixels; 0 vertical direction changes exceeded the one-pixel threshold. Camera also moved, so this does not identify the physical force by itself.",
+      "next": "Predict the next marker positions with perspective fixed and then from an unseen camera angle. Compare to actual frames before assigning a physical law."
+    },
+    {
+      "kind": "circular",
+      "seed": 8530,
+      "split": "test",
+      "frames": 24,
+      "visible": 24,
+      "source": "actual synthetic Three.js raster marker centroid; camera moving",
+      "observations": {
+        "horizontalRangePx": 42.08,
+        "verticalRangePx": 7.25,
+        "netHorizontalPx": -25.58,
+        "netVerticalPx": -4.5,
+        "observedVerticalReversals": 0,
+        "areaProxyRange": 0.00761
+      },
+      "description": "The tracked marker moved across about 42 horizontal and 7 vertical pixels; 0 vertical direction changes exceeded the one-pixel threshold. Camera also moved, so this does not identify the physical force by itself.",
+      "next": "Predict the next marker positions with perspective fixed and then from an unseen camera angle. Compare to actual frames before assigning a physical law."
+    },
+    {
+      "kind": "rolling",
+      "seed": 1001,
+      "split": "train",
+      "frames": 24,
+      "visible": 24,
+      "source": "actual synthetic Three.js raster marker centroid; camera moving",
+      "observations": {
+        "horizontalRangePx": 46.34,
+        "verticalRangePx": 16.7,
+        "netHorizontalPx": -46.34,
+        "netVerticalPx": -16.7,
+        "observedVerticalReversals": 0,
+        "areaProxyRange": 0.00723
+      },
+      "description": "The tracked marker moved across about 46 horizontal and 17 vertical pixels; 0 vertical direction changes exceeded the one-pixel threshold. Camera also moved, so this does not identify the physical force by itself.",
+      "next": "Predict the next marker positions with perspective fixed and then from an unseen camera angle. Compare to actual frames before assigning a physical law."
+    },
+    {
+      "kind": "rolling",
+      "seed": 1194,
+      "split": "train",
+      "frames": 24,
+      "visible": 24,
+      "source": "actual synthetic Three.js raster marker centroid; camera moving",
+      "observations": {
+        "horizontalRangePx": 23.62,
+        "verticalRangePx": 26.79,
+        "netHorizontalPx": 23.62,
+        "netVerticalPx": -26.76,
+        "observedVerticalReversals": 0,
+        "areaProxyRange": 0.01245
+      },
+      "description": "The tracked marker moved across about 24 horizontal and 27 vertical pixels; 0 vertical direction changes exceeded the one-pixel threshold. Camera also moved, so this does not identify the physical force by itself.",
+      "next": "Predict the next marker positions with perspective fixed and then from an unseen camera angle. Compare to actual frames before assigning a physical law."
+    },
+    {
+      "kind": "rolling",
+      "seed": 1387,
+      "split": "train",
+      "frames": 24,
+      "visible": 24,
+      "source": "actual synthetic Three.js raster marker centroid; camera moving",
+      "observations": {
+        "horizontalRangePx": 9.49,
+        "verticalRangePx": 8.45,
+        "netHorizontalPx": -7.09,
+        "netVerticalPx": -8.45,
+        "observedVerticalReversals": 0,
+        "areaProxyRange": 0.00407
+      },
+      "description": "The tracked marker moved across about 9 horizontal and 8 vertical pixels; 0 vertical direction changes exceeded the one-pixel threshold. Camera also moved, so this does not identify the physical force by itself.",
+      "next": "Predict the next marker positions with perspective fixed and then from an unseen camera angle. Compare to actual frames before assigning a physical law."
+    },
+    {
+      "kind": "rolling",
+      "seed": 8301,
+      "split": "test",
+      "frames": 24,
+      "visible": 24,
+      "source": "actual synthetic Three.js raster marker centroid; camera moving",
+      "observations": {
+        "horizontalRangePx": 13.67,
+        "verticalRangePx": 29.16,
+        "netHorizontalPx": 11.78,
+        "netVerticalPx": -29.12,
+        "observedVerticalReversals": 0,
+        "areaProxyRange": 0.01566
+      },
+      "description": "The tracked marker moved across about 14 horizontal and 29 vertical pixels; 0 vertical direction changes exceeded the one-pixel threshold. Camera also moved, so this does not identify the physical force by itself.",
+      "next": "Predict the next marker positions with perspective fixed and then from an unseen camera angle. Compare to actual frames before assigning a physical law."
+    },
+    {
+      "kind": "rolling",
+      "seed": 8530,
+      "split": "test",
+      "frames": 24,
+      "visible": 24,
+      "source": "actual synthetic Three.js raster marker centroid; camera moving",
+      "observations": {
+        "horizontalRangePx": 33.86,
+        "verticalRangePx": 13.96,
+        "netHorizontalPx": -33.56,
+        "netVerticalPx": -13.96,
+        "observedVerticalReversals": 0,
+        "areaProxyRange": 0.00559
+      },
+      "description": "The tracked marker moved across about 34 horizontal and 14 vertical pixels; 0 vertical direction changes exceeded the one-pixel threshold. Camera also moved, so this does not identify the physical force by itself.",
+      "next": "Predict the next marker positions with perspective fixed and then from an unseen camera angle. Compare to actual frames before assigning a physical law."
+    },
+    {
+      "kind": "counterweight",
+      "seed": 1001,
+      "split": "train",
+      "frames": 24,
+      "visible": 24,
+      "source": "actual synthetic Three.js raster marker centroid; camera moving",
+      "observations": {
+        "horizontalRangePx": 2.22,
+        "verticalRangePx": 52.49,
+        "netHorizontalPx": -1.22,
+        "netVerticalPx": -52.49,
+        "observedVerticalReversals": 0,
+        "areaProxyRange": 0.00648
+      },
+      "description": "The tracked marker moved across about 2 horizontal and 52 vertical pixels; 0 vertical direction changes exceeded the one-pixel threshold. Camera also moved, so this does not identify the physical force by itself.",
+      "next": "Predict the next marker positions with perspective fixed and then from an unseen camera angle. Compare to actual frames before assigning a physical law."
+    },
+    {
+      "kind": "counterweight",
+      "seed": 1194,
+      "split": "train",
+      "frames": 24,
+      "visible": 24,
+      "source": "actual synthetic Three.js raster marker centroid; camera moving",
+      "observations": {
+        "horizontalRangePx": 10.08,
+        "verticalRangePx": 47.23,
+        "netHorizontalPx": 10.08,
+        "netVerticalPx": -47.23,
+        "observedVerticalReversals": 0,
+        "areaProxyRange": 0.00447
+      },
+      "description": "The tracked marker moved across about 10 horizontal and 47 vertical pixels; 0 vertical direction changes exceeded the one-pixel threshold. Camera also moved, so this does not identify the physical force by itself.",
+      "next": "Predict the next marker positions with perspective fixed and then from an unseen camera angle. Compare to actual frames before assigning a physical law."
+    },
+    {
+      "kind": "counterweight",
+      "seed": 1387,
+      "split": "train",
+      "frames": 24,
+      "visible": 24,
+      "source": "actual synthetic Three.js raster marker centroid; camera moving",
+      "observations": {
+        "horizontalRangePx": 8.59,
+        "verticalRangePx": 21.6,
+        "netHorizontalPx": 8.5,
+        "netVerticalPx": -21.6,
+        "observedVerticalReversals": 0,
+        "areaProxyRange": 0.00387
+      },
+      "description": "The tracked marker moved across about 9 horizontal and 22 vertical pixels; 0 vertical direction changes exceeded the one-pixel threshold. Camera also moved, so this does not identify the physical force by itself.",
+      "next": "Predict the next marker positions with perspective fixed and then from an unseen camera angle. Compare to actual frames before assigning a physical law."
+    },
+    {
+      "kind": "counterweight",
+      "seed": 8301,
+      "split": "test",
+      "frames": 24,
+      "visible": 24,
+      "source": "actual synthetic Three.js raster marker centroid; camera moving",
+      "observations": {
+        "horizontalRangePx": 10.46,
+        "verticalRangePx": 49.53,
+        "netHorizontalPx": 10.46,
+        "netVerticalPx": -49.53,
+        "observedVerticalReversals": 0,
+        "areaProxyRange": 0.00354
+      },
+      "description": "The tracked marker moved across about 10 horizontal and 50 vertical pixels; 0 vertical direction changes exceeded the one-pixel threshold. Camera also moved, so this does not identify the physical force by itself.",
+      "next": "Predict the next marker positions with perspective fixed and then from an unseen camera angle. Compare to actual frames before assigning a physical law."
+    },
+    {
+      "kind": "counterweight",
+      "seed": 8530,
+      "split": "test",
+      "frames": 24,
+      "visible": 24,
+      "source": "actual synthetic Three.js raster marker centroid; camera moving",
+      "observations": {
+        "horizontalRangePx": 3.4,
+        "verticalRangePx": 38.45,
+        "netHorizontalPx": 3.4,
+        "netVerticalPx": -38.45,
+        "observedVerticalReversals": 0,
+        "areaProxyRange": 0.00648
+      },
+      "description": "The tracked marker moved across about 3 horizontal and 38 vertical pixels; 0 vertical direction changes exceeded the one-pixel threshold. Camera also moved, so this does not identify the physical force by itself.",
+      "next": "Predict the next marker positions with perspective fixed and then from an unseen camera angle. Compare to actual frames before assigning a physical law."
+    },
+    {
+      "kind": "fluid",
+      "seed": 1001,
+      "split": "train",
+      "frames": 24,
+      "visible": 24,
+      "source": "actual synthetic Three.js raster marker centroid; camera moving",
+      "observations": {
+        "horizontalRangePx": 15.55,
+        "verticalRangePx": 5.2,
+        "netHorizontalPx": -15.55,
+        "netVerticalPx": -2.55,
+        "observedVerticalReversals": 8,
+        "areaProxyRange": 0.00547
+      },
+      "description": "The tracked marker moved across about 16 horizontal and 5 vertical pixels; 8 vertical direction changes exceeded the one-pixel threshold. Camera also moved, so this does not identify the physical force by itself.",
+      "next": "Predict the next marker positions with perspective fixed and then from an unseen camera angle. Compare to actual frames before assigning a physical law."
+    },
+    {
+      "kind": "fluid",
+      "seed": 1194,
+      "split": "train",
+      "frames": 24,
+      "visible": 24,
+      "source": "actual synthetic Three.js raster marker centroid; camera moving",
+      "observations": {
+        "horizontalRangePx": 15.93,
+        "verticalRangePx": 4.73,
+        "netHorizontalPx": 15.93,
+        "netVerticalPx": -0.44,
+        "observedVerticalReversals": 3,
+        "areaProxyRange": 0.00681
+      },
+      "description": "The tracked marker moved across about 16 horizontal and 5 vertical pixels; 3 vertical direction changes exceeded the one-pixel threshold. Camera also moved, so this does not identify the physical force by itself.",
+      "next": "Predict the next marker positions with perspective fixed and then from an unseen camera angle. Compare to actual frames before assigning a physical law."
+    },
+    {
+      "kind": "fluid",
+      "seed": 1387,
+      "split": "train",
+      "frames": 24,
+      "visible": 24,
+      "source": "actual synthetic Three.js raster marker centroid; camera moving",
+      "observations": {
+        "horizontalRangePx": 12.1,
+        "verticalRangePx": 7.24,
+        "netHorizontalPx": -11.43,
+        "netVerticalPx": -5.01,
+        "observedVerticalReversals": 10,
+        "areaProxyRange": 0.00534
+      },
+      "description": "The tracked marker moved across about 12 horizontal and 7 vertical pixels; 10 vertical direction changes exceeded the one-pixel threshold. Camera also moved, so this does not identify the physical force by itself.",
+      "next": "Predict the next marker positions with perspective fixed and then from an unseen camera angle. Compare to actual frames before assigning a physical law."
+    },
+    {
+      "kind": "fluid",
+      "seed": 8301,
+      "split": "test",
+      "frames": 24,
+      "visible": 24,
+      "source": "actual synthetic Three.js raster marker centroid; camera moving",
+      "observations": {
+        "horizontalRangePx": 12.59,
+        "verticalRangePx": 3.64,
+        "netHorizontalPx": 12.59,
+        "netVerticalPx": -1.14,
+        "observedVerticalReversals": 3,
+        "areaProxyRange": 0.00405
+      },
+      "description": "The tracked marker moved across about 13 horizontal and 4 vertical pixels; 3 vertical direction changes exceeded the one-pixel threshold. Camera also moved, so this does not identify the physical force by itself.",
+      "next": "Predict the next marker positions with perspective fixed and then from an unseen camera angle. Compare to actual frames before assigning a physical law."
+    },
+    {
+      "kind": "fluid",
+      "seed": 8530,
+      "split": "test",
+      "frames": 24,
+      "visible": 24,
+      "source": "actual synthetic Three.js raster marker centroid; camera moving",
+      "observations": {
+        "horizontalRangePx": 19.07,
+        "verticalRangePx": 6.04,
+        "netHorizontalPx": -19.07,
+        "netVerticalPx": -3.04,
+        "observedVerticalReversals": 10,
+        "areaProxyRange": 0.00461
+      },
+      "description": "The tracked marker moved across about 19 horizontal and 6 vertical pixels; 10 vertical direction changes exceeded the one-pixel threshold. Camera also moved, so this does not identify the physical force by itself.",
+      "next": "Predict the next marker positions with perspective fixed and then from an unseen camera angle. Compare to actual frames before assigning a physical law."
+    },
+    {
+      "kind": "balloon",
+      "seed": 1001,
+      "split": "train",
+      "frames": 24,
+      "visible": 24,
+      "source": "actual synthetic Three.js raster marker centroid; camera moving",
+      "observations": {
+        "horizontalRangePx": 13.23,
+        "verticalRangePx": 73.24,
+        "netHorizontalPx": -13.23,
+        "netVerticalPx": 73.17,
+        "observedVerticalReversals": 0,
+        "areaProxyRange": 0.04449
+      },
+      "description": "The tracked marker moved across about 13 horizontal and 73 vertical pixels; 0 vertical direction changes exceeded the one-pixel threshold. Camera also moved, so this does not identify the physical force by itself.",
+      "next": "Predict the next marker positions with perspective fixed and then from an unseen camera angle. Compare to actual frames before assigning a physical law."
+    },
+    {
+      "kind": "balloon",
+      "seed": 1194,
+      "split": "train",
+      "frames": 24,
+      "visible": 23,
+      "source": "actual synthetic Three.js raster marker centroid; camera moving",
+      "observations": {
+        "horizontalRangePx": 3.37,
+        "verticalRangePx": 62.65,
+        "netHorizontalPx": -1.7,
+        "netVerticalPx": 62.65,
+        "observedVerticalReversals": 0,
+        "areaProxyRange": 0.05358
+      },
+      "description": "The tracked marker moved across about 3 horizontal and 63 vertical pixels; 0 vertical direction changes exceeded the one-pixel threshold. Camera also moved, so this does not identify the physical force by itself.",
+      "next": "Predict the next marker positions with perspective fixed and then from an unseen camera angle. Compare to actual frames before assigning a physical law."
+    },
+    {
+      "kind": "balloon",
+      "seed": 1387,
+      "split": "train",
+      "frames": 24,
+      "visible": 24,
+      "source": "actual synthetic Three.js raster marker centroid; camera moving",
+      "observations": {
+        "horizontalRangePx": 17.16,
+        "verticalRangePx": 51.75,
+        "netHorizontalPx": -17.16,
+        "netVerticalPx": 51.25,
+        "observedVerticalReversals": 0,
+        "areaProxyRange": 0.05428
+      },
+      "description": "The tracked marker moved across about 17 horizontal and 52 vertical pixels; 0 vertical direction changes exceeded the one-pixel threshold. Camera also moved, so this does not identify the physical force by itself.",
+      "next": "Predict the next marker positions with perspective fixed and then from an unseen camera angle. Compare to actual frames before assigning a physical law."
+    },
+    {
+      "kind": "balloon",
+      "seed": 8301,
+      "split": "test",
+      "frames": 24,
+      "visible": 23,
+      "source": "actual synthetic Three.js raster marker centroid; camera moving",
+      "observations": {
+        "horizontalRangePx": 6.38,
+        "verticalRangePx": 65.98,
+        "netHorizontalPx": -6.1,
+        "netVerticalPx": 65.86,
+        "observedVerticalReversals": 0,
+        "areaProxyRange": 0.05142
+      },
+      "description": "The tracked marker moved across about 6 horizontal and 66 vertical pixels; 0 vertical direction changes exceeded the one-pixel threshold. Camera also moved, so this does not identify the physical force by itself.",
+      "next": "Predict the next marker positions with perspective fixed and then from an unseen camera angle. Compare to actual frames before assigning a physical law."
+    },
+    {
+      "kind": "balloon",
+      "seed": 8530,
+      "split": "test",
+      "frames": 24,
+      "visible": 23,
+      "source": "actual synthetic Three.js raster marker centroid; camera moving",
+      "observations": {
+        "horizontalRangePx": 15.56,
+        "verticalRangePx": 60.05,
+        "netHorizontalPx": -15.56,
+        "netVerticalPx": 60.05,
+        "observedVerticalReversals": 0,
+        "areaProxyRange": 0.03231
+      },
+      "description": "The tracked marker moved across about 16 horizontal and 60 vertical pixels; 0 vertical direction changes exceeded the one-pixel threshold. Camera also moved, so this does not identify the physical force by itself.",
+      "next": "Predict the next marker positions with perspective fixed and then from an unseen camera angle. Compare to actual frames before assigning a physical law."
+    },
+    {
+      "kind": "wind",
+      "seed": 1001,
+      "split": "train",
+      "frames": 24,
+      "visible": 24,
+      "source": "actual synthetic Three.js raster marker centroid; camera moving",
+      "observations": {
+        "horizontalRangePx": 27.51,
+        "verticalRangePx": 9.18,
+        "netHorizontalPx": -27.51,
+        "netVerticalPx": -5.31,
+        "observedVerticalReversals": 11,
+        "areaProxyRange": 0.00663
+      },
+      "description": "The tracked marker moved across about 28 horizontal and 9 vertical pixels; 11 vertical direction changes exceeded the one-pixel threshold. Camera also moved, so this does not identify the physical force by itself.",
+      "next": "Predict the next marker positions with perspective fixed and then from an unseen camera angle. Compare to actual frames before assigning a physical law."
+    },
+    {
+      "kind": "wind",
+      "seed": 1194,
+      "split": "train",
+      "frames": 24,
+      "visible": 24,
+      "source": "actual synthetic Three.js raster marker centroid; camera moving",
+      "observations": {
+        "horizontalRangePx": 11.84,
+        "verticalRangePx": 5.98,
+        "netHorizontalPx": 11.75,
+        "netVerticalPx": -3.42,
+        "observedVerticalReversals": 5,
+        "areaProxyRange": 0.00465
+      },
+      "description": "The tracked marker moved across about 12 horizontal and 6 vertical pixels; 5 vertical direction changes exceeded the one-pixel threshold. Camera also moved, so this does not identify the physical force by itself.",
+      "next": "Predict the next marker positions with perspective fixed and then from an unseen camera angle. Compare to actual frames before assigning a physical law."
+    },
+    {
+      "kind": "wind",
+      "seed": 1387,
+      "split": "train",
+      "frames": 24,
+      "visible": 24,
+      "source": "actual synthetic Three.js raster marker centroid; camera moving",
+      "observations": {
+        "horizontalRangePx": 5.1,
+        "verticalRangePx": 8.33,
+        "netHorizontalPx": -4.33,
+        "netVerticalPx": -5.95,
+        "observedVerticalReversals": 11,
+        "areaProxyRange": 0.00364
+      },
+      "description": "The tracked marker moved across about 5 horizontal and 8 vertical pixels; 11 vertical direction changes exceeded the one-pixel threshold. Camera also moved, so this does not identify the physical force by itself.",
+      "next": "Predict the next marker positions with perspective fixed and then from an unseen camera angle. Compare to actual frames before assigning a physical law."
+    },
+    {
+      "kind": "wind",
+      "seed": 8301,
+      "split": "test",
+      "frames": 24,
+      "visible": 24,
+      "source": "actual synthetic Three.js raster marker centroid; camera moving",
+      "observations": {
+        "horizontalRangePx": 10.66,
+        "verticalRangePx": 9.06,
+        "netHorizontalPx": 10.09,
+        "netVerticalPx": -6.79,
+        "observedVerticalReversals": 5,
+        "areaProxyRange": 0.00465
+      },
+      "description": "The tracked marker moved across about 11 horizontal and 9 vertical pixels; 5 vertical direction changes exceeded the one-pixel threshold. Camera also moved, so this does not identify the physical force by itself.",
+      "next": "Predict the next marker positions with perspective fixed and then from an unseen camera angle. Compare to actual frames before assigning a physical law."
+    },
+    {
+      "kind": "wind",
+      "seed": 8530,
+      "split": "test",
+      "frames": 24,
+      "visible": 24,
+      "source": "actual synthetic Three.js raster marker centroid; camera moving",
+      "observations": {
+        "horizontalRangePx": 9.9,
+        "verticalRangePx": 9.5,
+        "netHorizontalPx": -9.9,
+        "netVerticalPx": -9.42,
+        "observedVerticalReversals": 8,
+        "areaProxyRange": 0.00473
+      },
+      "description": "The tracked marker moved across about 10 horizontal and 9 vertical pixels; 8 vertical direction changes exceeded the one-pixel threshold. Camera also moved, so this does not identify the physical force by itself.",
+      "next": "Predict the next marker positions with perspective fixed and then from an unseen camera angle. Compare to actual frames before assigning a physical law."
+    },
+    {
+      "kind": "collision",
+      "seed": 15201,
+      "split": "ood",
+      "frames": 24,
+      "visible": 24,
+      "source": "actual synthetic Three.js raster marker centroid; camera moving",
+      "observations": {
+        "horizontalRangePx": 17,
+        "verticalRangePx": 2.79,
+        "netHorizontalPx": 14.86,
+        "netVerticalPx": -0.57,
+        "observedVerticalReversals": 0,
+        "areaProxyRange": 0.00531
+      },
+      "description": "The tracked marker moved across about 17 horizontal and 3 vertical pixels; 0 vertical direction changes exceeded the one-pixel threshold. Camera also moved, so this does not identify the physical force by itself.",
+      "next": "Predict the next marker positions with perspective fixed and then from an unseen camera angle. Compare to actual frames before assigning a physical law."
+    },
+    {
+      "kind": "collision",
+      "seed": 15508,
+      "split": "ood",
+      "frames": 24,
+      "visible": 24,
+      "source": "actual synthetic Three.js raster marker centroid; camera moving",
+      "observations": {
+        "horizontalRangePx": 14.67,
+        "verticalRangePx": 3.42,
+        "netHorizontalPx": 14.67,
+        "netVerticalPx": -1.92,
+        "observedVerticalReversals": 0,
+        "areaProxyRange": 0.00549
+      },
+      "description": "The tracked marker moved across about 15 horizontal and 3 vertical pixels; 0 vertical direction changes exceeded the one-pixel threshold. Camera also moved, so this does not identify the physical force by itself.",
+      "next": "Predict the next marker positions with perspective fixed and then from an unseen camera angle. Compare to actual frames before assigning a physical law."
+    },
+    {
+      "kind": "particles",
+      "seed": 15201,
+      "split": "ood",
+      "frames": 24,
+      "visible": 24,
+      "source": "actual synthetic Three.js raster marker centroid; camera moving",
+      "observations": {
+        "horizontalRangePx": 16.77,
+        "verticalRangePx": 1.15,
+        "netHorizontalPx": 16.77,
+        "netVerticalPx": 0.65,
+        "observedVerticalReversals": 0,
+        "areaProxyRange": 0.00501
+      },
+      "description": "The tracked marker moved across about 17 horizontal and 1 vertical pixels; 0 vertical direction changes exceeded the one-pixel threshold. Camera also moved, so this does not identify the physical force by itself.",
+      "next": "Predict the next marker positions with perspective fixed and then from an unseen camera angle. Compare to actual frames before assigning a physical law."
+    },
+    {
+      "kind": "particles",
+      "seed": 15508,
+      "split": "ood",
+      "frames": 24,
+      "visible": 24,
+      "source": "actual synthetic Three.js raster marker centroid; camera moving",
+      "observations": {
+        "horizontalRangePx": 13.24,
+        "verticalRangePx": 0.6,
+        "netHorizontalPx": 12.74,
+        "netVerticalPx": -0.06,
+        "observedVerticalReversals": 0,
+        "areaProxyRange": 0.00421
+      },
+      "description": "The tracked marker moved across about 13 horizontal and 1 vertical pixels; 0 vertical direction changes exceeded the one-pixel threshold. Camera also moved, so this does not identify the physical force by itself.",
+      "next": "Predict the next marker positions with perspective fixed and then from an unseen camera angle. Compare to actual frames before assigning a physical law."
+    },
+    {
+      "kind": "ballDrop",
+      "seed": 15201,
+      "split": "ood",
+      "frames": 24,
+      "visible": 24,
+      "source": "actual synthetic Three.js raster marker centroid; camera moving",
+      "observations": {
+        "horizontalRangePx": 0.22,
+        "verticalRangePx": 58.44,
+        "netHorizontalPx": -0.09,
+        "netVerticalPx": -58.21,
+        "observedVerticalReversals": 2,
+        "areaProxyRange": 0.00394
+      },
+      "description": "The tracked marker moved across about 0 horizontal and 58 vertical pixels; 2 vertical direction changes exceeded the one-pixel threshold. Camera also moved, so this does not identify the physical force by itself.",
+      "next": "Predict the next marker positions with perspective fixed and then from an unseen camera angle. Compare to actual frames before assigning a physical law."
+    },
+    {
+      "kind": "ballDrop",
+      "seed": 15508,
+      "split": "ood",
+      "frames": 24,
+      "visible": 24,
+      "source": "actual synthetic Three.js raster marker centroid; camera moving",
+      "observations": {
+        "horizontalRangePx": 0.26,
+        "verticalRangePx": 27.44,
+        "netHorizontalPx": -0.19,
+        "netVerticalPx": -27.32,
+        "observedVerticalReversals": 0,
+        "areaProxyRange": 0.00202
+      },
+      "description": "The tracked marker moved across about 0 horizontal and 27 vertical pixels; 0 vertical direction changes exceeded the one-pixel threshold. Camera also moved, so this does not identify the physical force by itself.",
+      "next": "Predict the next marker positions with perspective fixed and then from an unseen camera angle. Compare to actual frames before assigning a physical law."
+    }
+  ],
+  "candidate": {
+    "version": "experimental-view-motion-adapter-v1",
+    "teacher": {
+      "e": [
+        [
+          0.0009079133148891766,
+          -0.01296464853533877,
+          0.07511437128673772,
+          -0.33811497886854025,
+          -0.024100009616258782,
+          -0.1812367596429974
+        ],
+        [
+          0.07480537150701375,
+          0.26928961686166575,
+          -0.16278894658281898,
+          0.4736733154537662,
+          0.30904380245714724,
+          -0.004066825307268492
+        ],
+        [
+          0.11875661264107014,
+          0.10866852137095045,
+          -0.16905577034387412,
+          0.19758122963257949,
+          0.0869286845090645,
+          -0.6021360593549382
+        ],
+        [
+          -0.08645028054645515,
+          0.032405475985419624,
+          0.0176418775868661,
+          -0.46265881364588407,
+          0.7426923932735426,
+          -0.14254405389048494
+        ],
+        [
+          0.030844143163067436,
+          -0.03863342380588094,
+          -0.20352508010801323,
+          0.715679923403356,
+          0.49634035749018984,
+          -0.27728137189036167
+        ],
+        [
+          -0.06821011173328949,
+          -0.15468698962868258,
+          -0.05142905893155483,
+          0.25609368212646566,
+          -0.20431090475929906,
+          0.12267062941779637
+        ],
+        [
+          0.0742508231063375,
+          0.4691203370987831,
+          0.03090788801599597,
+          -0.05655231455448323,
+          -0.19171080313639535,
+          -0.5450029956054938
+        ],
+        [
+          -0.014085688566078393,
+          -0.4658293859746095,
+          0.007307607463839446,
+          -0.18513913458116313,
+          0.2780901172057003,
+          0.519637110682237
+        ]
+      ],
+      "eb": [
+        0.0962948538998031,
+        -0.22184404057310741,
+        -0.00008653785348018666,
+        -0.007820071031036211,
+        -0.14641555434661382,
+        0.02027395591365071,
+        0.13693384566572325,
+        -0.06582029941243016
+      ],
+      "t": [
+        [
+          0.0007766912866774413,
+          -0.012844405345805356,
+          0.07508530477799134,
+          -0.3382375400032802,
+          -0.024321718648897945,
+          -0.18142735202095434
+        ],
+        [
+          0.07511864945480454,
+          0.2687112013185217,
+          -0.1627380680821381,
+          0.47387412993022354,
+          0.30932926215338596,
+          -0.0037619924430187146
+        ],
+        [
+          0.11861467392177395,
+          0.10842507107492542,
+          -0.16910143071576839,
+          0.19728659840137588,
+          0.08651548707902694,
+          -0.6024699450428183
+        ],
+        [
+          -0.08635777594849149,
+          0.032682789365030204,
+          0.01760462082825141,
+          -0.4624012255195249,
+          0.74265992164593,
+          -0.14240860531171673
+        ],
+        [
+          0.03118790749343794,
+          -0.038465333800806446,
+          -0.20358897434105164,
+          0.7155561593478312,
+          0.4961118926687797,
+          -0.2773668899098575
+        ],
+        [
+          -0.0682073256470956,
+          -0.15443480277122942,
+          -0.05145499641546894,
+          0.25600244433058184,
+          -0.20440172973727433,
+          0.12258683994362986
+        ],
+        [
+          0.07431380562530113,
+          0.4680895315367068,
+          0.030992568493671227,
+          -0.05622308112048643,
+          -0.19147161493425954,
+          -0.5447294172177601
+        ],
+        [
+          -0.014037149250523724,
+          -0.4646358495689362,
+          0.0072159172441417915,
+          -0.18512899190202703,
+          0.27795168866489195,
+          0.5195827245357606
+        ]
+      ],
+      "tb": [
+        0.09594669655536112,
+        -0.22124508810075816,
+        -0.0006144339153048049,
+        -0.0075462373020225675,
+        -0.14649428422923202,
+        0.02011630525731139,
+        0.1374959861413292,
+        -0.06595025352014447
+      ],
+      "p": [
+        [
+          0.012363482538462367,
+          -0.2108386654691074,
+          0.08159344451392865,
+          0.07931851508937435,
+          -0.053629231449594805,
+          0.08995197389267538,
+          0.011531210552872581,
+          0.011760447716999972,
+          -0.03616886785686548,
+          -0.03540469389147645,
+          -0.03401424917189702
+        ],
+        [
+          -0.13761162779416133,
+          0.23969394909394884,
+          0.022960222712146705,
+          0.05804068270696803,
+          0.20251171221464062,
+          0.07125428738173795,
+          0.152884015077808,
+          -0.09069170896312097,
+          0.012302409283045337,
+          0.011592494401192267,
+          0.009254375748784715
+        ],
+        [
+          0.06398051649750838,
+          0.018451000472563563,
+          0.1521057206880154,
+          0.06523139163469652,
+          0.15697712147409254,
+          0.03244454601819346,
+          0.09660122985216975,
+          -0.2117702621095334,
+          -0.057884116186823216,
+          -0.05831469586944691,
+          -0.05888634123687014
+        ],
+        [
+          0.019590330695002527,
+          -0.001222741959680221,
+          -0.05708851961282809,
+          0.27342632040107095,
+          0.09626713850922748,
+          0.022216086003764287,
+          -0.02137586002169635,
+          0.212509320363367,
+          -0.00038164257422081414,
+          0.0012030275938369704,
+          0.0030932040293412924
+        ],
+        [
+          -0.12695325146129982,
+          0.24751442374874652,
+          0.22544989086588463,
+          -0.007777786202281337,
+          0.34497968285221414,
+          -0.04945769608999566,
+          -0.06469031547411848,
+          0.0699576646434971,
+          0.02855458525357382,
+          0.027801884346715447,
+          0.026273816718616873
+        ],
+        [
+          -0.07109339750520575,
+          -0.07531314186299011,
+          0.014746507219447615,
+          -0.061318656829879886,
+          0.00011064182222845924,
+          0.05040462816380675,
+          -0.12984066799100474,
+          -0.043322156806187166,
+          -0.07404402212810421,
+          -0.0745180122418909,
+          -0.07497835749952363
+        ],
+        [
+          0.03227674953666002,
+          0.0031998323059421606,
+          0.2368278996648917,
+          -0.05294067705079291,
+          0.026614891924190243,
+          -0.16735697090348856,
+          0.27056935810140265,
+          -0.3283084576673108,
+          0.02103650078350637,
+          0.02099351920448832,
+          0.020382261183112503
+        ],
+        [
+          -0.11100973175503426,
+          -0.2069356556080712,
+          -0.18647573232252634,
+          0.02549780936340863,
+          0.008186634245239676,
+          -0.028193553641150976,
+          -0.3091315543164161,
+          0.30917467912959706,
+          0.044432326379232515,
+          0.04476800121376708,
+          0.04598565068394752
+        ]
+      ],
+      "pb": [
+        -0.0547131312798373,
+        0.15743392905006146,
+        -0.028822473403808946,
+        -0.005151076954195423,
+        0.08785454315338402,
+        0.08462934291115778,
+        -0.0002228663655320601,
+        -0.005774249421140551
+      ],
+      "d": [
+        [
+          -0.0948274334426176,
+          0.10424324611351618,
+          0.06114384113147121,
+          -0.04371270159516479,
+          -0.1014991059432373,
+          -0.03636421807375129,
+          0.12874460422473946,
+          -0.06940166778987185
+        ],
+        [
+          -0.0797760148649038,
+          0.18536207914401856,
+          0.2373490362940079,
+          -0.05951624578471654,
+          0.020924268318376987,
+          -0.13117838616316096,
+          0.563097224595954,
+          -0.44586716696897616
+        ],
+        [
+          -0.02147780776769399,
+          -0.06538606298490542,
+          -0.04959810524991682,
+          0.02451284810939104,
+          -0.2506631669318768,
+          -0.0033911361411885486,
+          -0.07307226897815408,
+          -0.04548474064876464
+        ],
+        [
+          -0.27539918702492205,
+          0.3165492980598709,
+          0.028847789172233282,
+          -0.47271907048420014,
+          0.6694166427073245,
+          0.24597278412160178,
+          -0.1385288729187887,
+          -0.05606158257694995
+        ],
+        [
+          -0.014450792460562897,
+          0.29053922850658076,
+          -0.08166830799684302,
+          0.7401483137179015,
+          0.49819419047583025,
+          -0.20992861041187041,
+          -0.21318036737705515,
+          0.27095407040761516
+        ],
+        [
+          -0.3047915541244323,
+          0.25438510448944773,
+          -0.42060222587491747,
+          -0.1697438859736242,
+          -0.16066603325126588,
+          0.1221159237123557,
+          -0.3644005019307089,
+          0.24507222709580007
+        ]
+      ],
+      "db": [
+        0.4978777733637839,
+        0.4252228469438309,
+        0.12656122693272714,
+        0.1702322062346848,
+        0.22618135215126509,
+        0.40199808946501
+      ]
+    },
+    "actions": [
+      1,
+      2,
+      4
+    ],
+    "state": "three normalized pixel centroid/size features, and three finite-difference features; action horizon in captured frames",
+    "parent": "experimental existing single math teacher weights, not same state semantics"
+  },
+  "renderAudit": {
+    "status": "ok",
+    "three": "187",
+    "gpu": "ANGLE (Apple, ANGLE Metal Renderer: Apple M1, Unspecified Version)",
+    "results": [
+      {
+        "kind": "pendulum",
+        "frames": 9,
+        "nonblank": 9,
+        "distinct": 9
+      },
+      {
+        "kind": "spring",
+        "frames": 9,
+        "nonblank": 9,
+        "distinct": 9
+      },
+      {
+        "kind": "circular",
+        "frames": 9,
+        "nonblank": 9,
+        "distinct": 9
+      },
+      {
+        "kind": "rolling",
+        "frames": 9,
+        "nonblank": 9,
+        "distinct": 9
+      },
+      {
+        "kind": "counterweight",
+        "frames": 9,
+        "nonblank": 9,
+        "distinct": 9
+      },
+      {
+        "kind": "collision",
+        "frames": 9,
+        "nonblank": 9,
+        "distinct": 9
+      },
+      {
+        "kind": "fluid",
+        "frames": 9,
+        "nonblank": 9,
+        "distinct": 9
+      },
+      {
+        "kind": "particles",
+        "frames": 9,
+        "nonblank": 9,
+        "distinct": 9
+      },
+      {
+        "kind": "balloon",
+        "frames": 9,
+        "nonblank": 9,
+        "distinct": 9
+      },
+      {
+        "kind": "wind",
+        "frames": 9,
+        "nonblank": 9,
+        "distinct": 9
+      },
+      {
+        "kind": "ballDrop",
+        "frames": 9,
+        "nonblank": 9,
+        "distinct": 6
+      }
+    ],
+    "totalFrames": 99
+  },
+  "promotion": "rejected; simple motion baseline better",
+  "scope": "actual M1 Three.js rendered camera pixel centroid features, from synthetic scenes; experimental adaptation of same teacher parameter shapes to observation semantics, not general vision or production teacher update"
+}

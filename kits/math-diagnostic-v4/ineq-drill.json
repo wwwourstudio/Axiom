@@ -1,0 +1,890 @@
+[
+  {
+    "id": "ineq-drill-square-completion-11",
+    "family": "square-completion",
+    "statement": "∀ x y : Int, 2*11*x*y ≤ (11*x)^2+y^2",
+    "split": "train"
+  },
+  {
+    "id": "ineq-drill-cauchy-2d-11",
+    "family": "cauchy-2d",
+    "statement": "∀ x y u v : Int, (11*x*u+y*v)^2 ≤ ((11*x)^2+y^2)*(u^2+v^2)",
+    "split": "train"
+  },
+  {
+    "id": "ineq-drill-cauchy-3d-11",
+    "family": "cauchy-3d",
+    "statement": "∀ x y z u v w : Int, (11*x*u+y*v+z*w)^2 ≤ ((11*x)^2+y^2+z^2)*(u^2+v^2+w^2)",
+    "split": "train"
+  },
+  {
+    "id": "ineq-drill-square-monotonic-11",
+    "family": "square-monotonic",
+    "statement": "∀ a b : Int, 0 ≤ a+11 → a ≤ b → (a+11)^2 ≤ (b+11)^2",
+    "split": "train"
+  },
+  {
+    "id": "ineq-drill-quadratic-11",
+    "family": "quadratic",
+    "statement": "∀ x : Int, 0 ≤ x^2-2*11*x+11^2",
+    "split": "train"
+  },
+  {
+    "id": "ineq-drill-square-completion-12",
+    "family": "square-completion",
+    "statement": "∀ x y : Int, 2*12*x*y ≤ (12*x)^2+y^2",
+    "split": "train"
+  },
+  {
+    "id": "ineq-drill-cauchy-2d-12",
+    "family": "cauchy-2d",
+    "statement": "∀ x y u v : Int, (12*x*u+y*v)^2 ≤ ((12*x)^2+y^2)*(u^2+v^2)",
+    "split": "train"
+  },
+  {
+    "id": "ineq-drill-cauchy-3d-12",
+    "family": "cauchy-3d",
+    "statement": "∀ x y z u v w : Int, (12*x*u+y*v+z*w)^2 ≤ ((12*x)^2+y^2+z^2)*(u^2+v^2+w^2)",
+    "split": "train"
+  },
+  {
+    "id": "ineq-drill-square-monotonic-12",
+    "family": "square-monotonic",
+    "statement": "∀ a b : Int, 0 ≤ a+12 → a ≤ b → (a+12)^2 ≤ (b+12)^2",
+    "split": "train"
+  },
+  {
+    "id": "ineq-drill-quadratic-12",
+    "family": "quadratic",
+    "statement": "∀ x : Int, 0 ≤ x^2-2*12*x+12^2",
+    "split": "train"
+  },
+  {
+    "id": "ineq-drill-square-completion-13",
+    "family": "square-completion",
+    "statement": "∀ x y : Int, 2*13*x*y ≤ (13*x)^2+y^2",
+    "split": "train"
+  },
+  {
+    "id": "ineq-drill-cauchy-2d-13",
+    "family": "cauchy-2d",
+    "statement": "∀ x y u v : Int, (13*x*u+y*v)^2 ≤ ((13*x)^2+y^2)*(u^2+v^2)",
+    "split": "train"
+  },
+  {
+    "id": "ineq-drill-cauchy-3d-13",
+    "family": "cauchy-3d",
+    "statement": "∀ x y z u v w : Int, (13*x*u+y*v+z*w)^2 ≤ ((13*x)^2+y^2+z^2)*(u^2+v^2+w^2)",
+    "split": "train"
+  },
+  {
+    "id": "ineq-drill-square-monotonic-13",
+    "family": "square-monotonic",
+    "statement": "∀ a b : Int, 0 ≤ a+13 → a ≤ b → (a+13)^2 ≤ (b+13)^2",
+    "split": "train"
+  },
+  {
+    "id": "ineq-drill-quadratic-13",
+    "family": "quadratic",
+    "statement": "∀ x : Int, 0 ≤ x^2-2*13*x+13^2",
+    "split": "train"
+  },
+  {
+    "id": "ineq-drill-square-completion-14",
+    "family": "square-completion",
+    "statement": "∀ x y : Int, 2*14*x*y ≤ (14*x)^2+y^2",
+    "split": "train"
+  },
+  {
+    "id": "ineq-drill-cauchy-2d-14",
+    "family": "cauchy-2d",
+    "statement": "∀ x y u v : Int, (14*x*u+y*v)^2 ≤ ((14*x)^2+y^2)*(u^2+v^2)",
+    "split": "train"
+  },
+  {
+    "id": "ineq-drill-cauchy-3d-14",
+    "family": "cauchy-3d",
+    "statement": "∀ x y z u v w : Int, (14*x*u+y*v+z*w)^2 ≤ ((14*x)^2+y^2+z^2)*(u^2+v^2+w^2)",
+    "split": "train"
+  },
+  {
+    "id": "ineq-drill-square-monotonic-14",
+    "family": "square-monotonic",
+    "statement": "∀ a b : Int, 0 ≤ a+14 → a ≤ b → (a+14)^2 ≤ (b+14)^2",
+    "split": "train"
+  },
+  {
+    "id": "ineq-drill-quadratic-14",
+    "family": "quadratic",
+    "statement": "∀ x : Int, 0 ≤ x^2-2*14*x+14^2",
+    "split": "train"
+  },
+  {
+    "id": "ineq-drill-square-completion-15",
+    "family": "square-completion",
+    "statement": "∀ x y : Int, 2*15*x*y ≤ (15*x)^2+y^2",
+    "split": "train"
+  },
+  {
+    "id": "ineq-drill-cauchy-2d-15",
+    "family": "cauchy-2d",
+    "statement": "∀ x y u v : Int, (15*x*u+y*v)^2 ≤ ((15*x)^2+y^2)*(u^2+v^2)",
+    "split": "train"
+  },
+  {
+    "id": "ineq-drill-cauchy-3d-15",
+    "family": "cauchy-3d",
+    "statement": "∀ x y z u v w : Int, (15*x*u+y*v+z*w)^2 ≤ ((15*x)^2+y^2+z^2)*(u^2+v^2+w^2)",
+    "split": "train"
+  },
+  {
+    "id": "ineq-drill-square-monotonic-15",
+    "family": "square-monotonic",
+    "statement": "∀ a b : Int, 0 ≤ a+15 → a ≤ b → (a+15)^2 ≤ (b+15)^2",
+    "split": "train"
+  },
+  {
+    "id": "ineq-drill-quadratic-15",
+    "family": "quadratic",
+    "statement": "∀ x : Int, 0 ≤ x^2-2*15*x+15^2",
+    "split": "train"
+  },
+  {
+    "id": "ineq-drill-square-completion-16",
+    "family": "square-completion",
+    "statement": "∀ x y : Int, 2*16*x*y ≤ (16*x)^2+y^2",
+    "split": "train"
+  },
+  {
+    "id": "ineq-drill-cauchy-2d-16",
+    "family": "cauchy-2d",
+    "statement": "∀ x y u v : Int, (16*x*u+y*v)^2 ≤ ((16*x)^2+y^2)*(u^2+v^2)",
+    "split": "train"
+  },
+  {
+    "id": "ineq-drill-cauchy-3d-16",
+    "family": "cauchy-3d",
+    "statement": "∀ x y z u v w : Int, (16*x*u+y*v+z*w)^2 ≤ ((16*x)^2+y^2+z^2)*(u^2+v^2+w^2)",
+    "split": "train"
+  },
+  {
+    "id": "ineq-drill-square-monotonic-16",
+    "family": "square-monotonic",
+    "statement": "∀ a b : Int, 0 ≤ a+16 → a ≤ b → (a+16)^2 ≤ (b+16)^2",
+    "split": "train"
+  },
+  {
+    "id": "ineq-drill-quadratic-16",
+    "family": "quadratic",
+    "statement": "∀ x : Int, 0 ≤ x^2-2*16*x+16^2",
+    "split": "train"
+  },
+  {
+    "id": "ineq-drill-square-completion-17",
+    "family": "square-completion",
+    "statement": "∀ x y : Int, 2*17*x*y ≤ (17*x)^2+y^2",
+    "split": "train"
+  },
+  {
+    "id": "ineq-drill-cauchy-2d-17",
+    "family": "cauchy-2d",
+    "statement": "∀ x y u v : Int, (17*x*u+y*v)^2 ≤ ((17*x)^2+y^2)*(u^2+v^2)",
+    "split": "train"
+  },
+  {
+    "id": "ineq-drill-cauchy-3d-17",
+    "family": "cauchy-3d",
+    "statement": "∀ x y z u v w : Int, (17*x*u+y*v+z*w)^2 ≤ ((17*x)^2+y^2+z^2)*(u^2+v^2+w^2)",
+    "split": "train"
+  },
+  {
+    "id": "ineq-drill-square-monotonic-17",
+    "family": "square-monotonic",
+    "statement": "∀ a b : Int, 0 ≤ a+17 → a ≤ b → (a+17)^2 ≤ (b+17)^2",
+    "split": "train"
+  },
+  {
+    "id": "ineq-drill-quadratic-17",
+    "family": "quadratic",
+    "statement": "∀ x : Int, 0 ≤ x^2-2*17*x+17^2",
+    "split": "train"
+  },
+  {
+    "id": "ineq-drill-square-completion-18",
+    "family": "square-completion",
+    "statement": "∀ x y : Int, 2*18*x*y ≤ (18*x)^2+y^2",
+    "split": "train"
+  },
+  {
+    "id": "ineq-drill-cauchy-2d-18",
+    "family": "cauchy-2d",
+    "statement": "∀ x y u v : Int, (18*x*u+y*v)^2 ≤ ((18*x)^2+y^2)*(u^2+v^2)",
+    "split": "train"
+  },
+  {
+    "id": "ineq-drill-cauchy-3d-18",
+    "family": "cauchy-3d",
+    "statement": "∀ x y z u v w : Int, (18*x*u+y*v+z*w)^2 ≤ ((18*x)^2+y^2+z^2)*(u^2+v^2+w^2)",
+    "split": "train"
+  },
+  {
+    "id": "ineq-drill-square-monotonic-18",
+    "family": "square-monotonic",
+    "statement": "∀ a b : Int, 0 ≤ a+18 → a ≤ b → (a+18)^2 ≤ (b+18)^2",
+    "split": "train"
+  },
+  {
+    "id": "ineq-drill-quadratic-18",
+    "family": "quadratic",
+    "statement": "∀ x : Int, 0 ≤ x^2-2*18*x+18^2",
+    "split": "train"
+  },
+  {
+    "id": "ineq-drill-square-completion-19",
+    "family": "square-completion",
+    "statement": "∀ x y : Int, 2*19*x*y ≤ (19*x)^2+y^2",
+    "split": "train"
+  },
+  {
+    "id": "ineq-drill-cauchy-2d-19",
+    "family": "cauchy-2d",
+    "statement": "∀ x y u v : Int, (19*x*u+y*v)^2 ≤ ((19*x)^2+y^2)*(u^2+v^2)",
+    "split": "train"
+  },
+  {
+    "id": "ineq-drill-cauchy-3d-19",
+    "family": "cauchy-3d",
+    "statement": "∀ x y z u v w : Int, (19*x*u+y*v+z*w)^2 ≤ ((19*x)^2+y^2+z^2)*(u^2+v^2+w^2)",
+    "split": "train"
+  },
+  {
+    "id": "ineq-drill-square-monotonic-19",
+    "family": "square-monotonic",
+    "statement": "∀ a b : Int, 0 ≤ a+19 → a ≤ b → (a+19)^2 ≤ (b+19)^2",
+    "split": "train"
+  },
+  {
+    "id": "ineq-drill-quadratic-19",
+    "family": "quadratic",
+    "statement": "∀ x : Int, 0 ≤ x^2-2*19*x+19^2",
+    "split": "train"
+  },
+  {
+    "id": "ineq-drill-square-completion-20",
+    "family": "square-completion",
+    "statement": "∀ x y : Int, 2*20*x*y ≤ (20*x)^2+y^2",
+    "split": "train"
+  },
+  {
+    "id": "ineq-drill-cauchy-2d-20",
+    "family": "cauchy-2d",
+    "statement": "∀ x y u v : Int, (20*x*u+y*v)^2 ≤ ((20*x)^2+y^2)*(u^2+v^2)",
+    "split": "train"
+  },
+  {
+    "id": "ineq-drill-cauchy-3d-20",
+    "family": "cauchy-3d",
+    "statement": "∀ x y z u v w : Int, (20*x*u+y*v+z*w)^2 ≤ ((20*x)^2+y^2+z^2)*(u^2+v^2+w^2)",
+    "split": "train"
+  },
+  {
+    "id": "ineq-drill-square-monotonic-20",
+    "family": "square-monotonic",
+    "statement": "∀ a b : Int, 0 ≤ a+20 → a ≤ b → (a+20)^2 ≤ (b+20)^2",
+    "split": "train"
+  },
+  {
+    "id": "ineq-drill-quadratic-20",
+    "family": "quadratic",
+    "statement": "∀ x : Int, 0 ≤ x^2-2*20*x+20^2",
+    "split": "train"
+  },
+  {
+    "id": "ineq-drill-square-completion-21",
+    "family": "square-completion",
+    "statement": "∀ x y : Int, 2*21*x*y ≤ (21*x)^2+y^2",
+    "split": "train"
+  },
+  {
+    "id": "ineq-drill-cauchy-2d-21",
+    "family": "cauchy-2d",
+    "statement": "∀ x y u v : Int, (21*x*u+y*v)^2 ≤ ((21*x)^2+y^2)*(u^2+v^2)",
+    "split": "train"
+  },
+  {
+    "id": "ineq-drill-cauchy-3d-21",
+    "family": "cauchy-3d",
+    "statement": "∀ x y z u v w : Int, (21*x*u+y*v+z*w)^2 ≤ ((21*x)^2+y^2+z^2)*(u^2+v^2+w^2)",
+    "split": "train"
+  },
+  {
+    "id": "ineq-drill-square-monotonic-21",
+    "family": "square-monotonic",
+    "statement": "∀ a b : Int, 0 ≤ a+21 → a ≤ b → (a+21)^2 ≤ (b+21)^2",
+    "split": "train"
+  },
+  {
+    "id": "ineq-drill-quadratic-21",
+    "family": "quadratic",
+    "statement": "∀ x : Int, 0 ≤ x^2-2*21*x+21^2",
+    "split": "train"
+  },
+  {
+    "id": "ineq-drill-square-completion-22",
+    "family": "square-completion",
+    "statement": "∀ x y : Int, 2*22*x*y ≤ (22*x)^2+y^2",
+    "split": "train"
+  },
+  {
+    "id": "ineq-drill-cauchy-2d-22",
+    "family": "cauchy-2d",
+    "statement": "∀ x y u v : Int, (22*x*u+y*v)^2 ≤ ((22*x)^2+y^2)*(u^2+v^2)",
+    "split": "train"
+  },
+  {
+    "id": "ineq-drill-cauchy-3d-22",
+    "family": "cauchy-3d",
+    "statement": "∀ x y z u v w : Int, (22*x*u+y*v+z*w)^2 ≤ ((22*x)^2+y^2+z^2)*(u^2+v^2+w^2)",
+    "split": "train"
+  },
+  {
+    "id": "ineq-drill-square-monotonic-22",
+    "family": "square-monotonic",
+    "statement": "∀ a b : Int, 0 ≤ a+22 → a ≤ b → (a+22)^2 ≤ (b+22)^2",
+    "split": "train"
+  },
+  {
+    "id": "ineq-drill-quadratic-22",
+    "family": "quadratic",
+    "statement": "∀ x : Int, 0 ≤ x^2-2*22*x+22^2",
+    "split": "train"
+  },
+  {
+    "id": "ineq-drill-square-completion-23",
+    "family": "square-completion",
+    "statement": "∀ x y : Int, 2*23*x*y ≤ (23*x)^2+y^2",
+    "split": "validation"
+  },
+  {
+    "id": "ineq-drill-cauchy-2d-23",
+    "family": "cauchy-2d",
+    "statement": "∀ x y u v : Int, (23*x*u+y*v)^2 ≤ ((23*x)^2+y^2)*(u^2+v^2)",
+    "split": "validation"
+  },
+  {
+    "id": "ineq-drill-cauchy-3d-23",
+    "family": "cauchy-3d",
+    "statement": "∀ x y z u v w : Int, (23*x*u+y*v+z*w)^2 ≤ ((23*x)^2+y^2+z^2)*(u^2+v^2+w^2)",
+    "split": "validation"
+  },
+  {
+    "id": "ineq-drill-square-monotonic-23",
+    "family": "square-monotonic",
+    "statement": "∀ a b : Int, 0 ≤ a+23 → a ≤ b → (a+23)^2 ≤ (b+23)^2",
+    "split": "validation"
+  },
+  {
+    "id": "ineq-drill-quadratic-23",
+    "family": "quadratic",
+    "statement": "∀ x : Int, 0 ≤ x^2-2*23*x+23^2",
+    "split": "validation"
+  },
+  {
+    "id": "ineq-drill-square-completion-24",
+    "family": "square-completion",
+    "statement": "∀ x y : Int, 2*24*x*y ≤ (24*x)^2+y^2",
+    "split": "validation"
+  },
+  {
+    "id": "ineq-drill-cauchy-2d-24",
+    "family": "cauchy-2d",
+    "statement": "∀ x y u v : Int, (24*x*u+y*v)^2 ≤ ((24*x)^2+y^2)*(u^2+v^2)",
+    "split": "validation"
+  },
+  {
+    "id": "ineq-drill-cauchy-3d-24",
+    "family": "cauchy-3d",
+    "statement": "∀ x y z u v w : Int, (24*x*u+y*v+z*w)^2 ≤ ((24*x)^2+y^2+z^2)*(u^2+v^2+w^2)",
+    "split": "validation"
+  },
+  {
+    "id": "ineq-drill-square-monotonic-24",
+    "family": "square-monotonic",
+    "statement": "∀ a b : Int, 0 ≤ a+24 → a ≤ b → (a+24)^2 ≤ (b+24)^2",
+    "split": "validation"
+  },
+  {
+    "id": "ineq-drill-quadratic-24",
+    "family": "quadratic",
+    "statement": "∀ x : Int, 0 ≤ x^2-2*24*x+24^2",
+    "split": "validation"
+  },
+  {
+    "id": "ineq-drill-square-completion-25",
+    "family": "square-completion",
+    "statement": "∀ x y : Int, 2*25*x*y ≤ (25*x)^2+y^2",
+    "split": "validation"
+  },
+  {
+    "id": "ineq-drill-cauchy-2d-25",
+    "family": "cauchy-2d",
+    "statement": "∀ x y u v : Int, (25*x*u+y*v)^2 ≤ ((25*x)^2+y^2)*(u^2+v^2)",
+    "split": "validation"
+  },
+  {
+    "id": "ineq-drill-cauchy-3d-25",
+    "family": "cauchy-3d",
+    "statement": "∀ x y z u v w : Int, (25*x*u+y*v+z*w)^2 ≤ ((25*x)^2+y^2+z^2)*(u^2+v^2+w^2)",
+    "split": "validation"
+  },
+  {
+    "id": "ineq-drill-square-monotonic-25",
+    "family": "square-monotonic",
+    "statement": "∀ a b : Int, 0 ≤ a+25 → a ≤ b → (a+25)^2 ≤ (b+25)^2",
+    "split": "validation"
+  },
+  {
+    "id": "ineq-drill-quadratic-25",
+    "family": "quadratic",
+    "statement": "∀ x : Int, 0 ≤ x^2-2*25*x+25^2",
+    "split": "validation"
+  },
+  {
+    "id": "ineq-drill-square-completion-26",
+    "family": "square-completion",
+    "statement": "∀ x y : Int, 2*26*x*y ≤ (26*x)^2+y^2",
+    "split": "validation"
+  },
+  {
+    "id": "ineq-drill-cauchy-2d-26",
+    "family": "cauchy-2d",
+    "statement": "∀ x y u v : Int, (26*x*u+y*v)^2 ≤ ((26*x)^2+y^2)*(u^2+v^2)",
+    "split": "validation"
+  },
+  {
+    "id": "ineq-drill-cauchy-3d-26",
+    "family": "cauchy-3d",
+    "statement": "∀ x y z u v w : Int, (26*x*u+y*v+z*w)^2 ≤ ((26*x)^2+y^2+z^2)*(u^2+v^2+w^2)",
+    "split": "validation"
+  },
+  {
+    "id": "ineq-drill-square-monotonic-26",
+    "family": "square-monotonic",
+    "statement": "∀ a b : Int, 0 ≤ a+26 → a ≤ b → (a+26)^2 ≤ (b+26)^2",
+    "split": "validation"
+  },
+  {
+    "id": "ineq-drill-quadratic-26",
+    "family": "quadratic",
+    "statement": "∀ x : Int, 0 ≤ x^2-2*26*x+26^2",
+    "split": "validation"
+  },
+  {
+    "id": "ineq-drill-square-completion-27",
+    "family": "square-completion",
+    "statement": "∀ x y : Int, 2*27*x*y ≤ (27*x)^2+y^2",
+    "split": "test"
+  },
+  {
+    "id": "ineq-drill-cauchy-2d-27",
+    "family": "cauchy-2d",
+    "statement": "∀ x y u v : Int, (27*x*u+y*v)^2 ≤ ((27*x)^2+y^2)*(u^2+v^2)",
+    "split": "test"
+  },
+  {
+    "id": "ineq-drill-cauchy-3d-27",
+    "family": "cauchy-3d",
+    "statement": "∀ x y z u v w : Int, (27*x*u+y*v+z*w)^2 ≤ ((27*x)^2+y^2+z^2)*(u^2+v^2+w^2)",
+    "split": "test"
+  },
+  {
+    "id": "ineq-drill-square-monotonic-27",
+    "family": "square-monotonic",
+    "statement": "∀ a b : Int, 0 ≤ a+27 → a ≤ b → (a+27)^2 ≤ (b+27)^2",
+    "split": "test"
+  },
+  {
+    "id": "ineq-drill-quadratic-27",
+    "family": "quadratic",
+    "statement": "∀ x : Int, 0 ≤ x^2-2*27*x+27^2",
+    "split": "test"
+  },
+  {
+    "id": "ineq-drill-square-completion-28",
+    "family": "square-completion",
+    "statement": "∀ x y : Int, 2*28*x*y ≤ (28*x)^2+y^2",
+    "split": "test"
+  },
+  {
+    "id": "ineq-drill-cauchy-2d-28",
+    "family": "cauchy-2d",
+    "statement": "∀ x y u v : Int, (28*x*u+y*v)^2 ≤ ((28*x)^2+y^2)*(u^2+v^2)",
+    "split": "test"
+  },
+  {
+    "id": "ineq-drill-cauchy-3d-28",
+    "family": "cauchy-3d",
+    "statement": "∀ x y z u v w : Int, (28*x*u+y*v+z*w)^2 ≤ ((28*x)^2+y^2+z^2)*(u^2+v^2+w^2)",
+    "split": "test"
+  },
+  {
+    "id": "ineq-drill-square-monotonic-28",
+    "family": "square-monotonic",
+    "statement": "∀ a b : Int, 0 ≤ a+28 → a ≤ b → (a+28)^2 ≤ (b+28)^2",
+    "split": "test"
+  },
+  {
+    "id": "ineq-drill-quadratic-28",
+    "family": "quadratic",
+    "statement": "∀ x : Int, 0 ≤ x^2-2*28*x+28^2",
+    "split": "test"
+  },
+  {
+    "id": "ineq-drill-square-completion-29",
+    "family": "square-completion",
+    "statement": "∀ x y : Int, 2*29*x*y ≤ (29*x)^2+y^2",
+    "split": "test"
+  },
+  {
+    "id": "ineq-drill-cauchy-2d-29",
+    "family": "cauchy-2d",
+    "statement": "∀ x y u v : Int, (29*x*u+y*v)^2 ≤ ((29*x)^2+y^2)*(u^2+v^2)",
+    "split": "test"
+  },
+  {
+    "id": "ineq-drill-cauchy-3d-29",
+    "family": "cauchy-3d",
+    "statement": "∀ x y z u v w : Int, (29*x*u+y*v+z*w)^2 ≤ ((29*x)^2+y^2+z^2)*(u^2+v^2+w^2)",
+    "split": "test"
+  },
+  {
+    "id": "ineq-drill-square-monotonic-29",
+    "family": "square-monotonic",
+    "statement": "∀ a b : Int, 0 ≤ a+29 → a ≤ b → (a+29)^2 ≤ (b+29)^2",
+    "split": "test"
+  },
+  {
+    "id": "ineq-drill-quadratic-29",
+    "family": "quadratic",
+    "statement": "∀ x : Int, 0 ≤ x^2-2*29*x+29^2",
+    "split": "test"
+  },
+  {
+    "id": "ineq-drill-square-completion-30",
+    "family": "square-completion",
+    "statement": "∀ x y : Int, 2*30*x*y ≤ (30*x)^2+y^2",
+    "split": "test"
+  },
+  {
+    "id": "ineq-drill-cauchy-2d-30",
+    "family": "cauchy-2d",
+    "statement": "∀ x y u v : Int, (30*x*u+y*v)^2 ≤ ((30*x)^2+y^2)*(u^2+v^2)",
+    "split": "test"
+  },
+  {
+    "id": "ineq-drill-cauchy-3d-30",
+    "family": "cauchy-3d",
+    "statement": "∀ x y z u v w : Int, (30*x*u+y*v+z*w)^2 ≤ ((30*x)^2+y^2+z^2)*(u^2+v^2+w^2)",
+    "split": "test"
+  },
+  {
+    "id": "ineq-drill-square-monotonic-30",
+    "family": "square-monotonic",
+    "statement": "∀ a b : Int, 0 ≤ a+30 → a ≤ b → (a+30)^2 ≤ (b+30)^2",
+    "split": "test"
+  },
+  {
+    "id": "ineq-drill-quadratic-30",
+    "family": "quadratic",
+    "statement": "∀ x : Int, 0 ≤ x^2-2*30*x+30^2",
+    "split": "test"
+  },
+  {
+    "id": "ineq-square-completion-2",
+    "family": "square-completion",
+    "statement": "∀ x y : Int, 2*2*x*y ≤ (2*x)^2+y^2",
+    "reference": "intro x y; have h := Int.sq_nonneg (2*x-y); grind",
+    "split": "retake"
+  },
+  {
+    "id": "ineq-cauchy-2d-2",
+    "family": "cauchy-2d",
+    "statement": "∀ x y u v : Int, (2*x*u+y*v)^2 ≤ ((2*x)^2+y^2)*(u^2+v^2)",
+    "reference": "intro x y u v; have h := Int.sq_nonneg (2*x*v-y*u); grind",
+    "split": "retake"
+  },
+  {
+    "id": "ineq-cauchy-3d-2",
+    "family": "cauchy-3d",
+    "statement": "∀ x y z u v w : Int, (2*x*u+y*v+z*w)^2 ≤ ((2*x)^2+y^2+z^2)*(u^2+v^2+w^2)",
+    "reference": "intro x y z u v w; have h1 := Int.sq_nonneg (y*w-z*v); have h2 := Int.sq_nonneg (z*u-2*x*w); have h3 := Int.sq_nonneg (2*x*v-y*u); grind",
+    "split": "retake"
+  },
+  {
+    "id": "ineq-triangle-squared-2",
+    "family": "triangle-squared",
+    "statement": "∀ x y : Int, (2*x+y)^2 ≤ 2*((2*x)^2+y^2)",
+    "reference": "intro x y; have h := Int.sq_nonneg (2*x-y); grind",
+    "split": "retake"
+  },
+  {
+    "id": "ineq-square-monotonic-2",
+    "family": "square-monotonic",
+    "statement": "∀ a b : Int, 0 ≤ a+2 → a ≤ b → (a+2)^2 ≤ (b+2)^2",
+    "reference": "intro a b ha hab; have h : 0 ≤ (b-a)*(b+a+2*2) := Int.mul_nonneg (by omega) (by omega); grind",
+    "split": "retake"
+  },
+  {
+    "id": "ineq-quadratic-2",
+    "family": "quadratic",
+    "statement": "∀ x : Int, 0 ≤ x^2-2*2*x+2^2",
+    "reference": "intro x; have h := Int.sq_nonneg (x-2); grind",
+    "split": "retake"
+  },
+  {
+    "id": "ineq-square-completion-3",
+    "family": "square-completion",
+    "statement": "∀ x y : Int, 2*3*x*y ≤ (3*x)^2+y^2",
+    "reference": "intro x y; have h := Int.sq_nonneg (3*x-y); grind",
+    "split": "retake"
+  },
+  {
+    "id": "ineq-cauchy-2d-3",
+    "family": "cauchy-2d",
+    "statement": "∀ x y u v : Int, (3*x*u+y*v)^2 ≤ ((3*x)^2+y^2)*(u^2+v^2)",
+    "reference": "intro x y u v; have h := Int.sq_nonneg (3*x*v-y*u); grind",
+    "split": "retake"
+  },
+  {
+    "id": "ineq-cauchy-3d-3",
+    "family": "cauchy-3d",
+    "statement": "∀ x y z u v w : Int, (3*x*u+y*v+z*w)^2 ≤ ((3*x)^2+y^2+z^2)*(u^2+v^2+w^2)",
+    "reference": "intro x y z u v w; have h1 := Int.sq_nonneg (y*w-z*v); have h2 := Int.sq_nonneg (z*u-3*x*w); have h3 := Int.sq_nonneg (3*x*v-y*u); grind",
+    "split": "retake"
+  },
+  {
+    "id": "ineq-triangle-squared-3",
+    "family": "triangle-squared",
+    "statement": "∀ x y : Int, (3*x+y)^2 ≤ 2*((3*x)^2+y^2)",
+    "reference": "intro x y; have h := Int.sq_nonneg (3*x-y); grind",
+    "split": "retake"
+  },
+  {
+    "id": "ineq-square-monotonic-3",
+    "family": "square-monotonic",
+    "statement": "∀ a b : Int, 0 ≤ a+3 → a ≤ b → (a+3)^2 ≤ (b+3)^2",
+    "reference": "intro a b ha hab; have h : 0 ≤ (b-a)*(b+a+2*3) := Int.mul_nonneg (by omega) (by omega); grind",
+    "split": "retake"
+  },
+  {
+    "id": "ineq-quadratic-3",
+    "family": "quadratic",
+    "statement": "∀ x : Int, 0 ≤ x^2-2*3*x+3^2",
+    "reference": "intro x; have h := Int.sq_nonneg (x-3); grind",
+    "split": "retake"
+  },
+  {
+    "id": "ineq-square-completion-5",
+    "family": "square-completion",
+    "statement": "∀ x y : Int, 2*5*x*y ≤ (5*x)^2+y^2",
+    "reference": "intro x y; have h := Int.sq_nonneg (5*x-y); grind",
+    "split": "retake"
+  },
+  {
+    "id": "ineq-cauchy-2d-5",
+    "family": "cauchy-2d",
+    "statement": "∀ x y u v : Int, (5*x*u+y*v)^2 ≤ ((5*x)^2+y^2)*(u^2+v^2)",
+    "reference": "intro x y u v; have h := Int.sq_nonneg (5*x*v-y*u); grind",
+    "split": "retake"
+  },
+  {
+    "id": "ineq-cauchy-3d-5",
+    "family": "cauchy-3d",
+    "statement": "∀ x y z u v w : Int, (5*x*u+y*v+z*w)^2 ≤ ((5*x)^2+y^2+z^2)*(u^2+v^2+w^2)",
+    "reference": "intro x y z u v w; have h1 := Int.sq_nonneg (y*w-z*v); have h2 := Int.sq_nonneg (z*u-5*x*w); have h3 := Int.sq_nonneg (5*x*v-y*u); grind",
+    "split": "retake"
+  },
+  {
+    "id": "ineq-triangle-squared-5",
+    "family": "triangle-squared",
+    "statement": "∀ x y : Int, (5*x+y)^2 ≤ 2*((5*x)^2+y^2)",
+    "reference": "intro x y; have h := Int.sq_nonneg (5*x-y); grind",
+    "split": "retake"
+  },
+  {
+    "id": "ineq-square-monotonic-5",
+    "family": "square-monotonic",
+    "statement": "∀ a b : Int, 0 ≤ a+5 → a ≤ b → (a+5)^2 ≤ (b+5)^2",
+    "reference": "intro a b ha hab; have h : 0 ≤ (b-a)*(b+a+2*5) := Int.mul_nonneg (by omega) (by omega); grind",
+    "split": "retake"
+  },
+  {
+    "id": "ineq-quadratic-5",
+    "family": "quadratic",
+    "statement": "∀ x : Int, 0 ≤ x^2-2*5*x+5^2",
+    "reference": "intro x; have h := Int.sq_nonneg (x-5); grind",
+    "split": "retake"
+  },
+  {
+    "id": "ineq-square-completion-7",
+    "family": "square-completion",
+    "statement": "∀ x y : Int, 2*7*x*y ≤ (7*x)^2+y^2",
+    "reference": "intro x y; have h := Int.sq_nonneg (7*x-y); grind",
+    "split": "retake"
+  },
+  {
+    "id": "ineq-cauchy-2d-7",
+    "family": "cauchy-2d",
+    "statement": "∀ x y u v : Int, (7*x*u+y*v)^2 ≤ ((7*x)^2+y^2)*(u^2+v^2)",
+    "reference": "intro x y u v; have h := Int.sq_nonneg (7*x*v-y*u); grind",
+    "split": "retake"
+  },
+  {
+    "id": "ineq-cauchy-3d-7",
+    "family": "cauchy-3d",
+    "statement": "∀ x y z u v w : Int, (7*x*u+y*v+z*w)^2 ≤ ((7*x)^2+y^2+z^2)*(u^2+v^2+w^2)",
+    "reference": "intro x y z u v w; have h1 := Int.sq_nonneg (y*w-z*v); have h2 := Int.sq_nonneg (z*u-7*x*w); have h3 := Int.sq_nonneg (7*x*v-y*u); grind",
+    "split": "retake"
+  },
+  {
+    "id": "ineq-triangle-squared-7",
+    "family": "triangle-squared",
+    "statement": "∀ x y : Int, (7*x+y)^2 ≤ 2*((7*x)^2+y^2)",
+    "reference": "intro x y; have h := Int.sq_nonneg (7*x-y); grind",
+    "split": "retake"
+  },
+  {
+    "id": "ineq-square-monotonic-7",
+    "family": "square-monotonic",
+    "statement": "∀ a b : Int, 0 ≤ a+7 → a ≤ b → (a+7)^2 ≤ (b+7)^2",
+    "reference": "intro a b ha hab; have h : 0 ≤ (b-a)*(b+a+2*7) := Int.mul_nonneg (by omega) (by omega); grind",
+    "split": "retake"
+  },
+  {
+    "id": "ineq-quadratic-7",
+    "family": "quadratic",
+    "statement": "∀ x : Int, 0 ≤ x^2-2*7*x+7^2",
+    "reference": "intro x; have h := Int.sq_nonneg (x-7); grind",
+    "split": "retake"
+  },
+  {
+    "id": "ineq-fresh-square-completion-41",
+    "family": "square-completion",
+    "statement": "∀ a b : Int, 2*a*41*b ≤ a^2+(41*b)^2",
+    "split": "fresh"
+  },
+  {
+    "id": "ineq-fresh-cauchy-2d-41",
+    "family": "cauchy-2d",
+    "statement": "∀ a b c d : Int, (a*c+41*b*d)^2 ≤ (a^2+(41*b)^2)*(c^2+d^2)",
+    "split": "fresh"
+  },
+  {
+    "id": "ineq-fresh-triangle-41",
+    "family": "triangle",
+    "statement": "∀ a b : Int, (a+41*b)^2 ≤ 2*(a^2+(41*b)^2)",
+    "split": "fresh"
+  },
+  {
+    "id": "ineq-fresh-quadratic-41",
+    "family": "quadratic",
+    "statement": "∀ x : Int, 0 ≤ (41*x)^2-2*41*x+1",
+    "split": "fresh"
+  },
+  {
+    "id": "ineq-fresh-square-monotonic-41",
+    "family": "square-monotonic",
+    "statement": "∀ a b : Int, 0 ≤ a-41 → a ≤ b → (a-41)^2 ≤ (b-41)^2",
+    "split": "fresh"
+  },
+  {
+    "id": "ineq-fresh-square-completion-42",
+    "family": "square-completion",
+    "statement": "∀ a b : Int, 2*a*42*b ≤ a^2+(42*b)^2",
+    "split": "fresh"
+  },
+  {
+    "id": "ineq-fresh-cauchy-2d-42",
+    "family": "cauchy-2d",
+    "statement": "∀ a b c d : Int, (a*c+42*b*d)^2 ≤ (a^2+(42*b)^2)*(c^2+d^2)",
+    "split": "fresh"
+  },
+  {
+    "id": "ineq-fresh-triangle-42",
+    "family": "triangle",
+    "statement": "∀ a b : Int, (a+42*b)^2 ≤ 2*(a^2+(42*b)^2)",
+    "split": "fresh"
+  },
+  {
+    "id": "ineq-fresh-quadratic-42",
+    "family": "quadratic",
+    "statement": "∀ x : Int, 0 ≤ (42*x)^2-2*42*x+1",
+    "split": "fresh"
+  },
+  {
+    "id": "ineq-fresh-square-monotonic-42",
+    "family": "square-monotonic",
+    "statement": "∀ a b : Int, 0 ≤ a-42 → a ≤ b → (a-42)^2 ≤ (b-42)^2",
+    "split": "fresh"
+  },
+  {
+    "id": "ineq-fresh-square-completion-43",
+    "family": "square-completion",
+    "statement": "∀ a b : Int, 2*a*43*b ≤ a^2+(43*b)^2",
+    "split": "fresh"
+  },
+  {
+    "id": "ineq-fresh-cauchy-2d-43",
+    "family": "cauchy-2d",
+    "statement": "∀ a b c d : Int, (a*c+43*b*d)^2 ≤ (a^2+(43*b)^2)*(c^2+d^2)",
+    "split": "fresh"
+  },
+  {
+    "id": "ineq-fresh-triangle-43",
+    "family": "triangle",
+    "statement": "∀ a b : Int, (a+43*b)^2 ≤ 2*(a^2+(43*b)^2)",
+    "split": "fresh"
+  },
+  {
+    "id": "ineq-fresh-quadratic-43",
+    "family": "quadratic",
+    "statement": "∀ x : Int, 0 ≤ (43*x)^2-2*43*x+1",
+    "split": "fresh"
+  },
+  {
+    "id": "ineq-fresh-square-monotonic-43",
+    "family": "square-monotonic",
+    "statement": "∀ a b : Int, 0 ≤ a-43 → a ≤ b → (a-43)^2 ≤ (b-43)^2",
+    "split": "fresh"
+  },
+  {
+    "id": "ineq-fresh-square-completion-44",
+    "family": "square-completion",
+    "statement": "∀ a b : Int, 2*a*44*b ≤ a^2+(44*b)^2",
+    "split": "fresh"
+  },
+  {
+    "id": "ineq-fresh-cauchy-2d-44",
+    "family": "cauchy-2d",
+    "statement": "∀ a b c d : Int, (a*c+44*b*d)^2 ≤ (a^2+(44*b)^2)*(c^2+d^2)",
+    "split": "fresh"
+  },
+  {
+    "id": "ineq-fresh-triangle-44",
+    "family": "triangle",
+    "statement": "∀ a b : Int, (a+44*b)^2 ≤ 2*(a^2+(44*b)^2)",
+    "split": "fresh"
+  },
+  {
+    "id": "ineq-fresh-quadratic-44",
+    "family": "quadratic",
+    "statement": "∀ x : Int, 0 ≤ (44*x)^2-2*44*x+1",
+    "split": "fresh"
+  },
+  {
+    "id": "ineq-fresh-square-monotonic-44",
+    "family": "square-monotonic",
+    "statement": "∀ a b : Int, 0 ≤ a-44 → a ≤ b → (a-44)^2 ≤ (b-44)^2",
+    "split": "fresh"
+  }
+]

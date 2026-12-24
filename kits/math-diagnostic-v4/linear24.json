@@ -1,0 +1,170 @@
+[
+  {
+    "id": "linear-01",
+    "family": "matrix-associativity",
+    "statement": "∀ a b c d e f g h i j k l : Int, ((((a)*(e)+(b)*(g)))*(i)+(((a)*(f)+(b)*(h)))*(k))=((a)*(((e)*(i)+(f)*(k)))+(b)*(((g)*(i)+(h)*(k))))",
+    "reference": "intros; grind",
+    "split": "fresh"
+  },
+  {
+    "id": "linear-02",
+    "family": "matrix-associativity",
+    "statement": "∀ a b c d e f g h i j k l : Int, ((((a)*(e)+(b)*(g)))*(j)+(((a)*(f)+(b)*(h)))*(l))=((a)*(((e)*(j)+(f)*(l)))+(b)*(((g)*(j)+(h)*(l))))",
+    "reference": "intros; grind",
+    "split": "fresh"
+  },
+  {
+    "id": "linear-03",
+    "family": "matrix-associativity",
+    "statement": "∀ a b c d e f g h i j k l : Int, ((((c)*(e)+(d)*(g)))*(i)+(((c)*(f)+(d)*(h)))*(k))=((c)*(((e)*(i)+(f)*(k)))+(d)*(((g)*(i)+(h)*(k))))",
+    "reference": "intros; grind",
+    "split": "fresh"
+  },
+  {
+    "id": "linear-04",
+    "family": "matrix-associativity",
+    "statement": "∀ a b c d e f g h i j k l : Int, ((((c)*(e)+(d)*(g)))*(j)+(((c)*(f)+(d)*(h)))*(l))=((c)*(((e)*(j)+(f)*(l)))+(d)*(((g)*(j)+(h)*(l))))",
+    "reference": "intros; grind",
+    "split": "fresh"
+  },
+  {
+    "id": "linear-05",
+    "family": "adjugate",
+    "statement": "∀ a b c d : Int, ((a)*(d)+(b)*(-c))=((a)*(d)-(b)*(c))",
+    "reference": "intros; grind",
+    "split": "fresh"
+  },
+  {
+    "id": "linear-06",
+    "family": "adjugate",
+    "statement": "∀ a b c d : Int, ((a)*(-b)+(b)*(a))=0",
+    "reference": "intros; grind",
+    "split": "fresh"
+  },
+  {
+    "id": "linear-07",
+    "family": "adjugate",
+    "statement": "∀ a b c d : Int, ((c)*(d)+(d)*(-c))=0",
+    "reference": "intros; grind",
+    "split": "fresh"
+  },
+  {
+    "id": "linear-08",
+    "family": "adjugate",
+    "statement": "∀ a b c d : Int, ((c)*(-b)+(d)*(a))=((a)*(d)-(b)*(c))",
+    "reference": "intros; grind",
+    "split": "fresh"
+  },
+  {
+    "id": "linear-09",
+    "family": "determinant-product",
+    "statement": "∀ a b c d e f g h : Int, ((((a)*(e)+(b)*(g)))*(((c)*(f)+(d)*(h)))-(((a)*(f)+(b)*(h)))*(((c)*(e)+(d)*(g))))=((a)*(d)-(b)*(c))*((e)*(h)-(f)*(g))",
+    "reference": "intros; grind",
+    "split": "fresh"
+  },
+  {
+    "id": "linear-10",
+    "family": "determinant-product",
+    "statement": "∀ a b c d e f g h : Int, ((((e)*(a)+(f)*(c)))*(((g)*(b)+(h)*(d)))-(((e)*(b)+(f)*(d)))*(((g)*(a)+(h)*(c))))=((a)*(d)-(b)*(c))*((e)*(h)-(f)*(g))",
+    "reference": "intros; grind",
+    "split": "fresh"
+  },
+  {
+    "id": "linear-11",
+    "family": "determinant-product",
+    "statement": "∀ a b c d e f g h : Int, ((((a)*(e)+(c)*(g)))*(((b)*(f)+(d)*(h)))-(((a)*(f)+(c)*(h)))*(((b)*(e)+(d)*(g))))=((a)*(d)-(b)*(c))*((e)*(h)-(f)*(g))",
+    "reference": "intros; grind",
+    "split": "fresh"
+  },
+  {
+    "id": "linear-12",
+    "family": "determinant-product",
+    "statement": "∀ a b c d k : Int, ((k*a)*(d)-(k*b)*(c))=k*((a)*(d)-(b)*(c))",
+    "reference": "intros; grind",
+    "split": "fresh"
+  },
+  {
+    "id": "linear-13",
+    "family": "trace",
+    "statement": "∀ a b c d e f g h : Int, ((a)*(e)+(b)*(g))+((c)*(f)+(d)*(h))=((e)*(a)+(f)*(c))+((g)*(b)+(h)*(d))",
+    "reference": "intros; grind",
+    "split": "fresh"
+  },
+  {
+    "id": "linear-14",
+    "family": "trace",
+    "statement": "∀ a b c d e f g h k : Int, (k*a+e)+(k*d+h)=k*(a+d)+(e+h)",
+    "reference": "intros; grind",
+    "split": "fresh"
+  },
+  {
+    "id": "linear-15",
+    "family": "trace",
+    "statement": "∀ a b c d : Int, (a*a+b*c)+(c*b+d*d)=a^2+2*b*c+d^2",
+    "reference": "intros; grind",
+    "split": "fresh"
+  },
+  {
+    "id": "linear-16",
+    "family": "trace",
+    "statement": "∀ a b c d e f g h : Int, (((a)*(e)+(b)*(g)))+(((c)*(f)+(d)*(h)))-(((e)*(a)+(f)*(c)))-(((g)*(b)+(h)*(d)))=0",
+    "reference": "intros; grind",
+    "split": "fresh"
+  },
+  {
+    "id": "linear-17",
+    "family": "gram",
+    "statement": "∀ x y u v : Int, (x^2+y^2)*(u^2+v^2)-(x*u+y*v)^2=(x*v-y*u)^2",
+    "reference": "intros; grind",
+    "split": "fresh"
+  },
+  {
+    "id": "linear-18",
+    "family": "gram",
+    "statement": "∀ x y z u v w : Int, (x^2+y^2+z^2)*(u^2+v^2+w^2)-(x*u+y*v+z*w)^2=(y*w-z*v)^2+(z*u-x*w)^2+(x*v-y*u)^2",
+    "reference": "intros; grind",
+    "split": "fresh"
+  },
+  {
+    "id": "linear-19",
+    "family": "gram",
+    "statement": "∀ x y z u v w : Int, (x+u)^2+(y+v)^2+(z+w)^2+(x-u)^2+(y-v)^2+(z-w)^2=2*(x^2+y^2+z^2+u^2+v^2+w^2)",
+    "reference": "intros; grind",
+    "split": "fresh"
+  },
+  {
+    "id": "linear-20",
+    "family": "gram",
+    "statement": "∀ x y z u v w : Int, x*(y*w-z*v)+y*(z*u-x*w)+z*(x*v-y*u)=0",
+    "reference": "intros; grind",
+    "split": "fresh"
+  },
+  {
+    "id": "linear-21",
+    "family": "determinant-3x3",
+    "statement": "∀ a b c d e f g h i : Int, ((d)*((b)*(i)-(c)*(h))-(e)*((a)*(i)-(c)*(g))+(f)*((a)*(h)-(b)*(g)))=-((a)*((e)*(i)-(f)*(h))-(b)*((d)*(i)-(f)*(g))+(c)*((d)*(h)-(e)*(g)))",
+    "reference": "intros; grind",
+    "split": "fresh"
+  },
+  {
+    "id": "linear-22",
+    "family": "determinant-3x3",
+    "statement": "∀ a b c d e f g h i k : Int, ((a+k*d)*((e)*(i)-(f)*(h))-(b+k*e)*((d)*(i)-(f)*(g))+(c+k*f)*((d)*(h)-(e)*(g)))=((a)*((e)*(i)-(f)*(h))-(b)*((d)*(i)-(f)*(g))+(c)*((d)*(h)-(e)*(g)))",
+    "reference": "intros; grind",
+    "split": "fresh"
+  },
+  {
+    "id": "linear-23",
+    "family": "determinant-3x3",
+    "statement": "∀ a b c d e f g h i k : Int, ((a)*((k*e)*(i)-(k*f)*(h))-(b)*((k*d)*(i)-(k*f)*(g))+(c)*((k*d)*(h)-(k*e)*(g)))=k*((a)*((e)*(i)-(f)*(h))-(b)*((d)*(i)-(f)*(g))+(c)*((d)*(h)-(e)*(g)))",
+    "reference": "intros; grind",
+    "split": "fresh"
+  },
+  {
+    "id": "linear-24",
+    "family": "determinant-3x3",
+    "statement": "∀ a b c d e f : Int, ((a)*((e)*(c)-(f)*(b))-(b)*((d)*(c)-(f)*(a))+(c)*((d)*(b)-(e)*(a)))=0",
+    "reference": "intros; grind",
+    "split": "fresh"
+  }
+]

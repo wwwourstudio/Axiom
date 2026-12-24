@@ -1,0 +1,170 @@
+[
+  {
+    "id": "ineq-square-completion-2",
+    "family": "square-completion",
+    "statement": "∀ x y : Int, 2*2*x*y ≤ (2*x)^2+y^2",
+    "reference": "intro x y; have h := Int.sq_nonneg (2*x-y); grind",
+    "split": "fresh"
+  },
+  {
+    "id": "ineq-cauchy-2d-2",
+    "family": "cauchy-2d",
+    "statement": "∀ x y u v : Int, (2*x*u+y*v)^2 ≤ ((2*x)^2+y^2)*(u^2+v^2)",
+    "reference": "intro x y u v; have h := Int.sq_nonneg (2*x*v-y*u); grind",
+    "split": "fresh"
+  },
+  {
+    "id": "ineq-cauchy-3d-2",
+    "family": "cauchy-3d",
+    "statement": "∀ x y z u v w : Int, (2*x*u+y*v+z*w)^2 ≤ ((2*x)^2+y^2+z^2)*(u^2+v^2+w^2)",
+    "reference": "intro x y z u v w; have h1 := Int.sq_nonneg (y*w-z*v); have h2 := Int.sq_nonneg (z*u-2*x*w); have h3 := Int.sq_nonneg (2*x*v-y*u); grind",
+    "split": "fresh"
+  },
+  {
+    "id": "ineq-triangle-squared-2",
+    "family": "triangle-squared",
+    "statement": "∀ x y : Int, (2*x+y)^2 ≤ 2*((2*x)^2+y^2)",
+    "reference": "intro x y; have h := Int.sq_nonneg (2*x-y); grind",
+    "split": "fresh"
+  },
+  {
+    "id": "ineq-square-monotonic-2",
+    "family": "square-monotonic",
+    "statement": "∀ a b : Int, 0 ≤ a+2 → a ≤ b → (a+2)^2 ≤ (b+2)^2",
+    "reference": "intro a b ha hab; have h : 0 ≤ (b-a)*(b+a+2*2) := Int.mul_nonneg (by omega) (by omega); grind",
+    "split": "fresh"
+  },
+  {
+    "id": "ineq-quadratic-2",
+    "family": "quadratic",
+    "statement": "∀ x : Int, 0 ≤ x^2-2*2*x+2^2",
+    "reference": "intro x; have h := Int.sq_nonneg (x-2); grind",
+    "split": "fresh"
+  },
+  {
+    "id": "ineq-square-completion-3",
+    "family": "square-completion",
+    "statement": "∀ x y : Int, 2*3*x*y ≤ (3*x)^2+y^2",
+    "reference": "intro x y; have h := Int.sq_nonneg (3*x-y); grind",
+    "split": "fresh"
+  },
+  {
+    "id": "ineq-cauchy-2d-3",
+    "family": "cauchy-2d",
+    "statement": "∀ x y u v : Int, (3*x*u+y*v)^2 ≤ ((3*x)^2+y^2)*(u^2+v^2)",
+    "reference": "intro x y u v; have h := Int.sq_nonneg (3*x*v-y*u); grind",
+    "split": "fresh"
+  },
+  {
+    "id": "ineq-cauchy-3d-3",
+    "family": "cauchy-3d",
+    "statement": "∀ x y z u v w : Int, (3*x*u+y*v+z*w)^2 ≤ ((3*x)^2+y^2+z^2)*(u^2+v^2+w^2)",
+    "reference": "intro x y z u v w; have h1 := Int.sq_nonneg (y*w-z*v); have h2 := Int.sq_nonneg (z*u-3*x*w); have h3 := Int.sq_nonneg (3*x*v-y*u); grind",
+    "split": "fresh"
+  },
+  {
+    "id": "ineq-triangle-squared-3",
+    "family": "triangle-squared",
+    "statement": "∀ x y : Int, (3*x+y)^2 ≤ 2*((3*x)^2+y^2)",
+    "reference": "intro x y; have h := Int.sq_nonneg (3*x-y); grind",
+    "split": "fresh"
+  },
+  {
+    "id": "ineq-square-monotonic-3",
+    "family": "square-monotonic",
+    "statement": "∀ a b : Int, 0 ≤ a+3 → a ≤ b → (a+3)^2 ≤ (b+3)^2",
+    "reference": "intro a b ha hab; have h : 0 ≤ (b-a)*(b+a+2*3) := Int.mul_nonneg (by omega) (by omega); grind",
+    "split": "fresh"
+  },
+  {
+    "id": "ineq-quadratic-3",
+    "family": "quadratic",
+    "statement": "∀ x : Int, 0 ≤ x^2-2*3*x+3^2",
+    "reference": "intro x; have h := Int.sq_nonneg (x-3); grind",
+    "split": "fresh"
+  },
+  {
+    "id": "ineq-square-completion-5",
+    "family": "square-completion",
+    "statement": "∀ x y : Int, 2*5*x*y ≤ (5*x)^2+y^2",
+    "reference": "intro x y; have h := Int.sq_nonneg (5*x-y); grind",
+    "split": "fresh"
+  },
+  {
+    "id": "ineq-cauchy-2d-5",
+    "family": "cauchy-2d",
+    "statement": "∀ x y u v : Int, (5*x*u+y*v)^2 ≤ ((5*x)^2+y^2)*(u^2+v^2)",
+    "reference": "intro x y u v; have h := Int.sq_nonneg (5*x*v-y*u); grind",
+    "split": "fresh"
+  },
+  {
+    "id": "ineq-cauchy-3d-5",
+    "family": "cauchy-3d",
+    "statement": "∀ x y z u v w : Int, (5*x*u+y*v+z*w)^2 ≤ ((5*x)^2+y^2+z^2)*(u^2+v^2+w^2)",
+    "reference": "intro x y z u v w; have h1 := Int.sq_nonneg (y*w-z*v); have h2 := Int.sq_nonneg (z*u-5*x*w); have h3 := Int.sq_nonneg (5*x*v-y*u); grind",
+    "split": "fresh"
+  },
+  {
+    "id": "ineq-triangle-squared-5",
+    "family": "triangle-squared",
+    "statement": "∀ x y : Int, (5*x+y)^2 ≤ 2*((5*x)^2+y^2)",
+    "reference": "intro x y; have h := Int.sq_nonneg (5*x-y); grind",
+    "split": "fresh"
+  },
+  {
+    "id": "ineq-square-monotonic-5",
+    "family": "square-monotonic",
+    "statement": "∀ a b : Int, 0 ≤ a+5 → a ≤ b → (a+5)^2 ≤ (b+5)^2",
+    "reference": "intro a b ha hab; have h : 0 ≤ (b-a)*(b+a+2*5) := Int.mul_nonneg (by omega) (by omega); grind",
+    "split": "fresh"
+  },
+  {
+    "id": "ineq-quadratic-5",
+    "family": "quadratic",
+    "statement": "∀ x : Int, 0 ≤ x^2-2*5*x+5^2",
+    "reference": "intro x; have h := Int.sq_nonneg (x-5); grind",
+    "split": "fresh"
+  },
+  {
+    "id": "ineq-square-completion-7",
+    "family": "square-completion",
+    "statement": "∀ x y : Int, 2*7*x*y ≤ (7*x)^2+y^2",
+    "reference": "intro x y; have h := Int.sq_nonneg (7*x-y); grind",
+    "split": "fresh"
+  },
+  {
+    "id": "ineq-cauchy-2d-7",
+    "family": "cauchy-2d",
+    "statement": "∀ x y u v : Int, (7*x*u+y*v)^2 ≤ ((7*x)^2+y^2)*(u^2+v^2)",
+    "reference": "intro x y u v; have h := Int.sq_nonneg (7*x*v-y*u); grind",
+    "split": "fresh"
+  },
+  {
+    "id": "ineq-cauchy-3d-7",
+    "family": "cauchy-3d",
+    "statement": "∀ x y z u v w : Int, (7*x*u+y*v+z*w)^2 ≤ ((7*x)^2+y^2+z^2)*(u^2+v^2+w^2)",
+    "reference": "intro x y z u v w; have h1 := Int.sq_nonneg (y*w-z*v); have h2 := Int.sq_nonneg (z*u-7*x*w); have h3 := Int.sq_nonneg (7*x*v-y*u); grind",
+    "split": "fresh"
+  },
+  {
+    "id": "ineq-triangle-squared-7",
+    "family": "triangle-squared",
+    "statement": "∀ x y : Int, (7*x+y)^2 ≤ 2*((7*x)^2+y^2)",
+    "reference": "intro x y; have h := Int.sq_nonneg (7*x-y); grind",
+    "split": "fresh"
+  },
+  {
+    "id": "ineq-square-monotonic-7",
+    "family": "square-monotonic",
+    "statement": "∀ a b : Int, 0 ≤ a+7 → a ≤ b → (a+7)^2 ≤ (b+7)^2",
+    "reference": "intro a b ha hab; have h : 0 ≤ (b-a)*(b+a+2*7) := Int.mul_nonneg (by omega) (by omega); grind",
+    "split": "fresh"
+  },
+  {
+    "id": "ineq-quadratic-7",
+    "family": "quadratic",
+    "statement": "∀ x : Int, 0 ≤ x^2-2*7*x+7^2",
+    "reference": "intro x; have h := Int.sq_nonneg (x-7); grind",
+    "split": "fresh"
+  }
+]

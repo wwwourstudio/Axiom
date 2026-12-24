@@ -1,0 +1,834 @@
+[
+  {
+    "id": "dvd-add-scaled-2",
+    "family": "add-scaled",
+    "split": "train",
+    "statement": "∀ a b : Nat, a ∣ b → a ∣ b + 2*b",
+    "reference": "intro a b h; exact Nat.dvd_add h (Nat.dvd_trans h (Nat.dvd_mul_left b 2))"
+  },
+  {
+    "id": "dvd-mixed-sum-2",
+    "family": "mixed-sum",
+    "split": "train",
+    "statement": "∀ a b c : Nat, a ∣ b → a ∣ c → a ∣ 2*b + c",
+    "reference": "intro a b c hb hc; exact Nat.dvd_add (Nat.dvd_trans hb (Nat.dvd_mul_left b 2)) hc"
+  },
+  {
+    "id": "dvd-chain-product-2",
+    "family": "chain-product",
+    "split": "train",
+    "statement": "∀ a b c : Nat, a ∣ b → b ∣ c → a ∣ 2*c",
+    "reference": "intro a b c hb hc; exact Nat.dvd_trans (Nat.dvd_trans hb hc) (Nat.dvd_mul_left c 2)"
+  },
+  {
+    "id": "dvd-two-products-2",
+    "family": "two-products",
+    "split": "train",
+    "statement": "∀ a b c : Nat, a ∣ b → a ∣ c → a ∣ b*2 + c*2",
+    "reference": "intro a b c hb hc; exact Nat.dvd_add (Nat.dvd_trans hb (Nat.dvd_mul_right b 2)) (Nat.dvd_trans hc (Nat.dvd_mul_right c 2))"
+  },
+  {
+    "id": "dvd-deep-chain-2",
+    "family": "deep-chain",
+    "split": "train",
+    "statement": "∀ a b c d : Nat, a ∣ b → b ∣ c → c ∣ d → a ∣ d*2 + a",
+    "reference": "intro a b c d hb hc hd; exact Nat.dvd_add (Nat.dvd_trans (Nat.dvd_trans (Nat.dvd_trans hb hc) hd) (Nat.dvd_mul_right d 2)) (Nat.dvd_refl a)"
+  },
+  {
+    "id": "dvd-add-scaled-3",
+    "family": "add-scaled",
+    "split": "train",
+    "statement": "∀ a b : Nat, a ∣ b → a ∣ b + 3*b",
+    "reference": "intro a b h; exact Nat.dvd_add h (Nat.dvd_trans h (Nat.dvd_mul_left b 3))"
+  },
+  {
+    "id": "dvd-mixed-sum-3",
+    "family": "mixed-sum",
+    "split": "train",
+    "statement": "∀ a b c : Nat, a ∣ b → a ∣ c → a ∣ 3*b + c",
+    "reference": "intro a b c hb hc; exact Nat.dvd_add (Nat.dvd_trans hb (Nat.dvd_mul_left b 3)) hc"
+  },
+  {
+    "id": "dvd-chain-product-3",
+    "family": "chain-product",
+    "split": "train",
+    "statement": "∀ a b c : Nat, a ∣ b → b ∣ c → a ∣ 3*c",
+    "reference": "intro a b c hb hc; exact Nat.dvd_trans (Nat.dvd_trans hb hc) (Nat.dvd_mul_left c 3)"
+  },
+  {
+    "id": "dvd-two-products-3",
+    "family": "two-products",
+    "split": "train",
+    "statement": "∀ a b c : Nat, a ∣ b → a ∣ c → a ∣ b*3 + c*3",
+    "reference": "intro a b c hb hc; exact Nat.dvd_add (Nat.dvd_trans hb (Nat.dvd_mul_right b 3)) (Nat.dvd_trans hc (Nat.dvd_mul_right c 3))"
+  },
+  {
+    "id": "dvd-deep-chain-3",
+    "family": "deep-chain",
+    "split": "train",
+    "statement": "∀ a b c d : Nat, a ∣ b → b ∣ c → c ∣ d → a ∣ d*3 + a",
+    "reference": "intro a b c d hb hc hd; exact Nat.dvd_add (Nat.dvd_trans (Nat.dvd_trans (Nat.dvd_trans hb hc) hd) (Nat.dvd_mul_right d 3)) (Nat.dvd_refl a)"
+  },
+  {
+    "id": "dvd-add-scaled-4",
+    "family": "add-scaled",
+    "split": "train",
+    "statement": "∀ a b : Nat, a ∣ b → a ∣ b + 4*b",
+    "reference": "intro a b h; exact Nat.dvd_add h (Nat.dvd_trans h (Nat.dvd_mul_left b 4))"
+  },
+  {
+    "id": "dvd-mixed-sum-4",
+    "family": "mixed-sum",
+    "split": "train",
+    "statement": "∀ a b c : Nat, a ∣ b → a ∣ c → a ∣ 4*b + c",
+    "reference": "intro a b c hb hc; exact Nat.dvd_add (Nat.dvd_trans hb (Nat.dvd_mul_left b 4)) hc"
+  },
+  {
+    "id": "dvd-chain-product-4",
+    "family": "chain-product",
+    "split": "train",
+    "statement": "∀ a b c : Nat, a ∣ b → b ∣ c → a ∣ 4*c",
+    "reference": "intro a b c hb hc; exact Nat.dvd_trans (Nat.dvd_trans hb hc) (Nat.dvd_mul_left c 4)"
+  },
+  {
+    "id": "dvd-two-products-4",
+    "family": "two-products",
+    "split": "train",
+    "statement": "∀ a b c : Nat, a ∣ b → a ∣ c → a ∣ b*4 + c*4",
+    "reference": "intro a b c hb hc; exact Nat.dvd_add (Nat.dvd_trans hb (Nat.dvd_mul_right b 4)) (Nat.dvd_trans hc (Nat.dvd_mul_right c 4))"
+  },
+  {
+    "id": "dvd-deep-chain-4",
+    "family": "deep-chain",
+    "split": "train",
+    "statement": "∀ a b c d : Nat, a ∣ b → b ∣ c → c ∣ d → a ∣ d*4 + a",
+    "reference": "intro a b c d hb hc hd; exact Nat.dvd_add (Nat.dvd_trans (Nat.dvd_trans (Nat.dvd_trans hb hc) hd) (Nat.dvd_mul_right d 4)) (Nat.dvd_refl a)"
+  },
+  {
+    "id": "dvd-add-scaled-5",
+    "family": "add-scaled",
+    "split": "train",
+    "statement": "∀ a b : Nat, a ∣ b → a ∣ b + 5*b",
+    "reference": "intro a b h; exact Nat.dvd_add h (Nat.dvd_trans h (Nat.dvd_mul_left b 5))"
+  },
+  {
+    "id": "dvd-mixed-sum-5",
+    "family": "mixed-sum",
+    "split": "train",
+    "statement": "∀ a b c : Nat, a ∣ b → a ∣ c → a ∣ 5*b + c",
+    "reference": "intro a b c hb hc; exact Nat.dvd_add (Nat.dvd_trans hb (Nat.dvd_mul_left b 5)) hc"
+  },
+  {
+    "id": "dvd-chain-product-5",
+    "family": "chain-product",
+    "split": "train",
+    "statement": "∀ a b c : Nat, a ∣ b → b ∣ c → a ∣ 5*c",
+    "reference": "intro a b c hb hc; exact Nat.dvd_trans (Nat.dvd_trans hb hc) (Nat.dvd_mul_left c 5)"
+  },
+  {
+    "id": "dvd-two-products-5",
+    "family": "two-products",
+    "split": "train",
+    "statement": "∀ a b c : Nat, a ∣ b → a ∣ c → a ∣ b*5 + c*5",
+    "reference": "intro a b c hb hc; exact Nat.dvd_add (Nat.dvd_trans hb (Nat.dvd_mul_right b 5)) (Nat.dvd_trans hc (Nat.dvd_mul_right c 5))"
+  },
+  {
+    "id": "dvd-deep-chain-5",
+    "family": "deep-chain",
+    "split": "train",
+    "statement": "∀ a b c d : Nat, a ∣ b → b ∣ c → c ∣ d → a ∣ d*5 + a",
+    "reference": "intro a b c d hb hc hd; exact Nat.dvd_add (Nat.dvd_trans (Nat.dvd_trans (Nat.dvd_trans hb hc) hd) (Nat.dvd_mul_right d 5)) (Nat.dvd_refl a)"
+  },
+  {
+    "id": "dvd-add-scaled-6",
+    "family": "add-scaled",
+    "split": "train",
+    "statement": "∀ a b : Nat, a ∣ b → a ∣ b + 6*b",
+    "reference": "intro a b h; exact Nat.dvd_add h (Nat.dvd_trans h (Nat.dvd_mul_left b 6))"
+  },
+  {
+    "id": "dvd-mixed-sum-6",
+    "family": "mixed-sum",
+    "split": "train",
+    "statement": "∀ a b c : Nat, a ∣ b → a ∣ c → a ∣ 6*b + c",
+    "reference": "intro a b c hb hc; exact Nat.dvd_add (Nat.dvd_trans hb (Nat.dvd_mul_left b 6)) hc"
+  },
+  {
+    "id": "dvd-chain-product-6",
+    "family": "chain-product",
+    "split": "train",
+    "statement": "∀ a b c : Nat, a ∣ b → b ∣ c → a ∣ 6*c",
+    "reference": "intro a b c hb hc; exact Nat.dvd_trans (Nat.dvd_trans hb hc) (Nat.dvd_mul_left c 6)"
+  },
+  {
+    "id": "dvd-two-products-6",
+    "family": "two-products",
+    "split": "train",
+    "statement": "∀ a b c : Nat, a ∣ b → a ∣ c → a ∣ b*6 + c*6",
+    "reference": "intro a b c hb hc; exact Nat.dvd_add (Nat.dvd_trans hb (Nat.dvd_mul_right b 6)) (Nat.dvd_trans hc (Nat.dvd_mul_right c 6))"
+  },
+  {
+    "id": "dvd-deep-chain-6",
+    "family": "deep-chain",
+    "split": "train",
+    "statement": "∀ a b c d : Nat, a ∣ b → b ∣ c → c ∣ d → a ∣ d*6 + a",
+    "reference": "intro a b c d hb hc hd; exact Nat.dvd_add (Nat.dvd_trans (Nat.dvd_trans (Nat.dvd_trans hb hc) hd) (Nat.dvd_mul_right d 6)) (Nat.dvd_refl a)"
+  },
+  {
+    "id": "dvd-add-scaled-7",
+    "family": "add-scaled",
+    "split": "train",
+    "statement": "∀ a b : Nat, a ∣ b → a ∣ b + 7*b",
+    "reference": "intro a b h; exact Nat.dvd_add h (Nat.dvd_trans h (Nat.dvd_mul_left b 7))"
+  },
+  {
+    "id": "dvd-mixed-sum-7",
+    "family": "mixed-sum",
+    "split": "train",
+    "statement": "∀ a b c : Nat, a ∣ b → a ∣ c → a ∣ 7*b + c",
+    "reference": "intro a b c hb hc; exact Nat.dvd_add (Nat.dvd_trans hb (Nat.dvd_mul_left b 7)) hc"
+  },
+  {
+    "id": "dvd-chain-product-7",
+    "family": "chain-product",
+    "split": "train",
+    "statement": "∀ a b c : Nat, a ∣ b → b ∣ c → a ∣ 7*c",
+    "reference": "intro a b c hb hc; exact Nat.dvd_trans (Nat.dvd_trans hb hc) (Nat.dvd_mul_left c 7)"
+  },
+  {
+    "id": "dvd-two-products-7",
+    "family": "two-products",
+    "split": "train",
+    "statement": "∀ a b c : Nat, a ∣ b → a ∣ c → a ∣ b*7 + c*7",
+    "reference": "intro a b c hb hc; exact Nat.dvd_add (Nat.dvd_trans hb (Nat.dvd_mul_right b 7)) (Nat.dvd_trans hc (Nat.dvd_mul_right c 7))"
+  },
+  {
+    "id": "dvd-deep-chain-7",
+    "family": "deep-chain",
+    "split": "train",
+    "statement": "∀ a b c d : Nat, a ∣ b → b ∣ c → c ∣ d → a ∣ d*7 + a",
+    "reference": "intro a b c d hb hc hd; exact Nat.dvd_add (Nat.dvd_trans (Nat.dvd_trans (Nat.dvd_trans hb hc) hd) (Nat.dvd_mul_right d 7)) (Nat.dvd_refl a)"
+  },
+  {
+    "id": "dvd-add-scaled-8",
+    "family": "add-scaled",
+    "split": "train",
+    "statement": "∀ a b : Nat, a ∣ b → a ∣ b + 8*b",
+    "reference": "intro a b h; exact Nat.dvd_add h (Nat.dvd_trans h (Nat.dvd_mul_left b 8))"
+  },
+  {
+    "id": "dvd-mixed-sum-8",
+    "family": "mixed-sum",
+    "split": "train",
+    "statement": "∀ a b c : Nat, a ∣ b → a ∣ c → a ∣ 8*b + c",
+    "reference": "intro a b c hb hc; exact Nat.dvd_add (Nat.dvd_trans hb (Nat.dvd_mul_left b 8)) hc"
+  },
+  {
+    "id": "dvd-chain-product-8",
+    "family": "chain-product",
+    "split": "train",
+    "statement": "∀ a b c : Nat, a ∣ b → b ∣ c → a ∣ 8*c",
+    "reference": "intro a b c hb hc; exact Nat.dvd_trans (Nat.dvd_trans hb hc) (Nat.dvd_mul_left c 8)"
+  },
+  {
+    "id": "dvd-two-products-8",
+    "family": "two-products",
+    "split": "train",
+    "statement": "∀ a b c : Nat, a ∣ b → a ∣ c → a ∣ b*8 + c*8",
+    "reference": "intro a b c hb hc; exact Nat.dvd_add (Nat.dvd_trans hb (Nat.dvd_mul_right b 8)) (Nat.dvd_trans hc (Nat.dvd_mul_right c 8))"
+  },
+  {
+    "id": "dvd-deep-chain-8",
+    "family": "deep-chain",
+    "split": "train",
+    "statement": "∀ a b c d : Nat, a ∣ b → b ∣ c → c ∣ d → a ∣ d*8 + a",
+    "reference": "intro a b c d hb hc hd; exact Nat.dvd_add (Nat.dvd_trans (Nat.dvd_trans (Nat.dvd_trans hb hc) hd) (Nat.dvd_mul_right d 8)) (Nat.dvd_refl a)"
+  },
+  {
+    "id": "dvd-add-scaled-9",
+    "family": "add-scaled",
+    "split": "train",
+    "statement": "∀ a b : Nat, a ∣ b → a ∣ b + 9*b",
+    "reference": "intro a b h; exact Nat.dvd_add h (Nat.dvd_trans h (Nat.dvd_mul_left b 9))"
+  },
+  {
+    "id": "dvd-mixed-sum-9",
+    "family": "mixed-sum",
+    "split": "train",
+    "statement": "∀ a b c : Nat, a ∣ b → a ∣ c → a ∣ 9*b + c",
+    "reference": "intro a b c hb hc; exact Nat.dvd_add (Nat.dvd_trans hb (Nat.dvd_mul_left b 9)) hc"
+  },
+  {
+    "id": "dvd-chain-product-9",
+    "family": "chain-product",
+    "split": "train",
+    "statement": "∀ a b c : Nat, a ∣ b → b ∣ c → a ∣ 9*c",
+    "reference": "intro a b c hb hc; exact Nat.dvd_trans (Nat.dvd_trans hb hc) (Nat.dvd_mul_left c 9)"
+  },
+  {
+    "id": "dvd-two-products-9",
+    "family": "two-products",
+    "split": "train",
+    "statement": "∀ a b c : Nat, a ∣ b → a ∣ c → a ∣ b*9 + c*9",
+    "reference": "intro a b c hb hc; exact Nat.dvd_add (Nat.dvd_trans hb (Nat.dvd_mul_right b 9)) (Nat.dvd_trans hc (Nat.dvd_mul_right c 9))"
+  },
+  {
+    "id": "dvd-deep-chain-9",
+    "family": "deep-chain",
+    "split": "train",
+    "statement": "∀ a b c d : Nat, a ∣ b → b ∣ c → c ∣ d → a ∣ d*9 + a",
+    "reference": "intro a b c d hb hc hd; exact Nat.dvd_add (Nat.dvd_trans (Nat.dvd_trans (Nat.dvd_trans hb hc) hd) (Nat.dvd_mul_right d 9)) (Nat.dvd_refl a)"
+  },
+  {
+    "id": "dvd-add-scaled-10",
+    "family": "add-scaled",
+    "split": "train",
+    "statement": "∀ a b : Nat, a ∣ b → a ∣ b + 10*b",
+    "reference": "intro a b h; exact Nat.dvd_add h (Nat.dvd_trans h (Nat.dvd_mul_left b 10))"
+  },
+  {
+    "id": "dvd-mixed-sum-10",
+    "family": "mixed-sum",
+    "split": "train",
+    "statement": "∀ a b c : Nat, a ∣ b → a ∣ c → a ∣ 10*b + c",
+    "reference": "intro a b c hb hc; exact Nat.dvd_add (Nat.dvd_trans hb (Nat.dvd_mul_left b 10)) hc"
+  },
+  {
+    "id": "dvd-chain-product-10",
+    "family": "chain-product",
+    "split": "train",
+    "statement": "∀ a b c : Nat, a ∣ b → b ∣ c → a ∣ 10*c",
+    "reference": "intro a b c hb hc; exact Nat.dvd_trans (Nat.dvd_trans hb hc) (Nat.dvd_mul_left c 10)"
+  },
+  {
+    "id": "dvd-two-products-10",
+    "family": "two-products",
+    "split": "train",
+    "statement": "∀ a b c : Nat, a ∣ b → a ∣ c → a ∣ b*10 + c*10",
+    "reference": "intro a b c hb hc; exact Nat.dvd_add (Nat.dvd_trans hb (Nat.dvd_mul_right b 10)) (Nat.dvd_trans hc (Nat.dvd_mul_right c 10))"
+  },
+  {
+    "id": "dvd-deep-chain-10",
+    "family": "deep-chain",
+    "split": "train",
+    "statement": "∀ a b c d : Nat, a ∣ b → b ∣ c → c ∣ d → a ∣ d*10 + a",
+    "reference": "intro a b c d hb hc hd; exact Nat.dvd_add (Nat.dvd_trans (Nat.dvd_trans (Nat.dvd_trans hb hc) hd) (Nat.dvd_mul_right d 10)) (Nat.dvd_refl a)"
+  },
+  {
+    "id": "dvd-add-scaled-11",
+    "family": "add-scaled",
+    "split": "train",
+    "statement": "∀ a b : Nat, a ∣ b → a ∣ b + 11*b",
+    "reference": "intro a b h; exact Nat.dvd_add h (Nat.dvd_trans h (Nat.dvd_mul_left b 11))"
+  },
+  {
+    "id": "dvd-mixed-sum-11",
+    "family": "mixed-sum",
+    "split": "train",
+    "statement": "∀ a b c : Nat, a ∣ b → a ∣ c → a ∣ 11*b + c",
+    "reference": "intro a b c hb hc; exact Nat.dvd_add (Nat.dvd_trans hb (Nat.dvd_mul_left b 11)) hc"
+  },
+  {
+    "id": "dvd-chain-product-11",
+    "family": "chain-product",
+    "split": "train",
+    "statement": "∀ a b c : Nat, a ∣ b → b ∣ c → a ∣ 11*c",
+    "reference": "intro a b c hb hc; exact Nat.dvd_trans (Nat.dvd_trans hb hc) (Nat.dvd_mul_left c 11)"
+  },
+  {
+    "id": "dvd-two-products-11",
+    "family": "two-products",
+    "split": "train",
+    "statement": "∀ a b c : Nat, a ∣ b → a ∣ c → a ∣ b*11 + c*11",
+    "reference": "intro a b c hb hc; exact Nat.dvd_add (Nat.dvd_trans hb (Nat.dvd_mul_right b 11)) (Nat.dvd_trans hc (Nat.dvd_mul_right c 11))"
+  },
+  {
+    "id": "dvd-deep-chain-11",
+    "family": "deep-chain",
+    "split": "train",
+    "statement": "∀ a b c d : Nat, a ∣ b → b ∣ c → c ∣ d → a ∣ d*11 + a",
+    "reference": "intro a b c d hb hc hd; exact Nat.dvd_add (Nat.dvd_trans (Nat.dvd_trans (Nat.dvd_trans hb hc) hd) (Nat.dvd_mul_right d 11)) (Nat.dvd_refl a)"
+  },
+  {
+    "id": "dvd-add-scaled-12",
+    "family": "add-scaled",
+    "split": "train",
+    "statement": "∀ a b : Nat, a ∣ b → a ∣ b + 12*b",
+    "reference": "intro a b h; exact Nat.dvd_add h (Nat.dvd_trans h (Nat.dvd_mul_left b 12))"
+  },
+  {
+    "id": "dvd-mixed-sum-12",
+    "family": "mixed-sum",
+    "split": "train",
+    "statement": "∀ a b c : Nat, a ∣ b → a ∣ c → a ∣ 12*b + c",
+    "reference": "intro a b c hb hc; exact Nat.dvd_add (Nat.dvd_trans hb (Nat.dvd_mul_left b 12)) hc"
+  },
+  {
+    "id": "dvd-chain-product-12",
+    "family": "chain-product",
+    "split": "train",
+    "statement": "∀ a b c : Nat, a ∣ b → b ∣ c → a ∣ 12*c",
+    "reference": "intro a b c hb hc; exact Nat.dvd_trans (Nat.dvd_trans hb hc) (Nat.dvd_mul_left c 12)"
+  },
+  {
+    "id": "dvd-two-products-12",
+    "family": "two-products",
+    "split": "train",
+    "statement": "∀ a b c : Nat, a ∣ b → a ∣ c → a ∣ b*12 + c*12",
+    "reference": "intro a b c hb hc; exact Nat.dvd_add (Nat.dvd_trans hb (Nat.dvd_mul_right b 12)) (Nat.dvd_trans hc (Nat.dvd_mul_right c 12))"
+  },
+  {
+    "id": "dvd-deep-chain-12",
+    "family": "deep-chain",
+    "split": "train",
+    "statement": "∀ a b c d : Nat, a ∣ b → b ∣ c → c ∣ d → a ∣ d*12 + a",
+    "reference": "intro a b c d hb hc hd; exact Nat.dvd_add (Nat.dvd_trans (Nat.dvd_trans (Nat.dvd_trans hb hc) hd) (Nat.dvd_mul_right d 12)) (Nat.dvd_refl a)"
+  },
+  {
+    "id": "dvd-add-scaled-13",
+    "family": "add-scaled",
+    "split": "train",
+    "statement": "∀ a b : Nat, a ∣ b → a ∣ b + 13*b",
+    "reference": "intro a b h; exact Nat.dvd_add h (Nat.dvd_trans h (Nat.dvd_mul_left b 13))"
+  },
+  {
+    "id": "dvd-mixed-sum-13",
+    "family": "mixed-sum",
+    "split": "train",
+    "statement": "∀ a b c : Nat, a ∣ b → a ∣ c → a ∣ 13*b + c",
+    "reference": "intro a b c hb hc; exact Nat.dvd_add (Nat.dvd_trans hb (Nat.dvd_mul_left b 13)) hc"
+  },
+  {
+    "id": "dvd-chain-product-13",
+    "family": "chain-product",
+    "split": "train",
+    "statement": "∀ a b c : Nat, a ∣ b → b ∣ c → a ∣ 13*c",
+    "reference": "intro a b c hb hc; exact Nat.dvd_trans (Nat.dvd_trans hb hc) (Nat.dvd_mul_left c 13)"
+  },
+  {
+    "id": "dvd-two-products-13",
+    "family": "two-products",
+    "split": "train",
+    "statement": "∀ a b c : Nat, a ∣ b → a ∣ c → a ∣ b*13 + c*13",
+    "reference": "intro a b c hb hc; exact Nat.dvd_add (Nat.dvd_trans hb (Nat.dvd_mul_right b 13)) (Nat.dvd_trans hc (Nat.dvd_mul_right c 13))"
+  },
+  {
+    "id": "dvd-deep-chain-13",
+    "family": "deep-chain",
+    "split": "train",
+    "statement": "∀ a b c d : Nat, a ∣ b → b ∣ c → c ∣ d → a ∣ d*13 + a",
+    "reference": "intro a b c d hb hc hd; exact Nat.dvd_add (Nat.dvd_trans (Nat.dvd_trans (Nat.dvd_trans hb hc) hd) (Nat.dvd_mul_right d 13)) (Nat.dvd_refl a)"
+  },
+  {
+    "id": "dvd-add-scaled-14",
+    "family": "add-scaled",
+    "split": "validation",
+    "statement": "∀ a b : Nat, a ∣ b → a ∣ b + 14*b",
+    "reference": "intro a b h; exact Nat.dvd_add h (Nat.dvd_trans h (Nat.dvd_mul_left b 14))"
+  },
+  {
+    "id": "dvd-mixed-sum-14",
+    "family": "mixed-sum",
+    "split": "validation",
+    "statement": "∀ a b c : Nat, a ∣ b → a ∣ c → a ∣ 14*b + c",
+    "reference": "intro a b c hb hc; exact Nat.dvd_add (Nat.dvd_trans hb (Nat.dvd_mul_left b 14)) hc"
+  },
+  {
+    "id": "dvd-chain-product-14",
+    "family": "chain-product",
+    "split": "validation",
+    "statement": "∀ a b c : Nat, a ∣ b → b ∣ c → a ∣ 14*c",
+    "reference": "intro a b c hb hc; exact Nat.dvd_trans (Nat.dvd_trans hb hc) (Nat.dvd_mul_left c 14)"
+  },
+  {
+    "id": "dvd-two-products-14",
+    "family": "two-products",
+    "split": "validation",
+    "statement": "∀ a b c : Nat, a ∣ b → a ∣ c → a ∣ b*14 + c*14",
+    "reference": "intro a b c hb hc; exact Nat.dvd_add (Nat.dvd_trans hb (Nat.dvd_mul_right b 14)) (Nat.dvd_trans hc (Nat.dvd_mul_right c 14))"
+  },
+  {
+    "id": "dvd-deep-chain-14",
+    "family": "deep-chain",
+    "split": "validation",
+    "statement": "∀ a b c d : Nat, a ∣ b → b ∣ c → c ∣ d → a ∣ d*14 + a",
+    "reference": "intro a b c d hb hc hd; exact Nat.dvd_add (Nat.dvd_trans (Nat.dvd_trans (Nat.dvd_trans hb hc) hd) (Nat.dvd_mul_right d 14)) (Nat.dvd_refl a)"
+  },
+  {
+    "id": "dvd-add-scaled-15",
+    "family": "add-scaled",
+    "split": "validation",
+    "statement": "∀ a b : Nat, a ∣ b → a ∣ b + 15*b",
+    "reference": "intro a b h; exact Nat.dvd_add h (Nat.dvd_trans h (Nat.dvd_mul_left b 15))"
+  },
+  {
+    "id": "dvd-mixed-sum-15",
+    "family": "mixed-sum",
+    "split": "validation",
+    "statement": "∀ a b c : Nat, a ∣ b → a ∣ c → a ∣ 15*b + c",
+    "reference": "intro a b c hb hc; exact Nat.dvd_add (Nat.dvd_trans hb (Nat.dvd_mul_left b 15)) hc"
+  },
+  {
+    "id": "dvd-chain-product-15",
+    "family": "chain-product",
+    "split": "validation",
+    "statement": "∀ a b c : Nat, a ∣ b → b ∣ c → a ∣ 15*c",
+    "reference": "intro a b c hb hc; exact Nat.dvd_trans (Nat.dvd_trans hb hc) (Nat.dvd_mul_left c 15)"
+  },
+  {
+    "id": "dvd-two-products-15",
+    "family": "two-products",
+    "split": "validation",
+    "statement": "∀ a b c : Nat, a ∣ b → a ∣ c → a ∣ b*15 + c*15",
+    "reference": "intro a b c hb hc; exact Nat.dvd_add (Nat.dvd_trans hb (Nat.dvd_mul_right b 15)) (Nat.dvd_trans hc (Nat.dvd_mul_right c 15))"
+  },
+  {
+    "id": "dvd-deep-chain-15",
+    "family": "deep-chain",
+    "split": "validation",
+    "statement": "∀ a b c d : Nat, a ∣ b → b ∣ c → c ∣ d → a ∣ d*15 + a",
+    "reference": "intro a b c d hb hc hd; exact Nat.dvd_add (Nat.dvd_trans (Nat.dvd_trans (Nat.dvd_trans hb hc) hd) (Nat.dvd_mul_right d 15)) (Nat.dvd_refl a)"
+  },
+  {
+    "id": "dvd-add-scaled-16",
+    "family": "add-scaled",
+    "split": "validation",
+    "statement": "∀ a b : Nat, a ∣ b → a ∣ b + 16*b",
+    "reference": "intro a b h; exact Nat.dvd_add h (Nat.dvd_trans h (Nat.dvd_mul_left b 16))"
+  },
+  {
+    "id": "dvd-mixed-sum-16",
+    "family": "mixed-sum",
+    "split": "validation",
+    "statement": "∀ a b c : Nat, a ∣ b → a ∣ c → a ∣ 16*b + c",
+    "reference": "intro a b c hb hc; exact Nat.dvd_add (Nat.dvd_trans hb (Nat.dvd_mul_left b 16)) hc"
+  },
+  {
+    "id": "dvd-chain-product-16",
+    "family": "chain-product",
+    "split": "validation",
+    "statement": "∀ a b c : Nat, a ∣ b → b ∣ c → a ∣ 16*c",
+    "reference": "intro a b c hb hc; exact Nat.dvd_trans (Nat.dvd_trans hb hc) (Nat.dvd_mul_left c 16)"
+  },
+  {
+    "id": "dvd-two-products-16",
+    "family": "two-products",
+    "split": "validation",
+    "statement": "∀ a b c : Nat, a ∣ b → a ∣ c → a ∣ b*16 + c*16",
+    "reference": "intro a b c hb hc; exact Nat.dvd_add (Nat.dvd_trans hb (Nat.dvd_mul_right b 16)) (Nat.dvd_trans hc (Nat.dvd_mul_right c 16))"
+  },
+  {
+    "id": "dvd-deep-chain-16",
+    "family": "deep-chain",
+    "split": "validation",
+    "statement": "∀ a b c d : Nat, a ∣ b → b ∣ c → c ∣ d → a ∣ d*16 + a",
+    "reference": "intro a b c d hb hc hd; exact Nat.dvd_add (Nat.dvd_trans (Nat.dvd_trans (Nat.dvd_trans hb hc) hd) (Nat.dvd_mul_right d 16)) (Nat.dvd_refl a)"
+  },
+  {
+    "id": "dvd-add-scaled-17",
+    "family": "add-scaled",
+    "split": "validation",
+    "statement": "∀ a b : Nat, a ∣ b → a ∣ b + 17*b",
+    "reference": "intro a b h; exact Nat.dvd_add h (Nat.dvd_trans h (Nat.dvd_mul_left b 17))"
+  },
+  {
+    "id": "dvd-mixed-sum-17",
+    "family": "mixed-sum",
+    "split": "validation",
+    "statement": "∀ a b c : Nat, a ∣ b → a ∣ c → a ∣ 17*b + c",
+    "reference": "intro a b c hb hc; exact Nat.dvd_add (Nat.dvd_trans hb (Nat.dvd_mul_left b 17)) hc"
+  },
+  {
+    "id": "dvd-chain-product-17",
+    "family": "chain-product",
+    "split": "validation",
+    "statement": "∀ a b c : Nat, a ∣ b → b ∣ c → a ∣ 17*c",
+    "reference": "intro a b c hb hc; exact Nat.dvd_trans (Nat.dvd_trans hb hc) (Nat.dvd_mul_left c 17)"
+  },
+  {
+    "id": "dvd-two-products-17",
+    "family": "two-products",
+    "split": "validation",
+    "statement": "∀ a b c : Nat, a ∣ b → a ∣ c → a ∣ b*17 + c*17",
+    "reference": "intro a b c hb hc; exact Nat.dvd_add (Nat.dvd_trans hb (Nat.dvd_mul_right b 17)) (Nat.dvd_trans hc (Nat.dvd_mul_right c 17))"
+  },
+  {
+    "id": "dvd-deep-chain-17",
+    "family": "deep-chain",
+    "split": "validation",
+    "statement": "∀ a b c d : Nat, a ∣ b → b ∣ c → c ∣ d → a ∣ d*17 + a",
+    "reference": "intro a b c d hb hc hd; exact Nat.dvd_add (Nat.dvd_trans (Nat.dvd_trans (Nat.dvd_trans hb hc) hd) (Nat.dvd_mul_right d 17)) (Nat.dvd_refl a)"
+  },
+  {
+    "id": "dvd-add-scaled-18",
+    "family": "add-scaled",
+    "split": "test",
+    "statement": "∀ a b : Nat, a ∣ b → a ∣ b + 18*b",
+    "reference": "intro a b h; exact Nat.dvd_add h (Nat.dvd_trans h (Nat.dvd_mul_left b 18))"
+  },
+  {
+    "id": "dvd-mixed-sum-18",
+    "family": "mixed-sum",
+    "split": "test",
+    "statement": "∀ a b c : Nat, a ∣ b → a ∣ c → a ∣ 18*b + c",
+    "reference": "intro a b c hb hc; exact Nat.dvd_add (Nat.dvd_trans hb (Nat.dvd_mul_left b 18)) hc"
+  },
+  {
+    "id": "dvd-chain-product-18",
+    "family": "chain-product",
+    "split": "test",
+    "statement": "∀ a b c : Nat, a ∣ b → b ∣ c → a ∣ 18*c",
+    "reference": "intro a b c hb hc; exact Nat.dvd_trans (Nat.dvd_trans hb hc) (Nat.dvd_mul_left c 18)"
+  },
+  {
+    "id": "dvd-two-products-18",
+    "family": "two-products",
+    "split": "test",
+    "statement": "∀ a b c : Nat, a ∣ b → a ∣ c → a ∣ b*18 + c*18",
+    "reference": "intro a b c hb hc; exact Nat.dvd_add (Nat.dvd_trans hb (Nat.dvd_mul_right b 18)) (Nat.dvd_trans hc (Nat.dvd_mul_right c 18))"
+  },
+  {
+    "id": "dvd-deep-chain-18",
+    "family": "deep-chain",
+    "split": "test",
+    "statement": "∀ a b c d : Nat, a ∣ b → b ∣ c → c ∣ d → a ∣ d*18 + a",
+    "reference": "intro a b c d hb hc hd; exact Nat.dvd_add (Nat.dvd_trans (Nat.dvd_trans (Nat.dvd_trans hb hc) hd) (Nat.dvd_mul_right d 18)) (Nat.dvd_refl a)"
+  },
+  {
+    "id": "dvd-add-scaled-19",
+    "family": "add-scaled",
+    "split": "test",
+    "statement": "∀ a b : Nat, a ∣ b → a ∣ b + 19*b",
+    "reference": "intro a b h; exact Nat.dvd_add h (Nat.dvd_trans h (Nat.dvd_mul_left b 19))"
+  },
+  {
+    "id": "dvd-mixed-sum-19",
+    "family": "mixed-sum",
+    "split": "test",
+    "statement": "∀ a b c : Nat, a ∣ b → a ∣ c → a ∣ 19*b + c",
+    "reference": "intro a b c hb hc; exact Nat.dvd_add (Nat.dvd_trans hb (Nat.dvd_mul_left b 19)) hc"
+  },
+  {
+    "id": "dvd-chain-product-19",
+    "family": "chain-product",
+    "split": "test",
+    "statement": "∀ a b c : Nat, a ∣ b → b ∣ c → a ∣ 19*c",
+    "reference": "intro a b c hb hc; exact Nat.dvd_trans (Nat.dvd_trans hb hc) (Nat.dvd_mul_left c 19)"
+  },
+  {
+    "id": "dvd-two-products-19",
+    "family": "two-products",
+    "split": "test",
+    "statement": "∀ a b c : Nat, a ∣ b → a ∣ c → a ∣ b*19 + c*19",
+    "reference": "intro a b c hb hc; exact Nat.dvd_add (Nat.dvd_trans hb (Nat.dvd_mul_right b 19)) (Nat.dvd_trans hc (Nat.dvd_mul_right c 19))"
+  },
+  {
+    "id": "dvd-deep-chain-19",
+    "family": "deep-chain",
+    "split": "test",
+    "statement": "∀ a b c d : Nat, a ∣ b → b ∣ c → c ∣ d → a ∣ d*19 + a",
+    "reference": "intro a b c d hb hc hd; exact Nat.dvd_add (Nat.dvd_trans (Nat.dvd_trans (Nat.dvd_trans hb hc) hd) (Nat.dvd_mul_right d 19)) (Nat.dvd_refl a)"
+  },
+  {
+    "id": "dvd-add-scaled-20",
+    "family": "add-scaled",
+    "split": "test",
+    "statement": "∀ a b : Nat, a ∣ b → a ∣ b + 20*b",
+    "reference": "intro a b h; exact Nat.dvd_add h (Nat.dvd_trans h (Nat.dvd_mul_left b 20))"
+  },
+  {
+    "id": "dvd-mixed-sum-20",
+    "family": "mixed-sum",
+    "split": "test",
+    "statement": "∀ a b c : Nat, a ∣ b → a ∣ c → a ∣ 20*b + c",
+    "reference": "intro a b c hb hc; exact Nat.dvd_add (Nat.dvd_trans hb (Nat.dvd_mul_left b 20)) hc"
+  },
+  {
+    "id": "dvd-chain-product-20",
+    "family": "chain-product",
+    "split": "test",
+    "statement": "∀ a b c : Nat, a ∣ b → b ∣ c → a ∣ 20*c",
+    "reference": "intro a b c hb hc; exact Nat.dvd_trans (Nat.dvd_trans hb hc) (Nat.dvd_mul_left c 20)"
+  },
+  {
+    "id": "dvd-two-products-20",
+    "family": "two-products",
+    "split": "test",
+    "statement": "∀ a b c : Nat, a ∣ b → a ∣ c → a ∣ b*20 + c*20",
+    "reference": "intro a b c hb hc; exact Nat.dvd_add (Nat.dvd_trans hb (Nat.dvd_mul_right b 20)) (Nat.dvd_trans hc (Nat.dvd_mul_right c 20))"
+  },
+  {
+    "id": "dvd-deep-chain-20",
+    "family": "deep-chain",
+    "split": "test",
+    "statement": "∀ a b c d : Nat, a ∣ b → b ∣ c → c ∣ d → a ∣ d*20 + a",
+    "reference": "intro a b c d hb hc hd; exact Nat.dvd_add (Nat.dvd_trans (Nat.dvd_trans (Nat.dvd_trans hb hc) hd) (Nat.dvd_mul_right d 20)) (Nat.dvd_refl a)"
+  },
+  {
+    "id": "dvd-add-scaled-21",
+    "family": "add-scaled",
+    "split": "test",
+    "statement": "∀ a b : Nat, a ∣ b → a ∣ b + 21*b",
+    "reference": "intro a b h; exact Nat.dvd_add h (Nat.dvd_trans h (Nat.dvd_mul_left b 21))"
+  },
+  {
+    "id": "dvd-mixed-sum-21",
+    "family": "mixed-sum",
+    "split": "test",
+    "statement": "∀ a b c : Nat, a ∣ b → a ∣ c → a ∣ 21*b + c",
+    "reference": "intro a b c hb hc; exact Nat.dvd_add (Nat.dvd_trans hb (Nat.dvd_mul_left b 21)) hc"
+  },
+  {
+    "id": "dvd-chain-product-21",
+    "family": "chain-product",
+    "split": "test",
+    "statement": "∀ a b c : Nat, a ∣ b → b ∣ c → a ∣ 21*c",
+    "reference": "intro a b c hb hc; exact Nat.dvd_trans (Nat.dvd_trans hb hc) (Nat.dvd_mul_left c 21)"
+  },
+  {
+    "id": "dvd-two-products-21",
+    "family": "two-products",
+    "split": "test",
+    "statement": "∀ a b c : Nat, a ∣ b → a ∣ c → a ∣ b*21 + c*21",
+    "reference": "intro a b c hb hc; exact Nat.dvd_add (Nat.dvd_trans hb (Nat.dvd_mul_right b 21)) (Nat.dvd_trans hc (Nat.dvd_mul_right c 21))"
+  },
+  {
+    "id": "dvd-deep-chain-21",
+    "family": "deep-chain",
+    "split": "test",
+    "statement": "∀ a b c d : Nat, a ∣ b → b ∣ c → c ∣ d → a ∣ d*21 + a",
+    "reference": "intro a b c d hb hc hd; exact Nat.dvd_add (Nat.dvd_trans (Nat.dvd_trans (Nat.dvd_trans hb hc) hd) (Nat.dvd_mul_right d 21)) (Nat.dvd_refl a)"
+  },
+  {
+    "id": "fresh-nested-sum-31",
+    "family": "nested-sum",
+    "statement": "∀ a b c : Nat, a ∣ b → a ∣ c → a ∣ (b+c)*31 + b",
+    "split": "fresh"
+  },
+  {
+    "id": "fresh-chain-nested-31",
+    "family": "chain-nested",
+    "statement": "∀ a b c d : Nat, a ∣ b → b ∣ c → c ∣ d → a ∣ (31*d + b)*31",
+    "split": "fresh"
+  },
+  {
+    "id": "fresh-reversed-premises-31",
+    "family": "reversed-premises",
+    "statement": "∀ a b c : Nat, b ∣ c → a ∣ b → a ∣ c + 31*b",
+    "split": "fresh"
+  },
+  {
+    "id": "fresh-long-sum-31",
+    "family": "long-sum",
+    "statement": "∀ a b c d : Nat, a ∣ b → a ∣ c → a ∣ d → a ∣ (b+c)+(d*31+a)",
+    "split": "fresh"
+  },
+  {
+    "id": "fresh-product-outer-31",
+    "family": "product-outer",
+    "statement": "∀ a b c : Nat, a ∣ b → a ∣ c → a ∣ 31*(b*c + a)",
+    "split": "fresh"
+  },
+  {
+    "id": "fresh-nested-sum-32",
+    "family": "nested-sum",
+    "statement": "∀ a b c : Nat, a ∣ b → a ∣ c → a ∣ (b+c)*32 + b",
+    "split": "fresh"
+  },
+  {
+    "id": "fresh-chain-nested-32",
+    "family": "chain-nested",
+    "statement": "∀ a b c d : Nat, a ∣ b → b ∣ c → c ∣ d → a ∣ (32*d + b)*32",
+    "split": "fresh"
+  },
+  {
+    "id": "fresh-reversed-premises-32",
+    "family": "reversed-premises",
+    "statement": "∀ a b c : Nat, b ∣ c → a ∣ b → a ∣ c + 32*b",
+    "split": "fresh"
+  },
+  {
+    "id": "fresh-long-sum-32",
+    "family": "long-sum",
+    "statement": "∀ a b c d : Nat, a ∣ b → a ∣ c → a ∣ d → a ∣ (b+c)+(d*32+a)",
+    "split": "fresh"
+  },
+  {
+    "id": "fresh-product-outer-32",
+    "family": "product-outer",
+    "statement": "∀ a b c : Nat, a ∣ b → a ∣ c → a ∣ 32*(b*c + a)",
+    "split": "fresh"
+  },
+  {
+    "id": "fresh-nested-sum-33",
+    "family": "nested-sum",
+    "statement": "∀ a b c : Nat, a ∣ b → a ∣ c → a ∣ (b+c)*33 + b",
+    "split": "fresh"
+  },
+  {
+    "id": "fresh-chain-nested-33",
+    "family": "chain-nested",
+    "statement": "∀ a b c d : Nat, a ∣ b → b ∣ c → c ∣ d → a ∣ (33*d + b)*33",
+    "split": "fresh"
+  },
+  {
+    "id": "fresh-reversed-premises-33",
+    "family": "reversed-premises",
+    "statement": "∀ a b c : Nat, b ∣ c → a ∣ b → a ∣ c + 33*b",
+    "split": "fresh"
+  },
+  {
+    "id": "fresh-long-sum-33",
+    "family": "long-sum",
+    "statement": "∀ a b c d : Nat, a ∣ b → a ∣ c → a ∣ d → a ∣ (b+c)+(d*33+a)",
+    "split": "fresh"
+  },
+  {
+    "id": "fresh-product-outer-33",
+    "family": "product-outer",
+    "statement": "∀ a b c : Nat, a ∣ b → a ∣ c → a ∣ 33*(b*c + a)",
+    "split": "fresh"
+  },
+  {
+    "id": "fresh-nested-sum-34",
+    "family": "nested-sum",
+    "statement": "∀ a b c : Nat, a ∣ b → a ∣ c → a ∣ (b+c)*34 + b",
+    "split": "fresh"
+  },
+  {
+    "id": "fresh-chain-nested-34",
+    "family": "chain-nested",
+    "statement": "∀ a b c d : Nat, a ∣ b → b ∣ c → c ∣ d → a ∣ (34*d + b)*34",
+    "split": "fresh"
+  },
+  {
+    "id": "fresh-reversed-premises-34",
+    "family": "reversed-premises",
+    "statement": "∀ a b c : Nat, b ∣ c → a ∣ b → a ∣ c + 34*b",
+    "split": "fresh"
+  },
+  {
+    "id": "fresh-long-sum-34",
+    "family": "long-sum",
+    "statement": "∀ a b c d : Nat, a ∣ b → a ∣ c → a ∣ d → a ∣ (b+c)+(d*34+a)",
+    "split": "fresh"
+  },
+  {
+    "id": "fresh-product-outer-34",
+    "family": "product-outer",
+    "statement": "∀ a b c : Nat, a ∣ b → a ∣ c → a ∣ 34*(b*c + a)",
+    "split": "fresh"
+  },
+  {
+    "id": "retake-missed",
+    "family": "original",
+    "split": "retake",
+    "statement": "∀ a b : Nat, a ∣ b → a ∣ b+b"
+  },
+  {
+    "id": "retake-reference-repair",
+    "family": "original",
+    "split": "retake",
+    "statement": "∀ a b c : Nat, a ∣ b → b ∣ c → a ∣ c"
+  }
+]

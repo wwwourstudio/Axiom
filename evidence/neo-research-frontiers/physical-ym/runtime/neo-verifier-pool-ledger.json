@@ -1,0 +1,58 @@
+{
+  "nativeWorkerLimit": 2,
+  "filesChecked": 4,
+  "verifiedFiles": 4,
+  "elapsedSeconds": 31.988063500029966,
+  "sumJobWallSeconds": 57.251048166071996,
+  "jobs": [
+    {
+      "file": "YangMillsToyGapCertificate.lean",
+      "sourceSHA256": "c42ecce472856077ee1bf75108d751cf22824d3a9da0cd62d7da3999a2a466b9",
+      "startedAtSeconds": 0.002746292040683329,
+      "finishedAtSeconds": 13.265461749979295,
+      "wallSeconds": 13.26271566702053,
+      "nativeExitCode": 0,
+      "verified": true,
+      "axiomAudits": 9,
+      "peakRSSBytes": 1382023168,
+      "cpuSeconds": 3.54
+    },
+    {
+      "file": "NeoYMConductanceFinalist2.lean",
+      "sourceSHA256": "209d2c09066746d860d4f1545100c0d47804b73e590c65359f58bccca1385deb",
+      "startedAtSeconds": 0.0026416670298203826,
+      "finishedAtSeconds": 13.282294583972543,
+      "wallSeconds": 13.279652958037332,
+      "nativeExitCode": 0,
+      "verified": true,
+      "axiomAudits": 1,
+      "peakRSSBytes": 1368801280,
+      "cpuSeconds": 3.3600000000000003
+    },
+    {
+      "file": "YangMillsToyChain.lean",
+      "sourceSHA256": "3c0366eb8a49a6ace984ccc434713a27f3e5c011a461837973b98e9a40e8076b",
+      "startedAtSeconds": 13.265610542031936,
+      "finishedAtSeconds": 25.270731042022817,
+      "wallSeconds": 12.005120582995005,
+      "nativeExitCode": 0,
+      "verified": true,
+      "axiomAudits": 5,
+      "peakRSSBytes": 1394720768,
+      "cpuSeconds": 4.36
+    },
+    {
+      "file": "NeoYMVerifiedInstances.lean",
+      "sourceSHA256": "f2ff559d91460a8d1bfdb9abba1d197c899c7339d14ec7aa8b14a44870b189c1",
+      "startedAtSeconds": 13.282344541978091,
+      "finishedAtSeconds": 31.985903416993096,
+      "wallSeconds": 18.70355895801913,
+      "nativeExitCode": 0,
+      "verified": true,
+      "axiomAudits": 9,
+      "peakRSSBytes": 1739276288,
+      "cpuSeconds": 15.32
+    }
+  ],
+  "note": "Independent native Lean processes, shared on-disk Mathlib cache. This is compiler concurrency, not infinite compute or a mathematical breakthrough."
+}

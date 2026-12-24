@@ -1,0 +1,3542 @@
+{
+  "checkpoint": "711be30503480132536b5e0fcd8188a1430af025314537c36bd821fef31367ab",
+  "teams": 33,
+  "membersPerTeam": 10,
+  "logicalInstances": 330,
+  "teamSubmissions": 33,
+  "changedFinalists": 33,
+  "verifiedPhysicalObligations": 0,
+  "teamsData": [
+    {
+      "obligation": "B.22",
+      "members": [
+        {
+          "member": 0,
+          "action": "premise retrieval",
+          "modelScore": 1.5602978467941284,
+          "priorTeam": "H.35",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 1,
+          "action": "introduce hypotheses",
+          "modelScore": 2.7570691108703613,
+          "priorTeam": "H.35",
+          "previousChoice": "introduce hypotheses",
+          "novel": false
+        },
+        {
+          "member": 2,
+          "action": "constructor",
+          "modelScore": -2.67413592338562,
+          "priorTeam": "H.35",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 3,
+          "action": "normalization",
+          "modelScore": 1.8596673011779785,
+          "priorTeam": "H.35",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 4,
+          "action": "ring normalization",
+          "modelScore": -0.3987836241722107,
+          "priorTeam": "H.35",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 5,
+          "action": "positivity",
+          "modelScore": -3.3286726474761963,
+          "priorTeam": "H.35",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 6,
+          "action": "split structures",
+          "modelScore": -0.5263175964355469,
+          "priorTeam": "H.35",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 7,
+          "action": "dependency search",
+          "modelScore": 1.653808832168579,
+          "priorTeam": "H.35",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 8,
+          "action": "linear inequalities",
+          "modelScore": -0.7496030330657959,
+          "priorTeam": "H.35",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 9,
+          "action": "automation",
+          "modelScore": -0.1363307237625122,
+          "priorTeam": "H.35",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        }
+      ],
+      "ballots": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "finalist": {
+        "member": 3,
+        "action": "normalization",
+        "modelScore": 1.8596673011779785,
+        "priorTeam": "H.35",
+        "previousChoice": "introduce hypotheses",
+        "novel": true
+      },
+      "votes": 10,
+      "state": "ranked_plan_not_proof"
+    },
+    {
+      "obligation": "B.23",
+      "members": [
+        {
+          "member": 0,
+          "action": "introduce hypotheses",
+          "modelScore": 2.356346368789673,
+          "priorTeam": "I.25",
+          "previousChoice": "introduce hypotheses",
+          "novel": false
+        },
+        {
+          "member": 1,
+          "action": "constructor",
+          "modelScore": -2.212416172027588,
+          "priorTeam": "I.25",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 2,
+          "action": "normalization",
+          "modelScore": 1.3269293308258057,
+          "priorTeam": "I.25",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 3,
+          "action": "ring normalization",
+          "modelScore": -0.6905798316001892,
+          "priorTeam": "I.25",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 4,
+          "action": "positivity",
+          "modelScore": -2.8809940814971924,
+          "priorTeam": "I.25",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 5,
+          "action": "split structures",
+          "modelScore": -1.0271202325820923,
+          "priorTeam": "I.25",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 6,
+          "action": "dependency search",
+          "modelScore": 1.8413946628570557,
+          "priorTeam": "I.25",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 7,
+          "action": "linear inequalities",
+          "modelScore": -0.32108116149902344,
+          "priorTeam": "I.25",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 8,
+          "action": "automation",
+          "modelScore": 0.06078813597559929,
+          "priorTeam": "I.25",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 9,
+          "action": "premise retrieval",
+          "modelScore": 1.5642000436782837,
+          "priorTeam": "I.25",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        }
+      ],
+      "ballots": [
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6
+      ],
+      "finalist": {
+        "member": 6,
+        "action": "dependency search",
+        "modelScore": 1.8413946628570557,
+        "priorTeam": "I.25",
+        "previousChoice": "introduce hypotheses",
+        "novel": true
+      },
+      "votes": 10,
+      "state": "ranked_plan_not_proof"
+    },
+    {
+      "obligation": "B.24",
+      "members": [
+        {
+          "member": 0,
+          "action": "constructor",
+          "modelScore": -2.330549478530884,
+          "priorTeam": "I.26",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 1,
+          "action": "normalization",
+          "modelScore": 1.8395581245422363,
+          "priorTeam": "I.26",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 2,
+          "action": "ring normalization",
+          "modelScore": -1.176952600479126,
+          "priorTeam": "I.26",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 3,
+          "action": "positivity",
+          "modelScore": -3.2832438945770264,
+          "priorTeam": "I.26",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 4,
+          "action": "split structures",
+          "modelScore": -0.46394431591033936,
+          "priorTeam": "I.26",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 5,
+          "action": "dependency search",
+          "modelScore": 1.336305022239685,
+          "priorTeam": "I.26",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 6,
+          "action": "linear inequalities",
+          "modelScore": -0.30747121572494507,
+          "priorTeam": "I.26",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 7,
+          "action": "automation",
+          "modelScore": 0.2371664047241211,
+          "priorTeam": "I.26",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 8,
+          "action": "premise retrieval",
+          "modelScore": 1.4705466032028198,
+          "priorTeam": "I.26",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 9,
+          "action": "introduce hypotheses",
+          "modelScore": 2.690614700317383,
+          "priorTeam": "I.26",
+          "previousChoice": "introduce hypotheses",
+          "novel": false
+        }
+      ],
+      "ballots": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "finalist": {
+        "member": 1,
+        "action": "normalization",
+        "modelScore": 1.8395581245422363,
+        "priorTeam": "I.26",
+        "previousChoice": "introduce hypotheses",
+        "novel": true
+      },
+      "votes": 10,
+      "state": "ranked_plan_not_proof"
+    },
+    {
+      "obligation": "B.26",
+      "members": [
+        {
+          "member": 0,
+          "action": "normalization",
+          "modelScore": 1.0184816122055054,
+          "priorTeam": "I.28",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 1,
+          "action": "ring normalization",
+          "modelScore": -1.126651644706726,
+          "priorTeam": "I.28",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 2,
+          "action": "positivity",
+          "modelScore": -3.329385995864868,
+          "priorTeam": "I.28",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 3,
+          "action": "split structures",
+          "modelScore": -0.39859357476234436,
+          "priorTeam": "I.28",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 4,
+          "action": "dependency search",
+          "modelScore": 1.8095024824142456,
+          "priorTeam": "I.28",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 5,
+          "action": "linear inequalities",
+          "modelScore": -0.7841116786003113,
+          "priorTeam": "I.28",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 6,
+          "action": "automation",
+          "modelScore": -0.17115433514118195,
+          "priorTeam": "I.28",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 7,
+          "action": "premise retrieval",
+          "modelScore": 1.6849558353424072,
+          "priorTeam": "I.28",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 8,
+          "action": "introduce hypotheses",
+          "modelScore": 2.5687525272369385,
+          "priorTeam": "I.28",
+          "previousChoice": "introduce hypotheses",
+          "novel": false
+        },
+        {
+          "member": 9,
+          "action": "constructor",
+          "modelScore": -1.2557717561721802,
+          "priorTeam": "I.28",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        }
+      ],
+      "ballots": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "finalist": {
+        "member": 4,
+        "action": "dependency search",
+        "modelScore": 1.8095024824142456,
+        "priorTeam": "I.28",
+        "previousChoice": "introduce hypotheses",
+        "novel": true
+      },
+      "votes": 10,
+      "state": "ranked_plan_not_proof"
+    },
+    {
+      "obligation": "B.27",
+      "members": [
+        {
+          "member": 0,
+          "action": "ring normalization",
+          "modelScore": -0.9953997135162354,
+          "priorTeam": "I.31",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 1,
+          "action": "positivity",
+          "modelScore": -3.3586549758911133,
+          "priorTeam": "I.31",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 2,
+          "action": "split structures",
+          "modelScore": -0.2542206048965454,
+          "priorTeam": "I.31",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 3,
+          "action": "dependency search",
+          "modelScore": 1.4738082885742188,
+          "priorTeam": "I.31",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 4,
+          "action": "linear inequalities",
+          "modelScore": -1.1210952997207642,
+          "priorTeam": "I.31",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 5,
+          "action": "automation",
+          "modelScore": -0.19333967566490173,
+          "priorTeam": "I.31",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 6,
+          "action": "premise retrieval",
+          "modelScore": 1.9550772905349731,
+          "priorTeam": "I.31",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 7,
+          "action": "introduce hypotheses",
+          "modelScore": 2.9150209426879883,
+          "priorTeam": "I.31",
+          "previousChoice": "introduce hypotheses",
+          "novel": false
+        },
+        {
+          "member": 8,
+          "action": "constructor",
+          "modelScore": -1.7090791463851929,
+          "priorTeam": "I.31",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 9,
+          "action": "normalization",
+          "modelScore": 1.2950053215026855,
+          "priorTeam": "I.31",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        }
+      ],
+      "ballots": [
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6
+      ],
+      "finalist": {
+        "member": 6,
+        "action": "premise retrieval",
+        "modelScore": 1.9550772905349731,
+        "priorTeam": "I.31",
+        "previousChoice": "introduce hypotheses",
+        "novel": true
+      },
+      "votes": 10,
+      "state": "ranked_plan_not_proof"
+    },
+    {
+      "obligation": "B.28",
+      "members": [
+        {
+          "member": 0,
+          "action": "positivity",
+          "modelScore": -3.100071668624878,
+          "priorTeam": "I.32",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 1,
+          "action": "split structures",
+          "modelScore": -1.003446340560913,
+          "priorTeam": "I.32",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 2,
+          "action": "dependency search",
+          "modelScore": 2.392162322998047,
+          "priorTeam": "I.32",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 3,
+          "action": "linear inequalities",
+          "modelScore": -0.7345483303070068,
+          "priorTeam": "I.32",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 4,
+          "action": "automation",
+          "modelScore": 0.4846053123474121,
+          "priorTeam": "I.32",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 5,
+          "action": "premise retrieval",
+          "modelScore": 1.5315924882888794,
+          "priorTeam": "I.32",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 6,
+          "action": "introduce hypotheses",
+          "modelScore": 2.9518725872039795,
+          "priorTeam": "I.32",
+          "previousChoice": "introduce hypotheses",
+          "novel": false
+        },
+        {
+          "member": 7,
+          "action": "constructor",
+          "modelScore": -2.679086208343506,
+          "priorTeam": "I.32",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 8,
+          "action": "normalization",
+          "modelScore": 2.1878864765167236,
+          "priorTeam": "I.32",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 9,
+          "action": "ring normalization",
+          "modelScore": -2.0149381160736084,
+          "priorTeam": "I.32",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        }
+      ],
+      "ballots": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "finalist": {
+        "member": 2,
+        "action": "dependency search",
+        "modelScore": 2.392162322998047,
+        "priorTeam": "I.32",
+        "previousChoice": "introduce hypotheses",
+        "novel": true
+      },
+      "votes": 10,
+      "state": "ranked_plan_not_proof"
+    },
+    {
+      "obligation": "H.13",
+      "members": [
+        {
+          "member": 0,
+          "action": "split structures",
+          "modelScore": -0.7558421492576599,
+          "priorTeam": "I.37",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 1,
+          "action": "dependency search",
+          "modelScore": 1.3944488763809204,
+          "priorTeam": "I.37",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 2,
+          "action": "linear inequalities",
+          "modelScore": -1.080135703086853,
+          "priorTeam": "I.37",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 3,
+          "action": "automation",
+          "modelScore": -0.27431824803352356,
+          "priorTeam": "I.37",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 4,
+          "action": "premise retrieval",
+          "modelScore": 1.8880884647369385,
+          "priorTeam": "I.37",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 5,
+          "action": "introduce hypotheses",
+          "modelScore": 3.1016719341278076,
+          "priorTeam": "I.37",
+          "previousChoice": "introduce hypotheses",
+          "novel": false
+        },
+        {
+          "member": 6,
+          "action": "constructor",
+          "modelScore": -0.8838995695114136,
+          "priorTeam": "I.37",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 7,
+          "action": "normalization",
+          "modelScore": 1.4858031272888184,
+          "priorTeam": "I.37",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 8,
+          "action": "ring normalization",
+          "modelScore": -1.4476783275604248,
+          "priorTeam": "I.37",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 9,
+          "action": "positivity",
+          "modelScore": -3.418386220932007,
+          "priorTeam": "I.37",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        }
+      ],
+      "ballots": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "finalist": {
+        "member": 4,
+        "action": "premise retrieval",
+        "modelScore": 1.8880884647369385,
+        "priorTeam": "I.37",
+        "previousChoice": "introduce hypotheses",
+        "novel": true
+      },
+      "votes": 10,
+      "state": "ranked_plan_not_proof"
+    },
+    {
+      "obligation": "H.19",
+      "members": [
+        {
+          "member": 0,
+          "action": "dependency search",
+          "modelScore": 0.6051074862480164,
+          "priorTeam": "J.10",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 1,
+          "action": "linear inequalities",
+          "modelScore": -1.0260999202728271,
+          "priorTeam": "J.10",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 2,
+          "action": "automation",
+          "modelScore": -0.16613444685935974,
+          "priorTeam": "J.10",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 3,
+          "action": "premise retrieval",
+          "modelScore": 2.0420491695404053,
+          "priorTeam": "J.10",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 4,
+          "action": "introduce hypotheses",
+          "modelScore": 2.883969783782959,
+          "priorTeam": "J.10",
+          "previousChoice": "introduce hypotheses",
+          "novel": false
+        },
+        {
+          "member": 5,
+          "action": "constructor",
+          "modelScore": -1.7234381437301636,
+          "priorTeam": "J.10",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 6,
+          "action": "normalization",
+          "modelScore": 1.750199794769287,
+          "priorTeam": "J.10",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 7,
+          "action": "ring normalization",
+          "modelScore": -0.9024524092674255,
+          "priorTeam": "J.10",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 8,
+          "action": "positivity",
+          "modelScore": -3.452601432800293,
+          "priorTeam": "J.10",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 9,
+          "action": "split structures",
+          "modelScore": 0.0034204055555164814,
+          "priorTeam": "J.10",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        }
+      ],
+      "ballots": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "finalist": {
+        "member": 3,
+        "action": "premise retrieval",
+        "modelScore": 2.0420491695404053,
+        "priorTeam": "J.10",
+        "previousChoice": "introduce hypotheses",
+        "novel": true
+      },
+      "votes": 10,
+      "state": "ranked_plan_not_proof"
+    },
+    {
+      "obligation": "H.23",
+      "members": [
+        {
+          "member": 0,
+          "action": "linear inequalities",
+          "modelScore": -1.1425395011901855,
+          "priorTeam": "J.18",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 1,
+          "action": "automation",
+          "modelScore": -0.18392734229564667,
+          "priorTeam": "J.18",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 2,
+          "action": "premise retrieval",
+          "modelScore": 1.6490628719329834,
+          "priorTeam": "J.18",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 3,
+          "action": "introduce hypotheses",
+          "modelScore": 2.8950791358947754,
+          "priorTeam": "J.18",
+          "previousChoice": "introduce hypotheses",
+          "novel": false
+        },
+        {
+          "member": 4,
+          "action": "constructor",
+          "modelScore": -1.8108280897140503,
+          "priorTeam": "J.18",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 5,
+          "action": "normalization",
+          "modelScore": 2.061577558517456,
+          "priorTeam": "J.18",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 6,
+          "action": "ring normalization",
+          "modelScore": -0.9491058588027954,
+          "priorTeam": "J.18",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 7,
+          "action": "positivity",
+          "modelScore": -3.6580727100372314,
+          "priorTeam": "J.18",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 8,
+          "action": "split structures",
+          "modelScore": -0.46966078877449036,
+          "priorTeam": "J.18",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 9,
+          "action": "dependency search",
+          "modelScore": 1.6303911209106445,
+          "priorTeam": "J.18",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        }
+      ],
+      "ballots": [
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5
+      ],
+      "finalist": {
+        "member": 5,
+        "action": "normalization",
+        "modelScore": 2.061577558517456,
+        "priorTeam": "J.18",
+        "previousChoice": "introduce hypotheses",
+        "novel": true
+      },
+      "votes": 10,
+      "state": "ranked_plan_not_proof"
+    },
+    {
+      "obligation": "H.33",
+      "members": [
+        {
+          "member": 0,
+          "action": "automation",
+          "modelScore": 0.6121248602867126,
+          "priorTeam": "J.23",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 1,
+          "action": "premise retrieval",
+          "modelScore": 1.527248501777649,
+          "priorTeam": "J.23",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 2,
+          "action": "introduce hypotheses",
+          "modelScore": 2.8901216983795166,
+          "priorTeam": "J.23",
+          "previousChoice": "introduce hypotheses",
+          "novel": false
+        },
+        {
+          "member": 3,
+          "action": "constructor",
+          "modelScore": -1.8211143016815186,
+          "priorTeam": "J.23",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 4,
+          "action": "normalization",
+          "modelScore": 1.2512288093566895,
+          "priorTeam": "J.23",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 5,
+          "action": "ring normalization",
+          "modelScore": -1.2755885124206543,
+          "priorTeam": "J.23",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 6,
+          "action": "positivity",
+          "modelScore": -2.807462215423584,
+          "priorTeam": "J.23",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 7,
+          "action": "split structures",
+          "modelScore": -0.7683013677597046,
+          "priorTeam": "J.23",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 8,
+          "action": "dependency search",
+          "modelScore": 1.4111326932907104,
+          "priorTeam": "J.23",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 9,
+          "action": "linear inequalities",
+          "modelScore": -1.0062708854675293,
+          "priorTeam": "J.23",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        }
+      ],
+      "ballots": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "finalist": {
+        "member": 1,
+        "action": "premise retrieval",
+        "modelScore": 1.527248501777649,
+        "priorTeam": "J.23",
+        "previousChoice": "introduce hypotheses",
+        "novel": true
+      },
+      "votes": 10,
+      "state": "ranked_plan_not_proof"
+    },
+    {
+      "obligation": "H.34",
+      "members": [
+        {
+          "member": 0,
+          "action": "premise retrieval",
+          "modelScore": 1.6754977703094482,
+          "priorTeam": "J.27",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 1,
+          "action": "introduce hypotheses",
+          "modelScore": 2.844111919403076,
+          "priorTeam": "J.27",
+          "previousChoice": "introduce hypotheses",
+          "novel": false
+        },
+        {
+          "member": 2,
+          "action": "constructor",
+          "modelScore": -1.9694010019302368,
+          "priorTeam": "J.27",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 3,
+          "action": "normalization",
+          "modelScore": 1.4731184244155884,
+          "priorTeam": "J.27",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 4,
+          "action": "ring normalization",
+          "modelScore": -1.3930799961090088,
+          "priorTeam": "J.27",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 5,
+          "action": "positivity",
+          "modelScore": -2.969963788986206,
+          "priorTeam": "J.27",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 6,
+          "action": "split structures",
+          "modelScore": -0.5498737692832947,
+          "priorTeam": "J.27",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 7,
+          "action": "dependency search",
+          "modelScore": 1.339982509613037,
+          "priorTeam": "J.27",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 8,
+          "action": "linear inequalities",
+          "modelScore": -1.0199699401855469,
+          "priorTeam": "J.27",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 9,
+          "action": "automation",
+          "modelScore": 0.5761950612068176,
+          "priorTeam": "J.27",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        }
+      ],
+      "ballots": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "finalist": {
+        "member": 0,
+        "action": "premise retrieval",
+        "modelScore": 1.6754977703094482,
+        "priorTeam": "J.27",
+        "previousChoice": "introduce hypotheses",
+        "novel": true
+      },
+      "votes": 10,
+      "state": "ranked_plan_not_proof"
+    },
+    {
+      "obligation": "H.35",
+      "members": [
+        {
+          "member": 0,
+          "action": "introduce hypotheses",
+          "modelScore": 2.4420833587646484,
+          "priorTeam": "J.33",
+          "previousChoice": "introduce hypotheses",
+          "novel": false
+        },
+        {
+          "member": 1,
+          "action": "constructor",
+          "modelScore": -1.8356094360351562,
+          "priorTeam": "J.33",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 2,
+          "action": "normalization",
+          "modelScore": 1.0670818090438843,
+          "priorTeam": "J.33",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 3,
+          "action": "ring normalization",
+          "modelScore": -1.0157015323638916,
+          "priorTeam": "J.33",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 4,
+          "action": "positivity",
+          "modelScore": -2.934981346130371,
+          "priorTeam": "J.33",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 5,
+          "action": "split structures",
+          "modelScore": -0.1742125004529953,
+          "priorTeam": "J.33",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 6,
+          "action": "dependency search",
+          "modelScore": 1.288131833076477,
+          "priorTeam": "J.33",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 7,
+          "action": "linear inequalities",
+          "modelScore": -0.48535576462745667,
+          "priorTeam": "J.33",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 8,
+          "action": "automation",
+          "modelScore": 0.4968353509902954,
+          "priorTeam": "J.33",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 9,
+          "action": "premise retrieval",
+          "modelScore": 1.1804755926132202,
+          "priorTeam": "J.33",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        }
+      ],
+      "ballots": [
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6
+      ],
+      "finalist": {
+        "member": 6,
+        "action": "dependency search",
+        "modelScore": 1.288131833076477,
+        "priorTeam": "J.33",
+        "previousChoice": "introduce hypotheses",
+        "novel": true
+      },
+      "votes": 10,
+      "state": "ranked_plan_not_proof"
+    },
+    {
+      "obligation": "I.25",
+      "members": [
+        {
+          "member": 0,
+          "action": "constructor",
+          "modelScore": -2.1676228046417236,
+          "priorTeam": "K.8",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 1,
+          "action": "normalization",
+          "modelScore": 2.1641273498535156,
+          "priorTeam": "K.8",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 2,
+          "action": "ring normalization",
+          "modelScore": -1.6330351829528809,
+          "priorTeam": "K.8",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 3,
+          "action": "positivity",
+          "modelScore": -2.7896227836608887,
+          "priorTeam": "K.8",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 4,
+          "action": "split structures",
+          "modelScore": -1.4330698251724243,
+          "priorTeam": "K.8",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 5,
+          "action": "dependency search",
+          "modelScore": 1.3110074996948242,
+          "priorTeam": "K.8",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 6,
+          "action": "linear inequalities",
+          "modelScore": -0.9396291375160217,
+          "priorTeam": "K.8",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 7,
+          "action": "automation",
+          "modelScore": 0.16492211818695068,
+          "priorTeam": "K.8",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 8,
+          "action": "premise retrieval",
+          "modelScore": 2.3618366718292236,
+          "priorTeam": "K.8",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 9,
+          "action": "introduce hypotheses",
+          "modelScore": 2.975458860397339,
+          "priorTeam": "K.8",
+          "previousChoice": "introduce hypotheses",
+          "novel": false
+        }
+      ],
+      "ballots": [
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8
+      ],
+      "finalist": {
+        "member": 8,
+        "action": "premise retrieval",
+        "modelScore": 2.3618366718292236,
+        "priorTeam": "K.8",
+        "previousChoice": "introduce hypotheses",
+        "novel": true
+      },
+      "votes": 10,
+      "state": "ranked_plan_not_proof"
+    },
+    {
+      "obligation": "I.26",
+      "members": [
+        {
+          "member": 0,
+          "action": "normalization",
+          "modelScore": 1.848677158355713,
+          "priorTeam": "K.12",
+          "previousChoice": "premise retrieval",
+          "novel": true
+        },
+        {
+          "member": 1,
+          "action": "ring normalization",
+          "modelScore": -1.3837506771087646,
+          "priorTeam": "K.12",
+          "previousChoice": "premise retrieval",
+          "novel": true
+        },
+        {
+          "member": 2,
+          "action": "positivity",
+          "modelScore": -3.6609432697296143,
+          "priorTeam": "K.12",
+          "previousChoice": "premise retrieval",
+          "novel": true
+        },
+        {
+          "member": 3,
+          "action": "split structures",
+          "modelScore": -0.155449777841568,
+          "priorTeam": "K.12",
+          "previousChoice": "premise retrieval",
+          "novel": true
+        },
+        {
+          "member": 4,
+          "action": "dependency search",
+          "modelScore": 1.1354395151138306,
+          "priorTeam": "K.12",
+          "previousChoice": "premise retrieval",
+          "novel": true
+        },
+        {
+          "member": 5,
+          "action": "linear inequalities",
+          "modelScore": -0.7776544094085693,
+          "priorTeam": "K.12",
+          "previousChoice": "premise retrieval",
+          "novel": true
+        },
+        {
+          "member": 6,
+          "action": "automation",
+          "modelScore": -0.275402694940567,
+          "priorTeam": "K.12",
+          "previousChoice": "premise retrieval",
+          "novel": true
+        },
+        {
+          "member": 7,
+          "action": "premise retrieval",
+          "modelScore": 2.454606056213379,
+          "priorTeam": "K.12",
+          "previousChoice": "premise retrieval",
+          "novel": false
+        },
+        {
+          "member": 8,
+          "action": "introduce hypotheses",
+          "modelScore": 2.2909581661224365,
+          "priorTeam": "K.12",
+          "previousChoice": "premise retrieval",
+          "novel": true
+        },
+        {
+          "member": 9,
+          "action": "constructor",
+          "modelScore": -1.4545649290084839,
+          "priorTeam": "K.12",
+          "previousChoice": "premise retrieval",
+          "novel": true
+        }
+      ],
+      "ballots": [
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8
+      ],
+      "finalist": {
+        "member": 8,
+        "action": "introduce hypotheses",
+        "modelScore": 2.2909581661224365,
+        "priorTeam": "K.12",
+        "previousChoice": "premise retrieval",
+        "novel": true
+      },
+      "votes": 10,
+      "state": "ranked_plan_not_proof"
+    },
+    {
+      "obligation": "I.28",
+      "members": [
+        {
+          "member": 0,
+          "action": "ring normalization",
+          "modelScore": -1.0375484228134155,
+          "priorTeam": "K.20",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 1,
+          "action": "positivity",
+          "modelScore": -2.0424697399139404,
+          "priorTeam": "K.20",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 2,
+          "action": "split structures",
+          "modelScore": -1.435390591621399,
+          "priorTeam": "K.20",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 3,
+          "action": "dependency search",
+          "modelScore": 1.2191380262374878,
+          "priorTeam": "K.20",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 4,
+          "action": "linear inequalities",
+          "modelScore": -1.1648614406585693,
+          "priorTeam": "K.20",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 5,
+          "action": "automation",
+          "modelScore": 0.2515012323856354,
+          "priorTeam": "K.20",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 6,
+          "action": "premise retrieval",
+          "modelScore": 1.810542345046997,
+          "priorTeam": "K.20",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 7,
+          "action": "introduce hypotheses",
+          "modelScore": 2.6496739387512207,
+          "priorTeam": "K.20",
+          "previousChoice": "introduce hypotheses",
+          "novel": false
+        },
+        {
+          "member": 8,
+          "action": "constructor",
+          "modelScore": -2.251835823059082,
+          "priorTeam": "K.20",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 9,
+          "action": "normalization",
+          "modelScore": 2.013127088546753,
+          "priorTeam": "K.20",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        }
+      ],
+      "ballots": [
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9
+      ],
+      "finalist": {
+        "member": 9,
+        "action": "normalization",
+        "modelScore": 2.013127088546753,
+        "priorTeam": "K.20",
+        "previousChoice": "introduce hypotheses",
+        "novel": true
+      },
+      "votes": 10,
+      "state": "ranked_plan_not_proof"
+    },
+    {
+      "obligation": "I.31",
+      "members": [
+        {
+          "member": 0,
+          "action": "positivity",
+          "modelScore": -2.55745005607605,
+          "priorTeam": "K.24",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 1,
+          "action": "split structures",
+          "modelScore": -0.1292186975479126,
+          "priorTeam": "K.24",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 2,
+          "action": "dependency search",
+          "modelScore": 0.2747234106063843,
+          "priorTeam": "K.24",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 3,
+          "action": "linear inequalities",
+          "modelScore": -0.7340553998947144,
+          "priorTeam": "K.24",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 4,
+          "action": "automation",
+          "modelScore": 0.1680200695991516,
+          "priorTeam": "K.24",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 5,
+          "action": "premise retrieval",
+          "modelScore": 1.3827675580978394,
+          "priorTeam": "K.24",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 6,
+          "action": "introduce hypotheses",
+          "modelScore": 2.955474615097046,
+          "priorTeam": "K.24",
+          "previousChoice": "introduce hypotheses",
+          "novel": false
+        },
+        {
+          "member": 7,
+          "action": "constructor",
+          "modelScore": -1.9135881662368774,
+          "priorTeam": "K.24",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 8,
+          "action": "normalization",
+          "modelScore": 1.9293622970581055,
+          "priorTeam": "K.24",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 9,
+          "action": "ring normalization",
+          "modelScore": -1.3644931316375732,
+          "priorTeam": "K.24",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        }
+      ],
+      "ballots": [
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8
+      ],
+      "finalist": {
+        "member": 8,
+        "action": "normalization",
+        "modelScore": 1.9293622970581055,
+        "priorTeam": "K.24",
+        "previousChoice": "introduce hypotheses",
+        "novel": true
+      },
+      "votes": 10,
+      "state": "ranked_plan_not_proof"
+    },
+    {
+      "obligation": "I.32",
+      "members": [
+        {
+          "member": 0,
+          "action": "split structures",
+          "modelScore": -1.0418623685836792,
+          "priorTeam": "K.29",
+          "previousChoice": "normalization",
+          "novel": true
+        },
+        {
+          "member": 1,
+          "action": "dependency search",
+          "modelScore": 1.9195547103881836,
+          "priorTeam": "K.29",
+          "previousChoice": "normalization",
+          "novel": true
+        },
+        {
+          "member": 2,
+          "action": "linear inequalities",
+          "modelScore": -1.3679018020629883,
+          "priorTeam": "K.29",
+          "previousChoice": "normalization",
+          "novel": true
+        },
+        {
+          "member": 3,
+          "action": "automation",
+          "modelScore": -0.16985370218753815,
+          "priorTeam": "K.29",
+          "previousChoice": "normalization",
+          "novel": true
+        },
+        {
+          "member": 4,
+          "action": "premise retrieval",
+          "modelScore": 1.7928557395935059,
+          "priorTeam": "K.29",
+          "previousChoice": "normalization",
+          "novel": true
+        },
+        {
+          "member": 5,
+          "action": "introduce hypotheses",
+          "modelScore": 2.4605112075805664,
+          "priorTeam": "K.29",
+          "previousChoice": "normalization",
+          "novel": true
+        },
+        {
+          "member": 6,
+          "action": "constructor",
+          "modelScore": -1.7107361555099487,
+          "priorTeam": "K.29",
+          "previousChoice": "normalization",
+          "novel": true
+        },
+        {
+          "member": 7,
+          "action": "normalization",
+          "modelScore": 2.433926820755005,
+          "priorTeam": "K.29",
+          "previousChoice": "normalization",
+          "novel": false
+        },
+        {
+          "member": 8,
+          "action": "ring normalization",
+          "modelScore": -0.9973269701004028,
+          "priorTeam": "K.29",
+          "previousChoice": "normalization",
+          "novel": true
+        },
+        {
+          "member": 9,
+          "action": "positivity",
+          "modelScore": -3.29012131690979,
+          "priorTeam": "K.29",
+          "previousChoice": "normalization",
+          "novel": true
+        }
+      ],
+      "ballots": [
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5
+      ],
+      "finalist": {
+        "member": 5,
+        "action": "introduce hypotheses",
+        "modelScore": 2.4605112075805664,
+        "priorTeam": "K.29",
+        "previousChoice": "normalization",
+        "novel": true
+      },
+      "votes": 10,
+      "state": "ranked_plan_not_proof"
+    },
+    {
+      "obligation": "I.37",
+      "members": [
+        {
+          "member": 0,
+          "action": "dependency search",
+          "modelScore": 1.6189738512039185,
+          "priorTeam": "K.35",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 1,
+          "action": "linear inequalities",
+          "modelScore": -0.5723984241485596,
+          "priorTeam": "K.35",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 2,
+          "action": "automation",
+          "modelScore": -0.38525018095970154,
+          "priorTeam": "K.35",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 3,
+          "action": "premise retrieval",
+          "modelScore": 1.8103636503219604,
+          "priorTeam": "K.35",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 4,
+          "action": "introduce hypotheses",
+          "modelScore": 3.0706355571746826,
+          "priorTeam": "K.35",
+          "previousChoice": "introduce hypotheses",
+          "novel": false
+        },
+        {
+          "member": 5,
+          "action": "constructor",
+          "modelScore": -1.8276129961013794,
+          "priorTeam": "K.35",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 6,
+          "action": "normalization",
+          "modelScore": 1.4510685205459595,
+          "priorTeam": "K.35",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 7,
+          "action": "ring normalization",
+          "modelScore": -1.284242868423462,
+          "priorTeam": "K.35",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 8,
+          "action": "positivity",
+          "modelScore": -2.791177272796631,
+          "priorTeam": "K.35",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 9,
+          "action": "split structures",
+          "modelScore": -1.0851696729660034,
+          "priorTeam": "K.35",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        }
+      ],
+      "ballots": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "finalist": {
+        "member": 3,
+        "action": "premise retrieval",
+        "modelScore": 1.8103636503219604,
+        "priorTeam": "K.35",
+        "previousChoice": "introduce hypotheses",
+        "novel": true
+      },
+      "votes": 10,
+      "state": "ranked_plan_not_proof"
+    },
+    {
+      "obligation": "J.10",
+      "members": [
+        {
+          "member": 0,
+          "action": "linear inequalities",
+          "modelScore": -0.9923480153083801,
+          "priorTeam": "K.43",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 1,
+          "action": "automation",
+          "modelScore": 0.2029677927494049,
+          "priorTeam": "K.43",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 2,
+          "action": "premise retrieval",
+          "modelScore": 1.9491567611694336,
+          "priorTeam": "K.43",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 3,
+          "action": "introduce hypotheses",
+          "modelScore": 2.9575984477996826,
+          "priorTeam": "K.43",
+          "previousChoice": "introduce hypotheses",
+          "novel": false
+        },
+        {
+          "member": 4,
+          "action": "constructor",
+          "modelScore": -2.4055213928222656,
+          "priorTeam": "K.43",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 5,
+          "action": "normalization",
+          "modelScore": 2.075650453567505,
+          "priorTeam": "K.43",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 6,
+          "action": "ring normalization",
+          "modelScore": -1.8324474096298218,
+          "priorTeam": "K.43",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 7,
+          "action": "positivity",
+          "modelScore": -3.0440328121185303,
+          "priorTeam": "K.43",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 8,
+          "action": "split structures",
+          "modelScore": -0.14510369300842285,
+          "priorTeam": "K.43",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 9,
+          "action": "dependency search",
+          "modelScore": 1.246719241142273,
+          "priorTeam": "K.43",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        }
+      ],
+      "ballots": [
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5
+      ],
+      "finalist": {
+        "member": 5,
+        "action": "normalization",
+        "modelScore": 2.075650453567505,
+        "priorTeam": "K.43",
+        "previousChoice": "introduce hypotheses",
+        "novel": true
+      },
+      "votes": 10,
+      "state": "ranked_plan_not_proof"
+    },
+    {
+      "obligation": "J.18",
+      "members": [
+        {
+          "member": 0,
+          "action": "automation",
+          "modelScore": 0.037678975611925125,
+          "priorTeam": "L.37",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 1,
+          "action": "premise retrieval",
+          "modelScore": 1.462617039680481,
+          "priorTeam": "L.37",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 2,
+          "action": "introduce hypotheses",
+          "modelScore": 3.2028820514678955,
+          "priorTeam": "L.37",
+          "previousChoice": "introduce hypotheses",
+          "novel": false
+        },
+        {
+          "member": 3,
+          "action": "constructor",
+          "modelScore": -1.8101322650909424,
+          "priorTeam": "L.37",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 4,
+          "action": "normalization",
+          "modelScore": 1.5325214862823486,
+          "priorTeam": "L.37",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 5,
+          "action": "ring normalization",
+          "modelScore": -1.1513842344284058,
+          "priorTeam": "L.37",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 6,
+          "action": "positivity",
+          "modelScore": -3.292891263961792,
+          "priorTeam": "L.37",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 7,
+          "action": "split structures",
+          "modelScore": -0.09872595220804214,
+          "priorTeam": "L.37",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 8,
+          "action": "dependency search",
+          "modelScore": 1.1009880304336548,
+          "priorTeam": "L.37",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 9,
+          "action": "linear inequalities",
+          "modelScore": -0.9787878394126892,
+          "priorTeam": "L.37",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        }
+      ],
+      "ballots": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "finalist": {
+        "member": 4,
+        "action": "normalization",
+        "modelScore": 1.5325214862823486,
+        "priorTeam": "L.37",
+        "previousChoice": "introduce hypotheses",
+        "novel": true
+      },
+      "votes": 10,
+      "state": "ranked_plan_not_proof"
+    },
+    {
+      "obligation": "J.23",
+      "members": [
+        {
+          "member": 0,
+          "action": "premise retrieval",
+          "modelScore": 1.399888277053833,
+          "priorTeam": "L.38",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 1,
+          "action": "introduce hypotheses",
+          "modelScore": 2.4004054069519043,
+          "priorTeam": "L.38",
+          "previousChoice": "introduce hypotheses",
+          "novel": false
+        },
+        {
+          "member": 2,
+          "action": "constructor",
+          "modelScore": -1.268701195716858,
+          "priorTeam": "L.38",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 3,
+          "action": "normalization",
+          "modelScore": 1.3794887065887451,
+          "priorTeam": "L.38",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 4,
+          "action": "ring normalization",
+          "modelScore": -0.9580042362213135,
+          "priorTeam": "L.38",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 5,
+          "action": "positivity",
+          "modelScore": -3.346012830734253,
+          "priorTeam": "L.38",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 6,
+          "action": "split structures",
+          "modelScore": -0.9928717017173767,
+          "priorTeam": "L.38",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 7,
+          "action": "dependency search",
+          "modelScore": 1.9352867603302002,
+          "priorTeam": "L.38",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 8,
+          "action": "linear inequalities",
+          "modelScore": -0.7059022188186646,
+          "priorTeam": "L.38",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 9,
+          "action": "automation",
+          "modelScore": 0.16852006316184998,
+          "priorTeam": "L.38",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        }
+      ],
+      "ballots": [
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7
+      ],
+      "finalist": {
+        "member": 7,
+        "action": "dependency search",
+        "modelScore": 1.9352867603302002,
+        "priorTeam": "L.38",
+        "previousChoice": "introduce hypotheses",
+        "novel": true
+      },
+      "votes": 10,
+      "state": "ranked_plan_not_proof"
+    },
+    {
+      "obligation": "J.27",
+      "members": [
+        {
+          "member": 0,
+          "action": "introduce hypotheses",
+          "modelScore": 2.391939401626587,
+          "priorTeam": "M.29",
+          "previousChoice": "introduce hypotheses",
+          "novel": false
+        },
+        {
+          "member": 1,
+          "action": "constructor",
+          "modelScore": -1.5589953660964966,
+          "priorTeam": "M.29",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 2,
+          "action": "normalization",
+          "modelScore": 1.5576218366622925,
+          "priorTeam": "M.29",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 3,
+          "action": "ring normalization",
+          "modelScore": -0.4038330614566803,
+          "priorTeam": "M.29",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 4,
+          "action": "positivity",
+          "modelScore": -3.3931005001068115,
+          "priorTeam": "M.29",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 5,
+          "action": "split structures",
+          "modelScore": -0.7928667068481445,
+          "priorTeam": "M.29",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 6,
+          "action": "dependency search",
+          "modelScore": 1.7026219367980957,
+          "priorTeam": "M.29",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 7,
+          "action": "linear inequalities",
+          "modelScore": -1.3205640316009521,
+          "priorTeam": "M.29",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 8,
+          "action": "automation",
+          "modelScore": -0.014306040480732918,
+          "priorTeam": "M.29",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 9,
+          "action": "premise retrieval",
+          "modelScore": 1.8539725542068481,
+          "priorTeam": "M.29",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        }
+      ],
+      "ballots": [
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9
+      ],
+      "finalist": {
+        "member": 9,
+        "action": "premise retrieval",
+        "modelScore": 1.8539725542068481,
+        "priorTeam": "M.29",
+        "previousChoice": "introduce hypotheses",
+        "novel": true
+      },
+      "votes": 10,
+      "state": "ranked_plan_not_proof"
+    },
+    {
+      "obligation": "J.33",
+      "members": [
+        {
+          "member": 0,
+          "action": "constructor",
+          "modelScore": -1.0081497430801392,
+          "priorTeam": "B.22",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 1,
+          "action": "normalization",
+          "modelScore": 1.08514404296875,
+          "priorTeam": "B.22",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 2,
+          "action": "ring normalization",
+          "modelScore": -1.4468233585357666,
+          "priorTeam": "B.22",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 3,
+          "action": "positivity",
+          "modelScore": -3.077559471130371,
+          "priorTeam": "B.22",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 4,
+          "action": "split structures",
+          "modelScore": -1.1329492330551147,
+          "priorTeam": "B.22",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 5,
+          "action": "dependency search",
+          "modelScore": 2.1750593185424805,
+          "priorTeam": "B.22",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 6,
+          "action": "linear inequalities",
+          "modelScore": -0.8360788226127625,
+          "priorTeam": "B.22",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 7,
+          "action": "automation",
+          "modelScore": 0.4322206974029541,
+          "priorTeam": "B.22",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 8,
+          "action": "premise retrieval",
+          "modelScore": 1.2062779664993286,
+          "priorTeam": "B.22",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 9,
+          "action": "introduce hypotheses",
+          "modelScore": 2.6086044311523438,
+          "priorTeam": "B.22",
+          "previousChoice": "introduce hypotheses",
+          "novel": false
+        }
+      ],
+      "ballots": [
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5
+      ],
+      "finalist": {
+        "member": 5,
+        "action": "dependency search",
+        "modelScore": 2.1750593185424805,
+        "priorTeam": "B.22",
+        "previousChoice": "introduce hypotheses",
+        "novel": true
+      },
+      "votes": 10,
+      "state": "ranked_plan_not_proof"
+    },
+    {
+      "obligation": "K.8",
+      "members": [
+        {
+          "member": 0,
+          "action": "normalization",
+          "modelScore": 1.759597897529602,
+          "priorTeam": "B.23",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 1,
+          "action": "ring normalization",
+          "modelScore": -1.8020834922790527,
+          "priorTeam": "B.23",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 2,
+          "action": "positivity",
+          "modelScore": -2.8739519119262695,
+          "priorTeam": "B.23",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 3,
+          "action": "split structures",
+          "modelScore": -0.8508608341217041,
+          "priorTeam": "B.23",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 4,
+          "action": "dependency search",
+          "modelScore": 1.5242294073104858,
+          "priorTeam": "B.23",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 5,
+          "action": "linear inequalities",
+          "modelScore": -1.2599982023239136,
+          "priorTeam": "B.23",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 6,
+          "action": "automation",
+          "modelScore": -0.030105559155344963,
+          "priorTeam": "B.23",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 7,
+          "action": "premise retrieval",
+          "modelScore": 2.198183298110962,
+          "priorTeam": "B.23",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 8,
+          "action": "introduce hypotheses",
+          "modelScore": 3.077680826187134,
+          "priorTeam": "B.23",
+          "previousChoice": "introduce hypotheses",
+          "novel": false
+        },
+        {
+          "member": 9,
+          "action": "constructor",
+          "modelScore": -1.72408127784729,
+          "priorTeam": "B.23",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        }
+      ],
+      "ballots": [
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7
+      ],
+      "finalist": {
+        "member": 7,
+        "action": "premise retrieval",
+        "modelScore": 2.198183298110962,
+        "priorTeam": "B.23",
+        "previousChoice": "introduce hypotheses",
+        "novel": true
+      },
+      "votes": 10,
+      "state": "ranked_plan_not_proof"
+    },
+    {
+      "obligation": "K.12",
+      "members": [
+        {
+          "member": 0,
+          "action": "ring normalization",
+          "modelScore": -1.359325647354126,
+          "priorTeam": "B.24",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 1,
+          "action": "positivity",
+          "modelScore": -2.928318738937378,
+          "priorTeam": "B.24",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 2,
+          "action": "split structures",
+          "modelScore": -0.1674082726240158,
+          "priorTeam": "B.24",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 3,
+          "action": "dependency search",
+          "modelScore": 1.2608788013458252,
+          "priorTeam": "B.24",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 4,
+          "action": "linear inequalities",
+          "modelScore": -1.1378546953201294,
+          "priorTeam": "B.24",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 5,
+          "action": "automation",
+          "modelScore": 0.06910424679517746,
+          "priorTeam": "B.24",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 6,
+          "action": "premise retrieval",
+          "modelScore": 1.7989321947097778,
+          "priorTeam": "B.24",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 7,
+          "action": "introduce hypotheses",
+          "modelScore": 2.868239641189575,
+          "priorTeam": "B.24",
+          "previousChoice": "introduce hypotheses",
+          "novel": false
+        },
+        {
+          "member": 8,
+          "action": "constructor",
+          "modelScore": -2.339484930038452,
+          "priorTeam": "B.24",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 9,
+          "action": "normalization",
+          "modelScore": 1.9589481353759766,
+          "priorTeam": "B.24",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        }
+      ],
+      "ballots": [
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9
+      ],
+      "finalist": {
+        "member": 9,
+        "action": "normalization",
+        "modelScore": 1.9589481353759766,
+        "priorTeam": "B.24",
+        "previousChoice": "introduce hypotheses",
+        "novel": true
+      },
+      "votes": 10,
+      "state": "ranked_plan_not_proof"
+    },
+    {
+      "obligation": "K.20",
+      "members": [
+        {
+          "member": 0,
+          "action": "positivity",
+          "modelScore": -2.818223714828491,
+          "priorTeam": "B.26",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 1,
+          "action": "split structures",
+          "modelScore": -0.46571826934814453,
+          "priorTeam": "B.26",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 2,
+          "action": "dependency search",
+          "modelScore": 1.3302199840545654,
+          "priorTeam": "B.26",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 3,
+          "action": "linear inequalities",
+          "modelScore": -0.7817253470420837,
+          "priorTeam": "B.26",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 4,
+          "action": "automation",
+          "modelScore": 0.834449052810669,
+          "priorTeam": "B.26",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 5,
+          "action": "premise retrieval",
+          "modelScore": 1.1515777111053467,
+          "priorTeam": "B.26",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 6,
+          "action": "introduce hypotheses",
+          "modelScore": 2.680542230606079,
+          "priorTeam": "B.26",
+          "previousChoice": "introduce hypotheses",
+          "novel": false
+        },
+        {
+          "member": 7,
+          "action": "constructor",
+          "modelScore": -1.9323076009750366,
+          "priorTeam": "B.26",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 8,
+          "action": "normalization",
+          "modelScore": 2.3891115188598633,
+          "priorTeam": "B.26",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 9,
+          "action": "ring normalization",
+          "modelScore": -2.352766275405884,
+          "priorTeam": "B.26",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        }
+      ],
+      "ballots": [
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8
+      ],
+      "finalist": {
+        "member": 8,
+        "action": "normalization",
+        "modelScore": 2.3891115188598633,
+        "priorTeam": "B.26",
+        "previousChoice": "introduce hypotheses",
+        "novel": true
+      },
+      "votes": 10,
+      "state": "ranked_plan_not_proof"
+    },
+    {
+      "obligation": "K.24",
+      "members": [
+        {
+          "member": 0,
+          "action": "split structures",
+          "modelScore": 0.2491360604763031,
+          "priorTeam": "B.27",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 1,
+          "action": "dependency search",
+          "modelScore": 0.7737417817115784,
+          "priorTeam": "B.27",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 2,
+          "action": "linear inequalities",
+          "modelScore": -0.4352370798587799,
+          "priorTeam": "B.27",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 3,
+          "action": "automation",
+          "modelScore": -0.2774968147277832,
+          "priorTeam": "B.27",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 4,
+          "action": "premise retrieval",
+          "modelScore": 1.53797447681427,
+          "priorTeam": "B.27",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 5,
+          "action": "introduce hypotheses",
+          "modelScore": 3.1961779594421387,
+          "priorTeam": "B.27",
+          "previousChoice": "introduce hypotheses",
+          "novel": false
+        },
+        {
+          "member": 6,
+          "action": "constructor",
+          "modelScore": -1.863055944442749,
+          "priorTeam": "B.27",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 7,
+          "action": "normalization",
+          "modelScore": 2.510197401046753,
+          "priorTeam": "B.27",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 8,
+          "action": "ring normalization",
+          "modelScore": -2.0913197994232178,
+          "priorTeam": "B.27",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 9,
+          "action": "positivity",
+          "modelScore": -3.5861005783081055,
+          "priorTeam": "B.27",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        }
+      ],
+      "ballots": [
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7
+      ],
+      "finalist": {
+        "member": 7,
+        "action": "normalization",
+        "modelScore": 2.510197401046753,
+        "priorTeam": "B.27",
+        "previousChoice": "introduce hypotheses",
+        "novel": true
+      },
+      "votes": 10,
+      "state": "ranked_plan_not_proof"
+    },
+    {
+      "obligation": "K.29",
+      "members": [
+        {
+          "member": 0,
+          "action": "dependency search",
+          "modelScore": 2.1742031574249268,
+          "priorTeam": "B.28",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 1,
+          "action": "linear inequalities",
+          "modelScore": -0.22812910377979279,
+          "priorTeam": "B.28",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 2,
+          "action": "automation",
+          "modelScore": 0.028955915942788124,
+          "priorTeam": "B.28",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 3,
+          "action": "premise retrieval",
+          "modelScore": 1.7434978485107422,
+          "priorTeam": "B.28",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 4,
+          "action": "introduce hypotheses",
+          "modelScore": 2.8573989868164062,
+          "priorTeam": "B.28",
+          "previousChoice": "introduce hypotheses",
+          "novel": false
+        },
+        {
+          "member": 5,
+          "action": "constructor",
+          "modelScore": -1.9300967454910278,
+          "priorTeam": "B.28",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 6,
+          "action": "normalization",
+          "modelScore": 0.7883079051971436,
+          "priorTeam": "B.28",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 7,
+          "action": "ring normalization",
+          "modelScore": -0.7759206891059875,
+          "priorTeam": "B.28",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 8,
+          "action": "positivity",
+          "modelScore": -3.5415782928466797,
+          "priorTeam": "B.28",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 9,
+          "action": "split structures",
+          "modelScore": -1.1023260354995728,
+          "priorTeam": "B.28",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        }
+      ],
+      "ballots": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "finalist": {
+        "member": 0,
+        "action": "dependency search",
+        "modelScore": 2.1742031574249268,
+        "priorTeam": "B.28",
+        "previousChoice": "introduce hypotheses",
+        "novel": true
+      },
+      "votes": 10,
+      "state": "ranked_plan_not_proof"
+    },
+    {
+      "obligation": "K.35",
+      "members": [
+        {
+          "member": 0,
+          "action": "linear inequalities",
+          "modelScore": -1.3208094835281372,
+          "priorTeam": "H.13",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 1,
+          "action": "automation",
+          "modelScore": -0.3268468379974365,
+          "priorTeam": "H.13",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 2,
+          "action": "premise retrieval",
+          "modelScore": 1.8437426090240479,
+          "priorTeam": "H.13",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 3,
+          "action": "introduce hypotheses",
+          "modelScore": 2.7513058185577393,
+          "priorTeam": "H.13",
+          "previousChoice": "introduce hypotheses",
+          "novel": false
+        },
+        {
+          "member": 4,
+          "action": "constructor",
+          "modelScore": -1.6359444856643677,
+          "priorTeam": "H.13",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 5,
+          "action": "normalization",
+          "modelScore": 2.1261146068573,
+          "priorTeam": "H.13",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 6,
+          "action": "ring normalization",
+          "modelScore": -0.6492474675178528,
+          "priorTeam": "H.13",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 7,
+          "action": "positivity",
+          "modelScore": -3.5921409130096436,
+          "priorTeam": "H.13",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 8,
+          "action": "split structures",
+          "modelScore": -0.43634524941444397,
+          "priorTeam": "H.13",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 9,
+          "action": "dependency search",
+          "modelScore": 1.2623093128204346,
+          "priorTeam": "H.13",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        }
+      ],
+      "ballots": [
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5
+      ],
+      "finalist": {
+        "member": 5,
+        "action": "normalization",
+        "modelScore": 2.1261146068573,
+        "priorTeam": "H.13",
+        "previousChoice": "introduce hypotheses",
+        "novel": true
+      },
+      "votes": 10,
+      "state": "ranked_plan_not_proof"
+    },
+    {
+      "obligation": "K.43",
+      "members": [
+        {
+          "member": 0,
+          "action": "automation",
+          "modelScore": -0.19036529958248138,
+          "priorTeam": "H.19",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 1,
+          "action": "premise retrieval",
+          "modelScore": 1.7611383199691772,
+          "priorTeam": "H.19",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 2,
+          "action": "introduce hypotheses",
+          "modelScore": 2.9438138008117676,
+          "priorTeam": "H.19",
+          "previousChoice": "introduce hypotheses",
+          "novel": false
+        },
+        {
+          "member": 3,
+          "action": "constructor",
+          "modelScore": -2.195347785949707,
+          "priorTeam": "H.19",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 4,
+          "action": "normalization",
+          "modelScore": 1.6481846570968628,
+          "priorTeam": "H.19",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 5,
+          "action": "ring normalization",
+          "modelScore": -1.433613896369934,
+          "priorTeam": "H.19",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 6,
+          "action": "positivity",
+          "modelScore": -3.0732829570770264,
+          "priorTeam": "H.19",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 7,
+          "action": "split structures",
+          "modelScore": -0.7243273258209229,
+          "priorTeam": "H.19",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 8,
+          "action": "dependency search",
+          "modelScore": 2.0119099617004395,
+          "priorTeam": "H.19",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 9,
+          "action": "linear inequalities",
+          "modelScore": -0.7442841529846191,
+          "priorTeam": "H.19",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        }
+      ],
+      "ballots": [
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8
+      ],
+      "finalist": {
+        "member": 8,
+        "action": "dependency search",
+        "modelScore": 2.0119099617004395,
+        "priorTeam": "H.19",
+        "previousChoice": "introduce hypotheses",
+        "novel": true
+      },
+      "votes": 10,
+      "state": "ranked_plan_not_proof"
+    },
+    {
+      "obligation": "L.37",
+      "members": [
+        {
+          "member": 0,
+          "action": "premise retrieval",
+          "modelScore": 1.8098050355911255,
+          "priorTeam": "H.23",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 1,
+          "action": "introduce hypotheses",
+          "modelScore": 2.7735602855682373,
+          "priorTeam": "H.23",
+          "previousChoice": "introduce hypotheses",
+          "novel": false
+        },
+        {
+          "member": 2,
+          "action": "constructor",
+          "modelScore": -1.9052711725234985,
+          "priorTeam": "H.23",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 3,
+          "action": "normalization",
+          "modelScore": 1.7644946575164795,
+          "priorTeam": "H.23",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 4,
+          "action": "ring normalization",
+          "modelScore": -1.8043466806411743,
+          "priorTeam": "H.23",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 5,
+          "action": "positivity",
+          "modelScore": -2.9041171073913574,
+          "priorTeam": "H.23",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 6,
+          "action": "split structures",
+          "modelScore": -0.4453365206718445,
+          "priorTeam": "H.23",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 7,
+          "action": "dependency search",
+          "modelScore": 1.412267804145813,
+          "priorTeam": "H.23",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 8,
+          "action": "linear inequalities",
+          "modelScore": -0.903948187828064,
+          "priorTeam": "H.23",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 9,
+          "action": "automation",
+          "modelScore": 0.2136797457933426,
+          "priorTeam": "H.23",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        }
+      ],
+      "ballots": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        3,
+        0
+      ],
+      "finalist": {
+        "member": 0,
+        "action": "premise retrieval",
+        "modelScore": 1.8098050355911255,
+        "priorTeam": "H.23",
+        "previousChoice": "introduce hypotheses",
+        "novel": true
+      },
+      "votes": 9,
+      "state": "ranked_plan_not_proof"
+    },
+    {
+      "obligation": "L.38",
+      "members": [
+        {
+          "member": 0,
+          "action": "introduce hypotheses",
+          "modelScore": 2.6721513271331787,
+          "priorTeam": "H.33",
+          "previousChoice": "introduce hypotheses",
+          "novel": false
+        },
+        {
+          "member": 1,
+          "action": "constructor",
+          "modelScore": -1.839837908744812,
+          "priorTeam": "H.33",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 2,
+          "action": "normalization",
+          "modelScore": 1.5482360124588013,
+          "priorTeam": "H.33",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 3,
+          "action": "ring normalization",
+          "modelScore": -0.7087284922599792,
+          "priorTeam": "H.33",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 4,
+          "action": "positivity",
+          "modelScore": -3.2812204360961914,
+          "priorTeam": "H.33",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 5,
+          "action": "split structures",
+          "modelScore": -0.8605218529701233,
+          "priorTeam": "H.33",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 6,
+          "action": "dependency search",
+          "modelScore": 1.8121225833892822,
+          "priorTeam": "H.33",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 7,
+          "action": "linear inequalities",
+          "modelScore": -0.9333460330963135,
+          "priorTeam": "H.33",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 8,
+          "action": "automation",
+          "modelScore": 0.15741991996765137,
+          "priorTeam": "H.33",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 9,
+          "action": "premise retrieval",
+          "modelScore": 1.4516669511795044,
+          "priorTeam": "H.33",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        }
+      ],
+      "ballots": [
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6
+      ],
+      "finalist": {
+        "member": 6,
+        "action": "dependency search",
+        "modelScore": 1.8121225833892822,
+        "priorTeam": "H.33",
+        "previousChoice": "introduce hypotheses",
+        "novel": true
+      },
+      "votes": 10,
+      "state": "ranked_plan_not_proof"
+    },
+    {
+      "obligation": "M.29",
+      "members": [
+        {
+          "member": 0,
+          "action": "constructor",
+          "modelScore": -1.7819242477416992,
+          "priorTeam": "H.34",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 1,
+          "action": "normalization",
+          "modelScore": 1.7097020149230957,
+          "priorTeam": "H.34",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 2,
+          "action": "ring normalization",
+          "modelScore": -1.5395489931106567,
+          "priorTeam": "H.34",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 3,
+          "action": "positivity",
+          "modelScore": -3.072859764099121,
+          "priorTeam": "H.34",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 4,
+          "action": "split structures",
+          "modelScore": -0.6536225080490112,
+          "priorTeam": "H.34",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 5,
+          "action": "dependency search",
+          "modelScore": 1.6746259927749634,
+          "priorTeam": "H.34",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 6,
+          "action": "linear inequalities",
+          "modelScore": -0.9484695792198181,
+          "priorTeam": "H.34",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 7,
+          "action": "automation",
+          "modelScore": -0.08165369182825089,
+          "priorTeam": "H.34",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 8,
+          "action": "premise retrieval",
+          "modelScore": 1.741590976715088,
+          "priorTeam": "H.34",
+          "previousChoice": "introduce hypotheses",
+          "novel": true
+        },
+        {
+          "member": 9,
+          "action": "introduce hypotheses",
+          "modelScore": 2.9554569721221924,
+          "priorTeam": "H.34",
+          "previousChoice": "introduce hypotheses",
+          "novel": false
+        }
+      ],
+      "ballots": [
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8
+      ],
+      "finalist": {
+        "member": 8,
+        "action": "premise retrieval",
+        "modelScore": 1.741590976715088,
+        "priorTeam": "H.34",
+        "previousChoice": "introduce hypotheses",
+        "novel": true
+      },
+      "votes": 10,
+      "state": "ranked_plan_not_proof"
+    }
+  ]
+}

@@ -1,0 +1,576 @@
+{
+  "checkpoint": "711be30503480132536b5e0fcd8188a1430af025314537c36bd821fef31367ab",
+  "inheritedFailedTactics": [
+    "aesop",
+    "intros; linarith",
+    "simp",
+    "solve_by_elim"
+  ],
+  "teams": 16,
+  "instances": 56,
+  "drafts": [
+    {
+      "goal": "ordered_retry",
+      "family": "retrieval",
+      "ranked": [
+        {
+          "tactic": "exact?",
+          "score": 0.7842974066734314
+        },
+        {
+          "tactic": "apply?",
+          "score": 0.7842974066734314
+        },
+        {
+          "tactic": "intros; exact?",
+          "score": 0.7842974066734314
+        },
+        {
+          "tactic": "intros; apply?",
+          "score": 0.7842974066734314
+        }
+      ],
+      "winner": {
+        "tactic": "exact?",
+        "score": 0.7842974066734314
+      },
+      "declaration": "neo_ordered_retry_retrieval",
+      "parentGoals": [
+        "sorted_spectrum"
+      ],
+      "verified": true,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "goal": "ordered_retry",
+      "family": "simp_retry",
+      "ranked": [
+        {
+          "tactic": "simp_all",
+          "score": -0.9395102858543396
+        },
+        {
+          "tactic": "intros; simpa",
+          "score": -0.9395102858543396
+        },
+        {
+          "tactic": "intros; simp_all",
+          "score": -0.9395102858543396
+        }
+      ],
+      "winner": {
+        "tactic": "simp_all",
+        "score": -0.9395102858543396
+      },
+      "declaration": "neo_ordered_retry_simp_retry",
+      "parentGoals": [
+        "sorted_spectrum"
+      ],
+      "verified": false,
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "goal": "ordered_retry",
+      "family": "automation_retry",
+      "ranked": [
+        {
+          "tactic": "intros; aesop",
+          "score": 1.3290992975234985
+        },
+        {
+          "tactic": "grind",
+          "score": 0.620585560798645
+        },
+        {
+          "tactic": "intros; grind",
+          "score": 0.620585560798645
+        }
+      ],
+      "winner": {
+        "tactic": "intros; aesop",
+        "score": 1.3290992975234985
+      },
+      "declaration": "neo_ordered_retry_automation_retry",
+      "parentGoals": [
+        "sorted_spectrum"
+      ],
+      "verified": false,
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "goal": "ordered_retry",
+      "family": "algebra_retry",
+      "ranked": [
+        {
+          "tactic": "intros; gcongr",
+          "score": 1.3290992975234985
+        },
+        {
+          "tactic": "intros; nlinarith",
+          "score": 0.9804257154464722
+        },
+        {
+          "tactic": "intros; ring_nf; linarith",
+          "score": 0.9804257154464722
+        },
+        {
+          "tactic": "intros; positivity",
+          "score": -2.5124807357788086
+        }
+      ],
+      "winner": {
+        "tactic": "intros; gcongr",
+        "score": 1.3290992975234985
+      },
+      "declaration": "neo_ordered_retry_algebra_retry",
+      "parentGoals": [
+        "sorted_spectrum"
+      ],
+      "verified": false,
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "goal": "square_nonnegative",
+      "family": "retrieval",
+      "ranked": [
+        {
+          "tactic": "exact?",
+          "score": -1.3012856245040894
+        },
+        {
+          "tactic": "apply?",
+          "score": -1.3012856245040894
+        },
+        {
+          "tactic": "intros; exact?",
+          "score": -1.3012856245040894
+        },
+        {
+          "tactic": "intros; apply?",
+          "score": -1.3012856245040894
+        }
+      ],
+      "winner": {
+        "tactic": "exact?",
+        "score": -1.3012856245040894
+      },
+      "declaration": "neo_square_nonnegative_retrieval",
+      "parentGoals": [
+        "weighted_upper"
+      ],
+      "verified": true,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "goal": "square_nonnegative",
+      "family": "simp_retry",
+      "ranked": [
+        {
+          "tactic": "simp_all",
+          "score": 0.2913638949394226
+        },
+        {
+          "tactic": "intros; simpa",
+          "score": 0.2913638949394226
+        },
+        {
+          "tactic": "intros; simp_all",
+          "score": 0.2913638949394226
+        }
+      ],
+      "winner": {
+        "tactic": "simp_all",
+        "score": 0.2913638949394226
+      },
+      "declaration": "neo_square_nonnegative_simp_retry",
+      "parentGoals": [
+        "weighted_upper"
+      ],
+      "verified": false,
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "goal": "square_nonnegative",
+      "family": "automation_retry",
+      "ranked": [
+        {
+          "tactic": "intros; aesop",
+          "score": 2.269169569015503
+        },
+        {
+          "tactic": "grind",
+          "score": 0.34116482734680176
+        },
+        {
+          "tactic": "intros; grind",
+          "score": 0.34116482734680176
+        }
+      ],
+      "winner": {
+        "tactic": "intros; aesop",
+        "score": 2.269169569015503
+      },
+      "declaration": "neo_square_nonnegative_automation_retry",
+      "parentGoals": [
+        "weighted_upper"
+      ],
+      "verified": false,
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "goal": "square_nonnegative",
+      "family": "algebra_retry",
+      "ranked": [
+        {
+          "tactic": "intros; gcongr",
+          "score": 2.269169569015503
+        },
+        {
+          "tactic": "intros; nlinarith",
+          "score": 1.310223937034607
+        },
+        {
+          "tactic": "intros; ring_nf; linarith",
+          "score": 1.310223937034607
+        },
+        {
+          "tactic": "intros; positivity",
+          "score": -0.5600355863571167
+        }
+      ],
+      "winner": {
+        "tactic": "intros; gcongr",
+        "score": 2.269169569015503
+      },
+      "declaration": "neo_square_nonnegative_algebra_retry",
+      "parentGoals": [
+        "weighted_upper"
+      ],
+      "verified": false,
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "goal": "multiply_bound",
+      "family": "retrieval",
+      "ranked": [
+        {
+          "tactic": "exact?",
+          "score": 0.8642212748527527
+        },
+        {
+          "tactic": "apply?",
+          "score": 0.8642212748527527
+        },
+        {
+          "tactic": "intros; exact?",
+          "score": 0.8642212748527527
+        },
+        {
+          "tactic": "intros; apply?",
+          "score": 0.8642212748527527
+        }
+      ],
+      "winner": {
+        "tactic": "exact?",
+        "score": 0.8642212748527527
+      },
+      "declaration": "neo_multiply_bound_retrieval",
+      "parentGoals": [
+        "weighted_upper"
+      ],
+      "verified": true,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "goal": "multiply_bound",
+      "family": "simp_retry",
+      "ranked": [
+        {
+          "tactic": "simp_all",
+          "score": -1.474975347518921
+        },
+        {
+          "tactic": "intros; simpa",
+          "score": -1.474975347518921
+        },
+        {
+          "tactic": "intros; simp_all",
+          "score": -1.474975347518921
+        }
+      ],
+      "winner": {
+        "tactic": "simp_all",
+        "score": -1.474975347518921
+      },
+      "declaration": "neo_multiply_bound_simp_retry",
+      "parentGoals": [
+        "weighted_upper"
+      ],
+      "verified": false,
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "goal": "multiply_bound",
+      "family": "automation_retry",
+      "ranked": [
+        {
+          "tactic": "intros; aesop",
+          "score": 0.26897960901260376
+        },
+        {
+          "tactic": "grind",
+          "score": 0.08722501993179321
+        },
+        {
+          "tactic": "intros; grind",
+          "score": 0.08722501993179321
+        }
+      ],
+      "winner": {
+        "tactic": "intros; aesop",
+        "score": 0.26897960901260376
+      },
+      "declaration": "neo_multiply_bound_automation_retry",
+      "parentGoals": [
+        "weighted_upper"
+      ],
+      "verified": false,
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "goal": "multiply_bound",
+      "family": "algebra_retry",
+      "ranked": [
+        {
+          "tactic": "intros; nlinarith",
+          "score": 1.1363221406936646
+        },
+        {
+          "tactic": "intros; ring_nf; linarith",
+          "score": 1.1363221406936646
+        },
+        {
+          "tactic": "intros; gcongr",
+          "score": 0.26897960901260376
+        },
+        {
+          "tactic": "intros; positivity",
+          "score": -3.0320723056793213
+        }
+      ],
+      "winner": {
+        "tactic": "intros; nlinarith",
+        "score": 1.1363221406936646
+      },
+      "declaration": "neo_multiply_bound_algebra_retry",
+      "parentGoals": [
+        "weighted_upper"
+      ],
+      "verified": true,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "goal": "weighted_join",
+      "family": "retrieval",
+      "ranked": [
+        {
+          "tactic": "exact?",
+          "score": 1.307173490524292
+        },
+        {
+          "tactic": "apply?",
+          "score": 1.307173490524292
+        },
+        {
+          "tactic": "intros; exact?",
+          "score": 1.307173490524292
+        },
+        {
+          "tactic": "intros; apply?",
+          "score": 1.307173490524292
+        }
+      ],
+      "winner": {
+        "tactic": "exact?",
+        "score": 1.307173490524292
+      },
+      "declaration": "neo_weighted_join_retrieval",
+      "parentGoals": [
+        "weighted_upper"
+      ],
+      "verified": false,
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "goal": "weighted_join",
+      "family": "simp_retry",
+      "ranked": [
+        {
+          "tactic": "simp_all",
+          "score": -2.7364306449890137
+        },
+        {
+          "tactic": "intros; simpa",
+          "score": -2.7364306449890137
+        },
+        {
+          "tactic": "intros; simp_all",
+          "score": -2.7364306449890137
+        }
+      ],
+      "winner": {
+        "tactic": "simp_all",
+        "score": -2.7364306449890137
+      },
+      "declaration": "neo_weighted_join_simp_retry",
+      "parentGoals": [
+        "weighted_upper"
+      ],
+      "verified": false,
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "goal": "weighted_join",
+      "family": "automation_retry",
+      "ranked": [
+        {
+          "tactic": "intros; aesop",
+          "score": 4.06071138381958
+        },
+        {
+          "tactic": "grind",
+          "score": 0.4063326120376587
+        },
+        {
+          "tactic": "intros; grind",
+          "score": 0.4063326120376587
+        }
+      ],
+      "winner": {
+        "tactic": "intros; aesop",
+        "score": 4.06071138381958
+      },
+      "declaration": "neo_weighted_join_automation_retry",
+      "parentGoals": [
+        "weighted_upper"
+      ],
+      "verified": false,
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "goal": "weighted_join",
+      "family": "algebra_retry",
+      "ranked": [
+        {
+          "tactic": "intros; gcongr",
+          "score": 4.06071138381958
+        },
+        {
+          "tactic": "intros; nlinarith",
+          "score": -0.8257908821105957
+        },
+        {
+          "tactic": "intros; ring_nf; linarith",
+          "score": -0.8257908821105957
+        },
+        {
+          "tactic": "intros; positivity",
+          "score": -1.5627562999725342
+        }
+      ],
+      "winner": {
+        "tactic": "intros; gcongr",
+        "score": 4.06071138381958
+      },
+      "declaration": "neo_weighted_join_algebra_retry",
+      "parentGoals": [
+        "weighted_upper"
+      ],
+      "verified": false,
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    }
+  ],
+  "note": "Forked existing notes, split weighted inequality; only known finite spectral math, no continuum claim.",
+  "verifiedGoals": [
+    "multiply_bound",
+    "ordered_retry",
+    "square_nonnegative"
+  ],
+  "verifiedFinalists": 4
+}

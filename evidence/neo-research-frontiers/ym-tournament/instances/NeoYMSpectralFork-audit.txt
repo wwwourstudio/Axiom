@@ -1,0 +1,89 @@
+Try this:
+  [apply] exact LinearMap.IsSymmetric.eigenvalues_antitone hT hn
+'NeoYMSpectralFork.neo_ordered_retry_retrieval' depends on axioms: [propext, Classical.choice, Quot.sound]
+/Users/nathandelle/NeoRuntime/NeoYMSpectralFork.lean:18:2: error: simp_all made no progress
+'NeoYMSpectralFork.neo_ordered_retry_simp_retry' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+/Users/nathandelle/NeoRuntime/NeoYMSpectralFork.lean:23:10: warning: aesop: failed to prove the goal after exhaustive search.
+/Users/nathandelle/NeoRuntime/NeoYMSpectralFork.lean:22:77: error: unsolved goals
+E : Type u_1
+inst : NormedAddCommGroup E
+inst_1 : InnerProductSpace ℝ E
+inst_2 : FiniteDimensional ℝ E
+T : E →ₗ[ℝ] E
+hT : T.IsSymmetric
+⊢ Antitone (hT.eigenvalues ⋯)
+'NeoYMSpectralFork.neo_ordered_retry_automation_retry' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/NeoYMSpectralFork.lean:28:10: error: `gcongr` did not make progress.
+
+E : Type u_1
+inst✝² : NormedAddCommGroup E
+inst✝¹ : InnerProductSpace ℝ E
+inst✝ : FiniteDimensional ℝ E
+d : ℕ
+T : E →ₗ[ℝ] E
+hT : T.IsSymmetric
+hn : Module.finrank ℝ E = d
+⊢ Antitone (hT.eigenvalues hn)
+'NeoYMSpectralFork.neo_ordered_retry_algebra_retry' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+Try this:
+  [apply] exact fun a => sq_nonneg a
+'NeoYMSpectralFork.neo_square_nonnegative_retrieval' depends on axioms: [propext, Classical.choice, Quot.sound]
+/Users/nathandelle/NeoRuntime/NeoYMSpectralFork.lean:38:2: error: simp_all made no progress
+'NeoYMSpectralFork.neo_square_nonnegative_simp_retry' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/NeoYMSpectralFork.lean:43:10: error: Tactic `aesop` failed, made no progress
+Initial goal:
+  a✝ : ℝ
+  ⊢ 0 ≤ a✝ ^ 2
+'NeoYMSpectralFork.neo_square_nonnegative_automation_retry' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/NeoYMSpectralFork.lean:48:10: error: `gcongr` did not make progress.
+
+a✝ : ℝ
+⊢ 0 ≤ a✝ ^ 2
+'NeoYMSpectralFork.neo_square_nonnegative_algebra_retry' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+Try this:
+  [apply] exact fun a b z a_1 a_2 => mul_le_mul_of_nonneg_right a_1 a_2
+'NeoYMSpectralFork.neo_multiply_bound_retrieval' depends on axioms: [propext, Classical.choice, Quot.sound]
+/Users/nathandelle/NeoRuntime/NeoYMSpectralFork.lean:58:2: error: simp_all made no progress
+'NeoYMSpectralFork.neo_multiply_bound_simp_retry' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+/Users/nathandelle/NeoRuntime/NeoYMSpectralFork.lean:63:10: error: Tactic `aesop` failed, made no progress
+Initial goal:
+  a✝² b✝ z✝ : ℝ
+  a✝¹ : a✝² ≤ b✝
+  a✝ : 0 ≤ z✝
+  ⊢ a✝² * z✝ ≤ b✝ * z✝
+'NeoYMSpectralFork.neo_multiply_bound_automation_retry' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+'NeoYMSpectralFork.neo_multiply_bound_algebra_retry' depends on axioms: [propext, Classical.choice, Quot.sound]
+/Users/nathandelle/NeoRuntime/NeoYMSpectralFork.lean:73:2: error: `exact?` could not close the goal. Try `apply?` to see partial suggestions.
+'NeoYMSpectralFork.neo_weighted_join_retrieval' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+/Users/nathandelle/NeoRuntime/NeoYMSpectralFork.lean:78:2: error: simp_all made no progress
+'NeoYMSpectralFork.neo_weighted_join_simp_retry' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+/Users/nathandelle/NeoRuntime/NeoYMSpectralFork.lean:83:10: error: Tactic `aesop` failed, made no progress
+Initial goal:
+  a✝¹ b✝ l0✝ l1✝ : ℝ
+  a✝ : l0✝ * a✝¹ ^ 2 ≤ l1✝ * a✝¹ ^ 2
+  ⊢ l0✝ * a✝¹ ^ 2 + l1✝ * b✝ ^ 2 ≤ l1✝ * (a✝¹ ^ 2 + b✝ ^ 2)
+'NeoYMSpectralFork.neo_weighted_join_automation_retry' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/NeoYMSpectralFork.lean:88:10: error: `gcongr` did not make progress.
+
+a✝¹ b✝ l0✝ l1✝ : ℝ
+a✝ : l0✝ * a✝¹ ^ 2 ≤ l1✝ * a✝¹ ^ 2
+⊢ l0✝ * a✝¹ ^ 2 + l1✝ * b✝ ^ 2 ≤ l1✝ * (a✝¹ ^ 2 + b✝ ^ 2)
+'NeoYMSpectralFork.neo_weighted_join_algebra_retry' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]

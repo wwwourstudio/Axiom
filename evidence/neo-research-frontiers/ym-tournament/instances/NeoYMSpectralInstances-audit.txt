@@ -1,0 +1,168 @@
+/Users/nathandelle/NeoRuntime/NeoYMSpectralInstances.lean:12:2: error: failed
+'NeoYMSpectralInstances.neo_sorted_spectrum_retrieval' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/NeoYMSpectralInstances.lean:17:2: error: `simp` made no progress
+'NeoYMSpectralInstances.neo_sorted_spectrum_simplification' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/NeoYMSpectralInstances.lean:22:2: warning: aesop: failed to prove the goal after exhaustive search.
+/Users/nathandelle/NeoRuntime/NeoYMSpectralInstances.lean:21:73: error: unsolved goals
+E : Type u_1
+inst : NormedAddCommGroup E
+inst_1 : InnerProductSpace ℝ E
+inst_2 : FiniteDimensional ℝ E
+T : E →ₗ[ℝ] E
+hT : T.IsSymmetric
+⊢ Antitone (hT.eigenvalues ⋯)
+'NeoYMSpectralInstances.neo_sorted_spectrum_automation' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/NeoYMSpectralInstances.lean:27:10: error: linarith failed to find a contradiction
+E : Type u_1
+inst✝² : NormedAddCommGroup E
+inst✝¹ : InnerProductSpace ℝ E
+inst✝ : FiniteDimensional ℝ E
+d : ℕ
+T : E →ₗ[ℝ] E
+hT : T.IsSymmetric
+hn : Module.finrank ℝ E = d
+⊢ False
+failed
+'NeoYMSpectralInstances.neo_sorted_spectrum_algebra' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+/Users/nathandelle/NeoRuntime/NeoYMSpectralInstances.lean:32:2: error: failed
+'NeoYMSpectralInstances.neo_eigenvector_action_retrieval' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+'NeoYMSpectralInstances.neo_eigenvector_action_simplification' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NeoYMSpectralInstances.neo_eigenvector_action_automation' depends on axioms: [propext, Classical.choice, Quot.sound]
+/Users/nathandelle/NeoRuntime/NeoYMSpectralInstances.lean:47:10: error: linarith failed to find a contradiction
+E : Type u_1
+inst✝² : NormedAddCommGroup E
+inst✝¹ : InnerProductSpace ℝ E
+inst✝ : FiniteDimensional ℝ E
+d : ℕ
+T : E →ₗ[ℝ] E
+hT : T.IsSymmetric
+hn : Module.finrank ℝ E = d
+i : Fin d
+⊢ False
+failed
+'NeoYMSpectralInstances.neo_eigenvector_action_algebra' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/NeoYMSpectralInstances.lean:52:2: error: failed
+'NeoYMSpectralInstances.neo_unit_eigenvector_retrieval' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+'NeoYMSpectralInstances.neo_unit_eigenvector_simplification' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NeoYMSpectralInstances.neo_unit_eigenvector_automation' depends on axioms: [propext, Classical.choice, Quot.sound]
+/Users/nathandelle/NeoRuntime/NeoYMSpectralInstances.lean:67:10: error: linarith failed to find a contradiction
+case h1
+E : Type u_1
+inst✝² : NormedAddCommGroup E
+inst✝¹ : InnerProductSpace ℝ E
+inst✝ : FiniteDimensional ℝ E
+d : ℕ
+T : E →ₗ[ℝ] E
+hT : T.IsSymmetric
+hn : Module.finrank ℝ E = d
+i : Fin d
+a✝ : ‖(hT.eigenvectorBasis hn) i‖ < 1
+⊢ False
+failed
+'NeoYMSpectralInstances.neo_unit_eigenvector_algebra' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/NeoYMSpectralInstances.lean:72:2: error: failed
+'NeoYMSpectralInstances.neo_orthogonal_pair_retrieval' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/NeoYMSpectralInstances.lean:76:127: error: unsolved goals
+E : Type u_1
+inst✝² : NormedAddCommGroup E
+inst✝¹ : InnerProductSpace ℝ E
+inst✝ : FiniteDimensional ℝ E
+d : ℕ
+T : E →ₗ[ℝ] E
+hT : T.IsSymmetric
+hn : Module.finrank ℝ E = d
+i j : Fin d
+⊢ ¬i = j → inner ℝ ((hT.eigenvectorBasis hn) i) ((hT.eigenvectorBasis hn) j) = 0
+'NeoYMSpectralInstances.neo_orthogonal_pair_simplification' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+'NeoYMSpectralInstances.neo_orthogonal_pair_automation' depends on axioms: [propext, Classical.choice, Quot.sound]
+/Users/nathandelle/NeoRuntime/NeoYMSpectralInstances.lean:87:10: error: linarith failed to find a contradiction
+case h1
+E : Type u_1
+inst✝² : NormedAddCommGroup E
+inst✝¹ : InnerProductSpace ℝ E
+inst✝ : FiniteDimensional ℝ E
+d : ℕ
+T : E →ₗ[ℝ] E
+hT : T.IsSymmetric
+hn : Module.finrank ℝ E = d
+i j : Fin d
+a✝¹ : i ≠ j
+a✝ : inner ℝ ((hT.eigenvectorBasis hn) i) ((hT.eigenvectorBasis hn) j) < 0
+⊢ False
+failed
+'NeoYMSpectralInstances.neo_orthogonal_pair_algebra' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+/Users/nathandelle/NeoRuntime/NeoYMSpectralInstances.lean:92:2: error: failed
+'NeoYMSpectralInstances.neo_coordinate_cancel_retrieval' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/NeoYMSpectralInstances.lean:96:74: error: unsolved goals
+⊢ ∀ (u v : ℝ), v * u + -(u * v) = 0
+'NeoYMSpectralInstances.neo_coordinate_cancel_simplification' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/NeoYMSpectralInstances.lean:102:2: warning: aesop: failed to prove the goal after exhaustive search.
+/Users/nathandelle/NeoRuntime/NeoYMSpectralInstances.lean:101:70: error: unsolved goals
+u v : ℝ
+⊢ v * u + -(u * v) = 0
+'NeoYMSpectralInstances.neo_coordinate_cancel_automation' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+'NeoYMSpectralInstances.neo_coordinate_cancel_algebra' depends on axioms: [propext, Classical.choice, Quot.sound]
+/Users/nathandelle/NeoRuntime/NeoYMSpectralInstances.lean:112:2: error: failed
+'NeoYMSpectralInstances.neo_weighted_upper_retrieval' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/NeoYMSpectralInstances.lean:117:2: error: `simp` made no progress
+'NeoYMSpectralInstances.neo_weighted_upper_simplification' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/NeoYMSpectralInstances.lean:122:2: warning: aesop: failed to prove the goal after exhaustive search.
+/Users/nathandelle/NeoRuntime/NeoYMSpectralInstances.lean:121:99: error: unsolved goals
+a b l0 l1 : ℝ
+a_1 : l0 ≤ l1
+⊢ l0 * a ^ 2 + l1 * b ^ 2 ≤ l1 * (a ^ 2 + b ^ 2)
+'NeoYMSpectralInstances.neo_weighted_upper_automation' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/NeoYMSpectralInstances.lean:127:10: error: linarith failed to find a contradiction
+a✝² b✝ l0✝ l1✝ : ℝ
+a✝¹ : l0✝ ≤ l1✝
+a✝ : l1✝ * (a✝² ^ 2 + b✝ ^ 2) < l0✝ * a✝² ^ 2 + l1✝ * b✝ ^ 2
+⊢ False
+failed
+'NeoYMSpectralInstances.neo_weighted_upper_algebra' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]

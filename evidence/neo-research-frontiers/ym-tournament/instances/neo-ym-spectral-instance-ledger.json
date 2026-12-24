@@ -1,0 +1,970 @@
+{
+  "checkpoint": "711be30503480132536b5e0fcd8188a1430af025314537c36bd821fef31367ab",
+  "logicalTeams": 24,
+  "logicalInstances": 96,
+  "drafts": [
+    {
+      "goal": "sorted_spectrum",
+      "statement": "Antitone (hT.eigenvalues hn)",
+      "team": "retrieval",
+      "instances": [
+        {
+          "instance": 1,
+          "tactic": "solve_by_elim",
+          "score": 1.3290992975234985
+        },
+        {
+          "instance": 3,
+          "tactic": "intros; solve_by_elim",
+          "score": 1.3290992975234985
+        },
+        {
+          "instance": 0,
+          "tactic": "exact?",
+          "score": 0.7842974066734314
+        },
+        {
+          "instance": 2,
+          "tactic": "intros; exact?",
+          "score": 0.7842974066734314
+        }
+      ],
+      "winner": {
+        "instance": 1,
+        "tactic": "solve_by_elim",
+        "score": 1.3290992975234985
+      },
+      "declaration": "neo_sorted_spectrum_retrieval",
+      "verified": false,
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "goal": "sorted_spectrum",
+      "statement": "Antitone (hT.eigenvalues hn)",
+      "team": "simplification",
+      "instances": [
+        {
+          "instance": 0,
+          "tactic": "simp",
+          "score": -0.9395102858543396
+        },
+        {
+          "instance": 2,
+          "tactic": "simp_all",
+          "score": -0.9395102858543396
+        },
+        {
+          "instance": 3,
+          "tactic": "intros; simpa",
+          "score": -0.9395102858543396
+        },
+        {
+          "instance": 1,
+          "tactic": "intros; simp_all",
+          "score": -0.9395102858543396
+        }
+      ],
+      "winner": {
+        "instance": 0,
+        "tactic": "simp",
+        "score": -0.9395102858543396
+      },
+      "declaration": "neo_sorted_spectrum_simplification",
+      "verified": false,
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "goal": "sorted_spectrum",
+      "statement": "Antitone (hT.eigenvalues hn)",
+      "team": "automation",
+      "instances": [
+        {
+          "instance": 0,
+          "tactic": "aesop",
+          "score": 1.3290992975234985
+        },
+        {
+          "instance": 2,
+          "tactic": "intros; aesop",
+          "score": 1.3290992975234985
+        },
+        {
+          "instance": 1,
+          "tactic": "grind",
+          "score": 0.620585560798645
+        },
+        {
+          "instance": 3,
+          "tactic": "intros; grind",
+          "score": 0.620585560798645
+        }
+      ],
+      "winner": {
+        "instance": 0,
+        "tactic": "aesop",
+        "score": 1.3290992975234985
+      },
+      "declaration": "neo_sorted_spectrum_automation",
+      "verified": false,
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "goal": "sorted_spectrum",
+      "statement": "Antitone (hT.eigenvalues hn)",
+      "team": "algebra",
+      "instances": [
+        {
+          "instance": 1,
+          "tactic": "intros; linarith",
+          "score": 0.9804257154464722
+        },
+        {
+          "instance": 2,
+          "tactic": "intros; nlinarith",
+          "score": 0.9804257154464722
+        },
+        {
+          "instance": 0,
+          "tactic": "intros; ring",
+          "score": -0.9395102858543396
+        },
+        {
+          "instance": 3,
+          "tactic": "intros; positivity",
+          "score": -2.5124807357788086
+        }
+      ],
+      "winner": {
+        "instance": 1,
+        "tactic": "intros; linarith",
+        "score": 0.9804257154464722
+      },
+      "declaration": "neo_sorted_spectrum_algebra",
+      "verified": false,
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "goal": "eigenvector_action",
+      "statement": "T (hT.eigenvectorBasis hn i) = (hT.eigenvalues hn i : \u211d) \u2022 hT.eigenvectorBasis hn i",
+      "team": "retrieval",
+      "instances": [
+        {
+          "instance": 1,
+          "tactic": "solve_by_elim",
+          "score": 4.393698215484619
+        },
+        {
+          "instance": 3,
+          "tactic": "intros; solve_by_elim",
+          "score": 4.393698215484619
+        },
+        {
+          "instance": 0,
+          "tactic": "exact?",
+          "score": 0.9118882417678833
+        },
+        {
+          "instance": 2,
+          "tactic": "intros; exact?",
+          "score": 0.9118882417678833
+        }
+      ],
+      "winner": {
+        "instance": 1,
+        "tactic": "solve_by_elim",
+        "score": 4.393698215484619
+      },
+      "declaration": "neo_eigenvector_action_retrieval",
+      "verified": false,
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "goal": "eigenvector_action",
+      "statement": "T (hT.eigenvectorBasis hn i) = (hT.eigenvalues hn i : \u211d) \u2022 hT.eigenvectorBasis hn i",
+      "team": "simplification",
+      "instances": [
+        {
+          "instance": 0,
+          "tactic": "simp",
+          "score": -1.818591594696045
+        },
+        {
+          "instance": 2,
+          "tactic": "simp_all",
+          "score": -1.818591594696045
+        },
+        {
+          "instance": 3,
+          "tactic": "intros; simpa",
+          "score": -1.818591594696045
+        },
+        {
+          "instance": 1,
+          "tactic": "intros; simp_all",
+          "score": -1.818591594696045
+        }
+      ],
+      "winner": {
+        "instance": 0,
+        "tactic": "simp",
+        "score": -1.818591594696045
+      },
+      "declaration": "neo_eigenvector_action_simplification",
+      "verified": true,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "goal": "eigenvector_action",
+      "statement": "T (hT.eigenvectorBasis hn i) = (hT.eigenvalues hn i : \u211d) \u2022 hT.eigenvectorBasis hn i",
+      "team": "automation",
+      "instances": [
+        {
+          "instance": 0,
+          "tactic": "aesop",
+          "score": 4.393698215484619
+        },
+        {
+          "instance": 2,
+          "tactic": "intros; aesop",
+          "score": 4.393698215484619
+        },
+        {
+          "instance": 1,
+          "tactic": "grind",
+          "score": -0.5575286149978638
+        },
+        {
+          "instance": 3,
+          "tactic": "intros; grind",
+          "score": -0.5575286149978638
+        }
+      ],
+      "winner": {
+        "instance": 0,
+        "tactic": "aesop",
+        "score": 4.393698215484619
+      },
+      "declaration": "neo_eigenvector_action_automation",
+      "verified": true,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "goal": "eigenvector_action",
+      "statement": "T (hT.eigenvectorBasis hn i) = (hT.eigenvalues hn i : \u211d) \u2022 hT.eigenvectorBasis hn i",
+      "team": "algebra",
+      "instances": [
+        {
+          "instance": 1,
+          "tactic": "intros; linarith",
+          "score": -0.8150551319122314
+        },
+        {
+          "instance": 2,
+          "tactic": "intros; nlinarith",
+          "score": -0.8150551319122314
+        },
+        {
+          "instance": 3,
+          "tactic": "intros; positivity",
+          "score": -1.4918878078460693
+        },
+        {
+          "instance": 0,
+          "tactic": "intros; ring",
+          "score": -1.818591594696045
+        }
+      ],
+      "winner": {
+        "instance": 1,
+        "tactic": "intros; linarith",
+        "score": -0.8150551319122314
+      },
+      "declaration": "neo_eigenvector_action_algebra",
+      "verified": false,
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "goal": "unit_eigenvector",
+      "statement": "\u2016hT.eigenvectorBasis hn i\u2016 = 1",
+      "team": "retrieval",
+      "instances": [
+        {
+          "instance": 1,
+          "tactic": "solve_by_elim",
+          "score": 2.8566219806671143
+        },
+        {
+          "instance": 3,
+          "tactic": "intros; solve_by_elim",
+          "score": 2.8566219806671143
+        },
+        {
+          "instance": 0,
+          "tactic": "exact?",
+          "score": 1.0329201221466064
+        },
+        {
+          "instance": 2,
+          "tactic": "intros; exact?",
+          "score": 1.0329201221466064
+        }
+      ],
+      "winner": {
+        "instance": 1,
+        "tactic": "solve_by_elim",
+        "score": 2.8566219806671143
+      },
+      "declaration": "neo_unit_eigenvector_retrieval",
+      "verified": false,
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "goal": "unit_eigenvector",
+      "statement": "\u2016hT.eigenvectorBasis hn i\u2016 = 1",
+      "team": "simplification",
+      "instances": [
+        {
+          "instance": 0,
+          "tactic": "simp",
+          "score": -1.843528151512146
+        },
+        {
+          "instance": 2,
+          "tactic": "simp_all",
+          "score": -1.843528151512146
+        },
+        {
+          "instance": 3,
+          "tactic": "intros; simpa",
+          "score": -1.843528151512146
+        },
+        {
+          "instance": 1,
+          "tactic": "intros; simp_all",
+          "score": -1.843528151512146
+        }
+      ],
+      "winner": {
+        "instance": 0,
+        "tactic": "simp",
+        "score": -1.843528151512146
+      },
+      "declaration": "neo_unit_eigenvector_simplification",
+      "verified": true,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "goal": "unit_eigenvector",
+      "statement": "\u2016hT.eigenvectorBasis hn i\u2016 = 1",
+      "team": "automation",
+      "instances": [
+        {
+          "instance": 0,
+          "tactic": "aesop",
+          "score": 2.8566219806671143
+        },
+        {
+          "instance": 2,
+          "tactic": "intros; aesop",
+          "score": 2.8566219806671143
+        },
+        {
+          "instance": 1,
+          "tactic": "grind",
+          "score": -0.37035828828811646
+        },
+        {
+          "instance": 3,
+          "tactic": "intros; grind",
+          "score": -0.37035828828811646
+        }
+      ],
+      "winner": {
+        "instance": 0,
+        "tactic": "aesop",
+        "score": 2.8566219806671143
+      },
+      "declaration": "neo_unit_eigenvector_automation",
+      "verified": true,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "goal": "unit_eigenvector",
+      "statement": "\u2016hT.eigenvectorBasis hn i\u2016 = 1",
+      "team": "algebra",
+      "instances": [
+        {
+          "instance": 1,
+          "tactic": "intros; linarith",
+          "score": -0.44533640146255493
+        },
+        {
+          "instance": 2,
+          "tactic": "intros; nlinarith",
+          "score": -0.44533640146255493
+        },
+        {
+          "instance": 3,
+          "tactic": "intros; positivity",
+          "score": -0.8966871500015259
+        },
+        {
+          "instance": 0,
+          "tactic": "intros; ring",
+          "score": -1.843528151512146
+        }
+      ],
+      "winner": {
+        "instance": 1,
+        "tactic": "intros; linarith",
+        "score": -0.44533640146255493
+      },
+      "declaration": "neo_unit_eigenvector_algebra",
+      "verified": false,
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "goal": "orthogonal_pair",
+      "statement": "i \u2260 j \u2192 @inner \u211d E _ (hT.eigenvectorBasis hn i) (hT.eigenvectorBasis hn j) = 0",
+      "team": "retrieval",
+      "instances": [
+        {
+          "instance": 1,
+          "tactic": "solve_by_elim",
+          "score": 3.08945631980896
+        },
+        {
+          "instance": 3,
+          "tactic": "intros; solve_by_elim",
+          "score": 3.08945631980896
+        },
+        {
+          "instance": 0,
+          "tactic": "exact?",
+          "score": 0.7132412195205688
+        },
+        {
+          "instance": 2,
+          "tactic": "intros; exact?",
+          "score": 0.7132412195205688
+        }
+      ],
+      "winner": {
+        "instance": 1,
+        "tactic": "solve_by_elim",
+        "score": 3.08945631980896
+      },
+      "declaration": "neo_orthogonal_pair_retrieval",
+      "verified": false,
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "goal": "orthogonal_pair",
+      "statement": "i \u2260 j \u2192 @inner \u211d E _ (hT.eigenvectorBasis hn i) (hT.eigenvectorBasis hn j) = 0",
+      "team": "simplification",
+      "instances": [
+        {
+          "instance": 0,
+          "tactic": "simp",
+          "score": -1.6726258993148804
+        },
+        {
+          "instance": 2,
+          "tactic": "simp_all",
+          "score": -1.6726258993148804
+        },
+        {
+          "instance": 3,
+          "tactic": "intros; simpa",
+          "score": -1.6726258993148804
+        },
+        {
+          "instance": 1,
+          "tactic": "intros; simp_all",
+          "score": -1.6726258993148804
+        }
+      ],
+      "winner": {
+        "instance": 0,
+        "tactic": "simp",
+        "score": -1.6726258993148804
+      },
+      "declaration": "neo_orthogonal_pair_simplification",
+      "verified": false,
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "goal": "orthogonal_pair",
+      "statement": "i \u2260 j \u2192 @inner \u211d E _ (hT.eigenvectorBasis hn i) (hT.eigenvectorBasis hn j) = 0",
+      "team": "automation",
+      "instances": [
+        {
+          "instance": 0,
+          "tactic": "aesop",
+          "score": 3.08945631980896
+        },
+        {
+          "instance": 2,
+          "tactic": "intros; aesop",
+          "score": 3.08945631980896
+        },
+        {
+          "instance": 1,
+          "tactic": "grind",
+          "score": -0.22679930925369263
+        },
+        {
+          "instance": 3,
+          "tactic": "intros; grind",
+          "score": -0.22679930925369263
+        }
+      ],
+      "winner": {
+        "instance": 0,
+        "tactic": "aesop",
+        "score": 3.08945631980896
+      },
+      "declaration": "neo_orthogonal_pair_automation",
+      "verified": true,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "goal": "orthogonal_pair",
+      "statement": "i \u2260 j \u2192 @inner \u211d E _ (hT.eigenvectorBasis hn i) (hT.eigenvectorBasis hn j) = 0",
+      "team": "algebra",
+      "instances": [
+        {
+          "instance": 1,
+          "tactic": "intros; linarith",
+          "score": 0.5968681573867798
+        },
+        {
+          "instance": 2,
+          "tactic": "intros; nlinarith",
+          "score": 0.5968681573867798
+        },
+        {
+          "instance": 3,
+          "tactic": "intros; positivity",
+          "score": -1.1176327466964722
+        },
+        {
+          "instance": 0,
+          "tactic": "intros; ring",
+          "score": -1.6726258993148804
+        }
+      ],
+      "winner": {
+        "instance": 1,
+        "tactic": "intros; linarith",
+        "score": 0.5968681573867798
+      },
+      "declaration": "neo_orthogonal_pair_algebra",
+      "verified": false,
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "goal": "coordinate_cancel",
+      "statement": "\u2200 u v : \u211d, v*u+(-u)*v=0",
+      "team": "retrieval",
+      "instances": [
+        {
+          "instance": 1,
+          "tactic": "solve_by_elim",
+          "score": 2.0678341388702393
+        },
+        {
+          "instance": 3,
+          "tactic": "intros; solve_by_elim",
+          "score": 2.0678341388702393
+        },
+        {
+          "instance": 0,
+          "tactic": "exact?",
+          "score": 1.6559395790100098
+        },
+        {
+          "instance": 2,
+          "tactic": "intros; exact?",
+          "score": 1.6559395790100098
+        }
+      ],
+      "winner": {
+        "instance": 1,
+        "tactic": "solve_by_elim",
+        "score": 2.0678341388702393
+      },
+      "declaration": "neo_coordinate_cancel_retrieval",
+      "verified": false,
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "goal": "coordinate_cancel",
+      "statement": "\u2200 u v : \u211d, v*u+(-u)*v=0",
+      "team": "simplification",
+      "instances": [
+        {
+          "instance": 0,
+          "tactic": "simp",
+          "score": 0.9196087121963501
+        },
+        {
+          "instance": 2,
+          "tactic": "simp_all",
+          "score": 0.9196087121963501
+        },
+        {
+          "instance": 3,
+          "tactic": "intros; simpa",
+          "score": 0.9196087121963501
+        },
+        {
+          "instance": 1,
+          "tactic": "intros; simp_all",
+          "score": 0.9196087121963501
+        }
+      ],
+      "winner": {
+        "instance": 0,
+        "tactic": "simp",
+        "score": 0.9196087121963501
+      },
+      "declaration": "neo_coordinate_cancel_simplification",
+      "verified": false,
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "goal": "coordinate_cancel",
+      "statement": "\u2200 u v : \u211d, v*u+(-u)*v=0",
+      "team": "automation",
+      "instances": [
+        {
+          "instance": 0,
+          "tactic": "aesop",
+          "score": 2.0678341388702393
+        },
+        {
+          "instance": 2,
+          "tactic": "intros; aesop",
+          "score": 2.0678341388702393
+        },
+        {
+          "instance": 1,
+          "tactic": "grind",
+          "score": -0.28623056411743164
+        },
+        {
+          "instance": 3,
+          "tactic": "intros; grind",
+          "score": -0.28623056411743164
+        }
+      ],
+      "winner": {
+        "instance": 0,
+        "tactic": "aesop",
+        "score": 2.0678341388702393
+      },
+      "declaration": "neo_coordinate_cancel_automation",
+      "verified": false,
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "goal": "coordinate_cancel",
+      "statement": "\u2200 u v : \u211d, v*u+(-u)*v=0",
+      "team": "algebra",
+      "instances": [
+        {
+          "instance": 0,
+          "tactic": "intros; ring",
+          "score": 0.9196087121963501
+        },
+        {
+          "instance": 1,
+          "tactic": "intros; linarith",
+          "score": -0.5792633295059204
+        },
+        {
+          "instance": 2,
+          "tactic": "intros; nlinarith",
+          "score": -0.5792633295059204
+        },
+        {
+          "instance": 3,
+          "tactic": "intros; positivity",
+          "score": -3.4332942962646484
+        }
+      ],
+      "winner": {
+        "instance": 0,
+        "tactic": "intros; ring",
+        "score": 0.9196087121963501
+      },
+      "declaration": "neo_coordinate_cancel_algebra",
+      "verified": true,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "goal": "weighted_upper",
+      "statement": "\u2200 a b l0 l1 : \u211d, l0 \u2264 l1 \u2192 l0*a^2+l1*b^2 \u2264 l1*(a^2+b^2)",
+      "team": "retrieval",
+      "instances": [
+        {
+          "instance": 1,
+          "tactic": "solve_by_elim",
+          "score": 3.753483295440674
+        },
+        {
+          "instance": 3,
+          "tactic": "intros; solve_by_elim",
+          "score": 3.753483295440674
+        },
+        {
+          "instance": 0,
+          "tactic": "exact?",
+          "score": 1.3095722198486328
+        },
+        {
+          "instance": 2,
+          "tactic": "intros; exact?",
+          "score": 1.3095722198486328
+        }
+      ],
+      "winner": {
+        "instance": 1,
+        "tactic": "solve_by_elim",
+        "score": 3.753483295440674
+      },
+      "declaration": "neo_weighted_upper_retrieval",
+      "verified": false,
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "goal": "weighted_upper",
+      "statement": "\u2200 a b l0 l1 : \u211d, l0 \u2264 l1 \u2192 l0*a^2+l1*b^2 \u2264 l1*(a^2+b^2)",
+      "team": "simplification",
+      "instances": [
+        {
+          "instance": 0,
+          "tactic": "simp",
+          "score": -3.2451605796813965
+        },
+        {
+          "instance": 2,
+          "tactic": "simp_all",
+          "score": -3.2451605796813965
+        },
+        {
+          "instance": 3,
+          "tactic": "intros; simpa",
+          "score": -3.2451605796813965
+        },
+        {
+          "instance": 1,
+          "tactic": "intros; simp_all",
+          "score": -3.2451605796813965
+        }
+      ],
+      "winner": {
+        "instance": 0,
+        "tactic": "simp",
+        "score": -3.2451605796813965
+      },
+      "declaration": "neo_weighted_upper_simplification",
+      "verified": false,
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "goal": "weighted_upper",
+      "statement": "\u2200 a b l0 l1 : \u211d, l0 \u2264 l1 \u2192 l0*a^2+l1*b^2 \u2264 l1*(a^2+b^2)",
+      "team": "automation",
+      "instances": [
+        {
+          "instance": 0,
+          "tactic": "aesop",
+          "score": 3.753483295440674
+        },
+        {
+          "instance": 2,
+          "tactic": "intros; aesop",
+          "score": 3.753483295440674
+        },
+        {
+          "instance": 1,
+          "tactic": "grind",
+          "score": 0.5951884388923645
+        },
+        {
+          "instance": 3,
+          "tactic": "intros; grind",
+          "score": 0.5951884388923645
+        }
+      ],
+      "winner": {
+        "instance": 0,
+        "tactic": "aesop",
+        "score": 3.753483295440674
+      },
+      "declaration": "neo_weighted_upper_automation",
+      "verified": false,
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "goal": "weighted_upper",
+      "statement": "\u2200 a b l0 l1 : \u211d, l0 \u2264 l1 \u2192 l0*a^2+l1*b^2 \u2264 l1*(a^2+b^2)",
+      "team": "algebra",
+      "instances": [
+        {
+          "instance": 1,
+          "tactic": "intros; linarith",
+          "score": -0.8572409152984619
+        },
+        {
+          "instance": 2,
+          "tactic": "intros; nlinarith",
+          "score": -0.8572409152984619
+        },
+        {
+          "instance": 3,
+          "tactic": "intros; positivity",
+          "score": -1.3665975332260132
+        },
+        {
+          "instance": 0,
+          "tactic": "intros; ring",
+          "score": -3.2451605796813965
+        }
+      ],
+      "winner": {
+        "instance": 1,
+        "tactic": "intros; linarith",
+        "score": -0.8572409152984619
+      },
+      "declaration": "neo_weighted_upper_algebra",
+      "verified": false,
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    }
+  ],
+  "note": "Frozen classifier ranking a finite tactic grammar; not independent language models. Only team finalists compiled. Actual 4D gap remains open.",
+  "wallSeconds": 16.13471637503244,
+  "verifiedFinalists": 6,
+  "verifiedGoals": [
+    "coordinate_cancel",
+    "eigenvector_action",
+    "orthogonal_pair",
+    "unit_eigenvector"
+  ]
+}

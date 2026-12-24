@@ -1,0 +1,6 @@
+'NeoYMJoinInstances.neo_join_nonlinear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NeoYMJoinInstances.neo_join_normalization' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NeoYMJoinInstances.neo_join_rewriting' depends on axioms: [propext, Classical.choice, Quot.sound]
+Try this:
+  [apply] (expose_names; exact add_le_add_left h (l1 * b ^ 2))
+'NeoYMJoinInstances.neo_join_retrieval' depends on axioms: [propext, Classical.choice, Quot.sound]

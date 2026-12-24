@@ -1,0 +1,5 @@
+# Neo finite spectral instances
+
+Author: Uncle Ted.
+
+Instructor-supplied finite-chain certificate and variational bridge compiled; explicit spectral-data assumptions remain. The user required Neo instances to write the subsequent proofs, so a frozen model selected tactics from a general grammar. First round: 96 logical proposals, 24 finalist submissions, six verified finalists spanning four of six prerequisite statements. Second fork: 56 proposals over 16 teams, four accepted finalists; recovered ordering, square nonnegativity and monotone multiplication. Third fork: four distinct atomic weighted-join tactics accepted. The eight-instance assembly retake is recorded separately. These are known spectral prerequisites and controller-assisted search, not an independent full Yang–Mills theorem. Preserve notes and proof files; failed submissions are evidence of misses, not verified artifacts. The still-open physical front is the actual gauge-invariant regulated model, cutoff/volume/coupling-uniform gap, and genuine continuum reconstruction. The finite-chain result cannot substitute for them.

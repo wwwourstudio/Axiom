@@ -1,0 +1,63 @@
+{
+  "checkpoint": "711be30503480132536b5e0fcd8188a1430af025314537c36bd821fef31367ab",
+  "instances": 4,
+  "drafts": [
+    {
+      "family": "nonlinear",
+      "tactic": "intros; nlinarith",
+      "modelScore": -0.8257909417152405,
+      "declaration": "neo_join_nonlinear",
+      "parent": "weighted_join",
+      "inheritedNotes": true,
+      "verified": true,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "family": "normalization",
+      "tactic": "intros; ring_nf at *; linarith",
+      "modelScore": -2.7364306449890137,
+      "declaration": "neo_join_normalization",
+      "parent": "weighted_join",
+      "inheritedNotes": true,
+      "verified": true,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "family": "rewriting",
+      "tactic": "intros; rw [mul_add]; gcongr",
+      "modelScore": -2.7364306449890137,
+      "declaration": "neo_join_rewriting",
+      "parent": "weighted_join",
+      "inheritedNotes": true,
+      "verified": true,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "family": "retrieval",
+      "tactic": "intros; rw [mul_add]; exact? ",
+      "modelScore": 1.3071736097335815,
+      "declaration": "neo_join_retrieval",
+      "parent": "weighted_join",
+      "inheritedNotes": true,
+      "verified": true,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    }
+  ],
+  "accepted": 4
+}

@@ -1,0 +1,68 @@
+'NeoYMTenMillion.dep_convergence' depends on axioms: [propext, Classical.choice, Quot.sound]
+Try this:
+  [apply] (expose_names; exact Tendsto.eventually_lt_const h_1 h)
+'NeoYMTenMillion.dep_threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NeoYMTenMillion.dep_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+/Users/nathandelle/NeoRuntime/NeoYMTenMillion.lean:48:0: error: (deterministic) timeout at `whnf`, maximum number of heartbeats (75000) has been reached
+
+Note: Use `set_option maxHeartbeats <num>` to set the limit.
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+'NeoYMTenMillion.neo_assembly_finalist_1' does not depend on any axioms
+Try this:
+  [apply] (expose_names; exact neo_assembly_finalist_1 e h)
+/Users/nathandelle/NeoRuntime/NeoYMTenMillion.lean:59:8: error: (kernel) unknown constant 'NeoYMTenMillion.neo_assembly_finalist_1'
+'NeoYMTenMillion.neo_assembly_finalist_2' depends on axioms: [propext,
+ Classical.choice,
+ neo_assembly_finalist_2,
+ Quot.sound]
+Try this:
+  [apply] (expose_names; exact neo_assembly_finalist_1 e h)
+/Users/nathandelle/NeoRuntime/NeoYMTenMillion.lean:70:8: error: (kernel) unknown constant 'NeoYMTenMillion.neo_assembly_finalist_1'
+'NeoYMTenMillion.neo_assembly_finalist_3' depends on axioms: [propext,
+ Classical.choice,
+ neo_assembly_finalist_3,
+ Quot.sound]
+Try this:
+  [apply] (expose_names; exact neo_assembly_finalist_1 e h)
+/Users/nathandelle/NeoRuntime/NeoYMTenMillion.lean:81:8: error: (kernel) unknown constant 'NeoYMTenMillion.neo_assembly_finalist_1'
+'NeoYMTenMillion.neo_assembly_finalist_4' depends on axioms: [propext,
+ Classical.choice,
+ neo_assembly_finalist_4,
+ Quot.sound]
+Try this:
+  [apply] (expose_names; exact neo_assembly_finalist_1 e h)
+/Users/nathandelle/NeoRuntime/NeoYMTenMillion.lean:92:8: error: (kernel) unknown constant 'NeoYMTenMillion.neo_assembly_finalist_1'
+'NeoYMTenMillion.neo_assembly_finalist_5' depends on axioms: [propext,
+ Classical.choice,
+ neo_assembly_finalist_5,
+ Quot.sound]
+Try this:
+  [apply] (expose_names; exact neo_assembly_finalist_1 e h)
+/Users/nathandelle/NeoRuntime/NeoYMTenMillion.lean:103:8: error: (kernel) unknown constant 'NeoYMTenMillion.neo_assembly_finalist_1'
+'NeoYMTenMillion.neo_assembly_finalist_6' depends on axioms: [propext,
+ Classical.choice,
+ neo_assembly_finalist_6,
+ Quot.sound]
+Try this:
+  [apply] (expose_names; exact neo_assembly_finalist_1 e h)
+/Users/nathandelle/NeoRuntime/NeoYMTenMillion.lean:114:8: error: (kernel) unknown constant 'NeoYMTenMillion.neo_assembly_finalist_1'
+'NeoYMTenMillion.neo_assembly_finalist_7' depends on axioms: [propext,
+ Classical.choice,
+ neo_assembly_finalist_7,
+ Quot.sound]
+'NeoYMTenMillion.neo_assembly_finalist_8' depends on axioms: [propext, Classical.choice, Quot.sound]
+Try this:
+  [apply] (expose_names; exact neo_assembly_finalist_1 e h)
+/Users/nathandelle/NeoRuntime/NeoYMTenMillion.lean:135:8: error: (kernel) unknown constant 'NeoYMTenMillion.neo_assembly_finalist_1'
+'NeoYMTenMillion.neo_assembly_finalist_9' depends on axioms: [propext,
+ Classical.choice,
+ neo_assembly_finalist_9,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/NeoYMTenMillion.lean:152:79: error: unexpected token '('; expected ')'
+Try this:
+  [apply] (expose_names; exact neo_assembly_finalist_1 e h)
+'NeoYMTenMillion.neo_assembly_finalist_10' depends on axioms: [propext,
+ Classical.choice,
+ neo_assembly_finalist_10,
+ Quot.sound]

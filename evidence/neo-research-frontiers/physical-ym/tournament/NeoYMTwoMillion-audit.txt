@@ -1,0 +1,515 @@
+Try this:
+  [apply] (expose_names; exact Tendsto.eventually_lt_const h_1 h)
+/Users/nathandelle/NeoRuntime/NeoYMTwoMillion.lean:14:6: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+/Users/nathandelle/NeoRuntime/NeoYMTwoMillion.lean:15:6: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+/Users/nathandelle/NeoRuntime/NeoYMTwoMillion.lean:16:6: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+/Users/nathandelle/NeoRuntime/NeoYMTwoMillion.lean:17:6: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+/Users/nathandelle/NeoRuntime/NeoYMTwoMillion.lean:13:23: warning: Unused tactic linter: there are no goals left for `done`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/Users/nathandelle/NeoRuntime/NeoYMTwoMillion.lean:14:6: warning: Unused tactic linter: `(exact?; done)` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/Users/nathandelle/NeoRuntime/NeoYMTwoMillion.lean:15:6: warning: Unused tactic linter: `(apply?; done)` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/Users/nathandelle/NeoRuntime/NeoYMTwoMillion.lean:16:6: warning: Unused tactic linter: `(solve_by_elim; done)` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/Users/nathandelle/NeoRuntime/NeoYMTwoMillion.lean:17:6: warning: Unused tactic linter: `(intros; apply?; done)` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'NeoYMTwoMillion.neo_threshold_eventual_team_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+Try this:
+  [apply] exact fun f e a a_1 => neo_threshold_eventual_team_1 f e a a_1
+/Users/nathandelle/NeoRuntime/NeoYMTwoMillion.lean:23:30: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+/Users/nathandelle/NeoRuntime/NeoYMTwoMillion.lean:25:6: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+/Users/nathandelle/NeoRuntime/NeoYMTwoMillion.lean:26:6: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+/Users/nathandelle/NeoRuntime/NeoYMTwoMillion.lean:27:6: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+/Users/nathandelle/NeoRuntime/NeoYMTwoMillion.lean:28:6: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+/Users/nathandelle/NeoRuntime/NeoYMTwoMillion.lean:23:30: warning: Unused tactic linter: `done` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/Users/nathandelle/NeoRuntime/NeoYMTwoMillion.lean:24:15: warning: Unused tactic linter: there are no goals left for `done`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/Users/nathandelle/NeoRuntime/NeoYMTwoMillion.lean:25:6: warning: Unused tactic linter: `(apply?; done)` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/Users/nathandelle/NeoRuntime/NeoYMTwoMillion.lean:26:6: warning: Unused tactic linter: `(solve_by_elim; done)` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/Users/nathandelle/NeoRuntime/NeoYMTwoMillion.lean:27:6: warning: Unused tactic linter: `(intros; exact?; done)` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/Users/nathandelle/NeoRuntime/NeoYMTwoMillion.lean:28:6: warning: Unused tactic linter: `(intros;
+  first
+  | solve_by_elim
+  | exact?; done)` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'NeoYMTwoMillion.neo_threshold_eventual_team_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+Try this:
+  [apply] exact fun f e a a_1 => neo_threshold_eventual_team_1 f e a a_1
+/Users/nathandelle/NeoRuntime/NeoYMTwoMillion.lean:36:6: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+/Users/nathandelle/NeoRuntime/NeoYMTwoMillion.lean:37:6: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+/Users/nathandelle/NeoRuntime/NeoYMTwoMillion.lean:38:6: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+/Users/nathandelle/NeoRuntime/NeoYMTwoMillion.lean:39:6: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+/Users/nathandelle/NeoRuntime/NeoYMTwoMillion.lean:35:15: warning: Unused tactic linter: there are no goals left for `done`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/Users/nathandelle/NeoRuntime/NeoYMTwoMillion.lean:36:6: warning: Unused tactic linter: `(apply?; done)` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/Users/nathandelle/NeoRuntime/NeoYMTwoMillion.lean:37:6: warning: Unused tactic linter: `(solve_by_elim; done)` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/Users/nathandelle/NeoRuntime/NeoYMTwoMillion.lean:38:6: warning: Unused tactic linter: `(intros; exact?; done)` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/Users/nathandelle/NeoRuntime/NeoYMTwoMillion.lean:39:6: warning: Unused tactic linter: `(intros;
+  first
+  | aesop
+  | exact?; done)` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'NeoYMTwoMillion.neo_threshold_eventual_team_3' depends on axioms: [propext, Classical.choice, Quot.sound]
+Try this:
+  [apply] exact fun f e a a_1 => neo_threshold_eventual_team_1 f e a a_1
+/Users/nathandelle/NeoRuntime/NeoYMTwoMillion.lean:47:6: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+/Users/nathandelle/NeoRuntime/NeoYMTwoMillion.lean:48:6: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+/Users/nathandelle/NeoRuntime/NeoYMTwoMillion.lean:49:6: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+/Users/nathandelle/NeoRuntime/NeoYMTwoMillion.lean:50:6: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+/Users/nathandelle/NeoRuntime/NeoYMTwoMillion.lean:46:15: warning: Unused tactic linter: there are no goals left for `done`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/Users/nathandelle/NeoRuntime/NeoYMTwoMillion.lean:47:6: warning: Unused tactic linter: `(apply?; done)` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/Users/nathandelle/NeoRuntime/NeoYMTwoMillion.lean:48:6: warning: Unused tactic linter: `(solve_by_elim; done)` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/Users/nathandelle/NeoRuntime/NeoYMTwoMillion.lean:49:6: warning: Unused tactic linter: `(intros; exact?; done)` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/Users/nathandelle/NeoRuntime/NeoYMTwoMillion.lean:50:6: warning: Unused tactic linter: `(intros;
+  first
+  | simp_all
+  | exact?; done)` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'NeoYMTwoMillion.neo_threshold_eventual_team_4' depends on axioms: [propext, Classical.choice, Quot.sound]
+Try this:
+  [apply] refine fun P a => ?_
+  -- Remaining subgoals:
+  -- ⊢ ∀ (P : ℕ → Prop), (∀ᶠ (n : ℕ) in atTop, P n) → ∃ n, P n
+  -- ⊢ P 0 ∨ ∃ n, P (n + 1)
+Try this:
+  [apply] refine fun P a => ?_
+  -- Remaining subgoals:
+  -- ⊢ ∀ (P : ℕ → Prop), (∀ᶠ (n : ℕ) in atTop, P n) → ∃ n, P n
+  -- ⊢ { x // P x }
+Try this:
+  [apply] refine fun P a => ?_
+  -- Remaining subgoals:
+  -- ⊢ ∀ (P : ℕ → Prop), (∀ᶠ (n : ℕ) in atTop, P n) → ∃ n, P n
+  -- ⊢ ℕ
+  -- ⊢ P ?_
+Try this:
+  [apply] refine fun P a => ?_
+  -- Remaining subgoals:
+  -- ⊢ ∀ (P : ℕ → Prop), (∀ᶠ (n : ℕ) in atTop, P n) → ∃ n, P n
+  -- ⊢ (x : ℕ) ×' P x
+Try this:
+  [apply] refine fun P a => ?_
+  -- Remaining subgoals:
+  -- ⊢ ∀ (P : ℕ → Prop), (∀ᶠ (n : ℕ) in atTop, P n) → ∃ n, P n
+  -- ⊢ ℕ → Prop
+  -- ⊢ ∀ (a : ℕ), ?_ a → P a
+  -- ⊢ ∃ a, ?_ a
+  -- ⊢ ?_ _fvar.443.8134 → P _fvar.443.8134
+  -- ⊢ P _fvar.443.8134
+Try this:
+  [apply] refine fun P a => ?_
+  -- Remaining subgoals:
+  -- ⊢ ∀ (P : ℕ → Prop), (∀ᶠ (n : ℕ) in atTop, P n) → ∃ n, P n
+  -- ⊢ ℕ → Prop
+  -- ⊢ ∀ (a : ℕ), ?_ a ↔ P a
+  -- ⊢ ∃ a, ?_ a
+  -- ⊢ ?_ _fvar.443.8327 ↔ P _fvar.443.8327
+Try this:
+  [apply] refine fun P a => ?_
+  -- Remaining subgoals:
+  -- ⊢ ∀ (P : ℕ → Prop), (∀ᶠ (n : ℕ) in atTop, P n) → ∃ n, P n
+  -- ⊢ ℕ → Prop
+  -- ⊢ ∀ (a : ℕ), P a ↔ ?_ a
+  -- ⊢ ∃ a, ?_ a
+  -- ⊢ P _fvar.443.8434 ↔ ?_ _fvar.443.8434
+Try this:
+  [apply] refine fun P a => ?_
+  -- Remaining subgoals:
+  -- ⊢ ∀ (P : ℕ → Prop), (∀ᶠ (n : ℕ) in atTop, P n) → ∃ n, P n
+  -- ⊢ Sort _
+  -- ⊢ ?_ → Prop
+  -- ⊢ ?_ → ℕ
+  -- ⊢ ∀ (a : ?_), ?_ a → P (?_ a)
+  -- ⊢ ∃ a, ?_ a
+  -- ⊢ ?_ _fvar.443.8576 → P (?_ _fvar.443.8576)
+  -- ⊢ P (?_ _fvar.443.8576)
+Try this:
+  [apply] refine fun P a => ?_
+  -- Remaining subgoals:
+  -- ⊢ ∀ (P : ℕ → Prop), (∀ᶠ (n : ℕ) in atTop, P n) → ∃ n, P n
+  -- ⊢ Decidable (∃ x, P x)
+  -- ⊢ ¬∀ (x : ℕ), ¬P x
+Try this:
+  [apply] refine fun P a => ?_
+  -- Remaining subgoals:
+  -- ⊢ ∀ (P : ℕ → Prop), (∀ᶠ (n : ℕ) in atTop, P n) → ∃ n, P n
+  -- ⊢ ¬∀ (x : ℕ), ¬P x
+Try this:
+  [apply] refine fun P a => ?_
+  -- Remaining subgoals:
+  -- ⊢ ∀ (P : ℕ → Prop), (∀ᶠ (n : ℕ) in atTop, P n) → ∃ n, P n
+  -- ⊢ IsEmpty ℕ
+  -- ⊢ False
+Try this:
+  [apply] refine fun P a => ?_
+  -- Remaining subgoals:
+  -- ⊢ ∀ (P : ℕ → Prop), (∀ᶠ (n : ℕ) in atTop, P n) → ∃ n, P n
+  -- ⊢ Subsingleton ℕ
+  -- ⊢ ∃! x, P x
+Try this:
+  [apply] refine fun P a => ?_
+  -- Remaining subgoals:
+  -- ⊢ ∀ (P : ℕ → Prop), (∀ᶠ (n : ℕ) in atTop, P n) → ∃ n, P n
+  -- ⊢ ∃! x, P x
+Try this:
+  [apply] refine fun P a => ?_
+  -- Remaining subgoals:
+  -- ⊢ ∀ (P : ℕ → Prop), (∀ᶠ (n : ℕ) in atTop, P n) → ∃ n, P n
+  -- ⊢ ¬∀ (x : ℕ), ¬P x
+Try this:
+  [apply] refine fun P a => ?_
+  -- Remaining subgoals:
+  -- ⊢ ∀ (P : ℕ → Prop), (∀ᶠ (n : ℕ) in atTop, P n) → ∃ n, P n
+  -- ⊢ ℕ → Prop
+  -- ⊢ ∃ x, ∃ (_ : ?_ x), P x
+Try this:
+  [apply] refine fun P a => ?_
+  -- Remaining subgoals:
+  -- ⊢ ∀ (P : ℕ → Prop), (∀ᶠ (n : ℕ) in atTop, P n) → ∃ n, P n
+  -- ⊢ Nonempty (Subtype P)
+Try this:
+  [apply] refine fun P a => ?_
+  -- Remaining subgoals:
+  -- ⊢ ∀ (P : ℕ → Prop), (∀ᶠ (n : ℕ) in atTop, P n) → ∃ n, P n
+  -- ⊢ Sort _
+  -- ⊢ ?_ → ℕ
+  -- ⊢ ∀ (b : ℕ), ∃ a, ?_ a = b
+  -- ⊢ ∃ x, P (?_ x)
+  -- ⊢ ∃ a, ?_ a = _fvar.443.9759
+Try this:
+  [apply] refine fun P a => ?_
+  -- Remaining subgoals:
+  -- ⊢ ∀ (P : ℕ → Prop), (∀ᶠ (n : ℕ) in atTop, P n) → ∃ n, P n
+  -- ⊢ Unique ℕ
+  -- ⊢ P default
+Try this:
+  [apply] refine fun P a => ?_
+  -- Remaining subgoals:
+  -- ⊢ ∀ (P : ℕ → Prop), (∀ᶠ (n : ℕ) in atTop, P n) → ∃ n, P n
+  -- ⊢ Sort _
+  -- ⊢ ℕ ≃ ?_
+  -- ⊢ ∃ b, P ((Equiv.symm ?_) b)
+Try this:
+  [apply] refine fun P a => ?_
+  -- Remaining subgoals:
+  -- ⊢ ∀ (P : ℕ → Prop), (∀ᶠ (n : ℕ) in atTop, P n) → ∃ n, P n
+  -- ⊢ Sort _
+  -- ⊢ ?_ ≃ ℕ
+  -- ⊢ ∃ a, P (?_ a)
+Try this:
+  [apply] refine fun P a => ?_
+  -- Remaining subgoals:
+  -- ⊢ ∀ (P : ℕ → Prop), (∀ᶠ (n : ℕ) in atTop, P n) → ∃ n, P n
+  -- ⊢ Sort _
+  -- ⊢ ?_ → Prop
+  -- ⊢ ?_ ≃ ℕ
+  -- ⊢ ∀ (a : ?_), ?_ a ↔ P (?_ a)
+  -- ⊢ ∃ a, ?_ a
+  -- ⊢ ?_ _fvar.443.10081 ↔ P (?_ _fvar.443.10081)
+Try this:
+  [apply] refine fun P a => ?_
+  -- Remaining subgoals:
+  -- ⊢ ∀ (P : ℕ → Prop), (∀ᶠ (n : ℕ) in atTop, P n) → ∃ n, P n
+  -- ⊢ Sort _
+  -- ⊢ ?_ → Prop
+  -- ⊢ ℕ ≃ ?_
+  -- ⊢ ∀ (a : ℕ), P a ↔ ?_ (?_ a)
+  -- ⊢ ∃ b, ?_ b
+  -- ⊢ P _fvar.443.10208 ↔ ?_ (?_ _fvar.443.10208)
+Try this:
+  [apply] refine fun P a => ?_
+  -- Remaining subgoals:
+  -- ⊢ ∀ (P : ℕ → Prop), (∀ᶠ (n : ℕ) in atTop, P n) → ∃ n, P n
+  -- ⊢ Sort _
+  -- ⊢ ?_ → Prop
+  -- ⊢ ?_ ≃ ℕ
+  -- ⊢ ∀ (b : ℕ), ?_ ((Equiv.symm ?_) b) ↔ P b
+  -- ⊢ ∃ a, ?_ a
+  -- ⊢ ?_ ((Equiv.symm ?_) _fvar.443.10332) ↔ P _fvar.443.10332
+Try this:
+  [apply] refine fun P a => ?_
+  -- Remaining subgoals:
+  -- ⊢ ∀ (P : ℕ → Prop), (∀ᶠ (n : ℕ) in atTop, P n) → ∃ n, P n
+  -- ⊢ Sort _
+  -- ⊢ ?_ → Prop
+  -- ⊢ ℕ ≃ ?_
+  -- ⊢ ∀ (b : ?_), P ((Equiv.symm ?_) b) ↔ ?_ b
+  -- ⊢ ∃ b, ?_ b
+  -- ⊢ P ((Equiv.symm ?_) _fvar.443.10456) ↔ ?_ _fvar.443.10456
+Try this:
+  [apply] refine fun P a => ?_
+  -- Remaining subgoals:
+  -- ⊢ ∀ (P : ℕ → Prop), (∀ᶠ (n : ℕ) in atTop, P n) → ∃ n, P n
+  -- ⊢ Sort _
+  -- ⊢ ?_ → Prop
+  -- ⊢ { a // ?_ a } ≃ { b // P b }
+  -- ⊢ ∃ a, ?_ a
+Try this:
+  [apply] refine fun P a => ?_
+  -- Remaining subgoals:
+  -- ⊢ ∀ (P : ℕ → Prop), (∀ᶠ (n : ℕ) in atTop, P n) → ∃ n, P n
+  -- ⊢ Sort _
+  -- ⊢ ?_ → Prop
+  -- ⊢ { a // P a } ≃ { b // ?_ b }
+  -- ⊢ ∃ b, ?_ b
+Try this:
+  [apply] refine fun P a => ?_
+  -- Remaining subgoals:
+  -- ⊢ ∀ (P : ℕ → Prop), (∀ᶠ (n : ℕ) in atTop, P n) → ∃ n, P n
+  -- ⊢ ℕ
+  -- ⊢ Antitone P
+  -- ⊢ ∃ x ≤ ?_, P x
+Try this:
+  [apply] refine fun P a => ?_
+  -- Remaining subgoals:
+  -- ⊢ ∀ (P : ℕ → Prop), (∀ᶠ (n : ℕ) in atTop, P n) → ∃ n, P n
+  -- ⊢ ℕ
+  -- ⊢ Monotone P
+  -- ⊢ ∃ x, ?_ ≤ x ∧ P x
+Try this:
+  [apply] refine fun P a => ?_
+  -- Remaining subgoals:
+  -- ⊢ ∀ (P : ℕ → Prop), (∀ᶠ (n : ℕ) in atTop, P n) → ∃ n, P n
+  -- ⊢ ∃ x ∈ Set.univ, P x
+Try this:
+  [apply] refine fun P a => ?_
+  -- Remaining subgoals:
+  -- ⊢ ∀ (P : ℕ → Prop), (∀ᶠ (n : ℕ) in atTop, P n) → ∃ n, P n
+  -- ⊢ Filter ℕ
+  -- ⊢ (∀ᶠ (x : ℕ) in ?_, ¬(fun x => P x) x) → False
+  -- ⊢ False
+Try this:
+  [apply] refine fun P a => ?_
+  -- Remaining subgoals:
+  -- ⊢ ∀ (P : ℕ → Prop), (∀ᶠ (n : ℕ) in atTop, P n) → ∃ n, P n
+  -- ⊢ Filter ℕ
+  -- ⊢ NeBot ?_
+  -- ⊢ ∀ᶠ (x : ℕ) in ?_, P x
+Try this:
+  [apply] refine fun P a => ?_
+  -- Remaining subgoals:
+  -- ⊢ ∀ (P : ℕ → Prop), (∀ᶠ (n : ℕ) in atTop, P n) → ∃ n, P n
+  -- ⊢ ∃ᶠ (x : ℕ) in ⊤, P x
+Try this:
+  [apply] refine fun P a => ?_
+  -- Remaining subgoals:
+  -- ⊢ ∀ (P : ℕ → Prop), (∀ᶠ (n : ℕ) in atTop, P n) → ∃ n, P n
+  -- ⊢ Type _
+  -- ⊢ Filter ?_
+  -- ⊢ ℕ → Set ?_
+  -- ⊢ HasBasis ?_ P ?_
+Try this:
+  [apply] refine fun P a => ?_
+  -- Remaining subgoals:
+  -- ⊢ ∀ (P : ℕ → Prop), (∀ᶠ (n : ℕ) in atTop, P n) → ∃ n, P n
+  -- ⊢ Type _
+  -- ⊢ ℕ → Set ?_
+  -- ⊢ IsBasis P ?_
+/Users/nathandelle/NeoRuntime/NeoYMTwoMillion.lean:54:8: warning: declaration uses `sorry`
+/Users/nathandelle/NeoRuntime/NeoYMTwoMillion.lean:56:23: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+/Users/nathandelle/NeoRuntime/NeoYMTwoMillion.lean:57:15: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+/Users/nathandelle/NeoRuntime/NeoYMTwoMillion.lean:59:6: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+/Users/nathandelle/NeoRuntime/NeoYMTwoMillion.lean:60:6: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+/Users/nathandelle/NeoRuntime/NeoYMTwoMillion.lean:56:15: warning: Unused tactic linter: `exact?` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/Users/nathandelle/NeoRuntime/NeoYMTwoMillion.lean:56:23: warning: Unused tactic linter: `done` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/Users/nathandelle/NeoRuntime/NeoYMTwoMillion.lean:57:15: warning: Unused tactic linter: `done` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/Users/nathandelle/NeoRuntime/NeoYMTwoMillion.lean:58:15: warning: Unused tactic linter: there are no goals left for `done`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/Users/nathandelle/NeoRuntime/NeoYMTwoMillion.lean:59:6: warning: Unused tactic linter: `(solve_by_elim; done)` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/Users/nathandelle/NeoRuntime/NeoYMTwoMillion.lean:60:6: warning: Unused tactic linter: `(intros; apply?; done)` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'NeoYMTwoMillion.neo_eventual_witness_team_5' depends on axioms: [propext, sorryAx, Quot.sound]
+Try this:
+  [apply] exact fun P a => neo_eventual_witness_team_5 P a
+/Users/nathandelle/NeoRuntime/NeoYMTwoMillion.lean:66:30: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+/Users/nathandelle/NeoRuntime/NeoYMTwoMillion.lean:68:6: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+/Users/nathandelle/NeoRuntime/NeoYMTwoMillion.lean:69:6: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+/Users/nathandelle/NeoRuntime/NeoYMTwoMillion.lean:70:6: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+/Users/nathandelle/NeoRuntime/NeoYMTwoMillion.lean:71:6: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+/Users/nathandelle/NeoRuntime/NeoYMTwoMillion.lean:66:30: warning: Unused tactic linter: `done` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/Users/nathandelle/NeoRuntime/NeoYMTwoMillion.lean:67:15: warning: Unused tactic linter: there are no goals left for `done`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/Users/nathandelle/NeoRuntime/NeoYMTwoMillion.lean:68:6: warning: Unused tactic linter: `(apply?; done)` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/Users/nathandelle/NeoRuntime/NeoYMTwoMillion.lean:69:6: warning: Unused tactic linter: `(solve_by_elim; done)` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/Users/nathandelle/NeoRuntime/NeoYMTwoMillion.lean:70:6: warning: Unused tactic linter: `(intros; exact?; done)` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/Users/nathandelle/NeoRuntime/NeoYMTwoMillion.lean:71:6: warning: Unused tactic linter: `(intros;
+  first
+  | solve_by_elim
+  | exact?; done)` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'NeoYMTwoMillion.neo_eventual_witness_team_6' depends on axioms: [propext, sorryAx, Quot.sound]
+/Users/nathandelle/NeoRuntime/NeoYMTwoMillion.lean:78:6: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+/Users/nathandelle/NeoRuntime/NeoYMTwoMillion.lean:79:6: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+/Users/nathandelle/NeoRuntime/NeoYMTwoMillion.lean:80:6: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+/Users/nathandelle/NeoRuntime/NeoYMTwoMillion.lean:81:6: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+/Users/nathandelle/NeoRuntime/NeoYMTwoMillion.lean:82:6: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+/Users/nathandelle/NeoRuntime/NeoYMTwoMillion.lean:77:22: warning: Unused tactic linter: there are no goals left for `done`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/Users/nathandelle/NeoRuntime/NeoYMTwoMillion.lean:78:6: warning: Unused tactic linter: `(exact?; done)` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/Users/nathandelle/NeoRuntime/NeoYMTwoMillion.lean:79:6: warning: Unused tactic linter: `(apply?; done)` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/Users/nathandelle/NeoRuntime/NeoYMTwoMillion.lean:80:6: warning: Unused tactic linter: `(solve_by_elim; done)` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/Users/nathandelle/NeoRuntime/NeoYMTwoMillion.lean:81:6: warning: Unused tactic linter: `(intros; exact?; done)` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/Users/nathandelle/NeoRuntime/NeoYMTwoMillion.lean:82:6: warning: Unused tactic linter: `(intros;
+  first
+  | aesop
+  | exact?; done)` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'NeoYMTwoMillion.neo_eventual_witness_team_7' depends on axioms: [propext, Classical.choice, Quot.sound]
+Try this:
+  [apply] exact fun P a => neo_eventual_witness_team_5 P a
+/Users/nathandelle/NeoRuntime/NeoYMTwoMillion.lean:90:6: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+/Users/nathandelle/NeoRuntime/NeoYMTwoMillion.lean:91:6: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+/Users/nathandelle/NeoRuntime/NeoYMTwoMillion.lean:92:6: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+/Users/nathandelle/NeoRuntime/NeoYMTwoMillion.lean:93:6: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+/Users/nathandelle/NeoRuntime/NeoYMTwoMillion.lean:89:15: warning: Unused tactic linter: there are no goals left for `done`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/Users/nathandelle/NeoRuntime/NeoYMTwoMillion.lean:90:6: warning: Unused tactic linter: `(apply?; done)` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/Users/nathandelle/NeoRuntime/NeoYMTwoMillion.lean:91:6: warning: Unused tactic linter: `(solve_by_elim; done)` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/Users/nathandelle/NeoRuntime/NeoYMTwoMillion.lean:92:6: warning: Unused tactic linter: `(intros; exact?; done)` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/Users/nathandelle/NeoRuntime/NeoYMTwoMillion.lean:93:6: warning: Unused tactic linter: `(intros;
+  first
+  | simp_all
+  | exact?; done)` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'NeoYMTwoMillion.neo_eventual_witness_team_8' depends on axioms: [propext, sorryAx, Quot.sound]

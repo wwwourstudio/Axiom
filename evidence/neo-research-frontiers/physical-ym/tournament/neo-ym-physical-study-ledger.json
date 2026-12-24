@@ -1,0 +1,392 @@
+{
+  "checkpoint": "711be30503480132536b5e0fcd8188a1430af025314537c36bd821fef31367ab",
+  "target": "J.18",
+  "targetTitle": "Uniform inter-patch conductance and bridge control",
+  "candidatePremisesIndexed": 2244,
+  "poolSize": 100,
+  "candidateTriplesEvaluated": 1000000,
+  "studySeconds": 0.22574816597625613,
+  "topTen": [
+    {
+      "rank": 1,
+      "candidateIndex": 103,
+      "score": 9.055087089538574,
+      "premises": [
+        {
+          "file": "RepairM14.lean",
+          "name": "level_pos",
+          "line": 266,
+          "coverage": 13,
+          "lexical": 3.3783847034009873,
+          "actionScore": 2.2712888717651367,
+          "actionIndex": 1,
+          "score": 3.4919491469892443
+        },
+        {
+          "file": "OrbitTransfer.lean",
+          "name": "orbit_transfer",
+          "line": 12,
+          "coverage": 12,
+          "lexical": 3.3593634072058074,
+          "actionScore": 3.030397891998291,
+          "actionIndex": 1,
+          "score": 3.510883301805722
+        },
+        {
+          "file": "ConductanceMatch.lean",
+          "name": "conductance_terminal",
+          "line": 155,
+          "coverage": 10,
+          "lexical": 2.703103957488457,
+          "actionScore": 2.983027458190918,
+          "actionIndex": 1,
+          "score": 2.8522553303980027
+        }
+      ],
+      "status": "candidate_retrieval_only"
+    },
+    {
+      "rank": 2,
+      "candidateIndex": 112,
+      "score": 9.035184860229492,
+      "premises": [
+        {
+          "file": "RepairM14.lean",
+          "name": "level_pos",
+          "line": 266,
+          "coverage": 13,
+          "lexical": 3.3783847034009873,
+          "actionScore": 2.2712888717651367,
+          "actionIndex": 1,
+          "score": 3.4919491469892443
+        },
+        {
+          "file": "OrbitTransfer.lean",
+          "name": "orbit_transfer",
+          "line": 12,
+          "coverage": 12,
+          "lexical": 3.3593634072058074,
+          "actionScore": 3.030397891998291,
+          "actionIndex": 1,
+          "score": 3.510883301805722
+        },
+        {
+          "file": "SliceBridge.lean",
+          "name": "bridge_bound",
+          "line": 16,
+          "coverage": 7,
+          "lexical": 2.4976655268142713,
+          "actionScore": 2.693755865097046,
+          "actionIndex": 3,
+          "score": 2.632353320069124
+        }
+      ],
+      "status": "candidate_retrieval_only"
+    },
+    {
+      "rank": 3,
+      "candidateIndex": 10302,
+      "score": 8.810646057128906,
+      "premises": [
+        {
+          "file": "OrbitTransfer.lean",
+          "name": "orbit_transfer",
+          "line": 12,
+          "coverage": 12,
+          "lexical": 3.3593634072058074,
+          "actionScore": 3.030397891998291,
+          "actionIndex": 1,
+          "score": 3.510883301805722
+        },
+        {
+          "file": "ConductanceMatch.lean",
+          "name": "conductance_terminal",
+          "line": 155,
+          "coverage": 10,
+          "lexical": 2.703103957488457,
+          "actionScore": 2.983027458190918,
+          "actionIndex": 1,
+          "score": 2.8522553303980027
+        },
+        {
+          "file": "VacuumTransport.lean",
+          "name": "vacuumRestriction_apply",
+          "line": 36,
+          "coverage": 12,
+          "lexical": 3.095614077446584,
+          "actionScore": 3.0378637313842773,
+          "actionIndex": 1,
+          "score": 3.247507264015798
+        }
+      ],
+      "status": "candidate_retrieval_only"
+    },
+    {
+      "rank": 4,
+      "candidateIndex": 302,
+      "score": 8.791711807250977,
+      "premises": [
+        {
+          "file": "RepairM14.lean",
+          "name": "level_pos",
+          "line": 266,
+          "coverage": 13,
+          "lexical": 3.3783847034009873,
+          "actionScore": 2.2712888717651367,
+          "actionIndex": 1,
+          "score": 3.4919491469892443
+        },
+        {
+          "file": "ConductanceMatch.lean",
+          "name": "conductance_terminal",
+          "line": 155,
+          "coverage": 10,
+          "lexical": 2.703103957488457,
+          "actionScore": 2.983027458190918,
+          "actionIndex": 1,
+          "score": 2.8522553303980027
+        },
+        {
+          "file": "VacuumTransport.lean",
+          "name": "vacuumRestriction_apply",
+          "line": 36,
+          "coverage": 12,
+          "lexical": 3.095614077446584,
+          "actionScore": 3.0378637313842773,
+          "actionIndex": 1,
+          "score": 3.247507264015798
+        }
+      ],
+      "status": "candidate_retrieval_only"
+    },
+    {
+      "rank": 5,
+      "candidateIndex": 306,
+      "score": 8.748085021972656,
+      "premises": [
+        {
+          "file": "RepairM14.lean",
+          "name": "level_pos",
+          "line": 266,
+          "coverage": 13,
+          "lexical": 3.3783847034009873,
+          "actionScore": 2.2712888717651367,
+          "actionIndex": 1,
+          "score": 3.4919491469892443
+        },
+        {
+          "file": "ConductanceMatch.lean",
+          "name": "conductance_terminal",
+          "line": 155,
+          "coverage": 10,
+          "lexical": 2.703103957488457,
+          "actionScore": 2.983027458190918,
+          "actionIndex": 1,
+          "score": 2.8522553303980027
+        },
+        {
+          "file": "WilsonPhysicalMesh.lean",
+          "name": "wilson_physical_mesh",
+          "line": 26,
+          "coverage": 10,
+          "lexical": 2.6386125283845954,
+          "actionScore": 3.3053483963012695,
+          "actionIndex": 1,
+          "score": 2.803879948199659
+        }
+      ],
+      "status": "candidate_retrieval_only"
+    },
+    {
+      "rank": 6,
+      "candidateIndex": 314,
+      "score": 8.74106502532959,
+      "premises": [
+        {
+          "file": "RepairM14.lean",
+          "name": "level_pos",
+          "line": 266,
+          "coverage": 13,
+          "lexical": 3.3783847034009873,
+          "actionScore": 2.2712888717651367,
+          "actionIndex": 1,
+          "score": 3.4919491469892443
+        },
+        {
+          "file": "ConductanceMatch.lean",
+          "name": "conductance_terminal",
+          "line": 155,
+          "coverage": 10,
+          "lexical": 2.703103957488457,
+          "actionScore": 2.983027458190918,
+          "actionIndex": 1,
+          "score": 2.8522553303980027
+        },
+        {
+          "file": "Kernel110Bundle.lean",
+          "name": "zeta_on_sections",
+          "line": 22,
+          "coverage": 10,
+          "lexical": 2.4754957443151886,
+          "actionScore": 2.427300453186035,
+          "actionIndex": 1,
+          "score": 2.5968607669744905
+        }
+      ],
+      "status": "candidate_retrieval_only"
+    },
+    {
+      "rank": 7,
+      "candidateIndex": 612,
+      "score": 8.728182792663574,
+      "premises": [
+        {
+          "file": "RepairM14.lean",
+          "name": "level_pos",
+          "line": 266,
+          "coverage": 13,
+          "lexical": 3.3783847034009873,
+          "actionScore": 2.2712888717651367,
+          "actionIndex": 1,
+          "score": 3.4919491469892443
+        },
+        {
+          "file": "WilsonPhysicalMesh.lean",
+          "name": "wilson_physical_mesh",
+          "line": 26,
+          "coverage": 10,
+          "lexical": 2.6386125283845954,
+          "actionScore": 3.3053483963012695,
+          "actionIndex": 1,
+          "score": 2.803879948199659
+        },
+        {
+          "file": "SliceBridge.lean",
+          "name": "bridge_bound",
+          "line": 16,
+          "coverage": 7,
+          "lexical": 2.4976655268142713,
+          "actionScore": 2.693755865097046,
+          "actionIndex": 3,
+          "score": 2.632353320069124
+        }
+      ],
+      "status": "candidate_retrieval_only"
+    },
+    {
+      "rank": 8,
+      "candidateIndex": 307,
+      "score": 8.722013473510742,
+      "premises": [
+        {
+          "file": "RepairM14.lean",
+          "name": "level_pos",
+          "line": 266,
+          "coverage": 13,
+          "lexical": 3.3783847034009873,
+          "actionScore": 2.2712888717651367,
+          "actionIndex": 1,
+          "score": 3.4919491469892443
+        },
+        {
+          "file": "ConductanceMatch.lean",
+          "name": "conductance_terminal",
+          "line": 155,
+          "coverage": 10,
+          "lexical": 2.703103957488457,
+          "actionScore": 2.983027458190918,
+          "actionIndex": 1,
+          "score": 2.8522553303980027
+        },
+        {
+          "file": "WilsonPhysicalGraph.lean",
+          "name": "wilson_physical_graph",
+          "line": 25,
+          "coverage": 10,
+          "lexical": 2.6183925638017658,
+          "actionScore": 3.188312292098999,
+          "actionIndex": 1,
+          "score": 2.777808178406716
+        }
+      ],
+      "status": "candidate_retrieval_only"
+    },
+    {
+      "rank": 9,
+      "candidateIndex": 323,
+      "score": 8.716572761535645,
+      "premises": [
+        {
+          "file": "RepairM14.lean",
+          "name": "level_pos",
+          "line": 266,
+          "coverage": 13,
+          "lexical": 3.3783847034009873,
+          "actionScore": 2.2712888717651367,
+          "actionIndex": 1,
+          "score": 3.4919491469892443
+        },
+        {
+          "file": "ConductanceMatch.lean",
+          "name": "conductance_terminal",
+          "line": 155,
+          "coverage": 10,
+          "lexical": 2.703103957488457,
+          "actionScore": 2.983027458190918,
+          "actionIndex": 1,
+          "score": 2.8522553303980027
+        },
+        {
+          "file": "PhysicalPullback.lean",
+          "name": "physical_quotient_pullback",
+          "line": 42,
+          "coverage": 7,
+          "lexical": 2.372739726848615,
+          "actionScore": 3.992567539215088,
+          "actionIndex": 7,
+          "score": 2.572368103809369
+        }
+      ],
+      "status": "candidate_retrieval_only"
+    },
+    {
+      "rank": 10,
+      "candidateIndex": 319,
+      "score": 8.716318130493164,
+      "premises": [
+        {
+          "file": "RepairM14.lean",
+          "name": "level_pos",
+          "line": 266,
+          "coverage": 13,
+          "lexical": 3.3783847034009873,
+          "actionScore": 2.2712888717651367,
+          "actionIndex": 1,
+          "score": 3.4919491469892443
+        },
+        {
+          "file": "ConductanceMatch.lean",
+          "name": "conductance_terminal",
+          "line": 155,
+          "coverage": 10,
+          "lexical": 2.703103957488457,
+          "actionScore": 2.983027458190918,
+          "actionIndex": 1,
+          "score": 2.8522553303980027
+        },
+        {
+          "file": "ScaleGauge.lean",
+          "name": "scale_gauge",
+          "line": 12,
+          "coverage": 8,
+          "lexical": 2.432750373130651,
+          "actionScore": 2.787257194519043,
+          "actionIndex": 1,
+          "score": 2.5721132328566028
+        }
+      ],
+      "status": "candidate_retrieval_only"
+    }
+  ],
+  "warning": "Statement-only source retrieval and learned action ranking. Candidate combinations have not been elaborated into proof terms; actual Wilson all-cut estimate remains unproved."
+}

@@ -1,0 +1,614 @@
+{
+  "checkpoint": "711be30503480132536b5e0fcd8188a1430af025314537c36bd821fef31367ab",
+  "newCandidateEvaluations": 10000000,
+  "totalCandidateEvaluations": 11000000,
+  "targets": [
+    {
+      "target": "J.18",
+      "topic": "Uniform inter-patch conductance and bridge control",
+      "sourceDeclarationsIndexed": 2244,
+      "newCandidateEvaluations": 5000000,
+      "totalCandidateEvaluations": 6000000,
+      "reviewPolicies": 5,
+      "seconds": 0.09722758294083178,
+      "topTen": [
+        {
+          "policy": 1,
+          "candidateIndex": 10300,
+          "score": 9.28939437866211,
+          "premises": [
+            {
+              "file": "OrbitTransfer.lean",
+              "name": "orbit_transfer",
+              "line": 12,
+              "coverage": 12,
+              "lexical": 3.3593634072058074
+            },
+            {
+              "file": "ConductanceMatch.lean",
+              "name": "conductance_terminal",
+              "line": 155,
+              "coverage": 10,
+              "lexical": 2.703103957488457
+            },
+            {
+              "file": "RepairM14.lean",
+              "name": "level_pos",
+              "line": 266,
+              "coverage": 13,
+              "lexical": 3.3783847034009873
+            }
+          ],
+          "status": "unverified_retrieval"
+        },
+        {
+          "policy": 1,
+          "candidateIndex": 112,
+          "score": 9.175276756286621,
+          "premises": [
+            {
+              "file": "RepairM14.lean",
+              "name": "level_pos",
+              "line": 266,
+              "coverage": 13,
+              "lexical": 3.3783847034009873
+            },
+            {
+              "file": "OrbitTransfer.lean",
+              "name": "orbit_transfer",
+              "line": 12,
+              "coverage": 12,
+              "lexical": 3.3593634072058074
+            },
+            {
+              "file": "SliceBridge.lean",
+              "name": "bridge_bound",
+              "line": 16,
+              "coverage": 7,
+              "lexical": 2.4976655268142713
+            }
+          ],
+          "status": "unverified_retrieval"
+        },
+        {
+          "policy": 2,
+          "candidateIndex": 10203,
+          "score": 9.463210105895996,
+          "premises": [
+            {
+              "file": "OrbitTransfer.lean",
+              "name": "orbit_transfer",
+              "line": 12,
+              "coverage": 12,
+              "lexical": 3.3593634072058074
+            },
+            {
+              "file": "VacuumTransport.lean",
+              "name": "vacuumRestriction_apply",
+              "line": 36,
+              "coverage": 12,
+              "lexical": 3.095614077446584
+            },
+            {
+              "file": "ConductanceMatch.lean",
+              "name": "conductance_terminal",
+              "line": 155,
+              "coverage": 10,
+              "lexical": 2.703103957488457
+            }
+          ],
+          "status": "unverified_retrieval"
+        },
+        {
+          "policy": 2,
+          "candidateIndex": 203,
+          "score": 9.406320571899414,
+          "premises": [
+            {
+              "file": "RepairM14.lean",
+              "name": "level_pos",
+              "line": 266,
+              "coverage": 13,
+              "lexical": 3.3783847034009873
+            },
+            {
+              "file": "VacuumTransport.lean",
+              "name": "vacuumRestriction_apply",
+              "line": 36,
+              "coverage": 12,
+              "lexical": 3.095614077446584
+            },
+            {
+              "file": "ConductanceMatch.lean",
+              "name": "conductance_terminal",
+              "line": 155,
+              "coverage": 10,
+              "lexical": 2.703103957488457
+            }
+          ],
+          "status": "unverified_retrieval"
+        },
+        {
+          "policy": 3,
+          "candidateIndex": 323,
+          "score": 9.641261100769043,
+          "premises": [
+            {
+              "file": "RepairM14.lean",
+              "name": "level_pos",
+              "line": 266,
+              "coverage": 13,
+              "lexical": 3.3783847034009873
+            },
+            {
+              "file": "ConductanceMatch.lean",
+              "name": "conductance_terminal",
+              "line": 155,
+              "coverage": 10,
+              "lexical": 2.703103957488457
+            },
+            {
+              "file": "PhysicalPullback.lean",
+              "name": "physical_quotient_pullback",
+              "line": 42,
+              "coverage": 7,
+              "lexical": 2.372739726848615
+            }
+          ],
+          "status": "unverified_retrieval"
+        },
+        {
+          "policy": 3,
+          "candidateIndex": 306,
+          "score": 9.60405158996582,
+          "premises": [
+            {
+              "file": "RepairM14.lean",
+              "name": "level_pos",
+              "line": 266,
+              "coverage": 13,
+              "lexical": 3.3783847034009873
+            },
+            {
+              "file": "ConductanceMatch.lean",
+              "name": "conductance_terminal",
+              "line": 155,
+              "coverage": 10,
+              "lexical": 2.703103957488457
+            },
+            {
+              "file": "WilsonPhysicalMesh.lean",
+              "name": "wilson_physical_mesh",
+              "line": 26,
+              "coverage": 10,
+              "lexical": 2.6386125283845954
+            }
+          ],
+          "status": "unverified_retrieval"
+        },
+        {
+          "policy": 4,
+          "candidateIndex": 340,
+          "score": 8.659131050109863,
+          "premises": [
+            {
+              "file": "RepairM14.lean",
+              "name": "level_pos",
+              "line": 266,
+              "coverage": 13,
+              "lexical": 3.3783847034009873
+            },
+            {
+              "file": "ConductanceMatch.lean",
+              "name": "conductance_terminal",
+              "line": 155,
+              "coverage": 10,
+              "lexical": 2.703103957488457
+            },
+            {
+              "file": "PathKernel.lean",
+              "name": "kernel_finite_dependence",
+              "line": 59,
+              "coverage": 6,
+              "lexical": 2.140856165840804
+            }
+          ],
+          "status": "unverified_retrieval"
+        },
+        {
+          "policy": 4,
+          "candidateIndex": 314,
+          "score": 8.591064453125,
+          "premises": [
+            {
+              "file": "RepairM14.lean",
+              "name": "level_pos",
+              "line": 266,
+              "coverage": 13,
+              "lexical": 3.3783847034009873
+            },
+            {
+              "file": "ConductanceMatch.lean",
+              "name": "conductance_terminal",
+              "line": 155,
+              "coverage": 10,
+              "lexical": 2.703103957488457
+            },
+            {
+              "file": "Kernel110Bundle.lean",
+              "name": "zeta_on_sections",
+              "line": 22,
+              "coverage": 10,
+              "lexical": 2.4754957443151886
+            }
+          ],
+          "status": "unverified_retrieval"
+        },
+        {
+          "policy": 5,
+          "candidateIndex": 11259,
+          "score": 9.8788480758667,
+          "premises": [
+            {
+              "file": "OrbitTransfer.lean",
+              "name": "orbit_transfer",
+              "line": 12,
+              "coverage": 12,
+              "lexical": 3.3593634072058074
+            },
+            {
+              "file": "SliceBridge.lean",
+              "name": "bridge_bound",
+              "line": 16,
+              "coverage": 7,
+              "lexical": 2.4976655268142713
+            },
+            {
+              "file": "BundleCutoff.lean",
+              "name": "mulOp_apply",
+              "line": 17,
+              "coverage": 5,
+              "lexical": 1.9852956538810211
+            }
+          ],
+          "status": "unverified_retrieval"
+        },
+        {
+          "policy": 5,
+          "candidateIndex": 612,
+          "score": 9.868741035461426,
+          "premises": [
+            {
+              "file": "RepairM14.lean",
+              "name": "level_pos",
+              "line": 266,
+              "coverage": 13,
+              "lexical": 3.3783847034009873
+            },
+            {
+              "file": "WilsonPhysicalMesh.lean",
+              "name": "wilson_physical_mesh",
+              "line": 26,
+              "coverage": 10,
+              "lexical": 2.6386125283845954
+            },
+            {
+              "file": "SliceBridge.lean",
+              "name": "bridge_bound",
+              "line": 16,
+              "coverage": 7,
+              "lexical": 2.4976655268142713
+            }
+          ],
+          "status": "unverified_retrieval"
+        }
+      ],
+      "inheritedPreviousCandidates": true,
+      "verifiedPhysicalObligations": 0
+    },
+    {
+      "target": "H.33",
+      "topic": "Uniform coercivity of blocking-eliminated sectors",
+      "sourceDeclarationsIndexed": 594,
+      "newCandidateEvaluations": 5000000,
+      "totalCandidateEvaluations": 5000000,
+      "reviewPolicies": 5,
+      "seconds": 0.04175275005400181,
+      "topTen": [
+        {
+          "policy": 1,
+          "candidateIndex": 103,
+          "score": 6.775518894195557,
+          "premises": [
+            {
+              "file": "VacuumTransport.lean",
+              "name": "vacuumRestriction_apply",
+              "line": 36,
+              "coverage": 11,
+              "lexical": 2.837646237659369
+            },
+            {
+              "file": "GeneratorTransport.lean",
+              "name": "transportHamiltonian_apply",
+              "line": 25,
+              "coverage": 7,
+              "lexical": 2.2086185861603718
+            },
+            {
+              "file": "UVExactScale.lean",
+              "name": "exact_grid",
+              "line": 39,
+              "coverage": 6,
+              "lexical": 2.0671619254594007
+            }
+          ],
+          "status": "unverified_retrieval"
+        },
+        {
+          "policy": 1,
+          "candidateIndex": 104,
+          "score": 6.676802635192871,
+          "premises": [
+            {
+              "file": "VacuumTransport.lean",
+              "name": "vacuumRestriction_apply",
+              "line": 36,
+              "coverage": 11,
+              "lexical": 2.837646237659369
+            },
+            {
+              "file": "GeneratorTransport.lean",
+              "name": "transportHamiltonian_apply",
+              "line": 25,
+              "coverage": 7,
+              "lexical": 2.2086185861603718
+            },
+            {
+              "file": "HistoryObstruction.lean",
+              "name": "history_obstruction",
+              "line": 268,
+              "coverage": 6,
+              "lexical": 1.8463411587566745
+            }
+          ],
+          "status": "unverified_retrieval"
+        },
+        {
+          "policy": 2,
+          "candidateIndex": 305,
+          "score": 7.018215656280518,
+          "premises": [
+            {
+              "file": "VacuumTransport.lean",
+              "name": "vacuumRestriction_apply",
+              "line": 36,
+              "coverage": 11,
+              "lexical": 2.837646237659369
+            },
+            {
+              "file": "UVExactScale.lean",
+              "name": "exact_grid",
+              "line": 39,
+              "coverage": 6,
+              "lexical": 2.0671619254594007
+            },
+            {
+              "file": "SiteReflection.lean",
+              "name": "classOf_dense",
+              "line": 34,
+              "coverage": 6,
+              "lexical": 1.8463411587566745
+            }
+          ],
+          "status": "unverified_retrieval"
+        },
+        {
+          "policy": 2,
+          "candidateIndex": 112,
+          "score": 6.986636161804199,
+          "premises": [
+            {
+              "file": "VacuumTransport.lean",
+              "name": "vacuumRestriction_apply",
+              "line": 36,
+              "coverage": 11,
+              "lexical": 2.837646237659369
+            },
+            {
+              "file": "GeneratorTransport.lean",
+              "name": "transportHamiltonian_apply",
+              "line": 25,
+              "coverage": 7,
+              "lexical": 2.2086185861603718
+            },
+            {
+              "file": "Coercivity.lean",
+              "name": "feshbachFactorization",
+              "line": 346,
+              "coverage": 4,
+              "lexical": 1.6299707763011555
+            }
+          ],
+          "status": "unverified_retrieval"
+        },
+        {
+          "policy": 3,
+          "candidateIndex": 2004,
+          "score": 7.278802394866943,
+          "premises": [
+            {
+              "file": "VacuumTransport.lean",
+              "name": "vacuumRestriction_apply",
+              "line": 36,
+              "coverage": 11,
+              "lexical": 2.837646237659369
+            },
+            {
+              "file": "CoupledCusp.lean",
+              "name": "solution",
+              "line": 159,
+              "coverage": 3,
+              "lexical": 1.4489044933872686
+            },
+            {
+              "file": "HistoryObstruction.lean",
+              "name": "history_obstruction",
+              "line": 268,
+              "coverage": 6,
+              "lexical": 1.8463411587566745
+            }
+          ],
+          "status": "unverified_retrieval"
+        },
+        {
+          "policy": 3,
+          "candidateIndex": 512,
+          "score": 7.269700527191162,
+          "premises": [
+            {
+              "file": "VacuumTransport.lean",
+              "name": "vacuumRestriction_apply",
+              "line": 36,
+              "coverage": 11,
+              "lexical": 2.837646237659369
+            },
+            {
+              "file": "SiteReflection.lean",
+              "name": "classOf_dense",
+              "line": 34,
+              "coverage": 6,
+              "lexical": 1.8463411587566745
+            },
+            {
+              "file": "Coercivity.lean",
+              "name": "feshbachFactorization",
+              "line": 346,
+              "coverage": 4,
+              "lexical": 1.6299707763011555
+            }
+          ],
+          "status": "unverified_retrieval"
+        },
+        {
+          "policy": 4,
+          "candidateIndex": 1220,
+          "score": 6.346697807312012,
+          "premises": [
+            {
+              "file": "VacuumTransport.lean",
+              "name": "vacuumRestriction_apply",
+              "line": 36,
+              "coverage": 11,
+              "lexical": 2.837646237659369
+            },
+            {
+              "file": "Coercivity.lean",
+              "name": "feshbachFactorization",
+              "line": 346,
+              "coverage": 4,
+              "lexical": 1.6299707763011555
+            },
+            {
+              "file": "CoupledCusp.lean",
+              "name": "solution",
+              "line": 159,
+              "coverage": 3,
+              "lexical": 1.4489044933872686
+            }
+          ],
+          "status": "unverified_retrieval"
+        },
+        {
+          "policy": 4,
+          "candidateIndex": 10311,
+          "score": 6.3254499435424805,
+          "premises": [
+            {
+              "file": "GeneratorTransport.lean",
+              "name": "transportHamiltonian_apply",
+              "line": 25,
+              "coverage": 7,
+              "lexical": 2.2086185861603718
+            },
+            {
+              "file": "UVExactScale.lean",
+              "name": "exact_grid",
+              "line": 39,
+              "coverage": 6,
+              "lexical": 2.0671619254594007
+            },
+            {
+              "file": "Blocking.lean",
+              "name": "block_gauge",
+              "line": 202,
+              "coverage": 4,
+              "lexical": 1.6299707763011555
+            }
+          ],
+          "status": "unverified_retrieval"
+        },
+        {
+          "policy": 5,
+          "candidateIndex": 1230,
+          "score": 7.630511283874512,
+          "premises": [
+            {
+              "file": "VacuumTransport.lean",
+              "name": "vacuumRestriction_apply",
+              "line": 36,
+              "coverage": 11,
+              "lexical": 2.837646237659369
+            },
+            {
+              "file": "Coercivity.lean",
+              "name": "feshbachFactorization",
+              "line": 346,
+              "coverage": 4,
+              "lexical": 1.6299707763011555
+            },
+            {
+              "file": "Jet136.lean",
+              "name": "uniform",
+              "line": 20,
+              "coverage": 3,
+              "lexical": 1.3903891703159093
+            }
+          ],
+          "status": "unverified_retrieval"
+        },
+        {
+          "policy": 5,
+          "candidateIndex": 430,
+          "score": 7.620723247528076,
+          "premises": [
+            {
+              "file": "VacuumTransport.lean",
+              "name": "vacuumRestriction_apply",
+              "line": 36,
+              "coverage": 11,
+              "lexical": 2.837646237659369
+            },
+            {
+              "file": "HistoryObstruction.lean",
+              "name": "history_obstruction",
+              "line": 268,
+              "coverage": 6,
+              "lexical": 1.8463411587566745
+            },
+            {
+              "file": "Jet136.lean",
+              "name": "uniform",
+              "line": 20,
+              "coverage": 3,
+              "lexical": 1.3903891703159093
+            }
+          ],
+          "status": "unverified_retrieval"
+        }
+      ],
+      "inheritedPreviousCandidates": false,
+      "verifiedPhysicalObligations": 0
+    }
+  ],
+  "note": "Five review policies score ordered premise triples; not unique mathematical proofs or autonomous agents. Physical Wilson estimates remain open."
+}

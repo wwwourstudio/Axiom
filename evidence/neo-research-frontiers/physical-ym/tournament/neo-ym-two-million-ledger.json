@@ -1,0 +1,204 @@
+{
+  "checkpoint": "711be30503480132536b5e0fcd8188a1430af025314537c36bd821fef31367ab",
+  "candidatePlans": 2000000,
+  "finalists": 8,
+  "drafts": [
+    {
+      "team": 1,
+      "goal": "threshold_eventual",
+      "plansEvaluated": 250000,
+      "winningPlan": 3160,
+      "routes": [
+        "intros; exact?",
+        "exact?",
+        "apply?",
+        "solve_by_elim",
+        "intros; apply?"
+      ],
+      "declaration": "neo_threshold_eventual_team_1",
+      "score": 14.654956817626953,
+      "parent": "no_uniform_floor",
+      "inheritedNotes": true,
+      "verified": true,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "team": 2,
+      "goal": "threshold_eventual",
+      "plansEvaluated": 250000,
+      "winningPlan": 3166,
+      "routes": [
+        "intros; solve_by_elim",
+        "exact?",
+        "apply?",
+        "solve_by_elim",
+        "intros; exact?",
+        "intros; first | solve_by_elim | exact?"
+      ],
+      "declaration": "neo_threshold_eventual_team_2",
+      "score": 14.589432716369629,
+      "parent": "no_uniform_floor",
+      "inheritedNotes": true,
+      "verified": true,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "team": 3,
+      "goal": "threshold_eventual",
+      "plansEvaluated": 250000,
+      "winningPlan": 3168,
+      "routes": [
+        "intros; aesop",
+        "exact?",
+        "apply?",
+        "solve_by_elim",
+        "intros; exact?",
+        "intros; first | aesop | exact?"
+      ],
+      "declaration": "neo_threshold_eventual_team_3",
+      "score": 14.589432716369629,
+      "parent": "no_uniform_floor",
+      "inheritedNotes": true,
+      "verified": true,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "team": 4,
+      "goal": "threshold_eventual",
+      "plansEvaluated": 250000,
+      "winningPlan": 3167,
+      "routes": [
+        "intros; simp_all",
+        "exact?",
+        "apply?",
+        "solve_by_elim",
+        "intros; exact?",
+        "intros; first | simp_all | exact?"
+      ],
+      "declaration": "neo_threshold_eventual_team_4",
+      "score": 12.201517105102539,
+      "parent": "no_uniform_floor",
+      "inheritedNotes": true,
+      "verified": true,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "team": 5,
+      "goal": "eventual_witness",
+      "plansEvaluated": 250000,
+      "winningPlan": 3160,
+      "routes": [
+        "intros; exact?",
+        "exact?",
+        "apply?",
+        "solve_by_elim",
+        "intros; apply?"
+      ],
+      "declaration": "neo_eventual_witness_team_5",
+      "score": 14.516517639160156,
+      "parent": "no_uniform_floor",
+      "inheritedNotes": true,
+      "verified": false,
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Quot.sound"
+      ]
+    },
+    {
+      "team": 6,
+      "goal": "eventual_witness",
+      "plansEvaluated": 250000,
+      "winningPlan": 3166,
+      "routes": [
+        "intros; solve_by_elim",
+        "exact?",
+        "apply?",
+        "solve_by_elim",
+        "intros; exact?",
+        "intros; first | solve_by_elim | exact?"
+      ],
+      "declaration": "neo_eventual_witness_team_6",
+      "score": 14.30130386352539,
+      "parent": "no_uniform_floor",
+      "inheritedNotes": true,
+      "verified": false,
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Quot.sound"
+      ]
+    },
+    {
+      "team": 7,
+      "goal": "eventual_witness",
+      "plansEvaluated": 250000,
+      "winningPlan": 3168,
+      "routes": [
+        "intros; aesop",
+        "exact?",
+        "apply?",
+        "solve_by_elim",
+        "intros; exact?",
+        "intros; first | aesop | exact?"
+      ],
+      "declaration": "neo_eventual_witness_team_7",
+      "score": 14.30130386352539,
+      "parent": "no_uniform_floor",
+      "inheritedNotes": true,
+      "verified": true,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "team": 8,
+      "goal": "eventual_witness",
+      "plansEvaluated": 250000,
+      "winningPlan": 3167,
+      "routes": [
+        "intros; simp_all",
+        "exact?",
+        "apply?",
+        "solve_by_elim",
+        "intros; exact?",
+        "intros; first | simp_all | exact?"
+      ],
+      "declaration": "neo_eventual_witness_team_8",
+      "score": 12.169780731201172,
+      "parent": "no_uniform_floor",
+      "inheritedNotes": true,
+      "verified": false,
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Quot.sound"
+      ]
+    }
+  ],
+  "candidateSeconds": 0.044082207954488695,
+  "scope": "atomic diagnostic only; no physical estimate claimed; ordered tactic plans not autonomous agents",
+  "verifiedFinalists": 5,
+  "verifiedGoals": [
+    "eventual_witness",
+    "threshold_eventual"
+  ]
+}

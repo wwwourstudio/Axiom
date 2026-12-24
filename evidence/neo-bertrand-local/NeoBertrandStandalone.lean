@@ -548,7 +548,7 @@ theorem neo_Q24large : ∀ n : ℕ, 512 ≤ n → ∃ p : ℕ, p.Prime ∧ n < p
   intro n hn
   have hlow := neo_Q24lower n hn
   by_contra h
-  push_neg at h
+  push Not at h
   have hup := neo_Q24upper n (by omega) (fun p hp hnp => h p hp hnp)
   have hmul := Nat.mul_le_mul_left n hup
   rw [← Nat.mul_assoc] at hmul

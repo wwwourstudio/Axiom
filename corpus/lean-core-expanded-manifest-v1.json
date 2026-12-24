@@ -1,0 +1,40 @@
+{
+  "schema": "axiom-lean-core-expanded-inventory-v1",
+  "author": "Uncle Ted.",
+  "source": "official Lean core included in pinned Lean 4.37.0-rc2 distribution",
+  "toolchain": "4.37.0-rc2",
+  "commit": "97c12b4b3a30da846df0acb6ea9bedffa21428ea",
+  "archiveSha256": "21f6c1950765a2fcfd34d9925904fe0032f85ca0601df147037b38b3fe0a1ce6",
+  "prior": {
+    "sha256": "da4d334b7575c10054b8cc23021c7f0396d2e373b0b3dc77b8231529ec5d8975",
+    "count": 520
+  },
+  "expanded": {
+    "sha256": "08a97d30a89da494145fcd3b4c2dd1d60fa8a81b43ea642999b4ea6a12f50cbd",
+    "count": 559,
+    "bytes": 239930,
+    "namesOverlappingPrior": 0,
+    "displayTypesOverlappingPrior": 0,
+    "repeatExtractionSameHash": true,
+    "allowedAxiomDeclarations": 559,
+    "familyCounts": {
+      "BitVec": 36,
+      "ByteArray": 36,
+      "Char": 36,
+      "Decidable": 36,
+      "Function": 36,
+      "Ordering": 36,
+      "Rat": 36,
+      "String": 36,
+      "UInt16": 36,
+      "UInt32": 36,
+      "UInt64": 36,
+      "UInt8": 36,
+      "USize": 36,
+      "Vector": 36,
+      "Subtype": 35,
+      "Except": 20
+    }
+  },
+  "scope": "Lean.collectAxioms transitive allowlist; Info.type display and direct used constants; not all Lean or Mathlib, not proof novelty; exact source-type control for selected tasks"
+}

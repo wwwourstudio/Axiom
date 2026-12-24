@@ -1,0 +1,3603 @@
+{
+  "version": "Lean (version 4.37.0-rc2, x86_64-unknown-linux-gnu, commit 97c12b4b3a30da846df0acb6ea9bedffa21428ea, Release)",
+  "sourceCorpusSha256": "08a97d30a89da494145fcd3b4c2dd1d60fa8a81b43ea642999b4ea6a12f50cbd",
+  "selectionSha256": "6f8a7bb6e91b91747d1a7e2de5ba518c77b330e16256cdd33f61a15d4cc11218",
+  "summary": {
+    "train": {
+      "selected": 18,
+      "admitted": 18,
+      "controlVerified": 18,
+      "verifiedActions": 41,
+      "allAttempts": 126,
+      "unavailable": 0,
+      "solvable": 18,
+      "fixed": {
+        "rfl": 0,
+        "simp": 8,
+        "intros; omega": 0,
+        "decide": 0,
+        "simp_all; omega": 0,
+        "exact?": 17,
+        "grind": 16
+      }
+    },
+    "dev": {
+      "selected": 6,
+      "admitted": 6,
+      "controlVerified": 6,
+      "verifiedActions": 10,
+      "allAttempts": 42,
+      "unavailable": 0,
+      "solvable": 6,
+      "fixed": {
+        "rfl": 0,
+        "simp": 1,
+        "intros; omega": 0,
+        "decide": 0,
+        "simp_all; omega": 0,
+        "exact?": 6,
+        "grind": 3
+      }
+    },
+    "test": {
+      "selected": 18,
+      "admitted": 18,
+      "controlVerified": 18,
+      "verifiedActions": 27,
+      "allAttempts": 126,
+      "unavailable": 0,
+      "solvable": 17,
+      "fixed": {
+        "rfl": 0,
+        "simp": 3,
+        "intros; omega": 0,
+        "decide": 0,
+        "simp_all; omega": 0,
+        "exact?": 17,
+        "grind": 7
+      }
+    }
+  },
+  "rows": [
+    {
+      "id": "function-expanded-1",
+      "family": "Function",
+      "split": "train",
+      "sourceDeclaration": "Function.leftInverse_of_surjective_of_rightInverse",
+      "statement": "∀ {α : Sort u_1} {β : Sort u_2} {f : α → β} {g : β → α},\n  Function.Surjective f → Function.RightInverse f g → Function.LeftInverse f g",
+      "statementHash": "7e29f561915dbd7a49123d37670befccaaee186c961c952c800dd5a6d94fb0cf",
+      "originalAxioms": [],
+      "dependencyHash": "49d81565319429ec7fb9ad14d15ed25e2fcbe6abf98f3fb36959e5edaee2823e",
+      "control": {
+        "status": "verified",
+        "axioms": [],
+        "sourceHash": "c7b8b4298a741dab00fb8c2d052c992bf2b89e56b145a4530b32280492c7b001",
+        "ms": 672,
+        "diagnostic": "'axiom_corpus_task' does not depend on any axioms"
+      },
+      "attempts": [
+        {
+          "tactic": "rfl",
+          "status": "rejected",
+          "axioms": null,
+          "sourceHash": "dca1d39f7d89014116be217b4609c343d91a1263f38c5738f0ebc60964b3f98a",
+          "ms": 501,
+          "diagnostic": "Task.lean:8:2: error: Tactic `rfl` failed: Expected the goal to be a binary relation\n\nHint: Reflexivity tactics can only be used on goals of the form `x ~ x` or `R x x`\n\n⊢ ∀ {α : Sort u_1} {β : Sort u_2} {f : α → β} {g : β → α},\n    Functio"
+        },
+        {
+          "tactic": "simp",
+          "status": "rejected",
+          "axioms": null,
+          "sourceHash": "a4771e9dccfaf777e07d00d498eff751be85ae9f1355cd4395fd4b71b0450d1c",
+          "ms": 437,
+          "diagnostic": "Task.lean:8:2: error: `simp` made no progress\n'axiom_corpus_task' depends on axioms: [sorryAx]"
+        },
+        {
+          "tactic": "intros; omega",
+          "status": "rejected",
+          "axioms": null,
+          "sourceHash": "c32a55fa0aa121a6af8322c5c3b47642914fbbcf759944c6b0845d63636931f2",
+          "ms": 427,
+          "diagnostic": "Task.lean:8:10: error: omega could not prove the goal:\nNo usable constraints found. You may need to unfold definitions so `omega` can see linear arithmetic facts about `Nat` and `Int`, which may also involve multiplication, division, and mo"
+        },
+        {
+          "tactic": "decide",
+          "status": "rejected",
+          "axioms": null,
+          "sourceHash": "b581a4bfb48f87d6792e173805604e36fa488dced75ca44a4b496bfc6a555376",
+          "ms": 428,
+          "diagnostic": "Task.lean:8:2: error: failed to synthesize\n  Decidable\n    (∀ {α : Sort u_1} {β : Sort u_2} {f : α → β} {g : β → α},\n      Function.Surjective f → Function.RightInverse f g → Function.LeftInverse f g)\n\nHint: Additional diagnostic informatio"
+        },
+        {
+          "tactic": "simp_all; omega",
+          "status": "rejected",
+          "axioms": null,
+          "sourceHash": "3975c4f85e5d0518f1eecb4cd5e2d62f7b72b540d7b6face9153e3cc24fc792d",
+          "ms": 502,
+          "diagnostic": "Task.lean:8:2: error: simp_all made no progress\n'axiom_corpus_task' depends on axioms: [sorryAx]"
+        },
+        {
+          "tactic": "exact?",
+          "status": "verified",
+          "axioms": [],
+          "sourceHash": "e2c42b5a0f560fadc22d40c986f04eae22a525bcdb07bd5436ab6cef351e251e",
+          "ms": 2177,
+          "diagnostic": "Try this:\n  [apply] exact fun {α} {β} {f} {g} surjf rfg => Function.leftInverse_of_surjective_of_rightInverse surjf rfg\n'axiom_corpus_task' does not depend on any axioms"
+        },
+        {
+          "tactic": "grind",
+          "status": "rejected",
+          "axioms": null,
+          "sourceHash": "cb720f98ee35e24cff3342f6154f53ae7f5db4b5cd509590911f3c475386c0fb",
+          "ms": 503,
+          "diagnostic": "Task.lean:8:2: error: `grind` has failed, use `+verbose` to obtain diagnostic information\n'axiom_corpus_task' depends on axioms: [sorryAx]"
+        }
+      ],
+      "admitted": true
+    },
+    {
+      "id": "function-expanded-2",
+      "family": "Function",
+      "split": "train",
+      "sourceDeclaration": "Function.Injective.eq_iff",
+      "statement": "∀ {α : Sort u_1} {β : Sort u_2} {f : α → β}, Function.Injective f → ∀ {a b : α}, f a = f b ↔ a = b",
+      "statementHash": "b02a9411c91f0a53c31e95e9a92ed424d8b70e8b39b8e9cf5e3d2098271bf00c",
+      "originalAxioms": [],
+      "dependencyHash": "16fbfbebf28aaf435d0c7d12f5e1d06192a4a0afca8a2252028eda80063fb190",
+      "control": {
+        "status": "verified",
+        "axioms": [],
+        "sourceHash": "b827e89169f3fb972eb9f442583520b8e901c8fe2e82cd34398d82527f8885de",
+        "ms": 665,
+        "diagnostic": "'axiom_corpus_task' does not depend on any axioms"
+      },
+      "attempts": [
+        {
+          "tactic": "rfl",
+          "status": "rejected",
+          "axioms": null,
+          "sourceHash": "d89fa26b03a79651d2241902b674b9cd786c7d18386ee7bebff5c879017327ca",
+          "ms": 502,
+          "diagnostic": "Task.lean:8:2: error: Tactic `rfl` failed: Expected the goal to be a binary relation\n\nHint: Reflexivity tactics can only be used on goals of the form `x ~ x` or `R x x`\n\n⊢ ∀ {α : Sort u_1} {β : Sort u_2} {f : α → β}, Function.Injective f → "
+        },
+        {
+          "tactic": "simp",
+          "status": "rejected",
+          "axioms": null,
+          "sourceHash": "4dce77a98af934e51b90a67cbfd2203238076c20877b25d2af98397cc6bfc9e7",
+          "ms": 435,
+          "diagnostic": "Task.lean:8:2: error: `simp` made no progress\n'axiom_corpus_task' depends on axioms: [sorryAx]"
+        },
+        {
+          "tactic": "intros; omega",
+          "status": "rejected",
+          "axioms": null,
+          "sourceHash": "c6e65965f5d019917bdfdcbfedb4f4d9d3cb2357df351324e39e2a5500d69ff3",
+          "ms": 446,
+          "diagnostic": "Task.lean:8:10: error: omega could not prove the goal:\nNo usable constraints found. You may need to unfold definitions so `omega` can see linear arithmetic facts about `Nat` and `Int`, which may also involve multiplication, division, and mo"
+        },
+        {
+          "tactic": "decide",
+          "status": "rejected",
+          "axioms": null,
+          "sourceHash": "24cd2f8744985f9c1103bbebb84dd80126d1fa32b223bd07dbc47a1a92f65af2",
+          "ms": 415,
+          "diagnostic": "Task.lean:8:2: error: failed to synthesize\n  Decidable (∀ {α : Sort u_1} {β : Sort u_2} {f : α → β}, Function.Injective f → ∀ {a b : α}, f a = f b ↔ a = b)\n\nHint: Additional diagnostic information may be available using the `set_option diag"
+        },
+        {
+          "tactic": "simp_all; omega",
+          "status": "rejected",
+          "axioms": null,
+          "sourceHash": "adec9b03b05a8b97f38a78cf53a5b2c0a7e1c13f2bd9d3dc239c93419ccfccaf",
+          "ms": 491,
+          "diagnostic": "Task.lean:8:2: error: simp_all made no progress\n'axiom_corpus_task' depends on axioms: [sorryAx]"
+        },
+        {
+          "tactic": "exact?",
+          "status": "verified",
+          "axioms": [],
+          "sourceHash": "82657b6b74b25c62b89edc3a97d40392ab91326190ace3e1170f3cba13133d95",
+          "ms": 2250,
+          "diagnostic": "Try this:\n  [apply] exact fun {α} {β} {f} I {a b} => Function.Injective.eq_iff I\n'axiom_corpus_task' does not depend on any axioms"
+        },
+        {
+          "tactic": "grind",
+          "status": "verified",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "sourceHash": "ade2cdd6672030a34cb233ca79a3506891413aa9e839ac0ad99b5b9f94ec42a8",
+          "ms": 442,
+          "diagnostic": "'axiom_corpus_task' depends on axioms: [propext, Classical.choice, Quot.sound]"
+        }
+      ],
+      "admitted": true
+    },
+    {
+      "id": "function-expanded-3",
+      "family": "Function",
+      "split": "train",
+      "sourceDeclaration": "Function.surjective_id",
+      "statement": "∀ {α : Sort u_1}, Function.Surjective id",
+      "statementHash": "c5a89323b2895312d8df27adc46a087d7772bf284bf73a57725cb95d05f57e3b",
+      "originalAxioms": [],
+      "dependencyHash": "70824dcdc453d100cd141eb299097cfe90730101cf6c7b33d53328fd89cd9262",
+      "control": {
+        "status": "verified",
+        "axioms": [],
+        "sourceHash": "dfd69c4424b0196ff8c386009149b29765495d12bba35a0b8f3e8d999ab6badd",
+        "ms": 478,
+        "diagnostic": "'axiom_corpus_task' does not depend on any axioms"
+      },
+      "attempts": [
+        {
+          "tactic": "rfl",
+          "status": "rejected",
+          "axioms": null,
+          "sourceHash": "5450463100c0984234c8c9490e907f0b2e0d7f7d7ce3138b0ea5f009c9107a3c",
+          "ms": 415,
+          "diagnostic": "Task.lean:8:2: error: Tactic `rfl` failed: Expected the goal to be a binary relation\n\nHint: Reflexivity tactics can only be used on goals of the form `x ~ x` or `R x x`\n\n⊢ ∀ {α : Sort u_1}, Function.Surjective id\n'axiom_corpus_task' depends"
+        },
+        {
+          "tactic": "simp",
+          "status": "rejected",
+          "axioms": null,
+          "sourceHash": "191c5323cc2b75997097a87524b120417070acb14848dcd6da4dcfa3441f9ecc",
+          "ms": 447,
+          "diagnostic": "Task.lean:8:2: error: `simp` made no progress\n'axiom_corpus_task' depends on axioms: [sorryAx]"
+        },
+        {
+          "tactic": "intros; omega",
+          "status": "rejected",
+          "axioms": null,
+          "sourceHash": "80c4bf0e0177654ca0328169811f189deec530c82de7606dded2e97d990a714b",
+          "ms": 459,
+          "diagnostic": "Task.lean:8:10: error: omega could not prove the goal:\nNo usable constraints found. You may need to unfold definitions so `omega` can see linear arithmetic facts about `Nat` and `Int`, which may also involve multiplication, division, and mo"
+        },
+        {
+          "tactic": "decide",
+          "status": "rejected",
+          "axioms": null,
+          "sourceHash": "966b51f9b4c2f1e3e150f3fb6301499acf90559a9bac8ebc0aec1cbd0b00eee2",
+          "ms": 441,
+          "diagnostic": "Task.lean:8:2: error: failed to synthesize\n  Decidable (∀ {α : Sort u_1}, Function.Surjective id)\n\nHint: Additional diagnostic information may be available using the `set_option diagnostics true` command.\n'axiom_corpus_task' depends on axio"
+        },
+        {
+          "tactic": "simp_all; omega",
+          "status": "rejected",
+          "axioms": null,
+          "sourceHash": "d16e91eaea60fecee13054cd42155266d90b8ff92f99cbe2d26b4bec59180958",
+          "ms": 447,
+          "diagnostic": "Task.lean:8:2: error: simp_all made no progress\n'axiom_corpus_task' depends on axioms: [sorryAx]"
+        },
+        {
+          "tactic": "exact?",
+          "status": "verified",
+          "axioms": [],
+          "sourceHash": "d03c4544242282c81435f8efa036e7ad4a5b6245b5e08bacc5fe21821ec38632",
+          "ms": 2068,
+          "diagnostic": "Try this:\n  [apply] exact fun {α} => Function.surjective_id\n'axiom_corpus_task' does not depend on any axioms"
+        },
+        {
+          "tactic": "grind",
+          "status": "rejected",
+          "axioms": null,
+          "sourceHash": "93913bef4bef9e15053b4cb3debedf512ff8307a7119d5d8ab81c303fff5b417",
+          "ms": 472,
+          "diagnostic": "Task.lean:8:2: error: `grind` has failed, use `+verbose` to obtain diagnostic information\n'axiom_corpus_task' depends on axioms: [sorryAx]"
+        }
+      ],
+      "admitted": true
+    },
+    {
+      "id": "function-expanded-4",
+      "family": "Function",
+      "split": "train",
+      "sourceDeclaration": "Function.comp_const",
+      "statement": "∀ {β : Sort u_1} {γ : Sort u_2} {α : Sort u_3} {f : β → γ} {b : β}, f ∘ Function.const α b = Function.const α (f b)",
+      "statementHash": "089012dfb7269993d567e90a79a3fe5c6d44d46655c2d72aa5ef9b6a3592df64",
+      "originalAxioms": [],
+      "dependencyHash": "048426c7ea03c646bab49a83c2df6c1b5bba1392232566b8dedd1d31ac55ac51",
+      "control": {
+        "status": "verified",
+        "axioms": [],
+        "sourceHash": "dfbed6e73faaa614782241bbee975af4cc2bc8a4e545fe219a7331340b26babb",
+        "ms": 473,
+        "diagnostic": "'axiom_corpus_task' does not depend on any axioms"
+      },
+      "attempts": [
+        {
+          "tactic": "rfl",
+          "status": "rejected",
+          "axioms": null,
+          "sourceHash": "3a8a0bc08aabab31da0118f1b6633daaaecc577b171aec0e286e37178112419a",
+          "ms": 448,
+          "diagnostic": "Task.lean:8:2: error: Tactic `rfl` failed: Expected the goal to be a binary relation\n\nHint: Reflexivity tactics can only be used on goals of the form `x ~ x` or `R x x`\n\n⊢ ∀ {β : Sort u_1} {γ : Sort u_2} {α : Sort u_3} {f : β → γ} {b : β}, "
+        },
+        {
+          "tactic": "simp",
+          "status": "verified",
+          "axioms": [
+            "propext",
+            "Quot.sound"
+          ],
+          "sourceHash": "4237e8792e1ff6002534c6987fde8b78396083bf9d6625c281ed9ac4cc4f25ec",
+          "ms": 472,
+          "diagnostic": "'axiom_corpus_task' depends on axioms: [propext, Quot.sound]"
+        },
+        {
+          "tactic": "intros; omega",
+          "status": "rejected",
+          "axioms": null,
+          "sourceHash": "a146263611da04f78409c9a9fd29f3da455567e813518287dcef868318228eac",
+          "ms": 478,
+          "diagnostic": "Task.lean:8:10: error: omega could not prove the goal:\nNo usable constraints found. You may need to unfold definitions so `omega` can see linear arithmetic facts about `Nat` and `Int`, which may also involve multiplication, division, and mo"
+        },
+        {
+          "tactic": "decide",
+          "status": "rejected",
+          "axioms": null,
+          "sourceHash": "88fef27f592022d8295c96911aadc6aba879845b237163acae4f6f9cf6b8ae40",
+          "ms": 466,
+          "diagnostic": "Task.lean:8:2: error: failed to synthesize\n  Decidable\n    (∀ {β : Sort u_1} {γ : Sort u_2} {α : Sort u_3} {f : β → γ} {b : β},\n      f ∘ Function.const α b = Function.const α (f b))\n\nHint: Additional diagnostic information may be available"
+        },
+        {
+          "tactic": "simp_all; omega",
+          "status": "rejected",
+          "axioms": null,
+          "sourceHash": "5fc857d835d61710c2ef149f5d6a1fc3c477241e3664e4527e2579821925b1a4",
+          "ms": 463,
+          "diagnostic": "Task.lean:8:12: error: No goals to be solved\n'axiom_corpus_task' depends on axioms: [propext, Quot.sound]"
+        },
+        {
+          "tactic": "exact?",
+          "status": "verified",
+          "axioms": [],
+          "sourceHash": "a37ecc6c136191bd7d0f9f0289bfb462a45b8c9f74bfc712875b7daa4224605d",
+          "ms": 2047,
+          "diagnostic": "Try this:\n  [apply] exact fun {β} {γ} {α} {f} {b} => Function.comp_const\n'axiom_corpus_task' does not depend on any axioms"
+        },
+        {
+          "tactic": "grind",
+          "status": "verified",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "sourceHash": "8bd6a31da48aa4cf444d3647b82eedd6d4fc93c91e8da9cdfb99d51b29a5a741",
+          "ms": 415,
+          "diagnostic": "'axiom_corpus_task' depends on axioms: [propext, Classical.choice, Quot.sound]"
+        }
+      ],
+      "admitted": true
+    },
+    {
+      "id": "function-expanded-5",
+      "family": "Function",
+      "split": "train",
+      "sourceDeclaration": "Function.Injective.eq_iff'",
+      "statement": "∀ {α : Sort u_1} {β : Sort u_2} {f : α → β}, Function.Injective f → ∀ {a b : α} {c : β}, f b = c → (f a = c ↔ a = b)",
+      "statementHash": "6429417a0b28f93a4027178187e3f08c4dd84145697d2f3c352a91b91e4bb3f5",
+      "originalAxioms": [],
+      "dependencyHash": "7979ae3427a1c7d7e32c85f5f1fbe337fa91d8fab72e87527979dc41f2d1fb6c",
+      "control": {
+        "status": "verified",
+        "axioms": [],
+        "sourceHash": "3ba780a7abffb97e9a6f8d5f155de654d6a195ad4fefb66621b48f91d2b024c5",
+        "ms": 453,
+        "diagnostic": "'axiom_corpus_task' does not depend on any axioms"
+      },
+      "attempts": [
+        {
+          "tactic": "rfl",
+          "status": "rejected",
+          "axioms": null,
+          "sourceHash": "47eb1b402c6627683482585976044534b75357cb9a8fd270e3a82cef22c8f14b",
+          "ms": 414,
+          "diagnostic": "Task.lean:8:2: error: Tactic `rfl` failed: Expected the goal to be a binary relation\n\nHint: Reflexivity tactics can only be used on goals of the form `x ~ x` or `R x x`\n\n⊢ ∀ {α : Sort u_1} {β : Sort u_2} {f : α → β}, Function.Injective f → "
+        },
+        {
+          "tactic": "simp",
+          "status": "rejected",
+          "axioms": null,
+          "sourceHash": "ba860158f748cbb088cc6750c046e1c649cfede8af7132bc639fd3afe73a4b88",
+          "ms": 428,
+          "diagnostic": "Task.lean:7:71: error: unsolved goals\n⊢ ∀ {α : Sort u_1} {β : Sort u_2} {f : α → β}, Function.Injective f → ∀ {a b : α}, f a = f b ↔ a = b\n'axiom_corpus_task' depends on axioms: [propext, sorryAx, Quot.sound]"
+        },
+        {
+          "tactic": "intros; omega",
+          "status": "rejected",
+          "axioms": null,
+          "sourceHash": "5d8bb0e9bbe0e4ef6ca59aac085d9d2fb8b89466b07e883c411d4aab4766b4b9",
+          "ms": 436,
+          "diagnostic": "Task.lean:8:10: error: omega could not prove the goal:\nNo usable constraints found. You may need to unfold definitions so `omega` can see linear arithmetic facts about `Nat` and `Int`, which may also involve multiplication, division, and mo"
+        },
+        {
+          "tactic": "decide",
+          "status": "rejected",
+          "axioms": null,
+          "sourceHash": "76197843806cc511c058d95479c68e780d975df6c298a74623266fe59faa7e75",
+          "ms": 448,
+          "diagnostic": "Task.lean:8:2: error: failed to synthesize\n  Decidable\n    (∀ {α : Sort u_1} {β : Sort u_2} {f : α → β},\n      Function.Injective f → ∀ {a b : α} {c : β}, f b = c → (f a = c ↔ a = b))\n\nHint: Additional diagnostic information may be availabl"
+        },
+        {
+          "tactic": "simp_all; omega",
+          "status": "rejected",
+          "axioms": null,
+          "sourceHash": "0cc68edaa40f549cb5c54f85750e09e47c2e6a9fc7409d378886fee741a27c4f",
+          "ms": 506,
+          "diagnostic": "Task.lean:8:12: error: omega could not prove the goal:\nNo usable constraints found. You may need to unfold definitions so `omega` can see linear arithmetic facts about `Nat` and `Int`, which may also involve multiplication, division, and mo"
+        },
+        {
+          "tactic": "exact?",
+          "status": "verified",
+          "axioms": [],
+          "sourceHash": "504ea6438f6f09371a8bf174cfe783bb3b27fb58b9ec1cddb6f61747e5d2efd1",
+          "ms": 2048,
+          "diagnostic": "Try this:\n  [apply] exact fun {α} {β} {f} I {a b} {c} h => Function.Injective.eq_iff' I h\n'axiom_corpus_task' does not depend on any axioms"
+        },
+        {
+          "tactic": "grind",
+          "status": "verified",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "sourceHash": "ffdf485bdba79ab5d7418419c57271ccca6d06f02098c7050856f03464e533df",
+          "ms": 471,
+          "diagnostic": "'axiom_corpus_task' depends on axioms: [propext, Classical.choice, Quot.sound]"
+        }
+      ],
+      "admitted": true
+    },
+    {
+      "id": "function-expanded-6",
+      "family": "Function",
+      "split": "train",
+      "sourceDeclaration": "Function.Injective.ne_iff'",
+      "statement": "∀ {α : Sort u_1} {β : Sort u_2} {f : α → β}, Function.Injective f → ∀ {x y : α} {z : β}, f y = z → (f x ≠ z ↔ x ≠ y)",
+      "statementHash": "2072cce2fdb35b7c55ccd496961f2b4dcdd6d70e27a66a0eb336228e82737d3e",
+      "originalAxioms": [],
+      "dependencyHash": "9efb6c7a0db9e05138c1898b01e7373f9ea9ec34bf707941fbce16ea13891c0f",
+      "control": {
+        "status": "verified",
+        "axioms": [],
+        "sourceHash": "0042301e9dc4a87b44262bc4ce4f24cb00121bc79a1713e423bc79b5a564edf5",
+        "ms": 435,
+        "diagnostic": "'axiom_corpus_task' does not depend on any axioms"
+      },
+      "attempts": [
+        {
+          "tactic": "rfl",
+          "status": "rejected",
+          "axioms": null,
+          "sourceHash": "96ab8a578fbee374d0d94c1f31b9a933b167c931cc783f083c25b765a8b74a45",
+          "ms": 397,
+          "diagnostic": "Task.lean:8:2: error: Tactic `rfl` failed: Expected the goal to be a binary relation\n\nHint: Reflexivity tactics can only be used on goals of the form `x ~ x` or `R x x`\n\n⊢ ∀ {α : Sort u_1} {β : Sort u_2} {f : α → β}, Function.Injective f → "
+        },
+        {
+          "tactic": "simp",
+          "status": "rejected",
+          "axioms": null,
+          "sourceHash": "f109772df310dffd0b9ff8b1173fb31177a944f4d9a16d8f4c50e90d28368ac1",
+          "ms": 431,
+          "diagnostic": "Task.lean:7:71: error: unsolved goals\n⊢ ∀ {α : Sort u_1} {β : Sort u_2} {f : α → β}, Function.Injective f → ∀ {x y : α}, ¬f x = f y ↔ ¬x = y\n'axiom_corpus_task' depends on axioms: [propext, sorryAx, Quot.sound]"
+        },
+        {
+          "tactic": "intros; omega",
+          "status": "rejected",
+          "axioms": null,
+          "sourceHash": "480ee826bddef37e0659a9a83e6b104fc78c13a52d742fc4938844090931e49b",
+          "ms": 433,
+          "diagnostic": "Task.lean:8:10: error: omega could not prove the goal:\nNo usable constraints found. You may need to unfold definitions so `omega` can see linear arithmetic facts about `Nat` and `Int`, which may also involve multiplication, division, and mo"
+        },
+        {
+          "tactic": "decide",
+          "status": "rejected",
+          "axioms": null,
+          "sourceHash": "d4058b242b82774bda03a1d7848f3b2c4574cbfb0b13ed6822720a5d68600a7b",
+          "ms": 434,
+          "diagnostic": "Task.lean:8:2: error: failed to synthesize\n  Decidable\n    (∀ {α : Sort u_1} {β : Sort u_2} {f : α → β},\n      Function.Injective f → ∀ {x y : α} {z : β}, f y = z → (f x ≠ z ↔ x ≠ y))\n\nHint: Additional diagnostic information may be availabl"
+        },
+        {
+          "tactic": "simp_all; omega",
+          "status": "rejected",
+          "axioms": null,
+          "sourceHash": "f2b4f49a57ef6d9712c2528468ed74a2521f1b8d37c699fcab4fda0cb3f5ee27",
+          "ms": 521,
+          "diagnostic": "Task.lean:8:12: error: omega could not prove the goal:\nNo usable constraints found. You may need to unfold definitions so `omega` can see linear arithmetic facts about `Nat` and `Int`, which may also involve multiplication, division, and mo"
+        },
+        {
+          "tactic": "exact?",
+          "status": "verified",
+          "axioms": [],
+          "sourceHash": "1d015e61c4eeb9d38277d672b1ebb3eed6d121e587b45f5be5ae14f0369f7b80",
+          "ms": 2044,
+          "diagnostic": "Try this:\n  [apply] exact fun {α} {β} {f} hf {x y} {z} h => Function.Injective.ne_iff' hf h\n'axiom_corpus_task' does not depend on any axioms"
+        },
+        {
+          "tactic": "grind",
+          "status": "verified",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "sourceHash": "68ecddfe12cf4dc2a07b511d4b85cabdc1411859c6560044a2005535363d1550",
+          "ms": 471,
+          "diagnostic": "'axiom_corpus_task' depends on axioms: [propext, Classical.choice, Quot.sound]"
+        }
+      ],
+      "admitted": true
+    },
+    {
+      "id": "decidable-expanded-1",
+      "family": "Decidable",
+      "split": "train",
+      "sourceDeclaration": "Decidable.not_and_not_right",
+      "statement": "∀ {b a : Prop} [Decidable b], ¬(a ∧ ¬b) ↔ a → b",
+      "statementHash": "87f322bf6ff8befd3eb3f9c8efab9590d1fe047cbe086843e063a905ddb7bde2",
+      "originalAxioms": [],
+      "dependencyHash": "1d82260844de87ed2f66abe80573ae7a07ce42336bf61d4b6d24452921da747c",
+      "control": {
+        "status": "verified",
+        "axioms": [],
+        "sourceHash": "cf3bb1c71f7fe6c63ae10aa7f62f46f75b13e2ae2f8072c48d0e8d5e47870048",
+        "ms": 431,
+        "diagnostic": "'axiom_corpus_task' does not depend on any axioms"
+      },
+      "attempts": [
+        {
+          "tactic": "rfl",
+          "status": "rejected",
+          "axioms": null,
+          "sourceHash": "1db59bf328607141bb8844deb3ae03f3bb6be0c1e24fd2ba2c17adfe2e6be7b3",
+          "ms": 449,
+          "diagnostic": "Task.lean:8:2: error: Tactic `rfl` failed: Expected the goal to be a binary relation\n\nHint: Reflexivity tactics can only be used on goals of the form `x ~ x` or `R x x`\n\n⊢ ∀ {b a : Prop} [Decidable b], ¬(a ∧ ¬b) ↔ a → b\n'axiom_corpus_task' "
+        },
+        {
+          "tactic": "simp",
+          "status": "verified",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "sourceHash": "1fbdeb32c3d51255f29973c9880ea4bede4887d319e48fec0c1dfb6513c5c001",
+          "ms": 433,
+          "diagnostic": "'axiom_corpus_task' depends on axioms: [propext, Classical.choice, Quot.sound]"
+        },
+        {
+          "tactic": "intros; omega",
+          "status": "rejected",
+          "axioms": null,
+          "sourceHash": "465e350299e187623416264b9895f6c7b01c9febe1b4431467ab621edc93f9fe",
+          "ms": 475,
+          "diagnostic": "Task.lean:8:10: error: omega could not prove the goal:\nNo usable constraints found. You may need to unfold definitions so `omega` can see linear arithmetic facts about `Nat` and `Int`, which may also involve multiplication, division, and mo"
+        },
+        {
+          "tactic": "decide",
+          "status": "rejected",
+          "axioms": null,
+          "sourceHash": "e9365d6b4d5bd2c2f0839bbaaac4bc8bd1397f2d794b594ca29bc7127fb7021c",
+          "ms": 520,
+          "diagnostic": "Task.lean:8:2: error: failed to synthesize\n  Decidable (∀ {b a : Prop} [Decidable b], ¬(a ∧ ¬b) ↔ a → b)\n\nHint: Additional diagnostic information may be available using the `set_option diagnostics true` command.\n'axiom_corpus_task' depends "
+        },
+        {
+          "tactic": "simp_all; omega",
+          "status": "rejected",
+          "axioms": null,
+          "sourceHash": "2180375e462575d330b50d296ff3e19d39b9e25ae6731774f74f581416d50bd4",
+          "ms": 514,
+          "diagnostic": "Task.lean:8:12: error: No goals to be solved\n'axiom_corpus_task' depends on axioms: [propext, Classical.choice, Quot.sound]"
+        },
+        {
+          "tactic": "exact?",
+          "status": "verified",
+          "axioms": [],
+          "sourceHash": "faa4e3fc13fb72a54da8681972e48d209d7551c4ecb5ac3383de82a0917297cc",
+          "ms": 2136,
+          "diagnostic": "Try this:\n  [apply] exact fun {b a} [Decidable b] => Decidable.not_and_not_right\n'axiom_corpus_task' does not depend on any axioms"
+        },
+        {
+          "tactic": "grind",
+          "status": "verified",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "sourceHash": "8700894fc41edd6bd50c36779e3c4c3ecf921e2d76afec7e78b2a6b73b869078",
+          "ms": 504,
+          "diagnostic": "'axiom_corpus_task' depends on axioms: [propext, Classical.choice, Quot.sound]"
+        }
+      ],
+      "admitted": true
+    },
+    {
+      "id": "decidable-expanded-2",
+      "family": "Decidable",
+      "split": "train",
+      "sourceDeclaration": "Decidable.and_iff_not_not_or_not",
+      "statement": "∀ {a b : Prop} [Decidable a] [Decidable b], a ∧ b ↔ ¬(¬a ∨ ¬b)",
+      "statementHash": "5453104b640c2ba54385e6f41f401558cf770b3bed9dc01e365e2135a764790b",
+      "originalAxioms": [
+        "propext"
+      ],
+      "dependencyHash": "c1f908b1c734b71a227af5c5289e1f8ec369e83b942fefd4f131a37f5b3f6a9f",
+      "control": {
+        "status": "verified",
+        "axioms": [
+          "propext"
+        ],
+        "sourceHash": "7ecc1ab911db526e5cdafbaa18f68669ae5ee31cdf8a455bd48b8e99e694b7a3",
+        "ms": 422,
+        "diagnostic": "'axiom_corpus_task' depends on axioms: [propext]"
+      },
+      "attempts": [
+        {
+          "tactic": "rfl",
+          "status": "rejected",
+          "axioms": null,
+          "sourceHash": "72323ef1e9e454ca27ce6b3131ab1b8334cb8fbd645d90091a87eb4d8d019a06",
+          "ms": 455,
+          "diagnostic": "Task.lean:8:2: error: Tactic `rfl` failed: Expected the goal to be a binary relation\n\nHint: Reflexivity tactics can only be used on goals of the form `x ~ x` or `R x x`\n\n⊢ ∀ {a b : Prop} [Decidable a] [Decidable b], a ∧ b ↔ ¬(¬a ∨ ¬b)\n'axio"
+        },
+        {
+          "tactic": "simp",
+          "status": "verified",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "sourceHash": "a2cc0cb999c8ab41675b718020777bbc5217613324eae01dd04f2014e1010420",
+          "ms": 433,
+          "diagnostic": "'axiom_corpus_task' depends on axioms: [propext, Classical.choice, Quot.sound]"
+        },
+        {
+          "tactic": "intros; omega",
+          "status": "rejected",
+          "axioms": null,
+          "sourceHash": "c2f92d831f7764f91c8b7681ade46fa185d28a124ff5dd818af03bd6ba7b261b",
+          "ms": 494,
+          "diagnostic": "Task.lean:8:10: error: omega could not prove the goal:\nNo usable constraints found. You may need to unfold definitions so `omega` can see linear arithmetic facts about `Nat` and `Int`, which may also involve multiplication, division, and mo"
+        },
+        {
+          "tactic": "decide",
+          "status": "rejected",
+          "axioms": null,
+          "sourceHash": "667678d7136877123a25236e196d19a88522dbad1561489678e67040b39600ee",
+          "ms": 643,
+          "diagnostic": "Task.lean:8:2: error: failed to synthesize\n  Decidable (∀ {a b : Prop} [Decidable a] [Decidable b], a ∧ b ↔ ¬(¬a ∨ ¬b))\n\nHint: Additional diagnostic information may be available using the `set_option diagnostics true` command.\n'axiom_corpus"
+        },
+        {
+          "tactic": "simp_all; omega",
+          "status": "rejected",
+          "axioms": null,
+          "sourceHash": "73025e56cc98b462a6e27b8c672c9488df2af690e13f5f7d4eb01b14cf663814",
+          "ms": 511,
+          "diagnostic": "Task.lean:8:12: error: No goals to be solved\n'axiom_corpus_task' depends on axioms: [propext, Classical.choice, Quot.sound]"
+        },
+        {
+          "tactic": "exact?",
+          "status": "verified",
+          "axioms": [
+            "propext"
+          ],
+          "sourceHash": "3a16c12dab2c772aa9cc5cedeb3566ec4304e2a9f2aa4a714340d759b99f5866",
+          "ms": 2461,
+          "diagnostic": "Try this:\n  [apply] exact fun {a b} [Decidable a] [Decidable b] => Decidable.and_iff_not_not_or_not\n'axiom_corpus_task' depends on axioms: [propext]"
+        },
+        {
+          "tactic": "grind",
+          "status": "verified",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "sourceHash": "26fe92c27e0279af9e1c5d8b06ef5a2c183b0440fe663a5da7677c9dae677dcb",
+          "ms": 469,
+          "diagnostic": "'axiom_corpus_task' depends on axioms: [propext, Classical.choice, Quot.sound]"
+        }
+      ],
+      "admitted": true
+    },
+    {
+      "id": "decidable-expanded-3",
+      "family": "Decidable",
+      "split": "train",
+      "sourceDeclaration": "Decidable.iff_iff_and_or_not_and_not",
+      "statement": "∀ {a b : Prop} [Decidable b], (a ↔ b) ↔ a ∧ b ∨ ¬a ∧ ¬b",
+      "statementHash": "012f5bbc909fe77db32fac87fca387e675f3cf305fa81f60d98a5b85e9159dca",
+      "originalAxioms": [],
+      "dependencyHash": "441025514bc22a5249cfd9d0c130e45c3a50817afd215942471dc3448551dd05",
+      "control": {
+        "status": "verified",
+        "axioms": [],
+        "sourceHash": "672289de564f1ead894c717b5079a76a8ba08dbe76c8ac2dab3bc4486d01dcd3",
+        "ms": 487,
+        "diagnostic": "'axiom_corpus_task' does not depend on any axioms"
+      },
+      "attempts": [
+        {
+          "tactic": "rfl",
+          "status": "rejected",
+          "axioms": null,
+          "sourceHash": "c147a1fde6a718b14f0700d4294cb05afec3f373a4cd315dc994320129e8a2c9",
+          "ms": 652,
+          "diagnostic": "Task.lean:8:2: error: Tactic `rfl` failed: Expected the goal to be a binary relation\n\nHint: Reflexivity tactics can only be used on goals of the form `x ~ x` or `R x x`\n\n⊢ ∀ {a b : Prop} [Decidable b], (a ↔ b) ↔ a ∧ b ∨ ¬a ∧ ¬b\n'axiom_corpu"
+        },
+        {
+          "tactic": "simp",
+          "status": "rejected",
+          "axioms": null,
+          "sourceHash": "803c74ecd4a3af932332a4740ae762a0c3610652a053c5640c0c60939e9d193d",
+          "ms": 927,
+          "diagnostic": "Task.lean:7:81: error: unsolved goals\n⊢ ∀ {a b : Prop}, (a ↔ b) ↔ a ∧ b ∨ ¬a ∧ ¬b\n'axiom_corpus_task' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+        },
+        {
+          "tactic": "intros; omega",
+          "status": "rejected",
+          "axioms": null,
+          "sourceHash": "bde13fcf82746ff764bcf4681924f3e0a5845dc1a9eda0e815a67e8ad3fbc09e",
+          "ms": 810,
+          "diagnostic": "Task.lean:8:10: error: omega could not prove the goal:\nNo usable constraints found. You may need to unfold definitions so `omega` can see linear arithmetic facts about `Nat` and `Int`, which may also involve multiplication, division, and mo"
+        },
+        {
+          "tactic": "decide",
+          "status": "rejected",
+          "axioms": null,
+          "sourceHash": "d45e4c8a6e9bc5847b878bec78663807d801d6fa85856f64ae2ac2d36751f102",
+          "ms": 950,
+          "diagnostic": "Task.lean:8:2: error: failed to synthesize\n  Decidable (∀ {a b : Prop} [Decidable b], (a ↔ b) ↔ a ∧ b ∨ ¬a ∧ ¬b)\n\nHint: Additional diagnostic information may be available using the `set_option diagnostics true` command.\n'axiom_corpus_task' "
+        },
+        {
+          "tactic": "simp_all; omega",
+          "status": "rejected",
+          "axioms": null,
+          "sourceHash": "dd78154c01e4d29fd9da2fb1f91f117f4cffb651f588732891ef78b586045c92",
+          "ms": 767,
+          "diagnostic": "Task.lean:8:12: error: omega could not prove the goal:\nNo usable constraints found. You may need to unfold definitions so `omega` can see linear arithmetic facts about `Nat` and `Int`, which may also involve multiplication, division, and mo"
+        },
+        {
+          "tactic": "exact?",
+          "status": "verified",
+          "axioms": [],
+          "sourceHash": "152318aa7f4643570637039163c6f0b5e3d5d86a43e58e87967a200470b69fb2",
+          "ms": 2754,
+          "diagnostic": "Try this:\n  [apply] exact fun {a b} [Decidable b] => Decidable.iff_iff_and_or_not_and_not\n'axiom_corpus_task' does not depend on any axioms"
+        },
+        {
+          "tactic": "grind",
+          "status": "verified",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "sourceHash": "77e8ac4f49f81bebb25d7918c144e6492b5a9c6a13043b2c7e634ae8cf318faf",
+          "ms": 531,
+          "diagnostic": "'axiom_corpus_task' depends on axioms: [propext, Classical.choice, Quot.sound]"
+        }
+      ],
+      "admitted": true
+    },
+    {
+      "id": "decidable-expanded-4",
+      "family": "Decidable",
+      "split": "train",
+      "sourceDeclaration": "Decidable.iff_congr_left",
+      "statement": "∀ {P Q R : Prop} [Decidable P] [Decidable Q] [Decidable R], ((P ↔ R) ↔ (Q ↔ R)) ↔ (P ↔ Q)",
+      "statementHash": "11e419a62494e039525be294b29994084ebd55edad14e093a921cfc24cff3f30",
+      "originalAxioms": [
+        "propext"
+      ],
+      "dependencyHash": "398619a923524dd52176c1e8f730f7462c51396f40e677a6895978254135b016",
+      "control": {
+        "status": "verified",
+        "axioms": [
+          "propext"
+        ],
+        "sourceHash": "a7994f01c842d89715b7f809dce0eebbc827252187aa1ffe62f291130dcfdb5b",
+        "ms": 516,
+        "diagnostic": "'axiom_corpus_task' depends on axioms: [propext]"
+      },
+      "attempts": [
+        {
+          "tactic": "rfl",
+          "status": "rejected",
+          "axioms": null,
+          "sourceHash": "f36130998a7aeece1376a460177ed72f97ee8de92d5ee2eb41ab04e22d41e166",
+          "ms": 746,
+          "diagnostic": "Task.lean:8:2: error: Tactic `rfl` failed: Expected the goal to be a binary relation\n\nHint: Reflexivity tactics can only be used on goals of the form `x ~ x` or `R x x`\n\n⊢ ∀ {P Q R : Prop} [Decidable P] [Decidable Q] [Decidable R], ((P ↔ R)"
+        },
+        {
+          "tactic": "simp",
+          "status": "rejected",
+          "axioms": null,
+          "sourceHash": "9b2a1eb7bc774b5a8d4f9d50525a32356c7ef83b91838ed10cf430b0368e9e5b",
+          "ms": 860,
+          "diagnostic": "Task.lean:7:69: error: unsolved goals\n⊢ ∀ {P Q R : Prop}, ((P ↔ R) ↔ (Q ↔ R)) ↔ (P ↔ Q)\n'axiom_corpus_task' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+        },
+        {
+          "tactic": "intros; omega",
+          "status": "rejected",
+          "axioms": null,
+          "sourceHash": "4fd38eb4e4d0f5690f49d8d87cca7cef9a2dadeec28d1d8651b613906d75d3c3",
+          "ms": 592,
+          "diagnostic": "Task.lean:8:10: error: omega could not prove the goal:\nNo usable constraints found. You may need to unfold definitions so `omega` can see linear arithmetic facts about `Nat` and `Int`, which may also involve multiplication, division, and mo"
+        },
+        {
+          "tactic": "decide",
+          "status": "rejected",
+          "axioms": null,
+          "sourceHash": "b2427e6d33bc107eb191bd8137e356ed74aef4ade22c2fb4af51ae7ee6cd8534",
+          "ms": 759,
+          "diagnostic": "Task.lean:8:2: error: failed to synthesize\n  Decidable (∀ {P Q R : Prop} [Decidable P] [Decidable Q] [Decidable R], ((P ↔ R) ↔ (Q ↔ R)) ↔ (P ↔ Q))\n\nHint: Additional diagnostic information may be available using the `set_option diagnostics t"
+        },
+        {
+          "tactic": "simp_all; omega",
+          "status": "rejected",
+          "axioms": null,
+          "sourceHash": "b725fa9889dc09db91d064f7c78d3f4f66648197316077fa252c42ac89aaa5fd",
+          "ms": 642,
+          "diagnostic": "Task.lean:8:12: error: omega could not prove the goal:\nNo usable constraints found. You may need to unfold definitions so `omega` can see linear arithmetic facts about `Nat` and `Int`, which may also involve multiplication, division, and mo"
+        },
+        {
+          "tactic": "exact?",
+          "status": "verified",
+          "axioms": [
+            "propext"
+          ],
+          "sourceHash": "522f18c0f50051abb13d131a75a06970fad0d1de38d85702c82a6a3d1c43c4bd",
+          "ms": 2697,
+          "diagnostic": "Try this:\n  [apply] exact fun {P Q R} [Decidable P] [Decidable Q] [Decidable R] => Decidable.iff_congr_left\n'axiom_corpus_task' depends on axioms: [propext]"
+        },
+        {
+          "tactic": "grind",
+          "status": "verified",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "sourceHash": "5955b36c63a6c157ec30b0ff56063f704ef48b75efad62e58dabfff25146596d",
+          "ms": 614,
+          "diagnostic": "'axiom_corpus_task' depends on axioms: [propext, Classical.choice, Quot.sound]"
+        }
+      ],
+      "admitted": true
+    },
+    {
+      "id": "decidable-expanded-5",
+      "family": "Decidable",
+      "split": "train",
+      "sourceDeclaration": "Decidable.not_imp_iff_and_not",
+      "statement": "∀ {a b : Prop} [Decidable a], ¬(a → b) ↔ a ∧ ¬b",
+      "statementHash": "ce17f62092241b1f979901814a7784c7e6e923d7571f3aa637864efa76f29e57",
+      "originalAxioms": [],
+      "dependencyHash": "10ae6f34bb9cd190e1ebd3376fcd9b2a3d8e7c3298f0b0c4c6b5c09333af40a2",
+      "control": {
+        "status": "verified",
+        "axioms": [],
+        "sourceHash": "cc4bb08ba4beb993defe85ed396eb05ca5adcd48fc46a41011d5f4c770ba04fd",
+        "ms": 455,
+        "diagnostic": "'axiom_corpus_task' does not depend on any axioms"
+      },
+      "attempts": [
+        {
+          "tactic": "rfl",
+          "status": "rejected",
+          "axioms": null,
+          "sourceHash": "d57cf19c1bcb3105d9434bedc534273bb66ed87f788c4074f99989ed1cb13a76",
+          "ms": 563,
+          "diagnostic": "Task.lean:8:2: error: Tactic `rfl` failed: Expected the goal to be a binary relation\n\nHint: Reflexivity tactics can only be used on goals of the form `x ~ x` or `R x x`\n\n⊢ ∀ {a b : Prop} [Decidable a], ¬(a → b) ↔ a ∧ ¬b\n'axiom_corpus_task' "
+        },
+        {
+          "tactic": "simp",
+          "status": "verified",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "sourceHash": "39b69331a00f7cbdc32a7998c89be7161e2502f57bf02d31a241c3ee3ca9d038",
+          "ms": 494,
+          "diagnostic": "'axiom_corpus_task' depends on axioms: [propext, Classical.choice, Quot.sound]"
+        },
+        {
+          "tactic": "intros; omega",
+          "status": "rejected",
+          "axioms": null,
+          "sourceHash": "a36b3f252f7626fed689e2eb55a2112bd1c774dc90e195a59e42bfc024bb03f0",
+          "ms": 542,
+          "diagnostic": "Task.lean:8:10: error: omega could not prove the goal:\nNo usable constraints found. You may need to unfold definitions so `omega` can see linear arithmetic facts about `Nat` and `Int`, which may also involve multiplication, division, and mo"
+        },
+        {
+          "tactic": "decide",
+          "status": "rejected",
+          "axioms": null,
+          "sourceHash": "01b1bd9d95cd75fb36770bfb62ef56713ac51023a74392169ea90a6f0fdb71b8",
+          "ms": 533,
+          "diagnostic": "Task.lean:8:2: error: failed to synthesize\n  Decidable (∀ {a b : Prop} [Decidable a], ¬(a → b) ↔ a ∧ ¬b)\n\nHint: Additional diagnostic information may be available using the `set_option diagnostics true` command.\n'axiom_corpus_task' depends "
+        },
+        {
+          "tactic": "simp_all; omega",
+          "status": "rejected",
+          "axioms": null,
+          "sourceHash": "74947418b5b6494a0e4eec183fc363efbae75be137c0429720fd507da5bbaadc",
+          "ms": 539,
+          "diagnostic": "Task.lean:8:12: error: No goals to be solved\n'axiom_corpus_task' depends on axioms: [propext, Classical.choice, Quot.sound]"
+        },
+        {
+          "tactic": "exact?",
+          "status": "verified",
+          "axioms": [],
+          "sourceHash": "038a35506d6c80311ad100d7028e5ade8c7a30de7c84d9ca57c185c2214bdba1",
+          "ms": 3492,
+          "diagnostic": "Try this:\n  [apply] exact fun {a b} [Decidable a] => Decidable.not_imp_iff_and_not\n'axiom_corpus_task' does not depend on any axioms"
+        },
+        {
+          "tactic": "grind",
+          "status": "verified",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "sourceHash": "7c732a2b16e76c5ff26d48b96639de53d13f415bdee171cd20df4ed976589865",
+          "ms": 571,
+          "diagnostic": "'axiom_corpus_task' depends on axioms: [propext, Classical.choice, Quot.sound]"
+        }
+      ],
+      "admitted": true
+    },
+    {
+      "id": "decidable-expanded-6",
+      "family": "Decidable",
+      "split": "train",
+      "sourceDeclaration": "Decidable.not_forall_not",
+      "statement": "∀ {α : Sort u_1} {p : α → Prop} [Decidable (∃ x, p x)], (¬∀ (x : α), ¬p x) ↔ ∃ x, p x",
+      "statementHash": "af1175914abe690a3348174a2a1f764de1513f66d969a2580ac3ba99b72f5bbe",
+      "originalAxioms": [
+        "propext"
+      ],
+      "dependencyHash": "d67b4141c1ccacb031890e9bea42e6945c5653772e6d1693d5de71091f753772",
+      "control": {
+        "status": "verified",
+        "axioms": [
+          "propext"
+        ],
+        "sourceHash": "5f660ed487635f0a6b19401918410a090aa0aaef48b14811bfa7a36a0d342268",
+        "ms": 485,
+        "diagnostic": "'axiom_corpus_task' depends on axioms: [propext]"
+      },
+      "attempts": [
+        {
+          "tactic": "rfl",
+          "status": "rejected",
+          "axioms": null,
+          "sourceHash": "c4cfe3c00d8cedae6bf2e50ae102ccdc28dc04162be758f400ecff97317758ef",
+          "ms": 544,
+          "diagnostic": "Task.lean:8:2: error: Tactic `rfl` failed: Expected the goal to be a binary relation\n\nHint: Reflexivity tactics can only be used on goals of the form `x ~ x` or `R x x`\n\n⊢ ∀ {α : Sort u_1} {p : α → Prop} [Decidable (∃ x, p x)], (¬∀ (x : α),"
+        },
+        {
+          "tactic": "simp",
+          "status": "verified",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "sourceHash": "995b8618a852d0298cf8f617a09d399d238bb3d5ceab8ebef645c392fb5f1bc9",
+          "ms": 443,
+          "diagnostic": "'axiom_corpus_task' depends on axioms: [propext, Classical.choice, Quot.sound]"
+        },
+        {
+          "tactic": "intros; omega",
+          "status": "rejected",
+          "axioms": null,
+          "sourceHash": "9a6f961122f56f952bbda72c921db3946565997e22dd758d5fdcfc84f842eae3",
+          "ms": 540,
+          "diagnostic": "Task.lean:8:10: error: omega could not prove the goal:\nNo usable constraints found. You may need to unfold definitions so `omega` can see linear arithmetic facts about `Nat` and `Int`, which may also involve multiplication, division, and mo"
+        },
+        {
+          "tactic": "decide",
+          "status": "rejected",
+          "axioms": null,
+          "sourceHash": "6bd578b3c72cd917fdb0983ab68bfc3f241e837e3297bd45ae1b7c756cdfc2af",
+          "ms": 560,
+          "diagnostic": "Task.lean:8:2: error: failed to synthesize\n  Decidable (∀ {α : Sort u_1} {p : α → Prop} [Decidable (∃ x, p x)], (¬∀ (x : α), ¬p x) ↔ ∃ x, p x)\n\nHint: Additional diagnostic information may be available using the `set_option diagnostics true`"
+        },
+        {
+          "tactic": "simp_all; omega",
+          "status": "rejected",
+          "axioms": null,
+          "sourceHash": "3d4e68ed0033f18523783c47d60e1e7bde7abce894593ddff57118d4c94c9147",
+          "ms": 532,
+          "diagnostic": "Task.lean:8:12: error: No goals to be solved\n'axiom_corpus_task' depends on axioms: [propext, Classical.choice, Quot.sound]"
+        },
+        {
+          "tactic": "exact?",
+          "status": "verified",
+          "axioms": [
+            "propext"
+          ],
+          "sourceHash": "f60fc3958d9cac93c2f9c652711ab010cd3a518b5acc7110a55de536c45f2683",
+          "ms": 3081,
+          "diagnostic": "Try this:\n  [apply] exact fun {α} {p} [Decidable (∃ x, p x)] => Decidable.not_forall_not\n'axiom_corpus_task' depends on axioms: [propext]"
+        },
+        {
+          "tactic": "grind",
+          "status": "verified",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "sourceHash": "83b4c14e20541e82cecca5ce17e086b44392f23278a10012a22206c358fa657b",
+          "ms": 581,
+          "diagnostic": "'axiom_corpus_task' depends on axioms: [propext, Classical.choice, Quot.sound]"
+        }
+      ],
+      "admitted": true
+    },
+    {
+      "id": "except-expanded-1",
+      "family": "Except",
+      "split": "train",
+      "sourceDeclaration": "Except.map.match_1.congr_eq_2",
+      "statement": "∀ {ε : Type u_1} {α : Type u_2} (motive : Except ε α → Sort u_3) (x : Except ε α)\n  (h_1 : (err : ε) → motive (Except.error err)) (h_2 : (v : α) → motive (Except.ok v)) (v : α),\n  x = Except.ok v →\n    (match x with\n      | Except.error err => h_1 err\n      | Except.ok v => h_2 v) ≍\n      h_2 v",
+      "statementHash": "9eab86a8b2d12d78ce9e93e5ea036fe5bc5f76b7122bce6658d0a7e6b55350f3",
+      "originalAxioms": [],
+      "dependencyHash": "55b9b045972511ec2262bf809941902a617d9f618ae6f21d6d44aec0cd8b45a9",
+      "control": {
+        "status": "verified",
+        "axioms": [],
+        "sourceHash": "891ab91ecf87fb6e6a93ff29b59239836891c934aabc2817a87bf3187adca997",
+        "ms": 549,
+        "diagnostic": "'axiom_corpus_task' does not depend on any axioms"
+      },
+      "attempts": [
+        {
+          "tactic": "rfl",
+          "status": "rejected",
+          "axioms": null,
+          "sourceHash": "c2e45b24963d9050a7d913058012b49b15daa5b29df4e832dbeb3be46b264c88",
+          "ms": 606,
+          "diagnostic": "Task.lean:8:2: error: Tactic `rfl` failed: Expected the goal to be a binary relation\n\nHint: Reflexivity tactics can only be used on goals of the form `x ~ x` or `R x x`\n\n⊢ ∀ {ε : Type u_1} {α : Type u_2} (motive : Except ε α → Sort u_3) (x "
+        },
+        {
+          "tactic": "simp",
+          "status": "rejected",
+          "axioms": null,
+          "sourceHash": "e5d33bee6c3377b767faeaf3fe3981019c38e8f9f11b6ffac9502d08f7f9ec5a",
+          "ms": 503,
+          "diagnostic": "Task.lean:8:2: error: `simp` made no progress\n'axiom_corpus_task' depends on axioms: [sorryAx]"
+        },
+        {
+          "tactic": "intros; omega",
+          "status": "rejected",
+          "axioms": null,
+          "sourceHash": "afe6b9bd27e6e13dd16e44c3297080118024d3555f0fed0f987cab756d7fd224",
+          "ms": 445,
+          "diagnostic": "Task.lean:8:10: error: omega could not prove the goal:\nNo usable constraints found. You may need to unfold definitions so `omega` can see linear arithmetic facts about `Nat` and `Int`, which may also involve multiplication, division, and mo"
+        },
+        {
+          "tactic": "decide",
+          "status": "rejected",
+          "axioms": null,
+          "sourceHash": "6741624092fa7a4ca7d85bb03d1612618f70367ad79c11c219d2bf00432a0ec8",
+          "ms": 535,
+          "diagnostic": "Task.lean:8:2: error: failed to synthesize\n  Decidable\n    (∀ {ε : Type u_1} {α : Type u_2} (motive : Except ε α → Sort u_3) (x : Except ε α)\n      (h_1 : (err : ε) → motive (Except.error err)) (h_2 : (v : α) → motive (Except.ok v)) (v : α)"
+        },
+        {
+          "tactic": "simp_all; omega",
+          "status": "rejected",
+          "axioms": null,
+          "sourceHash": "771e868381d6aca9ad39dc73837d83c330040aaba6dbd9565b11ab19818a2934",
+          "ms": 714,
+          "diagnostic": "Task.lean:8:2: error: simp_all made no progress\n'axiom_corpus_task' depends on axioms: [sorryAx]"
+        },
+        {
+          "tactic": "exact?",
+          "status": "verified",
+          "axioms": [],
+          "sourceHash": "27a752182186074e2d9acba7a1a670bb64ff05a7fef2f3d6a998d5de97fddced",
+          "ms": 3454,
+          "diagnostic": "Try this:\n  [apply] exact fun {ε} {α} motive x h_1 h_2 v heq_1 => Except.map.match_1.congr_eq_2 motive x h_1 h_2 v heq_1\n'axiom_corpus_task' does not depend on any axioms"
+        },
+        {
+          "tactic": "grind",
+          "status": "verified",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "sourceHash": "23ec942b9812007a778db4101bb42fadabbbf21c5eb2dac2f574ae58ab77540d",
+          "ms": 506,
+          "diagnostic": "'axiom_corpus_task' depends on axioms: [propext, Classical.choice, Quot.sound]"
+        }
+      ],
+      "admitted": true
+    },
+    {
+      "id": "except-expanded-2",
+      "family": "Except",
+      "split": "train",
+      "sourceDeclaration": "Except.map.match_1.congr_eq_1",
+      "statement": "∀ {ε : Type u_1} {α : Type u_2} (motive : Except ε α → Sort u_3) (x : Except ε α)\n  (h_1 : (err : ε) → motive (Except.error err)) (h_2 : (v : α) → motive (Except.ok v)) (err : ε),\n  x = Except.error err →\n    (match x with\n      | Except.error err => h_1 err\n      | Except.ok v => h_2 v) ≍\n      h_1 err",
+      "statementHash": "fee1e61285c06f74c8cc7770568a74744d0fbf3518f2124fe9982f634fd85463",
+      "originalAxioms": [],
+      "dependencyHash": "55b9b045972511ec2262bf809941902a617d9f618ae6f21d6d44aec0cd8b45a9",
+      "control": {
+        "status": "verified",
+        "axioms": [],
+        "sourceHash": "2a5e29d3bdf32256224369d743d91dc86b815f6eda1a96eee1e21b99db67d04d",
+        "ms": 542,
+        "diagnostic": "'axiom_corpus_task' does not depend on any axioms"
+      },
+      "attempts": [
+        {
+          "tactic": "rfl",
+          "status": "rejected",
+          "axioms": null,
+          "sourceHash": "bc0c71129af4bb247f75346afdc90878e6cb0ae358703ffcb01a7078dd51b95a",
+          "ms": 538,
+          "diagnostic": "Task.lean:8:2: error: Tactic `rfl` failed: Expected the goal to be a binary relation\n\nHint: Reflexivity tactics can only be used on goals of the form `x ~ x` or `R x x`\n\n⊢ ∀ {ε : Type u_1} {α : Type u_2} (motive : Except ε α → Sort u_3) (x "
+        },
+        {
+          "tactic": "simp",
+          "status": "rejected",
+          "axioms": null,
+          "sourceHash": "9431cd50cf621857017a8e403c9910083df263c14d3f56688fb9a34dc0f0c430",
+          "ms": 474,
+          "diagnostic": "Task.lean:8:2: error: `simp` made no progress\n'axiom_corpus_task' depends on axioms: [sorryAx]"
+        },
+        {
+          "tactic": "intros; omega",
+          "status": "rejected",
+          "axioms": null,
+          "sourceHash": "0f28471a09c6bd6d1f29741c7d51bf014120ac58793fb93b3a2b5889de11ec34",
+          "ms": 546,
+          "diagnostic": "Task.lean:8:10: error: omega could not prove the goal:\nNo usable constraints found. You may need to unfold definitions so `omega` can see linear arithmetic facts about `Nat` and `Int`, which may also involve multiplication, division, and mo"
+        },
+        {
+          "tactic": "decide",
+          "status": "rejected",
+          "axioms": null,
+          "sourceHash": "1bf7471d96a0de73a2a54959753b8814e57a355b9d87eb8b6b35690455ac7282",
+          "ms": 543,
+          "diagnostic": "Task.lean:8:2: error: failed to synthesize\n  Decidable\n    (∀ {ε : Type u_1} {α : Type u_2} (motive : Except ε α → Sort u_3) (x : Except ε α)\n      (h_1 : (err : ε) → motive (Except.error err)) (h_2 : (v : α) → motive (Except.ok v)) (err : "
+        },
+        {
+          "tactic": "simp_all; omega",
+          "status": "rejected",
+          "axioms": null,
+          "sourceHash": "ef2c1415ccc7943c8d05718314f16989745ce3d1753c102f2c4c0b2e4fa3473a",
+          "ms": 880,
+          "diagnostic": "Task.lean:8:2: error: simp_all made no progress\n'axiom_corpus_task' depends on axioms: [sorryAx]"
+        },
+        {
+          "tactic": "exact?",
+          "status": "verified",
+          "axioms": [],
+          "sourceHash": "89add6ed2accdf023741b74cc57c1f501ad12e2adc077faa1dfd44890628e48c",
+          "ms": 3017,
+          "diagnostic": "Try this:\n  [apply] exact fun {ε} {α} motive x h_1 h_2 err heq_1 => Except.map.match_1.congr_eq_1 motive x h_1 h_2 err heq_1\n'axiom_corpus_task' does not depend on any axioms"
+        },
+        {
+          "tactic": "grind",
+          "status": "verified",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "sourceHash": "e98ebde130560cea42be586e6c4656124061dbf2c0bc10684cc087b106f82624",
+          "ms": 486,
+          "diagnostic": "'axiom_corpus_task' depends on axioms: [propext, Classical.choice, Quot.sound]"
+        }
+      ],
+      "admitted": true
+    },
+    {
+      "id": "except-expanded-3",
+      "family": "Except",
+      "split": "train",
+      "sourceDeclaration": "Except.error.sizeOf_spec",
+      "statement": "∀ {ε : Type u} {α : Type v} [inst : SizeOf ε] [inst_1 : SizeOf α] (a : ε), sizeOf (Except.error a) = 1 + sizeOf a",
+      "statementHash": "a8dc7f1c5c388941f46e1a9a4dc6cbf1e8ce95c86cdb901fdfe70f611b6e1b81",
+      "originalAxioms": [],
+      "dependencyHash": "df0e11427e78c2fafde43d9522f21540470ce1b0c53e0092b233825da6ba929c",
+      "control": {
+        "status": "verified",
+        "axioms": [],
+        "sourceHash": "06020b1c1ff04d8e6af1cff221b4366eaa4a5938a4664080babeef06da683504",
+        "ms": 464,
+        "diagnostic": "'axiom_corpus_task' does not depend on any axioms"
+      },
+      "attempts": [
+        {
+          "tactic": "rfl",
+          "status": "rejected",
+          "axioms": null,
+          "sourceHash": "16f2ef14f3032085c813eb4e73104c676749adde71371f3a03583728ecb91428",
+          "ms": 502,
+          "diagnostic": "Task.lean:8:2: error: Tactic `rfl` failed: Expected the goal to be a binary relation\n\nHint: Reflexivity tactics can only be used on goals of the form `x ~ x` or `R x x`\n\n⊢ ∀ {ε : Type u_1} {α : Type u_2} [inst : SizeOf ε] [inst_1 : SizeOf α"
+        },
+        {
+          "tactic": "simp",
+          "status": "verified",
+          "axioms": [
+            "propext",
+            "Quot.sound"
+          ],
+          "sourceHash": "f5663e66d501025f21fc2b02108c5ff8afa297f43e56febbcb34c52e6743c256",
+          "ms": 483,
+          "diagnostic": "'axiom_corpus_task' depends on axioms: [propext, Quot.sound]"
+        },
+        {
+          "tactic": "intros; omega",
+          "status": "rejected",
+          "axioms": null,
+          "sourceHash": "20dd0defa3b96c42c087d93f95eef18036aa98d9548f29a56652c19edf73d69d",
+          "ms": 471,
+          "diagnostic": "Task.lean:8:10: error: omega could not prove the goal:\na possible counterexample may satisfy the constraints\n  b ≥ 0\n  a ≥ 0\n  a - b ≥ 0\nwhere\n a := ↑(sizeOf a✝¹)\n b := ↑(sizeOf (Except.error a✝¹))\n'axiom_corpus_task' depends on axioms: [so"
+        },
+        {
+          "tactic": "decide",
+          "status": "rejected",
+          "axioms": null,
+          "sourceHash": "10179bf3d102f44be2af2f1b52732cda4b8fd43741e77b5ef0c2feb2ed5f599c",
+          "ms": 496,
+          "diagnostic": "Task.lean:8:2: error: failed to synthesize\n  Decidable\n    (∀ {ε : Type u_1} {α : Type u_2} [inst : SizeOf ε] [inst_1 : SizeOf α] (a : ε),\n      sizeOf (Except.error a) = 1 + sizeOf a)\n\nHint: Additional diagnostic information may be availab"
+        },
+        {
+          "tactic": "simp_all; omega",
+          "status": "rejected",
+          "axioms": null,
+          "sourceHash": "1bdd7ceb24769eb5d2f7b1ac8b4c8d69d0d0c8f39be82594dae510442ed3f662",
+          "ms": 446,
+          "diagnostic": "Task.lean:8:12: error: No goals to be solved\n'axiom_corpus_task' depends on axioms: [propext, Quot.sound]"
+        },
+        {
+          "tactic": "exact?",
+          "status": "verified",
+          "axioms": [],
+          "sourceHash": "e0985d0c42f3a64a14343fe552b8e1171c217a5acd3ba1731afa6655971329e4",
+          "ms": 1963,
+          "diagnostic": "Try this:\n  [apply] exact fun {ε} {α} [SizeOf ε] [SizeOf α] a => Except.error.sizeOf_spec a\n'axiom_corpus_task' does not depend on any axioms"
+        },
+        {
+          "tactic": "grind",
+          "status": "verified",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "sourceHash": "3888461a56ce7bb8869ddc0aba9e4fcfaec6bcf9df95e5aab8eaad23d6684343",
+          "ms": 469,
+          "diagnostic": "'axiom_corpus_task' depends on axioms: [propext, Classical.choice, Quot.sound]"
+        }
+      ],
+      "admitted": true
+    },
+    {
+      "id": "except-expanded-4",
+      "family": "Except",
+      "split": "train",
+      "sourceDeclaration": "Except.ok.inj",
+      "statement": "∀ {ε : Type u} {α : Type v} {a a_1 : α}, Except.ok a = Except.ok a_1 → a = a_1",
+      "statementHash": "0dc977e221a554e7bfff8050273b1f45bfeedc05e171bd806ebc8e0801fcceb0",
+      "originalAxioms": [],
+      "dependencyHash": "8ced14969351d7948f2fa7cb31e7fc0360387d07591339a3a07d1ae0fd1f500f",
+      "control": {
+        "status": "verified",
+        "axioms": [],
+        "sourceHash": "0c48e314fe46947d3ed788199c1dc492d5de485f927e5cc871eccf00df79a9fa",
+        "ms": 417,
+        "diagnostic": "'axiom_corpus_task' does not depend on any axioms"
+      },
+      "attempts": [
+        {
+          "tactic": "rfl",
+          "status": "rejected",
+          "axioms": null,
+          "sourceHash": "7f9861b061130e069a2fb3855515d0b28dc4db9cf87ea5550050fe5f42e6948e",
+          "ms": 459,
+          "diagnostic": "Task.lean:8:2: error: Tactic `rfl` failed: Expected the goal to be a binary relation\n\nHint: Reflexivity tactics can only be used on goals of the form `x ~ x` or `R x x`\n\n⊢ ∀ {ε : Type u_1} {α : Type u_2} {a a_1 : α}, Except.ok a = Except.ok"
+        },
+        {
+          "tactic": "simp",
+          "status": "verified",
+          "axioms": [
+            "propext",
+            "Quot.sound"
+          ],
+          "sourceHash": "6b275638dbc74655c3f1b72f10531fe074886ab1156bb58926d5905bf72b8385",
+          "ms": 456,
+          "diagnostic": "'axiom_corpus_task' depends on axioms: [propext, Quot.sound]"
+        },
+        {
+          "tactic": "intros; omega",
+          "status": "rejected",
+          "axioms": null,
+          "sourceHash": "9eecbfda04e05e2d16a5dcc6554e88e02cff84f6cbebc8e00ec7b01e83a23f63",
+          "ms": 463,
+          "diagnostic": "Task.lean:8:10: error: omega could not prove the goal:\nNo usable constraints found. You may need to unfold definitions so `omega` can see linear arithmetic facts about `Nat` and `Int`, which may also involve multiplication, division, and mo"
+        },
+        {
+          "tactic": "decide",
+          "status": "rejected",
+          "axioms": null,
+          "sourceHash": "178b2335a4a1f3671261a72cc5b9e56d1421a80c5d8b4876218bb4ee5eb28301",
+          "ms": 510,
+          "diagnostic": "Task.lean:8:2: error: failed to synthesize\n  Decidable (∀ {ε : Type u_1} {α : Type u_2} {a a_1 : α}, Except.ok a = Except.ok a_1 → a = a_1)\n\nHint: Additional diagnostic information may be available using the `set_option diagnostics true` co"
+        },
+        {
+          "tactic": "simp_all; omega",
+          "status": "rejected",
+          "axioms": null,
+          "sourceHash": "654670d2850969b430fbf5d0a31146b9163d65b5d34bf81f169190901aa19155",
+          "ms": 431,
+          "diagnostic": "Task.lean:8:12: error: No goals to be solved\n'axiom_corpus_task' depends on axioms: [propext, Quot.sound]"
+        },
+        {
+          "tactic": "exact?",
+          "status": "rejected",
+          "axioms": null,
+          "sourceHash": "d2081d4fd2c02e445f813b38ba8b30112e0720ce1605f8615e70ed17697f881d",
+          "ms": 3293,
+          "diagnostic": "Task.lean:8:2: error: `exact?` could not close the goal. Try `apply?` to see partial suggestions.\n'axiom_corpus_task' depends on axioms: [sorryAx]"
+        },
+        {
+          "tactic": "grind",
+          "status": "verified",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "sourceHash": "8d797dcb909429502d5cf7663dc19940968e9aaae402b22848fcd43ddf3d800f",
+          "ms": 436,
+          "diagnostic": "'axiom_corpus_task' depends on axioms: [propext, Classical.choice, Quot.sound]"
+        }
+      ],
+      "admitted": true
+    },
+    {
+      "id": "except-expanded-5",
+      "family": "Except",
+      "split": "train",
+      "sourceDeclaration": "Except.toBool.match_1.congr_eq_1",
+      "statement": "∀ {ε : Type u_1} {α : Type u_2} (motive : Except ε α → Sort u_3) (x : Except ε α) (h_1 : (a : α) → motive (Except.ok a))\n  (h_2 : (a : ε) → motive (Except.error a)) (a : α),\n  x = Except.ok a →\n    (match x with\n      | Except.ok a => h_1 a\n      | Except.error a => h_2 a) ≍\n      h_1 a",
+      "statementHash": "9324cb44b7d0da327a1273afd30ef44f5ac7121bf22a25fe7cbae8876a9cd742",
+      "originalAxioms": [],
+      "dependencyHash": "617ff58f4724a83c7a95f7275c2147f52d8bfea366db1af02bebea462fce66b4",
+      "control": {
+        "status": "verified",
+        "axioms": [],
+        "sourceHash": "40c19ad2f4af461ee6dc120bdf7cda1b31494e8c33ad77862cd92602e30e600e",
+        "ms": 429,
+        "diagnostic": "'axiom_corpus_task' does not depend on any axioms"
+      },
+      "attempts": [
+        {
+          "tactic": "rfl",
+          "status": "rejected",
+          "axioms": null,
+          "sourceHash": "5d651154ca7555cf7c356f29cd740ab4027ed0fba8dd962808cb09ed7dd62c1a",
+          "ms": 470,
+          "diagnostic": "Task.lean:8:2: error: Tactic `rfl` failed: Expected the goal to be a binary relation\n\nHint: Reflexivity tactics can only be used on goals of the form `x ~ x` or `R x x`\n\n⊢ ∀ {ε : Type u_1} {α : Type u_2} (motive : Except ε α → Sort u_3) (x "
+        },
+        {
+          "tactic": "simp",
+          "status": "rejected",
+          "axioms": null,
+          "sourceHash": "d49c3b508e5ccaa674e288b1fafb01bb24cd6217c11dabd38e2429a39a4cc633",
+          "ms": 445,
+          "diagnostic": "Task.lean:8:2: error: `simp` made no progress\n'axiom_corpus_task' depends on axioms: [sorryAx]"
+        },
+        {
+          "tactic": "intros; omega",
+          "status": "rejected",
+          "axioms": null,
+          "sourceHash": "b2a85470ec6c6d83315190b6c8b6780a3df33b99771eb85d7534392bb0c62818",
+          "ms": 458,
+          "diagnostic": "Task.lean:8:10: error: omega could not prove the goal:\nNo usable constraints found. You may need to unfold definitions so `omega` can see linear arithmetic facts about `Nat` and `Int`, which may also involve multiplication, division, and mo"
+        },
+        {
+          "tactic": "decide",
+          "status": "rejected",
+          "axioms": null,
+          "sourceHash": "1d4454352a820130501079aecf32f45300354093ec0696a52cf76a2eaebc3dfd",
+          "ms": 443,
+          "diagnostic": "Task.lean:8:2: error: failed to synthesize\n  Decidable\n    (∀ {ε : Type u_1} {α : Type u_2} (motive : Except ε α → Sort u_3) (x : Except ε α)\n      (h_1 : (a : α) → motive (Except.ok a)) (h_2 : (a : ε) → motive (Except.error a)) (a : α),\n  "
+        },
+        {
+          "tactic": "simp_all; omega",
+          "status": "rejected",
+          "axioms": null,
+          "sourceHash": "4e73b4de609b373edea21d85577d305e7e92a570751b890bcefdb1d17ec65e5a",
+          "ms": 454,
+          "diagnostic": "Task.lean:8:2: error: simp_all made no progress\n'axiom_corpus_task' depends on axioms: [sorryAx]"
+        },
+        {
+          "tactic": "exact?",
+          "status": "verified",
+          "axioms": [],
+          "sourceHash": "c2a7592fab05951f49275ba2bab92d2927bde17c74c4af63bad0681213d96bbe",
+          "ms": 2041,
+          "diagnostic": "Try this:\n  [apply] exact fun {ε} {α} motive x h_1 h_2 a heq_1 => Except.toBool.match_1.congr_eq_1 motive x h_1 h_2 a heq_1\n'axiom_corpus_task' does not depend on any axioms"
+        },
+        {
+          "tactic": "grind",
+          "status": "verified",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "sourceHash": "4e1223286996ecb4fb74f5b8702c6c0054fb358d001a61882dfbb127418fcf56",
+          "ms": 483,
+          "diagnostic": "'axiom_corpus_task' depends on axioms: [propext, Classical.choice, Quot.sound]"
+        }
+      ],
+      "admitted": true
+    },
+    {
+      "id": "except-expanded-6",
+      "family": "Except",
+      "split": "train",
+      "sourceDeclaration": "Except.ok.sizeOf_spec",
+      "statement": "∀ {ε : Type u} {α : Type v} [inst : SizeOf ε] [inst_1 : SizeOf α] (a : α), sizeOf (Except.ok a) = 1 + sizeOf a",
+      "statementHash": "1d9a05654efdbaa3d57f23c379ad820aa02bba975f436f36e324182f0bb901ed",
+      "originalAxioms": [],
+      "dependencyHash": "df0e11427e78c2fafde43d9522f21540470ce1b0c53e0092b233825da6ba929c",
+      "control": {
+        "status": "verified",
+        "axioms": [],
+        "sourceHash": "8144d8825a94bd9f0da11db7cd1a6d3bf163ae3b518ffb47873f3b183dc4556b",
+        "ms": 423,
+        "diagnostic": "'axiom_corpus_task' does not depend on any axioms"
+      },
+      "attempts": [
+        {
+          "tactic": "rfl",
+          "status": "rejected",
+          "axioms": null,
+          "sourceHash": "8f7f26dcfa1a10761dd62baf94bba0246825761efa0665c8a8537903093ea4ea",
+          "ms": 471,
+          "diagnostic": "Task.lean:8:2: error: Tactic `rfl` failed: Expected the goal to be a binary relation\n\nHint: Reflexivity tactics can only be used on goals of the form `x ~ x` or `R x x`\n\n⊢ ∀ {ε : Type u_1} {α : Type u_2} [inst : SizeOf ε] [inst_1 : SizeOf α"
+        },
+        {
+          "tactic": "simp",
+          "status": "verified",
+          "axioms": [
+            "propext",
+            "Quot.sound"
+          ],
+          "sourceHash": "d0b9ca6ba2fe7ab4136f3db5be5d8ea1a62ba0f1c5f4745eb281c633bdd409a7",
+          "ms": 447,
+          "diagnostic": "'axiom_corpus_task' depends on axioms: [propext, Quot.sound]"
+        },
+        {
+          "tactic": "intros; omega",
+          "status": "rejected",
+          "axioms": null,
+          "sourceHash": "54ecef6dc26c88313573b8aea5d0208d15ad3c43fce4a39ab7faf0ee7929f854",
+          "ms": 465,
+          "diagnostic": "Task.lean:8:10: error: omega could not prove the goal:\na possible counterexample may satisfy the constraints\n  b ≥ 0\n  a ≥ 0\n  a - b ≥ 0\nwhere\n a := ↑(sizeOf a✝¹)\n b := ↑(sizeOf (Except.ok a✝¹))\n'axiom_corpus_task' depends on axioms: [sorry"
+        },
+        {
+          "tactic": "decide",
+          "status": "rejected",
+          "axioms": null,
+          "sourceHash": "24493ea522f19b642923b4382f2a03cdfc511687780df4d7f57f77d1ba8b93de",
+          "ms": 447,
+          "diagnostic": "Task.lean:8:2: error: failed to synthesize\n  Decidable\n    (∀ {ε : Type u_1} {α : Type u_2} [inst : SizeOf ε] [inst_1 : SizeOf α] (a : α), sizeOf (Except.ok a) = 1 + sizeOf a)\n\nHint: Additional diagnostic information may be available using "
+        },
+        {
+          "tactic": "simp_all; omega",
+          "status": "rejected",
+          "axioms": null,
+          "sourceHash": "314021ffcd966736a62818d836d84aa61d203026a27b4e81a59fbcb5ada3159b",
+          "ms": 477,
+          "diagnostic": "Task.lean:8:12: error: No goals to be solved\n'axiom_corpus_task' depends on axioms: [propext, Quot.sound]"
+        },
+        {
+          "tactic": "exact?",
+          "status": "verified",
+          "axioms": [],
+          "sourceHash": "09a0d83ec545df2d08cac225d72d7ed3c7871c1a3285beec8562e0d90b11458a",
+          "ms": 2014,
+          "diagnostic": "Try this:\n  [apply] exact fun {ε} {α} [SizeOf ε] [SizeOf α] a => Except.ok.sizeOf_spec a\n'axiom_corpus_task' does not depend on any axioms"
+        },
+        {
+          "tactic": "grind",
+          "status": "verified",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "sourceHash": "b7038657a68472fc90ef03d11daacd412c259c537443b1988932df045116a42b",
+          "ms": 474,
+          "diagnostic": "'axiom_corpus_task' depends on axioms: [propext, Classical.choice, Quot.sound]"
+        }
+      ],
+      "admitted": true
+    },
+    {
+      "id": "rat-expanded-1",
+      "family": "Rat",
+      "split": "dev",
+      "sourceDeclaration": "Rat.add_right_cancel",
+      "statement": "∀ {a b : Rat} (c : Rat), a + c = b + c → a = b",
+      "statementHash": "ae431c900bc09899b7c5d2028d48541ba1b7922ced972f589c10b973c69ad2c5",
+      "originalAxioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "dependencyHash": "916d53eec94ea04dfb767a685cb1cfed17bb23e1b12854e7448a34997c73136a",
+      "control": {
+        "status": "verified",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "sourceHash": "e04b2b4d65ac51822feef2a732f516d4c94b6b8d14728fc1b24ddec4f983f448",
+        "ms": 493,
+        "diagnostic": "'axiom_corpus_task' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      },
+      "attempts": [
+        {
+          "tactic": "rfl",
+          "status": "rejected",
+          "axioms": null,
+          "sourceHash": "ad6e44006315ac96ade555924f3a783ece3069ed52fec6fc75b4988a90647c19",
+          "ms": 502,
+          "diagnostic": "Task.lean:8:2: error: Tactic `rfl` failed: Expected the goal to be a binary relation\n\nHint: Reflexivity tactics can only be used on goals of the form `x ~ x` or `R x x`\n\n⊢ ∀ {a b : Rat} (c : Rat), a + c = b + c → a = b\n'axiom_corpus_task' d"
+        },
+        {
+          "tactic": "simp",
+          "status": "rejected",
+          "axioms": null,
+          "sourceHash": "895d137bf96c3bf3bd792df0b3acde1af23edd73807245571e9f7a472c5cee1c",
+          "ms": 462,
+          "diagnostic": "Task.lean:8:2: error: `simp` made no progress\n'axiom_corpus_task' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+        },
+        {
+          "tactic": "intros; omega",
+          "status": "rejected",
+          "axioms": null,
+          "sourceHash": "6bced4e3e23ff5894d7ff282d7cb6823fe6b9bce88b3ebbfa86b32c8b0fd5a82",
+          "ms": 436,
+          "diagnostic": "Task.lean:8:10: error: omega could not prove the goal:\nNo usable constraints found. You may need to unfold definitions so `omega` can see linear arithmetic facts about `Nat` and `Int`, which may also involve multiplication, division, and mo"
+        },
+        {
+          "tactic": "decide",
+          "status": "rejected",
+          "axioms": null,
+          "sourceHash": "beae4059c70ef6657f35f0404def7ec6235cf3c2c0c147a391e8ac68fc1a4b23",
+          "ms": 445,
+          "diagnostic": "Task.lean:8:2: error: failed to synthesize\n  Decidable (∀ {a b : Rat} (c : Rat), a + c = b + c → a = b)\n\nHint: Additional diagnostic information may be available using the `set_option diagnostics true` command.\n'axiom_corpus_task' depends o"
+        },
+        {
+          "tactic": "simp_all; omega",
+          "status": "rejected",
+          "axioms": null,
+          "sourceHash": "1f43c22c01e66e8dde996113a5d59ea1af9fffc56dc92b67586f25667621fd2e",
+          "ms": 477,
+          "diagnostic": "Task.lean:8:2: error: simp_all made no progress\n'axiom_corpus_task' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+        },
+        {
+          "tactic": "exact?",
+          "status": "verified",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "sourceHash": "924237f4a9c44e742696cb6be864d126743956d851c7737e8162207fb11f986b",
+          "ms": 2016,
+          "diagnostic": "Try this:\n  [apply] exact fun {a b} c h => Rat.add_right_cancel c h\n'axiom_corpus_task' depends on axioms: [propext, Classical.choice, Quot.sound]"
+        },
+        {
+          "tactic": "grind",
+          "status": "verified",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "sourceHash": "3ec43ed090e32586a9426270199571ff6dceed2db9433d2b873e9693fe9b0057",
+          "ms": 472,
+          "diagnostic": "'axiom_corpus_task' depends on axioms: [propext, Classical.choice, Quot.sound]"
+        }
+      ],
+      "admitted": true
+    },
+    {
+      "id": "rat-expanded-2",
+      "family": "Rat",
+      "split": "dev",
+      "sourceDeclaration": "Rat.add_zero",
+      "statement": "∀ (a : Rat), a + 0 = a",
+      "statementHash": "5fa3d7f28f6c6f0ce834dd421b011f1c7842849344cd573423da428eca55c1eb",
+      "originalAxioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "dependencyHash": "865d20b86660e9d7d59b579d29a0651f37d4e575e716ec2b20883503ba12a9ba",
+      "control": {
+        "status": "verified",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "sourceHash": "d6f5707855c1ed18145c7ec5cdb8a4b83238f07fd6a97760eb13d3307bedcde5",
+        "ms": 442,
+        "diagnostic": "'axiom_corpus_task' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      },
+      "attempts": [
+        {
+          "tactic": "rfl",
+          "status": "rejected",
+          "axioms": null,
+          "sourceHash": "5f4638ae875bdd1498930a5d36b191224de7f4afbdba56e1010e155f8b87c44f",
+          "ms": 437,
+          "diagnostic": "Task.lean:8:2: error: Tactic `rfl` failed: Expected the goal to be a binary relation\n\nHint: Reflexivity tactics can only be used on goals of the form `x ~ x` or `R x x`\n\n⊢ ∀ (a : Rat), a + 0 = a\n'axiom_corpus_task' depends on axioms: [prope"
+        },
+        {
+          "tactic": "simp",
+          "status": "rejected",
+          "axioms": null,
+          "sourceHash": "4728773219d7259efe5725d65a1569c2870ab5db016fba9a4d67a9ceb1735da4",
+          "ms": 491,
+          "diagnostic": "Task.lean:8:2: error: `simp` made no progress\n'axiom_corpus_task' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+        },
+        {
+          "tactic": "intros; omega",
+          "status": "rejected",
+          "axioms": null,
+          "sourceHash": "75ffdf85690e9085e682bc97cc27f66574bfc2bb23fdb73f3246f2e7952e4fb8",
+          "ms": 450,
+          "diagnostic": "Task.lean:8:10: error: omega could not prove the goal:\nNo usable constraints found. You may need to unfold definitions so `omega` can see linear arithmetic facts about `Nat` and `Int`, which may also involve multiplication, division, and mo"
+        },
+        {
+          "tactic": "decide",
+          "status": "rejected",
+          "axioms": null,
+          "sourceHash": "f82fa917912855c3e500a4b9eddf6c54c89e147d1b647810d0e9c750682f96db",
+          "ms": 469,
+          "diagnostic": "Task.lean:8:2: error: failed to synthesize\n  Decidable (∀ (a : Rat), a + 0 = a)\n\nHint: Additional diagnostic information may be available using the `set_option diagnostics true` command.\n'axiom_corpus_task' depends on axioms: [propext, sorr"
+        },
+        {
+          "tactic": "simp_all; omega",
+          "status": "rejected",
+          "axioms": null,
+          "sourceHash": "50038357b5127d817330e36ed534b884604ec0093c7284c21102f16e7a38d4ef",
+          "ms": 471,
+          "diagnostic": "Task.lean:8:2: error: simp_all made no progress\n'axiom_corpus_task' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+        },
+        {
+          "tactic": "exact?",
+          "status": "verified",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "sourceHash": "71a733988a41db0683909007d6270768fd07e9902f347a1a987a8aaa14e18f56",
+          "ms": 1958,
+          "diagnostic": "Try this:\n  [apply] exact fun a => Rat.add_zero a\n'axiom_corpus_task' depends on axioms: [propext, Classical.choice, Quot.sound]"
+        },
+        {
+          "tactic": "grind",
+          "status": "verified",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "sourceHash": "21c516a284d5291004d2626c0aab1f15e75df7e96764000a548f4491c1796bca",
+          "ms": 476,
+          "diagnostic": "'axiom_corpus_task' depends on axioms: [propext, Classical.choice, Quot.sound]"
+        }
+      ],
+      "admitted": true
+    },
+    {
+      "id": "rat-expanded-3",
+      "family": "Rat",
+      "split": "dev",
+      "sourceDeclaration": "Rat.add.aux",
+      "statement": "∀ (a b : Rat) {g ad bd : Nat},\n  g = a.den.gcd b.den →\n    ad = a.den / g →\n      bd = b.den / g →\n        have den := ad * b.den;\n        have num := a.num * ↑bd + b.num * ↑ad;\n        num.natAbs.gcd g = num.natAbs.gcd den",
+      "statementHash": "6128f102824e74b2e55d6b8f6eb5928db8cc0d8cce676c6f9a6d9abe1d843d64",
+      "originalAxioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "dependencyHash": "1359152d1d4695eb5b85aea926f147665cdfdcf6060c5163fea43590647c8f24",
+      "control": {
+        "status": "verified",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "sourceHash": "b731d95b5014284aa55af06c91f778a4f4c2a3c08b8001750887ba6783f7cdc6",
+        "ms": 501,
+        "diagnostic": "'axiom_corpus_task' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      },
+      "attempts": [
+        {
+          "tactic": "rfl",
+          "status": "rejected",
+          "axioms": null,
+          "sourceHash": "fb3f799ff19d37fddfbbd71f8aaa06bd5e5d350071a5b92cbfedb7a735bdde38",
+          "ms": 488,
+          "diagnostic": "Task.lean:8:2: error: Tactic `rfl` failed: Expected the goal to be a binary relation\n\nHint: Reflexivity tactics can only be used on goals of the form `x ~ x` or `R x x`\n\n⊢ ∀ (a b : Rat) {g ad bd : Nat},\n    g = a.den.gcd b.den →\n      ad = "
+        },
+        {
+          "tactic": "simp",
+          "status": "rejected",
+          "axioms": null,
+          "sourceHash": "78d8c6be4c216b65e9b159b89f6359e7eb4c31a6cf0eb6b56eb081716b153e9f",
+          "ms": 492,
+          "diagnostic": "Task.lean:7:56: error: unsolved goals\n⊢ ∀ (a b : Rat) {g ad bd : Nat},\n    g = a.den.gcd b.den →\n      ad = a.den / g →\n        bd = b.den / g → (a.num * ↑bd + b.num * ↑ad).natAbs.gcd g = (a.num * ↑bd + b.num * ↑ad).natAbs.gcd (ad * b.den)\n"
+        },
+        {
+          "tactic": "intros; omega",
+          "status": "rejected",
+          "axioms": null,
+          "sourceHash": "4ad69b8c14ee975fe0ff7caef5dd20e4f567c4578bd0c8092767c6d3b90a46d1",
+          "ms": 510,
+          "diagnostic": "Task.lean:8:10: error: omega could not prove the goal:\na possible counterexample may satisfy the constraints\n  e ≥ 0\n  d ≥ 0\n  d - e ≥ 1\n  c ≥ 0\n  b ≥ 0\n  a ≥ 0\nwhere\n a := ↑(a✝¹.den.gcd b✝.den)\n b := ↑a✝¹.den / ↑g✝\n c := ↑b✝.den / ↑g✝\n d :"
+        },
+        {
+          "tactic": "decide",
+          "status": "rejected",
+          "axioms": null,
+          "sourceHash": "213442a608240f97b8881da77b812233c56a73f86c4c1e078301720a2996a550",
+          "ms": 484,
+          "diagnostic": "Task.lean:8:2: error: failed to synthesize\n  Decidable\n    (∀ (a b : Rat) {g ad bd : Nat},\n      g = a.den.gcd b.den →\n        ad = a.den / g →\n          bd = b.den / g →\n            have den := ad * b.den;\n            have num := a.num * ↑"
+        },
+        {
+          "tactic": "simp_all; omega",
+          "status": "rejected",
+          "axioms": null,
+          "sourceHash": "d2025f40dca11915419876a2db3072ebda4975c161b7ff0350e9dfc9462ec1ec",
+          "ms": 547,
+          "diagnostic": "Task.lean:8:12: error: omega could not prove the goal:\na possible counterexample may satisfy the constraints\n  h ≥ 0\n  f ≥ 0\n  f - h ≥ 1\n  e ≥ 0\n  d ≥ 0\n  c ≥ 0\nwhere\n c := ↑(a.den.gcd b.den)\n d := ↑a.den / ↑(a.den.gcd b.den)\n e := ↑b.den /"
+        },
+        {
+          "tactic": "exact?",
+          "status": "verified",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "sourceHash": "ab51c5a374c455e76fd5e36b8f689cdfe8e46bcd4f2ad3e3ad9eb21bdb106f6a",
+          "ms": 2051,
+          "diagnostic": "Try this:\n  [apply] exact fun a b {g ad bd} hg had hbd =>\n    let den := ad * b.den;\n    let num := a.num * ↑bd + b.num * ↑ad;\n    Rat.add.aux a b hg had hbd\n'axiom_corpus_task' depends on axioms: [propext, Classical.choice, Quot.sound]"
+        },
+        {
+          "tactic": "grind",
+          "status": "rejected",
+          "axioms": null,
+          "sourceHash": "6e824e45f387fd70a34397b5428646a2f3c55e0324d6fc85d7b7ac71fb2c81f6",
+          "ms": 536,
+          "diagnostic": "Task.lean:8:2: error: `grind` has failed, use `+verbose` to obtain diagnostic information\n'axiom_corpus_task' depends on axioms: [sorryAx]"
+        }
+      ],
+      "admitted": true
+    },
+    {
+      "id": "rat-expanded-4",
+      "family": "Rat",
+      "split": "dev",
+      "sourceDeclaration": "Rat.abs_eq_zero_iff",
+      "statement": "∀ {x : Rat}, x.abs = 0 ↔ x = 0",
+      "statementHash": "4be356db1a7af6e9cf59833cee72ee318511d9d99c8f4d515264572af86fe2ee",
+      "originalAxioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "dependencyHash": "44605bbd4b0086ab9d0c077ad1498c3e3395a0cba240e092cddbc23ae01f0235",
+      "control": {
+        "status": "verified",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "sourceHash": "20cc01b8a304561549c2ace5a1e806a922e3a231dea6df6285c42d63f00d2db1",
+        "ms": 498,
+        "diagnostic": "'axiom_corpus_task' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      },
+      "attempts": [
+        {
+          "tactic": "rfl",
+          "status": "rejected",
+          "axioms": null,
+          "sourceHash": "0361c2318d9b034b5f759b60a62565133fea2824d0e948876b6cc4d919d3ba3a",
+          "ms": 479,
+          "diagnostic": "Task.lean:8:2: error: Tactic `rfl` failed: Expected the goal to be a binary relation\n\nHint: Reflexivity tactics can only be used on goals of the form `x ~ x` or `R x x`\n\n⊢ ∀ {x : Rat}, x.abs = 0 ↔ x = 0\n'axiom_corpus_task' depends on axioms"
+        },
+        {
+          "tactic": "simp",
+          "status": "verified",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "sourceHash": "bb260b02ea024caf17de8508e542f059b9b542abd84547bd88510635ca1ec628",
+          "ms": 460,
+          "diagnostic": "'axiom_corpus_task' depends on axioms: [propext, Classical.choice, Quot.sound]"
+        },
+        {
+          "tactic": "intros; omega",
+          "status": "rejected",
+          "axioms": null,
+          "sourceHash": "2534441e84b22831afb65b59b4d852b9efefae8b5454a13403ea3cf9ba564e0d",
+          "ms": 447,
+          "diagnostic": "Task.lean:8:10: error: omega could not prove the goal:\nNo usable constraints found. You may need to unfold definitions so `omega` can see linear arithmetic facts about `Nat` and `Int`, which may also involve multiplication, division, and mo"
+        },
+        {
+          "tactic": "decide",
+          "status": "rejected",
+          "axioms": null,
+          "sourceHash": "8616d86a27609a5215bd3f66d8165f5e8492c881fee42b4f7a8a0ce986bb5630",
+          "ms": 438,
+          "diagnostic": "Task.lean:8:2: error: failed to synthesize\n  Decidable (∀ {x : Rat}, x.abs = 0 ↔ x = 0)\n\nHint: Additional diagnostic information may be available using the `set_option diagnostics true` command.\n'axiom_corpus_task' depends on axioms: [prope"
+        },
+        {
+          "tactic": "simp_all; omega",
+          "status": "rejected",
+          "axioms": null,
+          "sourceHash": "afa54aba02197348677d1045e65791ce63fdbe3a2168dd9c2b9b71502be1f149",
+          "ms": 472,
+          "diagnostic": "Task.lean:8:12: error: No goals to be solved\n'axiom_corpus_task' depends on axioms: [propext, Classical.choice, Quot.sound]"
+        },
+        {
+          "tactic": "exact?",
+          "status": "verified",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "sourceHash": "5bf304465103375cb904ad243490f3045c7fdc47b939bd24109a4b48a3721501",
+          "ms": 2087,
+          "diagnostic": "Try this:\n  [apply] exact fun {x} => Rat.abs_eq_zero_iff\n'axiom_corpus_task' depends on axioms: [propext, Classical.choice, Quot.sound]"
+        },
+        {
+          "tactic": "grind",
+          "status": "rejected",
+          "axioms": null,
+          "sourceHash": "3e0e806d5af2ab00b7c4ef496765ae35ef020b204c6ccb907c00fee82440297f",
+          "ms": 497,
+          "diagnostic": "Task.lean:8:2: error: `grind` has failed, use `+verbose` to obtain diagnostic information\n'axiom_corpus_task' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+        }
+      ],
+      "admitted": true
+    },
+    {
+      "id": "rat-expanded-5",
+      "family": "Rat",
+      "split": "dev",
+      "sourceDeclaration": "Rat.abs_sub_comm",
+      "statement": "∀ {x y : Rat}, (x - y).abs = (y - x).abs",
+      "statementHash": "4f1866dc9cd2b0c1ea1cf2475adca22df7060f54ebcf975251a409d46f6d120e",
+      "originalAxioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "dependencyHash": "86629b3d81851dfb05f8fb7d09c3e44d5ba3d6c232b881bad44c477359e2dc82",
+      "control": {
+        "status": "verified",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "sourceHash": "51828526cf297f877805d0ffc31ec3602f56364929600e3bae70834cac621192",
+        "ms": 478,
+        "diagnostic": "'axiom_corpus_task' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      },
+      "attempts": [
+        {
+          "tactic": "rfl",
+          "status": "rejected",
+          "axioms": null,
+          "sourceHash": "3d3e5a54d6bfebd76ecd7b2b32c0cf1b34537f1ce4d5a5d8a0a5ba0f9d33cbc1",
+          "ms": 466,
+          "diagnostic": "Task.lean:8:2: error: Tactic `rfl` failed: Expected the goal to be a binary relation\n\nHint: Reflexivity tactics can only be used on goals of the form `x ~ x` or `R x x`\n\n⊢ ∀ {x y : Rat}, (x - y).abs = (y - x).abs\n'axiom_corpus_task' depends"
+        },
+        {
+          "tactic": "simp",
+          "status": "rejected",
+          "axioms": null,
+          "sourceHash": "77d095d999b90c35a48164be45a0b9c30b37843a508de2b9bafdfe4c81409726",
+          "ms": 493,
+          "diagnostic": "Task.lean:8:2: error: `simp` made no progress\n'axiom_corpus_task' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+        },
+        {
+          "tactic": "intros; omega",
+          "status": "rejected",
+          "axioms": null,
+          "sourceHash": "47e4ba5bd27b2e8974c309877a069f820540a3c9952d9c119948909a38ca8b86",
+          "ms": 428,
+          "diagnostic": "Task.lean:8:10: error: omega could not prove the goal:\nNo usable constraints found. You may need to unfold definitions so `omega` can see linear arithmetic facts about `Nat` and `Int`, which may also involve multiplication, division, and mo"
+        },
+        {
+          "tactic": "decide",
+          "status": "rejected",
+          "axioms": null,
+          "sourceHash": "3d12c1d91d2d29ab1454b6b3a07fe58f87ff86f6c0fece9e6108f738ce3fd63c",
+          "ms": 440,
+          "diagnostic": "Task.lean:8:2: error: failed to synthesize\n  Decidable (∀ {x y : Rat}, (x - y).abs = (y - x).abs)\n\nHint: Additional diagnostic information may be available using the `set_option diagnostics true` command.\n'axiom_corpus_task' depends on axio"
+        },
+        {
+          "tactic": "simp_all; omega",
+          "status": "rejected",
+          "axioms": null,
+          "sourceHash": "c6ee2c6938bdc18553d45aa5ffd559bc8905c436352294e1258b84c27d74e147",
+          "ms": 422,
+          "diagnostic": "Task.lean:8:2: error: simp_all made no progress\n'axiom_corpus_task' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+        },
+        {
+          "tactic": "exact?",
+          "status": "verified",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "sourceHash": "e5c49a0ccfd78555341c44c72b7a6f0fcb1e8218072ea2706d3ca24ea6eb7e2a",
+          "ms": 1980,
+          "diagnostic": "Try this:\n  [apply] exact fun {x y} => Rat.abs_sub_comm\n'axiom_corpus_task' depends on axioms: [propext, Classical.choice, Quot.sound]"
+        },
+        {
+          "tactic": "grind",
+          "status": "rejected",
+          "axioms": null,
+          "sourceHash": "6f44ef0205fa337b2c531074e90a5fdb5c7ece3b6b14b7d0b219dddcf1b6f166",
+          "ms": 475,
+          "diagnostic": "Task.lean:8:2: error: `grind` has failed, use `+verbose` to obtain diagnostic information\n'axiom_corpus_task' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+        }
+      ],
+      "admitted": true
+    },
+    {
+      "id": "rat-expanded-6",
+      "family": "Rat",
+      "split": "dev",
+      "sourceDeclaration": "Rat.add_nonneg",
+      "statement": "∀ {a b : Rat}, 0 ≤ a → 0 ≤ b → 0 ≤ a + b",
+      "statementHash": "6406d882a0d6cfa0a636b23e9e97c3468c78e8b4aef176eea46736342cf77d2a",
+      "originalAxioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "dependencyHash": "569a0baac17b2937029e4333a64c9e166b8a9e1799b005548988ac8ab617d8e5",
+      "control": {
+        "status": "verified",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "sourceHash": "4a8faedfac99bde2504b853fab2fcaf3c6277b3bdcf95b0694dbf7c010ba2784",
+        "ms": 500,
+        "diagnostic": "'axiom_corpus_task' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      },
+      "attempts": [
+        {
+          "tactic": "rfl",
+          "status": "rejected",
+          "axioms": null,
+          "sourceHash": "c4370bc19e37f05b170d23cdd13b49f6046ccb6938d7ca3a883ec4cd3b2f158d",
+          "ms": 439,
+          "diagnostic": "Task.lean:8:2: error: Tactic `rfl` failed: Expected the goal to be a binary relation\n\nHint: Reflexivity tactics can only be used on goals of the form `x ~ x` or `R x x`\n\n⊢ ∀ {a b : Rat}, 0 ≤ a → 0 ≤ b → 0 ≤ a + b\n'axiom_corpus_task' depends"
+        },
+        {
+          "tactic": "simp",
+          "status": "rejected",
+          "axioms": null,
+          "sourceHash": "54ee2f0cb6a5c8429b3de952c0ebbcc153da01a8a52aca5920c9a653e13df90a",
+          "ms": 437,
+          "diagnostic": "Task.lean:8:2: error: `simp` made no progress\n'axiom_corpus_task' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+        },
+        {
+          "tactic": "intros; omega",
+          "status": "rejected",
+          "axioms": null,
+          "sourceHash": "dda43eb0c8cd7164a0b31aaa93728c99e067d0493aa98eebfc5d3902c4d0333f",
+          "ms": 415,
+          "diagnostic": "Task.lean:8:10: error: omega could not prove the goal:\nNo usable constraints found. You may need to unfold definitions so `omega` can see linear arithmetic facts about `Nat` and `Int`, which may also involve multiplication, division, and mo"
+        },
+        {
+          "tactic": "decide",
+          "status": "rejected",
+          "axioms": null,
+          "sourceHash": "3c2775b46a58bd971648789e5641dd3cb5235f943b79d347a7ac287bc7d464c2",
+          "ms": 437,
+          "diagnostic": "Task.lean:8:2: error: failed to synthesize\n  Decidable (∀ {a b : Rat}, 0 ≤ a → 0 ≤ b → 0 ≤ a + b)\n\nHint: Additional diagnostic information may be available using the `set_option diagnostics true` command.\n'axiom_corpus_task' depends on axio"
+        },
+        {
+          "tactic": "simp_all; omega",
+          "status": "rejected",
+          "axioms": null,
+          "sourceHash": "77018ca8946ed34771c61134bc23679151afd08fef0aec7dc3a63388d36990ea",
+          "ms": 477,
+          "diagnostic": "Task.lean:8:2: error: simp_all made no progress\n'axiom_corpus_task' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+        },
+        {
+          "tactic": "exact?",
+          "status": "verified",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "sourceHash": "ca4fbfb2b4db56a19ca9fc23108d9978510b374a78d0b7e0974c742acae847b1",
+          "ms": 2117,
+          "diagnostic": "Try this:\n  [apply] exact fun {a b} a_1 a_2 => Rat.add_nonneg a_1 a_2\n'axiom_corpus_task' depends on axioms: [propext, Classical.choice, Quot.sound]"
+        },
+        {
+          "tactic": "grind",
+          "status": "verified",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "sourceHash": "995c87bdd7cf16c2140e5829a676713bfc58d0ab72fd129fea58555d0ddfad64",
+          "ms": 483,
+          "diagnostic": "'axiom_corpus_task' depends on axioms: [propext, Classical.choice, Quot.sound]"
+        }
+      ],
+      "admitted": true
+    },
+    {
+      "id": "char-expanded-1",
+      "family": "Char",
+      "split": "test",
+      "sourceDeclaration": "Char.isValidUInt32",
+      "statement": "∀ (n : Nat), Char.isValidCharNat n → n < UInt32.size",
+      "statementHash": "04ec2495b4f10bb2b73c0039bfe97a956899f7ec60178d4fb1bfebb8b0434a0f",
+      "originalAxioms": [],
+      "dependencyHash": "31329d3b6f1ce75441c07e6a71580526cbcd9e7e86158e528161a2f1ef3cc6ee",
+      "control": {
+        "status": "verified",
+        "axioms": [],
+        "sourceHash": "62c626e55e6c770a25e01e329bdecc4f97ff9dd5a0e77982a2cdffcdef06c76a",
+        "ms": 448,
+        "diagnostic": "'axiom_corpus_task' does not depend on any axioms"
+      },
+      "attempts": [
+        {
+          "tactic": "rfl",
+          "status": "rejected",
+          "axioms": null,
+          "sourceHash": "acaab05a74fd3d48fd3c8108ed371828d8c68099c2eb74b0fce0534a0e8ce429",
+          "ms": 451,
+          "diagnostic": "Task.lean:8:2: error: Tactic `rfl` failed: Expected the goal to be a binary relation\n\nHint: Reflexivity tactics can only be used on goals of the form `x ~ x` or `R x x`\n\n⊢ ∀ (n : Nat), Char.isValidCharNat n → n < UInt32.size\n'axiom_corpus_t"
+        },
+        {
+          "tactic": "simp",
+          "status": "rejected",
+          "axioms": null,
+          "sourceHash": "a9e1d7f6fee99a3bf4108ba68c113e9ad30b9fda02e59e0d821cddb5147e6172",
+          "ms": 457,
+          "diagnostic": "Task.lean:8:2: error: `simp` made no progress\n'axiom_corpus_task' depends on axioms: [sorryAx]"
+        },
+        {
+          "tactic": "intros; omega",
+          "status": "rejected",
+          "axioms": null,
+          "sourceHash": "95aa8d637143d9178ad31d260899d1d5f4d390ded04a8e88db65ed770f584a96",
+          "ms": 450,
+          "diagnostic": "Task.lean:8:10: error: omega could not prove the goal:\na possible counterexample may satisfy the constraints\n  b ≥ 0\n  0 ≤ a ≤ 55295\n  a - b ≥ 0\nwhere\n a := ↑n✝\n b := ↑UInt32.size\n'axiom_corpus_task' depends on axioms: [sorryAx]"
+        },
+        {
+          "tactic": "decide",
+          "status": "rejected",
+          "axioms": null,
+          "sourceHash": "e329ce4f41681145175183f14901481a236664447e740131d4ff12d279f29dee",
+          "ms": 493,
+          "diagnostic": "Task.lean:8:2: error: failed to synthesize\n  Decidable (∀ (n : Nat), Char.isValidCharNat n → n < UInt32.size)\n\nHint: Additional diagnostic information may be available using the `set_option diagnostics true` command.\n'axiom_corpus_task' dep"
+        },
+        {
+          "tactic": "simp_all; omega",
+          "status": "rejected",
+          "axioms": null,
+          "sourceHash": "81fe5a9951ff72299d8e7d83e340352f3470c4111a1bf9da02fe5d3ebefb4b74",
+          "ms": 521,
+          "diagnostic": "Task.lean:8:2: error: simp_all made no progress\n'axiom_corpus_task' depends on axioms: [sorryAx]"
+        },
+        {
+          "tactic": "exact?",
+          "status": "verified",
+          "axioms": [],
+          "sourceHash": "f3e2d4e3094f64d56f84fb941a4006ac6b5f65d1375f57bf6acec333b9808f4f",
+          "ms": 1976,
+          "diagnostic": "Try this:\n  [apply] exact fun n h => Char.isValidUInt32 n h\n'axiom_corpus_task' does not depend on any axioms"
+        },
+        {
+          "tactic": "grind",
+          "status": "verified",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "sourceHash": "e2228b6737698c0c9c1c2527c388acebdf2883d832710432cfc00505cf15de1a",
+          "ms": 450,
+          "diagnostic": "'axiom_corpus_task' depends on axioms: [propext, Classical.choice, Quot.sound]"
+        }
+      ],
+      "admitted": true
+    },
+    {
+      "id": "char-expanded-2",
+      "family": "Char",
+      "split": "test",
+      "sourceDeclaration": "Char.leAntisymm",
+      "statement": "Std.Antisymm fun x1 x2 => x1 ≤ x2",
+      "statementHash": "bfdf51481aeb2716839f7b898fafa6b2d33f700f030b519a82ae443e29de3cec",
+      "originalAxioms": [],
+      "dependencyHash": "75911cf218ecbca9ba9133c92ff2449fb9fde2c655f58c9ff19310ffd74289fd",
+      "control": {
+        "status": "verified",
+        "axioms": [],
+        "sourceHash": "31e0d09bd21b4c6eba6ae03efa8a8a9b50cef86a8bd63f9ade466c98c262c41f",
+        "ms": 452,
+        "diagnostic": "'axiom_corpus_task' does not depend on any axioms"
+      },
+      "attempts": [
+        {
+          "tactic": "rfl",
+          "status": "rejected",
+          "axioms": null,
+          "sourceHash": "3d1fe8906a697bf241aa271ed5c32c949587b85e9e4398d757921bab3943d1d4",
+          "ms": 506,
+          "diagnostic": "Task.lean:8:2: error: Tactic `rfl` failed: The left-hand side\n  Char\nis not definitionally equal to the right-hand side\n  fun x1 x2 => x1 ≤ x2\n\n⊢ Std.Antisymm fun x1 x2 => x1 ≤ x2\n'axiom_corpus_task' depends on axioms: [sorryAx]"
+        },
+        {
+          "tactic": "simp",
+          "status": "rejected",
+          "axioms": null,
+          "sourceHash": "d9977013344fe4678884d29dd457fe7538970916d6edf8b2991c70ae8f5002c6",
+          "ms": 545,
+          "diagnostic": "Task.lean:8:2: error: `simp` made no progress\n'axiom_corpus_task' depends on axioms: [sorryAx]"
+        },
+        {
+          "tactic": "intros; omega",
+          "status": "rejected",
+          "axioms": null,
+          "sourceHash": "62f6dffbfb4b49d8d4ef1490c023397799be3666dddaabb568641523d57e0c72",
+          "ms": 477,
+          "diagnostic": "Task.lean:8:10: error: omega could not prove the goal:\nNo usable constraints found. You may need to unfold definitions so `omega` can see linear arithmetic facts about `Nat` and `Int`, which may also involve multiplication, division, and mo"
+        },
+        {
+          "tactic": "decide",
+          "status": "rejected",
+          "axioms": null,
+          "sourceHash": "d479b6ce01a492921e83d4d004c07c36ec86873caf1efc87010b4ba6ef0dc8da",
+          "ms": 419,
+          "diagnostic": "Task.lean:8:2: error: failed to synthesize\n  Decidable (Std.Antisymm fun x1 x2 => x1 ≤ x2)\n\nHint: Additional diagnostic information may be available using the `set_option diagnostics true` command.\n'axiom_corpus_task' depends on axioms: [so"
+        },
+        {
+          "tactic": "simp_all; omega",
+          "status": "rejected",
+          "axioms": null,
+          "sourceHash": "9f92930d91903ccbad321a5bfcf1476bb6a3ecf99b5e724498b06aceb963002a",
+          "ms": 494,
+          "diagnostic": "Task.lean:8:2: error: simp_all made no progress\n'axiom_corpus_task' depends on axioms: [sorryAx]"
+        },
+        {
+          "tactic": "exact?",
+          "status": "verified",
+          "axioms": [],
+          "sourceHash": "e3d1a6784612ed0a746ca414e47bc9bb04b3b27ff8789ead8cbfdecc43995ee0",
+          "ms": 1937,
+          "diagnostic": "Try this:\n  [apply] exact Char.leAntisymm\n'axiom_corpus_task' does not depend on any axioms"
+        },
+        {
+          "tactic": "grind",
+          "status": "rejected",
+          "axioms": null,
+          "sourceHash": "d0b3c88e4fe4b7212ac51b20fce847754853d38e6c241f512ff6735016b6d196",
+          "ms": 452,
+          "diagnostic": "Task.lean:8:2: error: `grind` has failed, use `+verbose` to obtain diagnostic information\n'axiom_corpus_task' depends on axioms: [sorryAx]"
+        }
+      ],
+      "admitted": true
+    },
+    {
+      "id": "char-expanded-3",
+      "family": "Char",
+      "split": "test",
+      "sourceDeclaration": "Char.isDigit_iff_toNat",
+      "statement": "∀ {c : Char}, c.isDigit = true ↔ '0'.toNat ≤ c.toNat ∧ c.toNat ≤ '9'.toNat",
+      "statementHash": "c434be9852f702208f1842c7b7b3758722e5d7bee8560e2dfb6279e56003f27c",
+      "originalAxioms": [
+        "propext"
+      ],
+      "dependencyHash": "95ea5b49f01ad8e8a64a9e85bb5007ec124c8a924c73cc788d50ce07de2044fa",
+      "control": {
+        "status": "verified",
+        "axioms": [
+          "propext"
+        ],
+        "sourceHash": "8f622cdb6d3ea27b2a4c62b7d7dabae36903b3da03bd6a025e360ef4d0aa4442",
+        "ms": 449,
+        "diagnostic": "'axiom_corpus_task' depends on axioms: [propext]"
+      },
+      "attempts": [
+        {
+          "tactic": "rfl",
+          "status": "rejected",
+          "axioms": null,
+          "sourceHash": "92d337794bcc7b7951dc69c9351d4d1928baab274eac94bc3683c990e698d815",
+          "ms": 458,
+          "diagnostic": "Task.lean:8:2: error: Tactic `rfl` failed: Expected the goal to be a binary relation\n\nHint: Reflexivity tactics can only be used on goals of the form `x ~ x` or `R x x`\n\n⊢ ∀ {c : Char}, c.isDigit = true ↔ '0'.toNat ≤ c.toNat ∧ c.toNat ≤ '9'"
+        },
+        {
+          "tactic": "simp",
+          "status": "rejected",
+          "axioms": null,
+          "sourceHash": "55e6709b26822a07262c33703dc8cc2fb6df6275ff8df774df4206799e9628a8",
+          "ms": 464,
+          "diagnostic": "Task.lean:7:67: error: unsolved goals\n⊢ ∀ {c : Char}, c.isDigit = true ↔ 48 ≤ c.toNat ∧ c.toNat ≤ 57\n'axiom_corpus_task' depends on axioms: [sorryAx]"
+        },
+        {
+          "tactic": "intros; omega",
+          "status": "rejected",
+          "axioms": null,
+          "sourceHash": "6b1bfba5c0abe18eca0960404830c3699a7e9b1220b8d49ec01fa827c28fb36d",
+          "ms": 452,
+          "diagnostic": "Task.lean:8:10: error: omega could not prove the goal:\na possible counterexample may satisfy the constraints\n  b ≥ 0\n  a ≥ 0\n  a - b ≥ 1\nwhere\n a := ↑'0'.toNat\n b := ↑c✝.toNat\n'axiom_corpus_task' depends on axioms: [sorryAx]"
+        },
+        {
+          "tactic": "decide",
+          "status": "rejected",
+          "axioms": null,
+          "sourceHash": "52b34966b5d88344f8c2a116b2250c38ad375b44cf02b8c8dcdab112e414f1bc",
+          "ms": 453,
+          "diagnostic": "Task.lean:8:2: error: failed to synthesize\n  Decidable (∀ {c : Char}, c.isDigit = true ↔ '0'.toNat ≤ c.toNat ∧ c.toNat ≤ '9'.toNat)\n\nHint: Additional diagnostic information may be available using the `set_option diagnostics true` command.\n'"
+        },
+        {
+          "tactic": "simp_all; omega",
+          "status": "rejected",
+          "axioms": null,
+          "sourceHash": "5800727efae08ab1954e44f6fd9997b3b5e5974c8ac69087f7796b45a6baa18a",
+          "ms": 447,
+          "diagnostic": "Task.lean:8:12: error: omega could not prove the goal:\na possible counterexample may satisfy the constraints\n  0 ≤ a ≤ 47\nwhere\n a := ↑c.toNat\n'axiom_corpus_task' depends on axioms: [sorryAx]"
+        },
+        {
+          "tactic": "exact?",
+          "status": "verified",
+          "axioms": [
+            "propext"
+          ],
+          "sourceHash": "09df269570afc6f220c769a23213e461bb0fda3298cf2e452438c96c07fb8aa2",
+          "ms": 2030,
+          "diagnostic": "Try this:\n  [apply] exact fun {c} => Char.isDigit_iff_toNat\n'axiom_corpus_task' depends on axioms: [propext]"
+        },
+        {
+          "tactic": "grind",
+          "status": "rejected",
+          "axioms": null,
+          "sourceHash": "fd7432a5bc849239ef2746a5f96c66d6fe6ee521efd6b794d95de60a33d031cc",
+          "ms": 494,
+          "diagnostic": "Task.lean:8:2: error: `grind` has failed, use `+verbose` to obtain diagnostic information\n'axiom_corpus_task' depends on axioms: [sorryAx]"
+        }
+      ],
+      "admitted": true
+    },
+    {
+      "id": "char-expanded-4",
+      "family": "Char",
+      "split": "test",
+      "sourceDeclaration": "Char.coe_ordinal",
+      "statement": "∀ {c : Char}, ↑c.ordinal = if c.val < 55296 then c.val.toNat else c.val.toNat - Char.numSurrogates",
+      "statementHash": "20b61cebf38e54448a2457281f9d200060a093c000f6450f500a64768ebf0840",
+      "originalAxioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "dependencyHash": "fe4be9a730836dd697064f8db3ce527848106fd163aa55ceee1375d035d9af46",
+      "control": {
+        "status": "verified",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "sourceHash": "0169aca1f2ed95969c39fdc39e9fc566cfca577736fb113ac81af7469fd56059",
+        "ms": 430,
+        "diagnostic": "'axiom_corpus_task' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      },
+      "attempts": [
+        {
+          "tactic": "rfl",
+          "status": "rejected",
+          "axioms": null,
+          "sourceHash": "d8a1cfe7a3a79bd725f979269f6a0ce06dfb21ab36e7de649d209bcfe6de563b",
+          "ms": 447,
+          "diagnostic": "Task.lean:8:2: error: Tactic `rfl` failed: Expected the goal to be a binary relation\n\nHint: Reflexivity tactics can only be used on goals of the form `x ~ x` or `R x x`\n\n⊢ ∀ {c : Char}, ↑c.ordinal = if c.val < 55296 then c.val.toNat else c."
+        },
+        {
+          "tactic": "simp",
+          "status": "rejected",
+          "axioms": null,
+          "sourceHash": "2897b8b2cbf0146a9c46aa6191ee8f99f3eb63bd20f3c86a18ad8e5289f79574",
+          "ms": 428,
+          "diagnostic": "Task.lean:7:61: error: unsolved goals\n⊢ ∀ {c : Char}, ↑c.ordinal = if c.val < 55296 then c.toNat else c.toNat - Char.numSurrogates\n'axiom_corpus_task' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+        },
+        {
+          "tactic": "intros; omega",
+          "status": "rejected",
+          "axioms": null,
+          "sourceHash": "8f1d5ece70ba0057c2bc94cecf106c57e249355b29ea4f364abaa24e689b34b6",
+          "ms": 441,
+          "diagnostic": "Task.lean:8:10: error: omega could not prove the goal:\na possible counterexample may satisfy the constraints\n  c ≥ 0\n  b ≥ 0\n  b - c ≤ -1\n  a ≥ 0\n  a - b ≥ 1\nwhere\n a := ↑(if c✝.val < 55296 then c✝.val.toNat else c✝.val.toNat - Char.numSurr"
+        },
+        {
+          "tactic": "decide",
+          "status": "rejected",
+          "axioms": null,
+          "sourceHash": "57e794fe5c2a92fd04cc6377733117c9d10b19d6d8d6f09de47b29a34d6b620f",
+          "ms": 446,
+          "diagnostic": "Task.lean:8:2: error: failed to synthesize\n  Decidable (∀ {c : Char}, ↑c.ordinal = if c.val < 55296 then c.val.toNat else c.val.toNat - Char.numSurrogates)\n\nHint: Additional diagnostic information may be available using the `set_option diag"
+        },
+        {
+          "tactic": "simp_all; omega",
+          "status": "rejected",
+          "axioms": null,
+          "sourceHash": "f5c647cbd0e5f84b922841a70db704900220bffc56cf5c41ba3661eea5415c1d",
+          "ms": 467,
+          "diagnostic": "Task.lean:8:12: error: omega could not prove the goal:\na possible counterexample may satisfy the constraints\n  d ≥ 0\n  b ≥ 0\n  b - d ≤ -1\n  a ≥ 0\n  a - b ≥ 1\nwhere\n a := ↑(if c.val < 55296 then c.toNat else c.toNat - Char.numSurrogates)\n b "
+        },
+        {
+          "tactic": "exact?",
+          "status": "verified",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "sourceHash": "c224e8602c1f0ca175794daa4a22179f0776a791c88034f9f187bbea029189ba",
+          "ms": 2042,
+          "diagnostic": "Try this:\n  [apply] exact fun {c} => Char.coe_ordinal\n'axiom_corpus_task' depends on axioms: [propext, Classical.choice, Quot.sound]"
+        },
+        {
+          "tactic": "grind",
+          "status": "verified",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "sourceHash": "51fd52d9ac18bd6d61164c4f15d8a836836fe72621f4576742adbe0841ea9d5b",
+          "ms": 485,
+          "diagnostic": "'axiom_corpus_task' depends on axioms: [propext, Classical.choice, Quot.sound]"
+        }
+      ],
+      "admitted": true
+    },
+    {
+      "id": "char-expanded-5",
+      "family": "Char",
+      "split": "test",
+      "sourceDeclaration": "Char.ext",
+      "statement": "∀ {c d : Char}, c.val = d.val → c = d",
+      "statementHash": "171f577a9fde8ba50788e24eac56d97e8a29088022a553ebc774b046ce3a588e",
+      "originalAxioms": [],
+      "dependencyHash": "8ac78db802d6125ad4722df6f0caf36dd8da577db8d4570e47a7ffc5bd14790e",
+      "control": {
+        "status": "verified",
+        "axioms": [],
+        "sourceHash": "3fb475b2387062221605c26d9fa8acb39bf1f1eddcbc952929e6ed29919a8787",
+        "ms": 412,
+        "diagnostic": "'axiom_corpus_task' does not depend on any axioms"
+      },
+      "attempts": [
+        {
+          "tactic": "rfl",
+          "status": "rejected",
+          "axioms": null,
+          "sourceHash": "1346458e5ba6f55fc9e034c0badf261d9cb56f35b1aa97447179b24917d3d39a",
+          "ms": 453,
+          "diagnostic": "Task.lean:8:2: error: Tactic `rfl` failed: Expected the goal to be a binary relation\n\nHint: Reflexivity tactics can only be used on goals of the form `x ~ x` or `R x x`\n\n⊢ ∀ {c d : Char}, c.val = d.val → c = d\n'axiom_corpus_task' depends on"
+        },
+        {
+          "tactic": "simp",
+          "status": "rejected",
+          "axioms": null,
+          "sourceHash": "891a9ba5fd21b05f147bf85d79526d8e3610a43a2e5262bfea9cb20ab54e6976",
+          "ms": 477,
+          "diagnostic": "Task.lean:8:2: error: `simp` made no progress\n'axiom_corpus_task' depends on axioms: [sorryAx]"
+        },
+        {
+          "tactic": "intros; omega",
+          "status": "rejected",
+          "axioms": null,
+          "sourceHash": "55249c4bd7143819ff8a1aabcc4a24659849860109bbd47dbb370acfd4d2ea18",
+          "ms": 433,
+          "diagnostic": "Task.lean:8:10: error: omega could not prove the goal:\nNo usable constraints found. You may need to unfold definitions so `omega` can see linear arithmetic facts about `Nat` and `Int`, which may also involve multiplication, division, and mo"
+        },
+        {
+          "tactic": "decide",
+          "status": "rejected",
+          "axioms": null,
+          "sourceHash": "0790ede9bffbfda4ce93308b5f47912a002af0e88ad8ebf202a6978594ec844e",
+          "ms": 452,
+          "diagnostic": "Task.lean:8:2: error: failed to synthesize\n  Decidable (∀ {c d : Char}, c.val = d.val → c = d)\n\nHint: Additional diagnostic information may be available using the `set_option diagnostics true` command.\n'axiom_corpus_task' depends on axioms:"
+        },
+        {
+          "tactic": "simp_all; omega",
+          "status": "rejected",
+          "axioms": null,
+          "sourceHash": "9078162bf2bfdff1d9ecbc083c7a9e1ba33752736cf9e25f0c3634fa9608883e",
+          "ms": 464,
+          "diagnostic": "Task.lean:8:2: error: simp_all made no progress\n'axiom_corpus_task' depends on axioms: [sorryAx]"
+        },
+        {
+          "tactic": "exact?",
+          "status": "verified",
+          "axioms": [],
+          "sourceHash": "f2ca5eab0e28fdd201da839f460134b543c314e91a410316a1ed3f257abc7904",
+          "ms": 1978,
+          "diagnostic": "Try this:\n  [apply] exact fun {c d} a => Char.ext a\n'axiom_corpus_task' does not depend on any axioms"
+        },
+        {
+          "tactic": "grind",
+          "status": "rejected",
+          "axioms": null,
+          "sourceHash": "f9842184c325044555115c6fd8e5fa1711e4e8beecebe94e2e3aac997b7b935b",
+          "ms": 462,
+          "diagnostic": "Task.lean:8:2: error: `grind` has failed, use `+verbose` to obtain diagnostic information\n'axiom_corpus_task' depends on axioms: [sorryAx]"
+        }
+      ],
+      "admitted": true
+    },
+    {
+      "id": "char-expanded-6",
+      "family": "Char",
+      "split": "test",
+      "sourceDeclaration": "Char.ext_iff",
+      "statement": "∀ {c d : Char}, c = d ↔ c.val = d.val",
+      "statementHash": "86cfafb8e3323073eff3e718e6cec3cfa2511fffd9600cc9bdb701b28e4822b9",
+      "originalAxioms": [],
+      "dependencyHash": "4e4b693c588564159092fdf4d9beec83d8ba4da6640e875b2422dc32938e72cc",
+      "control": {
+        "status": "verified",
+        "axioms": [],
+        "sourceHash": "2a7dbdd5ef6456ce20461b357d8848e2c5dbdb11df1c7348b6ce5e0d61dc55fe",
+        "ms": 469,
+        "diagnostic": "'axiom_corpus_task' does not depend on any axioms"
+      },
+      "attempts": [
+        {
+          "tactic": "rfl",
+          "status": "rejected",
+          "axioms": null,
+          "sourceHash": "5e3c739a71257d2721d21e9e781ad4e9535f7c2c614a5491c77cc386e9405e6e",
+          "ms": 449,
+          "diagnostic": "Task.lean:8:2: error: Tactic `rfl` failed: Expected the goal to be a binary relation\n\nHint: Reflexivity tactics can only be used on goals of the form `x ~ x` or `R x x`\n\n⊢ ∀ {c d : Char}, c = d ↔ c.val = d.val\n'axiom_corpus_task' depends on"
+        },
+        {
+          "tactic": "simp",
+          "status": "rejected",
+          "axioms": null,
+          "sourceHash": "5ca849c9b6692e6c9c8b2c935b9fee29e1306504bfaf5938f89de5b87dd3e88d",
+          "ms": 459,
+          "diagnostic": "Task.lean:8:2: error: `simp` made no progress\n'axiom_corpus_task' depends on axioms: [sorryAx]"
+        },
+        {
+          "tactic": "intros; omega",
+          "status": "rejected",
+          "axioms": null,
+          "sourceHash": "64943dc0aa3b2af21fffa68944f9a392b154038db1a29c20bdb9ce531e01b802",
+          "ms": 438,
+          "diagnostic": "Task.lean:8:10: error: omega could not prove the goal:\nNo usable constraints found. You may need to unfold definitions so `omega` can see linear arithmetic facts about `Nat` and `Int`, which may also involve multiplication, division, and mo"
+        },
+        {
+          "tactic": "decide",
+          "status": "rejected",
+          "axioms": null,
+          "sourceHash": "332c84587bbd759190c5227f7b31d6f49d112cd2901e474b01d1f3c316f1c6e7",
+          "ms": 433,
+          "diagnostic": "Task.lean:8:2: error: failed to synthesize\n  Decidable (∀ {c d : Char}, c = d ↔ c.val = d.val)\n\nHint: Additional diagnostic information may be available using the `set_option diagnostics true` command.\n'axiom_corpus_task' depends on axioms:"
+        },
+        {
+          "tactic": "simp_all; omega",
+          "status": "rejected",
+          "axioms": null,
+          "sourceHash": "bae3fa54b2de72615129f542f6bac60d831449eaec2411ac3d7585c2b309d59a",
+          "ms": 452,
+          "diagnostic": "Task.lean:8:2: error: simp_all made no progress\n'axiom_corpus_task' depends on axioms: [sorryAx]"
+        },
+        {
+          "tactic": "exact?",
+          "status": "verified",
+          "axioms": [],
+          "sourceHash": "51d8e9999ad3e82b66aca3c91a08b1e328ff05e9c9d40b3aa64c5aa7f64a6336",
+          "ms": 2040,
+          "diagnostic": "Try this:\n  [apply] exact fun {c d} => Char.ext_iff\n'axiom_corpus_task' does not depend on any axioms"
+        },
+        {
+          "tactic": "grind",
+          "status": "rejected",
+          "axioms": null,
+          "sourceHash": "358b0a7a3e8fda2f74cf9baa0f5c13fb62d76adcdcbde31db38e649335fc696b",
+          "ms": 473,
+          "diagnostic": "Task.lean:8:2: error: `grind` has failed, use `+verbose` to obtain diagnostic information\n'axiom_corpus_task' depends on axioms: [sorryAx]"
+        }
+      ],
+      "admitted": true
+    },
+    {
+      "id": "vector-expanded-1",
+      "family": "Vector",
+      "split": "test",
+      "sourceDeclaration": "Vector.all_bne'",
+      "statement": "∀ {α : Type u_1} {n : Nat} {a : α} [inst : BEq α] [PartialEquivBEq α] {xs : Vector α n},\n  (xs.all fun x => x != a) = !xs.contains a",
+      "statementHash": "3fbdc6356d2e74247ae3a56d25ecb93618ad9a2225627d14b96dea172ae97b29",
+      "originalAxioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "dependencyHash": "95ed8b6dd233f4f487bcdebcf222f5254a18f6c1d9810fbb88b430769a645804",
+      "control": {
+        "status": "verified",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "sourceHash": "2a0176006fd3cacfebc635061f6ba516cbde49c6bc227ce72c360f370a58629a",
+        "ms": 472,
+        "diagnostic": "'axiom_corpus_task' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      },
+      "attempts": [
+        {
+          "tactic": "rfl",
+          "status": "rejected",
+          "axioms": null,
+          "sourceHash": "7941e4c6ae14f8fc4c5eabb5d14110296719a195a2b478878bc19c5cb0d0682c",
+          "ms": 469,
+          "diagnostic": "Task.lean:8:2: error: Tactic `rfl` failed: Expected the goal to be a binary relation\n\nHint: Reflexivity tactics can only be used on goals of the form `x ~ x` or `R x x`\n\n⊢ ∀ {α : Type u_1} {n : Nat} {a : α} [inst : BEq α] [PartialEquivBEq α"
+        },
+        {
+          "tactic": "simp",
+          "status": "rejected",
+          "axioms": null,
+          "sourceHash": "beada844b430b419d6e23135dceaf2bb289109d7675fef9ca2bd3958f826a241",
+          "ms": 439,
+          "diagnostic": "Task.lean:8:2: error: `simp` made no progress\n'axiom_corpus_task' depends on axioms: [propext, sorryAx]"
+        },
+        {
+          "tactic": "intros; omega",
+          "status": "rejected",
+          "axioms": null,
+          "sourceHash": "4f5a58b34b4f2b546aa0a5037bb89fa4916000cc8c50d65876848f58c26c341b",
+          "ms": 432,
+          "diagnostic": "Task.lean:8:10: error: omega could not prove the goal:\nNo usable constraints found. You may need to unfold definitions so `omega` can see linear arithmetic facts about `Nat` and `Int`, which may also involve multiplication, division, and mo"
+        },
+        {
+          "tactic": "decide",
+          "status": "rejected",
+          "axioms": null,
+          "sourceHash": "aae320a5105d541d4efa971548a09d7aa60034316cdb9d3d21c4d68ef0e87648",
+          "ms": 425,
+          "diagnostic": "Task.lean:8:2: error: failed to synthesize\n  Decidable\n    (∀ {α : Type u_1} {n : Nat} {a : α} [inst : BEq α] [PartialEquivBEq α] {xs : Vector α n},\n      (xs.all fun x => x != a) = !xs.contains a)\n\nHint: Additional diagnostic information m"
+        },
+        {
+          "tactic": "simp_all; omega",
+          "status": "rejected",
+          "axioms": null,
+          "sourceHash": "d8e687e5c63ecf3cdba556d5344d287f43c5b46e150119bb9bac8e1de18ddb24",
+          "ms": 462,
+          "diagnostic": "Task.lean:8:2: error: simp_all made no progress\n'axiom_corpus_task' depends on axioms: [propext, sorryAx]"
+        },
+        {
+          "tactic": "exact?",
+          "status": "verified",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "sourceHash": "77a2b7fc029830aa190dbc19548d6397c5a0a2c90182ab24124e3d571ce3985e",
+          "ms": 2207,
+          "diagnostic": "Try this:\n  [apply] exact fun {α} {n} {a} [BEq α] [PartialEquivBEq α] {xs} => Vector.all_bne'\n'axiom_corpus_task' depends on axioms: [propext, Classical.choice, Quot.sound]"
+        },
+        {
+          "tactic": "grind",
+          "status": "rejected",
+          "axioms": null,
+          "sourceHash": "6605c838fb312daf637cbab055fd2cb4d79c3c83720e20680825abe39a5dab79",
+          "ms": 532,
+          "diagnostic": "Task.lean:8:2: error: `grind` has failed, use `+verbose` to obtain diagnostic information\n'axiom_corpus_task' depends on axioms: [propext, sorryAx]"
+        }
+      ],
+      "admitted": true
+    },
+    {
+      "id": "vector-expanded-2",
+      "family": "Vector",
+      "split": "test",
+      "sourceDeclaration": "Vector.allM_toList",
+      "statement": "∀ {m : Type → Type u_1} {α : Type u_2} {n : Nat} [inst : Monad m] [LawfulMonad m] {p : α → m Bool} {xs : Vector α n},\n  List.allM p xs.toList = Vector.allM p xs",
+      "statementHash": "1ab8f86fbf79b6c6f21c053884035f1e9ea022471935e30a2a9f030482ef0de0",
+      "originalAxioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "dependencyHash": "8435dc207a5fd538d72dc0b041d7895f86819462d1a888aacd40864b6087cca3",
+      "control": {
+        "status": "verified",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "sourceHash": "ec5905303e94eb7f920c8f232ee3450f2013549b63f0c32e7f5b7fbd0aa3282d",
+        "ms": 433,
+        "diagnostic": "'axiom_corpus_task' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      },
+      "attempts": [
+        {
+          "tactic": "rfl",
+          "status": "rejected",
+          "axioms": null,
+          "sourceHash": "6e62548a31b77b91fba21c58ebd5dbe15b7b2248007f8a5826db577d385e58e9",
+          "ms": 432,
+          "diagnostic": "Task.lean:8:2: error: Tactic `rfl` failed: Expected the goal to be a binary relation\n\nHint: Reflexivity tactics can only be used on goals of the form `x ~ x` or `R x x`\n\n⊢ ∀ {m : Type → Type u_1} {α : Type u_2} {n : Nat} [inst : Monad m] [L"
+        },
+        {
+          "tactic": "simp",
+          "status": "rejected",
+          "axioms": null,
+          "sourceHash": "f2bad8026ca149ec6afae98b12b483cf55fdff1609179aaa9347de67f918cc9b",
+          "ms": 467,
+          "diagnostic": "Task.lean:8:2: error: `simp` made no progress\n'axiom_corpus_task' depends on axioms: [propext, sorryAx]"
+        },
+        {
+          "tactic": "intros; omega",
+          "status": "rejected",
+          "axioms": null,
+          "sourceHash": "561bdd792350dcff5f46b67dd42a4b071891ced889cd534c55a8794b969b5116",
+          "ms": 468,
+          "diagnostic": "Task.lean:8:10: error: omega could not prove the goal:\nNo usable constraints found. You may need to unfold definitions so `omega` can see linear arithmetic facts about `Nat` and `Int`, which may also involve multiplication, division, and mo"
+        },
+        {
+          "tactic": "decide",
+          "status": "rejected",
+          "axioms": null,
+          "sourceHash": "a888d79a65727797792a31f2eecb413ddc1ffae3fb5656d30670d5e7b3231893",
+          "ms": 470,
+          "diagnostic": "Task.lean:8:2: error: failed to synthesize\n  Decidable\n    (∀ {m : Type → Type u_1} {α : Type u_2} {n : Nat} [inst : Monad m] [LawfulMonad m] {p : α → m Bool}\n      {xs : Vector α n}, List.allM p xs.toList = Vector.allM p xs)\n\nHint: Additio"
+        },
+        {
+          "tactic": "simp_all; omega",
+          "status": "rejected",
+          "axioms": null,
+          "sourceHash": "839532be53769062401e03d681a28977b369b5fca5c9f45a882b4a24814dfdf7",
+          "ms": 478,
+          "diagnostic": "Task.lean:8:12: error: No goals to be solved\n'axiom_corpus_task' depends on axioms: [propext, Classical.choice, Quot.sound]"
+        },
+        {
+          "tactic": "exact?",
+          "status": "verified",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "sourceHash": "2b21732268f4a92b0e04ba3dfcce3d7cbbc340979f36c23b1c21f8ec1eb0d96f",
+          "ms": 2140,
+          "diagnostic": "Try this:\n  [apply] exact fun {m} {α} {n} [Monad m] [LawfulMonad m] {p} {xs} => Vector.allM_toList\n'axiom_corpus_task' depends on axioms: [propext, Classical.choice, Quot.sound]"
+        },
+        {
+          "tactic": "grind",
+          "status": "verified",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "sourceHash": "46e36ae30aeeaeee927f7d8bf32da833d5a18d85d48bb5709419c13827b4aaa3",
+          "ms": 456,
+          "diagnostic": "'axiom_corpus_task' depends on axioms: [propext, Classical.choice, Quot.sound]"
+        }
+      ],
+      "admitted": true
+    },
+    {
+      "id": "vector-expanded-3",
+      "family": "Vector",
+      "split": "test",
+      "sourceDeclaration": "Vector.Perm.symm",
+      "statement": "∀ {α : Type u_1} {n : Nat} {xs ys : Vector α n}, xs.Perm ys → ys.Perm xs",
+      "statementHash": "4b7e0f7b00351a59ffa750ec0bac891b4d65bb5098fde0d9cb680a9651ab27b6",
+      "originalAxioms": [
+        "propext"
+      ],
+      "dependencyHash": "f682e1f91e78cbd43cd74dea825bf973434c8f4653756b6dc558f0589691b5af",
+      "control": {
+        "status": "verified",
+        "axioms": [
+          "propext"
+        ],
+        "sourceHash": "eed25ca3b5d7c6a764b87621eb3c3ab09282d1e3513328a94b19a37be8cf7906",
+        "ms": 512,
+        "diagnostic": "'axiom_corpus_task' depends on axioms: [propext]"
+      },
+      "attempts": [
+        {
+          "tactic": "rfl",
+          "status": "rejected",
+          "axioms": null,
+          "sourceHash": "08b7fd84edfdaae9023e080b672146809bbf043750ec2f92e52b47139b979b77",
+          "ms": 445,
+          "diagnostic": "Task.lean:8:2: error: Tactic `rfl` failed: Expected the goal to be a binary relation\n\nHint: Reflexivity tactics can only be used on goals of the form `x ~ x` or `R x x`\n\n⊢ ∀ {α : Type u_1} {n : Nat} {xs ys : Vector α n}, xs.Perm ys → ys.Per"
+        },
+        {
+          "tactic": "simp",
+          "status": "rejected",
+          "axioms": null,
+          "sourceHash": "bfdf463442e1eef2a6ca5c85c9b55c05052c032a35fd6cf33b56a5dab626311b",
+          "ms": 495,
+          "diagnostic": "Task.lean:8:2: error: `simp` made no progress\n'axiom_corpus_task' depends on axioms: [sorryAx]"
+        },
+        {
+          "tactic": "intros; omega",
+          "status": "rejected",
+          "axioms": null,
+          "sourceHash": "9e787c1b0792ea46c19c18b13659edbd7bee179d5fe38e61333c3a6d57656f4f",
+          "ms": 470,
+          "diagnostic": "Task.lean:8:10: error: omega could not prove the goal:\nNo usable constraints found. You may need to unfold definitions so `omega` can see linear arithmetic facts about `Nat` and `Int`, which may also involve multiplication, division, and mo"
+        },
+        {
+          "tactic": "decide",
+          "status": "rejected",
+          "axioms": null,
+          "sourceHash": "5b351a486b7a5251dfa4f9df67f73c371ec6a193be9ebb23149b0cf58409bef1",
+          "ms": 436,
+          "diagnostic": "Task.lean:8:2: error: failed to synthesize\n  Decidable (∀ {α : Type u_1} {n : Nat} {xs ys : Vector α n}, xs.Perm ys → ys.Perm xs)\n\nHint: Additional diagnostic information may be available using the `set_option diagnostics true` command.\n'ax"
+        },
+        {
+          "tactic": "simp_all; omega",
+          "status": "rejected",
+          "axioms": null,
+          "sourceHash": "b408a3e7747d40ed2d8e3ad3827c40255f192dca014a0f99edc8902c12a3435d",
+          "ms": 440,
+          "diagnostic": "Task.lean:8:2: error: simp_all made no progress\n'axiom_corpus_task' depends on axioms: [sorryAx]"
+        },
+        {
+          "tactic": "exact?",
+          "status": "rejected",
+          "axioms": null,
+          "sourceHash": "e52dd45300d7e965f14921ad1caf611e078efd152a0cbacf43a6b763d76abe0e",
+          "ms": 2077,
+          "diagnostic": "Task.lean:8:2: error: found a proof, but the corresponding tactic failed:\n  (expose_names; exact fun {α} {n} {xs ys} h => (fun {α} {n} {xs ys} => Vector.perm_comm.mp) h)\n\nIt may be possible to correct this proof by adding type annotations, "
+        },
+        {
+          "tactic": "grind",
+          "status": "rejected",
+          "axioms": null,
+          "sourceHash": "e13b66a2aaac0fdb6d64c036c6b3bed59b2b1f1292fcdb90c7b67ff453da4a5e",
+          "ms": 509,
+          "diagnostic": "Task.lean:8:2: error: `grind` has failed, use `+verbose` to obtain diagnostic information\n'axiom_corpus_task' depends on axioms: [sorryAx]"
+        }
+      ],
+      "admitted": true
+    },
+    {
+      "id": "vector-expanded-4",
+      "family": "Vector",
+      "split": "test",
+      "sourceDeclaration": "Vector.add_zero",
+      "statement": "∀ {α : Type u_1} {n : Nat} [inst : Zero α] [inst_1 : Add α], (∀ (x : α), x + 0 = x) → ∀ (xs : Vector α n), xs + 0 = xs",
+      "statementHash": "bf64c8b1eadae96ee672600948d01ea816bf69fec4e2425e4a4717335e7d5087",
+      "originalAxioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "dependencyHash": "cfec4c5bc3a1f73da38d9e135f208dc240bba0087cee7c37ecb28804bf8c9b7b",
+      "control": {
+        "status": "verified",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "sourceHash": "04b20a509be18fcce1e5744ea9b51cab329801bda187e742f74e3ff4fc0042c2",
+        "ms": 463,
+        "diagnostic": "'axiom_corpus_task' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      },
+      "attempts": [
+        {
+          "tactic": "rfl",
+          "status": "rejected",
+          "axioms": null,
+          "sourceHash": "0aa340e684dc9cae3ff380a9b312c4c5d44ab3197f5cb8623c5c4426ce43d197",
+          "ms": 477,
+          "diagnostic": "Task.lean:8:2: error: Tactic `rfl` failed: Expected the goal to be a binary relation\n\nHint: Reflexivity tactics can only be used on goals of the form `x ~ x` or `R x x`\n\n⊢ ∀ {α : Type u_1} {n : Nat} [inst : Zero α] [inst_1 : Add α], (∀ (x :"
+        },
+        {
+          "tactic": "simp",
+          "status": "rejected",
+          "axioms": null,
+          "sourceHash": "e7e26557bbf15d7fcfe1674741df59acaabdc77fb4488eb55e24284c52210b8b",
+          "ms": 494,
+          "diagnostic": "Task.lean:8:2: error: `simp` made no progress\n'axiom_corpus_task' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+        },
+        {
+          "tactic": "intros; omega",
+          "status": "rejected",
+          "axioms": null,
+          "sourceHash": "959b6e9f48ab09d856f2d772d0b1a69cf141658f92c9c38842c3926dc9bfc08d",
+          "ms": 446,
+          "diagnostic": "Task.lean:8:10: error: omega could not prove the goal:\nNo usable constraints found. You may need to unfold definitions so `omega` can see linear arithmetic facts about `Nat` and `Int`, which may also involve multiplication, division, and mo"
+        },
+        {
+          "tactic": "decide",
+          "status": "rejected",
+          "axioms": null,
+          "sourceHash": "2bb229ae2b85fdbfb7827343f4e8222c492946bae86dda5e4da0209d63e2f3b3",
+          "ms": 440,
+          "diagnostic": "Task.lean:8:2: error: failed to synthesize\n  Decidable\n    (∀ {α : Type u_1} {n : Nat} [inst : Zero α] [inst_1 : Add α],\n      (∀ (x : α), x + 0 = x) → ∀ (xs : Vector α n), xs + 0 = xs)\n\nHint: Additional diagnostic information may be availa"
+        },
+        {
+          "tactic": "simp_all; omega",
+          "status": "rejected",
+          "axioms": null,
+          "sourceHash": "33a208a589ff8ba7f3a813f4a7f40711992ad5a103d8c626f5da140b35afdae3",
+          "ms": 518,
+          "diagnostic": "Task.lean:8:2: error: simp_all made no progress\n'axiom_corpus_task' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+        },
+        {
+          "tactic": "exact?",
+          "status": "verified",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "sourceHash": "6d149f505eb481d686c65cd6d05ab0ce31625d802508548b6613974a2cc22e90",
+          "ms": 1984,
+          "diagnostic": "Try this:\n  [apply] exact fun {α} {n} [Zero α] [Add α] add_zero xs => Vector.add_zero add_zero xs\n'axiom_corpus_task' depends on axioms: [propext, Classical.choice, Quot.sound]"
+        },
+        {
+          "tactic": "grind",
+          "status": "verified",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "sourceHash": "205b2dc412aec1dc2df387312a8f2da1607efbcf0ab912756fd07110d645842c",
+          "ms": 452,
+          "diagnostic": "'axiom_corpus_task' depends on axioms: [propext, Classical.choice, Quot.sound]"
+        }
+      ],
+      "admitted": true
+    },
+    {
+      "id": "vector-expanded-5",
+      "family": "Vector",
+      "split": "test",
+      "sourceDeclaration": "Vector.all_eq'",
+      "statement": "∀ {α : Type u_1} {n : Nat} {xs : Vector α n} {p : α → Bool}, xs.all p = decide (∀ (x : α), x ∈ xs → p x = true)",
+      "statementHash": "680121988e423270ea59f9b292df458c16c2d8c75bf62a313e9054aca9b5571b",
+      "originalAxioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "dependencyHash": "8af5807131cfe40ed8a0b5f02b9396dee5b8d44b739b2b10e09958b29497a616",
+      "control": {
+        "status": "verified",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "sourceHash": "10eef45e96a1590a2486a2f291ec2c87fe5d249d12b48030db0f344b7bf79b54",
+        "ms": 459,
+        "diagnostic": "'axiom_corpus_task' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      },
+      "attempts": [
+        {
+          "tactic": "rfl",
+          "status": "rejected",
+          "axioms": null,
+          "sourceHash": "1e9b3a6792ed595b8461a10f3201f04f84622b45d5eab24e49b7d1be8f2bdd8a",
+          "ms": 417,
+          "diagnostic": "Task.lean:8:2: error: Tactic `rfl` failed: Expected the goal to be a binary relation\n\nHint: Reflexivity tactics can only be used on goals of the form `x ~ x` or `R x x`\n\n⊢ ∀ {α : Type u_1} {n : Nat} {xs : Vector α n} {p : α → Bool}, xs.all "
+        },
+        {
+          "tactic": "simp",
+          "status": "rejected",
+          "axioms": null,
+          "sourceHash": "a3430088f3a9957f34f6a5fc92c2358199b1cc3ff428b405c2f334b1912e0d76",
+          "ms": 448,
+          "diagnostic": "Task.lean:8:2: error: `simp` made no progress\n'axiom_corpus_task' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+        },
+        {
+          "tactic": "intros; omega",
+          "status": "rejected",
+          "axioms": null,
+          "sourceHash": "97abde04688e87c43435753d7dca7bb8ca64c8cf2cad635c0fdec8025b6e574c",
+          "ms": 428,
+          "diagnostic": "Task.lean:8:10: error: omega could not prove the goal:\nNo usable constraints found. You may need to unfold definitions so `omega` can see linear arithmetic facts about `Nat` and `Int`, which may also involve multiplication, division, and mo"
+        },
+        {
+          "tactic": "decide",
+          "status": "rejected",
+          "axioms": null,
+          "sourceHash": "2322b67f2af43fe58ff8598b8655d66b06365ed87c919f055dbde9b2e7e620d0",
+          "ms": 460,
+          "diagnostic": "Task.lean:8:2: error: failed to synthesize\n  Decidable\n    (∀ {α : Type u_1} {n : Nat} {xs : Vector α n} {p : α → Bool}, xs.all p = decide (∀ (x : α), x ∈ xs → p x = true))\n\nHint: Additional diagnostic information may be available using the"
+        },
+        {
+          "tactic": "simp_all; omega",
+          "status": "rejected",
+          "axioms": null,
+          "sourceHash": "c30eb022707ad255f150f038fec5bd87c48a04f8c5ffd475a47a39bfb67d7b2e",
+          "ms": 436,
+          "diagnostic": "Task.lean:8:2: error: simp_all made no progress\n'axiom_corpus_task' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+        },
+        {
+          "tactic": "exact?",
+          "status": "verified",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "sourceHash": "bdb6f48fc3fc5361aa563f14265ceeb8bb2d55a6b6aa3cceafbda8eb7897eec2",
+          "ms": 2005,
+          "diagnostic": "Try this:\n  [apply] exact fun {α} {n} {xs} {p} => Vector.all_eq\n'axiom_corpus_task' depends on axioms: [propext, Classical.choice, Quot.sound]"
+        },
+        {
+          "tactic": "grind",
+          "status": "rejected",
+          "axioms": null,
+          "sourceHash": "984507e220ece98ca2298eaec852064252863cb892b041ef638241166bd255d1",
+          "ms": 448,
+          "diagnostic": "Task.lean:8:2: error: `grind` has failed, use `+verbose` to obtain diagnostic information\n'axiom_corpus_task' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+        }
+      ],
+      "admitted": true
+    },
+    {
+      "id": "vector-expanded-6",
+      "family": "Vector",
+      "split": "test",
+      "sourceDeclaration": "Vector.Mem.val",
+      "statement": "∀ {α : Type u_1} {n : Nat} {xs : Vector α n} {a : α}, xs.Mem a → a ∈ xs.toArray",
+      "statementHash": "4e6fbbb4f2918d32eaa95b67fd7d93929d0777f5d0db6ef9272ab8df0458af2c",
+      "originalAxioms": [],
+      "dependencyHash": "67909ff93c1396e699e4562fcb7f4d990573ee8da481d326a358cb34748876ea",
+      "control": {
+        "status": "verified",
+        "axioms": [],
+        "sourceHash": "309ac2e15f79a4f025ad7eb760caf0356140d5041c763b1b6b35be049e5ef9d3",
+        "ms": 445,
+        "diagnostic": "'axiom_corpus_task' does not depend on any axioms"
+      },
+      "attempts": [
+        {
+          "tactic": "rfl",
+          "status": "rejected",
+          "axioms": null,
+          "sourceHash": "09c8950f8ec86db03a6c30824d3ec2d17a5822ebf63c2842b9c989fd3808d052",
+          "ms": 406,
+          "diagnostic": "Task.lean:8:2: error: Tactic `rfl` failed: Expected the goal to be a binary relation\n\nHint: Reflexivity tactics can only be used on goals of the form `x ~ x` or `R x x`\n\n⊢ ∀ {α : Type u_1} {n : Nat} {xs : Vector α n} {a : α}, xs.Mem a → a ∈"
+        },
+        {
+          "tactic": "simp",
+          "status": "rejected",
+          "axioms": null,
+          "sourceHash": "f0c2fa342054a1c6f6f86a21283704506243f566227c3b957b2d88b498030e10",
+          "ms": 456,
+          "diagnostic": "Task.lean:7:59: error: unsolved goals\n⊢ ∀ {α : Type u_1} {n : Nat} {xs : Vector α n} {a : α}, xs.Mem a → a ∈ xs\n'axiom_corpus_task' depends on axioms: [propext, sorryAx, Quot.sound]"
+        },
+        {
+          "tactic": "intros; omega",
+          "status": "rejected",
+          "axioms": null,
+          "sourceHash": "8eb36ce8ab47b23e8aa55c9ab16067d0dd9aa4d6d0b5553060f5147820e88c3f",
+          "ms": 429,
+          "diagnostic": "Task.lean:8:10: error: omega could not prove the goal:\nNo usable constraints found. You may need to unfold definitions so `omega` can see linear arithmetic facts about `Nat` and `Int`, which may also involve multiplication, division, and mo"
+        },
+        {
+          "tactic": "decide",
+          "status": "rejected",
+          "axioms": null,
+          "sourceHash": "aeac0de92193bb9ccd11c95291612bd059c651e4939dbce254599000a68a81b1",
+          "ms": 428,
+          "diagnostic": "Task.lean:8:2: error: failed to synthesize\n  Decidable (∀ {α : Type u_1} {n : Nat} {xs : Vector α n} {a : α}, xs.Mem a → a ∈ xs.toArray)\n\nHint: Additional diagnostic information may be available using the `set_option diagnostics true` comma"
+        },
+        {
+          "tactic": "simp_all; omega",
+          "status": "rejected",
+          "axioms": null,
+          "sourceHash": "f2c1556bb0b33bae8ed52ed6c1b345835e4f2ebc18caececc563604ee1ad8b90",
+          "ms": 463,
+          "diagnostic": "Task.lean:8:12: error: omega could not prove the goal:\nNo usable constraints found. You may need to unfold definitions so `omega` can see linear arithmetic facts about `Nat` and `Int`, which may also involve multiplication, division, and mo"
+        },
+        {
+          "tactic": "exact?",
+          "status": "verified",
+          "axioms": [],
+          "sourceHash": "d86c9debc30d1e5f2cdd908b1e4fdcaf3a0f925230453272fe4b45d8ecc37ed0",
+          "ms": 2032,
+          "diagnostic": "Try this:\n  [apply] exact fun {α} {n} {xs} {a} self => self.val\n'axiom_corpus_task' does not depend on any axioms"
+        },
+        {
+          "tactic": "grind",
+          "status": "rejected",
+          "axioms": null,
+          "sourceHash": "85aa3c59986101fd761f7b35a561db187af322da0b19d5d247630ead0618f20a",
+          "ms": 442,
+          "diagnostic": "Task.lean:8:2: error: `grind` has failed, use `+verbose` to obtain diagnostic information\n'axiom_corpus_task' depends on axioms: [sorryAx]"
+        }
+      ],
+      "admitted": true
+    },
+    {
+      "id": "bitvec-expanded-1",
+      "family": "BitVec",
+      "split": "test",
+      "sourceDeclaration": "BitVec.add_eq_adc",
+      "statement": "∀ (w : Nat) (x y : BitVec w), x + y = (x.adc y false).snd",
+      "statementHash": "d25dd90285048626bd92504b7efe91cfb44425c66fd4cedb38121aba401529a2",
+      "originalAxioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "dependencyHash": "e0507495b356db88fc095fd92ffe14cd5d12c17714ed2324161bed5b7f4fa39a",
+      "control": {
+        "status": "verified",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "sourceHash": "d1b1c2bcf19565c761241503f766ad7d54fd656ae885654378bf644156e86e05",
+        "ms": 433,
+        "diagnostic": "'axiom_corpus_task' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      },
+      "attempts": [
+        {
+          "tactic": "rfl",
+          "status": "rejected",
+          "axioms": null,
+          "sourceHash": "6cab1f7bba61b10a36cd073e05e3b80ee0790593d08c2b115bec5d44d04a1c9d",
+          "ms": 477,
+          "diagnostic": "Task.lean:8:2: error: Tactic `rfl` failed: Expected the goal to be a binary relation\n\nHint: Reflexivity tactics can only be used on goals of the form `x ~ x` or `R x x`\n\n⊢ ∀ (w : Nat) (x y : BitVec w), x + y = (x.adc y false).snd\n'axiom_cor"
+        },
+        {
+          "tactic": "simp",
+          "status": "rejected",
+          "axioms": null,
+          "sourceHash": "5a9ab814038c7ba1980329e3ddbd089ef8b87f871be5e05cee7cd0424b6d5dc9",
+          "ms": 433,
+          "diagnostic": "Task.lean:8:2: error: `simp` made no progress\n'axiom_corpus_task' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+        },
+        {
+          "tactic": "intros; omega",
+          "status": "rejected",
+          "axioms": null,
+          "sourceHash": "8b2d77cb83dff47e74cf7006b5a075c1784ef4dedbbecc59ef4343b52eed4ddd",
+          "ms": 412,
+          "diagnostic": "Task.lean:8:10: error: omega could not prove the goal:\nNo usable constraints found. You may need to unfold definitions so `omega` can see linear arithmetic facts about `Nat` and `Int`, which may also involve multiplication, division, and mo"
+        },
+        {
+          "tactic": "decide",
+          "status": "rejected",
+          "axioms": null,
+          "sourceHash": "51cb599a7d4577a6e157b2697b7e6bc363ac2f9b63706aa4448aa0d5e99c5902",
+          "ms": 447,
+          "diagnostic": "Task.lean:8:2: error: failed to synthesize\n  Decidable (∀ (w : Nat) (x y : BitVec w), x + y = (x.adc y false).snd)\n\nHint: Additional diagnostic information may be available using the `set_option diagnostics true` command.\n'axiom_corpus_task"
+        },
+        {
+          "tactic": "simp_all; omega",
+          "status": "rejected",
+          "axioms": null,
+          "sourceHash": "762171b00a45e19cc7f79da938bf3a27a23b4f5f2fcdf69ba86d0e809719143a",
+          "ms": 433,
+          "diagnostic": "Task.lean:8:2: error: simp_all made no progress\n'axiom_corpus_task' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+        },
+        {
+          "tactic": "exact?",
+          "status": "verified",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "sourceHash": "00b6b9e444eec61bf58b4c49500d554233de686740c5cbb978092cd529810591",
+          "ms": 2054,
+          "diagnostic": "Try this:\n  [apply] exact fun w x y => BitVec.add_eq_adc w x y\n'axiom_corpus_task' depends on axioms: [propext, Classical.choice, Quot.sound]"
+        },
+        {
+          "tactic": "grind",
+          "status": "rejected",
+          "axioms": null,
+          "sourceHash": "abcb51ec3bf4149bfd5d18184a92ba655f74fe22744a6737c1777d5c22d1226e",
+          "ms": 554,
+          "diagnostic": "Task.lean:8:2: error: `grind` has failed, use `+verbose` to obtain diagnostic information\n'axiom_corpus_task' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+        }
+      ],
+      "admitted": true
+    },
+    {
+      "id": "bitvec-expanded-2",
+      "family": "BitVec",
+      "split": "test",
+      "sourceDeclaration": "BitVec.add_eq",
+      "statement": "∀ {w : Nat} (x y : BitVec w), x.add y = x + y",
+      "statementHash": "af58fef6e99ce3192bd53161d7659b517df4eb750236e17aa265f1069c3b16b6",
+      "originalAxioms": [],
+      "dependencyHash": "cc521eb843569643722a35c4d73e64186cdd6c69adfbc4136d972d5d9b8b1752",
+      "control": {
+        "status": "verified",
+        "axioms": [],
+        "sourceHash": "3f1480520e181ffe08e1e594ac9186f7f4d26d3af0f502e43590e317e33cf8b7",
+        "ms": 424,
+        "diagnostic": "'axiom_corpus_task' does not depend on any axioms"
+      },
+      "attempts": [
+        {
+          "tactic": "rfl",
+          "status": "rejected",
+          "axioms": null,
+          "sourceHash": "60b4c56757fb24ae593d1ee326b2c7e44a6af4001a76cc8a652eebc5bc3ce49b",
+          "ms": 419,
+          "diagnostic": "Task.lean:8:2: error: Tactic `rfl` failed: Expected the goal to be a binary relation\n\nHint: Reflexivity tactics can only be used on goals of the form `x ~ x` or `R x x`\n\n⊢ ∀ {w : Nat} (x y : BitVec w), x.add y = x + y\n'axiom_corpus_task' de"
+        },
+        {
+          "tactic": "simp",
+          "status": "verified",
+          "axioms": [
+            "propext",
+            "Quot.sound"
+          ],
+          "sourceHash": "abe9ed7d8f9294d086ef9a858bf5a7e52232b5cf8cab0ede1298e1ae079e43ce",
+          "ms": 447,
+          "diagnostic": "'axiom_corpus_task' depends on axioms: [propext, Quot.sound]"
+        },
+        {
+          "tactic": "intros; omega",
+          "status": "rejected",
+          "axioms": null,
+          "sourceHash": "708a94e110020a24067c3b83bb93212300034c768f4c9f61266dfe52939c8137",
+          "ms": 434,
+          "diagnostic": "Task.lean:8:10: error: omega could not prove the goal:\nNo usable constraints found. You may need to unfold definitions so `omega` can see linear arithmetic facts about `Nat` and `Int`, which may also involve multiplication, division, and mo"
+        },
+        {
+          "tactic": "decide",
+          "status": "rejected",
+          "axioms": null,
+          "sourceHash": "8995d6f669bfe1213a8e3e3a1c2d23feaaf2855f4fca9d33825cdaeb814ffb03",
+          "ms": 424,
+          "diagnostic": "Task.lean:8:2: error: failed to synthesize\n  Decidable (∀ {w : Nat} (x y : BitVec w), x.add y = x + y)\n\nHint: Additional diagnostic information may be available using the `set_option diagnostics true` command.\n'axiom_corpus_task' depends on"
+        },
+        {
+          "tactic": "simp_all; omega",
+          "status": "rejected",
+          "axioms": null,
+          "sourceHash": "dab495a5689037f7013a71426f43d6fa40ed49d04b93f5981999f37bc090d3a2",
+          "ms": 491,
+          "diagnostic": "Task.lean:8:12: error: No goals to be solved\n'axiom_corpus_task' depends on axioms: [propext, Quot.sound]"
+        },
+        {
+          "tactic": "exact?",
+          "status": "verified",
+          "axioms": [],
+          "sourceHash": "fc51de4859d5b29d5589ecb3eaac19587bcab787bac8e108096153078d768e96",
+          "ms": 2192,
+          "diagnostic": "Try this:\n  [apply] exact fun {w} x y => BitVec.add_eq x y\n'axiom_corpus_task' does not depend on any axioms"
+        },
+        {
+          "tactic": "grind",
+          "status": "verified",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "sourceHash": "084f29440cee2c38ac35ece50d519083959c7d21c2f2bde7505028a697a8c13c",
+          "ms": 489,
+          "diagnostic": "'axiom_corpus_task' depends on axioms: [propext, Classical.choice, Quot.sound]"
+        }
+      ],
+      "admitted": true
+    },
+    {
+      "id": "bitvec-expanded-3",
+      "family": "BitVec",
+      "split": "test",
+      "sourceDeclaration": "BitVec.DivModState.wr_lt_w",
+      "statement": "∀ {w : Nat} {args : BitVec.DivModArgs w} {qr : BitVec.DivModState w}, BitVec.DivModState.Poised args qr → qr.wr < w",
+      "statementHash": "1946cd138e62e57bf72bc1d6752678fe5757589caac4a6b85b6c686da3406e2f",
+      "originalAxioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "dependencyHash": "45e41b88661bebb77304bb0658c45e730cd7119534e54d95f5dbfbab33670ba5",
+      "control": {
+        "status": "verified",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "sourceHash": "9c3221f71adb1cba3fa081d64e5ba8b0b3ed149e52df9e2bc637b527b68fae85",
+        "ms": 465,
+        "diagnostic": "'axiom_corpus_task' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      },
+      "attempts": [
+        {
+          "tactic": "rfl",
+          "status": "rejected",
+          "axioms": null,
+          "sourceHash": "4711d0d5ddf2a531d5ea542d1e2cf072bf3800df54415cb9e230cea2420d68fc",
+          "ms": 442,
+          "diagnostic": "Task.lean:8:2: error: Tactic `rfl` failed: Expected the goal to be a binary relation\n\nHint: Reflexivity tactics can only be used on goals of the form `x ~ x` or `R x x`\n\n⊢ ∀ {w : Nat} {args : BitVec.DivModArgs w} {qr : BitVec.DivModState w}"
+        },
+        {
+          "tactic": "simp",
+          "status": "rejected",
+          "axioms": null,
+          "sourceHash": "2975e2c8da1aae3f47b9ce7a8821839d3be7def4202e02557979c59a28caf2a7",
+          "ms": 465,
+          "diagnostic": "Task.lean:8:2: error: `simp` made no progress\n'axiom_corpus_task' depends on axioms: [sorryAx]"
+        },
+        {
+          "tactic": "intros; omega",
+          "status": "rejected",
+          "axioms": null,
+          "sourceHash": "74a2070e4d2a9551736674a633428d10a9c726f3ba334dcb77206645ab17ae34",
+          "ms": 445,
+          "diagnostic": "Task.lean:8:10: error: omega could not prove the goal:\na possible counterexample may satisfy the constraints\n  b ≥ 0\n  a ≥ 0\n  a - b ≥ 0\nwhere\n a := ↑qr✝.wr\n b := ↑w✝\n'axiom_corpus_task' depends on axioms: [sorryAx]"
+        },
+        {
+          "tactic": "decide",
+          "status": "rejected",
+          "axioms": null,
+          "sourceHash": "2a8fe5dadbce791a9dc3bc15e252b075deeedca699631acfb8fdac5d3f03c92d",
+          "ms": 503,
+          "diagnostic": "Task.lean:8:2: error: failed to synthesize\n  Decidable\n    (∀ {w : Nat} {args : BitVec.DivModArgs w} {qr : BitVec.DivModState w},\n      BitVec.DivModState.Poised args qr → qr.wr < w)\n\nHint: Additional diagnostic information may be available"
+        },
+        {
+          "tactic": "simp_all; omega",
+          "status": "rejected",
+          "axioms": null,
+          "sourceHash": "9f3a387b3422223158a688a97c3ad22e3d87bd1b994ab9435e96af6c4a0808ea",
+          "ms": 517,
+          "diagnostic": "Task.lean:8:2: error: simp_all made no progress\n'axiom_corpus_task' depends on axioms: [sorryAx]"
+        },
+        {
+          "tactic": "exact?",
+          "status": "verified",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "sourceHash": "656775f812e535130b3f7f40387c82b719e4ebd42ffc6c7218f29cb079eb2297",
+          "ms": 1885,
+          "diagnostic": "Try this:\n  [apply] exact fun {w} {args} {qr} h => BitVec.DivModState.wr_lt_w h\n'axiom_corpus_task' depends on axioms: [propext, Classical.choice, Quot.sound]"
+        },
+        {
+          "tactic": "grind",
+          "status": "rejected",
+          "axioms": null,
+          "sourceHash": "d0964501a9fc15ad1e7e92db626c7ac39aefef1df80933816b6ca77581182cea",
+          "ms": 424,
+          "diagnostic": "Task.lean:8:2: error: `grind` has failed, use `+verbose` to obtain diagnostic information\n'axiom_corpus_task' depends on axioms: [sorryAx]"
+        }
+      ],
+      "admitted": true
+    },
+    {
+      "id": "bitvec-expanded-4",
+      "family": "BitVec",
+      "split": "test",
+      "sourceDeclaration": "BitVec.abs_intMin",
+      "statement": "∀ {w : Nat}, (BitVec.intMin w).abs = BitVec.intMin w",
+      "statementHash": "b8ce709747da04d8d2810f86e69889e1a3e7db3d6ee80c8a4a74e61e924b8cd9",
+      "originalAxioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "dependencyHash": "b752f0a0b55cc380c69add8a305f954dc98c6ad00cf265918cb0989d2aa02008",
+      "control": {
+        "status": "verified",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "sourceHash": "4abe2dd6a554e115c559744d0d08d950830bab13d08d3ac38434736b8c466515",
+        "ms": 465,
+        "diagnostic": "'axiom_corpus_task' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      },
+      "attempts": [
+        {
+          "tactic": "rfl",
+          "status": "rejected",
+          "axioms": null,
+          "sourceHash": "cabec9a7b06851e385c592976b891db184c6eae90476942032fe770a40c4bae1",
+          "ms": 515,
+          "diagnostic": "Task.lean:8:2: error: Tactic `rfl` failed: Expected the goal to be a binary relation\n\nHint: Reflexivity tactics can only be used on goals of the form `x ~ x` or `R x x`\n\n⊢ ∀ {w : Nat}, (BitVec.intMin w).abs = BitVec.intMin w\n'axiom_corpus_t"
+        },
+        {
+          "tactic": "simp",
+          "status": "verified",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "sourceHash": "18486cf00f30fe310867346ade4687bc0169d9e0ac4662ce3f843cf0b43194e0",
+          "ms": 436,
+          "diagnostic": "'axiom_corpus_task' depends on axioms: [propext, Classical.choice, Quot.sound]"
+        },
+        {
+          "tactic": "intros; omega",
+          "status": "rejected",
+          "axioms": null,
+          "sourceHash": "32e5da579f80403e927a32f0e8451fdb44ef6117d344d77f335eefbc1104ab06",
+          "ms": 490,
+          "diagnostic": "Task.lean:8:10: error: omega could not prove the goal:\nNo usable constraints found. You may need to unfold definitions so `omega` can see linear arithmetic facts about `Nat` and `Int`, which may also involve multiplication, division, and mo"
+        },
+        {
+          "tactic": "decide",
+          "status": "rejected",
+          "axioms": null,
+          "sourceHash": "347569079e1608a3a1080af8702544585b8c01d7585a7673f4bfd99e141c784b",
+          "ms": 425,
+          "diagnostic": "Task.lean:8:2: error: failed to synthesize\n  Decidable (∀ {w : Nat}, (BitVec.intMin w).abs = BitVec.intMin w)\n\nHint: Additional diagnostic information may be available using the `set_option diagnostics true` command.\n'axiom_corpus_task' dep"
+        },
+        {
+          "tactic": "simp_all; omega",
+          "status": "rejected",
+          "axioms": null,
+          "sourceHash": "30f48c3deeaa9db614415c8dcdb9087d2a150be8417dd1d0e9f4e40976169c84",
+          "ms": 473,
+          "diagnostic": "Task.lean:8:12: error: No goals to be solved\n'axiom_corpus_task' depends on axioms: [propext, Classical.choice, Quot.sound]"
+        },
+        {
+          "tactic": "exact?",
+          "status": "verified",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "sourceHash": "b55f4d2d141ecbb4d4d0c5418343037d4a650775e7617d147b81939b2e7535d6",
+          "ms": 1931,
+          "diagnostic": "Try this:\n  [apply] exact fun {w} => BitVec.abs_intMin\n'axiom_corpus_task' depends on axioms: [propext, Classical.choice, Quot.sound]"
+        },
+        {
+          "tactic": "grind",
+          "status": "verified",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "sourceHash": "5fe6dfb73c0f082a8a608d153008b56c6dc2f24e0db7e2401803a76875ba5ac1",
+          "ms": 456,
+          "diagnostic": "'axiom_corpus_task' depends on axioms: [propext, Classical.choice, Quot.sound]"
+        }
+      ],
+      "admitted": true
+    },
+    {
+      "id": "bitvec-expanded-5",
+      "family": "BitVec",
+      "split": "test",
+      "sourceDeclaration": "BitVec.DivModArgs.mk.injEq",
+      "statement": "∀ {w : Nat} (n d n_1 d_1 : BitVec w), ({ n := n, d := d } = { n := n_1, d := d_1 }) = (n = n_1 ∧ d = d_1)",
+      "statementHash": "4eb39a28a18994f58d445b098d8601c430b4c6bad616544c2f2218092632d26b",
+      "originalAxioms": [
+        "propext"
+      ],
+      "dependencyHash": "415eaf823bea2f0fb23bb6acfe2eb47032c36ba41e85042e755ba117a9a7c608",
+      "control": {
+        "status": "verified",
+        "axioms": [
+          "propext"
+        ],
+        "sourceHash": "c0f26664d4721fbf2fc141834507fd3b374b7e6606a68be92fca1cd56ff55b6b",
+        "ms": 441,
+        "diagnostic": "'axiom_corpus_task' depends on axioms: [propext]"
+      },
+      "attempts": [
+        {
+          "tactic": "rfl",
+          "status": "rejected",
+          "axioms": null,
+          "sourceHash": "317b71aa45ac7fb691e58ea65f5a1b0f416895330883c04eb6605905c4f6b53a",
+          "ms": 466,
+          "diagnostic": "Task.lean:8:2: error: Tactic `rfl` failed: Expected the goal to be a binary relation\n\nHint: Reflexivity tactics can only be used on goals of the form `x ~ x` or `R x x`\n\n⊢ ∀ {w : Nat} (n d n_1 d_1 : BitVec w), ({ n := n, d := d } = { n := n"
+        },
+        {
+          "tactic": "simp",
+          "status": "verified",
+          "axioms": [
+            "propext",
+            "Quot.sound"
+          ],
+          "sourceHash": "43324d4cadbc68684922e38a11f2f807c779e9136ac0ca14928e664be2ba90fe",
+          "ms": 446,
+          "diagnostic": "'axiom_corpus_task' depends on axioms: [propext, Quot.sound]"
+        },
+        {
+          "tactic": "intros; omega",
+          "status": "rejected",
+          "axioms": null,
+          "sourceHash": "eae93d32c55ca954b661c70717382d3858074ea0b9ae1cc1f6f2f6ffb480a084",
+          "ms": 418,
+          "diagnostic": "Task.lean:8:10: error: omega could not prove the goal:\nNo usable constraints found. You may need to unfold definitions so `omega` can see linear arithmetic facts about `Nat` and `Int`, which may also involve multiplication, division, and mo"
+        },
+        {
+          "tactic": "decide",
+          "status": "rejected",
+          "axioms": null,
+          "sourceHash": "6f12bc59c4dcea36c7db2ea19d7bc638203bf12865761b8ed9ad7bb44dd81a1a",
+          "ms": 462,
+          "diagnostic": "Task.lean:8:2: error: failed to synthesize\n  Decidable (∀ {w : Nat} (n d n_1 d_1 : BitVec w), ({ n := n, d := d } = { n := n_1, d := d_1 }) = (n = n_1 ∧ d = d_1))\n\nHint: Additional diagnostic information may be available using the `set_opti"
+        },
+        {
+          "tactic": "simp_all; omega",
+          "status": "rejected",
+          "axioms": null,
+          "sourceHash": "cf6c723e66f027ff3acb82e14673490a64b523d9584f242fea448cb80eb0b30c",
+          "ms": 463,
+          "diagnostic": "Task.lean:8:12: error: No goals to be solved\n'axiom_corpus_task' depends on axioms: [propext, Quot.sound]"
+        },
+        {
+          "tactic": "exact?",
+          "status": "verified",
+          "axioms": [
+            "propext"
+          ],
+          "sourceHash": "3432d8764057b13279d850fdf2418820c3bf68b0548ba598e3b99475f6587305",
+          "ms": 1900,
+          "diagnostic": "Try this:\n  [apply] exact fun {w} n d n_2 d_2 => BitVec.DivModArgs.mk.injEq n d n_2 d_2\n'axiom_corpus_task' depends on axioms: [propext]"
+        },
+        {
+          "tactic": "grind",
+          "status": "verified",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "sourceHash": "b9cc1e7b832fd9d696498e57ea31af8b0233ad43da9c083eb33a445d38629aaa",
+          "ms": 458,
+          "diagnostic": "'axiom_corpus_task' depends on axioms: [propext, Classical.choice, Quot.sound]"
+        }
+      ],
+      "admitted": true
+    },
+    {
+      "id": "bitvec-expanded-6",
+      "family": "BitVec",
+      "split": "test",
+      "sourceDeclaration": "BitVec.DivModState.Lawful.hqWidth",
+      "statement": "∀ {w : Nat} {args : BitVec.DivModArgs w} {qr : BitVec.DivModState w},\n  BitVec.DivModState.Lawful args qr → qr.q.toNat < 2 ^ qr.wr",
+      "statementHash": "4b9a45775ef3a78d42e366787de87859d5b9c936015cb902f5d2984995fcbb24",
+      "originalAxioms": [],
+      "dependencyHash": "bb7acd3c38dd36309cf5485654c8d81bf2c4040f5059793792d2e24930506686",
+      "control": {
+        "status": "verified",
+        "axioms": [],
+        "sourceHash": "5f8d5d3d736f8402dbe21d554c0494b5edfead7c8ef3f40d59358986161e601f",
+        "ms": 427,
+        "diagnostic": "'axiom_corpus_task' does not depend on any axioms"
+      },
+      "attempts": [
+        {
+          "tactic": "rfl",
+          "status": "rejected",
+          "axioms": null,
+          "sourceHash": "d5efdb9f85ea564597ec43d67ff48a1cc962df8e2c2423fae93ce0c380af836b",
+          "ms": 456,
+          "diagnostic": "Task.lean:8:2: error: Tactic `rfl` failed: Expected the goal to be a binary relation\n\nHint: Reflexivity tactics can only be used on goals of the form `x ~ x` or `R x x`\n\n⊢ ∀ {w : Nat} {args : BitVec.DivModArgs w} {qr : BitVec.DivModState w}"
+        },
+        {
+          "tactic": "simp",
+          "status": "rejected",
+          "axioms": null,
+          "sourceHash": "fbe6603833ade036e6129f7ba7b65b617223ae5d92e3bcfa992c5459b60c37a8",
+          "ms": 485,
+          "diagnostic": "Task.lean:8:2: error: `simp` made no progress\n'axiom_corpus_task' depends on axioms: [sorryAx]"
+        },
+        {
+          "tactic": "intros; omega",
+          "status": "rejected",
+          "axioms": null,
+          "sourceHash": "5eafc37ed5f6a89b1fea25664b4dc8db7592e56f75bd07d82b3d93bac99b43d0",
+          "ms": 438,
+          "diagnostic": "Task.lean:8:10: error: omega could not prove the goal:\na possible counterexample may satisfy the constraints\n  a ≥ 0\n  a - b ≥ 0\n  a - c ≤ -1\nwhere\n a := ↑qr✝.q.toNat\n b := ↑2 ^ qr✝.wr\n c := ↑2 ^ w✝\n'axiom_corpus_task' depends on axioms: [s"
+        },
+        {
+          "tactic": "decide",
+          "status": "rejected",
+          "axioms": null,
+          "sourceHash": "844df4a93d28ffeeae56996690fbc4125f2cda31d9e4315bf7004852d3fa81bb",
+          "ms": 456,
+          "diagnostic": "Task.lean:8:2: error: failed to synthesize\n  Decidable\n    (∀ {w : Nat} {args : BitVec.DivModArgs w} {qr : BitVec.DivModState w},\n      BitVec.DivModState.Lawful args qr → qr.q.toNat < 2 ^ qr.wr)\n\nHint: Additional diagnostic information may"
+        },
+        {
+          "tactic": "simp_all; omega",
+          "status": "rejected",
+          "axioms": null,
+          "sourceHash": "58fd962ac4739abd71debf6941b20bafa7b5ee523354163ba57872d0ce8673d1",
+          "ms": 435,
+          "diagnostic": "Task.lean:8:2: error: simp_all made no progress\n'axiom_corpus_task' depends on axioms: [sorryAx]"
+        },
+        {
+          "tactic": "exact?",
+          "status": "verified",
+          "axioms": [],
+          "sourceHash": "0d7c60b0f3c33f079b557ec5d525ce07c7eeb4829f30d9b84f749f1052626407",
+          "ms": 2012,
+          "diagnostic": "Try this:\n  [apply] exact fun {w} {args} {qr} self => self.hqWidth\n'axiom_corpus_task' does not depend on any axioms"
+        },
+        {
+          "tactic": "grind",
+          "status": "rejected",
+          "axioms": null,
+          "sourceHash": "29c1e28e5a9a33d898618a2bd7f900a29af09fd9db8435e4220ad3f3a80f9f76",
+          "ms": 554,
+          "diagnostic": "Task.lean:8:2: error: `grind` has failed, use `+verbose` to obtain diagnostic information\n'axiom_corpus_task' depends on axioms: [sorryAx]"
+        }
+      ],
+      "admitted": true
+    }
+  ]
+}

@@ -1,0 +1,825 @@
+{
+  "inventory": {
+    "old": 520,
+    "new": 559,
+    "total": 1079
+  },
+  "checkpointSha256": "90a09b4f9c4817dc8f40fd14101f2235a24835a6f877c662aec636eb282a7925",
+  "examSha256": "fa4528ac2ada70efcc02fe7608a11486ed752f7226799361f24f06d75c2cfd45",
+  "devStatic": [
+    {
+      "action": "rfl",
+      "first": 0,
+      "solved": 6,
+      "attempts": 17,
+      "ms": 15768
+    },
+    {
+      "action": "simp",
+      "first": 1,
+      "solved": 6,
+      "attempts": 11,
+      "ms": 12957
+    },
+    {
+      "action": "intros; omega",
+      "first": 0,
+      "solved": 6,
+      "attempts": 17,
+      "ms": 15643
+    },
+    {
+      "action": "decide",
+      "first": 0,
+      "solved": 6,
+      "attempts": 17,
+      "ms": 15670
+    },
+    {
+      "action": "simp_all; omega",
+      "first": 0,
+      "solved": 6,
+      "attempts": 17,
+      "ms": 15823
+    },
+    {
+      "action": "exact?",
+      "first": 6,
+      "solved": 6,
+      "attempts": 6,
+      "ms": 12209
+    },
+    {
+      "action": "grind",
+      "first": 3,
+      "solved": 6,
+      "attempts": 11,
+      "ms": 8415
+    }
+  ],
+  "staticChosen": "grind",
+  "metrics": {
+    "original": {
+      "first": 3,
+      "solved": 17,
+      "attempts": 38,
+      "ms": 41040
+    },
+    "priorGrind": {
+      "first": 7,
+      "solved": 17,
+      "attempts": 44,
+      "ms": 37804
+    },
+    "exactFirst": {
+      "first": 17,
+      "solved": 17,
+      "attempts": 24,
+      "ms": 39217
+    },
+    "devSelected": {
+      "first": 7,
+      "solved": 17,
+      "attempts": 44,
+      "ms": 37804
+    },
+    "frozenCost": {
+      "first": 5,
+      "solved": 17,
+      "attempts": 41,
+      "ms": 39183
+    }
+  },
+  "perTask": {
+    "original": [
+      {
+        "id": "char-expanded-1",
+        "first": 0,
+        "solved": 1,
+        "attempts": 2,
+        "ms": 2433,
+        "action": "simp"
+      },
+      {
+        "id": "char-expanded-2",
+        "first": 0,
+        "solved": 1,
+        "attempts": 2,
+        "ms": 2482,
+        "action": "simp"
+      },
+      {
+        "id": "char-expanded-3",
+        "first": 0,
+        "solved": 1,
+        "attempts": 2,
+        "ms": 2494,
+        "action": "simp"
+      },
+      {
+        "id": "char-expanded-4",
+        "first": 0,
+        "solved": 1,
+        "attempts": 2,
+        "ms": 2470,
+        "action": "simp"
+      },
+      {
+        "id": "char-expanded-5",
+        "first": 0,
+        "solved": 1,
+        "attempts": 2,
+        "ms": 2455,
+        "action": "simp"
+      },
+      {
+        "id": "char-expanded-6",
+        "first": 0,
+        "solved": 1,
+        "attempts": 2,
+        "ms": 2499,
+        "action": "simp"
+      },
+      {
+        "id": "vector-expanded-1",
+        "first": 0,
+        "solved": 1,
+        "attempts": 2,
+        "ms": 2646,
+        "action": "simp"
+      },
+      {
+        "id": "vector-expanded-2",
+        "first": 0,
+        "solved": 1,
+        "attempts": 2,
+        "ms": 2607,
+        "action": "simp"
+      },
+      {
+        "id": "vector-expanded-3",
+        "first": 0,
+        "solved": 0,
+        "attempts": 7,
+        "ms": 4872,
+        "action": "simp"
+      },
+      {
+        "id": "vector-expanded-4",
+        "first": 0,
+        "solved": 1,
+        "attempts": 2,
+        "ms": 2478,
+        "action": "simp"
+      },
+      {
+        "id": "vector-expanded-5",
+        "first": 0,
+        "solved": 1,
+        "attempts": 2,
+        "ms": 2453,
+        "action": "simp"
+      },
+      {
+        "id": "vector-expanded-6",
+        "first": 0,
+        "solved": 1,
+        "attempts": 2,
+        "ms": 2488,
+        "action": "simp"
+      },
+      {
+        "id": "bitvec-expanded-1",
+        "first": 0,
+        "solved": 1,
+        "attempts": 2,
+        "ms": 2487,
+        "action": "simp"
+      },
+      {
+        "id": "bitvec-expanded-2",
+        "first": 1,
+        "solved": 1,
+        "attempts": 1,
+        "ms": 447,
+        "action": "simp"
+      },
+      {
+        "id": "bitvec-expanded-3",
+        "first": 0,
+        "solved": 1,
+        "attempts": 2,
+        "ms": 2350,
+        "action": "simp"
+      },
+      {
+        "id": "bitvec-expanded-4",
+        "first": 1,
+        "solved": 1,
+        "attempts": 1,
+        "ms": 436,
+        "action": "simp"
+      },
+      {
+        "id": "bitvec-expanded-5",
+        "first": 1,
+        "solved": 1,
+        "attempts": 1,
+        "ms": 446,
+        "action": "simp"
+      },
+      {
+        "id": "bitvec-expanded-6",
+        "first": 0,
+        "solved": 1,
+        "attempts": 2,
+        "ms": 2497,
+        "action": "simp"
+      }
+    ],
+    "priorGrind": [
+      {
+        "id": "char-expanded-1",
+        "first": 1,
+        "solved": 1,
+        "attempts": 1,
+        "ms": 450,
+        "action": "grind"
+      },
+      {
+        "id": "char-expanded-2",
+        "first": 0,
+        "solved": 1,
+        "attempts": 3,
+        "ms": 2934,
+        "action": "grind"
+      },
+      {
+        "id": "char-expanded-3",
+        "first": 0,
+        "solved": 1,
+        "attempts": 3,
+        "ms": 2988,
+        "action": "grind"
+      },
+      {
+        "id": "char-expanded-4",
+        "first": 1,
+        "solved": 1,
+        "attempts": 1,
+        "ms": 485,
+        "action": "grind"
+      },
+      {
+        "id": "char-expanded-5",
+        "first": 0,
+        "solved": 1,
+        "attempts": 3,
+        "ms": 2917,
+        "action": "grind"
+      },
+      {
+        "id": "char-expanded-6",
+        "first": 0,
+        "solved": 1,
+        "attempts": 3,
+        "ms": 2972,
+        "action": "grind"
+      },
+      {
+        "id": "vector-expanded-1",
+        "first": 0,
+        "solved": 1,
+        "attempts": 3,
+        "ms": 3178,
+        "action": "grind"
+      },
+      {
+        "id": "vector-expanded-2",
+        "first": 1,
+        "solved": 1,
+        "attempts": 1,
+        "ms": 456,
+        "action": "grind"
+      },
+      {
+        "id": "vector-expanded-3",
+        "first": 0,
+        "solved": 0,
+        "attempts": 7,
+        "ms": 4872,
+        "action": "grind"
+      },
+      {
+        "id": "vector-expanded-4",
+        "first": 1,
+        "solved": 1,
+        "attempts": 1,
+        "ms": 452,
+        "action": "grind"
+      },
+      {
+        "id": "vector-expanded-5",
+        "first": 0,
+        "solved": 1,
+        "attempts": 3,
+        "ms": 2901,
+        "action": "grind"
+      },
+      {
+        "id": "vector-expanded-6",
+        "first": 0,
+        "solved": 1,
+        "attempts": 3,
+        "ms": 2930,
+        "action": "grind"
+      },
+      {
+        "id": "bitvec-expanded-1",
+        "first": 0,
+        "solved": 1,
+        "attempts": 3,
+        "ms": 3041,
+        "action": "grind"
+      },
+      {
+        "id": "bitvec-expanded-2",
+        "first": 1,
+        "solved": 1,
+        "attempts": 1,
+        "ms": 489,
+        "action": "grind"
+      },
+      {
+        "id": "bitvec-expanded-3",
+        "first": 0,
+        "solved": 1,
+        "attempts": 3,
+        "ms": 2774,
+        "action": "grind"
+      },
+      {
+        "id": "bitvec-expanded-4",
+        "first": 1,
+        "solved": 1,
+        "attempts": 1,
+        "ms": 456,
+        "action": "grind"
+      },
+      {
+        "id": "bitvec-expanded-5",
+        "first": 1,
+        "solved": 1,
+        "attempts": 1,
+        "ms": 458,
+        "action": "grind"
+      },
+      {
+        "id": "bitvec-expanded-6",
+        "first": 0,
+        "solved": 1,
+        "attempts": 3,
+        "ms": 3051,
+        "action": "grind"
+      }
+    ],
+    "exactFirst": [
+      {
+        "id": "char-expanded-1",
+        "first": 1,
+        "solved": 1,
+        "attempts": 1,
+        "ms": 1976,
+        "action": "exact?"
+      },
+      {
+        "id": "char-expanded-2",
+        "first": 1,
+        "solved": 1,
+        "attempts": 1,
+        "ms": 1937,
+        "action": "exact?"
+      },
+      {
+        "id": "char-expanded-3",
+        "first": 1,
+        "solved": 1,
+        "attempts": 1,
+        "ms": 2030,
+        "action": "exact?"
+      },
+      {
+        "id": "char-expanded-4",
+        "first": 1,
+        "solved": 1,
+        "attempts": 1,
+        "ms": 2042,
+        "action": "exact?"
+      },
+      {
+        "id": "char-expanded-5",
+        "first": 1,
+        "solved": 1,
+        "attempts": 1,
+        "ms": 1978,
+        "action": "exact?"
+      },
+      {
+        "id": "char-expanded-6",
+        "first": 1,
+        "solved": 1,
+        "attempts": 1,
+        "ms": 2040,
+        "action": "exact?"
+      },
+      {
+        "id": "vector-expanded-1",
+        "first": 1,
+        "solved": 1,
+        "attempts": 1,
+        "ms": 2207,
+        "action": "exact?"
+      },
+      {
+        "id": "vector-expanded-2",
+        "first": 1,
+        "solved": 1,
+        "attempts": 1,
+        "ms": 2140,
+        "action": "exact?"
+      },
+      {
+        "id": "vector-expanded-3",
+        "first": 0,
+        "solved": 0,
+        "attempts": 7,
+        "ms": 4872,
+        "action": "exact?"
+      },
+      {
+        "id": "vector-expanded-4",
+        "first": 1,
+        "solved": 1,
+        "attempts": 1,
+        "ms": 1984,
+        "action": "exact?"
+      },
+      {
+        "id": "vector-expanded-5",
+        "first": 1,
+        "solved": 1,
+        "attempts": 1,
+        "ms": 2005,
+        "action": "exact?"
+      },
+      {
+        "id": "vector-expanded-6",
+        "first": 1,
+        "solved": 1,
+        "attempts": 1,
+        "ms": 2032,
+        "action": "exact?"
+      },
+      {
+        "id": "bitvec-expanded-1",
+        "first": 1,
+        "solved": 1,
+        "attempts": 1,
+        "ms": 2054,
+        "action": "exact?"
+      },
+      {
+        "id": "bitvec-expanded-2",
+        "first": 1,
+        "solved": 1,
+        "attempts": 1,
+        "ms": 2192,
+        "action": "exact?"
+      },
+      {
+        "id": "bitvec-expanded-3",
+        "first": 1,
+        "solved": 1,
+        "attempts": 1,
+        "ms": 1885,
+        "action": "exact?"
+      },
+      {
+        "id": "bitvec-expanded-4",
+        "first": 1,
+        "solved": 1,
+        "attempts": 1,
+        "ms": 1931,
+        "action": "exact?"
+      },
+      {
+        "id": "bitvec-expanded-5",
+        "first": 1,
+        "solved": 1,
+        "attempts": 1,
+        "ms": 1900,
+        "action": "exact?"
+      },
+      {
+        "id": "bitvec-expanded-6",
+        "first": 1,
+        "solved": 1,
+        "attempts": 1,
+        "ms": 2012,
+        "action": "exact?"
+      }
+    ],
+    "devSelected": [
+      {
+        "id": "char-expanded-1",
+        "first": 1,
+        "solved": 1,
+        "attempts": 1,
+        "ms": 450,
+        "action": "grind"
+      },
+      {
+        "id": "char-expanded-2",
+        "first": 0,
+        "solved": 1,
+        "attempts": 3,
+        "ms": 2934,
+        "action": "grind"
+      },
+      {
+        "id": "char-expanded-3",
+        "first": 0,
+        "solved": 1,
+        "attempts": 3,
+        "ms": 2988,
+        "action": "grind"
+      },
+      {
+        "id": "char-expanded-4",
+        "first": 1,
+        "solved": 1,
+        "attempts": 1,
+        "ms": 485,
+        "action": "grind"
+      },
+      {
+        "id": "char-expanded-5",
+        "first": 0,
+        "solved": 1,
+        "attempts": 3,
+        "ms": 2917,
+        "action": "grind"
+      },
+      {
+        "id": "char-expanded-6",
+        "first": 0,
+        "solved": 1,
+        "attempts": 3,
+        "ms": 2972,
+        "action": "grind"
+      },
+      {
+        "id": "vector-expanded-1",
+        "first": 0,
+        "solved": 1,
+        "attempts": 3,
+        "ms": 3178,
+        "action": "grind"
+      },
+      {
+        "id": "vector-expanded-2",
+        "first": 1,
+        "solved": 1,
+        "attempts": 1,
+        "ms": 456,
+        "action": "grind"
+      },
+      {
+        "id": "vector-expanded-3",
+        "first": 0,
+        "solved": 0,
+        "attempts": 7,
+        "ms": 4872,
+        "action": "grind"
+      },
+      {
+        "id": "vector-expanded-4",
+        "first": 1,
+        "solved": 1,
+        "attempts": 1,
+        "ms": 452,
+        "action": "grind"
+      },
+      {
+        "id": "vector-expanded-5",
+        "first": 0,
+        "solved": 1,
+        "attempts": 3,
+        "ms": 2901,
+        "action": "grind"
+      },
+      {
+        "id": "vector-expanded-6",
+        "first": 0,
+        "solved": 1,
+        "attempts": 3,
+        "ms": 2930,
+        "action": "grind"
+      },
+      {
+        "id": "bitvec-expanded-1",
+        "first": 0,
+        "solved": 1,
+        "attempts": 3,
+        "ms": 3041,
+        "action": "grind"
+      },
+      {
+        "id": "bitvec-expanded-2",
+        "first": 1,
+        "solved": 1,
+        "attempts": 1,
+        "ms": 489,
+        "action": "grind"
+      },
+      {
+        "id": "bitvec-expanded-3",
+        "first": 0,
+        "solved": 1,
+        "attempts": 3,
+        "ms": 2774,
+        "action": "grind"
+      },
+      {
+        "id": "bitvec-expanded-4",
+        "first": 1,
+        "solved": 1,
+        "attempts": 1,
+        "ms": 456,
+        "action": "grind"
+      },
+      {
+        "id": "bitvec-expanded-5",
+        "first": 1,
+        "solved": 1,
+        "attempts": 1,
+        "ms": 458,
+        "action": "grind"
+      },
+      {
+        "id": "bitvec-expanded-6",
+        "first": 0,
+        "solved": 1,
+        "attempts": 3,
+        "ms": 3051,
+        "action": "grind"
+      }
+    ],
+    "frozenCost": [
+      {
+        "id": "char-expanded-1",
+        "first": 0,
+        "solved": 1,
+        "attempts": 2,
+        "ms": 2433,
+        "action": "simp"
+      },
+      {
+        "id": "char-expanded-2",
+        "first": 0,
+        "solved": 1,
+        "attempts": 3,
+        "ms": 2934,
+        "action": "grind"
+      },
+      {
+        "id": "char-expanded-3",
+        "first": 0,
+        "solved": 1,
+        "attempts": 2,
+        "ms": 2494,
+        "action": "simp"
+      },
+      {
+        "id": "char-expanded-4",
+        "first": 0,
+        "solved": 1,
+        "attempts": 2,
+        "ms": 2470,
+        "action": "simp"
+      },
+      {
+        "id": "char-expanded-5",
+        "first": 0,
+        "solved": 1,
+        "attempts": 2,
+        "ms": 2455,
+        "action": "simp"
+      },
+      {
+        "id": "char-expanded-6",
+        "first": 0,
+        "solved": 1,
+        "attempts": 2,
+        "ms": 2499,
+        "action": "simp"
+      },
+      {
+        "id": "vector-expanded-1",
+        "first": 0,
+        "solved": 1,
+        "attempts": 2,
+        "ms": 2646,
+        "action": "simp"
+      },
+      {
+        "id": "vector-expanded-2",
+        "first": 1,
+        "solved": 1,
+        "attempts": 1,
+        "ms": 456,
+        "action": "grind"
+      },
+      {
+        "id": "vector-expanded-3",
+        "first": 0,
+        "solved": 0,
+        "attempts": 7,
+        "ms": 4872,
+        "action": "grind"
+      },
+      {
+        "id": "vector-expanded-4",
+        "first": 1,
+        "solved": 1,
+        "attempts": 1,
+        "ms": 452,
+        "action": "grind"
+      },
+      {
+        "id": "vector-expanded-5",
+        "first": 0,
+        "solved": 1,
+        "attempts": 3,
+        "ms": 2901,
+        "action": "grind"
+      },
+      {
+        "id": "vector-expanded-6",
+        "first": 0,
+        "solved": 1,
+        "attempts": 3,
+        "ms": 2930,
+        "action": "grind"
+      },
+      {
+        "id": "bitvec-expanded-1",
+        "first": 0,
+        "solved": 1,
+        "attempts": 2,
+        "ms": 2487,
+        "action": "simp"
+      },
+      {
+        "id": "bitvec-expanded-2",
+        "first": 1,
+        "solved": 1,
+        "attempts": 1,
+        "ms": 447,
+        "action": "simp"
+      },
+      {
+        "id": "bitvec-expanded-3",
+        "first": 0,
+        "solved": 1,
+        "attempts": 3,
+        "ms": 2774,
+        "action": "grind"
+      },
+      {
+        "id": "bitvec-expanded-4",
+        "first": 1,
+        "solved": 1,
+        "attempts": 1,
+        "ms": 436,
+        "action": "simp"
+      },
+      {
+        "id": "bitvec-expanded-5",
+        "first": 1,
+        "solved": 1,
+        "attempts": 1,
+        "ms": 446,
+        "action": "simp"
+      },
+      {
+        "id": "bitvec-expanded-6",
+        "first": 0,
+        "solved": 1,
+        "attempts": 3,
+        "ms": 3051,
+        "action": "grind"
+      }
+    ]
+  }
+}

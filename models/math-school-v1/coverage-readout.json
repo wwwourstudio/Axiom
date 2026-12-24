@@ -1,0 +1,676 @@
+{
+  "families": [
+    "Prod",
+    "Sum",
+    "String"
+  ],
+  "subjects": [
+    "Nat",
+    "Int",
+    "Bool"
+  ],
+  "seeds": 24,
+  "classes": 12,
+  "studentUpdates": 180,
+  "results": {
+    "random": {
+      "first": 8.791666666666666,
+      "solved": 12,
+      "attempts": 16.5,
+      "cachedMs": 3354,
+      "meanPolicyMs": 0.0211130000000009,
+      "lessonCounts": [
+        100,
+        100,
+        88
+      ],
+      "meanRetention": [
+        0.10410070538934639,
+        0.06790292945449025,
+        -0.03470025788070656,
+        0.625,
+        0.5416666666666666,
+        0.08333333333333333
+      ],
+      "familyFirst": [
+        3.3333333333333335,
+        2.75,
+        2.7083333333333335
+      ],
+      "seedFirst": [
+        7,
+        7,
+        7,
+        10,
+        11,
+        10,
+        10,
+        10,
+        10,
+        10,
+        9,
+        6,
+        7,
+        8,
+        6,
+        10,
+        10,
+        6,
+        10,
+        10,
+        10,
+        6,
+        10,
+        11
+      ],
+      "firstSeedSelections": [
+        {
+          "id": "prod-affine-order",
+          "tactic": "intros; omega",
+          "status": "verified"
+        },
+        {
+          "id": "prod-linear-injective",
+          "tactic": "intros; omega",
+          "status": "verified"
+        },
+        {
+          "id": "prod-swap-twice",
+          "tactic": "simp",
+          "status": "verified"
+        },
+        {
+          "id": "prod-closed",
+          "tactic": "intros; omega",
+          "status": "verified"
+        },
+        {
+          "id": "sum-inl-injective",
+          "tactic": "intros; omega",
+          "status": "rejected"
+        },
+        {
+          "id": "sum-inr-injective",
+          "tactic": "intros; omega",
+          "status": "rejected"
+        },
+        {
+          "id": "sum-distinct",
+          "tactic": "intros; omega",
+          "status": "rejected"
+        },
+        {
+          "id": "sum-closed",
+          "tactic": "intros; omega",
+          "status": "rejected"
+        },
+        {
+          "id": "string-length-affine",
+          "tactic": "intros; omega",
+          "status": "verified"
+        },
+        {
+          "id": "string-length-injective",
+          "tactic": "intros; omega",
+          "status": "verified"
+        },
+        {
+          "id": "string-length-offset",
+          "tactic": "intros; omega",
+          "status": "verified"
+        },
+        {
+          "id": "string-closed",
+          "tactic": "intros; omega",
+          "status": "rejected"
+        }
+      ],
+      "firstSeedHistory": [
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        2,
+        0,
+        0
+      ]
+    },
+    "rotation": {
+      "first": 10.125,
+      "solved": 12,
+      "attempts": 14.875,
+      "cachedMs": 3068,
+      "meanPolicyMs": 0.0021314166666641654,
+      "lessonCounts": [
+        96,
+        96,
+        96
+      ],
+      "meanRetention": [
+        0.1010258601383805,
+        0.05738013234026992,
+        -0.02371087361105058,
+        0.6666666666666666,
+        0.5833333333333334,
+        0.5416666666666666
+      ],
+      "familyFirst": [
+        3.125,
+        4,
+        3
+      ],
+      "seedFirst": [
+        10,
+        10,
+        10,
+        11,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        11,
+        11,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10
+      ],
+      "firstSeedSelections": [
+        {
+          "id": "prod-affine-order",
+          "tactic": "simp",
+          "status": "rejected"
+        },
+        {
+          "id": "prod-linear-injective",
+          "tactic": "intros; omega",
+          "status": "verified"
+        },
+        {
+          "id": "prod-swap-twice",
+          "tactic": "simp",
+          "status": "verified"
+        },
+        {
+          "id": "prod-closed",
+          "tactic": "intros; omega",
+          "status": "verified"
+        },
+        {
+          "id": "sum-inl-injective",
+          "tactic": "simp",
+          "status": "verified"
+        },
+        {
+          "id": "sum-inr-injective",
+          "tactic": "simp",
+          "status": "verified"
+        },
+        {
+          "id": "sum-distinct",
+          "tactic": "simp",
+          "status": "verified"
+        },
+        {
+          "id": "sum-closed",
+          "tactic": "simp",
+          "status": "verified"
+        },
+        {
+          "id": "string-length-affine",
+          "tactic": "intros; omega",
+          "status": "verified"
+        },
+        {
+          "id": "string-length-injective",
+          "tactic": "intros; omega",
+          "status": "verified"
+        },
+        {
+          "id": "string-length-offset",
+          "tactic": "intros; omega",
+          "status": "verified"
+        },
+        {
+          "id": "string-closed",
+          "tactic": "simp",
+          "status": "rejected"
+        }
+      ],
+      "firstSeedHistory": [
+        0,
+        1,
+        2,
+        0,
+        1,
+        2,
+        0,
+        1,
+        2,
+        0,
+        1,
+        2
+      ]
+    },
+    "weakest": {
+      "first": 7.541666666666667,
+      "solved": 12,
+      "attempts": 17.291666666666668,
+      "cachedMs": 3557.9166666666665,
+      "meanPolicyMs": 0.006179458333354167,
+      "lessonCounts": [
+        5,
+        144,
+        139
+      ],
+      "meanRetention": [
+        0.08354559200249455,
+        -0.0040833502167756525,
+        0.002020792590247844,
+        0.3333333333333333,
+        0.5833333333333334,
+        0.5416666666666666
+      ],
+      "familyFirst": [
+        2.2083333333333335,
+        4,
+        1.3333333333333333
+      ],
+      "seedFirst": [
+        7,
+        7,
+        7,
+        7,
+        7,
+        10,
+        7,
+        7,
+        7,
+        7,
+        10,
+        7,
+        7,
+        8,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        10,
+        10,
+        7,
+        7
+      ],
+      "firstSeedSelections": [
+        {
+          "id": "prod-affine-order",
+          "tactic": "simp",
+          "status": "rejected"
+        },
+        {
+          "id": "prod-linear-injective",
+          "tactic": "simp",
+          "status": "rejected"
+        },
+        {
+          "id": "prod-swap-twice",
+          "tactic": "simp",
+          "status": "verified"
+        },
+        {
+          "id": "prod-closed",
+          "tactic": "simp",
+          "status": "verified"
+        },
+        {
+          "id": "sum-inl-injective",
+          "tactic": "simp",
+          "status": "verified"
+        },
+        {
+          "id": "sum-inr-injective",
+          "tactic": "simp",
+          "status": "verified"
+        },
+        {
+          "id": "sum-distinct",
+          "tactic": "simp",
+          "status": "verified"
+        },
+        {
+          "id": "sum-closed",
+          "tactic": "simp",
+          "status": "verified"
+        },
+        {
+          "id": "string-length-affine",
+          "tactic": "simp",
+          "status": "rejected"
+        },
+        {
+          "id": "string-length-injective",
+          "tactic": "simp",
+          "status": "rejected"
+        },
+        {
+          "id": "string-length-offset",
+          "tactic": "simp",
+          "status": "verified"
+        },
+        {
+          "id": "string-closed",
+          "tactic": "simp",
+          "status": "rejected"
+        }
+      ],
+      "firstSeedHistory": [
+        0,
+        2,
+        2,
+        1,
+        2,
+        1,
+        2,
+        1,
+        2,
+        1,
+        2,
+        1
+      ]
+    },
+    "jepa": {
+      "first": 6,
+      "solved": 12,
+      "attempts": 25,
+      "cachedMs": 4970.666666666667,
+      "meanPolicyMs": 0.26804620833333814,
+      "lessonCounts": [
+        288,
+        0,
+        0
+      ],
+      "meanRetention": [
+        0.11414434925941701,
+        0.18680380416370368,
+        -0.11339500929161939,
+        0.6666666666666666,
+        0.5833333333333334,
+        -0.4583333333333333
+      ],
+      "familyFirst": [
+        3,
+        0,
+        3
+      ],
+      "seedFirst": [
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6
+      ],
+      "firstSeedSelections": [
+        {
+          "id": "prod-affine-order",
+          "tactic": "intros; omega",
+          "status": "verified"
+        },
+        {
+          "id": "prod-linear-injective",
+          "tactic": "intros; omega",
+          "status": "verified"
+        },
+        {
+          "id": "prod-swap-twice",
+          "tactic": "intros; omega",
+          "status": "rejected"
+        },
+        {
+          "id": "prod-closed",
+          "tactic": "intros; omega",
+          "status": "verified"
+        },
+        {
+          "id": "sum-inl-injective",
+          "tactic": "intros; omega",
+          "status": "rejected"
+        },
+        {
+          "id": "sum-inr-injective",
+          "tactic": "intros; omega",
+          "status": "rejected"
+        },
+        {
+          "id": "sum-distinct",
+          "tactic": "intros; omega",
+          "status": "rejected"
+        },
+        {
+          "id": "sum-closed",
+          "tactic": "intros; omega",
+          "status": "rejected"
+        },
+        {
+          "id": "string-length-affine",
+          "tactic": "intros; omega",
+          "status": "verified"
+        },
+        {
+          "id": "string-length-injective",
+          "tactic": "intros; omega",
+          "status": "verified"
+        },
+        {
+          "id": "string-length-offset",
+          "tactic": "intros; omega",
+          "status": "verified"
+        },
+        {
+          "id": "string-closed",
+          "tactic": "intros; omega",
+          "status": "rejected"
+        }
+      ],
+      "firstSeedHistory": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "jepa-coverage": {
+      "first": 10.333333333333334,
+      "solved": 12,
+      "attempts": 14.666666666666666,
+      "cachedMs": 2932.6666666666665,
+      "meanPolicyMs": 0.4174944583333395,
+      "lessonCounts": [
+        144,
+        72,
+        72
+      ],
+      "meanRetention": [
+        0.10144622989644608,
+        0.07571248354440263,
+        -0.03212605833955489,
+        0.6666666666666666,
+        0.5833333333333334,
+        0.5416666666666666
+      ],
+      "familyFirst": [
+        4,
+        3.3333333333333335,
+        3
+      ],
+      "seedFirst": [
+        11,
+        11,
+        10,
+        10,
+        10,
+        11,
+        10,
+        10,
+        10,
+        10,
+        11,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        11,
+        11,
+        11,
+        11,
+        10,
+        10
+      ],
+      "firstSeedSelections": [
+        {
+          "id": "prod-affine-order",
+          "tactic": "intros; omega",
+          "status": "verified"
+        },
+        {
+          "id": "prod-linear-injective",
+          "tactic": "intros; omega",
+          "status": "verified"
+        },
+        {
+          "id": "prod-swap-twice",
+          "tactic": "simp",
+          "status": "verified"
+        },
+        {
+          "id": "prod-closed",
+          "tactic": "intros; omega",
+          "status": "verified"
+        },
+        {
+          "id": "sum-inl-injective",
+          "tactic": "simp",
+          "status": "verified"
+        },
+        {
+          "id": "sum-inr-injective",
+          "tactic": "simp",
+          "status": "verified"
+        },
+        {
+          "id": "sum-distinct",
+          "tactic": "simp",
+          "status": "verified"
+        },
+        {
+          "id": "sum-closed",
+          "tactic": "simp",
+          "status": "verified"
+        },
+        {
+          "id": "string-length-affine",
+          "tactic": "intros; omega",
+          "status": "verified"
+        },
+        {
+          "id": "string-length-injective",
+          "tactic": "intros; omega",
+          "status": "verified"
+        },
+        {
+          "id": "string-length-offset",
+          "tactic": "intros; omega",
+          "status": "verified"
+        },
+        {
+          "id": "string-closed",
+          "tactic": "intros; omega",
+          "status": "rejected"
+        }
+      ],
+      "firstSeedHistory": [
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        2,
+        1,
+        2,
+        2
+      ]
+    }
+  },
+  "fixed": {
+    "rfl": 3,
+    "simp": 7,
+    "intros; omega": 6,
+    "decide": 4,
+    "simp_all; omega": 4
+  },
+  "liveReplay": {
+    "compiler": "Lean (version 4.37.0-rc2, x86_64-unknown-linux-gnu, commit 97c12b4b3a30da846df0acb6ea9bedffa21428ea, Release)",
+    "attempts": 60,
+    "verified": 24,
+    "unavailable": 0
+  },
+  "pairedVsRotation": {
+    "mean": 0.20833333333333334,
+    "sd": 0.6580053301400783,
+    "approximate95CI": [
+      -0.06956393732699342,
+      0.48623060399366014
+    ],
+    "wins": 8,
+    "ties": 13,
+    "losses": 3
+  }
+}

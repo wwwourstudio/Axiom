@@ -5,6 +5,7 @@ import {mkdtempSync,writeFileSync,rmSync} from 'node:fs';
 import {tmpdir} from 'node:os';
 import {join} from 'node:path';
 import {createHash} from 'node:crypto';
+import {pathToFileURL} from 'node:url';
 const PIN='4.37.0-rc2',REV='97c12b4b3a30da846df0acb6ea9bedffa21428ea';
 const tasks=Object.freeze([
  ['nat-add-zero','Nat','∀ n : Nat, n + 0 = n'],
@@ -52,19 +53,24 @@ function attempt(task,tactic,lean,dir,version){
  const start=performance.now(),r=launch(lean,[path],dir),output=(r.stdout||'')+'\n'+(r.stderr||''),axioms=axiomAudit(output);
  return {id:task.id,family:task.family,split:task.split,statement:task.statement,tactic,status:r.status===0&&!r.error&&axioms!==null?'verified':r.error?'unavailable':'rejected',axioms:r.status===0?axioms:null,sourceHash:digest(source),statementHash:digest(task.statement),compiler:version,ms:Math.round(performance.now()-start),diagnostic:output.trim().slice(0,600)};
 }
-export function execute({lean='lean',id,benchmark=false}={}){
+export const listTasks=()=>tasks;
+export function execute({lean='lean',id,benchmark=false,order=tactics}={}){
+ if(!Array.isArray(order)||order.length!==tactics.length||new Set(order).size!==tactics.length||order.some(t=>!tactics.includes(t)))throw Error('Invalid tactic order');
  const dir=mkdtempSync(join(tmpdir(),'axiom-proof-'));
  try{
   const version=compiler(lean,dir);
   const selected=benchmark&&!id?tasks:tasks.filter(t=>t.id===id);
   if(!selected.length)throw Error('Unknown task ID; use --list.');
   const attempts=[];
-  for(const task of selected)for(const tactic of tactics){const r=attempt(task,tactic,lean,dir,version);attempts.push(r);if(!benchmark&&r.status==='verified')break;}
+  for(const task of selected)for(const tactic of order){const r=attempt(task,tactic,lean,dir,version);attempts.push(r);if(!benchmark&&r.status==='verified')break;}
   return {version,taskCount:selected.length,checkedAttempts:attempts.length,verifiedAttempts:attempts.filter(x=>x.status==='verified').length,solved:new Set(attempts.filter(x=>x.status==='verified').map(x=>x.id)).size,attempts};
  }finally{rmSync(dir,{recursive:true,force:true});}
 }
+if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href){
 if(process.argv.includes('--list'))console.log(JSON.stringify(tasks,null,2));
 else if(process.argv.includes('--bench')||process.argv.includes('--task')){
  try{const i=process.argv.indexOf('--task');const r=execute({id:i>=0?process.argv[i+1]:undefined,benchmark:process.argv.includes('--bench'),lean:process.env.AXIOM_LEAN_BIN||'lean'});console.log(JSON.stringify(r,null,2));if(!r.solved)process.exitCode=1;}
  catch(e){console.error(String(e.message||e));process.exitCode=2;}
+}
+
 }

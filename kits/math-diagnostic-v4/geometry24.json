@@ -1,0 +1,170 @@
+[
+  {
+    "id": "geo-translation-2",
+    "family": "translation",
+    "statement": "∀ x y u v : Int, ((x+2)-(u+2))^2+((y-2)-(v-2))^2 = (x-u)^2+(y-v)^2",
+    "reference": "intros; grind",
+    "split": "fresh"
+  },
+  {
+    "id": "geo-rotation-2",
+    "family": "rotation",
+    "statement": "∀ x y u v : Int, ((-(y-2))-(-(v-2)))^2+((x+2)-(u+2))^2 = (x-u)^2+(y-v)^2",
+    "reference": "intros; grind",
+    "split": "fresh"
+  },
+  {
+    "id": "geo-scale-2",
+    "family": "scale",
+    "statement": "∀ x y u v : Int, (2*(x-u))^2+(2*(y-v))^2 = 2^2*((x-u)^2+(y-v)^2)",
+    "reference": "intros; grind",
+    "split": "fresh"
+  },
+  {
+    "id": "geo-midpoint-2",
+    "family": "midpoint",
+    "statement": "∀ x y u v m n : Int, 2*m = x+u+2*2 → 2*n = y+v-2*2 → (m-2-x)^2+(n+2-y)^2 = (u-m+2)^2+(v-n-2)^2",
+    "reference": "intros; grind",
+    "split": "fresh"
+  },
+  {
+    "id": "geo-determinant-2",
+    "family": "determinant",
+    "statement": "∀ x y u v a b : Int, ((x+2)-(a+2))*((v-2)-(b-2))-((y-2)-(b-2))*((u+2)-(a+2)) = (x-a)*(v-b)-(y-b)*(u-a)",
+    "reference": "intros; grind",
+    "split": "fresh"
+  },
+  {
+    "id": "geo-orthogonality-2",
+    "family": "orthogonality",
+    "statement": "∀ x y u v : Int, x*u+y*v=0 → (x+2*u)^2+(y+2*v)^2=x^2+y^2+2^2*(u^2+v^2)",
+    "reference": "intros; grind",
+    "split": "fresh"
+  },
+  {
+    "id": "geo-translation-3",
+    "family": "translation",
+    "statement": "∀ x y u v : Int, ((x+3)-(u+3))^2+((y-3)-(v-3))^2 = (x-u)^2+(y-v)^2",
+    "reference": "intros; grind",
+    "split": "fresh"
+  },
+  {
+    "id": "geo-rotation-3",
+    "family": "rotation",
+    "statement": "∀ x y u v : Int, ((-(y-3))-(-(v-3)))^2+((x+3)-(u+3))^2 = (x-u)^2+(y-v)^2",
+    "reference": "intros; grind",
+    "split": "fresh"
+  },
+  {
+    "id": "geo-scale-3",
+    "family": "scale",
+    "statement": "∀ x y u v : Int, (3*(x-u))^2+(3*(y-v))^2 = 3^2*((x-u)^2+(y-v)^2)",
+    "reference": "intros; grind",
+    "split": "fresh"
+  },
+  {
+    "id": "geo-midpoint-3",
+    "family": "midpoint",
+    "statement": "∀ x y u v m n : Int, 2*m = x+u+2*3 → 2*n = y+v-2*3 → (m-3-x)^2+(n+3-y)^2 = (u-m+3)^2+(v-n-3)^2",
+    "reference": "intros; grind",
+    "split": "fresh"
+  },
+  {
+    "id": "geo-determinant-3",
+    "family": "determinant",
+    "statement": "∀ x y u v a b : Int, ((x+3)-(a+3))*((v-3)-(b-3))-((y-3)-(b-3))*((u+3)-(a+3)) = (x-a)*(v-b)-(y-b)*(u-a)",
+    "reference": "intros; grind",
+    "split": "fresh"
+  },
+  {
+    "id": "geo-orthogonality-3",
+    "family": "orthogonality",
+    "statement": "∀ x y u v : Int, x*u+y*v=0 → (x+3*u)^2+(y+3*v)^2=x^2+y^2+3^2*(u^2+v^2)",
+    "reference": "intros; grind",
+    "split": "fresh"
+  },
+  {
+    "id": "geo-translation-5",
+    "family": "translation",
+    "statement": "∀ x y u v : Int, ((x+5)-(u+5))^2+((y-5)-(v-5))^2 = (x-u)^2+(y-v)^2",
+    "reference": "intros; grind",
+    "split": "fresh"
+  },
+  {
+    "id": "geo-rotation-5",
+    "family": "rotation",
+    "statement": "∀ x y u v : Int, ((-(y-5))-(-(v-5)))^2+((x+5)-(u+5))^2 = (x-u)^2+(y-v)^2",
+    "reference": "intros; grind",
+    "split": "fresh"
+  },
+  {
+    "id": "geo-scale-5",
+    "family": "scale",
+    "statement": "∀ x y u v : Int, (5*(x-u))^2+(5*(y-v))^2 = 5^2*((x-u)^2+(y-v)^2)",
+    "reference": "intros; grind",
+    "split": "fresh"
+  },
+  {
+    "id": "geo-midpoint-5",
+    "family": "midpoint",
+    "statement": "∀ x y u v m n : Int, 2*m = x+u+2*5 → 2*n = y+v-2*5 → (m-5-x)^2+(n+5-y)^2 = (u-m+5)^2+(v-n-5)^2",
+    "reference": "intros; grind",
+    "split": "fresh"
+  },
+  {
+    "id": "geo-determinant-5",
+    "family": "determinant",
+    "statement": "∀ x y u v a b : Int, ((x+5)-(a+5))*((v-5)-(b-5))-((y-5)-(b-5))*((u+5)-(a+5)) = (x-a)*(v-b)-(y-b)*(u-a)",
+    "reference": "intros; grind",
+    "split": "fresh"
+  },
+  {
+    "id": "geo-orthogonality-5",
+    "family": "orthogonality",
+    "statement": "∀ x y u v : Int, x*u+y*v=0 → (x+5*u)^2+(y+5*v)^2=x^2+y^2+5^2*(u^2+v^2)",
+    "reference": "intros; grind",
+    "split": "fresh"
+  },
+  {
+    "id": "geo-translation-7",
+    "family": "translation",
+    "statement": "∀ x y u v : Int, ((x+7)-(u+7))^2+((y-7)-(v-7))^2 = (x-u)^2+(y-v)^2",
+    "reference": "intros; grind",
+    "split": "fresh"
+  },
+  {
+    "id": "geo-rotation-7",
+    "family": "rotation",
+    "statement": "∀ x y u v : Int, ((-(y-7))-(-(v-7)))^2+((x+7)-(u+7))^2 = (x-u)^2+(y-v)^2",
+    "reference": "intros; grind",
+    "split": "fresh"
+  },
+  {
+    "id": "geo-scale-7",
+    "family": "scale",
+    "statement": "∀ x y u v : Int, (7*(x-u))^2+(7*(y-v))^2 = 7^2*((x-u)^2+(y-v)^2)",
+    "reference": "intros; grind",
+    "split": "fresh"
+  },
+  {
+    "id": "geo-midpoint-7",
+    "family": "midpoint",
+    "statement": "∀ x y u v m n : Int, 2*m = x+u+2*7 → 2*n = y+v-2*7 → (m-7-x)^2+(n+7-y)^2 = (u-m+7)^2+(v-n-7)^2",
+    "reference": "intros; grind",
+    "split": "fresh"
+  },
+  {
+    "id": "geo-determinant-7",
+    "family": "determinant",
+    "statement": "∀ x y u v a b : Int, ((x+7)-(a+7))*((v-7)-(b-7))-((y-7)-(b-7))*((u+7)-(a+7)) = (x-a)*(v-b)-(y-b)*(u-a)",
+    "reference": "intros; grind",
+    "split": "fresh"
+  },
+  {
+    "id": "geo-orthogonality-7",
+    "family": "orthogonality",
+    "statement": "∀ x y u v : Int, x*u+y*v=0 → (x+7*u)^2+(y+7*v)^2=x^2+y^2+7^2*(u^2+v^2)",
+    "reference": "intros; grind",
+    "split": "fresh"
+  }
+]

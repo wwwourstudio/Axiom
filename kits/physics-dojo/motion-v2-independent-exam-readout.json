@@ -1,0 +1,77 @@
+{
+  "fresh": true,
+  "frozenCandidate": true,
+  "modelSource": "957a7f3be411899836a561c6ef6e0ab5611f1e8f",
+  "renderer": "ANGLE Apple M1 Metal",
+  "datasetSha256": "4f1ad64367a82d8da7833da121e8ccb18374462fbd4620b61c327955f2549dfb",
+  "worlds": 50,
+  "frames": 1800,
+  "transitions": 1690,
+  "persistence": 0.007457549337151248,
+  "velocity": 0.005334738974523208,
+  "candidate": 0.004861907297334837,
+  "perKind": [
+    {
+      "kind": "cloth",
+      "n": 170,
+      "persistence": 0.0033935589299556954,
+      "candidate": 0.003810258776435732
+    },
+    {
+      "kind": "ballDrop",
+      "n": 170,
+      "persistence": 0.01974706455910867,
+      "candidate": 0.012472406968545279
+    },
+    {
+      "kind": "pendulum",
+      "n": 170,
+      "persistence": 0.0034895170361049573,
+      "candidate": 0.0026073856087616442
+    },
+    {
+      "kind": "spring",
+      "n": 170,
+      "persistence": 0.004112835856229839,
+      "candidate": 0.0026930336201120572
+    },
+    {
+      "kind": "collision",
+      "n": 170,
+      "persistence": 0.0029997428860697073,
+      "candidate": 0.0024812312528133384
+    },
+    {
+      "kind": "particles",
+      "n": 170,
+      "persistence": 0.004071746216694797,
+      "candidate": 0.00405258078996336
+    },
+    {
+      "kind": "wind",
+      "n": 170,
+      "persistence": 0.0024304251241242963,
+      "candidate": 0.002274087005886929
+    },
+    {
+      "kind": "balloon",
+      "n": 160,
+      "persistence": 0.007976904362117714,
+      "candidate": 0.002722453093625305
+    },
+    {
+      "kind": "fluid",
+      "n": 170,
+      "persistence": 0.0020641442665046525,
+      "candidate": 0.0019304803047961228
+    },
+    {
+      "kind": "counterweight",
+      "n": 170,
+      "persistence": 0.005166310460081248,
+      "candidate": 0.003522376806962374
+    }
+  ],
+  "promotedProductionNeo": false,
+  "promotedProductionJEPA": false
+}

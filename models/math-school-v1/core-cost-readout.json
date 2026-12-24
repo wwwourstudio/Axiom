@@ -1,0 +1,188 @@
+{
+  "trainTasks": 30,
+  "seeds": 24,
+  "epochs": 120,
+  "gradientUpdates": 604800,
+  "trainingMs": 233.401726,
+  "evaluationMs": 6.093351999999982,
+  "baseDev": {
+    "first": 4,
+    "solved": 6,
+    "attempts": 8,
+    "cachedMs": 6989
+  },
+  "devChoices": [
+    {
+      "threshold": 0,
+      "first": 5.625,
+      "solved": 6,
+      "attempts": 6.375,
+      "cachedMs": 3878.75
+    },
+    {
+      "threshold": 0.05,
+      "first": 5,
+      "solved": 6,
+      "attempts": 7,
+      "cachedMs": 5180
+    },
+    {
+      "threshold": 0.1,
+      "first": 4.666666666666667,
+      "solved": 6,
+      "attempts": 7.333333333333333,
+      "cachedMs": 5855.666666666667
+    },
+    {
+      "threshold": 0.2,
+      "first": 4,
+      "solved": 6,
+      "attempts": 8,
+      "cachedMs": 7227
+    },
+    {
+      "threshold": 0.35,
+      "first": 4,
+      "solved": 6,
+      "attempts": 8,
+      "cachedMs": 6989
+    },
+    {
+      "threshold": null,
+      "first": 4,
+      "solved": 6,
+      "attempts": 8,
+      "cachedMs": 6989
+    }
+  ],
+  "staticDevChoices": [
+    {
+      "action": "simp",
+      "first": 4,
+      "solved": 6,
+      "attempts": 8,
+      "cachedMs": 6989
+    },
+    {
+      "action": "exact?",
+      "first": 6,
+      "solved": 6,
+      "attempts": 6,
+      "cachedMs": 13296
+    },
+    {
+      "action": "grind",
+      "first": 6,
+      "solved": 6,
+      "attempts": 6,
+      "cachedMs": 3186
+    },
+    {
+      "action": "rfl",
+      "first": 0,
+      "solved": 6,
+      "attempts": 14,
+      "cachedMs": 10436
+    },
+    {
+      "action": "decide",
+      "first": 0,
+      "solved": 6,
+      "attempts": 14,
+      "cachedMs": 10219
+    },
+    {
+      "action": "intros; omega",
+      "first": 0,
+      "solved": 6,
+      "attempts": 14,
+      "cachedMs": 9924
+    },
+    {
+      "action": "simp_all; omega",
+      "first": 0,
+      "solved": 6,
+      "attempts": 14,
+      "cachedMs": 9730
+    }
+  ],
+  "bestStaticDev": {
+    "action": "grind",
+    "first": 6,
+    "solved": 6,
+    "attempts": 6,
+    "cachedMs": 3186
+  },
+  "threshold": 0,
+  "fixed": {
+    "first": 8,
+    "solved": 18,
+    "attempts": 28,
+    "cachedMs": 30863
+  },
+  "exactFirst": {
+    "first": 18,
+    "solved": 18,
+    "attempts": 18,
+    "cachedMs": 38987
+  },
+  "bestStatic": {
+    "first": 12,
+    "solved": 18,
+    "attempts": 30,
+    "cachedMs": 24958
+  },
+  "previousLearner": {
+    "first": 12,
+    "solved": 18,
+    "attempts": 36,
+    "cachedMs": 27750
+  },
+  "candidate": {
+    "first": 11.625,
+    "solved": 18,
+    "attempts": 29.375,
+    "cachedMs": 25243.208333333332
+  },
+  "firstSeed": {
+    "first": 12,
+    "solved": 18,
+    "attempts": 29,
+    "cachedMs": 24202
+  },
+  "actionsSelected": {
+    "rfl": 0,
+    "simp": 81,
+    "intros; omega": 0,
+    "decide": 0,
+    "simp_all; omega": 0,
+    "exact?": 0,
+    "grind": 351
+  },
+  "perTaskMeanSavingsMs": [
+    -444,
+    -40,
+    2039,
+    -484,
+    -529,
+    53,
+    -31,
+    -68,
+    0,
+    16,
+    0,
+    0,
+    -769,
+    1886.6666666666667,
+    54,
+    2181,
+    -496,
+    2251.125
+  ],
+  "approx95TaskSavingsIntervalMs": [
+    -190.19398349651482,
+    814.6152797928112
+  ],
+  "meanSavingsPerTaskMs": 312.21064814814815,
+  "freshDataSha256": "af72491eb7ec6bba27ad8683f9e746a5ad9052f10fbeca3d788b62316babbbfd"
+}

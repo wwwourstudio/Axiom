@@ -1,5 +1,7 @@
 # Axiom
 
+**Qualification correction:** See [current qualification ledger](QUALIFICATION_STATUS.md). Teacher-guided files are not independent Neo passes; the qualification sequence has been restarted with frozen learner-only exams.
+
 A private, Lean-first research agent library. One JEPA curriculum teacher is the intended evolving model; independent Lean kernel verification is the release authority. No pretrained weights or general web text in the base training corpus.
 
 ## Current status

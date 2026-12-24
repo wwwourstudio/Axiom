@@ -1,0 +1,702 @@
+[
+  {
+    "id": "chain-add-constant-2",
+    "family": "add-constant",
+    "split": "train",
+    "statement": "∀ (f g : ℝ → ℝ) (x a b : ℝ), HasDerivAt f a (g x) → HasDerivAt g b x → HasDerivAt (fun t => f (g t) + 2) (a*b) x",
+    "reference": "intro f g x a b hf hg; exact HasDerivAt.add_const 2 (hf.comp x hg)"
+  },
+  {
+    "id": "chain-sub-constant-2",
+    "family": "sub-constant",
+    "split": "train",
+    "statement": "∀ (f g : ℝ → ℝ) (x a b : ℝ), HasDerivAt f a (g x) → HasDerivAt g b x → HasDerivAt (fun t => f (g t) - 2) (a*b) x",
+    "reference": "intro f g x a b hf hg; exact HasDerivAt.sub_const 2 (hf.comp x hg)"
+  },
+  {
+    "id": "chain-mul-constant-2",
+    "family": "mul-constant",
+    "split": "train",
+    "statement": "∀ (f g : ℝ → ℝ) (x a b : ℝ), HasDerivAt f a (g x) → HasDerivAt g b x → HasDerivAt (fun t => f (g t) * 2) (a*b*2) x",
+    "reference": "intro f g x a b hf hg; exact (hf.comp x hg).mul_const 2"
+  },
+  {
+    "id": "chain-inner-shift-2",
+    "family": "inner-shift",
+    "split": "train",
+    "statement": "∀ (f g : ℝ → ℝ) (x a b : ℝ), HasDerivAt f a (g x+2) → HasDerivAt g b x → HasDerivAt (fun t => f (g t+2)) (a*b) x",
+    "reference": "intro f g x a b hf hg; exact hf.comp x (HasDerivAt.add_const 2 hg)"
+  },
+  {
+    "id": "chain-inner-scale-2",
+    "family": "inner-scale",
+    "split": "train",
+    "statement": "∀ (f g : ℝ → ℝ) (x a b : ℝ), HasDerivAt f a (g x*2) → HasDerivAt g b x → HasDerivAt (fun t => f (g t*2)) (a*(b*2)) x",
+    "reference": "intro f g x a b hf hg; exact hf.comp x (hg.mul_const 2)"
+  },
+  {
+    "id": "chain-add-constant-3",
+    "family": "add-constant",
+    "split": "train",
+    "statement": "∀ (f g : ℝ → ℝ) (x a b : ℝ), HasDerivAt f a (g x) → HasDerivAt g b x → HasDerivAt (fun t => f (g t) + 3) (a*b) x",
+    "reference": "intro f g x a b hf hg; exact HasDerivAt.add_const 3 (hf.comp x hg)"
+  },
+  {
+    "id": "chain-sub-constant-3",
+    "family": "sub-constant",
+    "split": "train",
+    "statement": "∀ (f g : ℝ → ℝ) (x a b : ℝ), HasDerivAt f a (g x) → HasDerivAt g b x → HasDerivAt (fun t => f (g t) - 3) (a*b) x",
+    "reference": "intro f g x a b hf hg; exact HasDerivAt.sub_const 3 (hf.comp x hg)"
+  },
+  {
+    "id": "chain-mul-constant-3",
+    "family": "mul-constant",
+    "split": "train",
+    "statement": "∀ (f g : ℝ → ℝ) (x a b : ℝ), HasDerivAt f a (g x) → HasDerivAt g b x → HasDerivAt (fun t => f (g t) * 3) (a*b*3) x",
+    "reference": "intro f g x a b hf hg; exact (hf.comp x hg).mul_const 3"
+  },
+  {
+    "id": "chain-inner-shift-3",
+    "family": "inner-shift",
+    "split": "train",
+    "statement": "∀ (f g : ℝ → ℝ) (x a b : ℝ), HasDerivAt f a (g x+3) → HasDerivAt g b x → HasDerivAt (fun t => f (g t+3)) (a*b) x",
+    "reference": "intro f g x a b hf hg; exact hf.comp x (HasDerivAt.add_const 3 hg)"
+  },
+  {
+    "id": "chain-inner-scale-3",
+    "family": "inner-scale",
+    "split": "train",
+    "statement": "∀ (f g : ℝ → ℝ) (x a b : ℝ), HasDerivAt f a (g x*3) → HasDerivAt g b x → HasDerivAt (fun t => f (g t*3)) (a*(b*3)) x",
+    "reference": "intro f g x a b hf hg; exact hf.comp x (hg.mul_const 3)"
+  },
+  {
+    "id": "chain-add-constant-4",
+    "family": "add-constant",
+    "split": "train",
+    "statement": "∀ (f g : ℝ → ℝ) (x a b : ℝ), HasDerivAt f a (g x) → HasDerivAt g b x → HasDerivAt (fun t => f (g t) + 4) (a*b) x",
+    "reference": "intro f g x a b hf hg; exact HasDerivAt.add_const 4 (hf.comp x hg)"
+  },
+  {
+    "id": "chain-sub-constant-4",
+    "family": "sub-constant",
+    "split": "train",
+    "statement": "∀ (f g : ℝ → ℝ) (x a b : ℝ), HasDerivAt f a (g x) → HasDerivAt g b x → HasDerivAt (fun t => f (g t) - 4) (a*b) x",
+    "reference": "intro f g x a b hf hg; exact HasDerivAt.sub_const 4 (hf.comp x hg)"
+  },
+  {
+    "id": "chain-mul-constant-4",
+    "family": "mul-constant",
+    "split": "train",
+    "statement": "∀ (f g : ℝ → ℝ) (x a b : ℝ), HasDerivAt f a (g x) → HasDerivAt g b x → HasDerivAt (fun t => f (g t) * 4) (a*b*4) x",
+    "reference": "intro f g x a b hf hg; exact (hf.comp x hg).mul_const 4"
+  },
+  {
+    "id": "chain-inner-shift-4",
+    "family": "inner-shift",
+    "split": "train",
+    "statement": "∀ (f g : ℝ → ℝ) (x a b : ℝ), HasDerivAt f a (g x+4) → HasDerivAt g b x → HasDerivAt (fun t => f (g t+4)) (a*b) x",
+    "reference": "intro f g x a b hf hg; exact hf.comp x (HasDerivAt.add_const 4 hg)"
+  },
+  {
+    "id": "chain-inner-scale-4",
+    "family": "inner-scale",
+    "split": "train",
+    "statement": "∀ (f g : ℝ → ℝ) (x a b : ℝ), HasDerivAt f a (g x*4) → HasDerivAt g b x → HasDerivAt (fun t => f (g t*4)) (a*(b*4)) x",
+    "reference": "intro f g x a b hf hg; exact hf.comp x (hg.mul_const 4)"
+  },
+  {
+    "id": "chain-add-constant-5",
+    "family": "add-constant",
+    "split": "train",
+    "statement": "∀ (f g : ℝ → ℝ) (x a b : ℝ), HasDerivAt f a (g x) → HasDerivAt g b x → HasDerivAt (fun t => f (g t) + 5) (a*b) x",
+    "reference": "intro f g x a b hf hg; exact HasDerivAt.add_const 5 (hf.comp x hg)"
+  },
+  {
+    "id": "chain-sub-constant-5",
+    "family": "sub-constant",
+    "split": "train",
+    "statement": "∀ (f g : ℝ → ℝ) (x a b : ℝ), HasDerivAt f a (g x) → HasDerivAt g b x → HasDerivAt (fun t => f (g t) - 5) (a*b) x",
+    "reference": "intro f g x a b hf hg; exact HasDerivAt.sub_const 5 (hf.comp x hg)"
+  },
+  {
+    "id": "chain-mul-constant-5",
+    "family": "mul-constant",
+    "split": "train",
+    "statement": "∀ (f g : ℝ → ℝ) (x a b : ℝ), HasDerivAt f a (g x) → HasDerivAt g b x → HasDerivAt (fun t => f (g t) * 5) (a*b*5) x",
+    "reference": "intro f g x a b hf hg; exact (hf.comp x hg).mul_const 5"
+  },
+  {
+    "id": "chain-inner-shift-5",
+    "family": "inner-shift",
+    "split": "train",
+    "statement": "∀ (f g : ℝ → ℝ) (x a b : ℝ), HasDerivAt f a (g x+5) → HasDerivAt g b x → HasDerivAt (fun t => f (g t+5)) (a*b) x",
+    "reference": "intro f g x a b hf hg; exact hf.comp x (HasDerivAt.add_const 5 hg)"
+  },
+  {
+    "id": "chain-inner-scale-5",
+    "family": "inner-scale",
+    "split": "train",
+    "statement": "∀ (f g : ℝ → ℝ) (x a b : ℝ), HasDerivAt f a (g x*5) → HasDerivAt g b x → HasDerivAt (fun t => f (g t*5)) (a*(b*5)) x",
+    "reference": "intro f g x a b hf hg; exact hf.comp x (hg.mul_const 5)"
+  },
+  {
+    "id": "chain-add-constant-6",
+    "family": "add-constant",
+    "split": "train",
+    "statement": "∀ (f g : ℝ → ℝ) (x a b : ℝ), HasDerivAt f a (g x) → HasDerivAt g b x → HasDerivAt (fun t => f (g t) + 6) (a*b) x",
+    "reference": "intro f g x a b hf hg; exact HasDerivAt.add_const 6 (hf.comp x hg)"
+  },
+  {
+    "id": "chain-sub-constant-6",
+    "family": "sub-constant",
+    "split": "train",
+    "statement": "∀ (f g : ℝ → ℝ) (x a b : ℝ), HasDerivAt f a (g x) → HasDerivAt g b x → HasDerivAt (fun t => f (g t) - 6) (a*b) x",
+    "reference": "intro f g x a b hf hg; exact HasDerivAt.sub_const 6 (hf.comp x hg)"
+  },
+  {
+    "id": "chain-mul-constant-6",
+    "family": "mul-constant",
+    "split": "train",
+    "statement": "∀ (f g : ℝ → ℝ) (x a b : ℝ), HasDerivAt f a (g x) → HasDerivAt g b x → HasDerivAt (fun t => f (g t) * 6) (a*b*6) x",
+    "reference": "intro f g x a b hf hg; exact (hf.comp x hg).mul_const 6"
+  },
+  {
+    "id": "chain-inner-shift-6",
+    "family": "inner-shift",
+    "split": "train",
+    "statement": "∀ (f g : ℝ → ℝ) (x a b : ℝ), HasDerivAt f a (g x+6) → HasDerivAt g b x → HasDerivAt (fun t => f (g t+6)) (a*b) x",
+    "reference": "intro f g x a b hf hg; exact hf.comp x (HasDerivAt.add_const 6 hg)"
+  },
+  {
+    "id": "chain-inner-scale-6",
+    "family": "inner-scale",
+    "split": "train",
+    "statement": "∀ (f g : ℝ → ℝ) (x a b : ℝ), HasDerivAt f a (g x*6) → HasDerivAt g b x → HasDerivAt (fun t => f (g t*6)) (a*(b*6)) x",
+    "reference": "intro f g x a b hf hg; exact hf.comp x (hg.mul_const 6)"
+  },
+  {
+    "id": "chain-add-constant-7",
+    "family": "add-constant",
+    "split": "train",
+    "statement": "∀ (f g : ℝ → ℝ) (x a b : ℝ), HasDerivAt f a (g x) → HasDerivAt g b x → HasDerivAt (fun t => f (g t) + 7) (a*b) x",
+    "reference": "intro f g x a b hf hg; exact HasDerivAt.add_const 7 (hf.comp x hg)"
+  },
+  {
+    "id": "chain-sub-constant-7",
+    "family": "sub-constant",
+    "split": "train",
+    "statement": "∀ (f g : ℝ → ℝ) (x a b : ℝ), HasDerivAt f a (g x) → HasDerivAt g b x → HasDerivAt (fun t => f (g t) - 7) (a*b) x",
+    "reference": "intro f g x a b hf hg; exact HasDerivAt.sub_const 7 (hf.comp x hg)"
+  },
+  {
+    "id": "chain-mul-constant-7",
+    "family": "mul-constant",
+    "split": "train",
+    "statement": "∀ (f g : ℝ → ℝ) (x a b : ℝ), HasDerivAt f a (g x) → HasDerivAt g b x → HasDerivAt (fun t => f (g t) * 7) (a*b*7) x",
+    "reference": "intro f g x a b hf hg; exact (hf.comp x hg).mul_const 7"
+  },
+  {
+    "id": "chain-inner-shift-7",
+    "family": "inner-shift",
+    "split": "train",
+    "statement": "∀ (f g : ℝ → ℝ) (x a b : ℝ), HasDerivAt f a (g x+7) → HasDerivAt g b x → HasDerivAt (fun t => f (g t+7)) (a*b) x",
+    "reference": "intro f g x a b hf hg; exact hf.comp x (HasDerivAt.add_const 7 hg)"
+  },
+  {
+    "id": "chain-inner-scale-7",
+    "family": "inner-scale",
+    "split": "train",
+    "statement": "∀ (f g : ℝ → ℝ) (x a b : ℝ), HasDerivAt f a (g x*7) → HasDerivAt g b x → HasDerivAt (fun t => f (g t*7)) (a*(b*7)) x",
+    "reference": "intro f g x a b hf hg; exact hf.comp x (hg.mul_const 7)"
+  },
+  {
+    "id": "chain-add-constant-8",
+    "family": "add-constant",
+    "split": "train",
+    "statement": "∀ (f g : ℝ → ℝ) (x a b : ℝ), HasDerivAt f a (g x) → HasDerivAt g b x → HasDerivAt (fun t => f (g t) + 8) (a*b) x",
+    "reference": "intro f g x a b hf hg; exact HasDerivAt.add_const 8 (hf.comp x hg)"
+  },
+  {
+    "id": "chain-sub-constant-8",
+    "family": "sub-constant",
+    "split": "train",
+    "statement": "∀ (f g : ℝ → ℝ) (x a b : ℝ), HasDerivAt f a (g x) → HasDerivAt g b x → HasDerivAt (fun t => f (g t) - 8) (a*b) x",
+    "reference": "intro f g x a b hf hg; exact HasDerivAt.sub_const 8 (hf.comp x hg)"
+  },
+  {
+    "id": "chain-mul-constant-8",
+    "family": "mul-constant",
+    "split": "train",
+    "statement": "∀ (f g : ℝ → ℝ) (x a b : ℝ), HasDerivAt f a (g x) → HasDerivAt g b x → HasDerivAt (fun t => f (g t) * 8) (a*b*8) x",
+    "reference": "intro f g x a b hf hg; exact (hf.comp x hg).mul_const 8"
+  },
+  {
+    "id": "chain-inner-shift-8",
+    "family": "inner-shift",
+    "split": "train",
+    "statement": "∀ (f g : ℝ → ℝ) (x a b : ℝ), HasDerivAt f a (g x+8) → HasDerivAt g b x → HasDerivAt (fun t => f (g t+8)) (a*b) x",
+    "reference": "intro f g x a b hf hg; exact hf.comp x (HasDerivAt.add_const 8 hg)"
+  },
+  {
+    "id": "chain-inner-scale-8",
+    "family": "inner-scale",
+    "split": "train",
+    "statement": "∀ (f g : ℝ → ℝ) (x a b : ℝ), HasDerivAt f a (g x*8) → HasDerivAt g b x → HasDerivAt (fun t => f (g t*8)) (a*(b*8)) x",
+    "reference": "intro f g x a b hf hg; exact hf.comp x (hg.mul_const 8)"
+  },
+  {
+    "id": "chain-add-constant-9",
+    "family": "add-constant",
+    "split": "train",
+    "statement": "∀ (f g : ℝ → ℝ) (x a b : ℝ), HasDerivAt f a (g x) → HasDerivAt g b x → HasDerivAt (fun t => f (g t) + 9) (a*b) x",
+    "reference": "intro f g x a b hf hg; exact HasDerivAt.add_const 9 (hf.comp x hg)"
+  },
+  {
+    "id": "chain-sub-constant-9",
+    "family": "sub-constant",
+    "split": "train",
+    "statement": "∀ (f g : ℝ → ℝ) (x a b : ℝ), HasDerivAt f a (g x) → HasDerivAt g b x → HasDerivAt (fun t => f (g t) - 9) (a*b) x",
+    "reference": "intro f g x a b hf hg; exact HasDerivAt.sub_const 9 (hf.comp x hg)"
+  },
+  {
+    "id": "chain-mul-constant-9",
+    "family": "mul-constant",
+    "split": "train",
+    "statement": "∀ (f g : ℝ → ℝ) (x a b : ℝ), HasDerivAt f a (g x) → HasDerivAt g b x → HasDerivAt (fun t => f (g t) * 9) (a*b*9) x",
+    "reference": "intro f g x a b hf hg; exact (hf.comp x hg).mul_const 9"
+  },
+  {
+    "id": "chain-inner-shift-9",
+    "family": "inner-shift",
+    "split": "train",
+    "statement": "∀ (f g : ℝ → ℝ) (x a b : ℝ), HasDerivAt f a (g x+9) → HasDerivAt g b x → HasDerivAt (fun t => f (g t+9)) (a*b) x",
+    "reference": "intro f g x a b hf hg; exact hf.comp x (HasDerivAt.add_const 9 hg)"
+  },
+  {
+    "id": "chain-inner-scale-9",
+    "family": "inner-scale",
+    "split": "train",
+    "statement": "∀ (f g : ℝ → ℝ) (x a b : ℝ), HasDerivAt f a (g x*9) → HasDerivAt g b x → HasDerivAt (fun t => f (g t*9)) (a*(b*9)) x",
+    "reference": "intro f g x a b hf hg; exact hf.comp x (hg.mul_const 9)"
+  },
+  {
+    "id": "chain-add-constant-10",
+    "family": "add-constant",
+    "split": "train",
+    "statement": "∀ (f g : ℝ → ℝ) (x a b : ℝ), HasDerivAt f a (g x) → HasDerivAt g b x → HasDerivAt (fun t => f (g t) + 10) (a*b) x",
+    "reference": "intro f g x a b hf hg; exact HasDerivAt.add_const 10 (hf.comp x hg)"
+  },
+  {
+    "id": "chain-sub-constant-10",
+    "family": "sub-constant",
+    "split": "train",
+    "statement": "∀ (f g : ℝ → ℝ) (x a b : ℝ), HasDerivAt f a (g x) → HasDerivAt g b x → HasDerivAt (fun t => f (g t) - 10) (a*b) x",
+    "reference": "intro f g x a b hf hg; exact HasDerivAt.sub_const 10 (hf.comp x hg)"
+  },
+  {
+    "id": "chain-mul-constant-10",
+    "family": "mul-constant",
+    "split": "train",
+    "statement": "∀ (f g : ℝ → ℝ) (x a b : ℝ), HasDerivAt f a (g x) → HasDerivAt g b x → HasDerivAt (fun t => f (g t) * 10) (a*b*10) x",
+    "reference": "intro f g x a b hf hg; exact (hf.comp x hg).mul_const 10"
+  },
+  {
+    "id": "chain-inner-shift-10",
+    "family": "inner-shift",
+    "split": "train",
+    "statement": "∀ (f g : ℝ → ℝ) (x a b : ℝ), HasDerivAt f a (g x+10) → HasDerivAt g b x → HasDerivAt (fun t => f (g t+10)) (a*b) x",
+    "reference": "intro f g x a b hf hg; exact hf.comp x (HasDerivAt.add_const 10 hg)"
+  },
+  {
+    "id": "chain-inner-scale-10",
+    "family": "inner-scale",
+    "split": "train",
+    "statement": "∀ (f g : ℝ → ℝ) (x a b : ℝ), HasDerivAt f a (g x*10) → HasDerivAt g b x → HasDerivAt (fun t => f (g t*10)) (a*(b*10)) x",
+    "reference": "intro f g x a b hf hg; exact hf.comp x (hg.mul_const 10)"
+  },
+  {
+    "id": "chain-add-constant-11",
+    "family": "add-constant",
+    "split": "train",
+    "statement": "∀ (f g : ℝ → ℝ) (x a b : ℝ), HasDerivAt f a (g x) → HasDerivAt g b x → HasDerivAt (fun t => f (g t) + 11) (a*b) x",
+    "reference": "intro f g x a b hf hg; exact HasDerivAt.add_const 11 (hf.comp x hg)"
+  },
+  {
+    "id": "chain-sub-constant-11",
+    "family": "sub-constant",
+    "split": "train",
+    "statement": "∀ (f g : ℝ → ℝ) (x a b : ℝ), HasDerivAt f a (g x) → HasDerivAt g b x → HasDerivAt (fun t => f (g t) - 11) (a*b) x",
+    "reference": "intro f g x a b hf hg; exact HasDerivAt.sub_const 11 (hf.comp x hg)"
+  },
+  {
+    "id": "chain-mul-constant-11",
+    "family": "mul-constant",
+    "split": "train",
+    "statement": "∀ (f g : ℝ → ℝ) (x a b : ℝ), HasDerivAt f a (g x) → HasDerivAt g b x → HasDerivAt (fun t => f (g t) * 11) (a*b*11) x",
+    "reference": "intro f g x a b hf hg; exact (hf.comp x hg).mul_const 11"
+  },
+  {
+    "id": "chain-inner-shift-11",
+    "family": "inner-shift",
+    "split": "train",
+    "statement": "∀ (f g : ℝ → ℝ) (x a b : ℝ), HasDerivAt f a (g x+11) → HasDerivAt g b x → HasDerivAt (fun t => f (g t+11)) (a*b) x",
+    "reference": "intro f g x a b hf hg; exact hf.comp x (HasDerivAt.add_const 11 hg)"
+  },
+  {
+    "id": "chain-inner-scale-11",
+    "family": "inner-scale",
+    "split": "train",
+    "statement": "∀ (f g : ℝ → ℝ) (x a b : ℝ), HasDerivAt f a (g x*11) → HasDerivAt g b x → HasDerivAt (fun t => f (g t*11)) (a*(b*11)) x",
+    "reference": "intro f g x a b hf hg; exact hf.comp x (hg.mul_const 11)"
+  },
+  {
+    "id": "chain-add-constant-12",
+    "family": "add-constant",
+    "split": "train",
+    "statement": "∀ (f g : ℝ → ℝ) (x a b : ℝ), HasDerivAt f a (g x) → HasDerivAt g b x → HasDerivAt (fun t => f (g t) + 12) (a*b) x",
+    "reference": "intro f g x a b hf hg; exact HasDerivAt.add_const 12 (hf.comp x hg)"
+  },
+  {
+    "id": "chain-sub-constant-12",
+    "family": "sub-constant",
+    "split": "train",
+    "statement": "∀ (f g : ℝ → ℝ) (x a b : ℝ), HasDerivAt f a (g x) → HasDerivAt g b x → HasDerivAt (fun t => f (g t) - 12) (a*b) x",
+    "reference": "intro f g x a b hf hg; exact HasDerivAt.sub_const 12 (hf.comp x hg)"
+  },
+  {
+    "id": "chain-mul-constant-12",
+    "family": "mul-constant",
+    "split": "train",
+    "statement": "∀ (f g : ℝ → ℝ) (x a b : ℝ), HasDerivAt f a (g x) → HasDerivAt g b x → HasDerivAt (fun t => f (g t) * 12) (a*b*12) x",
+    "reference": "intro f g x a b hf hg; exact (hf.comp x hg).mul_const 12"
+  },
+  {
+    "id": "chain-inner-shift-12",
+    "family": "inner-shift",
+    "split": "train",
+    "statement": "∀ (f g : ℝ → ℝ) (x a b : ℝ), HasDerivAt f a (g x+12) → HasDerivAt g b x → HasDerivAt (fun t => f (g t+12)) (a*b) x",
+    "reference": "intro f g x a b hf hg; exact hf.comp x (HasDerivAt.add_const 12 hg)"
+  },
+  {
+    "id": "chain-inner-scale-12",
+    "family": "inner-scale",
+    "split": "train",
+    "statement": "∀ (f g : ℝ → ℝ) (x a b : ℝ), HasDerivAt f a (g x*12) → HasDerivAt g b x → HasDerivAt (fun t => f (g t*12)) (a*(b*12)) x",
+    "reference": "intro f g x a b hf hg; exact hf.comp x (hg.mul_const 12)"
+  },
+  {
+    "id": "chain-add-constant-13",
+    "family": "add-constant",
+    "split": "train",
+    "statement": "∀ (f g : ℝ → ℝ) (x a b : ℝ), HasDerivAt f a (g x) → HasDerivAt g b x → HasDerivAt (fun t => f (g t) + 13) (a*b) x",
+    "reference": "intro f g x a b hf hg; exact HasDerivAt.add_const 13 (hf.comp x hg)"
+  },
+  {
+    "id": "chain-sub-constant-13",
+    "family": "sub-constant",
+    "split": "train",
+    "statement": "∀ (f g : ℝ → ℝ) (x a b : ℝ), HasDerivAt f a (g x) → HasDerivAt g b x → HasDerivAt (fun t => f (g t) - 13) (a*b) x",
+    "reference": "intro f g x a b hf hg; exact HasDerivAt.sub_const 13 (hf.comp x hg)"
+  },
+  {
+    "id": "chain-mul-constant-13",
+    "family": "mul-constant",
+    "split": "train",
+    "statement": "∀ (f g : ℝ → ℝ) (x a b : ℝ), HasDerivAt f a (g x) → HasDerivAt g b x → HasDerivAt (fun t => f (g t) * 13) (a*b*13) x",
+    "reference": "intro f g x a b hf hg; exact (hf.comp x hg).mul_const 13"
+  },
+  {
+    "id": "chain-inner-shift-13",
+    "family": "inner-shift",
+    "split": "train",
+    "statement": "∀ (f g : ℝ → ℝ) (x a b : ℝ), HasDerivAt f a (g x+13) → HasDerivAt g b x → HasDerivAt (fun t => f (g t+13)) (a*b) x",
+    "reference": "intro f g x a b hf hg; exact hf.comp x (HasDerivAt.add_const 13 hg)"
+  },
+  {
+    "id": "chain-inner-scale-13",
+    "family": "inner-scale",
+    "split": "train",
+    "statement": "∀ (f g : ℝ → ℝ) (x a b : ℝ), HasDerivAt f a (g x*13) → HasDerivAt g b x → HasDerivAt (fun t => f (g t*13)) (a*(b*13)) x",
+    "reference": "intro f g x a b hf hg; exact hf.comp x (hg.mul_const 13)"
+  },
+  {
+    "id": "chain-add-constant-14",
+    "family": "add-constant",
+    "split": "validation",
+    "statement": "∀ (f g : ℝ → ℝ) (x a b : ℝ), HasDerivAt f a (g x) → HasDerivAt g b x → HasDerivAt (fun t => f (g t) + 14) (a*b) x",
+    "reference": "intro f g x a b hf hg; exact HasDerivAt.add_const 14 (hf.comp x hg)"
+  },
+  {
+    "id": "chain-sub-constant-14",
+    "family": "sub-constant",
+    "split": "validation",
+    "statement": "∀ (f g : ℝ → ℝ) (x a b : ℝ), HasDerivAt f a (g x) → HasDerivAt g b x → HasDerivAt (fun t => f (g t) - 14) (a*b) x",
+    "reference": "intro f g x a b hf hg; exact HasDerivAt.sub_const 14 (hf.comp x hg)"
+  },
+  {
+    "id": "chain-mul-constant-14",
+    "family": "mul-constant",
+    "split": "validation",
+    "statement": "∀ (f g : ℝ → ℝ) (x a b : ℝ), HasDerivAt f a (g x) → HasDerivAt g b x → HasDerivAt (fun t => f (g t) * 14) (a*b*14) x",
+    "reference": "intro f g x a b hf hg; exact (hf.comp x hg).mul_const 14"
+  },
+  {
+    "id": "chain-inner-shift-14",
+    "family": "inner-shift",
+    "split": "validation",
+    "statement": "∀ (f g : ℝ → ℝ) (x a b : ℝ), HasDerivAt f a (g x+14) → HasDerivAt g b x → HasDerivAt (fun t => f (g t+14)) (a*b) x",
+    "reference": "intro f g x a b hf hg; exact hf.comp x (HasDerivAt.add_const 14 hg)"
+  },
+  {
+    "id": "chain-inner-scale-14",
+    "family": "inner-scale",
+    "split": "validation",
+    "statement": "∀ (f g : ℝ → ℝ) (x a b : ℝ), HasDerivAt f a (g x*14) → HasDerivAt g b x → HasDerivAt (fun t => f (g t*14)) (a*(b*14)) x",
+    "reference": "intro f g x a b hf hg; exact hf.comp x (hg.mul_const 14)"
+  },
+  {
+    "id": "chain-add-constant-15",
+    "family": "add-constant",
+    "split": "validation",
+    "statement": "∀ (f g : ℝ → ℝ) (x a b : ℝ), HasDerivAt f a (g x) → HasDerivAt g b x → HasDerivAt (fun t => f (g t) + 15) (a*b) x",
+    "reference": "intro f g x a b hf hg; exact HasDerivAt.add_const 15 (hf.comp x hg)"
+  },
+  {
+    "id": "chain-sub-constant-15",
+    "family": "sub-constant",
+    "split": "validation",
+    "statement": "∀ (f g : ℝ → ℝ) (x a b : ℝ), HasDerivAt f a (g x) → HasDerivAt g b x → HasDerivAt (fun t => f (g t) - 15) (a*b) x",
+    "reference": "intro f g x a b hf hg; exact HasDerivAt.sub_const 15 (hf.comp x hg)"
+  },
+  {
+    "id": "chain-mul-constant-15",
+    "family": "mul-constant",
+    "split": "validation",
+    "statement": "∀ (f g : ℝ → ℝ) (x a b : ℝ), HasDerivAt f a (g x) → HasDerivAt g b x → HasDerivAt (fun t => f (g t) * 15) (a*b*15) x",
+    "reference": "intro f g x a b hf hg; exact (hf.comp x hg).mul_const 15"
+  },
+  {
+    "id": "chain-inner-shift-15",
+    "family": "inner-shift",
+    "split": "validation",
+    "statement": "∀ (f g : ℝ → ℝ) (x a b : ℝ), HasDerivAt f a (g x+15) → HasDerivAt g b x → HasDerivAt (fun t => f (g t+15)) (a*b) x",
+    "reference": "intro f g x a b hf hg; exact hf.comp x (HasDerivAt.add_const 15 hg)"
+  },
+  {
+    "id": "chain-inner-scale-15",
+    "family": "inner-scale",
+    "split": "validation",
+    "statement": "∀ (f g : ℝ → ℝ) (x a b : ℝ), HasDerivAt f a (g x*15) → HasDerivAt g b x → HasDerivAt (fun t => f (g t*15)) (a*(b*15)) x",
+    "reference": "intro f g x a b hf hg; exact hf.comp x (hg.mul_const 15)"
+  },
+  {
+    "id": "chain-add-constant-16",
+    "family": "add-constant",
+    "split": "validation",
+    "statement": "∀ (f g : ℝ → ℝ) (x a b : ℝ), HasDerivAt f a (g x) → HasDerivAt g b x → HasDerivAt (fun t => f (g t) + 16) (a*b) x",
+    "reference": "intro f g x a b hf hg; exact HasDerivAt.add_const 16 (hf.comp x hg)"
+  },
+  {
+    "id": "chain-sub-constant-16",
+    "family": "sub-constant",
+    "split": "validation",
+    "statement": "∀ (f g : ℝ → ℝ) (x a b : ℝ), HasDerivAt f a (g x) → HasDerivAt g b x → HasDerivAt (fun t => f (g t) - 16) (a*b) x",
+    "reference": "intro f g x a b hf hg; exact HasDerivAt.sub_const 16 (hf.comp x hg)"
+  },
+  {
+    "id": "chain-mul-constant-16",
+    "family": "mul-constant",
+    "split": "validation",
+    "statement": "∀ (f g : ℝ → ℝ) (x a b : ℝ), HasDerivAt f a (g x) → HasDerivAt g b x → HasDerivAt (fun t => f (g t) * 16) (a*b*16) x",
+    "reference": "intro f g x a b hf hg; exact (hf.comp x hg).mul_const 16"
+  },
+  {
+    "id": "chain-inner-shift-16",
+    "family": "inner-shift",
+    "split": "validation",
+    "statement": "∀ (f g : ℝ → ℝ) (x a b : ℝ), HasDerivAt f a (g x+16) → HasDerivAt g b x → HasDerivAt (fun t => f (g t+16)) (a*b) x",
+    "reference": "intro f g x a b hf hg; exact hf.comp x (HasDerivAt.add_const 16 hg)"
+  },
+  {
+    "id": "chain-inner-scale-16",
+    "family": "inner-scale",
+    "split": "validation",
+    "statement": "∀ (f g : ℝ → ℝ) (x a b : ℝ), HasDerivAt f a (g x*16) → HasDerivAt g b x → HasDerivAt (fun t => f (g t*16)) (a*(b*16)) x",
+    "reference": "intro f g x a b hf hg; exact hf.comp x (hg.mul_const 16)"
+  },
+  {
+    "id": "chain-add-constant-17",
+    "family": "add-constant",
+    "split": "validation",
+    "statement": "∀ (f g : ℝ → ℝ) (x a b : ℝ), HasDerivAt f a (g x) → HasDerivAt g b x → HasDerivAt (fun t => f (g t) + 17) (a*b) x",
+    "reference": "intro f g x a b hf hg; exact HasDerivAt.add_const 17 (hf.comp x hg)"
+  },
+  {
+    "id": "chain-sub-constant-17",
+    "family": "sub-constant",
+    "split": "validation",
+    "statement": "∀ (f g : ℝ → ℝ) (x a b : ℝ), HasDerivAt f a (g x) → HasDerivAt g b x → HasDerivAt (fun t => f (g t) - 17) (a*b) x",
+    "reference": "intro f g x a b hf hg; exact HasDerivAt.sub_const 17 (hf.comp x hg)"
+  },
+  {
+    "id": "chain-mul-constant-17",
+    "family": "mul-constant",
+    "split": "validation",
+    "statement": "∀ (f g : ℝ → ℝ) (x a b : ℝ), HasDerivAt f a (g x) → HasDerivAt g b x → HasDerivAt (fun t => f (g t) * 17) (a*b*17) x",
+    "reference": "intro f g x a b hf hg; exact (hf.comp x hg).mul_const 17"
+  },
+  {
+    "id": "chain-inner-shift-17",
+    "family": "inner-shift",
+    "split": "validation",
+    "statement": "∀ (f g : ℝ → ℝ) (x a b : ℝ), HasDerivAt f a (g x+17) → HasDerivAt g b x → HasDerivAt (fun t => f (g t+17)) (a*b) x",
+    "reference": "intro f g x a b hf hg; exact hf.comp x (HasDerivAt.add_const 17 hg)"
+  },
+  {
+    "id": "chain-inner-scale-17",
+    "family": "inner-scale",
+    "split": "validation",
+    "statement": "∀ (f g : ℝ → ℝ) (x a b : ℝ), HasDerivAt f a (g x*17) → HasDerivAt g b x → HasDerivAt (fun t => f (g t*17)) (a*(b*17)) x",
+    "reference": "intro f g x a b hf hg; exact hf.comp x (hg.mul_const 17)"
+  },
+  {
+    "id": "chain-add-constant-18",
+    "family": "add-constant",
+    "split": "test",
+    "statement": "∀ (f g : ℝ → ℝ) (x a b : ℝ), HasDerivAt f a (g x) → HasDerivAt g b x → HasDerivAt (fun t => f (g t) + 18) (a*b) x",
+    "reference": "intro f g x a b hf hg; exact HasDerivAt.add_const 18 (hf.comp x hg)"
+  },
+  {
+    "id": "chain-sub-constant-18",
+    "family": "sub-constant",
+    "split": "test",
+    "statement": "∀ (f g : ℝ → ℝ) (x a b : ℝ), HasDerivAt f a (g x) → HasDerivAt g b x → HasDerivAt (fun t => f (g t) - 18) (a*b) x",
+    "reference": "intro f g x a b hf hg; exact HasDerivAt.sub_const 18 (hf.comp x hg)"
+  },
+  {
+    "id": "chain-mul-constant-18",
+    "family": "mul-constant",
+    "split": "test",
+    "statement": "∀ (f g : ℝ → ℝ) (x a b : ℝ), HasDerivAt f a (g x) → HasDerivAt g b x → HasDerivAt (fun t => f (g t) * 18) (a*b*18) x",
+    "reference": "intro f g x a b hf hg; exact (hf.comp x hg).mul_const 18"
+  },
+  {
+    "id": "chain-inner-shift-18",
+    "family": "inner-shift",
+    "split": "test",
+    "statement": "∀ (f g : ℝ → ℝ) (x a b : ℝ), HasDerivAt f a (g x+18) → HasDerivAt g b x → HasDerivAt (fun t => f (g t+18)) (a*b) x",
+    "reference": "intro f g x a b hf hg; exact hf.comp x (HasDerivAt.add_const 18 hg)"
+  },
+  {
+    "id": "chain-inner-scale-18",
+    "family": "inner-scale",
+    "split": "test",
+    "statement": "∀ (f g : ℝ → ℝ) (x a b : ℝ), HasDerivAt f a (g x*18) → HasDerivAt g b x → HasDerivAt (fun t => f (g t*18)) (a*(b*18)) x",
+    "reference": "intro f g x a b hf hg; exact hf.comp x (hg.mul_const 18)"
+  },
+  {
+    "id": "chain-add-constant-19",
+    "family": "add-constant",
+    "split": "test",
+    "statement": "∀ (f g : ℝ → ℝ) (x a b : ℝ), HasDerivAt f a (g x) → HasDerivAt g b x → HasDerivAt (fun t => f (g t) + 19) (a*b) x",
+    "reference": "intro f g x a b hf hg; exact HasDerivAt.add_const 19 (hf.comp x hg)"
+  },
+  {
+    "id": "chain-sub-constant-19",
+    "family": "sub-constant",
+    "split": "test",
+    "statement": "∀ (f g : ℝ → ℝ) (x a b : ℝ), HasDerivAt f a (g x) → HasDerivAt g b x → HasDerivAt (fun t => f (g t) - 19) (a*b) x",
+    "reference": "intro f g x a b hf hg; exact HasDerivAt.sub_const 19 (hf.comp x hg)"
+  },
+  {
+    "id": "chain-mul-constant-19",
+    "family": "mul-constant",
+    "split": "test",
+    "statement": "∀ (f g : ℝ → ℝ) (x a b : ℝ), HasDerivAt f a (g x) → HasDerivAt g b x → HasDerivAt (fun t => f (g t) * 19) (a*b*19) x",
+    "reference": "intro f g x a b hf hg; exact (hf.comp x hg).mul_const 19"
+  },
+  {
+    "id": "chain-inner-shift-19",
+    "family": "inner-shift",
+    "split": "test",
+    "statement": "∀ (f g : ℝ → ℝ) (x a b : ℝ), HasDerivAt f a (g x+19) → HasDerivAt g b x → HasDerivAt (fun t => f (g t+19)) (a*b) x",
+    "reference": "intro f g x a b hf hg; exact hf.comp x (HasDerivAt.add_const 19 hg)"
+  },
+  {
+    "id": "chain-inner-scale-19",
+    "family": "inner-scale",
+    "split": "test",
+    "statement": "∀ (f g : ℝ → ℝ) (x a b : ℝ), HasDerivAt f a (g x*19) → HasDerivAt g b x → HasDerivAt (fun t => f (g t*19)) (a*(b*19)) x",
+    "reference": "intro f g x a b hf hg; exact hf.comp x (hg.mul_const 19)"
+  },
+  {
+    "id": "chain-add-constant-20",
+    "family": "add-constant",
+    "split": "test",
+    "statement": "∀ (f g : ℝ → ℝ) (x a b : ℝ), HasDerivAt f a (g x) → HasDerivAt g b x → HasDerivAt (fun t => f (g t) + 20) (a*b) x",
+    "reference": "intro f g x a b hf hg; exact HasDerivAt.add_const 20 (hf.comp x hg)"
+  },
+  {
+    "id": "chain-sub-constant-20",
+    "family": "sub-constant",
+    "split": "test",
+    "statement": "∀ (f g : ℝ → ℝ) (x a b : ℝ), HasDerivAt f a (g x) → HasDerivAt g b x → HasDerivAt (fun t => f (g t) - 20) (a*b) x",
+    "reference": "intro f g x a b hf hg; exact HasDerivAt.sub_const 20 (hf.comp x hg)"
+  },
+  {
+    "id": "chain-mul-constant-20",
+    "family": "mul-constant",
+    "split": "test",
+    "statement": "∀ (f g : ℝ → ℝ) (x a b : ℝ), HasDerivAt f a (g x) → HasDerivAt g b x → HasDerivAt (fun t => f (g t) * 20) (a*b*20) x",
+    "reference": "intro f g x a b hf hg; exact (hf.comp x hg).mul_const 20"
+  },
+  {
+    "id": "chain-inner-shift-20",
+    "family": "inner-shift",
+    "split": "test",
+    "statement": "∀ (f g : ℝ → ℝ) (x a b : ℝ), HasDerivAt f a (g x+20) → HasDerivAt g b x → HasDerivAt (fun t => f (g t+20)) (a*b) x",
+    "reference": "intro f g x a b hf hg; exact hf.comp x (HasDerivAt.add_const 20 hg)"
+  },
+  {
+    "id": "chain-inner-scale-20",
+    "family": "inner-scale",
+    "split": "test",
+    "statement": "∀ (f g : ℝ → ℝ) (x a b : ℝ), HasDerivAt f a (g x*20) → HasDerivAt g b x → HasDerivAt (fun t => f (g t*20)) (a*(b*20)) x",
+    "reference": "intro f g x a b hf hg; exact hf.comp x (hg.mul_const 20)"
+  },
+  {
+    "id": "chain-add-constant-21",
+    "family": "add-constant",
+    "split": "test",
+    "statement": "∀ (f g : ℝ → ℝ) (x a b : ℝ), HasDerivAt f a (g x) → HasDerivAt g b x → HasDerivAt (fun t => f (g t) + 21) (a*b) x",
+    "reference": "intro f g x a b hf hg; exact HasDerivAt.add_const 21 (hf.comp x hg)"
+  },
+  {
+    "id": "chain-sub-constant-21",
+    "family": "sub-constant",
+    "split": "test",
+    "statement": "∀ (f g : ℝ → ℝ) (x a b : ℝ), HasDerivAt f a (g x) → HasDerivAt g b x → HasDerivAt (fun t => f (g t) - 21) (a*b) x",
+    "reference": "intro f g x a b hf hg; exact HasDerivAt.sub_const 21 (hf.comp x hg)"
+  },
+  {
+    "id": "chain-mul-constant-21",
+    "family": "mul-constant",
+    "split": "test",
+    "statement": "∀ (f g : ℝ → ℝ) (x a b : ℝ), HasDerivAt f a (g x) → HasDerivAt g b x → HasDerivAt (fun t => f (g t) * 21) (a*b*21) x",
+    "reference": "intro f g x a b hf hg; exact (hf.comp x hg).mul_const 21"
+  },
+  {
+    "id": "chain-inner-shift-21",
+    "family": "inner-shift",
+    "split": "test",
+    "statement": "∀ (f g : ℝ → ℝ) (x a b : ℝ), HasDerivAt f a (g x+21) → HasDerivAt g b x → HasDerivAt (fun t => f (g t+21)) (a*b) x",
+    "reference": "intro f g x a b hf hg; exact hf.comp x (HasDerivAt.add_const 21 hg)"
+  },
+  {
+    "id": "chain-inner-scale-21",
+    "family": "inner-scale",
+    "split": "test",
+    "statement": "∀ (f g : ℝ → ℝ) (x a b : ℝ), HasDerivAt f a (g x*21) → HasDerivAt g b x → HasDerivAt (fun t => f (g t*21)) (a*(b*21)) x",
+    "reference": "intro f g x a b hf hg; exact hf.comp x (hg.mul_const 21)"
+  }
+]

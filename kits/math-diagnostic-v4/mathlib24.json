@@ -1,0 +1,170 @@
+[
+  {
+    "id": "mathlib-01",
+    "family": "matrix",
+    "statement": "∀ A B C : Matrix (Fin 3) (Fin 3) ℝ, (A*B*C).det = A.det*B.det*C.det",
+    "reference": "intros; simp [Matrix.det_mul]",
+    "split": "fresh"
+  },
+  {
+    "id": "mathlib-02",
+    "family": "matrix",
+    "statement": "∀ A B : Matrix (Fin 3) (Fin 3) ℝ, (A*B).det = (B*A).det",
+    "reference": "intros; simp [Matrix.det_mul,mul_comm]",
+    "split": "fresh"
+  },
+  {
+    "id": "mathlib-03",
+    "family": "matrix",
+    "statement": "∀ A B : Matrix (Fin 3) (Fin 3) ℝ, (A.transpose*B.transpose).det = A.det*B.det",
+    "reference": "intros; simp [Matrix.det_mul,Matrix.det_transpose]",
+    "split": "fresh"
+  },
+  {
+    "id": "mathlib-04",
+    "family": "matrix",
+    "statement": "∀ A : Matrix (Fin 3) (Fin 3) ℝ, (A*A.transpose).det = A.det^2",
+    "reference": "intros; simp [Matrix.det_mul,Matrix.det_transpose,pow_two]",
+    "split": "fresh"
+  },
+  {
+    "id": "mathlib-05",
+    "family": "matrix",
+    "statement": "∀ A B : Matrix (Fin 3) (Fin 3) ℝ, (A*B*A).det = A.det^2*B.det",
+    "reference": "intros; simp [Matrix.det_mul,pow_two,mul_assoc,mul_comm,mul_left_comm]",
+    "split": "fresh"
+  },
+  {
+    "id": "mathlib-06",
+    "family": "matrix",
+    "statement": "∀ A B : Matrix (Fin 3) (Fin 3) ℝ, (A*B).transpose.det = A.det*B.det",
+    "reference": "intros; simp [Matrix.det_mul, Matrix.det_transpose]",
+    "split": "fresh"
+  },
+  {
+    "id": "mathlib-07",
+    "family": "matrix",
+    "statement": "∀ A : Matrix (Fin 3) (Fin 3) ℝ, (A*1).det = A.det",
+    "reference": "intros; simp",
+    "split": "fresh"
+  },
+  {
+    "id": "mathlib-08",
+    "family": "matrix",
+    "statement": "∀ A B C : Matrix (Fin 3) (Fin 3) ℝ, A.det = 0 → (B*A*C).det = 0",
+    "reference": "intro A B C h; simp [Matrix.det_mul,h]",
+    "split": "fresh"
+  },
+  {
+    "id": "mathlib-09",
+    "family": "matrix",
+    "statement": "∀ A B : Matrix (Fin 3) (Fin 3) ℝ, (A*B).det = 0 → A.det = 0 ∨ B.det = 0",
+    "reference": "intro A B h; rw [Matrix.det_mul] at h; exact mul_eq_zero.mp h",
+    "split": "fresh"
+  },
+  {
+    "id": "mathlib-10",
+    "family": "matrix",
+    "statement": "∀ A B : Matrix (Fin 3) (Fin 3) ℝ, A.det ≠ 0 → B.det ≠ 0 → (A*B).det ≠ 0",
+    "reference": "intro A B ha hb; rw [Matrix.det_mul]; exact mul_ne_zero ha hb",
+    "split": "fresh"
+  },
+  {
+    "id": "mathlib-11",
+    "family": "matrix",
+    "statement": "∀ A B C : Matrix (Fin 3) (Fin 3) ℝ, (A.transpose*B*C.transpose).det = A.det*B.det*C.det",
+    "reference": "intros; simp [Matrix.det_mul, Matrix.det_transpose]",
+    "split": "fresh"
+  },
+  {
+    "id": "mathlib-12",
+    "family": "matrix",
+    "statement": "∀ A B : Matrix (Fin 3) (Fin 3) ℝ, A.det = B.det → (A*A.transpose).det = (B*B.transpose).det",
+    "reference": "intro A B h; simp [Matrix.det_mul,Matrix.det_transpose,h]",
+    "split": "fresh"
+  },
+  {
+    "id": "mathlib-13",
+    "family": "calculus",
+    "statement": "∀ (f g : ℝ → ℝ) (x a b : ℝ), HasDerivAt f a x → HasDerivAt g b x → HasDerivAt (f+g) (a+b) x",
+    "reference": "intro f g x a b hf hg; exact hf.add hg",
+    "split": "fresh"
+  },
+  {
+    "id": "mathlib-14",
+    "family": "calculus",
+    "statement": "∀ (f g : ℝ → ℝ) (x a b : ℝ), HasDerivAt f a x → HasDerivAt g b x → HasDerivAt (f-g) (a-b) x",
+    "reference": "intro f g x a b hf hg; exact hf.sub hg",
+    "split": "fresh"
+  },
+  {
+    "id": "mathlib-15",
+    "family": "calculus",
+    "statement": "∀ (f : ℝ → ℝ) (x a : ℝ), HasDerivAt f a x → HasDerivAt (-f) (-a) x",
+    "reference": "intro f x a h; exact h.neg",
+    "split": "fresh"
+  },
+  {
+    "id": "mathlib-16",
+    "family": "calculus",
+    "statement": "∀ (f g : ℝ → ℝ) (x a b : ℝ), HasDerivAt f a x → HasDerivAt g b x → HasDerivAt (f*g) (a*g x+f x*b) x",
+    "reference": "intro f g x a b hf hg; exact hf.mul hg",
+    "split": "fresh"
+  },
+  {
+    "id": "mathlib-17",
+    "family": "calculus",
+    "statement": "∀ (f : ℝ → ℝ) (x a : ℝ), HasDerivAt f a x → HasDerivAt (f^3) (3*f x^2*a) x",
+    "reference": "intro f x a h; simpa using h.pow 3",
+    "split": "fresh"
+  },
+  {
+    "id": "mathlib-18",
+    "family": "calculus",
+    "statement": "∀ (f g : ℝ → ℝ) (x a b : ℝ), HasDerivAt f a x → HasDerivAt g b (f x) → HasDerivAt (g ∘ f) (b*a) x",
+    "reference": "intro f g x a b hf hg; exact hg.comp x hf",
+    "split": "fresh"
+  },
+  {
+    "id": "mathlib-19",
+    "family": "calculus",
+    "statement": "∀ (f : ℝ → ℝ) (x a : ℝ), HasDerivAt f a x → ContinuousAt f x ∧ DifferentiableAt ℝ f x",
+    "reference": "intro f x a h; exact ⟨h.continuousAt,h.differentiableAt⟩",
+    "split": "fresh"
+  },
+  {
+    "id": "mathlib-20",
+    "family": "calculus",
+    "statement": "∀ (f : ℝ → ℝ) (x a b : ℝ), HasDerivAt f a x → HasDerivAt f b x → a=b",
+    "reference": "intro f x a b ha hb; exact ha.deriv.symm.trans hb.deriv",
+    "split": "fresh"
+  },
+  {
+    "id": "mathlib-21",
+    "family": "calculus",
+    "statement": "∀ (f g : ℝ → ℝ) (x a b : ℝ), HasDerivAt f a x → HasDerivAt g b (f x) → ContinuousAt (g ∘ f) x",
+    "reference": "intro f g x a b hf hg; exact hg.continuousAt.comp hf.continuousAt",
+    "split": "fresh"
+  },
+  {
+    "id": "mathlib-22",
+    "family": "calculus",
+    "statement": "∀ (f g : ℝ → ℝ) (x a b : ℝ), HasDerivAt f a x → HasDerivAt g b x → deriv (f*g) x = a*g x+f x*b",
+    "reference": "intro f g x a b hf hg; exact (hf.mul hg).deriv",
+    "split": "fresh"
+  },
+  {
+    "id": "mathlib-23",
+    "family": "calculus",
+    "statement": "∀ (f g h : ℝ → ℝ) (x a b c : ℝ), HasDerivAt f a x → HasDerivAt g b x → HasDerivAt h c x → HasDerivAt (f+g+h) (a+b+c) x",
+    "reference": "intro f g h x a b c hf hg hh; exact (hf.add hg).add hh",
+    "split": "fresh"
+  },
+  {
+    "id": "mathlib-24",
+    "family": "calculus",
+    "statement": "∀ (f : ℝ → ℝ) (x a : ℝ), HasDerivAt f a x → deriv f x = a ∧ ContinuousAt f x",
+    "reference": "intro f x a h; exact ⟨h.deriv,h.continuousAt⟩",
+    "split": "fresh"
+  }
+]

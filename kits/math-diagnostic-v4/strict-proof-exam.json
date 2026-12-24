@@ -1,0 +1,152 @@
+[
+  {
+    "id": "strict-repeated-sum-103",
+    "family": "repeated-sum",
+    "statement": "∀ m n : Nat, m ∣ n → m ∣ (n+n)+n",
+    "split": "fresh"
+  },
+  {
+    "id": "strict-mixed-nested-103",
+    "family": "mixed-nested",
+    "statement": "∀ m n p : Nat, m ∣ n → m ∣ p → m ∣ (n+p)*103+n",
+    "split": "fresh"
+  },
+  {
+    "id": "strict-chain-103",
+    "family": "chain",
+    "statement": "∀ m n p q : Nat, n ∣ p → m ∣ n → p ∣ q → m ∣ 103*q",
+    "split": "fresh"
+  },
+  {
+    "id": "strict-right-product-103",
+    "family": "right-product",
+    "statement": "∀ m n p : Nat, m ∣ n → m ∣ p → m ∣ (n*103)+(p*104)",
+    "split": "fresh"
+  },
+  {
+    "id": "strict-left-product-103",
+    "family": "left-product",
+    "statement": "∀ m n p : Nat, m ∣ n → m ∣ p → m ∣ 103*(p+n)",
+    "split": "fresh"
+  },
+  {
+    "id": "strict-nested-deep-103",
+    "family": "nested-deep",
+    "statement": "∀ m n p q : Nat, m ∣ n → n ∣ p → p ∣ q → m ∣ (q+n)*103+m",
+    "split": "fresh"
+  },
+  {
+    "id": "strict-repeated-sum-109",
+    "family": "repeated-sum",
+    "statement": "∀ m n : Nat, m ∣ n → m ∣ n+n+n+n",
+    "split": "fresh"
+  },
+  {
+    "id": "strict-mixed-nested-109",
+    "family": "mixed-nested",
+    "statement": "∀ m n p : Nat, m ∣ n → m ∣ p → m ∣ (n+p)*109+n",
+    "split": "fresh"
+  },
+  {
+    "id": "strict-chain-109",
+    "family": "chain",
+    "statement": "∀ m n p q : Nat, n ∣ p → m ∣ n → p ∣ q → m ∣ 109*q",
+    "split": "fresh"
+  },
+  {
+    "id": "strict-right-product-109",
+    "family": "right-product",
+    "statement": "∀ m n p : Nat, m ∣ n → m ∣ p → m ∣ (n*109)+(p*110)",
+    "split": "fresh"
+  },
+  {
+    "id": "strict-left-product-109",
+    "family": "left-product",
+    "statement": "∀ m n p : Nat, m ∣ n → m ∣ p → m ∣ 109*(p+n)",
+    "split": "fresh"
+  },
+  {
+    "id": "strict-nested-deep-109",
+    "family": "nested-deep",
+    "statement": "∀ m n p q : Nat, m ∣ n → n ∣ p → p ∣ q → m ∣ (q+n)*109+m",
+    "split": "fresh"
+  },
+  {
+    "id": "strict-repeated-sum-127",
+    "family": "repeated-sum",
+    "statement": "∀ m n : Nat, m ∣ n → m ∣ n+n+n+n+n",
+    "split": "fresh"
+  },
+  {
+    "id": "strict-mixed-nested-127",
+    "family": "mixed-nested",
+    "statement": "∀ m n p : Nat, m ∣ n → m ∣ p → m ∣ (n+p)*127+n",
+    "split": "fresh"
+  },
+  {
+    "id": "strict-chain-127",
+    "family": "chain",
+    "statement": "∀ m n p q : Nat, n ∣ p → m ∣ n → p ∣ q → m ∣ 127*q",
+    "split": "fresh"
+  },
+  {
+    "id": "strict-right-product-127",
+    "family": "right-product",
+    "statement": "∀ m n p : Nat, m ∣ n → m ∣ p → m ∣ (n*127)+(p*128)",
+    "split": "fresh"
+  },
+  {
+    "id": "strict-left-product-127",
+    "family": "left-product",
+    "statement": "∀ m n p : Nat, m ∣ n → m ∣ p → m ∣ 127*(p+n)",
+    "split": "fresh"
+  },
+  {
+    "id": "strict-nested-deep-127",
+    "family": "nested-deep",
+    "statement": "∀ m n p q : Nat, m ∣ n → n ∣ p → p ∣ q → m ∣ (q+n)*127+m",
+    "split": "fresh"
+  },
+  {
+    "id": "strict-repeated-sum-149",
+    "family": "repeated-sum",
+    "statement": "∀ m n : Nat, m ∣ n → m ∣ n+n+n+n+n+n",
+    "split": "fresh"
+  },
+  {
+    "id": "strict-mixed-nested-149",
+    "family": "mixed-nested",
+    "statement": "∀ m n p : Nat, m ∣ n → m ∣ p → m ∣ (n+p)*149+n",
+    "split": "fresh"
+  },
+  {
+    "id": "strict-chain-149",
+    "family": "chain",
+    "statement": "∀ m n p q : Nat, n ∣ p → m ∣ n → p ∣ q → m ∣ 149*q",
+    "split": "fresh"
+  },
+  {
+    "id": "strict-right-product-149",
+    "family": "right-product",
+    "statement": "∀ m n p : Nat, m ∣ n → m ∣ p → m ∣ (n*149)+(p*150)",
+    "split": "fresh"
+  },
+  {
+    "id": "strict-left-product-149",
+    "family": "left-product",
+    "statement": "∀ m n p : Nat, m ∣ n → m ∣ p → m ∣ 149*(p+n)",
+    "split": "fresh"
+  },
+  {
+    "id": "strict-nested-deep-149",
+    "family": "nested-deep",
+    "statement": "∀ m n p q : Nat, m ∣ n → n ∣ p → p ∣ q → m ∣ (q+n)*149+m",
+    "split": "fresh"
+  },
+  {
+    "id": "strict-original-23",
+    "family": "repeated-sum",
+    "statement": "∀ a b : Nat, a ∣ b → a ∣ b+b",
+    "split": "retake"
+  }
+]

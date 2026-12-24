@@ -1,0 +1,1 @@
+const fs=require('fs'),{policy}=require('./score.cjs'),m=JSON.parse(fs.readFileSync('parent.json','utf8'));const tasks=JSON.parse(fs.readFileSync(process.argv[2],'utf8'));console.log(JSON.stringify(tasks.map(t=>({...t,route:policy(m,t)}))))

@@ -1,0 +1,165 @@
+[
+  {
+    "id": "L01_mul",
+    "signature": "{f g : ℝ → ℝ} {u v t : ℝ} (hf : HasDerivAt f u t) (hg : HasDerivAt g v t) : HasDerivAt (fun x => f x*g x) (u*g t+f t*v) t",
+    "deps": []
+  },
+  {
+    "id": "L02_sub",
+    "signature": "{f g : ℝ → ℝ} {u v t : ℝ} (hf : HasDerivAt f u t) (hg : HasDerivAt g v t) : HasDerivAt (fun x => f x-g x) (u-v) t",
+    "deps": []
+  },
+  {
+    "id": "L03_chain",
+    "signature": "{f g : ℝ → ℝ} {u v x : ℝ} (hf : HasDerivAt f u (g x)) (hg : HasDerivAt g v x) : HasDerivAt (fun t => f (g t)) (u*v) x",
+    "deps": []
+  },
+  {
+    "id": "L04_det2",
+    "signature": "(a b c d : ℝ) : Matrix.det !![a,b;c,d] = a*d-b*c",
+    "deps": []
+  },
+  {
+    "id": "L05_curve_eq",
+    "signature": "(a b c d : ℝ → ℝ) : curve a b c d = scalarDet a b c d",
+    "deps": [
+      "L04_det2"
+    ]
+  },
+  {
+    "id": "L06_diagonal",
+    "signature": "{a d : ℝ → ℝ} {a' d' t : ℝ} (ha : HasDerivAt a a' t) (hd : HasDerivAt d d' t) : HasDerivAt (fun x => a x*d x) (a'*d t+a t*d') t",
+    "deps": [
+      "L01_mul"
+    ]
+  },
+  {
+    "id": "L07_offdiagonal",
+    "signature": "{b c : ℝ → ℝ} {b' c' t : ℝ} (hb : HasDerivAt b b' t) (hc : HasDerivAt c c' t) : HasDerivAt (fun x => b x*c x) (b'*c t+b t*c') t",
+    "deps": [
+      "L01_mul"
+    ]
+  },
+  {
+    "id": "L08_scalar_deriv",
+    "signature": "{a b c d : ℝ → ℝ} {a' b' c' d' t : ℝ} (ha : HasDerivAt a a' t) (hb : HasDerivAt b b' t) (hc : HasDerivAt c c' t) (hd : HasDerivAt d d' t) : HasDerivAt (scalarDet a b c d) (slope a b c d a' b' c' d' t) t",
+    "deps": [
+      "L02_sub",
+      "L06_diagonal",
+      "L07_offdiagonal"
+    ]
+  },
+  {
+    "id": "L09_curve_deriv",
+    "signature": "{a b c d : ℝ → ℝ} {a' b' c' d' t : ℝ} (ha : HasDerivAt a a' t) (hb : HasDerivAt b b' t) (hc : HasDerivAt c c' t) (hd : HasDerivAt d d' t) : HasDerivAt (curve a b c d) (slope a b c d a' b' c' d' t) t",
+    "deps": [
+      "L05_curve_eq",
+      "L08_scalar_deriv"
+    ]
+  },
+  {
+    "id": "L10_product_eq",
+    "signature": "(a b c d e f g h : ℝ → ℝ) : detProd a b c d e f g h = (fun t => curve a b c d t*curve e f g h t)",
+    "deps": []
+  },
+  {
+    "id": "L11_scalar_product",
+    "signature": "{a b c d e f g h : ℝ → ℝ} {a' b' c' d' e' f' g' h' t : ℝ} (ha : HasDerivAt a a' t) (hb : HasDerivAt b b' t) (hc : HasDerivAt c c' t) (hd : HasDerivAt d d' t) (he : HasDerivAt e e' t) (hf : HasDerivAt f f' t) (hg : HasDerivAt g g' t) (hh : HasDerivAt h h' t) : HasDerivAt (fun t => curve a b c d t*curve e f g h t) (totalSlope a b c d e f g h a' b' c' d' e' f' g' h' t) t",
+    "deps": [
+      "L01_mul",
+      "L09_curve_deriv"
+    ]
+  },
+  {
+    "id": "L12_product_deriv",
+    "signature": "{a b c d e f g h : ℝ → ℝ} {a' b' c' d' e' f' g' h' t : ℝ} (ha : HasDerivAt a a' t) (hb : HasDerivAt b b' t) (hc : HasDerivAt c c' t) (hd : HasDerivAt d d' t) (he : HasDerivAt e e' t) (hf : HasDerivAt f f' t) (hg : HasDerivAt g g' t) (hh : HasDerivAt h h' t) : HasDerivAt (detProd a b c d e f g h) (totalSlope a b c d e f g h a' b' c' d' e' f' g' h' t) t",
+    "deps": [
+      "L10_product_eq",
+      "L11_scalar_product"
+    ]
+  },
+  {
+    "id": "L13_reparam_eq",
+    "signature": "(a b c d e f g h s : ℝ → ℝ) : (detProd a b c d e f g h ∘ s) = (fun t => detProd a b c d e f g h (s t))",
+    "deps": []
+  },
+  {
+    "id": "L14_reparam_deriv",
+    "signature": "{a b c d e f g h s : ℝ → ℝ} {a' b' c' d' e' f' g' h' s' x : ℝ} (ha : HasDerivAt a a' (s x)) (hb : HasDerivAt b b' (s x)) (hc : HasDerivAt c c' (s x)) (hd : HasDerivAt d d' (s x)) (he : HasDerivAt e e' (s x)) (hf : HasDerivAt f f' (s x)) (hg : HasDerivAt g g' (s x)) (hh : HasDerivAt h h' (s x)) (hs : HasDerivAt s s' x) : HasDerivAt (fun t => detProd a b c d e f g h (s t)) (totalSlope a b c d e f g h a' b' c' d' e' f' g' h' (s x)*s') x",
+    "deps": [
+      "L03_chain",
+      "L12_product_deriv",
+      "L13_reparam_eq"
+    ]
+  },
+  {
+    "id": "L15_unique",
+    "signature": "{f : ℝ → ℝ} {u v x : ℝ} (hu : HasDerivAt f u x) (hv : HasDerivAt f v x) : u=v",
+    "deps": []
+  },
+  {
+    "id": "L16_deriv_value",
+    "signature": "{f : ℝ → ℝ} {u x : ℝ} (hf : HasDerivAt f u x) : deriv f x=u",
+    "deps": []
+  },
+  {
+    "id": "L17_continuity",
+    "signature": "{f : ℝ → ℝ} {u x : ℝ} (hf : HasDerivAt f u x) : ContinuousAt f x",
+    "deps": []
+  },
+  {
+    "id": "L18_differentiable",
+    "signature": "{f : ℝ → ℝ} {u x : ℝ} (hf : HasDerivAt f u x) : DifferentiableAt ℝ f x",
+    "deps": []
+  },
+  {
+    "id": "L19_reparam_continuity",
+    "signature": "{a b c d e f g h s : ℝ → ℝ} {a' b' c' d' e' f' g' h' s' x : ℝ} (ha : HasDerivAt a a' (s x)) (hb : HasDerivAt b b' (s x)) (hc : HasDerivAt c c' (s x)) (hd : HasDerivAt d d' (s x)) (he : HasDerivAt e e' (s x)) (hf : HasDerivAt f f' (s x)) (hg : HasDerivAt g g' (s x)) (hh : HasDerivAt h h' (s x)) (hs : HasDerivAt s s' x) : ContinuousAt (fun t => detProd a b c d e f g h (s t)) x",
+    "deps": [
+      "L14_reparam_deriv",
+      "L17_continuity"
+    ]
+  },
+  {
+    "id": "L20_reparam_diff",
+    "signature": "{a b c d e f g h s : ℝ → ℝ} {a' b' c' d' e' f' g' h' s' x : ℝ} (ha : HasDerivAt a a' (s x)) (hb : HasDerivAt b b' (s x)) (hc : HasDerivAt c c' (s x)) (hd : HasDerivAt d d' (s x)) (he : HasDerivAt e e' (s x)) (hf : HasDerivAt f f' (s x)) (hg : HasDerivAt g g' (s x)) (hh : HasDerivAt h h' (s x)) (hs : HasDerivAt s s' x) : DifferentiableAt ℝ (fun t => detProd a b c d e f g h (s t)) x",
+    "deps": [
+      "L14_reparam_deriv",
+      "L18_differentiable"
+    ]
+  },
+  {
+    "id": "L21_reparam_value",
+    "signature": "{a b c d e f g h s : ℝ → ℝ} {a' b' c' d' e' f' g' h' s' x : ℝ} (ha : HasDerivAt a a' (s x)) (hb : HasDerivAt b b' (s x)) (hc : HasDerivAt c c' (s x)) (hd : HasDerivAt d d' (s x)) (he : HasDerivAt e e' (s x)) (hf : HasDerivAt f f' (s x)) (hg : HasDerivAt g g' (s x)) (hh : HasDerivAt h h' (s x)) (hs : HasDerivAt s s' x) : deriv (fun t => detProd a b c d e f g h (s t)) x = (totalSlope a b c d e f g h a' b' c' d' e' f' g' h' (s x)*s')",
+    "deps": [
+      "L14_reparam_deriv",
+      "L16_deriv_value"
+    ]
+  },
+  {
+    "id": "L22_reparam_unique",
+    "signature": "{a b c d e f g h s : ℝ → ℝ} {a' b' c' d' e' f' g' h' s' x : ℝ} (ha : HasDerivAt a a' (s x)) (hb : HasDerivAt b b' (s x)) (hc : HasDerivAt c c' (s x)) (hd : HasDerivAt d d' (s x)) (he : HasDerivAt e e' (s x)) (hf : HasDerivAt f f' (s x)) (hg : HasDerivAt g g' (s x)) (hh : HasDerivAt h h' (s x)) (hs : HasDerivAt s s' x) {q : ℝ} (hq : HasDerivAt (fun t => detProd a b c d e f g h (s t)) q x) : q = (totalSlope a b c d e f g h a' b' c' d' e' f' g' h' (s x)*s')",
+    "deps": [
+      "L14_reparam_deriv",
+      "L15_unique"
+    ]
+  },
+  {
+    "id": "L23_bundle",
+    "signature": "{a b c d e f g h s : ℝ → ℝ} {a' b' c' d' e' f' g' h' s' x : ℝ} (ha : HasDerivAt a a' (s x)) (hb : HasDerivAt b b' (s x)) (hc : HasDerivAt c c' (s x)) (hd : HasDerivAt d d' (s x)) (he : HasDerivAt e e' (s x)) (hf : HasDerivAt f f' (s x)) (hg : HasDerivAt g g' (s x)) (hh : HasDerivAt h h' (s x)) (hs : HasDerivAt s s' x) : HasDerivAt (fun t => detProd a b c d e f g h (s t)) (totalSlope a b c d e f g h a' b' c' d' e' f' g' h' (s x)*s') x ∧ deriv (fun t => detProd a b c d e f g h (s t)) x = (totalSlope a b c d e f g h a' b' c' d' e' f' g' h' (s x)*s') ∧ ContinuousAt (fun t => detProd a b c d e f g h (s t)) x ∧ DifferentiableAt ℝ (fun t => detProd a b c d e f g h (s t)) x",
+    "deps": [
+      "L14_reparam_deriv",
+      "L19_reparam_continuity",
+      "L20_reparam_diff",
+      "L21_reparam_value"
+    ]
+  },
+  {
+    "id": "L24_capstone",
+    "signature": "{a b c d e f g h s : ℝ → ℝ} {a' b' c' d' e' f' g' h' s' x : ℝ} (ha : HasDerivAt a a' (s x)) (hb : HasDerivAt b b' (s x)) (hc : HasDerivAt c c' (s x)) (hd : HasDerivAt d d' (s x)) (he : HasDerivAt e e' (s x)) (hf : HasDerivAt f f' (s x)) (hg : HasDerivAt g g' (s x)) (hh : HasDerivAt h h' (s x)) (hs : HasDerivAt s s' x) : (HasDerivAt (fun t => detProd a b c d e f g h (s t)) (totalSlope a b c d e f g h a' b' c' d' e' f' g' h' (s x)*s') x ∧ deriv (fun t => detProd a b c d e f g h (s t)) x = (totalSlope a b c d e f g h a' b' c' d' e' f' g' h' (s x)*s') ∧ ContinuousAt (fun t => detProd a b c d e f g h (s t)) x ∧ DifferentiableAt ℝ (fun t => detProd a b c d e f g h (s t)) x) ∧ (∀ q, HasDerivAt (fun t => detProd a b c d e f g h (s t)) q x → q = (totalSlope a b c d e f g h a' b' c' d' e' f' g' h' (s x)*s'))",
+    "deps": [
+      "L23_bundle",
+      "L22_reparam_unique"
+    ]
+  }
+]

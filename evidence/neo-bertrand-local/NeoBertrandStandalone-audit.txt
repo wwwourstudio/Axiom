@@ -1,0 +1,152 @@
+'neo_Q18a' depends on axioms: [propext, Classical.choice, Quot.sound]
+'neo_Q18b' depends on axioms: [propext, Classical.choice, Quot.sound]
+'neo_Q18c' depends on axioms: [propext, Classical.choice, Quot.sound]
+'neo_Q18d' depends on axioms: [propext, Classical.choice, Quot.sound]
+'neo_Q18e' depends on axioms: [propext, Classical.choice, Quot.sound]
+'neo_Q18f' depends on axioms: [propext, Classical.choice, Quot.sound]
+'neo_Q18g' depends on axioms: [propext, Classical.choice, Quot.sound]
+'neo_Q18' depends on axioms: [propext, Classical.choice, Quot.sound]
+'neo_Q19strictlog' depends on axioms: [propext, Classical.choice, Quot.sound]
+'neo_Q19log0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'neo_Q19subset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'neo_Q19convexdomain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'neo_Q19fun' depends on axioms: [propext, Classical.choice, Quot.sound]
+'neo_Q19nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'neo_Q19preimage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'neo_Q19strictsqrt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'neo_Q19sqrt1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'neo_Q19comp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'neo_Q19log' depends on axioms: [propext, Classical.choice, Quot.sound]
+'neo_Q19sqrtlog' depends on axioms: [propext, Classical.choice, Quot.sound]
+'neo_Q19sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'neo_Q19id' depends on axioms: [propext, Classical.choice, Quot.sound]
+'neo_Q19lin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'neo_Q19' depends on axioms: [propext, Classical.choice, Quot.sound]
+'neo_Q20sqrt18' depends on axioms: [propext, Classical.choice, Quot.sound]
+'neo_Q20log18' depends on axioms: [propext, Classical.choice, Quot.sound]
+'neo_Q20order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'neo_Q20sqrt512' depends on axioms: [propext, Classical.choice, Quot.sound]
+'neo_Q20log512' depends on axioms: [propext, Classical.choice, Quot.sound]
+'neo_Q20log4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'neo_Q20log2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'neo_Q20left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'neo_Q20log1024' depends on axioms: [propext, Classical.choice, Quot.sound]
+'neo_Q20right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'neo_Q20' depends on axioms: [propext, Classical.choice, Quot.sound]
+'neo_Q21domain18' depends on axioms: [propext, Classical.choice, Quot.sound]
+'neo_Q21domainX' depends on axioms: [propext, Classical.choice, Quot.sound]
+'neo_Q21order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'neo_Q21anchorCompare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'neo_Q21at512' depends on axioms: [propext, Classical.choice, Quot.sound]
+'neo_Q21tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'neo_Q21' depends on axioms: [propext, Classical.choice, Quot.sound]
+'neo_Q22pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'neo_Q22ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'neo_Q22exp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'neo_Q22prod' depends on axioms: [propext, Classical.choice, Quot.sound]
+'neo_Q22mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'neo_Q22real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'neo_Q22sqrt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'neo_Q22div' depends on axioms: [propext, Classical.choice, Quot.sound]
+'neo_Q22baseCast' depends on axioms: [propext, Classical.choice, Quot.sound]
+'neo_Q22base' depends on axioms: [propext, Classical.choice, Quot.sound]
+'neo_Q22sqrtBridge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'neo_Q22cast' depends on axioms: [propext, Classical.choice, Quot.sound]
+'neo_Q22castRhs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'neo_Q22realJoin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'neo_Q22natLift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'neo_Q22' depends on axioms: [propext, Classical.choice, Quot.sound]
+'neo_Q23_0prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+Try this:
+  [apply] (expose_names; exact Nat.lt_succ_of_le h_1)
+'neo_Q23_0less' does not depend on any axioms
+'neo_Q23_1prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+Try this:
+  [apply] (expose_names; exact Nat.le_mul_of_pos_right 2 h)
+'neo_Q23_0twice' does not depend on any axioms
+'neo_Q23_1less' depends on axioms: [propext, Classical.choice, Quot.sound]
+'neo_Q23_0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'neo_Q23_1twice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'neo_Q23_2prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+Try this:
+  [apply] (expose_names; exact Nat.lt_succ_of_le h_1)
+'neo_Q23_2less' does not depend on any axioms
+'neo_Q23_2twice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'neo_Q23_3prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'neo_Q23_3less' depends on axioms: [propext, Classical.choice, Quot.sound]
+'neo_Q23_4prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'neo_Q23_3twice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'neo_Q23_4twice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'neo_Q23_4less' depends on axioms: [propext, Classical.choice, Quot.sound]
+'neo_Q23_5less' depends on axioms: [propext, Classical.choice, Quot.sound]
+'neo_Q23_5prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'neo_Q23_5twice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'neo_Q23_6prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'neo_Q23_6twice' depends on axioms: [propext, Classical.choice, Quot.sound]
+Try this:
+  [apply] (expose_names; exact Nat.lt_succ_of_le h_1)
+'neo_Q23_6less' does not depend on any axioms
+'neo_Q23_7less' depends on axioms: [propext, Classical.choice, Quot.sound]
+'neo_Q23_7prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'neo_Q23_7twice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'neo_Q23_8prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'neo_Q23_8twice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'neo_Q23_8less' depends on axioms: [propext, Classical.choice, Quot.sound]
+Try this:
+  [apply] (expose_names; exact Nat.lt_succ_of_le h_1)
+'neo_Q23_9less' does not depend on any axioms
+'neo_Q23_9prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'neo_Q23_9twice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'neo_Q23_10prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'neo_Q23_10twice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'neo_Q23_10less' depends on axioms: [propext, Classical.choice, Quot.sound]
+'neo_Q23_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'neo_Q23_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'neo_Q23_4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'neo_Q23_3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'neo_Q23_5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'neo_Q23_6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'neo_Q23_7' depends on axioms: [propext, Classical.choice, Quot.sound]
+'neo_Q23_8' depends on axioms: [propext, Classical.choice, Quot.sound]
+'neo_Q23_10' depends on axioms: [propext, Classical.choice, Quot.sound]
+'neo_Q23_9' depends on axioms: [propext, Classical.choice, Quot.sound]
+'neo_Q23' depends on axioms: [propext, Classical.choice, Quot.sound]
+'neo_Q24partition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'neo_Q24noFactor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'neo_Q24smallPoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'neo_Q24count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'neo_Q24filter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'neo_Q24positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'neo_Q24lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'neo_Q24largePoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'neo_Q24range' depends on axioms: [propext, Classical.choice, Quot.sound]
+'neo_Q24largeProduct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'neo_Q24smallProduct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'neo_Q24upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+/Users/nathandelle/NeoRuntime/proofcache/NeoBertrandStandalone.lean:551:2: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+'neo_Q24large' depends on axioms: [propext, Classical.choice, Quot.sound]
+'neo_Q24' depends on axioms: [propext, Classical.choice, Quot.sound]
+       20.58 real         7.79 user         5.71 sys
+          1513439232  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              244201  page reclaims
+              190257  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+               28556  voluntary context switches
+              382673  involuntary context switches
+          5281562366  instructions retired
+          2240799272  cycles elapsed
+            98040104  peak memory footprint

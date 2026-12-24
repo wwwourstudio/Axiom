@@ -1,0 +1,21 @@
+'neo_Q24partition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'neo_Q24noFactor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'neo_Q24smallPoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'neo_Q24count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'neo_Q24filter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'neo_Q24positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'neo_Q24lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'neo_Q24largePoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'neo_Q24range' depends on axioms: [propext, Classical.choice, Quot.sound]
+'neo_Q24largeProduct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'neo_Q24smallProduct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'neo_Q24upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+/Users/nathandelle/NeoRuntime/proofcache/NeoBertrandFinal.lean:89:2: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+'neo_Q24large' depends on axioms: [propext, Classical.choice, Quot.sound]
+'neo_Q24' depends on axioms: [propext, Classical.choice, Quot.sound]

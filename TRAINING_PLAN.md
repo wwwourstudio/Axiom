@@ -18,6 +18,20 @@ One JEPA models how agents learn, predicts the next learner state after a lesson
 
 Preserve Lean-only base corpus. Broader JEPA teaching knowledge is an explicitly separate, versioned curriculum; no indiscriminate ingest of YouTube or other web data. Authorized image/video lessons allow observations and feature extraction, not proof of facts or arbitrary media reproduction.
 
+## Axiom Academy — mastery-based teacher factory (owner direction Dec 24)
+The primary optimization target is the single JEPA teacher, not uncontrolled changes to agent code or customer models. Keep agents' initial state and budget fixed when comparing teacher versions. Train, measure and version the JEPA; it chooses exercises and teaches agent cohorts from a shared from-scratch mathematical foundation. Axiom research candidates must not be promoted merely because they finish a cycle. External licensed model outputs may be studied as teaching-method hypotheses or proposed exercises only after specific authorization and independent checking; they are not imported weights or unverified training material for the strict Lean/Mathlib agent foundation.
+
+| School | Learning objective | Graduation evidence |
+|---|---|---|
+| Elementary | Core arithmetic, definitions and exact symbolic structure | Verified basic proofs, low error on new instances |
+| Middle | Logic, equalities, algebra, proof dependencies | Premise selection and composition on fresh families |
+| High school | Tactic selection, construction and repair | Exact requested statement compiled with allowed axioms; no sorryAx |
+| College | Advanced Mathlib, multi-step reasoning and dependency graphs | Family-separated unseen problems and retention of earlier skills |
+| Master's | Defined specialty with identified prerequisites | Independently scored task performance, cost and rollback |
+| Doctorate | Difficult research problems and proof bottlenecks | Independent scientific and formal verification, known limitations, no claims of qualification based on time alone |
+
+Use the half-hour clock for lessons and 90-minute cohort review cycles. One actual JEPA remains default, with instructor roles for each school (multi-teacher variants only controlled experiments); no promise of automatic graduation. A student moves on only after passing a fixed independent mastery threshold, can receive review if forgetting is measured, and has bounded attempts/compute. Record the exact state, data version, learner weights and teacher checkpoint in every handoff. Optimize time and CPU/compile cost to verified mastery, with retention and false-success risk constraints. Compare days 1/7/14/30, fresh theorem-family splits, equal compute, and controlled rule baselines. Distribute only individually qualified, versioned kits; keep local specialist/customer data separate from global training and never allow autonomous rewriting of safeguards. First demonstrate on the narrow Lean tactic kit; commercial grade and broad curriculum remain unproven.
+
 ## Build order
 | Gate | Work | Acceptance |
 |---|---|---|

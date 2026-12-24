@@ -1,0 +1,109 @@
+{
+  "scenarios": 2400,
+  "methods": 7,
+  "practiceAttempts": 240,
+  "simulatedRuns": 16800,
+  "syntheticAttempts": 4032000,
+  "out": [
+    {
+      "method": "spaced-frontier",
+      "meanPassPct": 48.16379709458704,
+      "deltaVsRandomPP": 2.660377613444737,
+      "ci95PP": [
+        2.5408957180038145,
+        2.77985950888566
+      ],
+      "regimePassPct": [
+        54.8788932668223,
+        43.85014872920607,
+        45.76234928773272
+      ]
+    },
+    {
+      "method": "balanced-frontier",
+      "meanPassPct": 48.156829150845454,
+      "deltaVsRandomPP": 2.653409669703054,
+      "ci95PP": [
+        2.5347114626749425,
+        2.772107876731165
+      ],
+      "regimePassPct": [
+        54.859578059054556,
+        43.83082004161509,
+        45.78008935186651
+      ]
+    },
+    {
+      "method": "adaptive-head",
+      "meanPassPct": 48.12322308144649,
+      "deltaVsRandomPP": 2.619803600304213,
+      "ci95PP": [
+        2.4908585358267166,
+        2.7487486647817096
+      ],
+      "regimePassPct": [
+        54.93401623008969,
+        44.01464672355557,
+        45.42100629069421
+      ]
+    },
+    {
+      "method": "weakest-first",
+      "meanPassPct": 47.87192647585215,
+      "deltaVsRandomPP": 2.3685069947099273,
+      "ci95PP": [
+        2.2265458028764438,
+        2.510468186543411
+      ],
+      "regimePassPct": [
+        54.658110371805876,
+        44.19527192119478,
+        44.762397134555975
+      ]
+    },
+    {
+      "method": "easy-first",
+      "meanPassPct": 47.39591644509073,
+      "deltaVsRandomPP": 1.8924969639483622,
+      "ci95PP": [
+        1.8309375012370097,
+        1.9540564266597147
+      ],
+      "regimePassPct": [
+        52.40836416501109,
+        42.09525781161353,
+        47.68412735864732
+      ]
+    },
+    {
+      "method": "random",
+      "meanPassPct": 45.50341948114226,
+      "deltaVsRandomPP": 0,
+      "ci95PP": [
+        0,
+        0
+      ],
+      "regimePassPct": [
+        49.11260925409465,
+        41.14479368552991,
+        46.25285550380228
+      ]
+    },
+    {
+      "method": "hard-first",
+      "meanPassPct": 41.388241732038395,
+      "deltaVsRandomPP": -4.115177749103854,
+      "ci95PP": [
+        -4.379365062828204,
+        -3.8509904353795035
+      ],
+      "regimePassPct": [
+        39.73171563258813,
+        33.56011294713977,
+        50.87289661638745
+      ]
+    }
+  ],
+  "limits": "Simulated skill response curves, three assumed learning regimes, not trained JEPA or Lean proof execution; result sensitive to assumptions. Equal practice attempts, not equal real compute."
+}
+

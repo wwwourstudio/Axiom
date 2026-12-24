@@ -1,0 +1,5 @@
+'YangMillsToyChain.weight_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'YangMillsToyChain.edge_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'YangMillsToyChain.row_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'YangMillsToyChain.chain_with_credit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'YangMillsToyChain.uniform_cutoff_form' depends on axioms: [propext, Classical.choice, Quot.sound]

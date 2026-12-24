@@ -1,0 +1,93 @@
+{
+  "experiment": "finite SU2-character tridiagonal toy model; no gauge-field continuum claim",
+  "groups": [
+    {
+      "team": 1,
+      "candidates": 250000,
+      "r1": "6/25",
+      "r2": "1",
+      "trial": "151/500",
+      "lower": "69/25",
+      "upper": "-82597/272801",
+      "gapRational": "20888194/6820025",
+      "gap": 3.062773816811522
+    },
+    {
+      "team": 2,
+      "candidates": 250000,
+      "r1": "1/5",
+      "r2": "1/5",
+      "trial": "151/500",
+      "lower": "14/5",
+      "upper": "-82597/272801",
+      "gapRational": "4232199/1364005",
+      "gap": 3.102773816811522
+    },
+    {
+      "team": 3,
+      "candidates": 250000,
+      "r1": "11/50",
+      "r2": "1/2",
+      "trial": "151/500",
+      "lower": "139/50",
+      "upper": "-82597/272801",
+      "gapRational": "42049189/13640050",
+      "gap": 3.082773816811522
+    },
+    {
+      "team": 4,
+      "candidates": 250000,
+      "r1": "31/100",
+      "r2": "2",
+      "trial": "151/500",
+      "lower": "269/100",
+      "upper": "-82597/272801",
+      "gapRational": "81643169/27280100",
+      "gap": 2.992773816811522
+    }
+  ],
+  "candidatesEvaluated": 1000000,
+  "winner": {
+    "team": 2,
+    "candidates": 250000,
+    "r1": "1/5",
+    "r2": "1/5",
+    "trial": "151/500",
+    "lower": "14/5",
+    "upper": "-82597/272801",
+    "gapRational": "4232199/1364005",
+    "gap": 3.102773816811522
+  },
+  "numericalCrossChecks": [
+    {
+      "dimension": 2,
+      "numericalGap": 3.6055512754639896
+    },
+    {
+      "dimension": 3,
+      "numericalGap": 3.429346552752911
+    },
+    {
+      "dimension": 4,
+      "numericalGap": 3.4263012146250675
+    },
+    {
+      "dimension": 8,
+      "numericalGap": 3.4262885657340383
+    },
+    {
+      "dimension": 16,
+      "numericalGap": 3.4262885657340383
+    },
+    {
+      "dimension": 32,
+      "numericalGap": 3.4262885657340383
+    },
+    {
+      "dimension": 64,
+      "numericalGap": 3.4262885657340383
+    }
+  ],
+  "seconds": 0.2931423340924084,
+  "warning": "GPU floating-point search; selected parameters recomputed as exact rationals. Not one million independent AI proofs. Analytic spectral certificate still needs formalization."
+}

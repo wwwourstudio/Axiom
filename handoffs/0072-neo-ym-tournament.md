@@ -1,0 +1,7 @@
+# Four-route gap tournament — research handoff
+
+Author: Uncle Ted.
+
+Four conditional shifted-form routes compiled with standard Lean axioms, plus a scalar two-level counterexample to the claim that nonnegative perturbations always preserve a gap. The M1 ran 1,000,000 numerical candidate evaluations (four groups of 250,000) for a real tridiagonal SU(2)-character-inspired test model at fixed A=B=1, not one million autonomous agents. Winning rational candidate 4232199/1364005, seven numerical cutoff checks. Nine exact scalar certificates and five uniform finite-chain quadratic-form obligations compiled. All results are local to this model, not a 4D Yang–Mills proof. The finite chain theorem bounds the form on x(0)=0; min-max identification and true physical continuum estimates remain outstanding.
+
+Teaching decisions: preserve notes, atomicize failed composition immediately; use one model with distinct routes and ten-second search budget, not import time; only fork existing instances when genuinely atomic, and retain prior notes. Filter duplicate proposals; reassign finished capacity toward active bottlenecks. The tournament is analytic/numerical candidate selection, with Lean as separate verification. No claims of autonomous proof discovery from this run.

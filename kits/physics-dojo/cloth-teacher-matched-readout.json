@@ -1,0 +1,51 @@
+{
+  "chosen": 1,
+  "styles": [
+    {
+      "style": 0,
+      "n": 680,
+      "validation": {
+        "position": 0.011938092056799778,
+        "shape": 0.014509510402788252
+      },
+      "test": {
+        "position": 0.013363126141747055,
+        "shape": 0.015170545154484676
+      }
+    },
+    {
+      "style": 1,
+      "n": 680,
+      "validation": {
+        "position": 0.008527315285873109,
+        "shape": 0.01142665562783979
+      },
+      "test": {
+        "position": 0.011849360307123618,
+        "shape": 0.016306248957965307
+      }
+    },
+    {
+      "style": 2,
+      "n": 680,
+      "validation": {
+        "position": 0.0098079797864234,
+        "shape": 0.011655237667320927
+      },
+      "test": {
+        "position": 0.010270915797627869,
+        "shape": 0.014176871258237028
+      }
+    }
+  ],
+  "examplesEach": 680,
+  "randomReplications": 24,
+  "mixedMean": {
+    "position": 0.010487914187803107,
+    "shape": 0.014391690113146607
+  },
+  "chosenWinsAgainstMixed": 1,
+  "developmentOnly": true,
+  "promoted": false,
+  "lesson": "Medium wind ranked highest on validation but beat mixed on combined held-out position+shape only 1/24. Preserve varied practice; reject promotion."
+}

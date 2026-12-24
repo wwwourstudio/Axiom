@@ -1,0 +1,10 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import {loadCheckpoint,rankTask,runTask} from './local-agent.mjs';
+import {execute} from './proof-runner.mjs';
+const raw=fs.readFileSync(new URL('../../models/math-school-v1/checkpoint.json',import.meta.url),'utf8');
+test('one immutable checkpoint contains ten experimental adapters',()=>{const c=loadCheckpoint(raw);assert.equal(c.adapters.length,10);assert.throws(()=>loadCheckpoint(raw+' '),/digest/);});
+test('unknown task and agent cannot run, arbitrary tactic order rejected',()=>{const c=loadCheckpoint(raw);assert.throws(()=>rankTask(c,'unknown','experimental-1'),/Unknown/);assert.throws(()=>rankTask(c,'nat-order','experimental-11'),/Unknown/);assert.throws(()=>execute({id:'nat-order',order:['rfl','simp','intros; omega','run_cmd IO.println']}),/Invalid tactic/);});
+test('offline prediction never claims proof verification',()=>{const a=runTask({taskID:'list-reverse',agentID:'experimental-4'});assert.equal(a.proofVerified,false);assert.equal(a.rank[0].tactic,'simp');assert.equal(a.manifest.qualified,false);});
+test('actual pinned Lean verifies the selected tactic', {skip:!process.env.AXIOM_LEAN_BIN},()=>{const a=runTask({taskID:'list-reverse',agentID:'experimental-4',verify:true,lean:process.env.AXIOM_LEAN_BIN});assert.equal(a.proofVerified,true);assert.equal(a.proof.checkedAttempts,1);assert.ok(a.proof.attempts[0].axioms.every(x=>['propext','Classical.choice','Quot.sound'].includes(x)));});

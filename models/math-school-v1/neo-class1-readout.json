@@ -1,0 +1,52 @@
+{
+  "platform": "darwin",
+  "arch": "arm64",
+  "node": "v22.14.0",
+  "trainingRows": 48,
+  "actualCachedLabels": 336,
+  "updates": 10080,
+  "trainMs": 22.74266700000001,
+  "before": 0.4208183041709544,
+  "after": 0.3136137813150024,
+  "expandedHistorical": {
+    "count": 18,
+    "parent": {
+      "ms": 39183,
+      "attempts": 41,
+      "solved": 17,
+      "first": 5
+    },
+    "candidate": {
+      "ms": 37238,
+      "attempts": 43,
+      "solved": 17,
+      "first": 7
+    },
+    "staticGrind": {
+      "ms": 37804,
+      "attempts": 44,
+      "solved": 17,
+      "first": 7
+    }
+  },
+  "originalHistorical": {
+    "count": 18,
+    "parent": {
+      "ms": 25068,
+      "attempts": 32,
+      "solved": 18,
+      "first": 9
+    },
+    "candidate": {
+      "ms": 25009,
+      "attempts": 32,
+      "solved": 18,
+      "first": 9
+    }
+  },
+  "checkpointSha256": "f1051b3eb98409b68e6b6c989c6d3146510a8968f123d9ef57d0b059c44528a8",
+  "scope": "actual local CPU SGD on previously native-checked labels; historical replay, no new compiler calls",
+  "promotion": "rejected pending genuinely fresh native exam",
+  "teacher": "single existing Axiom JEPA frozen; not retrained this checkpoint",
+  "replay": "same candidate SHA reproduced twice on Mac arm64"
+}

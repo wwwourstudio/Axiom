@@ -1,0 +1,8 @@
+# Neo class 1 — actual local continuation (Dec 24, 09:10 Central)
+Author: Uncle Ted.
+
+The owner M1 Mac reconnected. Node v22.14.0, darwin/arm64, CPU only, no installations or local file writes. Lean/lake were not available on PATH. Resume the exact frozen learner 90a09b4f9c4817dc8f40fd14101f2235a24835a6f877c662aec636eb282a7925; existing single JEPA still frozen. Train one persistent candidate on 48 prior admitted training statements, 336 cached actual Lean attempts (not new attempts): 30 epochs, 10,080 head updates, 22.74 ms. Training loss 0.420818 → 0.313614; the same checkpoint SHA was independently reproduced in a second invocation of the extracted training function. Only earlier training splits used.
+
+Historical replay (NOT new test, no promotion): expanded bank 17/18 solvable both, parent 41 attempts/39.183s cached compiler time, candidate 43/37.238s, static grind 44/37.804s. Original bank both 18/18, 32 attempts, 25.068s vs 25.009s. Timing is cached cloud compiler measurements, not local Lean speed. New candidate f1051b3eb98409b68e6b6c989c6d3146510a8968f123d9ef57d0b059c44528a8; prior approved base preserved. Code and readout are experimental; CLI file-loading path not separately exercised on Mac because sandbox is read-only, in-memory training function tested twice. No GPU, new theorem proof, fresh native test, new teacher weights or qualifying claim.
+
+Next: new unseen theorem families, native Lean checks with exact statements and declaration axiom audit, held-out comparison before promotion; train sole existing JEPA on observed Neo gains and retention. No tuning against exposed historical exams. Reproduce from repo root: `node kits/math-school/neo-resume-class1.cjs` (stdout readout). Old checkpoint fallback remains immutable.

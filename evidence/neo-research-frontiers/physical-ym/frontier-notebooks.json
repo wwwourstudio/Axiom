@@ -1,0 +1,1717 @@
+{
+  "source": "Shabir, Gunara, Faizal, arXiv:2612.30552v1; release v1.0.0",
+  "archiveSHA256": "9823b58b2e788c9ce8f56d095c032837ce427bb02f69a735c6ca8348b0b6850e",
+  "sourceLeanVersion": "4.36.0",
+  "localLeanVersion": "4.37.0-rc2",
+  "hypotheses": 33,
+  "preparedLogicalTeams": 33,
+  "candidateRankings": 132,
+  "wallSeconds": 0.10216570808552206,
+  "notebooks": [
+    {
+      "obligation": "B.22",
+      "key": "hyp:rg-global",
+      "topic": "All-scale gauge renormalization",
+      "publishedStatementHash": "466fa9cbc58593878bf29b70827aba5c89b80a9e29f9a2840fce5c3f837fd87e",
+      "sourceFiles": [
+        {
+          "name": "ScaleClosure.lean",
+          "sha256": "a9d7e6ec05475ae3b4e6686241cc69e66d32d9af06a99a8cd9d0e7454d81ec43"
+        },
+        {
+          "name": "ScaleTuning.lean",
+          "sha256": "0514dad5f9a23f910810e418c091ed876eefb3e151c4245dd8adadb4d2f0c786"
+        },
+        {
+          "name": "ScaleHistory.lean",
+          "sha256": "58eaf2db4e16e4ee83e6fc65a22a1ac9ec3702432ee6d909b3cca0ac438306d3"
+        },
+        {
+          "name": "ScaleGauge.lean",
+          "sha256": "122f21d5fa7fdc4767d8f0e3d194181b99ff569d5532270a10d00f1eadbe6444"
+        }
+      ],
+      "drafts": [
+        {
+          "instance": 0,
+          "route": "premise retrieval",
+          "tactic": "exact?",
+          "modelScore": 1.4647525548934937,
+          "state": "prepared_not_executed"
+        },
+        {
+          "instance": 1,
+          "route": "normalization",
+          "tactic": "simp",
+          "modelScore": -0.1276666522026062,
+          "state": "prepared_not_executed"
+        },
+        {
+          "instance": 2,
+          "route": "order estimates",
+          "tactic": "linarith",
+          "modelScore": -0.688491702079773,
+          "state": "prepared_not_executed"
+        },
+        {
+          "instance": 3,
+          "route": "structured search",
+          "tactic": "grind",
+          "modelScore": -0.18108010292053223,
+          "state": "prepared_not_executed"
+        }
+      ],
+      "state": "open_physical_estimate"
+    },
+    {
+      "obligation": "B.23",
+      "key": "hyp:uv-trajectory",
+      "topic": "Asymptotically free trajectory",
+      "publishedStatementHash": "fee3864702c13095261e22deb803c922ad3e2421f891a7d4ffc46e37432c6d20",
+      "sourceFiles": [
+        {
+          "name": "OpenTrajectory.lean",
+          "sha256": "f165c4ee9274e3eacac0ef83c4e6452364fd3faa2d4478f84a741039e9632cc5"
+        },
+        {
+          "name": "Variable130.lean",
+          "sha256": "ad6e485d5f4a106c72b91a15075021b7f9b9c3560effc747d2ad2240fd8c1fe2"
+        },
+        {
+          "name": "SelectedCompatibility.lean",
+          "sha256": "e871e64dbfd6f1b70a777f4384ac6c15c64c4efa1604179c1dfff3e293d99538"
+        },
+        {
+          "name": "UVRealized.lean",
+          "sha256": "0608f86196053d5d004651ae8b24c55e5d94b13323e4c28d82bb01c93a2f1acf"
+        }
+      ],
+      "drafts": [
+        {
+          "instance": 0,
+          "route": "premise retrieval",
+          "tactic": "exact?",
+          "modelScore": 1.494346261024475,
+          "state": "prepared_not_executed"
+        },
+        {
+          "instance": 1,
+          "route": "normalization",
+          "tactic": "simp",
+          "modelScore": -0.6402078866958618,
+          "state": "prepared_not_executed"
+        },
+        {
+          "instance": 2,
+          "route": "order estimates",
+          "tactic": "linarith",
+          "modelScore": -0.08823283016681671,
+          "state": "prepared_not_executed"
+        },
+        {
+          "instance": 3,
+          "route": "structured search",
+          "tactic": "grind",
+          "modelScore": 0.13049066066741943,
+          "state": "prepared_not_executed"
+        }
+      ],
+      "state": "open_physical_estimate"
+    },
+    {
+      "obligation": "B.24",
+      "key": "hyp:uvir",
+      "topic": "Ultraviolet-to-infrared coercivity",
+      "publishedStatementHash": "c658d5a2d903c3026785a1270da6bf4e3f275a2a29437a93de46bee440e0aad0",
+      "sourceFiles": [
+        {
+          "name": "SelectedRate122.lean",
+          "sha256": "bdd790dcd9a618a2e8ff8e05f65f6927468b3a371cb32bb6621e1bfcd3e9bb21"
+        },
+        {
+          "name": "Construction122.lean",
+          "sha256": "b9854421f4e4c6ec0b07544f1290ea4e5d7025a8eddd7c60cb13912e6aa42ade"
+        }
+      ],
+      "drafts": [
+        {
+          "instance": 0,
+          "route": "premise retrieval",
+          "tactic": "exact?",
+          "modelScore": 1.3933271169662476,
+          "state": "prepared_not_executed"
+        },
+        {
+          "instance": 1,
+          "route": "normalization",
+          "tactic": "simp",
+          "modelScore": -1.27422034740448,
+          "state": "prepared_not_executed"
+        },
+        {
+          "instance": 2,
+          "route": "order estimates",
+          "tactic": "linarith",
+          "modelScore": -0.15757963061332703,
+          "state": "prepared_not_executed"
+        },
+        {
+          "instance": 3,
+          "route": "structured search",
+          "tactic": "grind",
+          "modelScore": 0.2792797088623047,
+          "state": "prepared_not_executed"
+        }
+      ],
+      "state": "open_physical_estimate"
+    },
+    {
+      "obligation": "B.26",
+      "key": "hyp:continuum",
+      "topic": "Continuum compactness and Euclidean axioms",
+      "publishedStatementHash": "7afc3978eb5ac7c3375e2478a8eb4a6d43ece6942f029c0ed6d15e1d32bc885b",
+      "sourceFiles": [
+        {
+          "name": "StrongMoments.lean",
+          "sha256": "48a4c79bf34dd8b4fa0312bab174a0bcc03f8d7b83e60d576dfb568c7463352e"
+        },
+        {
+          "name": "Fields119.lean",
+          "sha256": "df4b3f084f02a26455c4389d128a00455a41b355449624329bb0f84c5c42544a"
+        },
+        {
+          "name": "MatchedReconstruction.lean",
+          "sha256": "9c7b01e387cfe62fcdd40079a6bfb623cdc4be9587d83e0c69e8f516ec5f7c63"
+        }
+      ],
+      "drafts": [
+        {
+          "instance": 0,
+          "route": "premise retrieval",
+          "tactic": "exact?",
+          "modelScore": 1.6643599271774292,
+          "state": "prepared_not_executed"
+        },
+        {
+          "instance": 1,
+          "route": "normalization",
+          "tactic": "simp",
+          "modelScore": -1.276969313621521,
+          "state": "prepared_not_executed"
+        },
+        {
+          "instance": 2,
+          "route": "order estimates",
+          "tactic": "linarith",
+          "modelScore": -0.7738484144210815,
+          "state": "prepared_not_executed"
+        },
+        {
+          "instance": 3,
+          "route": "structured search",
+          "tactic": "grind",
+          "modelScore": -0.21681487560272217,
+          "state": "prepared_not_executed"
+        }
+      ],
+      "state": "open_physical_estimate"
+    },
+    {
+      "obligation": "B.27",
+      "key": "hyp:identification",
+      "topic": "Yang-Mills identification",
+      "publishedStatementHash": "6fb5307be6e1ce13cf7dafd4967b4a27068e943297370b397023c59f2ea28331",
+      "sourceFiles": [
+        {
+          "name": "Endpoint119.lean",
+          "sha256": "0c302442f3485f9781471e54ccec897544c141ed5b023f03ee5d9bfa47e3bc83"
+        },
+        {
+          "name": "Readings119.lean",
+          "sha256": "37e4a399e34c5cfd6c0b7f6e86ffb8bfacae5423d3b2017313488e2c341b356f"
+        },
+        {
+          "name": "Construction122.lean",
+          "sha256": "b9854421f4e4c6ec0b07544f1290ea4e5d7025a8eddd7c60cb13912e6aa42ade"
+        },
+        {
+          "name": "MatchedEndpoint145.lean",
+          "sha256": "50c4a57e0c2f0beb2ed15f51161a2bf338be66ee802def0dc079bb3f80ccd5fd"
+        },
+        {
+          "name": "Unified145.lean",
+          "sha256": "21cf382e9a9cbf2359c759e218e7227342f6bb57132c8448b94d74522e5c043a"
+        },
+        {
+          "name": "CommonLimit145.lean",
+          "sha256": "12c2c7faafb857e93a0b122a2fcfe65bfa53a59b0e8f38648261c22dc9628b21"
+        }
+      ],
+      "drafts": [
+        {
+          "instance": 0,
+          "route": "premise retrieval",
+          "tactic": "exact?",
+          "modelScore": 2.0235400199890137,
+          "state": "prepared_not_executed"
+        },
+        {
+          "instance": 1,
+          "route": "normalization",
+          "tactic": "simp",
+          "modelScore": -1.0935560464859009,
+          "state": "prepared_not_executed"
+        },
+        {
+          "instance": 2,
+          "route": "order estimates",
+          "tactic": "linarith",
+          "modelScore": -1.251869559288025,
+          "state": "prepared_not_executed"
+        },
+        {
+          "instance": 3,
+          "route": "structured search",
+          "tactic": "grind",
+          "modelScore": -0.2345796823501587,
+          "state": "prepared_not_executed"
+        }
+      ],
+      "state": "open_physical_estimate"
+    },
+    {
+      "obligation": "B.28",
+      "key": "hyp:spectral-convergence",
+      "topic": "Convergence of physical spectral structures",
+      "publishedStatementHash": "9ad7dc09080d7fd939876b80a2ac01655083a9387b29401fa630738f379d6a48",
+      "sourceFiles": [
+        {
+          "name": "SelectedRate122.lean",
+          "sha256": "bdd790dcd9a618a2e8ff8e05f65f6927468b3a371cb32bb6621e1bfcd3e9bb21"
+        },
+        {
+          "name": "Construction122.lean",
+          "sha256": "b9854421f4e4c6ec0b07544f1290ea4e5d7025a8eddd7c60cb13912e6aa42ade"
+        },
+        {
+          "name": "MatchedLimit.lean",
+          "sha256": "e2f974234e4da64cd02cd6a1ac07c8be1370170df861ed284c6d98bfee2cd01b"
+        }
+      ],
+      "drafts": [
+        {
+          "instance": 0,
+          "route": "premise retrieval",
+          "tactic": "exact?",
+          "modelScore": 1.5148266553878784,
+          "state": "prepared_not_executed"
+        },
+        {
+          "instance": 1,
+          "route": "normalization",
+          "tactic": "simp",
+          "modelScore": -2.4013822078704834,
+          "state": "prepared_not_executed"
+        },
+        {
+          "instance": 2,
+          "route": "order estimates",
+          "tactic": "linarith",
+          "modelScore": -0.7650730609893799,
+          "state": "prepared_not_executed"
+        },
+        {
+          "instance": 3,
+          "route": "structured search",
+          "tactic": "grind",
+          "modelScore": 0.6195446848869324,
+          "state": "prepared_not_executed"
+        }
+      ],
+      "state": "open_physical_estimate"
+    },
+    {
+      "obligation": "H.13",
+      "key": "hyp:ch7-YM-one-step",
+      "topic": "Yang-Mills one-step coordinate estimates",
+      "publishedStatementHash": "b165969bf469d1787e4cd3363158c6826f57136d1826b6be754a3d2d4a11b034",
+      "sourceFiles": [
+        {
+          "name": "ScaleClosure.lean",
+          "sha256": "a9d7e6ec05475ae3b4e6686241cc69e66d32d9af06a99a8cd9d0e7454d81ec43"
+        },
+        {
+          "name": "ScaleGauge.lean",
+          "sha256": "122f21d5fa7fdc4767d8f0e3d194181b99ff569d5532270a10d00f1eadbe6444"
+        },
+        {
+          "name": "ScaleTuning.lean",
+          "sha256": "0514dad5f9a23f910810e418c091ed876eefb3e151c4245dd8adadb4d2f0c786"
+        }
+      ],
+      "drafts": [
+        {
+          "instance": 0,
+          "route": "premise retrieval",
+          "tactic": "exact?",
+          "modelScore": 1.8966736793518066,
+          "state": "prepared_not_executed"
+        },
+        {
+          "instance": 1,
+          "route": "normalization",
+          "tactic": "simp",
+          "modelScore": -1.5594061613082886,
+          "state": "prepared_not_executed"
+        },
+        {
+          "instance": 2,
+          "route": "order estimates",
+          "tactic": "linarith",
+          "modelScore": -1.1220810413360596,
+          "state": "prepared_not_executed"
+        },
+        {
+          "instance": 3,
+          "route": "structured search",
+          "tactic": "grind",
+          "modelScore": -0.3013491630554199,
+          "state": "prepared_not_executed"
+        }
+      ],
+      "state": "open_physical_estimate"
+    },
+    {
+      "obligation": "H.19",
+      "key": "hyp:ch7-YM-large-field",
+      "topic": "Gauge-theory large-field activity estimate",
+      "publishedStatementHash": "c4dbd2b035d7d6a87a2fad0a7687d2df91e20be7a3bd76805fee83298209d07e",
+      "sourceFiles": [
+        {
+          "name": "ScaleHistory.lean",
+          "sha256": "58eaf2db4e16e4ee83e6fc65a22a1ac9ec3702432ee6d909b3cca0ac438306d3"
+        },
+        {
+          "name": "ScaleClosure.lean",
+          "sha256": "a9d7e6ec05475ae3b4e6686241cc69e66d32d9af06a99a8cd9d0e7454d81ec43"
+        }
+      ],
+      "drafts": [
+        {
+          "instance": 0,
+          "route": "premise retrieval",
+          "tactic": "exact?",
+          "modelScore": 2.197270631790161,
+          "state": "prepared_not_executed"
+        },
+        {
+          "instance": 1,
+          "route": "normalization",
+          "tactic": "simp",
+          "modelScore": -0.9414764642715454,
+          "state": "prepared_not_executed"
+        },
+        {
+          "instance": 2,
+          "route": "order estimates",
+          "tactic": "linarith",
+          "modelScore": -1.1352813243865967,
+          "state": "prepared_not_executed"
+        },
+        {
+          "instance": 3,
+          "route": "structured search",
+          "tactic": "grind",
+          "modelScore": -0.16709595918655396,
+          "state": "prepared_not_executed"
+        }
+      ],
+      "state": "open_physical_estimate"
+    },
+    {
+      "obligation": "H.23",
+      "key": "hyp:ch7-counterterm-completeness",
+      "topic": "Completeness of the gauge-invariant relevant-marginal coordinates",
+      "publishedStatementHash": "4167dda1ee52d65aa25c67b7f4157e392cc0c3ec7bb69bd74095f00ab80ccc8e",
+      "sourceFiles": [
+        {
+          "name": "GaugeIdentitySplit.lean",
+          "sha256": "41f34662bfaa261197d5a318b78234d9f0298d6bb92b532afa627ef8fae1f171"
+        },
+        {
+          "name": "ScaleGauge.lean",
+          "sha256": "122f21d5fa7fdc4767d8f0e3d194181b99ff569d5532270a10d00f1eadbe6444"
+        }
+      ],
+      "drafts": [
+        {
+          "instance": 0,
+          "route": "premise retrieval",
+          "tactic": "exact?",
+          "modelScore": 1.5826315879821777,
+          "state": "prepared_not_executed"
+        },
+        {
+          "instance": 1,
+          "route": "normalization",
+          "tactic": "simp",
+          "modelScore": -1.0233906507492065,
+          "state": "prepared_not_executed"
+        },
+        {
+          "instance": 2,
+          "route": "order estimates",
+          "tactic": "linarith",
+          "modelScore": -1.3020274639129639,
+          "state": "prepared_not_executed"
+        },
+        {
+          "instance": 3,
+          "route": "structured search",
+          "tactic": "grind",
+          "modelScore": -0.22474336624145508,
+          "state": "prepared_not_executed"
+        }
+      ],
+      "state": "open_physical_estimate"
+    },
+    {
+      "obligation": "H.33",
+      "key": "hyp:ch7-eliminated-sector-coercivity",
+      "topic": "Uniform coercivity of blocking-eliminated sectors",
+      "publishedStatementHash": "3a729ae56eadc06a80b3bdbd41a61c37dab237b8d9298160a14a22d735b2df6c",
+      "sourceFiles": [
+        {
+          "name": "ScaleReverseComplete.lean",
+          "sha256": "8fd8a45641123b73586302d8d6a651f2c4678462b4ba3f64d4ccb23f1b81dcd8"
+        },
+        {
+          "name": "ExactComplement.lean",
+          "sha256": "432634bee44a45d57a90487cf923b2f3f755fa6c00640e1b36847ac05847a578"
+        }
+      ],
+      "drafts": [
+        {
+          "instance": 0,
+          "route": "premise retrieval",
+          "tactic": "exact?",
+          "modelScore": 1.476671576499939,
+          "state": "prepared_not_executed"
+        },
+        {
+          "instance": 1,
+          "route": "normalization",
+          "tactic": "simp",
+          "modelScore": -1.3754956722259521,
+          "state": "prepared_not_executed"
+        },
+        {
+          "instance": 2,
+          "route": "order estimates",
+          "tactic": "linarith",
+          "modelScore": -1.0478553771972656,
+          "state": "prepared_not_executed"
+        },
+        {
+          "instance": 3,
+          "route": "structured search",
+          "tactic": "grind",
+          "modelScore": 0.8168449401855469,
+          "state": "prepared_not_executed"
+        }
+      ],
+      "state": "open_physical_estimate"
+    },
+    {
+      "obligation": "H.34",
+      "key": "hyp:ch7-YM-reverse-transfer-package",
+      "topic": "Yang-Mills reverse-transfer package",
+      "publishedStatementHash": "e5398ae54df37288a7c563b57d99d196227418bfa96766e29e19a0e75aee0418",
+      "sourceFiles": [
+        {
+          "name": "ScaleReverse.lean",
+          "sha256": "9337929ec30d9f724df56e26adda8b536dfc9edb959523af184b4313a2d70a02"
+        },
+        {
+          "name": "ScaleReverseComplete.lean",
+          "sha256": "8fd8a45641123b73586302d8d6a651f2c4678462b4ba3f64d4ccb23f1b81dcd8"
+        }
+      ],
+      "drafts": [
+        {
+          "instance": 0,
+          "route": "premise retrieval",
+          "tactic": "exact?",
+          "modelScore": 1.667722463607788,
+          "state": "prepared_not_executed"
+        },
+        {
+          "instance": 1,
+          "route": "normalization",
+          "tactic": "simp",
+          "modelScore": -1.444084882736206,
+          "state": "prepared_not_executed"
+        },
+        {
+          "instance": 2,
+          "route": "order estimates",
+          "tactic": "linarith",
+          "modelScore": -1.0376781225204468,
+          "state": "prepared_not_executed"
+        },
+        {
+          "instance": 3,
+          "route": "structured search",
+          "tactic": "grind",
+          "modelScore": 0.6447044610977173,
+          "state": "prepared_not_executed"
+        }
+      ],
+      "state": "open_physical_estimate"
+    },
+    {
+      "obligation": "H.35",
+      "key": "hyp:ch7-YM-spectral-flow",
+      "topic": "Gauge-theory physical form comparison",
+      "publishedStatementHash": "9c9d9a8aca2d02b93338f78c1494f186568a6150ca8480729651fde85306e032",
+      "sourceFiles": [
+        {
+          "name": "FormDefect.lean",
+          "sha256": "86ddc4fcc08bddd9b326d8509e437d78982f76d781a2195c0429c5bffc93bf04"
+        },
+        {
+          "name": "JointBudget.lean",
+          "sha256": "785331d9e6c8a9b51ca7d6ab875db01a3e5c43ebb261600c96815fe736b93c00"
+        },
+        {
+          "name": "ScaleForward.lean",
+          "sha256": "fe58f8334d9a6647e0eb26f25dc553d4bb0af1b71be736b4b9f3711d687e4389"
+        }
+      ],
+      "drafts": [
+        {
+          "instance": 0,
+          "route": "premise retrieval",
+          "tactic": "exact?",
+          "modelScore": 0.7769017219543457,
+          "state": "prepared_not_executed"
+        },
+        {
+          "instance": 1,
+          "route": "normalization",
+          "tactic": "simp",
+          "modelScore": -1.1634265184402466,
+          "state": "prepared_not_executed"
+        },
+        {
+          "instance": 2,
+          "route": "order estimates",
+          "tactic": "linarith",
+          "modelScore": -0.26191508769989014,
+          "state": "prepared_not_executed"
+        },
+        {
+          "instance": 3,
+          "route": "structured search",
+          "tactic": "grind",
+          "modelScore": 0.8963150978088379,
+          "state": "prepared_not_executed"
+        }
+      ],
+      "state": "open_physical_estimate"
+    },
+    {
+      "obligation": "I.25",
+      "key": "hyp:ch8-exact-uv-chart",
+      "topic": "Exact ultraviolet coordinate chart",
+      "publishedStatementHash": "983438ab47efa0f223d0b1b2845476f07b312c2ef4667151dafb876c127a6efa",
+      "sourceFiles": [
+        {
+          "name": "CoupledData.lean",
+          "sha256": "0bd93fd307474cbde9df8b7e4310a934697aefce4a4761d6c83bdcc2f53c4f7a"
+        },
+        {
+          "name": "CoupledCore.lean",
+          "sha256": "90270f44ce7fab6cc9815f9b9b6df388b4cf0c0810c7a3d4e690b04e0e3a4bdc"
+        },
+        {
+          "name": "OpenTrajectory.lean",
+          "sha256": "f165c4ee9274e3eacac0ef83c4e6452364fd3faa2d4478f84a741039e9632cc5"
+        }
+      ],
+      "drafts": [
+        {
+          "instance": 0,
+          "route": "premise retrieval",
+          "tactic": "exact?",
+          "modelScore": 2.497305393218994,
+          "state": "prepared_not_executed"
+        },
+        {
+          "instance": 1,
+          "route": "normalization",
+          "tactic": "simp",
+          "modelScore": -1.8311482667922974,
+          "state": "prepared_not_executed"
+        },
+        {
+          "instance": 2,
+          "route": "order estimates",
+          "tactic": "linarith",
+          "modelScore": -0.9592037200927734,
+          "state": "prepared_not_executed"
+        },
+        {
+          "instance": 3,
+          "route": "structured search",
+          "tactic": "grind",
+          "modelScore": 0.24379360675811768,
+          "state": "prepared_not_executed"
+        }
+      ],
+      "state": "open_physical_estimate"
+    },
+    {
+      "obligation": "I.26",
+      "key": "hyp:beta",
+      "topic": "Exact beta function with uniform remainder",
+      "publishedStatementHash": "39340556c2d79adcb915b6d6f735a8981450a6b2f0a12d9082fb8e4f8f467a6d",
+      "sourceFiles": [
+        {
+          "name": "EnvelopeSectors.lean",
+          "sha256": "b19673544ccfcb1a7d46679167e18ec6ed22c93a1cde50862c8e02a50a782e7c"
+        },
+        {
+          "name": "CoupledData.lean",
+          "sha256": "0bd93fd307474cbde9df8b7e4310a934697aefce4a4761d6c83bdcc2f53c4f7a"
+        },
+        {
+          "name": "UVRealized.lean",
+          "sha256": "0608f86196053d5d004651ae8b24c55e5d94b13323e4c28d82bb01c93a2f1acf"
+        },
+        {
+          "name": "Reject137.lean",
+          "sha256": "d3159280c4a1568ae42b52602ef7436a20bb67947a7848d01e5b29d156303a53"
+        },
+        {
+          "name": "CutoffTests145.lean",
+          "sha256": "149f0c516d0ffa73cfdc4d53ebea58b054f840c0dded3fcd5e028f911a7a3ea5"
+        },
+        {
+          "name": "CommonLimit145.lean",
+          "sha256": "12c2c7faafb857e93a0b122a2fcfe65bfa53a59b0e8f38648261c22dc9628b21"
+        }
+      ],
+      "drafts": [
+        {
+          "instance": 0,
+          "route": "premise retrieval",
+          "tactic": "exact?",
+          "modelScore": 2.7355399131774902,
+          "state": "prepared_not_executed"
+        },
+        {
+          "instance": 1,
+          "route": "normalization",
+          "tactic": "simp",
+          "modelScore": -1.5946950912475586,
+          "state": "prepared_not_executed"
+        },
+        {
+          "instance": 2,
+          "route": "order estimates",
+          "tactic": "linarith",
+          "modelScore": -0.7439972162246704,
+          "state": "prepared_not_executed"
+        },
+        {
+          "instance": 3,
+          "route": "structured search",
+          "tactic": "grind",
+          "modelScore": -0.3473902940750122,
+          "state": "prepared_not_executed"
+        }
+      ],
+      "state": "open_physical_estimate"
+    },
+    {
+      "obligation": "I.28",
+      "key": "hyp:ch8-coupled-uniformity",
+      "topic": "Uniform coupled ultraviolet estimates",
+      "publishedStatementHash": "02824a2d6734cf1aaa48470c3d105d654967b48ee05ec6883a26d831ab878237",
+      "sourceFiles": [
+        {
+          "name": "CoupledData.lean",
+          "sha256": "0bd93fd307474cbde9df8b7e4310a934697aefce4a4761d6c83bdcc2f53c4f7a"
+        },
+        {
+          "name": "CoupledCore.lean",
+          "sha256": "90270f44ce7fab6cc9815f9b9b6df388b4cf0c0810c7a3d4e690b04e0e3a4bdc"
+        },
+        {
+          "name": "ChartSensitivity.lean",
+          "sha256": "a4da61979744641012caf447909bed6faba7469363db5cec177f244d0883cd4b"
+        },
+        {
+          "name": "Variable130.lean",
+          "sha256": "ad6e485d5f4a106c72b91a15075021b7f9b9c3560effc747d2ad2240fd8c1fe2"
+        }
+      ],
+      "drafts": [
+        {
+          "instance": 0,
+          "route": "premise retrieval",
+          "tactic": "exact?",
+          "modelScore": 1.8040950298309326,
+          "state": "prepared_not_executed"
+        },
+        {
+          "instance": 1,
+          "route": "normalization",
+          "tactic": "simp",
+          "modelScore": -1.0594418048858643,
+          "state": "prepared_not_executed"
+        },
+        {
+          "instance": 2,
+          "route": "order estimates",
+          "tactic": "linarith",
+          "modelScore": -1.195753574371338,
+          "state": "prepared_not_executed"
+        },
+        {
+          "instance": 3,
+          "route": "structured search",
+          "tactic": "grind",
+          "modelScore": 0.3137426972389221,
+          "state": "prepared_not_executed"
+        }
+      ],
+      "state": "open_physical_estimate"
+    },
+    {
+      "obligation": "I.31",
+      "key": "hyp:ch8-bare-transversality",
+      "topic": "Bare transversality and ultraviolet admissibility",
+      "publishedStatementHash": "494d5a6eaf7633dcea08c888fe5cd84870dc51d45d3c1a4e9a2f91d8b6a52500",
+      "sourceFiles": [
+        {
+          "name": "OpenBareChart.lean",
+          "sha256": "1930e9e5f099e12318818cf7d20c9c8c09976570243c15e9c61b84e8402fc4db"
+        },
+        {
+          "name": "OpenTrajectory.lean",
+          "sha256": "f165c4ee9274e3eacac0ef83c4e6452364fd3faa2d4478f84a741039e9632cc5"
+        },
+        {
+          "name": "Variable130.lean",
+          "sha256": "ad6e485d5f4a106c72b91a15075021b7f9b9c3560effc747d2ad2240fd8c1fe2"
+        },
+        {
+          "name": "SelectedCompatibility.lean",
+          "sha256": "e871e64dbfd6f1b70a777f4384ac6c15c64c4efa1604179c1dfff3e293d99538"
+        }
+      ],
+      "drafts": [
+        {
+          "instance": 0,
+          "route": "premise retrieval",
+          "tactic": "exact?",
+          "modelScore": 1.330522894859314,
+          "state": "prepared_not_executed"
+        },
+        {
+          "instance": 1,
+          "route": "normalization",
+          "tactic": "simp",
+          "modelScore": -1.4619137048721313,
+          "state": "prepared_not_executed"
+        },
+        {
+          "instance": 2,
+          "route": "order estimates",
+          "tactic": "linarith",
+          "modelScore": -0.7196757197380066,
+          "state": "prepared_not_executed"
+        },
+        {
+          "instance": 3,
+          "route": "structured search",
+          "tactic": "grind",
+          "modelScore": 0.21752238273620605,
+          "state": "prepared_not_executed"
+        }
+      ],
+      "state": "open_physical_estimate"
+    },
+    {
+      "obligation": "I.32",
+      "key": "hyp:ch8-gauge-identities",
+      "topic": "Uniform gauge identities and counterterm completeness",
+      "publishedStatementHash": "9b9c310e372672c34d4ac14887e843c940a55c0a0d127833b0d09801ef2b9143",
+      "sourceFiles": [
+        {
+          "name": "GaugeIdentitySplit.lean",
+          "sha256": "41f34662bfaa261197d5a318b78234d9f0298d6bb92b532afa627ef8fae1f171"
+        },
+        {
+          "name": "UltravioletScope.lean",
+          "sha256": "ab854d6686a149ec69f68d17db98d150fb8c9025008970fda9da547fc1f3ce66"
+        },
+        {
+          "name": "OpenTrajectory.lean",
+          "sha256": "f165c4ee9274e3eacac0ef83c4e6452364fd3faa2d4478f84a741039e9632cc5"
+        }
+      ],
+      "drafts": [
+        {
+          "instance": 0,
+          "route": "premise retrieval",
+          "tactic": "exact?",
+          "modelScore": 1.9036005735397339,
+          "state": "prepared_not_executed"
+        },
+        {
+          "instance": 1,
+          "route": "normalization",
+          "tactic": "simp",
+          "modelScore": -1.181894302368164,
+          "state": "prepared_not_executed"
+        },
+        {
+          "instance": 2,
+          "route": "order estimates",
+          "tactic": "linarith",
+          "modelScore": -1.8485881090164185,
+          "state": "prepared_not_executed"
+        },
+        {
+          "instance": 3,
+          "route": "structured search",
+          "tactic": "grind",
+          "modelScore": -0.2234039306640625,
+          "state": "prepared_not_executed"
+        }
+      ],
+      "state": "open_physical_estimate"
+    },
+    {
+      "obligation": "I.37",
+      "key": "hyp:ch8-observable-convergence",
+      "topic": "Renormalized-observable convergence",
+      "publishedStatementHash": "5990160c9a7e97e20de618f7b96cde2e451609d2a6d23f5038664ff049006d9d",
+      "sourceFiles": [
+        {
+          "name": "UVDistributions.lean",
+          "sha256": "d6225b18e08560eff6cadaea089f925dba194fac06bda800aec43b4d6150c878"
+        },
+        {
+          "name": "UVRealized.lean",
+          "sha256": "0608f86196053d5d004651ae8b24c55e5d94b13323e4c28d82bb01c93a2f1acf"
+        },
+        {
+          "name": "UltravioletScope.lean",
+          "sha256": "ab854d6686a149ec69f68d17db98d150fb8c9025008970fda9da547fc1f3ce66"
+        },
+        {
+          "name": "UltravioletMixing.lean",
+          "sha256": "59e634df46ffd4bb66c7b0421f034d5f2df703054eb5920c6cc9cc81b6ceddd4"
+        }
+      ],
+      "drafts": [
+        {
+          "instance": 0,
+          "route": "premise retrieval",
+          "tactic": "exact?",
+          "modelScore": 1.8262648582458496,
+          "state": "prepared_not_executed"
+        },
+        {
+          "instance": 1,
+          "route": "normalization",
+          "tactic": "simp",
+          "modelScore": -1.3401472568511963,
+          "state": "prepared_not_executed"
+        },
+        {
+          "instance": 2,
+          "route": "order estimates",
+          "tactic": "linarith",
+          "modelScore": -0.54607093334198,
+          "state": "prepared_not_executed"
+        },
+        {
+          "instance": 3,
+          "route": "structured search",
+          "tactic": "grind",
+          "modelScore": -0.4191873073577881,
+          "state": "prepared_not_executed"
+        }
+      ],
+      "state": "open_physical_estimate"
+    },
+    {
+      "obligation": "J.10",
+      "key": "hyp:local-coercivity",
+      "topic": "Uniform bounded-block coercivity",
+      "publishedStatementHash": "268c1ee409c264210b34bea41d939997974d4cac7a21b486ae19490d9632c4dd",
+      "sourceFiles": [
+        {
+          "name": "BlockPayne.lean",
+          "sha256": "60f1cc2f697078e06e3e56fab5dff280233f922be9cbb2a6cbf4635189ee3ac6"
+        },
+        {
+          "name": "MarkovHeat.lean",
+          "sha256": "57daf3054ed73d813a593322efff5659d1ffbe75b376e6bede554d2ba682ac44"
+        }
+      ],
+      "drafts": [
+        {
+          "instance": 0,
+          "route": "premise retrieval",
+          "tactic": "exact?",
+          "modelScore": 1.9886205196380615,
+          "state": "prepared_not_executed"
+        },
+        {
+          "instance": 1,
+          "route": "normalization",
+          "tactic": "simp",
+          "modelScore": -2.012615919113159,
+          "state": "prepared_not_executed"
+        },
+        {
+          "instance": 2,
+          "route": "order estimates",
+          "tactic": "linarith",
+          "modelScore": -1.0187959671020508,
+          "state": "prepared_not_executed"
+        },
+        {
+          "instance": 3,
+          "route": "structured search",
+          "tactic": "grind",
+          "modelScore": 0.2773944139480591,
+          "state": "prepared_not_executed"
+        }
+      ],
+      "state": "open_physical_estimate"
+    },
+    {
+      "obligation": "J.18",
+      "key": "hyp:conductance",
+      "topic": "Uniform inter-patch conductance and bridge control",
+      "publishedStatementHash": "9daeb7dea024a0aa23295841611f79a78bc2d6c33eaf971795116853598dae0a",
+      "sourceFiles": [
+        {
+          "name": "SliceConductance.lean",
+          "sha256": "f3461d3d692eb018913023a24bab88921653d082824901ba953a73ebc5697be8"
+        },
+        {
+          "name": "ConductanceMatch.lean",
+          "sha256": "0ae3f20268230775e9897a1fd7fa99af5aa4a59c30300c0a8829a3149d2c7c05"
+        }
+      ],
+      "drafts": [
+        {
+          "instance": 0,
+          "route": "premise retrieval",
+          "tactic": "exact?",
+          "modelScore": 1.4422731399536133,
+          "state": "prepared_not_executed"
+        },
+        {
+          "instance": 1,
+          "route": "normalization",
+          "tactic": "simp",
+          "modelScore": -1.1703829765319824,
+          "state": "prepared_not_executed"
+        },
+        {
+          "instance": 2,
+          "route": "order estimates",
+          "tactic": "linarith",
+          "modelScore": -0.98681640625,
+          "state": "prepared_not_executed"
+        },
+        {
+          "instance": 3,
+          "route": "structured search",
+          "tactic": "grind",
+          "modelScore": 0.05438411235809326,
+          "state": "prepared_not_executed"
+        }
+      ],
+      "state": "open_physical_estimate"
+    },
+    {
+      "obligation": "J.23",
+      "key": "hyp:ch9-YM-IMS",
+      "topic": "Gauge-invariant low-sector IMS package",
+      "publishedStatementHash": "ed7610e6ae8ad402957057949af5406de9362d3aa440c37c7d131b8fff8bba75",
+      "sourceFiles": [
+        {
+          "name": "MatchingBlocks.lean",
+          "sha256": "6f84244c60bfd0ec82a346caa4834d6183db72a0af9fa3bc7044ca2c246fb300"
+        },
+        {
+          "name": "MatchingUniform.lean",
+          "sha256": "64c234ebaf89700999743d05ec6e992b8f562482838bf26483bd45756df848a7"
+        }
+      ],
+      "drafts": [
+        {
+          "instance": 0,
+          "route": "premise retrieval",
+          "tactic": "exact?",
+          "modelScore": 1.3261340856552124,
+          "state": "prepared_not_executed"
+        },
+        {
+          "instance": 1,
+          "route": "normalization",
+          "tactic": "simp",
+          "modelScore": -0.987016499042511,
+          "state": "prepared_not_executed"
+        },
+        {
+          "instance": 2,
+          "route": "order estimates",
+          "tactic": "linarith",
+          "modelScore": -0.6806967854499817,
+          "state": "prepared_not_executed"
+        },
+        {
+          "instance": 3,
+          "route": "structured search",
+          "tactic": "grind",
+          "modelScore": 0.23738598823547363,
+          "state": "prepared_not_executed"
+        }
+      ],
+      "state": "open_physical_estimate"
+    },
+    {
+      "obligation": "J.27",
+      "key": "hyp:ch9-YM-feshbach",
+      "topic": "Uniform high-sector separation and cross coupling",
+      "publishedStatementHash": "663932262e07767bcc510d036a118edd81516119e5ca55ed3d54a0eb7ca034cc",
+      "sourceFiles": [
+        {
+          "name": "MatchingBlocks.lean",
+          "sha256": "6f84244c60bfd0ec82a346caa4834d6183db72a0af9fa3bc7044ca2c246fb300"
+        },
+        {
+          "name": "MatchingUniform.lean",
+          "sha256": "64c234ebaf89700999743d05ec6e992b8f562482838bf26483bd45756df848a7"
+        }
+      ],
+      "drafts": [
+        {
+          "instance": 0,
+          "route": "premise retrieval",
+          "tactic": "exact?",
+          "modelScore": 1.8921020030975342,
+          "state": "prepared_not_executed"
+        },
+        {
+          "instance": 1,
+          "route": "normalization",
+          "tactic": "simp",
+          "modelScore": -0.19533967971801758,
+          "state": "prepared_not_executed"
+        },
+        {
+          "instance": 2,
+          "route": "order estimates",
+          "tactic": "linarith",
+          "modelScore": -1.5174262523651123,
+          "state": "prepared_not_executed"
+        },
+        {
+          "instance": 3,
+          "route": "structured search",
+          "tactic": "grind",
+          "modelScore": 0.06679821014404297,
+          "state": "prepared_not_executed"
+        }
+      ],
+      "state": "open_physical_estimate"
+    },
+    {
+      "obligation": "J.33",
+      "key": "hyp:ch9-YM-matching",
+      "topic": "Yang-Mills ultraviolet-to-infrared matching package",
+      "publishedStatementHash": "8e996d6f7ebc13a44d56147e56ed335c57f9d69490a6c935dde7c80075e80256",
+      "sourceFiles": [
+        {
+          "name": "UniformMass.lean",
+          "sha256": "24e15c6817c7e5c07299f1573d68cb27408ddf5f000419ff76d35f7c5f027ab3"
+        },
+        {
+          "name": "ConductanceMatch.lean",
+          "sha256": "0ae3f20268230775e9897a1fd7fa99af5aa4a59c30300c0a8829a3149d2c7c05"
+        },
+        {
+          "name": "IMSTerminal.lean",
+          "sha256": "85d49fabff66fb1e023efd044ee721837aa3e8df8f062da110d812843eb37a33"
+        },
+        {
+          "name": "TerminalTransport.lean",
+          "sha256": "8b08ad3e08d05181edb35dcf0e82f621129847318e351f02d52e7df1b3cfbb91"
+        },
+        {
+          "name": "MassLimit.lean",
+          "sha256": "355088bbf440fc45201afb95f1d828632471958447e2f3b26ce798bf9723fd31"
+        }
+      ],
+      "drafts": [
+        {
+          "instance": 0,
+          "route": "premise retrieval",
+          "tactic": "exact?",
+          "modelScore": 1.1701252460479736,
+          "state": "prepared_not_executed"
+        },
+        {
+          "instance": 1,
+          "route": "normalization",
+          "tactic": "simp",
+          "modelScore": -1.4837794303894043,
+          "state": "prepared_not_executed"
+        },
+        {
+          "instance": 2,
+          "route": "order estimates",
+          "tactic": "linarith",
+          "modelScore": -0.8350386023521423,
+          "state": "prepared_not_executed"
+        },
+        {
+          "instance": 3,
+          "route": "structured search",
+          "tactic": "grind",
+          "modelScore": 0.46957218647003174,
+          "state": "prepared_not_executed"
+        }
+      ],
+      "state": "open_physical_estimate"
+    },
+    {
+      "obligation": "K.8",
+      "key": "hyp:ch10-compact-package",
+      "topic": "Uniform compact-containment package",
+      "publishedStatementHash": "dfe307894db6438c9e6aedc924312b17b51f001a5e7a34f4bb4e4b114ade0915",
+      "sourceFiles": [
+        {
+          "name": "StrongMoments.lean",
+          "sha256": "48a4c79bf34dd8b4fa0312bab174a0bcc03f8d7b83e60d576dfb568c7463352e"
+        },
+        {
+          "name": "RegularLimit126.lean",
+          "sha256": "464078734d355f6338ded1fbe4206a0cbbf8f3974c9d4c106e5ec7b05bec86cd"
+        }
+      ],
+      "drafts": [
+        {
+          "instance": 0,
+          "route": "premise retrieval",
+          "tactic": "exact?",
+          "modelScore": 2.3256592750549316,
+          "state": "prepared_not_executed"
+        },
+        {
+          "instance": 1,
+          "route": "normalization",
+          "tactic": "simp",
+          "modelScore": -2.078545570373535,
+          "state": "prepared_not_executed"
+        },
+        {
+          "instance": 2,
+          "route": "order estimates",
+          "tactic": "linarith",
+          "modelScore": -1.376780390739441,
+          "state": "prepared_not_executed"
+        },
+        {
+          "instance": 3,
+          "route": "structured search",
+          "tactic": "grind",
+          "modelScore": 0.023166894912719727,
+          "state": "prepared_not_executed"
+        }
+      ],
+      "state": "open_physical_estimate"
+    },
+    {
+      "obligation": "K.12",
+      "key": "hyp:ch10-moment-package",
+      "topic": "Uniform Schwinger moment bounds",
+      "publishedStatementHash": "d1dac5a249d7be3259f97d7aeaffb19b8d24f322c37e6044147914445cb5dd6a",
+      "sourceFiles": [
+        {
+          "name": "SchwartzMoments.lean",
+          "sha256": "6cdb4527c35e5c621afcb209e7b23046a1ce1f35e5d172d878d1397c7715e2c8"
+        },
+        {
+          "name": "SchwartzCylinder.lean",
+          "sha256": "22499c4523a0a3a42fb6379ea80ab1b172b7b6d5ba69d3ab3340e912ac6cb506"
+        },
+        {
+          "name": "HermiteRegularized.lean",
+          "sha256": "46595613f846cd7db307b176d76a1636d8291c9cd9587e76c4db830766236d6f"
+        }
+      ],
+      "drafts": [
+        {
+          "instance": 0,
+          "route": "premise retrieval",
+          "tactic": "exact?",
+          "modelScore": 1.8187674283981323,
+          "state": "prepared_not_executed"
+        },
+        {
+          "instance": 1,
+          "route": "normalization",
+          "tactic": "simp",
+          "modelScore": -1.6083675622940063,
+          "state": "prepared_not_executed"
+        },
+        {
+          "instance": 2,
+          "route": "order estimates",
+          "tactic": "linarith",
+          "modelScore": -1.2772835493087769,
+          "state": "prepared_not_executed"
+        },
+        {
+          "instance": 3,
+          "route": "structured search",
+          "tactic": "grind",
+          "modelScore": 0.21250641345977783,
+          "state": "prepared_not_executed"
+        }
+      ],
+      "state": "open_physical_estimate"
+    },
+    {
+      "obligation": "K.20",
+      "key": "hyp:ch10-anisotropy",
+      "topic": "Vanishing anisotropy defect",
+      "publishedStatementHash": "4e82642490b220920eddb4e25dcbdbac3646195b5b0f5ae449e278ec61c92a06",
+      "sourceFiles": [
+        {
+          "name": "RestoreEuclidean.lean",
+          "sha256": "d86b30e179a343a54a90b431087102c389c17bc001b58749c6d5e2bbf624d091"
+        },
+        {
+          "name": "SchwingerEuclidean.lean",
+          "sha256": "4ad6877c3a9b7a6fbb3cf385f91c6220bf739fa12901b330040da65d3140f526"
+        }
+      ],
+      "drafts": [
+        {
+          "instance": 0,
+          "route": "premise retrieval",
+          "tactic": "exact?",
+          "modelScore": 0.7680425643920898,
+          "state": "prepared_not_executed"
+        },
+        {
+          "instance": 1,
+          "route": "normalization",
+          "tactic": "simp",
+          "modelScore": -3.2597668170928955,
+          "state": "prepared_not_executed"
+        },
+        {
+          "instance": 2,
+          "route": "order estimates",
+          "tactic": "linarith",
+          "modelScore": -0.7434842586517334,
+          "state": "prepared_not_executed"
+        },
+        {
+          "instance": 3,
+          "route": "structured search",
+          "tactic": "grind",
+          "modelScore": 1.4412585496902466,
+          "state": "prepared_not_executed"
+        }
+      ],
+      "state": "open_physical_estimate"
+    },
+    {
+      "obligation": "K.24",
+      "key": "hyp:ch10-clustering",
+      "topic": "Stationary cutoff interface",
+      "publishedStatementHash": "dce020edba8ceef86df149ddbf0af1ecb8b458f0fb9e1c056ee154f2a71726fd",
+      "sourceFiles": [
+        {
+          "name": "StationaryClustering.lean",
+          "sha256": "9ca48190a90dc1bd74287e31cbd6948481786c20750bb042b452d3e42cf38668"
+        },
+        {
+          "name": "GeneratedClustering.lean",
+          "sha256": "f64fc73516041d82d763e837c2562a86f4c926b67afb2d7c82e56204fae20f60"
+        }
+      ],
+      "drafts": [
+        {
+          "instance": 0,
+          "route": "premise retrieval",
+          "tactic": "exact?",
+          "modelScore": 1.4823137521743774,
+          "state": "prepared_not_executed"
+        },
+        {
+          "instance": 1,
+          "route": "normalization",
+          "tactic": "simp",
+          "modelScore": -2.3712193965911865,
+          "state": "prepared_not_executed"
+        },
+        {
+          "instance": 2,
+          "route": "order estimates",
+          "tactic": "linarith",
+          "modelScore": -0.3351324796676636,
+          "state": "prepared_not_executed"
+        },
+        {
+          "instance": 3,
+          "route": "structured search",
+          "tactic": "grind",
+          "modelScore": -0.28029096126556396,
+          "state": "prepared_not_executed"
+        }
+      ],
+      "state": "open_physical_estimate"
+    },
+    {
+      "obligation": "K.29",
+      "key": "hyp:ch10-OS-regularity",
+      "topic": "Continuum OS regularity",
+      "publishedStatementHash": "8f0868d66fab6537e813b8c88c8a3d7c551b09827751368f84abf0d0c1790a0e",
+      "sourceFiles": [
+        {
+          "name": "RegularizedAxioms.lean",
+          "sha256": "9054473e8f106b67abd64691900af6e3251d8bfd1a972e26c94ff62bbae9d7b2"
+        },
+        {
+          "name": "HermiteRegularized.lean",
+          "sha256": "46595613f846cd7db307b176d76a1636d8291c9cd9587e76c4db830766236d6f"
+        },
+        {
+          "name": "Fields119.lean",
+          "sha256": "df4b3f084f02a26455c4389d128a00455a41b355449624329bb0f84c5c42544a"
+        }
+      ],
+      "drafts": [
+        {
+          "instance": 0,
+          "route": "premise retrieval",
+          "tactic": "exact?",
+          "modelScore": 1.7894375324249268,
+          "state": "prepared_not_executed"
+        },
+        {
+          "instance": 1,
+          "route": "normalization",
+          "tactic": "simp",
+          "modelScore": -0.7183987498283386,
+          "state": "prepared_not_executed"
+        },
+        {
+          "instance": 2,
+          "route": "order estimates",
+          "tactic": "linarith",
+          "modelScore": 0.4423431158065796,
+          "state": "prepared_not_executed"
+        },
+        {
+          "instance": 3,
+          "route": "structured search",
+          "tactic": "grind",
+          "modelScore": 0.2592151165008545,
+          "state": "prepared_not_executed"
+        }
+      ],
+      "state": "open_physical_estimate"
+    },
+    {
+      "obligation": "K.35",
+      "key": "hyp:ch10-nontriviality",
+      "topic": "Nondegenerate continuum normalization",
+      "publishedStatementHash": "eddeecc46c603af9d291a3af6ed63bef57cb80a64bf145ea31e897e3d281ecf5",
+      "sourceFiles": [
+        {
+          "name": "RegularizedSurvival.lean",
+          "sha256": "7cc6a9b778b3f2d6ceaf1110d5d841af515512e899e7f82c8bcb5b58dfce0f41"
+        },
+        {
+          "name": "RegularLimit126.lean",
+          "sha256": "464078734d355f6338ded1fbe4206a0cbbf8f3974c9d4c106e5ec7b05bec86cd"
+        }
+      ],
+      "drafts": [
+        {
+          "instance": 0,
+          "route": "premise retrieval",
+          "tactic": "exact?",
+          "modelScore": 1.8804266452789307,
+          "state": "prepared_not_executed"
+        },
+        {
+          "instance": 1,
+          "route": "normalization",
+          "tactic": "simp",
+          "modelScore": -0.4837902784347534,
+          "state": "prepared_not_executed"
+        },
+        {
+          "instance": 2,
+          "route": "order estimates",
+          "tactic": "linarith",
+          "modelScore": -1.7434475421905518,
+          "state": "prepared_not_executed"
+        },
+        {
+          "instance": 3,
+          "route": "structured search",
+          "tactic": "grind",
+          "modelScore": -0.43694257736206055,
+          "state": "prepared_not_executed"
+        }
+      ],
+      "state": "open_physical_estimate"
+    },
+    {
+      "obligation": "K.43",
+      "key": "hyp:ch10-YM-package",
+      "topic": "Yang-Mills matching package",
+      "publishedStatementHash": "6d71201697257e5f9746b580d0eea025cbced23451186dcd2a18eaad3797f4ca",
+      "sourceFiles": [
+        {
+          "name": "LocalScope125.lean",
+          "sha256": "7a49b580ed4fb5a0c5df3cfdfa16e1f5e61588c5b1379d35eccfa0282bf664f9"
+        },
+        {
+          "name": "ScopeCombined126.lean",
+          "sha256": "5ded1110a09d03655abdc243bba9164a1e75957495142397f6a61737d838fb4b"
+        },
+        {
+          "name": "MatchedLocal145.lean",
+          "sha256": "f755c575eda61a850d628e8940bcab5b8bbb9d9f20349418ea14e914148827a8"
+        }
+      ],
+      "drafts": [
+        {
+          "instance": 0,
+          "route": "premise retrieval",
+          "tactic": "exact?",
+          "modelScore": 1.765552282333374,
+          "state": "prepared_not_executed"
+        },
+        {
+          "instance": 1,
+          "route": "normalization",
+          "tactic": "simp",
+          "modelScore": -1.4774119853973389,
+          "state": "prepared_not_executed"
+        },
+        {
+          "instance": 2,
+          "route": "order estimates",
+          "tactic": "linarith",
+          "modelScore": -0.7408512234687805,
+          "state": "prepared_not_executed"
+        },
+        {
+          "instance": 3,
+          "route": "structured search",
+          "tactic": "grind",
+          "modelScore": -0.1935497522354126,
+          "state": "prepared_not_executed"
+        }
+      ],
+      "state": "open_physical_estimate"
+    },
+    {
+      "obligation": "L.37",
+      "key": "hyp:ch11-YM-OS-convergence",
+      "topic": "Physical-time Osterwalder-Schrader convergence",
+      "publishedStatementHash": "81626d95c84d13c91864e6790316f7e0ae9d2d18c74b81d06fe4520839f66ede",
+      "sourceFiles": [
+        {
+          "name": "PositiveComparison.lean",
+          "sha256": "fe2681466dec6c7c8574a70f7a9c719af0496f82c28fb418352212ab30b7b376"
+        },
+        {
+          "name": "MatchedLimit.lean",
+          "sha256": "e2f974234e4da64cd02cd6a1ac07c8be1370170df861ed284c6d98bfee2cd01b"
+        },
+        {
+          "name": "MatchedReconstruction.lean",
+          "sha256": "9c7b01e387cfe62fcdd40079a6bfb623cdc4be9587d83e0c69e8f516ec5f7c63"
+        }
+      ],
+      "drafts": [
+        {
+          "instance": 0,
+          "route": "premise retrieval",
+          "tactic": "exact?",
+          "modelScore": 1.835041880607605,
+          "state": "prepared_not_executed"
+        },
+        {
+          "instance": 1,
+          "route": "normalization",
+          "tactic": "simp",
+          "modelScore": -2.009441375732422,
+          "state": "prepared_not_executed"
+        },
+        {
+          "instance": 2,
+          "route": "order estimates",
+          "tactic": "linarith",
+          "modelScore": -0.9265340566635132,
+          "state": "prepared_not_executed"
+        },
+        {
+          "instance": 3,
+          "route": "structured search",
+          "tactic": "grind",
+          "modelScore": 0.2888352870941162,
+          "state": "prepared_not_executed"
+        }
+      ],
+      "state": "open_physical_estimate"
+    },
+    {
+      "obligation": "L.38",
+      "key": "hyp:ch11-YM-uniform-gap",
+      "topic": "Cutoff-uniform dense-core decay",
+      "publishedStatementHash": "34a14395434368fa1e5188f0ed824b10bdd958b46e69e5cb068833d88f0c0c5e",
+      "sourceFiles": [
+        {
+          "name": "SelectedRate122.lean",
+          "sha256": "bdd790dcd9a618a2e8ff8e05f65f6927468b3a371cb32bb6621e1bfcd3e9bb21"
+        },
+        {
+          "name": "MatchedLimit.lean",
+          "sha256": "e2f974234e4da64cd02cd6a1ac07c8be1370170df861ed284c6d98bfee2cd01b"
+        },
+        {
+          "name": "MatchedMain124.lean",
+          "sha256": "32832e8a46e781147f9865e46d3da03bc32710c8cab5f927d2e0922eb4fa7ecd"
+        }
+      ],
+      "drafts": [
+        {
+          "instance": 0,
+          "route": "premise retrieval",
+          "tactic": "exact?",
+          "modelScore": 1.322435736656189,
+          "state": "prepared_not_executed"
+        },
+        {
+          "instance": 1,
+          "route": "normalization",
+          "tactic": "simp",
+          "modelScore": -0.647162914276123,
+          "state": "prepared_not_executed"
+        },
+        {
+          "instance": 2,
+          "route": "order estimates",
+          "tactic": "linarith",
+          "modelScore": -0.9857079386711121,
+          "state": "prepared_not_executed"
+        },
+        {
+          "instance": 3,
+          "route": "structured search",
+          "tactic": "grind",
+          "modelScore": 0.32066452503204346,
+          "state": "prepared_not_executed"
+        }
+      ],
+      "state": "open_physical_estimate"
+    },
+    {
+      "obligation": "M.29",
+      "key": "hyp:ch12-OS-package",
+      "topic": "Continuum Osterwalder-Schrader package",
+      "publishedStatementHash": "c830aebc5b7fce30964dfcb64bf6dcde4d814fbdfcf82893e22336bf068432ed",
+      "sourceFiles": [
+        {
+          "name": "Fields119.lean",
+          "sha256": "df4b3f084f02a26455c4389d128a00455a41b355449624329bb0f84c5c42544a"
+        },
+        {
+          "name": "All118.lean",
+          "sha256": "ceafd88107b160ca89cd27f1190d49b663ccba1f4843657558ffc8fcaa84c44b"
+        },
+        {
+          "name": "MatchedMain124.lean",
+          "sha256": "32832e8a46e781147f9865e46d3da03bc32710c8cab5f927d2e0922eb4fa7ecd"
+        },
+        {
+          "name": "Endpoint119.lean",
+          "sha256": "0c302442f3485f9781471e54ccec897544c141ed5b023f03ee5d9bfa47e3bc83"
+        },
+        {
+          "name": "MatchedEndpoint145.lean",
+          "sha256": "50c4a57e0c2f0beb2ed15f51161a2bf338be66ee802def0dc079bb3f80ccd5fd"
+        },
+        {
+          "name": "PowerClock145.lean",
+          "sha256": "8aae33a28249fc777873b7519931dbc4cdc1568863285573119118ecac6f106e"
+        },
+        {
+          "name": "CommonLimit145.lean",
+          "sha256": "12c2c7faafb857e93a0b122a2fcfe65bfa53a59b0e8f38648261c22dc9628b21"
+        },
+        {
+          "name": "Unified145.lean",
+          "sha256": "21cf382e9a9cbf2359c759e218e7227342f6bb57132c8448b94d74522e5c043a"
+        }
+      ],
+      "drafts": [
+        {
+          "instance": 0,
+          "route": "premise retrieval",
+          "tactic": "exact?",
+          "modelScore": 1.7435790300369263,
+          "state": "prepared_not_executed"
+        },
+        {
+          "instance": 1,
+          "route": "normalization",
+          "tactic": "simp",
+          "modelScore": -1.579045295715332,
+          "state": "prepared_not_executed"
+        },
+        {
+          "instance": 2,
+          "route": "order estimates",
+          "tactic": "linarith",
+          "modelScore": -0.9571795463562012,
+          "state": "prepared_not_executed"
+        },
+        {
+          "instance": 3,
+          "route": "structured search",
+          "tactic": "grind",
+          "modelScore": -0.07717442512512207,
+          "state": "prepared_not_executed"
+        }
+      ],
+      "state": "open_physical_estimate"
+    }
+  ],
+  "verifiedPhysicalObligations": 0,
+  "warning": "Hypothesis register from a conditional preprint. Draft ranking is not proof search, and no compatible local Wilson model has been elaborated. No source code executed."
+}

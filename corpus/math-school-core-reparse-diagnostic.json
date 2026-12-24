@@ -1,0 +1,221 @@
+{
+  "version": "Lean (version 4.37.0-rc2, x86_64-unknown-linux-gnu, commit 97c12b4b3a30da846df0acb6ea9bedffa21428ea, Release)",
+  "selectionSha256": "edcc066e0fbe589c608e071709ac2a53a02ddc392075ff3b1886f9c7afbee6cd",
+  "summary": {
+    "train": {
+      "selected": 30,
+      "admitted": 22,
+      "controlVerified": 22,
+      "verifiedActions": 13,
+      "allAttempts": 150,
+      "unavailable": 0,
+      "solvable": 8,
+      "fixed": {
+        "rfl": 0,
+        "simp": 8,
+        "intros; omega": 0,
+        "decide": 5,
+        "simp_all; omega": 0
+      }
+    },
+    "dev": {
+      "selected": 6,
+      "admitted": 6,
+      "controlVerified": 6,
+      "verifiedActions": 3,
+      "allAttempts": 30,
+      "unavailable": 0,
+      "solvable": 3,
+      "fixed": {
+        "rfl": 0,
+        "simp": 3,
+        "intros; omega": 0,
+        "decide": 0,
+        "simp_all; omega": 0
+      }
+    },
+    "test": {
+      "selected": 18,
+      "admitted": 11,
+      "controlVerified": 11,
+      "verifiedActions": 6,
+      "allAttempts": 90,
+      "unavailable": 0,
+      "solvable": 6,
+      "fixed": {
+        "rfl": 0,
+        "simp": 6,
+        "intros; omega": 0,
+        "decide": 0,
+        "simp_all; omega": 0
+      }
+    }
+  },
+  "notAdmitted": [
+    {
+      "id": "nat-core-3",
+      "sourceDeclaration": "Nat.ExtendedGcdResult.mk.injEq",
+      "control": {
+        "status": "rejected",
+        "axioms": null,
+        "sourceHash": "914b0505580d2afa5d58cc84a7efda063828bf4f1834451a43165a16eeb0f26e",
+        "ms": 134,
+        "diagnostic": "Task.lean:4:3: error: invalid {...} notation, expected type is not known\nTask.lean:4:56: error: invalid {...} notation, expected type is not known\nTask.lean:6:2: error: Type mismatch\n  Nat.ExtendedGcdResult.mk.injEq\nhas type\n  ∀ (gcd : Nat)"
+      }
+    },
+    {
+      "id": "list-core-1",
+      "sourceDeclaration": "List.IsInfix.count_le",
+      "control": {
+        "status": "rejected",
+        "axioms": null,
+        "sourceHash": "92e9fa6ce6811ffb2ba22adc52bf90c96881d273f11394fe4e946627f4db2847",
+        "ms": 129,
+        "diagnostic": "Task.lean:4:46: error: Variable name `inst` is not explicitly referenced.\n\nHint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:\n  [apply] _inst\n\nNot"
+      }
+    },
+    {
+      "id": "list-core-2",
+      "sourceDeclaration": "List.Cursor.mk.inj",
+      "control": {
+        "status": "rejected",
+        "axioms": null,
+        "sourceHash": "3913f8143000847e56c66248f304b6b9857dd1eba04faadb951eb591c46f58b5",
+        "ms": 122,
+        "diagnostic": "Task.lean:6:2: error: invalid {...} notation, expected type is not known\nTask.lean:7:6: error: invalid {...} notation, expected type is not known\nTask.lean:9:9: error(lean.unknownIdentifier): Unknown constant `List.Cursor.mk.inj`\nTask.lean:"
+      }
+    },
+    {
+      "id": "list-core-3",
+      "sourceDeclaration": "List.Cursor.prefix_at",
+      "control": {
+        "status": "rejected",
+        "axioms": null,
+        "sourceHash": "0d7d035d1b956140fd3ab4665223f3c4e01d075eb9504cd617c3e2b5cfa9a143",
+        "ms": 178,
+        "diagnostic": "Task.lean:4:70: error(lean.unknownIdentifier): Unknown constant `List.Cursor.at`\nTask.lean:5:9: error(lean.unknownIdentifier): Unknown constant `List.Cursor.prefix_at`\n'axiom_corpus_task' depends on axioms: [sorryAx]"
+      }
+    },
+    {
+      "id": "list-core-4",
+      "sourceDeclaration": "List.Cursor.length_suffix_le_length",
+      "control": {
+        "status": "rejected",
+        "axioms": null,
+        "sourceHash": "182d110bf20eae17a6a7720a08e984ab401d327b6562fa0ca7b841f07bf59228",
+        "ms": 161,
+        "diagnostic": "Task.lean:4:65: error(lean.invalidField): Invalid field `Cursor`: The environment does not contain `List.Cursor`, so it is not possible to project the field `Cursor` from an expression\n  l\nof type `List α`\nTask.lean:5:9: error(lean.unknownI"
+      }
+    },
+    {
+      "id": "list-core-5",
+      "sourceDeclaration": "List.Cursor.mk.injEq",
+      "control": {
+        "status": "rejected",
+        "axioms": null,
+        "sourceHash": "0bb4ec2d3fce9e0a5e0eaa370565e7c228bbacff6b9fe8b8cf937f9c8020c998",
+        "ms": 131,
+        "diagnostic": "Task.lean:6:3: error: invalid {...} notation, expected type is not known\nTask.lean:7:6: error: invalid {...} notation, expected type is not known\nTask.lean:9:9: error(lean.unknownIdentifier): Unknown constant `List.Cursor.mk.injEq`\nTask.lea"
+      }
+    },
+    {
+      "id": "prod-core-1",
+      "sourceDeclaration": "Prod.lexLt_def",
+      "control": {
+        "status": "rejected",
+        "axioms": null,
+        "sourceHash": "ff6cb1d8775e72ff746c1ee495a4e92d3fd9b039c7af096a966e828bd5f0fd7d",
+        "ms": 136,
+        "diagnostic": "Task.lean:4:61: error: Variable name `inst` is not explicitly referenced.\n\nHint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:\n  [apply] _inst\n\nNot"
+      }
+    },
+    {
+      "id": "prod-core-5",
+      "sourceDeclaration": "Prod.map_id",
+      "control": {
+        "status": "rejected",
+        "axioms": null,
+        "sourceHash": "4d5608c39c1869bae7320e391bd82948a5a75355381a72b3854452846f983eb6",
+        "ms": 155,
+        "diagnostic": "Task.lean:4:61: error: don't know how to synthesize implicit argument `α`\n  @Eq (?m.9 × ?m.10 → ?m.9 × ?m.10) (Prod.map id id) id\ncontext:\nα : Type u_1\nβ : Type u_2\n⊢ Type (max ?u.7 ?u.9)\n\nNote: All parameter types and holes (e.g., `_`) in "
+      }
+    },
+    {
+      "id": "array-core-4",
+      "sourceDeclaration": "Array.all_eq_false",
+      "control": {
+        "status": "rejected",
+        "axioms": null,
+        "sourceHash": "82362f08b88b3c92493a17e8bbdfeab961ed4db8b469c28fa84159847395671c",
+        "ms": 146,
+        "diagnostic": "Task.lean:4:105: error: typeclass instance problem is stuck\n  GetElem (Array α) ?m.26 α (@?m.22 α p)\n\nNote: Lean will not try to resolve this typeclass instance problem because the second type argument to `GetElem` is a metavariable. This a"
+      }
+    },
+    {
+      "id": "fin-core-2",
+      "sourceDeclaration": "Fin.and_val",
+      "control": {
+        "status": "rejected",
+        "axioms": null,
+        "sourceHash": "65b6920b97212914ce616180832f4b3c6ebfe044d7c21041fcf30a14740ef7c5",
+        "ms": 160,
+        "diagnostic": "Task.lean:4:2: error: Type mismatch\n  @Fin.and_val\nhas type\n  ∀ {n : Nat} (a b : Fin n), ↑(a &&& b) = ↑a &&& ↑b\nbut is expected to have type\n  ∀ {n : Nat} (a b : Fin n), a &&& b = a &&& b\n'axiom_corpus_task' depends on axioms: [propext, sor"
+      }
+    },
+    {
+      "id": "fin-core-3",
+      "sourceDeclaration": "Fin.add_zero",
+      "control": {
+        "status": "rejected",
+        "axioms": null,
+        "sourceHash": "a19a8b30b9fa146fd1f74ed012683dccb31c74961811dbc61299ece19521e749",
+        "ms": 125,
+        "diagnostic": "Task.lean:3:41: error: Variable name `inst` is not explicitly referenced.\n\nHint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:\n  [apply] _inst\n\nNot"
+      }
+    },
+    {
+      "id": "fin-core-6",
+      "sourceDeclaration": "Fin.castLT_mk",
+      "control": {
+        "status": "rejected",
+        "axioms": null,
+        "sourceHash": "f769f32e7bd17db07629842d09ce34860739248fe1515bb56ffe43a6a0662dd9",
+        "ms": 154,
+        "diagnostic": "Task.lean:3:71: error: Invalid `⟨...⟩` notation: The expected type of this term could not be determined\nTask.lean:3:91: error: Invalid `⟨...⟩` notation: The expected type of this term could not be determined\nTask.lean:4:2: error: Type misma"
+      }
+    },
+    {
+      "id": "option-core-1",
+      "sourceDeclaration": "Option.any_max",
+      "control": {
+        "status": "rejected",
+        "axioms": null,
+        "sourceHash": "25b3c18da264eec92279cc68bdb8c3f3bff8ab1b1744413979c051f290b645fe",
+        "ms": 149,
+        "diagnostic": "Task.lean:4:46: error: Variable name `inst` is not explicitly referenced.\n\nHint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:\n  [apply] _inst\n\nNot"
+      }
+    },
+    {
+      "id": "option-core-3",
+      "sourceDeclaration": "Option.any_false",
+      "control": {
+        "status": "rejected",
+        "axioms": null,
+        "sourceHash": "39dad8a058d62c3df66dab576b18eb85d7030dfc227063f1247d28db911ec3e5",
+        "ms": 138,
+        "diagnostic": "Task.lean:4:77: error: Variable name `x` is not explicitly referenced.\n\nHint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:\n  [apply] _x\n\nNote: Thi"
+      }
+    },
+    {
+      "id": "option-core-5",
+      "sourceDeclaration": "Option.SomeLtNone.lt.match_1.congr_eq_2",
+      "control": {
+        "status": "rejected",
+        "axioms": null,
+        "sourceHash": "30840d6a7e3f92cce0dd5c562b8e3cb5b44574f29a8a346ba1e3d5277107fdac",
+        "ms": 135,
+        "diagnostic": "Task.lean:10:8: error: Type mismatch: Alternative has type\n  motive none x\nbut is expected to have type\n  ?m.13 motive none x h_1 h_2 h_3 val\nTask.lean:14:2: error: Type mismatch\n  @Option.SomeLtNone.lt.match_1.congr_eq_2\nhas type\n  ∀ {β : "
+      }
+    }
+  ]
+}

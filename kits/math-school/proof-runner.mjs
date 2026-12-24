@@ -17,8 +17,8 @@ const tasks=Object.freeze([
  ['int-order','Int','∀ n m : Int, n < m → n - 1 < m - 1'],
  ['int-concrete','Int','(-12 : Int) + 19 = 7'],
  ['bool-not-not','Bool','∀ b : Bool, !(!b) = b'],
- ['bool-true','Bool','∀ b : Bool, b && true = b'],
- ['bool-false','Bool','∀ b : Bool, b || false = b'],
+ ['bool-true-v2','Bool','∀ b : Bool, (b && true) = b'],
+ ['bool-false-v2','Bool','∀ b : Bool, (b || false) = b'],
  ['list-nil','List','∀ xs : List Nat, xs ++ [] = xs'],
  ['list-length','List','∀ x : Nat, ([x] : List Nat).length = 1'],
  ['list-map-id','List','∀ xs : List Nat, xs.map id = xs'],
@@ -56,7 +56,7 @@ export function execute({lean='lean',id,benchmark=false}={}){
  const dir=mkdtempSync(join(tmpdir(),'axiom-proof-'));
  try{
   const version=compiler(lean,dir);
-  const selected=benchmark?tasks:tasks.filter(t=>t.id===id);
+  const selected=benchmark&&!id?tasks:tasks.filter(t=>t.id===id);
   if(!selected.length)throw Error('Unknown task ID; use --list.');
   const attempts=[];
   for(const task of selected)for(const tactic of tactics){const r=attempt(task,tactic,lean,dir,version);attempts.push(r);if(!benchmark&&r.status==='verified')break;}

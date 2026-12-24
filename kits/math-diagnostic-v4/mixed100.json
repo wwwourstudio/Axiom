@@ -1,0 +1,870 @@
+[
+  {
+    "id": "neo4-01",
+    "family": "nat",
+    "statement": "∀ a b c : Nat, 3*a + b ≤ c → a + b ≤ c",
+    "reference": "intros; omega",
+    "split": "original-retake"
+  },
+  {
+    "id": "neo4-02",
+    "family": "nat",
+    "statement": "∀ a b : Nat, a ≤ b → a + (b - a) = b",
+    "reference": "intros; omega",
+    "split": "original-retake"
+  },
+  {
+    "id": "neo4-03",
+    "family": "nat",
+    "statement": "∀ n : Nat, n % 7 < 7",
+    "reference": "intros; omega",
+    "split": "original-retake"
+  },
+  {
+    "id": "neo4-04",
+    "family": "nat",
+    "statement": "∀ a b : Nat, 5*a + 3 ≤ 5*b + 3 → a ≤ b",
+    "reference": "intros; omega",
+    "split": "original-retake"
+  },
+  {
+    "id": "neo4-05",
+    "family": "int",
+    "statement": "∀ a b : Int, 3*a + 2 ≤ 3*b + 2 → a ≤ b",
+    "reference": "intros; omega",
+    "split": "original-retake"
+  },
+  {
+    "id": "neo4-06",
+    "family": "int",
+    "statement": "∀ a b : Int, a - b = 0 → a = b",
+    "reference": "intros; omega",
+    "split": "original-retake"
+  },
+  {
+    "id": "neo4-07",
+    "family": "int",
+    "statement": "∀ a b : Int, a < b → a + 1 ≤ b",
+    "reference": "intros; omega",
+    "split": "original-retake"
+  },
+  {
+    "id": "neo4-08",
+    "family": "int",
+    "statement": "∀ a b : Int, a + b = 7 → a = 7 - b",
+    "reference": "intros; omega",
+    "split": "original-retake"
+  },
+  {
+    "id": "neo4-09",
+    "family": "logic",
+    "statement": "∀ P Q R : Prop, (P → Q) → (Q → R) → P → R",
+    "reference": "intro P Q R hp hq h; exact hq (hp h)",
+    "split": "original-retake"
+  },
+  {
+    "id": "neo4-10",
+    "family": "logic",
+    "statement": "∀ P Q : Prop, ¬ (P ∨ Q) ↔ ¬ P ∧ ¬ Q",
+    "reference": "simp",
+    "split": "original-retake"
+  },
+  {
+    "id": "neo4-11",
+    "family": "logic",
+    "statement": "∀ (α : Type) (P : α → Prop), (∀ x, P x) → ¬ ∃ x, ¬ P x",
+    "reference": "intro α P h hn; obtain ⟨x,hx⟩ := hn; exact hx (h x)",
+    "split": "original-retake"
+  },
+  {
+    "id": "neo4-12",
+    "family": "logic",
+    "statement": "∀ P Q R : Prop, (P ∧ Q) ∧ R ↔ P ∧ (Q ∧ R)",
+    "reference": "grind",
+    "split": "original-retake"
+  },
+  {
+    "id": "neo4-13",
+    "family": "list",
+    "statement": "∀ (α : Type) (xs ys : List α), (xs ++ ys).reverse = ys.reverse ++ xs.reverse",
+    "reference": "simp",
+    "split": "original-retake"
+  },
+  {
+    "id": "neo4-14",
+    "family": "list",
+    "statement": "∀ (α : Type) (xs ys : List α), (xs ++ ys).length = xs.length + ys.length",
+    "reference": "simp",
+    "split": "original-retake"
+  },
+  {
+    "id": "neo4-15",
+    "family": "list",
+    "statement": "∀ xs : List Nat, xs.reverse.reverse = xs",
+    "reference": "simp",
+    "split": "original-retake"
+  },
+  {
+    "id": "neo4-16",
+    "family": "list",
+    "statement": "∀ (α β γ : Type) (f : α → β) (g : β → γ) (xs : List α), List.map g (List.map f xs) = List.map (fun x => g (f x)) xs",
+    "reference": "intros; simp [List.map_map, Function.comp_def]",
+    "split": "original-retake"
+  },
+  {
+    "id": "neo4-17",
+    "family": "algebra",
+    "statement": "∀ a b c : Nat, a * (b + c) = a*b + a*c",
+    "reference": "intros; exact Nat.mul_add ..",
+    "split": "original-retake"
+  },
+  {
+    "id": "neo4-18",
+    "family": "algebra",
+    "statement": "∀ a b c : Nat, (a*b)*c = a*(b*c)",
+    "reference": "intros; exact Nat.mul_assoc ..",
+    "split": "original-retake"
+  },
+  {
+    "id": "neo4-19",
+    "family": "algebra",
+    "statement": "∀ a b : Nat, (a + b) * 3 = a*3 + b*3",
+    "reference": "intros; exact Nat.add_mul ..",
+    "split": "original-retake"
+  },
+  {
+    "id": "neo4-20",
+    "family": "algebra",
+    "statement": "∀ a b c : Nat, a*(b+c) = a*c+a*b",
+    "reference": "intros; rw [Nat.mul_add, Nat.add_comm]",
+    "split": "original-retake"
+  },
+  {
+    "id": "neo4-21",
+    "family": "divisibility",
+    "statement": "∀ a b c : Nat, a ∣ b → b ∣ c → a ∣ c",
+    "reference": "intro a b c hab hbc; exact Nat.dvd_trans hab hbc",
+    "split": "original-retake"
+  },
+  {
+    "id": "neo4-22",
+    "family": "divisibility",
+    "statement": "∀ a b : Nat, a ∣ b → a ∣ 3*b",
+    "reference": "intro a b h; obtain ⟨k,hk⟩ := h; refine ⟨3*k,?_⟩; rw [hk]; ac_rfl",
+    "split": "original-retake"
+  },
+  {
+    "id": "neo4-23",
+    "family": "divisibility",
+    "statement": "∀ a b : Nat, a ∣ b → a ∣ b+b",
+    "reference": "intro a b h; exact Nat.dvd_add h h",
+    "split": "original-retake"
+  },
+  {
+    "id": "neo4-24",
+    "family": "divisibility",
+    "statement": "∀ a b : Nat, a ∣ b → a ∣ b*5",
+    "reference": "intro a b h; obtain ⟨k,hk⟩ := h; refine ⟨k*5,?_⟩; rw [hk]; ac_rfl",
+    "split": "original-retake"
+  },
+  {
+    "id": "new-math-001",
+    "family": "nat",
+    "statement": "∀ n : Nat, n % 23 < 23",
+    "reference": "intros; omega",
+    "split": "fresh"
+  },
+  {
+    "id": "new-math-002",
+    "family": "nat",
+    "statement": "∀ a b : Nat, 23*a + 24 ≤ 23*b + 24 → a ≤ b",
+    "reference": "intros; omega",
+    "split": "fresh"
+  },
+  {
+    "id": "new-math-003",
+    "family": "nat",
+    "statement": "∀ n : Nat, n % 24 < 24",
+    "reference": "intros; omega",
+    "split": "fresh"
+  },
+  {
+    "id": "new-math-004",
+    "family": "nat",
+    "statement": "∀ a b : Nat, 24*a + 25 ≤ 24*b + 25 → a ≤ b",
+    "reference": "intros; omega",
+    "split": "fresh"
+  },
+  {
+    "id": "new-math-005",
+    "family": "nat",
+    "statement": "∀ n : Nat, n % 25 < 25",
+    "reference": "intros; omega",
+    "split": "fresh"
+  },
+  {
+    "id": "new-math-006",
+    "family": "nat",
+    "statement": "∀ a b : Nat, 25*a + 26 ≤ 25*b + 26 → a ≤ b",
+    "reference": "intros; omega",
+    "split": "fresh"
+  },
+  {
+    "id": "new-math-007",
+    "family": "nat",
+    "statement": "∀ n : Nat, n % 26 < 26",
+    "reference": "intros; omega",
+    "split": "fresh"
+  },
+  {
+    "id": "new-math-008",
+    "family": "nat",
+    "statement": "∀ a b : Nat, 26*a + 27 ≤ 26*b + 27 → a ≤ b",
+    "reference": "intros; omega",
+    "split": "fresh"
+  },
+  {
+    "id": "new-math-009",
+    "family": "nat",
+    "statement": "∀ n : Nat, n % 27 < 27",
+    "reference": "intros; omega",
+    "split": "fresh"
+  },
+  {
+    "id": "new-math-010",
+    "family": "nat",
+    "statement": "∀ a b : Nat, 27*a + 28 ≤ 27*b + 28 → a ≤ b",
+    "reference": "intros; omega",
+    "split": "fresh"
+  },
+  {
+    "id": "new-math-011",
+    "family": "nat",
+    "statement": "∀ n : Nat, n % 28 < 28",
+    "reference": "intros; omega",
+    "split": "fresh"
+  },
+  {
+    "id": "new-math-012",
+    "family": "nat",
+    "statement": "∀ a b : Nat, 28*a + 29 ≤ 28*b + 29 → a ≤ b",
+    "reference": "intros; omega",
+    "split": "fresh"
+  },
+  {
+    "id": "new-math-013",
+    "family": "nat",
+    "statement": "∀ n : Nat, n % 29 < 29",
+    "reference": "intros; omega",
+    "split": "fresh"
+  },
+  {
+    "id": "new-math-014",
+    "family": "nat",
+    "statement": "∀ a b : Nat, 29*a + 30 ≤ 29*b + 30 → a ≤ b",
+    "reference": "intros; omega",
+    "split": "fresh"
+  },
+  {
+    "id": "new-math-015",
+    "family": "nat",
+    "statement": "∀ n : Nat, n % 30 < 30",
+    "reference": "intros; omega",
+    "split": "fresh"
+  },
+  {
+    "id": "new-math-016",
+    "family": "nat",
+    "statement": "∀ a b : Nat, 30*a + 31 ≤ 30*b + 31 → a ≤ b",
+    "reference": "intros; omega",
+    "split": "fresh"
+  },
+  {
+    "id": "new-math-017",
+    "family": "nat",
+    "statement": "∀ n : Nat, n % 31 < 31",
+    "reference": "intros; omega",
+    "split": "fresh"
+  },
+  {
+    "id": "new-math-018",
+    "family": "nat",
+    "statement": "∀ a b : Nat, 31*a + 32 ≤ 31*b + 32 → a ≤ b",
+    "reference": "intros; omega",
+    "split": "fresh"
+  },
+  {
+    "id": "new-math-019",
+    "family": "nat",
+    "statement": "∀ n : Nat, n % 32 < 32",
+    "reference": "intros; omega",
+    "split": "fresh"
+  },
+  {
+    "id": "new-math-020",
+    "family": "nat",
+    "statement": "∀ a b : Nat, 32*a + 33 ≤ 32*b + 33 → a ≤ b",
+    "reference": "intros; omega",
+    "split": "fresh"
+  },
+  {
+    "id": "new-math-021",
+    "family": "int",
+    "statement": "∀ a b : Int, 35*a - 37 ≤ 35*b - 37 → a ≤ b",
+    "reference": "intros; omega",
+    "split": "fresh"
+  },
+  {
+    "id": "new-math-022",
+    "family": "int",
+    "statement": "∀ a b : Int, a + b = 35 → a = 35 - b",
+    "reference": "intros; omega",
+    "split": "fresh"
+  },
+  {
+    "id": "new-math-023",
+    "family": "int",
+    "statement": "∀ a b : Int, 36*a - 38 ≤ 36*b - 38 → a ≤ b",
+    "reference": "intros; omega",
+    "split": "fresh"
+  },
+  {
+    "id": "new-math-024",
+    "family": "int",
+    "statement": "∀ a b : Int, a + b = 36 → a = 36 - b",
+    "reference": "intros; omega",
+    "split": "fresh"
+  },
+  {
+    "id": "new-math-025",
+    "family": "int",
+    "statement": "∀ a b : Int, 37*a - 39 ≤ 37*b - 39 → a ≤ b",
+    "reference": "intros; omega",
+    "split": "fresh"
+  },
+  {
+    "id": "new-math-026",
+    "family": "int",
+    "statement": "∀ a b : Int, a + b = 37 → a = 37 - b",
+    "reference": "intros; omega",
+    "split": "fresh"
+  },
+  {
+    "id": "new-math-027",
+    "family": "int",
+    "statement": "∀ a b : Int, 38*a - 40 ≤ 38*b - 40 → a ≤ b",
+    "reference": "intros; omega",
+    "split": "fresh"
+  },
+  {
+    "id": "new-math-028",
+    "family": "int",
+    "statement": "∀ a b : Int, a + b = 38 → a = 38 - b",
+    "reference": "intros; omega",
+    "split": "fresh"
+  },
+  {
+    "id": "new-math-029",
+    "family": "int",
+    "statement": "∀ a b : Int, 39*a - 41 ≤ 39*b - 41 → a ≤ b",
+    "reference": "intros; omega",
+    "split": "fresh"
+  },
+  {
+    "id": "new-math-030",
+    "family": "int",
+    "statement": "∀ a b : Int, a + b = 39 → a = 39 - b",
+    "reference": "intros; omega",
+    "split": "fresh"
+  },
+  {
+    "id": "new-math-031",
+    "family": "int",
+    "statement": "∀ a b : Int, 40*a - 42 ≤ 40*b - 42 → a ≤ b",
+    "reference": "intros; omega",
+    "split": "fresh"
+  },
+  {
+    "id": "new-math-032",
+    "family": "int",
+    "statement": "∀ a b : Int, a + b = 40 → a = 40 - b",
+    "reference": "intros; omega",
+    "split": "fresh"
+  },
+  {
+    "id": "new-math-033",
+    "family": "int",
+    "statement": "∀ a b : Int, 41*a - 43 ≤ 41*b - 43 → a ≤ b",
+    "reference": "intros; omega",
+    "split": "fresh"
+  },
+  {
+    "id": "new-math-034",
+    "family": "int",
+    "statement": "∀ a b : Int, a + b = 41 → a = 41 - b",
+    "reference": "intros; omega",
+    "split": "fresh"
+  },
+  {
+    "id": "new-math-035",
+    "family": "int",
+    "statement": "∀ a b : Int, 42*a - 44 ≤ 42*b - 44 → a ≤ b",
+    "reference": "intros; omega",
+    "split": "fresh"
+  },
+  {
+    "id": "new-math-036",
+    "family": "int",
+    "statement": "∀ a b : Int, a + b = 42 → a = 42 - b",
+    "reference": "intros; omega",
+    "split": "fresh"
+  },
+  {
+    "id": "new-math-037",
+    "family": "int",
+    "statement": "∀ a b : Int, 43*a - 45 ≤ 43*b - 45 → a ≤ b",
+    "reference": "intros; omega",
+    "split": "fresh"
+  },
+  {
+    "id": "new-math-038",
+    "family": "int",
+    "statement": "∀ a b : Int, a + b = 43 → a = 43 - b",
+    "reference": "intros; omega",
+    "split": "fresh"
+  },
+  {
+    "id": "new-math-039",
+    "family": "int",
+    "statement": "∀ a b : Int, 44*a - 46 ≤ 44*b - 46 → a ≤ b",
+    "reference": "intros; omega",
+    "split": "fresh"
+  },
+  {
+    "id": "new-math-040",
+    "family": "int",
+    "statement": "∀ a b : Int, a + b = 44 → a = 44 - b",
+    "reference": "intros; omega",
+    "split": "fresh"
+  },
+  {
+    "id": "new-math-041",
+    "family": "list",
+    "statement": "∀ xs ys : List Nat, (xs ++ List.replicate 18 0 ++ ys).length = xs.length + 18 + ys.length",
+    "reference": "intros; simp [List.length_append, Nat.add_assoc]",
+    "split": "fresh"
+  },
+  {
+    "id": "new-math-042",
+    "family": "list",
+    "statement": "∀ xs ys : List Nat, (xs ++ List.replicate 19 0 ++ ys).length = xs.length + 19 + ys.length",
+    "reference": "intros; simp [List.length_append, Nat.add_assoc]",
+    "split": "fresh"
+  },
+  {
+    "id": "new-math-043",
+    "family": "list",
+    "statement": "∀ xs ys : List Nat, (xs ++ List.replicate 20 0 ++ ys).length = xs.length + 20 + ys.length",
+    "reference": "intros; simp [List.length_append, Nat.add_assoc]",
+    "split": "fresh"
+  },
+  {
+    "id": "new-math-044",
+    "family": "list",
+    "statement": "∀ xs ys : List Nat, (xs ++ List.replicate 21 0 ++ ys).length = xs.length + 21 + ys.length",
+    "reference": "intros; simp [List.length_append, Nat.add_assoc]",
+    "split": "fresh"
+  },
+  {
+    "id": "new-math-045",
+    "family": "list",
+    "statement": "∀ xs ys : List Nat, (xs ++ List.replicate 22 0 ++ ys).length = xs.length + 22 + ys.length",
+    "reference": "intros; simp [List.length_append, Nat.add_assoc]",
+    "split": "fresh"
+  },
+  {
+    "id": "new-math-046",
+    "family": "list",
+    "statement": "∀ xs ys : List Nat, (xs ++ List.replicate 23 0 ++ ys).length = xs.length + 23 + ys.length",
+    "reference": "intros; simp [List.length_append, Nat.add_assoc]",
+    "split": "fresh"
+  },
+  {
+    "id": "new-math-047",
+    "family": "list",
+    "statement": "∀ xs ys : List Nat, (xs ++ List.replicate 24 0 ++ ys).length = xs.length + 24 + ys.length",
+    "reference": "intros; simp [List.length_append, Nat.add_assoc]",
+    "split": "fresh"
+  },
+  {
+    "id": "new-math-048",
+    "family": "list",
+    "statement": "∀ xs ys : List Nat, (xs ++ List.replicate 25 0 ++ ys).length = xs.length + 25 + ys.length",
+    "reference": "intros; simp [List.length_append, Nat.add_assoc]",
+    "split": "fresh"
+  },
+  {
+    "id": "new-math-049",
+    "family": "list",
+    "statement": "∀ xs ys : List Nat, (xs ++ List.replicate 26 0 ++ ys).length = xs.length + 26 + ys.length",
+    "reference": "intros; simp [List.length_append, Nat.add_assoc]",
+    "split": "fresh"
+  },
+  {
+    "id": "new-math-050",
+    "family": "list",
+    "statement": "∀ xs ys : List Nat, (xs ++ List.replicate 27 0 ++ ys).length = xs.length + 27 + ys.length",
+    "reference": "intros; simp [List.length_append, Nat.add_assoc]",
+    "split": "fresh"
+  },
+  {
+    "id": "new-math-051",
+    "family": "list",
+    "statement": "∀ xs ys : List Nat, (xs ++ List.replicate 28 0 ++ ys).length = xs.length + 28 + ys.length",
+    "reference": "intros; simp [List.length_append, Nat.add_assoc]",
+    "split": "fresh"
+  },
+  {
+    "id": "new-math-052",
+    "family": "list",
+    "statement": "∀ xs ys : List Nat, (xs ++ List.replicate 29 0 ++ ys).length = xs.length + 29 + ys.length",
+    "reference": "intros; simp [List.length_append, Nat.add_assoc]",
+    "split": "fresh"
+  },
+  {
+    "id": "new-math-053",
+    "family": "list",
+    "statement": "∀ xs ys : List Nat, (xs ++ List.replicate 30 0 ++ ys).length = xs.length + 30 + ys.length",
+    "reference": "intros; simp [List.length_append, Nat.add_assoc]",
+    "split": "fresh"
+  },
+  {
+    "id": "new-math-054",
+    "family": "list",
+    "statement": "∀ xs ys : List Nat, (xs ++ List.replicate 31 0 ++ ys).length = xs.length + 31 + ys.length",
+    "reference": "intros; simp [List.length_append, Nat.add_assoc]",
+    "split": "fresh"
+  },
+  {
+    "id": "new-math-055",
+    "family": "list",
+    "statement": "∀ xs ys : List Nat, (xs ++ List.replicate 32 0 ++ ys).length = xs.length + 32 + ys.length",
+    "reference": "intros; simp [List.length_append, Nat.add_assoc]",
+    "split": "fresh"
+  },
+  {
+    "id": "new-math-056",
+    "family": "algebra",
+    "statement": "∀ a b c : Nat, a * (b + c + 51) = a*b + a*c + a*51",
+    "reference": "intros; simp [Nat.mul_add]",
+    "split": "fresh"
+  },
+  {
+    "id": "new-math-057",
+    "family": "algebra",
+    "statement": "∀ a b c : Nat, a * (b + c + 52) = a*b + a*c + a*52",
+    "reference": "intros; simp [Nat.mul_add]",
+    "split": "fresh"
+  },
+  {
+    "id": "new-math-058",
+    "family": "algebra",
+    "statement": "∀ a b c : Nat, a * (b + c + 53) = a*b + a*c + a*53",
+    "reference": "intros; simp [Nat.mul_add]",
+    "split": "fresh"
+  },
+  {
+    "id": "new-math-059",
+    "family": "algebra",
+    "statement": "∀ a b c : Nat, a * (b + c + 54) = a*b + a*c + a*54",
+    "reference": "intros; simp [Nat.mul_add]",
+    "split": "fresh"
+  },
+  {
+    "id": "new-math-060",
+    "family": "algebra",
+    "statement": "∀ a b c : Nat, a * (b + c + 55) = a*b + a*c + a*55",
+    "reference": "intros; simp [Nat.mul_add]",
+    "split": "fresh"
+  },
+  {
+    "id": "new-math-061",
+    "family": "algebra",
+    "statement": "∀ a b c : Nat, a * (b + c + 56) = a*b + a*c + a*56",
+    "reference": "intros; simp [Nat.mul_add]",
+    "split": "fresh"
+  },
+  {
+    "id": "new-math-062",
+    "family": "algebra",
+    "statement": "∀ a b c : Nat, a * (b + c + 57) = a*b + a*c + a*57",
+    "reference": "intros; simp [Nat.mul_add]",
+    "split": "fresh"
+  },
+  {
+    "id": "new-math-063",
+    "family": "algebra",
+    "statement": "∀ a b c : Nat, a * (b + c + 58) = a*b + a*c + a*58",
+    "reference": "intros; simp [Nat.mul_add]",
+    "split": "fresh"
+  },
+  {
+    "id": "new-math-064",
+    "family": "algebra",
+    "statement": "∀ a b c : Nat, a * (b + c + 59) = a*b + a*c + a*59",
+    "reference": "intros; simp [Nat.mul_add]",
+    "split": "fresh"
+  },
+  {
+    "id": "new-math-065",
+    "family": "algebra",
+    "statement": "∀ a b c : Nat, a * (b + c + 60) = a*b + a*c + a*60",
+    "reference": "intros; simp [Nat.mul_add]",
+    "split": "fresh"
+  },
+  {
+    "id": "new-math-066",
+    "family": "algebra",
+    "statement": "∀ a b c : Nat, a * (b + c + 61) = a*b + a*c + a*61",
+    "reference": "intros; simp [Nat.mul_add]",
+    "split": "fresh"
+  },
+  {
+    "id": "new-math-067",
+    "family": "algebra",
+    "statement": "∀ a b c : Nat, a * (b + c + 62) = a*b + a*c + a*62",
+    "reference": "intros; simp [Nat.mul_add]",
+    "split": "fresh"
+  },
+  {
+    "id": "new-math-068",
+    "family": "algebra",
+    "statement": "∀ a b c : Nat, a * (b + c + 63) = a*b + a*c + a*63",
+    "reference": "intros; simp [Nat.mul_add]",
+    "split": "fresh"
+  },
+  {
+    "id": "new-math-069",
+    "family": "algebra",
+    "statement": "∀ a b c : Nat, a * (b + c + 64) = a*b + a*c + a*64",
+    "reference": "intros; simp [Nat.mul_add]",
+    "split": "fresh"
+  },
+  {
+    "id": "new-math-070",
+    "family": "algebra",
+    "statement": "∀ a b c : Nat, a * (b + c + 65) = a*b + a*c + a*65",
+    "reference": "intros; simp [Nat.mul_add]",
+    "split": "fresh"
+  },
+  {
+    "id": "new-math-071",
+    "family": "logic",
+    "statement": "∀ P0 P1 P2 P3 : Prop, (P0 → P1) → (P1 → P2) → (P2 → P3) → P0 → P3",
+    "reference": "grind",
+    "split": "fresh"
+  },
+  {
+    "id": "new-math-072",
+    "family": "logic",
+    "statement": "∀ P0 P1 P2 P3 P4 : Prop, (P0 → P1) → (P1 → P2) → (P2 → P3) → (P3 → P4) → P0 → P4",
+    "reference": "grind",
+    "split": "fresh"
+  },
+  {
+    "id": "new-math-073",
+    "family": "logic",
+    "statement": "∀ P0 P1 P2 P3 P4 P5 : Prop, (P0 → P1) → (P1 → P2) → (P2 → P3) → (P3 → P4) → (P4 → P5) → P0 → P5",
+    "reference": "grind",
+    "split": "fresh"
+  },
+  {
+    "id": "new-math-074",
+    "family": "logic",
+    "statement": "∀ P0 P1 P2 P3 P4 P5 P6 : Prop, (P0 → P1) → (P1 → P2) → (P2 → P3) → (P3 → P4) → (P4 → P5) → (P5 → P6) → P0 → P6",
+    "reference": "grind",
+    "split": "fresh"
+  },
+  {
+    "id": "new-math-075",
+    "family": "logic",
+    "statement": "∀ P0 P1 P2 P3 P4 P5 P6 P7 : Prop, (P0 → P1) → (P1 → P2) → (P2 → P3) → (P3 → P4) → (P4 → P5) → (P5 → P6) → (P6 → P7) → P0 → P7",
+    "reference": "grind",
+    "split": "fresh"
+  },
+  {
+    "id": "new-math-076",
+    "family": "logic",
+    "statement": "∀ P0 P1 P2 P3 P4 P5 P6 P7 P8 : Prop, (P0 → P1) → (P1 → P2) → (P2 → P3) → (P3 → P4) → (P4 → P5) → (P5 → P6) → (P6 → P7) → (P7 → P8) → P0 → P8",
+    "reference": "grind",
+    "split": "fresh"
+  },
+  {
+    "id": "new-math-077",
+    "family": "logic",
+    "statement": "∀ P0 P1 P2 P3 P4 P5 P6 P7 P8 P9 : Prop, (P0 → P1) → (P1 → P2) → (P2 → P3) → (P3 → P4) → (P4 → P5) → (P5 → P6) → (P6 → P7) → (P7 → P8) → (P8 → P9) → P0 → P9",
+    "reference": "grind",
+    "split": "fresh"
+  },
+  {
+    "id": "new-math-078",
+    "family": "logic",
+    "statement": "∀ P0 P1 P2 P3 P4 P5 P6 P7 P8 P9 P10 : Prop, (P0 → P1) → (P1 → P2) → (P2 → P3) → (P3 → P4) → (P4 → P5) → (P5 → P6) → (P6 → P7) → (P7 → P8) → (P8 → P9) → (P9 → P10) → P0 → P10",
+    "reference": "grind",
+    "split": "fresh"
+  },
+  {
+    "id": "new-math-079",
+    "family": "logic",
+    "statement": "∀ P0 P1 P2 P3 P4 P5 P6 P7 P8 P9 P10 P11 : Prop, (P0 → P1) → (P1 → P2) → (P2 → P3) → (P3 → P4) → (P4 → P5) → (P5 → P6) → (P6 → P7) → (P7 → P8) → (P8 → P9) → (P9 → P10) → (P10 → P11) → P0 → P11",
+    "reference": "grind",
+    "split": "fresh"
+  },
+  {
+    "id": "new-math-080",
+    "family": "logic",
+    "statement": "∀ P0 P1 P2 P3 P4 P5 P6 P7 P8 P9 P10 P11 P12 : Prop, (P0 → P1) → (P1 → P2) → (P2 → P3) → (P3 → P4) → (P4 → P5) → (P5 → P6) → (P6 → P7) → (P7 → P8) → (P8 → P9) → (P9 → P10) → (P10 → P11) → (P11 → P12) → P0 → P12",
+    "reference": "grind",
+    "split": "fresh"
+  },
+  {
+    "id": "new-math-081",
+    "family": "divisibility",
+    "statement": "∀ a b c : Nat, a ∣ b → a ∣ c → a ∣ (80*b + c) * 81 + a",
+    "reference": "intro a b c hb hc; exact Nat.dvd_add (Nat.dvd_trans (Nat.dvd_add (Nat.dvd_trans hb (Nat.dvd_mul_left b 80)) hc) (Nat.dvd_mul_right (80*b+c) 81)) (Nat.dvd_refl a)",
+    "split": "fresh"
+  },
+  {
+    "id": "new-math-082",
+    "family": "divisibility",
+    "statement": "∀ a b c d : Nat, a ∣ b → b ∣ c → c ∣ d → a ∣ (d + b) * 80",
+    "reference": "intro a b c d hb hc hd; exact Nat.dvd_trans (Nat.dvd_add (Nat.dvd_trans (Nat.dvd_trans hb hc) hd) hb) (Nat.dvd_mul_right (d+b) 80)",
+    "split": "fresh"
+  },
+  {
+    "id": "new-math-083",
+    "family": "divisibility",
+    "statement": "∀ a b c : Nat, a ∣ b → a ∣ c → a ∣ (81*b + c) * 82 + a",
+    "reference": "intro a b c hb hc; exact Nat.dvd_add (Nat.dvd_trans (Nat.dvd_add (Nat.dvd_trans hb (Nat.dvd_mul_left b 81)) hc) (Nat.dvd_mul_right (81*b+c) 82)) (Nat.dvd_refl a)",
+    "split": "fresh"
+  },
+  {
+    "id": "new-math-084",
+    "family": "divisibility",
+    "statement": "∀ a b c d : Nat, a ∣ b → b ∣ c → c ∣ d → a ∣ (d + b) * 81",
+    "reference": "intro a b c d hb hc hd; exact Nat.dvd_trans (Nat.dvd_add (Nat.dvd_trans (Nat.dvd_trans hb hc) hd) hb) (Nat.dvd_mul_right (d+b) 81)",
+    "split": "fresh"
+  },
+  {
+    "id": "new-math-085",
+    "family": "divisibility",
+    "statement": "∀ a b c : Nat, a ∣ b → a ∣ c → a ∣ (82*b + c) * 83 + a",
+    "reference": "intro a b c hb hc; exact Nat.dvd_add (Nat.dvd_trans (Nat.dvd_add (Nat.dvd_trans hb (Nat.dvd_mul_left b 82)) hc) (Nat.dvd_mul_right (82*b+c) 83)) (Nat.dvd_refl a)",
+    "split": "fresh"
+  },
+  {
+    "id": "new-math-086",
+    "family": "divisibility",
+    "statement": "∀ a b c d : Nat, a ∣ b → b ∣ c → c ∣ d → a ∣ (d + b) * 82",
+    "reference": "intro a b c d hb hc hd; exact Nat.dvd_trans (Nat.dvd_add (Nat.dvd_trans (Nat.dvd_trans hb hc) hd) hb) (Nat.dvd_mul_right (d+b) 82)",
+    "split": "fresh"
+  },
+  {
+    "id": "new-math-087",
+    "family": "divisibility",
+    "statement": "∀ a b c : Nat, a ∣ b → a ∣ c → a ∣ (83*b + c) * 84 + a",
+    "reference": "intro a b c hb hc; exact Nat.dvd_add (Nat.dvd_trans (Nat.dvd_add (Nat.dvd_trans hb (Nat.dvd_mul_left b 83)) hc) (Nat.dvd_mul_right (83*b+c) 84)) (Nat.dvd_refl a)",
+    "split": "fresh"
+  },
+  {
+    "id": "new-math-088",
+    "family": "divisibility",
+    "statement": "∀ a b c d : Nat, a ∣ b → b ∣ c → c ∣ d → a ∣ (d + b) * 83",
+    "reference": "intro a b c d hb hc hd; exact Nat.dvd_trans (Nat.dvd_add (Nat.dvd_trans (Nat.dvd_trans hb hc) hd) hb) (Nat.dvd_mul_right (d+b) 83)",
+    "split": "fresh"
+  },
+  {
+    "id": "new-math-089",
+    "family": "divisibility",
+    "statement": "∀ a b c : Nat, a ∣ b → a ∣ c → a ∣ (84*b + c) * 85 + a",
+    "reference": "intro a b c hb hc; exact Nat.dvd_add (Nat.dvd_trans (Nat.dvd_add (Nat.dvd_trans hb (Nat.dvd_mul_left b 84)) hc) (Nat.dvd_mul_right (84*b+c) 85)) (Nat.dvd_refl a)",
+    "split": "fresh"
+  },
+  {
+    "id": "new-math-090",
+    "family": "divisibility",
+    "statement": "∀ a b c d : Nat, a ∣ b → b ∣ c → c ∣ d → a ∣ (d + b) * 84",
+    "reference": "intro a b c d hb hc hd; exact Nat.dvd_trans (Nat.dvd_add (Nat.dvd_trans (Nat.dvd_trans hb hc) hd) hb) (Nat.dvd_mul_right (d+b) 84)",
+    "split": "fresh"
+  },
+  {
+    "id": "new-math-091",
+    "family": "divisibility",
+    "statement": "∀ a b c : Nat, a ∣ b → a ∣ c → a ∣ (85*b + c) * 86 + a",
+    "reference": "intro a b c hb hc; exact Nat.dvd_add (Nat.dvd_trans (Nat.dvd_add (Nat.dvd_trans hb (Nat.dvd_mul_left b 85)) hc) (Nat.dvd_mul_right (85*b+c) 86)) (Nat.dvd_refl a)",
+    "split": "fresh"
+  },
+  {
+    "id": "new-math-092",
+    "family": "divisibility",
+    "statement": "∀ a b c d : Nat, a ∣ b → b ∣ c → c ∣ d → a ∣ (d + b) * 85",
+    "reference": "intro a b c d hb hc hd; exact Nat.dvd_trans (Nat.dvd_add (Nat.dvd_trans (Nat.dvd_trans hb hc) hd) hb) (Nat.dvd_mul_right (d+b) 85)",
+    "split": "fresh"
+  },
+  {
+    "id": "new-math-093",
+    "family": "divisibility",
+    "statement": "∀ a b c : Nat, a ∣ b → a ∣ c → a ∣ (86*b + c) * 87 + a",
+    "reference": "intro a b c hb hc; exact Nat.dvd_add (Nat.dvd_trans (Nat.dvd_add (Nat.dvd_trans hb (Nat.dvd_mul_left b 86)) hc) (Nat.dvd_mul_right (86*b+c) 87)) (Nat.dvd_refl a)",
+    "split": "fresh"
+  },
+  {
+    "id": "new-math-094",
+    "family": "divisibility",
+    "statement": "∀ a b c d : Nat, a ∣ b → b ∣ c → c ∣ d → a ∣ (d + b) * 86",
+    "reference": "intro a b c d hb hc hd; exact Nat.dvd_trans (Nat.dvd_add (Nat.dvd_trans (Nat.dvd_trans hb hc) hd) hb) (Nat.dvd_mul_right (d+b) 86)",
+    "split": "fresh"
+  },
+  {
+    "id": "new-math-095",
+    "family": "divisibility",
+    "statement": "∀ a b c : Nat, a ∣ b → a ∣ c → a ∣ (87*b + c) * 88 + a",
+    "reference": "intro a b c hb hc; exact Nat.dvd_add (Nat.dvd_trans (Nat.dvd_add (Nat.dvd_trans hb (Nat.dvd_mul_left b 87)) hc) (Nat.dvd_mul_right (87*b+c) 88)) (Nat.dvd_refl a)",
+    "split": "fresh"
+  },
+  {
+    "id": "new-math-096",
+    "family": "divisibility",
+    "statement": "∀ a b c d : Nat, a ∣ b → b ∣ c → c ∣ d → a ∣ (d + b) * 87",
+    "reference": "intro a b c d hb hc hd; exact Nat.dvd_trans (Nat.dvd_add (Nat.dvd_trans (Nat.dvd_trans hb hc) hd) hb) (Nat.dvd_mul_right (d+b) 87)",
+    "split": "fresh"
+  },
+  {
+    "id": "new-math-097",
+    "family": "divisibility",
+    "statement": "∀ a b c : Nat, a ∣ b → a ∣ c → a ∣ (88*b + c) * 89 + a",
+    "reference": "intro a b c hb hc; exact Nat.dvd_add (Nat.dvd_trans (Nat.dvd_add (Nat.dvd_trans hb (Nat.dvd_mul_left b 88)) hc) (Nat.dvd_mul_right (88*b+c) 89)) (Nat.dvd_refl a)",
+    "split": "fresh"
+  },
+  {
+    "id": "new-math-098",
+    "family": "divisibility",
+    "statement": "∀ a b c d : Nat, a ∣ b → b ∣ c → c ∣ d → a ∣ (d + b) * 88",
+    "reference": "intro a b c d hb hc hd; exact Nat.dvd_trans (Nat.dvd_add (Nat.dvd_trans (Nat.dvd_trans hb hc) hd) hb) (Nat.dvd_mul_right (d+b) 88)",
+    "split": "fresh"
+  },
+  {
+    "id": "new-math-099",
+    "family": "divisibility",
+    "statement": "∀ a b c : Nat, a ∣ b → a ∣ c → a ∣ (89*b + c) * 90 + a",
+    "reference": "intro a b c hb hc; exact Nat.dvd_add (Nat.dvd_trans (Nat.dvd_add (Nat.dvd_trans hb (Nat.dvd_mul_left b 89)) hc) (Nat.dvd_mul_right (89*b+c) 90)) (Nat.dvd_refl a)",
+    "split": "fresh"
+  },
+  {
+    "id": "new-math-100",
+    "family": "divisibility",
+    "statement": "∀ a b c d : Nat, a ∣ b → b ∣ c → c ∣ d → a ∣ (d + b) * 89",
+    "reference": "intro a b c d hb hc hd; exact Nat.dvd_trans (Nat.dvd_add (Nat.dvd_trans (Nat.dvd_trans hb hc) hd) hb) (Nat.dvd_mul_right (d+b) 89)",
+    "split": "fresh"
+  }
+]

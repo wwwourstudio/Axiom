@@ -1,0 +1,1 @@
+const fs=require('fs'),{compose}=require('./compose.cjs'),{policy}=require('./score.cjs'),m=JSON.parse(fs.readFileSync('parent.json','utf8'));const tasks=JSON.parse(fs.readFileSync('mixed100.json','utf8'));console.log(JSON.stringify(tasks.map(t=>{let proof=null;try{proof=compose(t.statement)}catch{}return {...t,route:proof?[proof,...policy(m,t)]:policy(m,t),composer:!!proof}})))

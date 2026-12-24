@@ -1,0 +1,170 @@
+[
+  {
+    "id": "quad-fresh-0",
+    "family": "quadratic",
+    "split": "fresh",
+    "statement": "∀ z : Int, 0 ≤ z^2-2*201*z+201^2"
+  },
+  {
+    "id": "quad-fresh-1",
+    "family": "quadratic",
+    "split": "fresh",
+    "statement": "∀ z : Int, 0 ≤ z^2+2*202*z+202^2"
+  },
+  {
+    "id": "quad-fresh-2",
+    "family": "quadratic",
+    "split": "fresh",
+    "statement": "∀ z : Int, 0 ≤ z^2-2*203*z+203^2"
+  },
+  {
+    "id": "quad-fresh-3",
+    "family": "quadratic",
+    "split": "fresh",
+    "statement": "∀ z : Int, 0 ≤ z^2+2*204*z+204^2"
+  },
+  {
+    "id": "quad-fresh-4",
+    "family": "quadratic",
+    "split": "fresh",
+    "statement": "∀ z : Int, 0 ≤ z^2-2*205*z+205^2"
+  },
+  {
+    "id": "quad-fresh-5",
+    "family": "quadratic",
+    "split": "fresh",
+    "statement": "∀ z : Int, 0 ≤ z^2+2*206*z+206^2"
+  },
+  {
+    "id": "quad-fresh-6",
+    "family": "quadratic",
+    "split": "fresh",
+    "statement": "∀ z : Int, 0 ≤ z^2-2*207*z+207^2"
+  },
+  {
+    "id": "quad-fresh-7",
+    "family": "quadratic",
+    "split": "fresh",
+    "statement": "∀ z : Int, 0 ≤ z^2+2*208*z+208^2"
+  },
+  {
+    "id": "quad-fresh-8",
+    "family": "quadratic",
+    "split": "fresh",
+    "statement": "∀ z : Int, 0 ≤ z^2-2*209*z+209^2"
+  },
+  {
+    "id": "quad-fresh-9",
+    "family": "quadratic",
+    "split": "fresh",
+    "statement": "∀ z : Int, 0 ≤ z^2+2*210*z+210^2"
+  },
+  {
+    "id": "quad-fresh-10",
+    "family": "quadratic",
+    "split": "fresh",
+    "statement": "∀ z : Int, 0 ≤ z^2-2*211*z+211^2"
+  },
+  {
+    "id": "quad-fresh-11",
+    "family": "quadratic",
+    "split": "fresh",
+    "statement": "∀ z : Int, 0 ≤ z^2+2*212*z+212^2"
+  },
+  {
+    "id": "quad-fresh-12",
+    "family": "quadratic",
+    "split": "fresh",
+    "statement": "∀ z : Int, 0 ≤ z^2-2*213*z+213^2"
+  },
+  {
+    "id": "quad-fresh-13",
+    "family": "quadratic",
+    "split": "fresh",
+    "statement": "∀ z : Int, 0 ≤ z^2+2*214*z+214^2"
+  },
+  {
+    "id": "quad-fresh-14",
+    "family": "quadratic",
+    "split": "fresh",
+    "statement": "∀ z : Int, 0 ≤ z^2-2*215*z+215^2"
+  },
+  {
+    "id": "quad-fresh-15",
+    "family": "quadratic",
+    "split": "fresh",
+    "statement": "∀ z : Int, 0 ≤ z^2+2*216*z+216^2"
+  },
+  {
+    "id": "quad-fresh-16",
+    "family": "quadratic",
+    "split": "fresh",
+    "statement": "∀ z : Int, 0 ≤ z^2-2*217*z+217^2"
+  },
+  {
+    "id": "quad-fresh-17",
+    "family": "quadratic",
+    "split": "fresh",
+    "statement": "∀ z : Int, 0 ≤ z^2+2*218*z+218^2"
+  },
+  {
+    "id": "quad-fresh-18",
+    "family": "quadratic",
+    "split": "fresh",
+    "statement": "∀ z : Int, 0 ≤ z^2-2*219*z+219^2"
+  },
+  {
+    "id": "quad-fresh-19",
+    "family": "quadratic",
+    "split": "fresh",
+    "statement": "∀ z : Int, 0 ≤ z^2+2*220*z+220^2"
+  },
+  {
+    "id": "quad-fresh-20",
+    "family": "quadratic",
+    "split": "fresh",
+    "statement": "∀ z : Int, 0 ≤ z^2-2*221*z+221^2"
+  },
+  {
+    "id": "quad-fresh-21",
+    "family": "quadratic",
+    "split": "fresh",
+    "statement": "∀ z : Int, 0 ≤ z^2+2*222*z+222^2"
+  },
+  {
+    "id": "quad-fresh-22",
+    "family": "quadratic",
+    "split": "fresh",
+    "statement": "∀ z : Int, 0 ≤ z^2-2*223*z+223^2"
+  },
+  {
+    "id": "quad-fresh-23",
+    "family": "quadratic",
+    "split": "fresh",
+    "statement": "∀ z : Int, 0 ≤ z^2+2*224*z+224^2"
+  },
+  {
+    "id": "ineq-quadratic-2",
+    "family": "quadratic",
+    "split": "retake",
+    "statement": "∀ x : Int, 0 ≤ x^2-2*2*x+2^2"
+  },
+  {
+    "id": "ineq-quadratic-3",
+    "family": "quadratic",
+    "split": "retake",
+    "statement": "∀ x : Int, 0 ≤ x^2-2*3*x+3^2"
+  },
+  {
+    "id": "ineq-quadratic-5",
+    "family": "quadratic",
+    "split": "retake",
+    "statement": "∀ x : Int, 0 ≤ x^2-2*5*x+5^2"
+  },
+  {
+    "id": "ineq-quadratic-7",
+    "family": "quadratic",
+    "split": "retake",
+    "statement": "∀ x : Int, 0 ≤ x^2-2*7*x+7^2"
+  }
+]

@@ -1,0 +1,3 @@
+# Independent progression — updated after strict rerun
+
+Prior qualifications are corrected in the historical ledger. Current actual frozen proof results: original arithmetic 24/24, mixed 100/100, coordinate geometry 24/24, matrices 24/24, inequality initial 0/24; 600 practice proofs across six failed lemma families, each independent frozen exam 24/24 new plus 4/4 original, complete inequality retake 24/24 and genuinely new 24/24. Next unresolved Mathlib level under strict evaluation. The trained selector uses fixed proof primitives; do not claim a general mathematical reasoner. No teacher-authored proof repairs count as student passes.

@@ -1,0 +1,290 @@
+[
+  {
+    "id": "ineq-square-completion-2",
+    "family": "square-completion",
+    "statement": "∀ x y : Int, 2*2*x*y ≤ (2*x)^2+y^2",
+    "split": "original-retake"
+  },
+  {
+    "id": "ineq-cauchy-2d-2",
+    "family": "cauchy-2d",
+    "statement": "∀ x y u v : Int, (2*x*u+y*v)^2 ≤ ((2*x)^2+y^2)*(u^2+v^2)",
+    "split": "original-retake"
+  },
+  {
+    "id": "ineq-cauchy-3d-2",
+    "family": "cauchy-3d",
+    "statement": "∀ x y z u v w : Int, (2*x*u+y*v+z*w)^2 ≤ ((2*x)^2+y^2+z^2)*(u^2+v^2+w^2)",
+    "split": "original-retake"
+  },
+  {
+    "id": "ineq-triangle-squared-2",
+    "family": "triangle-squared",
+    "statement": "∀ x y : Int, (2*x+y)^2 ≤ 2*((2*x)^2+y^2)",
+    "split": "original-retake"
+  },
+  {
+    "id": "ineq-square-monotonic-2",
+    "family": "square-monotonic",
+    "statement": "∀ a b : Int, 0 ≤ a+2 → a ≤ b → (a+2)^2 ≤ (b+2)^2",
+    "split": "original-retake"
+  },
+  {
+    "id": "ineq-quadratic-2",
+    "family": "quadratic",
+    "statement": "∀ x : Int, 0 ≤ x^2-2*2*x+2^2",
+    "split": "original-retake"
+  },
+  {
+    "id": "ineq-square-completion-3",
+    "family": "square-completion",
+    "statement": "∀ x y : Int, 2*3*x*y ≤ (3*x)^2+y^2",
+    "split": "original-retake"
+  },
+  {
+    "id": "ineq-cauchy-2d-3",
+    "family": "cauchy-2d",
+    "statement": "∀ x y u v : Int, (3*x*u+y*v)^2 ≤ ((3*x)^2+y^2)*(u^2+v^2)",
+    "split": "original-retake"
+  },
+  {
+    "id": "ineq-cauchy-3d-3",
+    "family": "cauchy-3d",
+    "statement": "∀ x y z u v w : Int, (3*x*u+y*v+z*w)^2 ≤ ((3*x)^2+y^2+z^2)*(u^2+v^2+w^2)",
+    "split": "original-retake"
+  },
+  {
+    "id": "ineq-triangle-squared-3",
+    "family": "triangle-squared",
+    "statement": "∀ x y : Int, (3*x+y)^2 ≤ 2*((3*x)^2+y^2)",
+    "split": "original-retake"
+  },
+  {
+    "id": "ineq-square-monotonic-3",
+    "family": "square-monotonic",
+    "statement": "∀ a b : Int, 0 ≤ a+3 → a ≤ b → (a+3)^2 ≤ (b+3)^2",
+    "split": "original-retake"
+  },
+  {
+    "id": "ineq-quadratic-3",
+    "family": "quadratic",
+    "statement": "∀ x : Int, 0 ≤ x^2-2*3*x+3^2",
+    "split": "original-retake"
+  },
+  {
+    "id": "ineq-square-completion-5",
+    "family": "square-completion",
+    "statement": "∀ x y : Int, 2*5*x*y ≤ (5*x)^2+y^2",
+    "split": "original-retake"
+  },
+  {
+    "id": "ineq-cauchy-2d-5",
+    "family": "cauchy-2d",
+    "statement": "∀ x y u v : Int, (5*x*u+y*v)^2 ≤ ((5*x)^2+y^2)*(u^2+v^2)",
+    "split": "original-retake"
+  },
+  {
+    "id": "ineq-cauchy-3d-5",
+    "family": "cauchy-3d",
+    "statement": "∀ x y z u v w : Int, (5*x*u+y*v+z*w)^2 ≤ ((5*x)^2+y^2+z^2)*(u^2+v^2+w^2)",
+    "split": "original-retake"
+  },
+  {
+    "id": "ineq-triangle-squared-5",
+    "family": "triangle-squared",
+    "statement": "∀ x y : Int, (5*x+y)^2 ≤ 2*((5*x)^2+y^2)",
+    "split": "original-retake"
+  },
+  {
+    "id": "ineq-square-monotonic-5",
+    "family": "square-monotonic",
+    "statement": "∀ a b : Int, 0 ≤ a+5 → a ≤ b → (a+5)^2 ≤ (b+5)^2",
+    "split": "original-retake"
+  },
+  {
+    "id": "ineq-quadratic-5",
+    "family": "quadratic",
+    "statement": "∀ x : Int, 0 ≤ x^2-2*5*x+5^2",
+    "split": "original-retake"
+  },
+  {
+    "id": "ineq-square-completion-7",
+    "family": "square-completion",
+    "statement": "∀ x y : Int, 2*7*x*y ≤ (7*x)^2+y^2",
+    "split": "original-retake"
+  },
+  {
+    "id": "ineq-cauchy-2d-7",
+    "family": "cauchy-2d",
+    "statement": "∀ x y u v : Int, (7*x*u+y*v)^2 ≤ ((7*x)^2+y^2)*(u^2+v^2)",
+    "split": "original-retake"
+  },
+  {
+    "id": "ineq-cauchy-3d-7",
+    "family": "cauchy-3d",
+    "statement": "∀ x y z u v w : Int, (7*x*u+y*v+z*w)^2 ≤ ((7*x)^2+y^2+z^2)*(u^2+v^2+w^2)",
+    "split": "original-retake"
+  },
+  {
+    "id": "ineq-triangle-squared-7",
+    "family": "triangle-squared",
+    "statement": "∀ x y : Int, (7*x+y)^2 ≤ 2*((7*x)^2+y^2)",
+    "split": "original-retake"
+  },
+  {
+    "id": "ineq-square-monotonic-7",
+    "family": "square-monotonic",
+    "statement": "∀ a b : Int, 0 ≤ a+7 → a ≤ b → (a+7)^2 ≤ (b+7)^2",
+    "split": "original-retake"
+  },
+  {
+    "id": "ineq-quadratic-7",
+    "family": "quadratic",
+    "statement": "∀ x : Int, 0 ≤ x^2-2*7*x+7^2",
+    "split": "original-retake"
+  },
+  {
+    "id": "fresh-square-completion-313",
+    "family": "square-completion",
+    "statement": "∀ m n : Int, 2*313*m*n ≤ (313*m)^2+n^2",
+    "split": "fresh"
+  },
+  {
+    "id": "fresh-cauchy-2d-313",
+    "family": "cauchy-2d",
+    "statement": "∀ m n p q : Int, (313*m*p+n*q)^2 ≤ ((313*m)^2+n^2)*(p^2+q^2)",
+    "split": "fresh"
+  },
+  {
+    "id": "fresh-cauchy-3d-313",
+    "family": "cauchy-3d",
+    "statement": "∀ m n o p q r : Int, (313*m*p+n*q+o*r)^2 ≤ ((313*m)^2+n^2+o^2)*(p^2+q^2+r^2)",
+    "split": "fresh"
+  },
+  {
+    "id": "fresh-triangle-squared-313",
+    "family": "triangle-squared",
+    "statement": "∀ m n : Int, (313*m+n)^2 ≤ 2*((313*m)^2+n^2)",
+    "split": "fresh"
+  },
+  {
+    "id": "fresh-square-monotonic-313",
+    "family": "square-monotonic",
+    "statement": "∀ m n : Int, 0 ≤ m+313 → m ≤ n → (m+313)^2 ≤ (n+313)^2",
+    "split": "fresh"
+  },
+  {
+    "id": "fresh-quadratic-313",
+    "family": "quadratic",
+    "statement": "∀ m : Int, 0 ≤ m^2-2*313*m+313^2",
+    "split": "fresh"
+  },
+  {
+    "id": "fresh-square-completion-317",
+    "family": "square-completion",
+    "statement": "∀ m n : Int, 2*317*m*n ≤ (317*m)^2+n^2",
+    "split": "fresh"
+  },
+  {
+    "id": "fresh-cauchy-2d-317",
+    "family": "cauchy-2d",
+    "statement": "∀ m n p q : Int, (317*m*p+n*q)^2 ≤ ((317*m)^2+n^2)*(p^2+q^2)",
+    "split": "fresh"
+  },
+  {
+    "id": "fresh-cauchy-3d-317",
+    "family": "cauchy-3d",
+    "statement": "∀ m n o p q r : Int, (317*m*p+n*q+o*r)^2 ≤ ((317*m)^2+n^2+o^2)*(p^2+q^2+r^2)",
+    "split": "fresh"
+  },
+  {
+    "id": "fresh-triangle-squared-317",
+    "family": "triangle-squared",
+    "statement": "∀ m n : Int, (317*m+n)^2 ≤ 2*((317*m)^2+n^2)",
+    "split": "fresh"
+  },
+  {
+    "id": "fresh-square-monotonic-317",
+    "family": "square-monotonic",
+    "statement": "∀ m n : Int, 0 ≤ m+317 → m ≤ n → (m+317)^2 ≤ (n+317)^2",
+    "split": "fresh"
+  },
+  {
+    "id": "fresh-quadratic-317",
+    "family": "quadratic",
+    "statement": "∀ m : Int, 0 ≤ m^2-2*317*m+317^2",
+    "split": "fresh"
+  },
+  {
+    "id": "fresh-square-completion-331",
+    "family": "square-completion",
+    "statement": "∀ m n : Int, 2*331*m*n ≤ (331*m)^2+n^2",
+    "split": "fresh"
+  },
+  {
+    "id": "fresh-cauchy-2d-331",
+    "family": "cauchy-2d",
+    "statement": "∀ m n p q : Int, (331*m*p+n*q)^2 ≤ ((331*m)^2+n^2)*(p^2+q^2)",
+    "split": "fresh"
+  },
+  {
+    "id": "fresh-cauchy-3d-331",
+    "family": "cauchy-3d",
+    "statement": "∀ m n o p q r : Int, (331*m*p+n*q+o*r)^2 ≤ ((331*m)^2+n^2+o^2)*(p^2+q^2+r^2)",
+    "split": "fresh"
+  },
+  {
+    "id": "fresh-triangle-squared-331",
+    "family": "triangle-squared",
+    "statement": "∀ m n : Int, (331*m+n)^2 ≤ 2*((331*m)^2+n^2)",
+    "split": "fresh"
+  },
+  {
+    "id": "fresh-square-monotonic-331",
+    "family": "square-monotonic",
+    "statement": "∀ m n : Int, 0 ≤ m+331 → m ≤ n → (m+331)^2 ≤ (n+331)^2",
+    "split": "fresh"
+  },
+  {
+    "id": "fresh-quadratic-331",
+    "family": "quadratic",
+    "statement": "∀ m : Int, 0 ≤ m^2-2*331*m+331^2",
+    "split": "fresh"
+  },
+  {
+    "id": "fresh-square-completion-337",
+    "family": "square-completion",
+    "statement": "∀ m n : Int, 2*337*m*n ≤ (337*m)^2+n^2",
+    "split": "fresh"
+  },
+  {
+    "id": "fresh-cauchy-2d-337",
+    "family": "cauchy-2d",
+    "statement": "∀ m n p q : Int, (337*m*p+n*q)^2 ≤ ((337*m)^2+n^2)*(p^2+q^2)",
+    "split": "fresh"
+  },
+  {
+    "id": "fresh-cauchy-3d-337",
+    "family": "cauchy-3d",
+    "statement": "∀ m n o p q r : Int, (337*m*p+n*q+o*r)^2 ≤ ((337*m)^2+n^2+o^2)*(p^2+q^2+r^2)",
+    "split": "fresh"
+  },
+  {
+    "id": "fresh-triangle-squared-337",
+    "family": "triangle-squared",
+    "statement": "∀ m n : Int, (337*m+n)^2 ≤ 2*((337*m)^2+n^2)",
+    "split": "fresh"
+  },
+  {
+    "id": "fresh-square-monotonic-337",
+    "family": "square-monotonic",
+    "statement": "∀ m n : Int, 0 ≤ m+337 → m ≤ n → (m+337)^2 ≤ (n+337)^2",
+    "split": "fresh"
+  },
+  {
+    "id": "fresh-quadratic-337",
+    "family": "quadratic",
+    "statement": "∀ m : Int, 0 ≤ m^2-2*337*m+337^2",
+    "split": "fresh"
+  }
+]

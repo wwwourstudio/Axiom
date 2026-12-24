@@ -1,0 +1,170 @@
+[
+  {
+    "id": "neo4-01",
+    "family": "nat",
+    "statement": "∀ a b c : Nat, 3*a + b ≤ c → a + b ≤ c",
+    "reference": "intros; omega",
+    "split": "diagnostic"
+  },
+  {
+    "id": "neo4-02",
+    "family": "nat",
+    "statement": "∀ a b : Nat, a ≤ b → a + (b - a) = b",
+    "reference": "intros; omega",
+    "split": "diagnostic"
+  },
+  {
+    "id": "neo4-03",
+    "family": "nat",
+    "statement": "∀ n : Nat, n % 7 < 7",
+    "reference": "intros; omega",
+    "split": "diagnostic"
+  },
+  {
+    "id": "neo4-04",
+    "family": "nat",
+    "statement": "∀ a b : Nat, 5*a + 3 ≤ 5*b + 3 → a ≤ b",
+    "reference": "intros; omega",
+    "split": "diagnostic"
+  },
+  {
+    "id": "neo4-05",
+    "family": "int",
+    "statement": "∀ a b : Int, 3*a + 2 ≤ 3*b + 2 → a ≤ b",
+    "reference": "intros; omega",
+    "split": "diagnostic"
+  },
+  {
+    "id": "neo4-06",
+    "family": "int",
+    "statement": "∀ a b : Int, a - b = 0 → a = b",
+    "reference": "intros; omega",
+    "split": "diagnostic"
+  },
+  {
+    "id": "neo4-07",
+    "family": "int",
+    "statement": "∀ a b : Int, a < b → a + 1 ≤ b",
+    "reference": "intros; omega",
+    "split": "diagnostic"
+  },
+  {
+    "id": "neo4-08",
+    "family": "int",
+    "statement": "∀ a b : Int, a + b = 7 → a = 7 - b",
+    "reference": "intros; omega",
+    "split": "diagnostic"
+  },
+  {
+    "id": "neo4-09",
+    "family": "logic",
+    "statement": "∀ P Q R : Prop, (P → Q) → (Q → R) → P → R",
+    "reference": "intro P Q R hp hq h; exact hq (hp h)",
+    "split": "diagnostic"
+  },
+  {
+    "id": "neo4-10",
+    "family": "logic",
+    "statement": "∀ P Q : Prop, ¬ (P ∨ Q) ↔ ¬ P ∧ ¬ Q",
+    "reference": "simp",
+    "split": "diagnostic"
+  },
+  {
+    "id": "neo4-11",
+    "family": "logic",
+    "statement": "∀ (α : Type) (P : α → Prop), (∀ x, P x) → ¬ ∃ x, ¬ P x",
+    "reference": "intro α P h hn; obtain ⟨x,hx⟩ := hn; exact hx (h x)",
+    "split": "diagnostic"
+  },
+  {
+    "id": "neo4-12",
+    "family": "logic",
+    "statement": "∀ P Q R : Prop, (P ∧ Q) ∧ R ↔ P ∧ (Q ∧ R)",
+    "reference": "grind",
+    "split": "diagnostic"
+  },
+  {
+    "id": "neo4-13",
+    "family": "list",
+    "statement": "∀ (α : Type) (xs ys : List α), (xs ++ ys).reverse = ys.reverse ++ xs.reverse",
+    "reference": "simp",
+    "split": "diagnostic"
+  },
+  {
+    "id": "neo4-14",
+    "family": "list",
+    "statement": "∀ (α : Type) (xs ys : List α), (xs ++ ys).length = xs.length + ys.length",
+    "reference": "simp",
+    "split": "diagnostic"
+  },
+  {
+    "id": "neo4-15",
+    "family": "list",
+    "statement": "∀ xs : List Nat, xs.reverse.reverse = xs",
+    "reference": "simp",
+    "split": "diagnostic"
+  },
+  {
+    "id": "neo4-16",
+    "family": "list",
+    "statement": "∀ (α β γ : Type) (f : α → β) (g : β → γ) (xs : List α), List.map g (List.map f xs) = List.map (fun x => g (f x)) xs",
+    "reference": "intros; simp [List.map_map, Function.comp_def]",
+    "split": "diagnostic"
+  },
+  {
+    "id": "neo4-17",
+    "family": "algebra",
+    "statement": "∀ a b c : Nat, a * (b + c) = a*b + a*c",
+    "reference": "intros; exact Nat.mul_add ..",
+    "split": "diagnostic"
+  },
+  {
+    "id": "neo4-18",
+    "family": "algebra",
+    "statement": "∀ a b c : Nat, (a*b)*c = a*(b*c)",
+    "reference": "intros; exact Nat.mul_assoc ..",
+    "split": "diagnostic"
+  },
+  {
+    "id": "neo4-19",
+    "family": "algebra",
+    "statement": "∀ a b : Nat, (a + b) * 3 = a*3 + b*3",
+    "reference": "intros; exact Nat.add_mul ..",
+    "split": "diagnostic"
+  },
+  {
+    "id": "neo4-20",
+    "family": "algebra",
+    "statement": "∀ a b c : Nat, a*(b+c) = a*c+a*b",
+    "reference": "intros; rw [Nat.mul_add, Nat.add_comm]",
+    "split": "diagnostic"
+  },
+  {
+    "id": "neo4-21",
+    "family": "divisibility",
+    "statement": "∀ a b c : Nat, a ∣ b → b ∣ c → a ∣ c",
+    "reference": "intros; exact Nat.dvd_trans ‹a ∣ b› ‹b ∣ c›",
+    "split": "diagnostic"
+  },
+  {
+    "id": "neo4-22",
+    "family": "divisibility",
+    "statement": "∀ a b : Nat, a ∣ b → a ∣ 3*b",
+    "reference": "intro a b h; obtain ⟨k,hk⟩ := h; refine ⟨3*k,?_⟩; rw [hk]; ac_rfl",
+    "split": "diagnostic"
+  },
+  {
+    "id": "neo4-23",
+    "family": "divisibility",
+    "statement": "∀ a b : Nat, a ∣ b → a ∣ b+b",
+    "reference": "intro a b h; exact Nat.dvd_add h h",
+    "split": "diagnostic"
+  },
+  {
+    "id": "neo4-24",
+    "family": "divisibility",
+    "statement": "∀ a b : Nat, a ∣ b → a ∣ b*5",
+    "reference": "intro a b h; obtain ⟨k,hk⟩ := h; refine ⟨k*5,?_⟩; rw [hk]; ac_rfl",
+    "split": "diagnostic"
+  }
+]

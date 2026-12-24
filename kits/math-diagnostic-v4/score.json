@@ -1,0 +1,97 @@
+{
+  "admitted": 23,
+  "excluded": 1,
+  "total": {
+    "n": 23,
+    "solved": 22,
+    "first": 8,
+    "attempts": 48,
+    "ms": 39530.206260998966,
+    "baselineSolved": 22,
+    "baselineFirst": 7,
+    "baselineAttempts": 49,
+    "baselineMs": 41680.133339998065
+  },
+  "by": {
+    "nat": {
+      "n": 4,
+      "solved": 4,
+      "first": 1,
+      "attempts": 9,
+      "ms": 7899.2992349990345,
+      "baselineSolved": 4,
+      "baselineFirst": 0,
+      "baselineAttempts": 11,
+      "baselineMs": 9907.902447999277
+    },
+    "int": {
+      "n": 4,
+      "solved": 4,
+      "first": 0,
+      "attempts": 9,
+      "ms": 9662.968213999648,
+      "baselineSolved": 4,
+      "baselineFirst": 1,
+      "baselineAttempts": 8,
+      "baselineMs": 7681.96728599969
+    },
+    "logic": {
+      "n": 4,
+      "solved": 4,
+      "first": 4,
+      "attempts": 4,
+      "ms": 1778.5517660004189,
+      "baselineSolved": 4,
+      "baselineFirst": 2,
+      "baselineAttempts": 6,
+      "baselineMs": 4880.222488000072
+    },
+    "list": {
+      "n": 4,
+      "solved": 4,
+      "first": 3,
+      "attempts": 5,
+      "ms": 2842.139035999935,
+      "baselineSolved": 4,
+      "baselineFirst": 4,
+      "baselineAttempts": 4,
+      "baselineMs": 2413.148561999151
+    },
+    "algebra": {
+      "n": 4,
+      "solved": 4,
+      "first": 0,
+      "attempts": 9,
+      "ms": 8929.244405000645,
+      "baselineSolved": 4,
+      "baselineFirst": 0,
+      "baselineAttempts": 9,
+      "baselineMs": 8929.244405000645
+    },
+    "divisibility": {
+      "n": 3,
+      "solved": 2,
+      "first": 0,
+      "attempts": 12,
+      "ms": 8418.003604999285,
+      "baselineSolved": 2,
+      "baselineFirst": 0,
+      "baselineAttempts": 11,
+      "baselineMs": 7867.64815099923
+    }
+  },
+  "weakest": [
+    "divisibility",
+    {
+      "n": 3,
+      "solved": 2,
+      "first": 0,
+      "attempts": 12,
+      "ms": 8418.003604999285,
+      "baselineSolved": 2,
+      "baselineFirst": 0,
+      "baselineAttempts": 11,
+      "baselineMs": 7867.64815099923
+    }
+  ]
+}

@@ -1,0 +1,145 @@
+{
+  "checkpoint": "711be30503480132536b5e0fcd8188a1430af025314537c36bd821fef31367ab",
+  "instances": 8,
+  "drafts": [
+    {
+      "family": "retrieval",
+      "tactic": "intros; exact?",
+      "modelScore": 1.3095722198486328,
+      "declaration": "neo_assembled_retrieval",
+      "deps": [
+        "sq_step",
+        "mul_step",
+        "join_step"
+      ],
+      "verified": false,
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "family": "dependency_search",
+      "tactic": "intros; solve_by_elim [join_step,mul_step,sq_step]",
+      "modelScore": 3.753483295440674,
+      "declaration": "neo_assembled_dependency_search",
+      "deps": [
+        "sq_step",
+        "mul_step",
+        "join_step"
+      ],
+      "verified": true,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "family": "guided_search",
+      "tactic": "intros; apply join_step; solve_by_elim [mul_step,sq_step]",
+      "modelScore": 3.753483295440674,
+      "declaration": "neo_assembled_guided_search",
+      "deps": [
+        "sq_step",
+        "mul_step",
+        "join_step"
+      ],
+      "verified": true,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "family": "rewriting",
+      "tactic": "intros; rw [mul_add]; gcongr",
+      "modelScore": -3.2451608180999756,
+      "declaration": "neo_assembled_rewriting",
+      "deps": [
+        "sq_step",
+        "mul_step",
+        "join_step"
+      ],
+      "verified": true,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "family": "positivity_search",
+      "tactic": "intros; apply join_step; apply mul_step <;> first | assumption | positivity",
+      "modelScore": -1.3665976524353027,
+      "declaration": "neo_assembled_positivity_search",
+      "deps": [
+        "sq_step",
+        "mul_step",
+        "join_step"
+      ],
+      "verified": true,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "family": "normal_form",
+      "tactic": "intros; ring_nf at *; linarith",
+      "modelScore": -0.8572409152984619,
+      "declaration": "neo_assembled_normal_form",
+      "deps": [
+        "sq_step",
+        "mul_step",
+        "join_step"
+      ],
+      "verified": false,
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "family": "nonlinear",
+      "tactic": "intros; nlinarith",
+      "modelScore": -0.8572409152984619,
+      "declaration": "neo_assembled_nonlinear",
+      "deps": [
+        "sq_step",
+        "mul_step",
+        "join_step"
+      ],
+      "verified": true,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "family": "automation",
+      "tactic": "intros; aesop (add safe apply join_step) (add safe apply mul_step) (add safe apply sq_step)",
+      "modelScore": 3.753483295440674,
+      "declaration": "neo_assembled_automation",
+      "deps": [
+        "sq_step",
+        "mul_step",
+        "join_step"
+      ],
+      "verified": true,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    }
+  ],
+  "accepted": 6
+}

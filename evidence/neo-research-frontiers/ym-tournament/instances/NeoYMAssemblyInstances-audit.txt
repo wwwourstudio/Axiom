@@ -1,0 +1,22 @@
+Try this:
+  [apply] exact fun a => sq_nonneg a
+'NeoYMAssemblyInstances.sq_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NeoYMAssemblyInstances.mul_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+Try this:
+  [apply] (expose_names; exact add_le_add_left h (l1 * b ^ 2))
+'NeoYMAssemblyInstances.join_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+/Users/nathandelle/NeoRuntime/NeoYMAssemblyInstances.lean:25:10: error: `exact?` could not close the goal. Try `apply?` to see partial suggestions.
+'NeoYMAssemblyInstances.neo_assembled_retrieval' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'NeoYMAssemblyInstances.neo_assembled_dependency_search' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NeoYMAssemblyInstances.neo_assembled_guided_search' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NeoYMAssemblyInstances.neo_assembled_rewriting' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NeoYMAssemblyInstances.neo_assembled_positivity_search' depends on axioms: [propext, Classical.choice, Quot.sound]
+/Users/nathandelle/NeoRuntime/NeoYMAssemblyInstances.lean:50:24: error: linarith failed to find a contradiction
+a✝² b✝ l0✝ l1✝ : ℝ
+a✝¹ : l0✝ ≤ l1✝
+a✝ : a✝² ^ 2 * l1✝ + l1✝ * b✝ ^ 2 < l0✝ * a✝² ^ 2 + l1✝ * b✝ ^ 2
+⊢ False
+failed
+'NeoYMAssemblyInstances.neo_assembled_normal_form' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'NeoYMAssemblyInstances.neo_assembled_nonlinear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NeoYMAssemblyInstances.neo_assembled_automation' depends on axioms: [propext, Classical.choice, Quot.sound]

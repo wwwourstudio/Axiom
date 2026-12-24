@@ -1,0 +1,15 @@
+'NeoYMVerifiedInstances.verified_eigenvector_action' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NeoYMVerifiedInstances.verified_unit_eigenvector' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NeoYMVerifiedInstances.verified_orthogonal_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NeoYMVerifiedInstances.verified_coordinate_cancel' depends on axioms: [propext, Classical.choice, Quot.sound]
+Try this:
+  [apply] exact LinearMap.IsSymmetric.eigenvalues_antitone hT hn
+'NeoYMVerifiedInstances.verified_sorted_spectrum' depends on axioms: [propext, Classical.choice, Quot.sound]
+Try this:
+  [apply] exact fun a => sq_nonneg a
+'NeoYMVerifiedInstances.sq_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NeoYMVerifiedInstances.mul_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+Try this:
+  [apply] (expose_names; exact add_le_add_left h (l1 * b ^ 2))
+'NeoYMVerifiedInstances.join_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NeoYMVerifiedInstances.verified_weighted_upper' depends on axioms: [propext, Classical.choice, Quot.sound]

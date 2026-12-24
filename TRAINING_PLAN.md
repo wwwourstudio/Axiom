@@ -84,6 +84,15 @@ Target by tomorrow: a reproducible small local Axiom proof-assistance demo, not 
 - [ ] Prototype simple local-only dashboard contract (chat/task, agent identity and role, evidence, training status, permission prompts) after the proof workflow works; integrate WorkBenchQ read-only package handoff later. No payment integration or customer data. 
 - [ ] Tomorrow's check-in: actual new commits/tests, local vs cloud device, proof and teacher outcomes, elapsed time/compute, size/storage, remaining blockers. Distinguish proposed, implemented, benchmarked, qualified and commercially released.
 
+## Customer-owned local team workbench (product checklist, after Neo's first proven workflow)
+- [ ] Local runtime installer/compatibility and resource estimate: shared model plus independently pinned specialist adapters; no hidden downloads or cloud API, user chooses data path, training window and CPU/GPU memory/energy budget. Prove restart/resume and offline usage on modest Mac hardware first.
+- [ ] WorkBenchQ integration: one user-owned local team, one chat/task inbox, choose a goal and the agent team, view progress, cancel and inspect outputs/evidence. Connect only a versioned local API with narrow permissions and explicit user approval for consequential actions. Do not make a separate competing marketplace UI until the local workflow is usable.
+- [ ] Local training dashboard: authorized lesson inputs, one JEPA coach, assigned curriculum, persistent student checkpoints, feedback and daily handoff. Show accepted/rejected/unavailable attempts, retained ability, actual resource use, and estimated vs actual costs; users can pause, resume and set caps.
+- [ ] Customer skill specialization: math foundation first, then separate permissioned courses in Rust/software, safe file/storage/API/OS interaction, data structures and memory/concurrency, compiler/testing, GPU compute and digital logic/HDL/chip simulation. Narrow sandbox tests, separate from native Lean-only foundation; no arbitrary privileged execution, physical device control, or weapon-specific design.
+- [ ] Independent qualification before each model promotion: held-out task success, retention, relative training time and resource budget, data ownership and permission checks, signed/versioned checkpoint and evaluation report, explicit rollback. An unchanged baseline is valid if candidate loses. No false doctorate or performance claims.
+- [ ] Private customer ownership: local-only default, no customer material or adaptive weights shared back to Axiom without explicit opt-in; backup/export permitted model manifests and small adapters, provenance and license. Customers can review, stop, remove or restore their own training.
+- [ ] Commercial package only after a reliable narrow customer workflow: ten compatible diverse specialists plus one JEPA, shared base and permission-controlled WorkBenchQ dashboard. Install/serve locally, prove measured value and support costs before testing price or enabling checkout. No sales, deployment or autonomous replication now.
+
 ## Build order
 | Gate | Work | Acceptance |
 |---|---|---|

@@ -1,0 +1,15 @@
+# Axiom handoff 0007 — saved from-scratch neural checkpoints
+Author: Uncle Ted.
+
+## Artifacts
+[Agent weights](../models/experimental-0001/agent-checkpoint.json), [one teacher weights](../models/experimental-0001/teacher-checkpoint.json), and training scripts in models/experimental-0001. Actual trained tensors saved, reloaded and compared numerically with in-memory model outputs; both checks passed. No pretrained model, no internet corpus. Bank SHA256 8e572e9b4c229fc226a2966a93be3df7d0900d8acce50e5d737f9e6611f52f30, 42 Lean core theorem declarations from handoff 0005, 252 isolated attempted proofs, 118 accepted. No fresh Mathlib-wide corpus or fresh kernel run in this block.
+
+Agent is a small six-tactic ranker, 64 deterministic hashed character trigrams → 16 tanh → 6 sigmoid outputs, fresh random initialization seed 917, model selected on 10 dev tasks, 21 training families' examples. It tied frequency baseline: training 21/21, dev 9/10, retired exploratory 11/11, top-1 and top-3. The baseline can recover existing library results via tactics such as exact?; this is not a general proof generator or an independently unseen theorem benchmark. No demonstrated superiority. Weight count 64*16+16+16*6+6=1142.
+
+Teacher is one fixed-encoder JEPA-style four-step predictor, 39→32→6, fresh weights, momentum .8, 54,000 simulated train transitions from actual verified outcome bank, 10,800 disjoint learner-trajectory validation transitions. Selected epoch 20. Predicts latent progress over four exercises instead of the prior one-step objective. Persistence MSE .00590437 → .00293460 (50.3% lower). Same 60,000 rollout evaluation, 1,080,000 simulated attempts; uniform 71.44%, rule-adaptive 73.31%, learned four-step 71.85% (prior one-step 67.11%; different predictor target). 4.75 percentage points better than the rejected previous candidate, still 1.46 points worse than rule-adaptive; do not promote. Weight count 39*32+32+32*6+6=1478. The learner remains Bayesian tactic selection and this is not a trained generative JEPA system. Teacher and agent models are distinct research candidates, not combined into an end-to-end learned agent training system yet.
+
+## Reproduce
+Extract JSON from handoffs/0005-lean-verified-rollouts.md into models/experimental-0001/bank.json using JSON.stringify(JSON.parse(block)), verify SHA256 above; run Python with NumPy 2.3.5 and OPENBLAS_NUM_THREADS=1, agent.py and teacher.py. Checkpoint JSON includes exact metrics and model tensors; rerunning overwrites local checkpoints, do not silently replace versioned committed artifacts. Current code checkpoint cc144b658f1affe9b1ffe06d8b4cf243449d9d36.
+
+## Decision
+Both checkpoints are experimental, eligibleForRelease=false. Retain rule/frequency baselines. A larger, genuinely fresh theorem-family split, harder tasks which simple retrieval cannot solve, Lean independent axiom checks and authentic agent learning traces are the next gates. No claim of fully trained Mathlib-wide general AI. No paid compute, no automatic deployment. Persist future candidate weights independently, compare fixed holdout and retain rollback.

@@ -1,0 +1,2041 @@
+{
+  "purpose": "Fresh held-out exam, not training data",
+  "tasks": [
+    {
+      "id": "ordering-1",
+      "family": "Ordering",
+      "sourceDeclaration": "Ordering.swap_swap",
+      "statement": "∀ {o : Ordering}, o.swap.swap = o"
+    },
+    {
+      "id": "ordering-2",
+      "family": "Ordering",
+      "sourceDeclaration": "Ordering.swap_eq_lt",
+      "statement": "∀ {o : Ordering}, o.swap = Ordering.lt ↔ o = Ordering.gt"
+    },
+    {
+      "id": "ordering-3",
+      "family": "Ordering",
+      "sourceDeclaration": "Ordering.swap_eq_gt",
+      "statement": "∀ {o : Ordering}, o.swap = Ordering.gt ↔ o = Ordering.lt"
+    },
+    {
+      "id": "ordering-4",
+      "family": "Ordering",
+      "sourceDeclaration": "Ordering.swap_eq_eq",
+      "statement": "∀ {o : Ordering}, o.swap = Ordering.eq ↔ o = Ordering.eq"
+    },
+    {
+      "id": "ordering-5",
+      "family": "Ordering",
+      "sourceDeclaration": "Ordering.isLT_iff_eq_lt",
+      "statement": "∀ {o : Ordering}, o.isLT = true ↔ o = Ordering.lt"
+    },
+    {
+      "id": "subtype-1",
+      "family": "Subtype",
+      "sourceDeclaration": "Subtype.ext",
+      "statement": "∀ {α : Sort u} {p : α → Prop} {a b : Subtype p}, a.val = b.val → a = b"
+    },
+    {
+      "id": "subtype-2",
+      "family": "Subtype",
+      "sourceDeclaration": "Subtype.ext_iff",
+      "statement": "∀ {α : Sort u} {p : α → Prop} {a b : Subtype p}, a = b ↔ a.val = b.val"
+    },
+    {
+      "id": "bytearray-1",
+      "family": "ByteArray",
+      "sourceDeclaration": "ByteArray.size_push",
+      "statement": "∀ {bs : ByteArray} {b : UInt8}, (bs.push b).size = bs.size + 1"
+    },
+    {
+      "id": "bytearray-2",
+      "family": "ByteArray",
+      "sourceDeclaration": "ByteArray.size_append",
+      "statement": "∀ {a b : ByteArray}, (a ++ b).size = a.size + b.size"
+    },
+    {
+      "id": "bytearray-3",
+      "family": "ByteArray",
+      "sourceDeclaration": "ByteArray.size_empty",
+      "statement": "ByteArray.empty.size = 0"
+    },
+    {
+      "id": "uint8-1",
+      "family": "UInt8",
+      "sourceDeclaration": "UInt8.toNat_lt",
+      "statement": "∀ n : UInt8, n.toNat < 2 ^ 8"
+    },
+    {
+      "id": "uint8-2",
+      "family": "UInt8",
+      "sourceDeclaration": "UInt8.toNat_add",
+      "statement": "∀ a b : UInt8, (a + b).toNat = (a.toNat + b.toNat) % 2 ^ 8"
+    },
+    {
+      "id": "uint8-3",
+      "family": "UInt8",
+      "sourceDeclaration": "UInt8.toNat_mul",
+      "statement": "∀ a b : UInt8, (a * b).toNat = a.toNat * b.toNat % 2 ^ 8"
+    },
+    {
+      "id": "uint8-4",
+      "family": "UInt8",
+      "sourceDeclaration": "UInt8.toNat_div",
+      "statement": "∀ a b : UInt8, (a / b).toNat = a.toNat / b.toNat"
+    },
+    {
+      "id": "uint8-5",
+      "family": "UInt8",
+      "sourceDeclaration": "UInt8.toNat_mod",
+      "statement": "∀ a b : UInt8, (a % b).toNat = a.toNat % b.toNat"
+    }
+  ],
+  "frozenPredictions": [
+    {
+      "id": "ordering-1",
+      "parent": [
+        "simp",
+        "exact?",
+        "grind",
+        "rfl",
+        "decide",
+        "intros; omega",
+        "simp_all; omega"
+      ],
+      "candidate": [
+        "simp",
+        "exact?",
+        "grind",
+        "rfl",
+        "decide",
+        "intros; omega",
+        "simp_all; omega"
+      ],
+      "staticGrind": [
+        "grind",
+        "simp",
+        "exact?",
+        "rfl",
+        "decide",
+        "intros; omega",
+        "simp_all; omega"
+      ],
+      "staticSimp": [
+        "simp",
+        "exact?",
+        "grind",
+        "rfl",
+        "decide",
+        "intros; omega",
+        "simp_all; omega"
+      ]
+    },
+    {
+      "id": "ordering-2",
+      "parent": [
+        "simp",
+        "exact?",
+        "grind",
+        "rfl",
+        "decide",
+        "intros; omega",
+        "simp_all; omega"
+      ],
+      "candidate": [
+        "simp",
+        "exact?",
+        "grind",
+        "rfl",
+        "decide",
+        "intros; omega",
+        "simp_all; omega"
+      ],
+      "staticGrind": [
+        "grind",
+        "simp",
+        "exact?",
+        "rfl",
+        "decide",
+        "intros; omega",
+        "simp_all; omega"
+      ],
+      "staticSimp": [
+        "simp",
+        "exact?",
+        "grind",
+        "rfl",
+        "decide",
+        "intros; omega",
+        "simp_all; omega"
+      ]
+    },
+    {
+      "id": "ordering-3",
+      "parent": [
+        "simp",
+        "exact?",
+        "grind",
+        "rfl",
+        "decide",
+        "intros; omega",
+        "simp_all; omega"
+      ],
+      "candidate": [
+        "simp",
+        "exact?",
+        "grind",
+        "rfl",
+        "decide",
+        "intros; omega",
+        "simp_all; omega"
+      ],
+      "staticGrind": [
+        "grind",
+        "simp",
+        "exact?",
+        "rfl",
+        "decide",
+        "intros; omega",
+        "simp_all; omega"
+      ],
+      "staticSimp": [
+        "simp",
+        "exact?",
+        "grind",
+        "rfl",
+        "decide",
+        "intros; omega",
+        "simp_all; omega"
+      ]
+    },
+    {
+      "id": "ordering-4",
+      "parent": [
+        "simp",
+        "exact?",
+        "grind",
+        "rfl",
+        "decide",
+        "intros; omega",
+        "simp_all; omega"
+      ],
+      "candidate": [
+        "simp",
+        "exact?",
+        "grind",
+        "rfl",
+        "decide",
+        "intros; omega",
+        "simp_all; omega"
+      ],
+      "staticGrind": [
+        "grind",
+        "simp",
+        "exact?",
+        "rfl",
+        "decide",
+        "intros; omega",
+        "simp_all; omega"
+      ],
+      "staticSimp": [
+        "simp",
+        "exact?",
+        "grind",
+        "rfl",
+        "decide",
+        "intros; omega",
+        "simp_all; omega"
+      ]
+    },
+    {
+      "id": "ordering-5",
+      "parent": [
+        "simp",
+        "exact?",
+        "grind",
+        "rfl",
+        "decide",
+        "intros; omega",
+        "simp_all; omega"
+      ],
+      "candidate": [
+        "simp",
+        "exact?",
+        "grind",
+        "rfl",
+        "decide",
+        "intros; omega",
+        "simp_all; omega"
+      ],
+      "staticGrind": [
+        "grind",
+        "simp",
+        "exact?",
+        "rfl",
+        "decide",
+        "intros; omega",
+        "simp_all; omega"
+      ],
+      "staticSimp": [
+        "simp",
+        "exact?",
+        "grind",
+        "rfl",
+        "decide",
+        "intros; omega",
+        "simp_all; omega"
+      ]
+    },
+    {
+      "id": "subtype-1",
+      "parent": [
+        "grind",
+        "simp",
+        "exact?",
+        "rfl",
+        "decide",
+        "intros; omega",
+        "simp_all; omega"
+      ],
+      "candidate": [
+        "grind",
+        "simp",
+        "exact?",
+        "rfl",
+        "decide",
+        "intros; omega",
+        "simp_all; omega"
+      ],
+      "staticGrind": [
+        "grind",
+        "simp",
+        "exact?",
+        "rfl",
+        "decide",
+        "intros; omega",
+        "simp_all; omega"
+      ],
+      "staticSimp": [
+        "simp",
+        "exact?",
+        "grind",
+        "rfl",
+        "decide",
+        "intros; omega",
+        "simp_all; omega"
+      ]
+    },
+    {
+      "id": "subtype-2",
+      "parent": [
+        "grind",
+        "simp",
+        "exact?",
+        "rfl",
+        "decide",
+        "intros; omega",
+        "simp_all; omega"
+      ],
+      "candidate": [
+        "grind",
+        "simp",
+        "exact?",
+        "rfl",
+        "decide",
+        "intros; omega",
+        "simp_all; omega"
+      ],
+      "staticGrind": [
+        "grind",
+        "simp",
+        "exact?",
+        "rfl",
+        "decide",
+        "intros; omega",
+        "simp_all; omega"
+      ],
+      "staticSimp": [
+        "simp",
+        "exact?",
+        "grind",
+        "rfl",
+        "decide",
+        "intros; omega",
+        "simp_all; omega"
+      ]
+    },
+    {
+      "id": "bytearray-1",
+      "parent": [
+        "grind",
+        "simp",
+        "exact?",
+        "rfl",
+        "decide",
+        "intros; omega",
+        "simp_all; omega"
+      ],
+      "candidate": [
+        "grind",
+        "simp",
+        "exact?",
+        "rfl",
+        "decide",
+        "intros; omega",
+        "simp_all; omega"
+      ],
+      "staticGrind": [
+        "grind",
+        "simp",
+        "exact?",
+        "rfl",
+        "decide",
+        "intros; omega",
+        "simp_all; omega"
+      ],
+      "staticSimp": [
+        "simp",
+        "exact?",
+        "grind",
+        "rfl",
+        "decide",
+        "intros; omega",
+        "simp_all; omega"
+      ]
+    },
+    {
+      "id": "bytearray-2",
+      "parent": [
+        "simp",
+        "exact?",
+        "grind",
+        "rfl",
+        "decide",
+        "intros; omega",
+        "simp_all; omega"
+      ],
+      "candidate": [
+        "simp",
+        "exact?",
+        "grind",
+        "rfl",
+        "decide",
+        "intros; omega",
+        "simp_all; omega"
+      ],
+      "staticGrind": [
+        "grind",
+        "simp",
+        "exact?",
+        "rfl",
+        "decide",
+        "intros; omega",
+        "simp_all; omega"
+      ],
+      "staticSimp": [
+        "simp",
+        "exact?",
+        "grind",
+        "rfl",
+        "decide",
+        "intros; omega",
+        "simp_all; omega"
+      ]
+    },
+    {
+      "id": "bytearray-3",
+      "parent": [
+        "grind",
+        "simp",
+        "exact?",
+        "rfl",
+        "decide",
+        "intros; omega",
+        "simp_all; omega"
+      ],
+      "candidate": [
+        "grind",
+        "simp",
+        "exact?",
+        "rfl",
+        "decide",
+        "intros; omega",
+        "simp_all; omega"
+      ],
+      "staticGrind": [
+        "grind",
+        "simp",
+        "exact?",
+        "rfl",
+        "decide",
+        "intros; omega",
+        "simp_all; omega"
+      ],
+      "staticSimp": [
+        "simp",
+        "exact?",
+        "grind",
+        "rfl",
+        "decide",
+        "intros; omega",
+        "simp_all; omega"
+      ]
+    },
+    {
+      "id": "uint8-1",
+      "parent": [
+        "grind",
+        "simp",
+        "exact?",
+        "rfl",
+        "decide",
+        "intros; omega",
+        "simp_all; omega"
+      ],
+      "candidate": [
+        "grind",
+        "simp",
+        "exact?",
+        "rfl",
+        "decide",
+        "intros; omega",
+        "simp_all; omega"
+      ],
+      "staticGrind": [
+        "grind",
+        "simp",
+        "exact?",
+        "rfl",
+        "decide",
+        "intros; omega",
+        "simp_all; omega"
+      ],
+      "staticSimp": [
+        "simp",
+        "exact?",
+        "grind",
+        "rfl",
+        "decide",
+        "intros; omega",
+        "simp_all; omega"
+      ]
+    },
+    {
+      "id": "uint8-2",
+      "parent": [
+        "simp",
+        "exact?",
+        "grind",
+        "rfl",
+        "decide",
+        "intros; omega",
+        "simp_all; omega"
+      ],
+      "candidate": [
+        "grind",
+        "simp",
+        "exact?",
+        "rfl",
+        "decide",
+        "intros; omega",
+        "simp_all; omega"
+      ],
+      "staticGrind": [
+        "grind",
+        "simp",
+        "exact?",
+        "rfl",
+        "decide",
+        "intros; omega",
+        "simp_all; omega"
+      ],
+      "staticSimp": [
+        "simp",
+        "exact?",
+        "grind",
+        "rfl",
+        "decide",
+        "intros; omega",
+        "simp_all; omega"
+      ]
+    },
+    {
+      "id": "uint8-3",
+      "parent": [
+        "simp",
+        "exact?",
+        "grind",
+        "rfl",
+        "decide",
+        "intros; omega",
+        "simp_all; omega"
+      ],
+      "candidate": [
+        "grind",
+        "simp",
+        "exact?",
+        "rfl",
+        "decide",
+        "intros; omega",
+        "simp_all; omega"
+      ],
+      "staticGrind": [
+        "grind",
+        "simp",
+        "exact?",
+        "rfl",
+        "decide",
+        "intros; omega",
+        "simp_all; omega"
+      ],
+      "staticSimp": [
+        "simp",
+        "exact?",
+        "grind",
+        "rfl",
+        "decide",
+        "intros; omega",
+        "simp_all; omega"
+      ]
+    },
+    {
+      "id": "uint8-4",
+      "parent": [
+        "simp",
+        "exact?",
+        "grind",
+        "rfl",
+        "decide",
+        "intros; omega",
+        "simp_all; omega"
+      ],
+      "candidate": [
+        "grind",
+        "simp",
+        "exact?",
+        "rfl",
+        "decide",
+        "intros; omega",
+        "simp_all; omega"
+      ],
+      "staticGrind": [
+        "grind",
+        "simp",
+        "exact?",
+        "rfl",
+        "decide",
+        "intros; omega",
+        "simp_all; omega"
+      ],
+      "staticSimp": [
+        "simp",
+        "exact?",
+        "grind",
+        "rfl",
+        "decide",
+        "intros; omega",
+        "simp_all; omega"
+      ]
+    },
+    {
+      "id": "uint8-5",
+      "parent": [
+        "simp",
+        "exact?",
+        "grind",
+        "rfl",
+        "decide",
+        "intros; omega",
+        "simp_all; omega"
+      ],
+      "candidate": [
+        "simp",
+        "exact?",
+        "grind",
+        "rfl",
+        "decide",
+        "intros; omega",
+        "simp_all; omega"
+      ],
+      "staticGrind": [
+        "grind",
+        "simp",
+        "exact?",
+        "rfl",
+        "decide",
+        "intros; omega",
+        "simp_all; omega"
+      ],
+      "staticSimp": [
+        "simp",
+        "exact?",
+        "grind",
+        "rfl",
+        "decide",
+        "intros; omega",
+        "simp_all; omega"
+      ]
+    }
+  ],
+  "rows": [
+    {
+      "id": "ordering-1",
+      "family": "Ordering",
+      "sourceDeclaration": "Ordering.swap_swap",
+      "statement": "∀ {o : Ordering}, o.swap.swap = o",
+      "control": {
+        "tactic": "exact @Ordering.swap_swap",
+        "status": "verified",
+        "ms": 580.3,
+        "axioms": [],
+        "sourceHash": "48ce97f8d7b1392799906bc99c139a163b81ad238e31b1dea0e19be481e89707",
+        "diagnostic": "'neo_fresh_task' does not depend on any axioms"
+      },
+      "attempts": [
+        {
+          "tactic": "rfl",
+          "status": "rejected",
+          "ms": 481.3,
+          "axioms": [
+            "sorryAx"
+          ],
+          "sourceHash": "a1c149a7fddb2f239996d4bc59ac5f3fdb1ceb26def49480b51c26a862187339",
+          "diagnostic": "/tmp/neo-fresh2/tmpzjk_0elv/Task.lean:6:2: error: Tactic `rfl` failed: Expected the goal to be a binary relation\n\nHint: Reflexivity tactics can only be used on goals of the form `x ~ x` or `R x x`\n\n⊢ ∀ {o : Ordering}, o.swap.swap = o\n'neo_fresh_task' depends on axioms: [sorryAx]"
+        },
+        {
+          "tactic": "simp",
+          "status": "verified",
+          "ms": 481.6,
+          "axioms": [
+            "propext",
+            "Quot.sound"
+          ],
+          "sourceHash": "06b7befc734f063dfd18ced7c502e9695b6bd0c1ae64273b9ad6bb8bf98a41e1",
+          "diagnostic": "'neo_fresh_task' depends on axioms: [propext, Quot.sound]"
+        },
+        {
+          "tactic": "intros; omega",
+          "status": "rejected",
+          "ms": 358.5,
+          "axioms": [
+            "sorryAx"
+          ],
+          "sourceHash": "841cb8a34349a9cf11975766756bec78945640a1847490a5cd5aec6d32f0cd04",
+          "diagnostic": "/tmp/neo-fresh2/tmpgt9as8ii/Task.lean:6:10: error: omega could not prove the goal:\nNo usable constraints found. You may need to unfold definitions so `omega` can see linear arithmetic facts about `Nat` and `Int`, which may also involve multiplication, division, and modular remainder by constants.\n'neo_fresh_task' depends on axioms: [sorryAx]"
+        },
+        {
+          "tactic": "decide",
+          "status": "verified",
+          "ms": 494.7,
+          "axioms": [],
+          "sourceHash": "c4f087b36f924e0047047431d180c495bc6ab470307d566fa2b78a6fb701caf9",
+          "diagnostic": "'neo_fresh_task' does not depend on any axioms"
+        },
+        {
+          "tactic": "simp_all; omega",
+          "status": "rejected",
+          "ms": 455.1,
+          "axioms": [
+            "propext",
+            "Quot.sound"
+          ],
+          "sourceHash": "5d3f7599892d816ed57b2d5e3e4197a865e8e06278e4a6ad0a8172681827cbbc",
+          "diagnostic": "/tmp/neo-fresh2/tmpitjzecx1/Task.lean:6:12: error: No goals to be solved\n'neo_fresh_task' depends on axioms: [propext, Quot.sound]"
+        },
+        {
+          "tactic": "exact?",
+          "status": "verified",
+          "ms": 2102.7,
+          "axioms": [],
+          "sourceHash": "19d0b7ca9968480a567a7aa034d1105bcd59d18db5ee3fd8bce9fd7c117257ac",
+          "diagnostic": "Try this:\n  [apply] exact fun {o} => Ordering.swap_swap\n'neo_fresh_task' does not depend on any axioms"
+        },
+        {
+          "tactic": "grind",
+          "status": "rejected",
+          "ms": 423.9,
+          "axioms": [
+            "sorryAx"
+          ],
+          "sourceHash": "b64a41b4c448baf7442b49ebf3b795dbaad43e132a036326ef5d1b6b69704ca8",
+          "diagnostic": "/tmp/neo-fresh2/tmpdtz8kv3z/Task.lean:6:2: error: `grind` has failed, use `+verbose` to obtain diagnostic information\n'neo_fresh_task' depends on axioms: [sorryAx]"
+        }
+      ],
+      "admitted": true
+    },
+    {
+      "id": "ordering-2",
+      "family": "Ordering",
+      "sourceDeclaration": "Ordering.swap_eq_lt",
+      "statement": "∀ {o : Ordering}, o.swap = Ordering.lt ↔ o = Ordering.gt",
+      "control": {
+        "tactic": "exact @Ordering.swap_eq_lt",
+        "status": "verified",
+        "ms": 638.6,
+        "axioms": [],
+        "sourceHash": "32dce0b6fe97121bcbdf1b17177b364a898c20161884f043153a2838bb38f179",
+        "diagnostic": "'neo_fresh_task' does not depend on any axioms"
+      },
+      "attempts": [
+        {
+          "tactic": "rfl",
+          "status": "rejected",
+          "ms": 439.4,
+          "axioms": [
+            "sorryAx"
+          ],
+          "sourceHash": "2a61e9933ef7996f490f7bdc1362846b865b886845f916bde33f5010c70399a8",
+          "diagnostic": "/tmp/neo-fresh2/tmp4m57davb/Task.lean:6:2: error: Tactic `rfl` failed: Expected the goal to be a binary relation\n\nHint: Reflexivity tactics can only be used on goals of the form `x ~ x` or `R x x`\n\n⊢ ∀ {o : Ordering}, o.swap = Ordering.lt ↔ o = Ordering.gt\n'neo_fresh_task' depends on axioms: [sorryAx]"
+        },
+        {
+          "tactic": "simp",
+          "status": "verified",
+          "ms": 472.1,
+          "axioms": [
+            "propext",
+            "Quot.sound"
+          ],
+          "sourceHash": "f3768db63f7dadf1c1129cded1c1310df02409a071047bc5907e8684d0285102",
+          "diagnostic": "'neo_fresh_task' depends on axioms: [propext, Quot.sound]"
+        },
+        {
+          "tactic": "intros; omega",
+          "status": "rejected",
+          "ms": 397.7,
+          "axioms": [
+            "sorryAx"
+          ],
+          "sourceHash": "85d186383b9a618a27373ca0bab99ace696cc0827a021a88be67efe4dde21df7",
+          "diagnostic": "/tmp/neo-fresh2/tmpsjkf6ncl/Task.lean:6:10: error: omega could not prove the goal:\nNo usable constraints found. You may need to unfold definitions so `omega` can see linear arithmetic facts about `Nat` and `Int`, which may also involve multiplication, division, and modular remainder by constants.\n'neo_fresh_task' depends on axioms: [sorryAx]"
+        },
+        {
+          "tactic": "decide",
+          "status": "verified",
+          "ms": 429.3,
+          "axioms": [],
+          "sourceHash": "0374767c57f991869589bf2cddfa189a65174eda6f42539c5986ed32d8222ea4",
+          "diagnostic": "'neo_fresh_task' does not depend on any axioms"
+        },
+        {
+          "tactic": "simp_all; omega",
+          "status": "rejected",
+          "ms": 492.9,
+          "axioms": [
+            "propext",
+            "Quot.sound"
+          ],
+          "sourceHash": "413056232f49494440910c7af03798fe282ca7d4a3891574611fe473b0def439",
+          "diagnostic": "/tmp/neo-fresh2/tmpm6rll_ch/Task.lean:6:12: error: No goals to be solved\n'neo_fresh_task' depends on axioms: [propext, Quot.sound]"
+        },
+        {
+          "tactic": "exact?",
+          "status": "verified",
+          "ms": 2234.4,
+          "axioms": [],
+          "sourceHash": "ce13b9ee91d3eb01cb6a793bcbd9b850965d16f151a8775bcc5413c9bbad3325",
+          "diagnostic": "Try this:\n  [apply] exact fun {o} => Ordering.swap_eq_lt\n'neo_fresh_task' does not depend on any axioms"
+        },
+        {
+          "tactic": "grind",
+          "status": "rejected",
+          "ms": 446.8,
+          "axioms": [
+            "sorryAx"
+          ],
+          "sourceHash": "55f8e436969c315d05eeac9431114133b760054c2e0e1857a074053084aa354f",
+          "diagnostic": "/tmp/neo-fresh2/tmp4c44v8wk/Task.lean:6:2: error: `grind` has failed, use `+verbose` to obtain diagnostic information\n'neo_fresh_task' depends on axioms: [sorryAx]"
+        }
+      ],
+      "admitted": true
+    },
+    {
+      "id": "ordering-3",
+      "family": "Ordering",
+      "sourceDeclaration": "Ordering.swap_eq_gt",
+      "statement": "∀ {o : Ordering}, o.swap = Ordering.gt ↔ o = Ordering.lt",
+      "control": {
+        "tactic": "exact @Ordering.swap_eq_gt",
+        "status": "verified",
+        "ms": 628,
+        "axioms": [],
+        "sourceHash": "f8cdec23ed71e9fa98e11e2f1944ac0aed480e575f3248aae0939acd28e6c7e2",
+        "diagnostic": "'neo_fresh_task' does not depend on any axioms"
+      },
+      "attempts": [
+        {
+          "tactic": "rfl",
+          "status": "rejected",
+          "ms": 445.5,
+          "axioms": [
+            "sorryAx"
+          ],
+          "sourceHash": "6df44aca86bf64e59d8afdbdd356a9dad8b30da547f611065a48cd6cddc11f9a",
+          "diagnostic": "/tmp/neo-fresh2/tmpf4sph97m/Task.lean:6:2: error: Tactic `rfl` failed: Expected the goal to be a binary relation\n\nHint: Reflexivity tactics can only be used on goals of the form `x ~ x` or `R x x`\n\n⊢ ∀ {o : Ordering}, o.swap = Ordering.gt ↔ o = Ordering.lt\n'neo_fresh_task' depends on axioms: [sorryAx]"
+        },
+        {
+          "tactic": "simp",
+          "status": "verified",
+          "ms": 467,
+          "axioms": [
+            "propext",
+            "Quot.sound"
+          ],
+          "sourceHash": "dfb9ae9e380b00c2be71813309bc118af95dbcac04d21b2d8d6320cf28372d0e",
+          "diagnostic": "'neo_fresh_task' depends on axioms: [propext, Quot.sound]"
+        },
+        {
+          "tactic": "intros; omega",
+          "status": "rejected",
+          "ms": 425.1,
+          "axioms": [
+            "sorryAx"
+          ],
+          "sourceHash": "9365c74516ed0bea87f36b18a83ab218aa0307086419eebb810078f4b1bdf4e2",
+          "diagnostic": "/tmp/neo-fresh2/tmph2roram3/Task.lean:6:10: error: omega could not prove the goal:\nNo usable constraints found. You may need to unfold definitions so `omega` can see linear arithmetic facts about `Nat` and `Int`, which may also involve multiplication, division, and modular remainder by constants.\n'neo_fresh_task' depends on axioms: [sorryAx]"
+        },
+        {
+          "tactic": "decide",
+          "status": "verified",
+          "ms": 491.8,
+          "axioms": [],
+          "sourceHash": "8111b11c66ac894604b8c8f9f64d665441eb54f7970a2e996721eac31df71179",
+          "diagnostic": "'neo_fresh_task' does not depend on any axioms"
+        },
+        {
+          "tactic": "simp_all; omega",
+          "status": "rejected",
+          "ms": 472,
+          "axioms": [
+            "propext",
+            "Quot.sound"
+          ],
+          "sourceHash": "cc026e04702fb4c9c3318263f19c468ff60fa13872403a88bbc88371aae8aee3",
+          "diagnostic": "/tmp/neo-fresh2/tmpaw2123he/Task.lean:6:12: error: No goals to be solved\n'neo_fresh_task' depends on axioms: [propext, Quot.sound]"
+        },
+        {
+          "tactic": "exact?",
+          "status": "verified",
+          "ms": 2315.1,
+          "axioms": [],
+          "sourceHash": "fa5d16785a1e94737b4c3a70632e1a43b0cfc4ecada38e57dc4b0bb69a80eab8",
+          "diagnostic": "Try this:\n  [apply] exact fun {o} => Ordering.swap_eq_gt\n'neo_fresh_task' does not depend on any axioms"
+        },
+        {
+          "tactic": "grind",
+          "status": "rejected",
+          "ms": 396.8,
+          "axioms": [
+            "sorryAx"
+          ],
+          "sourceHash": "849b73ba00bffe00bd56d9e1e762620c63d2c5ce72275203ec1a00757fd91fcb",
+          "diagnostic": "/tmp/neo-fresh2/tmp7eld9dws/Task.lean:6:2: error: `grind` has failed, use `+verbose` to obtain diagnostic information\n'neo_fresh_task' depends on axioms: [sorryAx]"
+        }
+      ],
+      "admitted": true
+    },
+    {
+      "id": "ordering-4",
+      "family": "Ordering",
+      "sourceDeclaration": "Ordering.swap_eq_eq",
+      "statement": "∀ {o : Ordering}, o.swap = Ordering.eq ↔ o = Ordering.eq",
+      "control": {
+        "tactic": "exact @Ordering.swap_eq_eq",
+        "status": "verified",
+        "ms": 570.4,
+        "axioms": [],
+        "sourceHash": "e728276d8dc306d687887e0e8baacdd492f75bb3f113a81c5267961aecf69d2b",
+        "diagnostic": "'neo_fresh_task' does not depend on any axioms"
+      },
+      "attempts": [
+        {
+          "tactic": "rfl",
+          "status": "rejected",
+          "ms": 471.9,
+          "axioms": [
+            "sorryAx"
+          ],
+          "sourceHash": "c06d29dea6abc0af6a947183927a09afe4265e5ef530e10b5a302e9e894ed5d0",
+          "diagnostic": "/tmp/neo-fresh2/tmpzz9colcp/Task.lean:6:2: error: Tactic `rfl` failed: Expected the goal to be a binary relation\n\nHint: Reflexivity tactics can only be used on goals of the form `x ~ x` or `R x x`\n\n⊢ ∀ {o : Ordering}, o.swap = Ordering.eq ↔ o = Ordering.eq\n'neo_fresh_task' depends on axioms: [sorryAx]"
+        },
+        {
+          "tactic": "simp",
+          "status": "verified",
+          "ms": 473.8,
+          "axioms": [
+            "propext",
+            "Quot.sound"
+          ],
+          "sourceHash": "b5eeff104ff28c07940889f6ba4fa7db91da52fbd3aaa823c62120027a766456",
+          "diagnostic": "'neo_fresh_task' depends on axioms: [propext, Quot.sound]"
+        },
+        {
+          "tactic": "intros; omega",
+          "status": "rejected",
+          "ms": 386.6,
+          "axioms": [
+            "sorryAx"
+          ],
+          "sourceHash": "56bb827cc37941b42cbedabca4736e0174c4d079547a8dc9657a926b582a3e69",
+          "diagnostic": "/tmp/neo-fresh2/tmpwjeah41e/Task.lean:6:10: error: omega could not prove the goal:\nNo usable constraints found. You may need to unfold definitions so `omega` can see linear arithmetic facts about `Nat` and `Int`, which may also involve multiplication, division, and modular remainder by constants.\n'neo_fresh_task' depends on axioms: [sorryAx]"
+        },
+        {
+          "tactic": "decide",
+          "status": "verified",
+          "ms": 437.1,
+          "axioms": [],
+          "sourceHash": "15085da5fba950851a79e3e6540791f5c51626b12ba00607a7be534b1a342c01",
+          "diagnostic": "'neo_fresh_task' does not depend on any axioms"
+        },
+        {
+          "tactic": "simp_all; omega",
+          "status": "rejected",
+          "ms": 521.1,
+          "axioms": [
+            "propext",
+            "Quot.sound"
+          ],
+          "sourceHash": "beff43fc4caef968a6ac590349bbdf88a8eea4f8c5ea5e313d2d0feaaf3c1db0",
+          "diagnostic": "/tmp/neo-fresh2/tmp7zrwj4kw/Task.lean:6:12: error: No goals to be solved\n'neo_fresh_task' depends on axioms: [propext, Quot.sound]"
+        },
+        {
+          "tactic": "exact?",
+          "status": "verified",
+          "ms": 2089.6,
+          "axioms": [],
+          "sourceHash": "b2ce69b2f3b164b837136e0ab062574d221b52fc91cad6e1e87f5b44d4b41b22",
+          "diagnostic": "Try this:\n  [apply] exact fun {o} => Ordering.swap_eq_eq\n'neo_fresh_task' does not depend on any axioms"
+        },
+        {
+          "tactic": "grind",
+          "status": "rejected",
+          "ms": 441.4,
+          "axioms": [
+            "sorryAx"
+          ],
+          "sourceHash": "bad634d34c673668634affa044f7d87f38d99b746c628e20a50042e96392b23a",
+          "diagnostic": "/tmp/neo-fresh2/tmpnhnq138_/Task.lean:6:2: error: `grind` has failed, use `+verbose` to obtain diagnostic information\n'neo_fresh_task' depends on axioms: [sorryAx]"
+        }
+      ],
+      "admitted": true
+    },
+    {
+      "id": "ordering-5",
+      "family": "Ordering",
+      "sourceDeclaration": "Ordering.isLT_iff_eq_lt",
+      "statement": "∀ {o : Ordering}, o.isLT = true ↔ o = Ordering.lt",
+      "control": {
+        "tactic": "exact @Ordering.isLT_iff_eq_lt",
+        "status": "verified",
+        "ms": 453.2,
+        "axioms": [
+          "propext",
+          "Classical.choice"
+        ],
+        "sourceHash": "41013cd9bbacf92fa608cf2b82a366ec03910bcfddcc445b07b2616cecf1b40d",
+        "diagnostic": "'neo_fresh_task' depends on axioms: [propext, Classical.choice]"
+      },
+      "attempts": [
+        {
+          "tactic": "rfl",
+          "status": "rejected",
+          "ms": 413.7,
+          "axioms": [
+            "propext",
+            "sorryAx",
+            "Classical.choice"
+          ],
+          "sourceHash": "509fbe48b528a603245e29f0b2f32b988824e779db4795a1f7294433360db7a2",
+          "diagnostic": "/tmp/neo-fresh2/tmp7rn9txyt/Task.lean:6:2: error: Tactic `rfl` failed: Expected the goal to be a binary relation\n\nHint: Reflexivity tactics can only be used on goals of the form `x ~ x` or `R x x`\n\n⊢ ∀ {o : Ordering}, o.isLT = true ↔ o = Ordering.lt\n'neo_fresh_task' depends on axioms: [propext, sorryAx, Classical.choice]"
+        },
+        {
+          "tactic": "simp",
+          "status": "verified",
+          "ms": 465.1,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "sourceHash": "43da91317b1792026942a039ad2e691720457ef6cf613a82494bd0bee14da0d5",
+          "diagnostic": "'neo_fresh_task' depends on axioms: [propext, Classical.choice, Quot.sound]"
+        },
+        {
+          "tactic": "intros; omega",
+          "status": "rejected",
+          "ms": 456.2,
+          "axioms": [
+            "propext",
+            "sorryAx",
+            "Classical.choice"
+          ],
+          "sourceHash": "d247ae8a485d3bb67af6dc602c0ec8c36e4042c78580d65fcf9b593c82f66eca",
+          "diagnostic": "/tmp/neo-fresh2/tmpq6wz77n3/Task.lean:6:10: error: omega could not prove the goal:\nNo usable constraints found. You may need to unfold definitions so `omega` can see linear arithmetic facts about `Nat` and `Int`, which may also involve multiplication, division, and modular remainder by constants.\n'neo_fresh_task' depends on axioms: [propext, sorryAx, Classical.choice]"
+        },
+        {
+          "tactic": "decide",
+          "status": "verified",
+          "ms": 526.4,
+          "axioms": [
+            "propext",
+            "Classical.choice"
+          ],
+          "sourceHash": "3076b956966cf36f37ce0ef7977fcfb1b5852acad7eddd489cc74cd065120494",
+          "diagnostic": "'neo_fresh_task' depends on axioms: [propext, Classical.choice]"
+        },
+        {
+          "tactic": "simp_all; omega",
+          "status": "rejected",
+          "ms": 445.5,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "sourceHash": "c26efa2910faf1313afe836af814f41477383a8c84af94eb0293d81a2b09883b",
+          "diagnostic": "/tmp/neo-fresh2/tmpts6qdzbr/Task.lean:6:12: error: No goals to be solved\n'neo_fresh_task' depends on axioms: [propext, Classical.choice, Quot.sound]"
+        },
+        {
+          "tactic": "exact?",
+          "status": "verified",
+          "ms": 2234.5,
+          "axioms": [
+            "propext",
+            "Classical.choice"
+          ],
+          "sourceHash": "5857f8fdd2b395f91ea15f9f39c58c6d2da935412e8dbb0d47e48bd861aca3a5",
+          "diagnostic": "Try this:\n  [apply] exact fun {o} => Ordering.isLT_iff_eq_lt\n'neo_fresh_task' depends on axioms: [propext, Classical.choice]"
+        },
+        {
+          "tactic": "grind",
+          "status": "rejected",
+          "ms": 596.4,
+          "axioms": [
+            "propext",
+            "sorryAx",
+            "Classical.choice"
+          ],
+          "sourceHash": "541a0f661c4d3e9fff31122e3f3345c3f191e340fc079559929643af277d575e",
+          "diagnostic": "/tmp/neo-fresh2/tmp8z8uwunx/Task.lean:6:2: error: `grind` has failed, use `+verbose` to obtain diagnostic information\n'neo_fresh_task' depends on axioms: [propext, sorryAx, Classical.choice]"
+        }
+      ],
+      "admitted": true
+    },
+    {
+      "id": "subtype-1",
+      "family": "Subtype",
+      "sourceDeclaration": "Subtype.ext",
+      "statement": "∀ {α : Sort u} {p : α → Prop} {a b : Subtype p}, a.val = b.val → a = b",
+      "control": {
+        "tactic": "exact @Subtype.ext",
+        "status": "verified",
+        "ms": 488.4,
+        "axioms": [],
+        "sourceHash": "cdbe80d2ba154fcaed4642cda2a2b948a10b53036d5d33048e44775e8a68b13a",
+        "diagnostic": "'neo_fresh_task' does not depend on any axioms"
+      },
+      "attempts": [
+        {
+          "tactic": "rfl",
+          "status": "rejected",
+          "ms": 371.7,
+          "axioms": [
+            "sorryAx"
+          ],
+          "sourceHash": "d99f921473c86f7ad7b048cdab402a98a43f230f244b6e098a083d0fccbf2b53",
+          "diagnostic": "/tmp/neo-fresh2/tmpx67nyva5/Task.lean:6:2: error: Tactic `rfl` failed: Expected the goal to be a binary relation\n\nHint: Reflexivity tactics can only be used on goals of the form `x ~ x` or `R x x`\n\n⊢ ∀ {α : Sort u} {p : α → Prop} {a b : Subtype p}, a.val = b.val → a = b\n'neo_fresh_task' depends on axioms: [sorryAx]"
+        },
+        {
+          "tactic": "simp",
+          "status": "verified",
+          "ms": 470.1,
+          "axioms": [
+            "propext",
+            "Quot.sound"
+          ],
+          "sourceHash": "c381a394403c4a25ebad309c2b9cdd06427be456a3ae0d87e04c0df9dd4b7166",
+          "diagnostic": "'neo_fresh_task' depends on axioms: [propext, Quot.sound]"
+        },
+        {
+          "tactic": "intros; omega",
+          "status": "rejected",
+          "ms": 414.9,
+          "axioms": [
+            "sorryAx"
+          ],
+          "sourceHash": "422c0ee923feec3100c11257d835cb1aaa4ec730e8f9ce8e7140a849108a4da7",
+          "diagnostic": "/tmp/neo-fresh2/tmp2lpkbbwp/Task.lean:6:10: error: omega could not prove the goal:\nNo usable constraints found. You may need to unfold definitions so `omega` can see linear arithmetic facts about `Nat` and `Int`, which may also involve multiplication, division, and modular remainder by constants.\n'neo_fresh_task' depends on axioms: [sorryAx]"
+        },
+        {
+          "tactic": "decide",
+          "status": "rejected",
+          "ms": 499.3,
+          "axioms": [
+            "sorryAx"
+          ],
+          "sourceHash": "0550a2c2fb0d54a45c5a1345bcb422a01816a20ac5751eddec7835bc34309c11",
+          "diagnostic": "/tmp/neo-fresh2/tmp5573qu9d/Task.lean:6:2: error: failed to synthesize\n  Decidable (∀ {α : Sort u} {p : α → Prop} {a b : Subtype p}, a.val = b.val → a = b)\n\nHint: Additional diagnostic information may be available using the `set_option diagnostics true` command.\n'neo_fresh_task' depends on axioms: [sorryAx]"
+        },
+        {
+          "tactic": "simp_all; omega",
+          "status": "rejected",
+          "ms": 525.5,
+          "axioms": [
+            "propext",
+            "Quot.sound"
+          ],
+          "sourceHash": "27428197b8d2cd54ab1c952ff15dd5cba75c7940804d138d13378fdd8e71348b",
+          "diagnostic": "/tmp/neo-fresh2/tmpx1ckgk7q/Task.lean:6:12: error: No goals to be solved\n'neo_fresh_task' depends on axioms: [propext, Quot.sound]"
+        },
+        {
+          "tactic": "exact?",
+          "status": "verified",
+          "ms": 2240.1,
+          "axioms": [],
+          "sourceHash": "14c21f810727ee503fcc1d3570baf62b3153e203916f1cbc29f7e0d741407f30",
+          "diagnostic": "Try this:\n  [apply] exact fun {α} {p} {a b} a_1 => Subtype.ext a_1\n'neo_fresh_task' does not depend on any axioms"
+        },
+        {
+          "tactic": "grind",
+          "status": "verified",
+          "ms": 580.8,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "sourceHash": "6f4a4f78555055f0ebeb66c10d491ba2aa6be5997d42067846ee893a7ef59cdb",
+          "diagnostic": "'neo_fresh_task' depends on axioms: [propext, Classical.choice, Quot.sound]"
+        }
+      ],
+      "admitted": true
+    },
+    {
+      "id": "subtype-2",
+      "family": "Subtype",
+      "sourceDeclaration": "Subtype.ext_iff",
+      "statement": "∀ {α : Sort u} {p : α → Prop} {a b : Subtype p}, a = b ↔ a.val = b.val",
+      "control": {
+        "tactic": "exact @Subtype.ext_iff",
+        "status": "verified",
+        "ms": 378.6,
+        "axioms": [],
+        "sourceHash": "7e8d475560a676cd44d134b7f38db07af9195fa3cfb3d74a3e2227554c4e7aed",
+        "diagnostic": "'neo_fresh_task' does not depend on any axioms"
+      },
+      "attempts": [
+        {
+          "tactic": "rfl",
+          "status": "rejected",
+          "ms": 367.7,
+          "axioms": [
+            "sorryAx"
+          ],
+          "sourceHash": "7e87112516b12eb8687562c249edf0d19317eb9a8474d0477e0d58a1f906f99c",
+          "diagnostic": "/tmp/neo-fresh2/tmp3pw_noxe/Task.lean:6:2: error: Tactic `rfl` failed: Expected the goal to be a binary relation\n\nHint: Reflexivity tactics can only be used on goals of the form `x ~ x` or `R x x`\n\n⊢ ∀ {α : Sort u} {p : α → Prop} {a b : Subtype p}, a = b ↔ a.val = b.val\n'neo_fresh_task' depends on axioms: [sorryAx]"
+        },
+        {
+          "tactic": "simp",
+          "status": "verified",
+          "ms": 499.3,
+          "axioms": [
+            "propext",
+            "Quot.sound"
+          ],
+          "sourceHash": "cfb304e89fa9801df8f2fa1f17e97afca2679c0f12e6cfac3c4c0d61985898be",
+          "diagnostic": "'neo_fresh_task' depends on axioms: [propext, Quot.sound]"
+        },
+        {
+          "tactic": "intros; omega",
+          "status": "rejected",
+          "ms": 404.9,
+          "axioms": [
+            "sorryAx"
+          ],
+          "sourceHash": "a166a45fc691513ff24d1d89242091bd09b2b8fa637043182c52a955fc16142c",
+          "diagnostic": "/tmp/neo-fresh2/tmplubw1hey/Task.lean:6:10: error: omega could not prove the goal:\nNo usable constraints found. You may need to unfold definitions so `omega` can see linear arithmetic facts about `Nat` and `Int`, which may also involve multiplication, division, and modular remainder by constants.\n'neo_fresh_task' depends on axioms: [sorryAx]"
+        },
+        {
+          "tactic": "decide",
+          "status": "rejected",
+          "ms": 424.3,
+          "axioms": [
+            "sorryAx"
+          ],
+          "sourceHash": "61b1f2864c293300f60a516a3db6479a2d7a1f3fe8503a15c9e4082fa3100ef4",
+          "diagnostic": "/tmp/neo-fresh2/tmpdj_w4y75/Task.lean:6:2: error: failed to synthesize\n  Decidable (∀ {α : Sort u} {p : α → Prop} {a b : Subtype p}, a = b ↔ a.val = b.val)\n\nHint: Additional diagnostic information may be available using the `set_option diagnostics true` command.\n'neo_fresh_task' depends on axioms: [sorryAx]"
+        },
+        {
+          "tactic": "simp_all; omega",
+          "status": "rejected",
+          "ms": 483.9,
+          "axioms": [
+            "propext",
+            "Quot.sound"
+          ],
+          "sourceHash": "c15e214afc7e0aefa3f2bcef5bd291a6b2ad01c4f66dd3d48cb34be3ad0021e1",
+          "diagnostic": "/tmp/neo-fresh2/tmp5lex1qkj/Task.lean:6:12: error: No goals to be solved\n'neo_fresh_task' depends on axioms: [propext, Quot.sound]"
+        },
+        {
+          "tactic": "exact?",
+          "status": "verified",
+          "ms": 2286.7,
+          "axioms": [],
+          "sourceHash": "1230e9daed1e5f7f13653c1dd9de8085e22199531b17b219185db8767c26bc24",
+          "diagnostic": "Try this:\n  [apply] exact fun {α} {p} {a b} => Subtype.ext_iff\n'neo_fresh_task' does not depend on any axioms"
+        },
+        {
+          "tactic": "grind",
+          "status": "verified",
+          "ms": 591,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "sourceHash": "c302e81d53b12976fd39d0748db920631742f0068dc01c9500a12c2a112c5c7c",
+          "diagnostic": "'neo_fresh_task' depends on axioms: [propext, Classical.choice, Quot.sound]"
+        }
+      ],
+      "admitted": true
+    },
+    {
+      "id": "bytearray-1",
+      "family": "ByteArray",
+      "sourceDeclaration": "ByteArray.size_push",
+      "statement": "∀ {bs : ByteArray} {b : UInt8}, (bs.push b).size = bs.size + 1",
+      "control": {
+        "tactic": "exact @ByteArray.size_push",
+        "status": "verified",
+        "ms": 431.1,
+        "axioms": [
+          "propext"
+        ],
+        "sourceHash": "44bc2fa289662ad60e69fde7c7688b6f34b9be475813a3f52f7d519617d3e107",
+        "diagnostic": "'neo_fresh_task' depends on axioms: [propext]"
+      },
+      "attempts": [
+        {
+          "tactic": "rfl",
+          "status": "rejected",
+          "ms": 468.5,
+          "axioms": [
+            "sorryAx"
+          ],
+          "sourceHash": "6057f2b4f98d648c001aa9b43d7379bf763a620020c86d537fdbec6a3566ec45",
+          "diagnostic": "/tmp/neo-fresh2/tmp39fxk7av/Task.lean:6:2: error: Tactic `rfl` failed: Expected the goal to be a binary relation\n\nHint: Reflexivity tactics can only be used on goals of the form `x ~ x` or `R x x`\n\n⊢ ∀ {bs : ByteArray} {b : UInt8}, (bs.push b).size = bs.size + 1\n'neo_fresh_task' depends on axioms: [sorryAx]"
+        },
+        {
+          "tactic": "simp",
+          "status": "verified",
+          "ms": 412.5,
+          "axioms": [
+            "propext",
+            "Quot.sound"
+          ],
+          "sourceHash": "6f9028ccb0b876719f2657fc1c9f4d6cae765002d13654f7723b59d9757a7714",
+          "diagnostic": "'neo_fresh_task' depends on axioms: [propext, Quot.sound]"
+        },
+        {
+          "tactic": "intros; omega",
+          "status": "rejected",
+          "ms": 488.1,
+          "axioms": [
+            "sorryAx"
+          ],
+          "sourceHash": "ea73f1e2dfc01d002afc8317cea5f17d37f0d41c7336c6ba03a92d176c0af631",
+          "diagnostic": "/tmp/neo-fresh2/tmp4hfh0xr0/Task.lean:6:10: error: omega could not prove the goal:\na possible counterexample may satisfy the constraints\n  b ≥ 0\n  a ≥ 0\n  a - b ≥ 0\nwhere\n a := ↑bs✝.size\n b := ↑(bs✝.push b✝).size\n'neo_fresh_task' depends on axioms: [sorryAx]"
+        },
+        {
+          "tactic": "decide",
+          "status": "rejected",
+          "ms": 453.8,
+          "axioms": [
+            "sorryAx"
+          ],
+          "sourceHash": "5fa9d598c409ca4fcc9a1ecb382cd586690a45c5da2e8aaa80d426043e3ef8b8",
+          "diagnostic": "/tmp/neo-fresh2/tmphhpylu88/Task.lean:6:2: error: failed to synthesize\n  Decidable (∀ {bs : ByteArray} {b : UInt8}, (bs.push b).size = bs.size + 1)\n\nHint: Additional diagnostic information may be available using the `set_option diagnostics true` command.\n'neo_fresh_task' depends on axioms: [sorryAx]"
+        },
+        {
+          "tactic": "simp_all; omega",
+          "status": "rejected",
+          "ms": 585,
+          "axioms": [
+            "propext",
+            "Quot.sound"
+          ],
+          "sourceHash": "1256416ca562197f86a44b9d6b0985ba43215a6308a76fa2bcfd02e073325d60",
+          "diagnostic": "/tmp/neo-fresh2/tmpg9jvvmlu/Task.lean:6:12: error: No goals to be solved\n'neo_fresh_task' depends on axioms: [propext, Quot.sound]"
+        },
+        {
+          "tactic": "exact?",
+          "status": "verified",
+          "ms": 2191.6,
+          "axioms": [
+            "propext"
+          ],
+          "sourceHash": "4d1292d5c501294f67d72e7e86bb3cbfbb13445f5b52a1b48ec5b77a1505a9e1",
+          "diagnostic": "Try this:\n  [apply] exact fun {bs} {b} => ByteArray.size_push\n'neo_fresh_task' depends on axioms: [propext]"
+        },
+        {
+          "tactic": "grind",
+          "status": "rejected",
+          "ms": 451.5,
+          "axioms": [
+            "sorryAx"
+          ],
+          "sourceHash": "851fc09a4e91b751989ab28249ceea72eb4cad07cd2415418dd91b3b3a63a5ac",
+          "diagnostic": "/tmp/neo-fresh2/tmpcmiwlq39/Task.lean:6:2: error: `grind` has failed, use `+verbose` to obtain diagnostic information\n'neo_fresh_task' depends on axioms: [sorryAx]"
+        }
+      ],
+      "admitted": true
+    },
+    {
+      "id": "bytearray-2",
+      "family": "ByteArray",
+      "sourceDeclaration": "ByteArray.size_append",
+      "statement": "∀ {a b : ByteArray}, (a ++ b).size = a.size + b.size",
+      "control": {
+        "tactic": "exact @ByteArray.size_append",
+        "status": "verified",
+        "ms": 432.2,
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "sourceHash": "7fc38c8e7099a035071e5b19be2b99d018c135c384fdde8e47bd63087ea0a711",
+        "diagnostic": "'neo_fresh_task' depends on axioms: [propext, Quot.sound]"
+      },
+      "attempts": [
+        {
+          "tactic": "rfl",
+          "status": "rejected",
+          "ms": 457.9,
+          "axioms": [
+            "sorryAx"
+          ],
+          "sourceHash": "2af0d0503242dfe19b28a21a2346289dae2d06efb68ce470e9570ed1d4fb1fb4",
+          "diagnostic": "/tmp/neo-fresh2/tmphve2pgkz/Task.lean:6:2: error: Tactic `rfl` failed: Expected the goal to be a binary relation\n\nHint: Reflexivity tactics can only be used on goals of the form `x ~ x` or `R x x`\n\n⊢ ∀ {a b : ByteArray}, (a ++ b).size = a.size + b.size\n'neo_fresh_task' depends on axioms: [sorryAx]"
+        },
+        {
+          "tactic": "simp",
+          "status": "verified",
+          "ms": 493.7,
+          "axioms": [
+            "propext",
+            "Quot.sound"
+          ],
+          "sourceHash": "d7b1c00da3b446b8842ac718c2ff846721ccef9d1cbdc67c1b1211d8f66e1a27",
+          "diagnostic": "'neo_fresh_task' depends on axioms: [propext, Quot.sound]"
+        },
+        {
+          "tactic": "intros; omega",
+          "status": "rejected",
+          "ms": 498.2,
+          "axioms": [
+            "sorryAx"
+          ],
+          "sourceHash": "4cb669351915d39a7054dd35101742b2c7b8d989387538790a3e6f679958bc61",
+          "diagnostic": "/tmp/neo-fresh2/tmpze7fs91k/Task.lean:6:10: error: omega could not prove the goal:\na possible counterexample may satisfy the constraints\n  c ≥ 0\n  b ≥ 0\n  a ≥ 0\n  a + b - c ≥ 1\nwhere\n a := ↑a✝¹.size\n b := ↑b✝.size\n c := ↑(a✝¹ ++ b✝).size\n'neo_fresh_task' depends on axioms: [sorryAx]"
+        },
+        {
+          "tactic": "decide",
+          "status": "rejected",
+          "ms": 441.1,
+          "axioms": [
+            "sorryAx"
+          ],
+          "sourceHash": "3ab8f61d32d52b4adc509eac97a8c1601fbed569d2b3970d669cf06cfe3fb85b",
+          "diagnostic": "/tmp/neo-fresh2/tmph_j0chqx/Task.lean:6:2: error: failed to synthesize\n  Decidable (∀ {a b : ByteArray}, (a ++ b).size = a.size + b.size)\n\nHint: Additional diagnostic information may be available using the `set_option diagnostics true` command.\n'neo_fresh_task' depends on axioms: [sorryAx]"
+        },
+        {
+          "tactic": "simp_all; omega",
+          "status": "rejected",
+          "ms": 504.9,
+          "axioms": [
+            "propext",
+            "Quot.sound"
+          ],
+          "sourceHash": "6e1e4b1d3d7ff6f62b8bf10b43e6dafa2024bfaade0dbe023687d90ec272d304",
+          "diagnostic": "/tmp/neo-fresh2/tmphfdrjpu0/Task.lean:6:12: error: No goals to be solved\n'neo_fresh_task' depends on axioms: [propext, Quot.sound]"
+        },
+        {
+          "tactic": "exact?",
+          "status": "verified",
+          "ms": 1667.6,
+          "axioms": [
+            "propext",
+            "Quot.sound"
+          ],
+          "sourceHash": "c0e624a1a2f0bc465eebe8fc90221012ef756bb8dac14e3697e4672105f0d950",
+          "diagnostic": "Try this:\n  [apply] exact fun {a b} => ByteArray.size_append\n'neo_fresh_task' depends on axioms: [propext, Quot.sound]"
+        },
+        {
+          "tactic": "grind",
+          "status": "verified",
+          "ms": 389.4,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "sourceHash": "e41fcb37da3cf6c3d20a5b49aa3aa9696b05298287be8c97f8f9695aa1539f35",
+          "diagnostic": "'neo_fresh_task' depends on axioms: [propext, Classical.choice, Quot.sound]"
+        }
+      ],
+      "admitted": true
+    },
+    {
+      "id": "bytearray-3",
+      "family": "ByteArray",
+      "sourceDeclaration": "ByteArray.size_empty",
+      "statement": "ByteArray.empty.size = 0",
+      "control": {
+        "tactic": "exact @ByteArray.size_empty",
+        "status": "verified",
+        "ms": 417.4,
+        "axioms": [
+          "propext"
+        ],
+        "sourceHash": "bf1b73f1b6ccb146a2edda5c61b339eacbba4bdbc15549d51e67455d32433786",
+        "diagnostic": "'neo_fresh_task' depends on axioms: [propext]"
+      },
+      "attempts": [
+        {
+          "tactic": "rfl",
+          "status": "verified",
+          "ms": 457.5,
+          "axioms": [],
+          "sourceHash": "264b65f130ee50c63de5eee62cc68c7319a8a42b37845f97a3ae660d4d14ebb0",
+          "diagnostic": "'neo_fresh_task' does not depend on any axioms"
+        },
+        {
+          "tactic": "simp",
+          "status": "verified",
+          "ms": 527,
+          "axioms": [
+            "propext"
+          ],
+          "sourceHash": "bdff7272dbd6158a31cfef761894222262d5372201d4b80217c4a85dc6fd131a",
+          "diagnostic": "'neo_fresh_task' depends on axioms: [propext]"
+        },
+        {
+          "tactic": "intros; omega",
+          "status": "rejected",
+          "ms": 523.5,
+          "axioms": [
+            "sorryAx"
+          ],
+          "sourceHash": "c7df2a2a0611910930140d99248fbcc66e42b77efa66cde9e8de10bebd1f6756",
+          "diagnostic": "/tmp/neo-fresh2/tmp8p866r4f/Task.lean:6:10: error: omega could not prove the goal:\na possible counterexample may satisfy the constraints\n  a ≥ 1\nwhere\n a := ↑ByteArray.empty.size\n'neo_fresh_task' depends on axioms: [sorryAx]"
+        },
+        {
+          "tactic": "decide",
+          "status": "verified",
+          "ms": 396.4,
+          "axioms": [],
+          "sourceHash": "101edd985d407710d8330f9df417a7cb637d7bbfcd1b725cd6a9563dda680a64",
+          "diagnostic": "'neo_fresh_task' does not depend on any axioms"
+        },
+        {
+          "tactic": "simp_all; omega",
+          "status": "rejected",
+          "ms": 467.5,
+          "axioms": [
+            "propext"
+          ],
+          "sourceHash": "514233af9407cb363024ecb1c8daded0b6e713c3dde0ea7665da8736f4879113",
+          "diagnostic": "/tmp/neo-fresh2/tmpc868rovp/Task.lean:6:12: error: No goals to be solved\n'neo_fresh_task' depends on axioms: [propext]"
+        },
+        {
+          "tactic": "exact?",
+          "status": "verified",
+          "ms": 1689.3,
+          "axioms": [
+            "propext"
+          ],
+          "sourceHash": "a330c4e7e2436eb7b6a6be7caec4d1f1b420b2dd52cf9636624f4a27dde3160f",
+          "diagnostic": "Try this:\n  [apply] exact ByteArray.size_empty\n'neo_fresh_task' depends on axioms: [propext]"
+        },
+        {
+          "tactic": "grind",
+          "status": "rejected",
+          "ms": 382.7,
+          "axioms": [
+            "sorryAx"
+          ],
+          "sourceHash": "7b8ffd9cd84b51294e0410a2218bce4b3dbe53d9d1f1db2cf4e555f63a4b379e",
+          "diagnostic": "/tmp/neo-fresh2/tmp4i_hfvno/Task.lean:6:2: error: `grind` has failed, use `+verbose` to obtain diagnostic information\n'neo_fresh_task' depends on axioms: [sorryAx]"
+        }
+      ],
+      "admitted": true
+    },
+    {
+      "id": "uint8-1",
+      "family": "UInt8",
+      "sourceDeclaration": "UInt8.toNat_lt",
+      "statement": "∀ n : UInt8, n.toNat < 2 ^ 8",
+      "control": {
+        "tactic": "exact @UInt8.toNat_lt",
+        "status": "verified",
+        "ms": 461.8,
+        "axioms": [],
+        "sourceHash": "84f53fcd96365a52e521255747c9f1267b5a2ee9394265c3591dc5342ee0d69b",
+        "diagnostic": "'neo_fresh_task' does not depend on any axioms"
+      },
+      "attempts": [
+        {
+          "tactic": "rfl",
+          "status": "rejected",
+          "ms": 425.1,
+          "axioms": [
+            "sorryAx"
+          ],
+          "sourceHash": "c939a1ebb091365a6b5e47e575aa8eb24a8c2ed573eaa195276c0b04e345425d",
+          "diagnostic": "/tmp/neo-fresh2/tmp7nci3ss1/Task.lean:6:2: error: Tactic `rfl` failed: Expected the goal to be a binary relation\n\nHint: Reflexivity tactics can only be used on goals of the form `x ~ x` or `R x x`\n\n⊢ ∀ (n : UInt8), n.toNat < 2 ^ 8\n'neo_fresh_task' depends on axioms: [sorryAx]"
+        },
+        {
+          "tactic": "simp",
+          "status": "rejected",
+          "ms": 438.5,
+          "axioms": [
+            "sorryAx"
+          ],
+          "sourceHash": "5f4ec2770e25ead4d224f38a7b4dc4c424027942bd4261bf8c0a6f9ee8cc4bab",
+          "diagnostic": "/tmp/neo-fresh2/tmpva1_3e3s/Task.lean:5:57: error: unsolved goals\n⊢ ∀ (n : UInt8), n.toNat < 256\n'neo_fresh_task' depends on axioms: [sorryAx]"
+        },
+        {
+          "tactic": "intros; omega",
+          "status": "rejected",
+          "ms": 467.7,
+          "axioms": [
+            "sorryAx"
+          ],
+          "sourceHash": "4b4c3ff2f84c2d962ba807a69b89ab0666b500fba3525c5e7a19783feb7ea4ec",
+          "diagnostic": "/tmp/neo-fresh2/tmp_e8wyjx8/Task.lean:6:10: error: omega could not prove the goal:\na possible counterexample may satisfy the constraints\n  a ≥ 256\nwhere\n a := ↑n✝.toNat\n'neo_fresh_task' depends on axioms: [sorryAx]"
+        },
+        {
+          "tactic": "decide",
+          "status": "verified",
+          "ms": 538.9,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "sourceHash": "c0723e1dcf8bdc83f5482ed3b550187f972ccad24ab7527c0def0c950de038f6",
+          "diagnostic": "'neo_fresh_task' depends on axioms: [propext, Classical.choice, Quot.sound]"
+        },
+        {
+          "tactic": "simp_all; omega",
+          "status": "rejected",
+          "ms": 381.1,
+          "axioms": [
+            "sorryAx"
+          ],
+          "sourceHash": "8e56ebc8af684ce0bb7d10273c81a08daf1035b168848df76bc86a8593060b86",
+          "diagnostic": "/tmp/neo-fresh2/tmp5i67b6fl/Task.lean:6:12: error: omega could not prove the goal:\na possible counterexample may satisfy the constraints\n  a ≥ 256\nwhere\n a := ↑n.toNat\n'neo_fresh_task' depends on axioms: [sorryAx]"
+        },
+        {
+          "tactic": "exact?",
+          "status": "verified",
+          "ms": 1769,
+          "axioms": [],
+          "sourceHash": "8674275b65f76997c69a81fbf033a1993e2e3595d6a6f8b25a2f91a9460d5bfe",
+          "diagnostic": "Try this:\n  [apply] exact fun n => UInt8.toNat_lt n\n'neo_fresh_task' does not depend on any axioms"
+        },
+        {
+          "tactic": "grind",
+          "status": "verified",
+          "ms": 391,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "sourceHash": "9eb635c5aa80965f901d355a4c8a5922535a27c1a4b600f0f8cbeb605189b7b0",
+          "diagnostic": "'neo_fresh_task' depends on axioms: [propext, Classical.choice, Quot.sound]"
+        }
+      ],
+      "admitted": true
+    },
+    {
+      "id": "uint8-2",
+      "family": "UInt8",
+      "sourceDeclaration": "UInt8.toNat_add",
+      "statement": "∀ a b : UInt8, (a + b).toNat = (a.toNat + b.toNat) % 2 ^ 8",
+      "control": {
+        "tactic": "exact @UInt8.toNat_add",
+        "status": "verified",
+        "ms": 488.1,
+        "axioms": [],
+        "sourceHash": "a2e38b3f4e96fb716fa7e8cd6be1123f258cb3830e6fcf68edf824202b96d2b1",
+        "diagnostic": "'neo_fresh_task' does not depend on any axioms"
+      },
+      "attempts": [
+        {
+          "tactic": "rfl",
+          "status": "rejected",
+          "ms": 546.3,
+          "axioms": [
+            "sorryAx"
+          ],
+          "sourceHash": "bcbc196adba82b29cfbac3cc13135e9c9abf0a491a093cbff551fc48511ab45e",
+          "diagnostic": "/tmp/neo-fresh2/tmpx5_z959g/Task.lean:6:2: error: Tactic `rfl` failed: Expected the goal to be a binary relation\n\nHint: Reflexivity tactics can only be used on goals of the form `x ~ x` or `R x x`\n\n⊢ ∀ (a b : UInt8), (a + b).toNat = (a.toNat + b.toNat) % 2 ^ 8\n'neo_fresh_task' depends on axioms: [sorryAx]"
+        },
+        {
+          "tactic": "simp",
+          "status": "verified",
+          "ms": 451.6,
+          "axioms": [
+            "propext",
+            "Quot.sound"
+          ],
+          "sourceHash": "617eaa197b2fdaafd0b697d7bfb8732b62be8bedb38ab148a4e1155fa6f27154",
+          "diagnostic": "'neo_fresh_task' depends on axioms: [propext, Quot.sound]"
+        },
+        {
+          "tactic": "intros; omega",
+          "status": "rejected",
+          "ms": 482.9,
+          "axioms": [
+            "sorryAx"
+          ],
+          "sourceHash": "68faaa8f5c4ba35fa1a5b40b8c6becdcea0317a40cb901bc37353d8af5f50e7b",
+          "diagnostic": "/tmp/neo-fresh2/tmphl0qikm0/Task.lean:6:10: error: omega could not prove the goal:\na possible counterexample may satisfy the constraints\n  d ≥ 0\n  b ≥ 0\n  a ≥ 0\n  0 ≤ a + b - 256*c ≤ 255\n  a + b - 256*c - d ≥ 1\nwhere\n a := ↑a✝¹.toNat\n b := ↑b✝.toNat\n c := ↑(a✝¹.toNat + b✝.toNat) / 256\n d := ↑(a✝¹ + b✝).toNat\n'neo_fresh_task' depends on axioms: [sorryAx]"
+        },
+        {
+          "tactic": "decide",
+          "status": "rejected",
+          "ms": 8812,
+          "axioms": [
+            "sorryAx"
+          ],
+          "sourceHash": "63736958ac0a9cfd998bb96aec59d39cdec981364207015075d44e3470618978",
+          "diagnostic": "/tmp/neo-fresh2/tmpjr5etruh/Task.lean:6:2: error: (deterministic) timeout at `whnf`, maximum number of heartbeats (100000) has been reached\n\nNote: Use `set_option maxHeartbeats <num>` to set the limit.\n\nHint: Additional diagnostic information may be available using the `set_option diagnostics true` command.\n'neo_fresh_task' depends on axioms: [sorryAx]"
+        },
+        {
+          "tactic": "simp_all; omega",
+          "status": "rejected",
+          "ms": 399.1,
+          "axioms": [
+            "propext",
+            "Quot.sound"
+          ],
+          "sourceHash": "6947d8d49817aa9aed903fd364c01d4c8e69253204b1b576fd015654f5c06e99",
+          "diagnostic": "/tmp/neo-fresh2/tmp1xvjob2m/Task.lean:6:12: error: No goals to be solved\n'neo_fresh_task' depends on axioms: [propext, Quot.sound]"
+        },
+        {
+          "tactic": "exact?",
+          "status": "verified",
+          "ms": 1358,
+          "axioms": [],
+          "sourceHash": "c6f436f49b8a6c3565c1e487af482e6c545d8d765539a439c86c22f99ec230e1",
+          "diagnostic": "Try this:\n  [apply] exact fun a b => UInt8.toNat_add a b\n'neo_fresh_task' does not depend on any axioms"
+        },
+        {
+          "tactic": "grind",
+          "status": "verified",
+          "ms": 450.4,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "sourceHash": "0e10e6252e6022ceb9aa01d1e10617c8418966757536ba0b1784c973afdebbd1",
+          "diagnostic": "'neo_fresh_task' depends on axioms: [propext, Classical.choice, Quot.sound]"
+        }
+      ],
+      "admitted": true
+    },
+    {
+      "id": "uint8-3",
+      "family": "UInt8",
+      "sourceDeclaration": "UInt8.toNat_mul",
+      "statement": "∀ a b : UInt8, (a * b).toNat = a.toNat * b.toNat % 2 ^ 8",
+      "control": {
+        "tactic": "exact @UInt8.toNat_mul",
+        "status": "verified",
+        "ms": 414.4,
+        "axioms": [],
+        "sourceHash": "cf387339ac72a694f2ce1ccbca530071d7f79a8ab78d5afec62f3d6a4eb569cd",
+        "diagnostic": "'neo_fresh_task' does not depend on any axioms"
+      },
+      "attempts": [
+        {
+          "tactic": "rfl",
+          "status": "rejected",
+          "ms": 445.5,
+          "axioms": [
+            "sorryAx"
+          ],
+          "sourceHash": "16188871fdb819ae863824746a117eaeb569aa2c49b9270f13f7344c387898e6",
+          "diagnostic": "/tmp/neo-fresh2/tmpxa30uzxa/Task.lean:6:2: error: Tactic `rfl` failed: Expected the goal to be a binary relation\n\nHint: Reflexivity tactics can only be used on goals of the form `x ~ x` or `R x x`\n\n⊢ ∀ (a b : UInt8), (a * b).toNat = a.toNat * b.toNat % 2 ^ 8\n'neo_fresh_task' depends on axioms: [sorryAx]"
+        },
+        {
+          "tactic": "simp",
+          "status": "verified",
+          "ms": 437.4,
+          "axioms": [
+            "propext",
+            "Quot.sound"
+          ],
+          "sourceHash": "2ff15714e304d06ebbdce572731aacac451ce6ee9e63819a6e226f19063314ce",
+          "diagnostic": "'neo_fresh_task' depends on axioms: [propext, Quot.sound]"
+        },
+        {
+          "tactic": "intros; omega",
+          "status": "rejected",
+          "ms": 421,
+          "axioms": [
+            "sorryAx"
+          ],
+          "sourceHash": "afc2aa839060845c5cc381375aba6f46ac3a571e34c0d58bb47792f3d8127982",
+          "diagnostic": "/tmp/neo-fresh2/tmpffhskb_3/Task.lean:6:10: error: omega could not prove the goal:\na possible counterexample may satisfy the constraints\n  c ≥ 0\n  a ≥ 0\n  0 ≤ a - 256*b ≤ 255\n  a - 256*b - c ≥ 1\nwhere\n a := ↑a✝¹.toNat * ↑b✝.toNat\n b := ↑(a✝¹.toNat * b✝.toNat) / 256\n c := ↑(a✝¹ * b✝).toNat\n'neo_fresh_task' depends on axioms: [sorryAx]"
+        },
+        {
+          "tactic": "decide",
+          "status": "rejected",
+          "ms": 8825.5,
+          "axioms": [
+            "sorryAx"
+          ],
+          "sourceHash": "090c3f46182d2e432d169d0b34207de81b0a054aaa155c9b7b546cdfbe4bb6f3",
+          "diagnostic": "/tmp/neo-fresh2/tmprkkxtadv/Task.lean:6:2: error: (deterministic) timeout at `whnf`, maximum number of heartbeats (100000) has been reached\n\nNote: Use `set_option maxHeartbeats <num>` to set the limit.\n\nHint: Additional diagnostic information may be available using the `set_option diagnostics true` command.\n'neo_fresh_task' depends on axioms: [sorryAx]"
+        },
+        {
+          "tactic": "simp_all; omega",
+          "status": "rejected",
+          "ms": 502.9,
+          "axioms": [
+            "propext",
+            "Quot.sound"
+          ],
+          "sourceHash": "a544de70ecb157e4c31f857556612ba804bf5ef5b7647ffa0ac5644e64971d91",
+          "diagnostic": "/tmp/neo-fresh2/tmpxk2qfybu/Task.lean:6:12: error: No goals to be solved\n'neo_fresh_task' depends on axioms: [propext, Quot.sound]"
+        },
+        {
+          "tactic": "exact?",
+          "status": "verified",
+          "ms": 1556.8,
+          "axioms": [],
+          "sourceHash": "f5e888f3d65e170e99f821adcfa90f1696ea274d2ba2ca3d6d8e0df9839aee19",
+          "diagnostic": "Try this:\n  [apply] exact fun a b => UInt8.toNat_mul a b\n'neo_fresh_task' does not depend on any axioms"
+        },
+        {
+          "tactic": "grind",
+          "status": "verified",
+          "ms": 444.8,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "sourceHash": "2df38dc2c82959f1805224efeda1e52855dc8aee0640c7e57a923eb55fb43ab1",
+          "diagnostic": "'neo_fresh_task' depends on axioms: [propext, Classical.choice, Quot.sound]"
+        }
+      ],
+      "admitted": true
+    },
+    {
+      "id": "uint8-4",
+      "family": "UInt8",
+      "sourceDeclaration": "UInt8.toNat_div",
+      "statement": "∀ a b : UInt8, (a / b).toNat = a.toNat / b.toNat",
+      "control": {
+        "tactic": "exact @UInt8.toNat_div",
+        "status": "verified",
+        "ms": 364.9,
+        "axioms": [
+          "propext",
+          "Classical.choice"
+        ],
+        "sourceHash": "07e148229d22b8a23641ea29ba70bd1269166e06cca2a6bf2747e4d191f37880",
+        "diagnostic": "'neo_fresh_task' depends on axioms: [propext, Classical.choice]"
+      },
+      "attempts": [
+        {
+          "tactic": "rfl",
+          "status": "rejected",
+          "ms": 400.6,
+          "axioms": [
+            "propext",
+            "sorryAx",
+            "Classical.choice"
+          ],
+          "sourceHash": "f4381a76747c0120d5fcdb12c144f920e63e12788c1efe6dd041c06c56856b80",
+          "diagnostic": "/tmp/neo-fresh2/tmprd4ic4mz/Task.lean:6:2: error: Tactic `rfl` failed: Expected the goal to be a binary relation\n\nHint: Reflexivity tactics can only be used on goals of the form `x ~ x` or `R x x`\n\n⊢ ∀ (a b : UInt8), (a / b).toNat = a.toNat / b.toNat\n'neo_fresh_task' depends on axioms: [propext, sorryAx, Classical.choice]"
+        },
+        {
+          "tactic": "simp",
+          "status": "verified",
+          "ms": 453.4,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "sourceHash": "02e8741b5b6b54a8528ae6628a2a0dafc1d3711d9091ab5e316ebdb9fa52d406",
+          "diagnostic": "'neo_fresh_task' depends on axioms: [propext, Classical.choice, Quot.sound]"
+        },
+        {
+          "tactic": "intros; omega",
+          "status": "rejected",
+          "ms": 400,
+          "axioms": [
+            "propext",
+            "sorryAx",
+            "Classical.choice"
+          ],
+          "sourceHash": "66ffac48ddf94322000b13762412d87a32cacad00f05c838aad8d4ec83d9391c",
+          "diagnostic": "/tmp/neo-fresh2/tmppnxox7yh/Task.lean:6:10: error: omega could not prove the goal:\na possible counterexample may satisfy the constraints\n  b ≥ 0\n  a - b ≥ 1\nwhere\n a := ↑a✝¹.toNat / ↑b✝.toNat\n b := ↑(a✝¹ / b✝).toNat\n'neo_fresh_task' depends on axioms: [propext, sorryAx, Classical.choice]"
+        },
+        {
+          "tactic": "decide",
+          "status": "rejected",
+          "ms": 8218.8,
+          "axioms": [
+            "propext",
+            "sorryAx",
+            "Classical.choice"
+          ],
+          "sourceHash": "b4670c8f2f436dffd93e8c9e862ee2b3bb200e7b658781c41b7f1694a0021541",
+          "diagnostic": "/tmp/neo-fresh2/tmp5sg61cpy/Task.lean:6:2: error: (deterministic) timeout at `whnf`, maximum number of heartbeats (100000) has been reached\n\nNote: Use `set_option maxHeartbeats <num>` to set the limit.\n\nHint: Additional diagnostic information may be available using the `set_option diagnostics true` command.\n'neo_fresh_task' depends on axioms: [propext, sorryAx, Classical.choice]"
+        },
+        {
+          "tactic": "simp_all; omega",
+          "status": "rejected",
+          "ms": 439.4,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "sourceHash": "99ff2ebecb1fbe06c23d1c52f6c1ce7eec5ef5875e6fc0c50917cccbe401190e",
+          "diagnostic": "/tmp/neo-fresh2/tmpvy5dby4y/Task.lean:6:12: error: No goals to be solved\n'neo_fresh_task' depends on axioms: [propext, Classical.choice, Quot.sound]"
+        },
+        {
+          "tactic": "exact?",
+          "status": "verified",
+          "ms": 1539.4,
+          "axioms": [
+            "propext",
+            "Classical.choice"
+          ],
+          "sourceHash": "095376ff2061a15ed5ac132d0e49b46e0830ff0778dc05cba81c2a6fb47b5042",
+          "diagnostic": "Try this:\n  [apply] exact fun a b => UInt8.toNat_div a b\n'neo_fresh_task' depends on axioms: [propext, Classical.choice]"
+        },
+        {
+          "tactic": "grind",
+          "status": "verified",
+          "ms": 598.4,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "sourceHash": "765234f3638d586f53b0cb2f2e7e224ed01f0061eb8d5cd80daaf9f7c50f5d01",
+          "diagnostic": "'neo_fresh_task' depends on axioms: [propext, Classical.choice, Quot.sound]"
+        }
+      ],
+      "admitted": true
+    },
+    {
+      "id": "uint8-5",
+      "family": "UInt8",
+      "sourceDeclaration": "UInt8.toNat_mod",
+      "statement": "∀ a b : UInt8, (a % b).toNat = a.toNat % b.toNat",
+      "control": {
+        "tactic": "exact @UInt8.toNat_mod",
+        "status": "verified",
+        "ms": 439.9,
+        "axioms": [
+          "propext"
+        ],
+        "sourceHash": "b0aceb7d7ef214111b11e95c820da7ce380a29c6dc82a9997c09c370c52fc9f0",
+        "diagnostic": "'neo_fresh_task' depends on axioms: [propext]"
+      },
+      "attempts": [
+        {
+          "tactic": "rfl",
+          "status": "rejected",
+          "ms": 504.1,
+          "axioms": [
+            "propext",
+            "sorryAx"
+          ],
+          "sourceHash": "ec7e986ceeb9385b442c6529e62ef238a51c9cd87ac6f13fb521da18c9e46bf6",
+          "diagnostic": "/tmp/neo-fresh2/tmp68ld3w_2/Task.lean:6:2: error: Tactic `rfl` failed: Expected the goal to be a binary relation\n\nHint: Reflexivity tactics can only be used on goals of the form `x ~ x` or `R x x`\n\n⊢ ∀ (a b : UInt8), (a % b).toNat = a.toNat % b.toNat\n'neo_fresh_task' depends on axioms: [propext, sorryAx]"
+        },
+        {
+          "tactic": "simp",
+          "status": "verified",
+          "ms": 411.8,
+          "axioms": [
+            "propext",
+            "Quot.sound"
+          ],
+          "sourceHash": "89a22222c59262903db1af4deeb651845311dc14ea7d93645cc55aa0f67da4fc",
+          "diagnostic": "'neo_fresh_task' depends on axioms: [propext, Quot.sound]"
+        },
+        {
+          "tactic": "intros; omega",
+          "status": "rejected",
+          "ms": 408,
+          "axioms": [
+            "propext",
+            "sorryAx"
+          ],
+          "sourceHash": "2d16577ee53033d797c6241a894f74d95a0f2d00af3e5e1437875ae6761c70a7",
+          "diagnostic": "/tmp/neo-fresh2/tmppu5c060o/Task.lean:6:10: error: omega could not prove the goal:\na possible counterexample may satisfy the constraints\n  b ≥ 0\n  a ≥ 0\n  a - b ≥ 1\nwhere\n a := ↑a✝¹.toNat % ↑b✝.toNat\n b := ↑(a✝¹ % b✝).toNat\n'neo_fresh_task' depends on axioms: [propext, sorryAx]"
+        },
+        {
+          "tactic": "decide",
+          "status": "rejected",
+          "ms": 8638.5,
+          "axioms": [
+            "propext",
+            "sorryAx"
+          ],
+          "sourceHash": "aa0e028d0f264b2498e38c3a6a966b372f54f0ad0a251868f1d55c8e2cea387d",
+          "diagnostic": "/tmp/neo-fresh2/tmpdfw99bx1/Task.lean:6:2: error: (deterministic) timeout at `whnf`, maximum number of heartbeats (100000) has been reached\n\nNote: Use `set_option maxHeartbeats <num>` to set the limit.\n\nHint: Additional diagnostic information may be available using the `set_option diagnostics true` command.\n'neo_fresh_task' depends on axioms: [propext, sorryAx]"
+        },
+        {
+          "tactic": "simp_all; omega",
+          "status": "rejected",
+          "ms": 446.9,
+          "axioms": [
+            "propext",
+            "Quot.sound"
+          ],
+          "sourceHash": "2d82d782425aacc27a91a3bd9dfa340e3505e1469e8a54df2bab411b080acbb8",
+          "diagnostic": "/tmp/neo-fresh2/tmpcr0ud3vm/Task.lean:6:12: error: No goals to be solved\n'neo_fresh_task' depends on axioms: [propext, Quot.sound]"
+        },
+        {
+          "tactic": "exact?",
+          "status": "verified",
+          "ms": 1607.9,
+          "axioms": [
+            "propext"
+          ],
+          "sourceHash": "b2b74438d7c3b9fa4e98db68969f82ca762e15adb6012d2239fb77e963e405fb",
+          "diagnostic": "Try this:\n  [apply] exact fun a b => UInt8.toNat_mod a b\n'neo_fresh_task' depends on axioms: [propext]"
+        },
+        {
+          "tactic": "grind",
+          "status": "verified",
+          "ms": 411.6,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "sourceHash": "c3a2485e134d0dbeb566648d1a9952df7139bda0f18867b89614b4f3cd000df9",
+          "diagnostic": "'neo_fresh_task' depends on axioms: [propext, Classical.choice, Quot.sound]"
+        }
+      ],
+      "admitted": true
+    }
+  ]
+}

@@ -1,0 +1,410 @@
+{
+  "baselineQuality": {
+    "header": 6,
+    "hero": -98.1875,
+    "gap": 6,
+    "artWidth": 354.1875,
+    "artHeight": 256,
+    "artFit": "contain",
+    "artRadius": 18,
+    "research": 38.772681451612904,
+    "filteredWidth": 384.625,
+    "sectionWidth": 992,
+    "filteredLeft": 607.375,
+    "quote": -1119.890625,
+    "labelGap": 393,
+    "actionGap": 750.890625,
+    "width": 1280
+  },
+  "author": "Uncle Ted.",
+  "engine": "158.0.8127.0",
+  "sourceSha": "f59af7e258b9d3f2f86bff4f58f249ee7bd6e27b6106b75d2834a87ead244ea6",
+  "priorSha": "92e177bfd8aabac46426b072e7144f0f6216d3be86a0ebbe8d164f0ee00f18db",
+  "baseline": {
+    "pass": true,
+    "failed": [],
+    "worstMobile": 766.89,
+    "minContrast": 9.749,
+    "maxOverflow": 0,
+    "minTarget": 44
+  },
+  "baselineExtra": {
+    "pass": true,
+    "failed": [],
+    "worstMobile": 668.2,
+    "minContrast": 9.749,
+    "maxOverflow": 0,
+    "minTarget": 44
+  },
+  "families": [
+    {
+      "id": "header",
+      "selected": "header-05"
+    },
+    {
+      "id": "hero",
+      "selected": "hero-01"
+    },
+    {
+      "id": "research",
+      "selected": "research-01"
+    },
+    {
+      "id": "quote",
+      "selected": "quote-07"
+    }
+  ],
+  "candidateCount": 40,
+  "eligibleCandidates": 37,
+  "gatePassingCandidates": 40,
+  "compositions": [
+    {
+      "id": "all",
+      "parts": [
+        "header-05",
+        "hero-01",
+        "research-01",
+        "quote-07"
+      ],
+      "eligible": true,
+      "result": {
+        "pass": true,
+        "failed": [],
+        "worstMobile": 766.89,
+        "minContrast": 9.749,
+        "maxOverflow": 0,
+        "minTarget": 44
+      },
+      "extra": {
+        "pass": true,
+        "failed": [],
+        "worstMobile": 668.2,
+        "minContrast": 9.749,
+        "maxOverflow": 0,
+        "minTarget": 44
+      },
+      "quality": {
+        "header": 12,
+        "hero": 0,
+        "gap": 12,
+        "artWidth": 256,
+        "artHeight": 256,
+        "artFit": "contain",
+        "artRadius": 0,
+        "research": 100,
+        "filteredWidth": 992,
+        "sectionWidth": 992,
+        "filteredLeft": 0,
+        "quote": 0,
+        "labelGap": 12,
+        "actionGap": 12,
+        "width": 1280
+      },
+      "score": 1285.305443548387
+    },
+    {
+      "id": "single-header-05",
+      "parts": [
+        "header-05"
+      ],
+      "eligible": true,
+      "result": {
+        "pass": true,
+        "failed": [],
+        "worstMobile": 766.89,
+        "minContrast": 9.749,
+        "maxOverflow": 0,
+        "minTarget": 44
+      },
+      "extra": {
+        "pass": true,
+        "failed": [],
+        "worstMobile": 668.2,
+        "minContrast": 9.749,
+        "maxOverflow": 0,
+        "minTarget": 44
+      },
+      "quality": {
+        "header": 12,
+        "hero": -98.1875,
+        "gap": 12,
+        "artWidth": 354.1875,
+        "artHeight": 256,
+        "artFit": "contain",
+        "artRadius": 18,
+        "research": 38.772681451612904,
+        "filteredWidth": 384.625,
+        "sectionWidth": 992,
+        "filteredLeft": 607.375,
+        "quote": -1119.890625,
+        "labelGap": 393,
+        "actionGap": 750.890625,
+        "width": 1280
+      },
+      "score": 6
+    },
+    {
+      "id": "single-hero-01",
+      "parts": [
+        "hero-01"
+      ],
+      "eligible": true,
+      "result": {
+        "pass": true,
+        "failed": [],
+        "worstMobile": 766.89,
+        "minContrast": 9.749,
+        "maxOverflow": 0,
+        "minTarget": 44
+      },
+      "extra": {
+        "pass": true,
+        "failed": [],
+        "worstMobile": 668.2,
+        "minContrast": 9.749,
+        "maxOverflow": 0,
+        "minTarget": 44
+      },
+      "quality": {
+        "header": 6,
+        "hero": 0,
+        "gap": 6,
+        "artWidth": 256,
+        "artHeight": 256,
+        "artFit": "contain",
+        "artRadius": 0,
+        "research": 38.772681451612904,
+        "filteredWidth": 384.625,
+        "sectionWidth": 992,
+        "filteredLeft": 607.375,
+        "quote": -1119.890625,
+        "labelGap": 393,
+        "actionGap": 750.890625,
+        "width": 1280
+      },
+      "score": 98.1875
+    },
+    {
+      "id": "single-research-01",
+      "parts": [
+        "research-01"
+      ],
+      "eligible": true,
+      "result": {
+        "pass": true,
+        "failed": [],
+        "worstMobile": 766.89,
+        "minContrast": 9.749,
+        "maxOverflow": 0,
+        "minTarget": 44
+      },
+      "extra": {
+        "pass": true,
+        "failed": [],
+        "worstMobile": 668.2,
+        "minContrast": 9.749,
+        "maxOverflow": 0,
+        "minTarget": 44
+      },
+      "quality": {
+        "header": 6,
+        "hero": -98.1875,
+        "gap": 6,
+        "artWidth": 354.1875,
+        "artHeight": 256,
+        "artFit": "contain",
+        "artRadius": 18,
+        "research": 100,
+        "filteredWidth": 992,
+        "sectionWidth": 992,
+        "filteredLeft": 0,
+        "quote": -1119.890625,
+        "labelGap": 393,
+        "actionGap": 750.890625,
+        "width": 1280
+      },
+      "score": 61.227318548387096
+    },
+    {
+      "id": "single-quote-07",
+      "parts": [
+        "quote-07"
+      ],
+      "eligible": true,
+      "result": {
+        "pass": true,
+        "failed": [],
+        "worstMobile": 766.89,
+        "minContrast": 9.749,
+        "maxOverflow": 0,
+        "minTarget": 44
+      },
+      "extra": {
+        "pass": true,
+        "failed": [],
+        "worstMobile": 668.2,
+        "minContrast": 9.749,
+        "maxOverflow": 0,
+        "minTarget": 44
+      },
+      "quality": {
+        "header": 6,
+        "hero": -98.1875,
+        "gap": 6,
+        "artWidth": 354.1875,
+        "artHeight": 256,
+        "artFit": "contain",
+        "artRadius": 18,
+        "research": 38.772681451612904,
+        "filteredWidth": 384.625,
+        "sectionWidth": 992,
+        "filteredLeft": 607.375,
+        "quote": 0,
+        "labelGap": 12,
+        "actionGap": 12,
+        "width": 1280
+      },
+      "score": 1119.890625
+    },
+    {
+      "id": "research-quote",
+      "parts": [
+        "research-01",
+        "quote-07"
+      ],
+      "eligible": true,
+      "result": {
+        "pass": true,
+        "failed": [],
+        "worstMobile": 766.89,
+        "minContrast": 9.749,
+        "maxOverflow": 0,
+        "minTarget": 44
+      },
+      "extra": {
+        "pass": true,
+        "failed": [],
+        "worstMobile": 668.2,
+        "minContrast": 9.749,
+        "maxOverflow": 0,
+        "minTarget": 44
+      },
+      "quality": {
+        "header": 6,
+        "hero": -98.1875,
+        "gap": 6,
+        "artWidth": 354.1875,
+        "artHeight": 256,
+        "artFit": "contain",
+        "artRadius": 18,
+        "research": 100,
+        "filteredWidth": 992,
+        "sectionWidth": 992,
+        "filteredLeft": 0,
+        "quote": 0,
+        "labelGap": 12,
+        "actionGap": 12,
+        "width": 1280
+      },
+      "score": 1181.117943548387
+    }
+  ],
+  "winner": "all",
+  "networkRequests": 0,
+  "finalQuality": {
+    "header": 12,
+    "hero": 0,
+    "gap": 12,
+    "artWidth": 256,
+    "artHeight": 256,
+    "artFit": "contain",
+    "artRadius": 0,
+    "research": 100,
+    "filteredWidth": 992,
+    "sectionWidth": 992,
+    "filteredLeft": 0,
+    "quote": 0,
+    "labelGap": 12,
+    "actionGap": 12,
+    "width": 1280
+  },
+  "final": {
+    "pass": true,
+    "failed": [],
+    "worstMobile": 766.89,
+    "minContrast": 9.749,
+    "maxOverflow": 0,
+    "minTarget": 44
+  },
+  "extra": {
+    "pass": true,
+    "failed": [],
+    "worstMobile": 668.2,
+    "minContrast": 9.749,
+    "maxOverflow": 0,
+    "minTarget": 44
+  },
+  "championSha": "de490a8ef491217a7ce0004123d5d12ef7e3bdb37258bb5ca7d030a923bdf098",
+  "screenshots": [
+    {
+      "path": "before-home-390.png",
+      "sha256": "04c05aefbeb543bea5b41f6d8a1fda4aa74ff12dfd3563ea4f6d142c22566bef",
+      "bytes": 58450
+    },
+    {
+      "path": "after-home-390.png",
+      "sha256": "04c05aefbeb543bea5b41f6d8a1fda4aa74ff12dfd3563ea4f6d142c22566bef",
+      "bytes": 58450
+    },
+    {
+      "path": "before-home-1440.png",
+      "sha256": "b792c4ffcb56b26b1deb7d016b9670a254b0bd0816a8f450b4b4e884dad513a8",
+      "bytes": 71913
+    },
+    {
+      "path": "after-home-1440.png",
+      "sha256": "159f56e21ad0024e5ab375d3c30e6fcc1a444f65366a44a92626575418c9f487",
+      "bytes": 71232
+    },
+    {
+      "path": "before-research-390.png",
+      "sha256": "6fd97afbe11076ba540d37ad7b33dcaaa20ae6913c44250310735f73e9eb588d",
+      "bytes": 48155
+    },
+    {
+      "path": "after-research-390.png",
+      "sha256": "6fd97afbe11076ba540d37ad7b33dcaaa20ae6913c44250310735f73e9eb588d",
+      "bytes": 48155
+    },
+    {
+      "path": "before-research-1440.png",
+      "sha256": "cbf29e6383dd099785302b37e6907170ebe5b2394ae42ca9fffb0d5f6946a5e0",
+      "bytes": 50805
+    },
+    {
+      "path": "after-research-1440.png",
+      "sha256": "5914914eb5dad847e7bbe878b1918ee6a0d5dbbd79cda86a09a97b9d82ebc043",
+      "bytes": 50829
+    },
+    {
+      "path": "before-quote-390.png",
+      "sha256": "d4dbe3ef679319136b364fde000b1e1f3e6bc110a73b2ca6e41dcaf2bd3f0801",
+      "bytes": 42300
+    },
+    {
+      "path": "after-quote-390.png",
+      "sha256": "d4dbe3ef679319136b364fde000b1e1f3e6bc110a73b2ca6e41dcaf2bd3f0801",
+      "bytes": 42300
+    },
+    {
+      "path": "before-quote-1440.png",
+      "sha256": "00875c9401957a6db8baf01829224cdc7cbe2f096e52ce1ca7c8aeaa266da75c",
+      "bytes": 45979
+    },
+    {
+      "path": "after-quote-1440.png",
+      "sha256": "656f5560a9956ca0cb4e0e5032b0747773d68bc22f46fddac633b9e469aa53d5",
+      "bytes": 45815
+    }
+  ]
+}

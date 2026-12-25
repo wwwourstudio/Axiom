@@ -1,0 +1,16 @@
+{
+  "id": "R-HIDDEN-CENTER-D2",
+  "events": [
+    {
+      "event": "dispatched",
+      "worker": "workbench_checkpoint",
+      "action": 105,
+      "rank": 3
+    }
+  ],
+  "status": "dispatched",
+  "checkpoint_sha256": "835165a7088de4a6236f6bb8d33e7ccd11458e2a3d8f59a9ea30bdeeb4f89d81",
+  "recorded_utc_approx": "2026-12-25T05:36:00Z",
+  "local_replay_pending": true,
+  "context": "Mac offline after 16 folders verified; these are per-instance durable offline events, not claim local state was updated."
+}

@@ -1,0 +1,15 @@
+{
+  "id": "R-MARKED-TRANSPORT-D2",
+  "events": [
+    {
+      "event": "result_reported",
+      "commit": "36f7cdcc2996632ecd86735955b9fc8737c8a76e",
+      "scope": "actual protected mark ratio and local exterior source conditional transport; true posterior temporal covariance red"
+    }
+  ],
+  "status": "result_reported",
+  "checkpoint_sha256": "835165a7088de4a6236f6bb8d33e7ccd11458e2a3d8f59a9ea30bdeeb4f89d81",
+  "recorded_utc_approx": "2026-12-25T05:36:00Z",
+  "local_replay_pending": true,
+  "context": "Mac offline after 16 folders verified; these are per-instance durable offline events, not claim local state was updated."
+}

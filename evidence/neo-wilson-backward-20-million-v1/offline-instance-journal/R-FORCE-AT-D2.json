@@ -1,0 +1,15 @@
+{
+  "id": "R-FORCE-AT-D2",
+  "events": [
+    {
+      "event": "result_reported",
+      "commit": "1c0e87319dabd72ef934ffc741a0055ee19a8567",
+      "scope": "actual strong-coupling free-link AT β<1/18; gauge/center/hypercubic invariant latent mixture countermodel, not Wilson; weak coupling red"
+    }
+  ],
+  "status": "result_reported",
+  "checkpoint_sha256": "835165a7088de4a6236f6bb8d33e7ccd11458e2a3d8f59a9ea30bdeeb4f89d81",
+  "recorded_utc_approx": "2026-12-25T05:36:00Z",
+  "local_replay_pending": true,
+  "context": "Mac offline after 16 folders verified; these are per-instance durable offline events, not claim local state was updated."
+}

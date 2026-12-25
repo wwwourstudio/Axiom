@@ -1,0 +1,20 @@
+{
+  "id": "R-MARKED-TRANSPORT-D1",
+  "events": [
+    {
+      "event": "result_reported",
+      "commit": "4eb6e51d664e8d0dd63b4e5ce7b0aec6a92d4b93",
+      "scope": "actual conditional SU2 temporal trajectory TV≤tanh β; conditional physical exponent under stated β(a) rate; no total covariance decay"
+    },
+    {
+      "event": "accepted_scope",
+      "reviewer": "chip_capacity",
+      "scope": "parent reports independent checker accepted conditional core; no full uniform physical covariance"
+    }
+  ],
+  "status": "accepted_scope",
+  "checkpoint_sha256": "835165a7088de4a6236f6bb8d33e7ccd11458e2a3d8f59a9ea30bdeeb4f89d81",
+  "recorded_utc_approx": "2026-12-25T05:36:00Z",
+  "local_replay_pending": true,
+  "context": "Mac offline after 16 folders verified; these are per-instance durable offline events, not claim local state was updated."
+}

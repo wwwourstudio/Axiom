@@ -1,0 +1,13 @@
+{
+  "author": "Uncle Ted.",
+  "device": "Apple M1, 8 GPU cores, 8 GB unified memory",
+  "logical_candidates": 1000000,
+  "paths_scored": 2000000,
+  "exact_cpu_gpu_mismatches": 0,
+  "checksum": 2043455708,
+  "gpu_command_buffer_median_ms": 1.7130000051110983,
+  "gpu_dispatch_end_to_end_median_ms": 2.021167,
+  "cpu_single_thread_ms": 11.251459,
+  "speedup_vs_single_thread": 5.566813133204728,
+  "scope": "synthetic 128×128 L-route prefix-sum path scoring, not full benchmark routing; five warm GPU samples, one CPU pass"
+}

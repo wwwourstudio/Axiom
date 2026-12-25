@@ -1,0 +1,130 @@
+{
+  "author": "Uncle Ted.",
+  "hardware": "arm64",
+  "python": "3.12.16",
+  "numpy": "2.5.5",
+  "source": "Deterministic original raster UI fixtures; no Awwwards assets, screenshots, code, or outside data.",
+  "imageShape": [
+    64,
+    96,
+    3
+  ],
+  "targetEmbedding": "8x8 patches each pooled RGB + luminance std (fixed encoder)",
+  "maskedCells": 25,
+  "samples": {
+    "train": 1200,
+    "validation": 240,
+    "frozenLayoutFamilyHoldout": 320
+  },
+  "trainFamilies": [
+    "center_hero",
+    "split_hero",
+    "left_rail",
+    "editorial",
+    "card_catalog",
+    "dashboard"
+  ],
+  "heldOutFamilies": [
+    "form_preview",
+    "timeline_story"
+  ],
+  "seeds": {
+    "train": 71,
+    "validation": 83,
+    "holdout": 97,
+    "model": 15391
+  },
+  "uniqueRasterHashes": 1760,
+  "holdoutRasterOverlap": 0,
+  "params": 21028,
+  "adamUpdates": 1440,
+  "epochs": 60,
+  "selectedEpoch": 59,
+  "metricsMaskedEmbeddingMSE": {
+    "train": {
+      "beforeTraining": 0.2754039764404297,
+      "trained": 0.0021576450672000647,
+      "trainingMeanBaseline": 0.06446411460638046,
+      "visibleLocalInterpolationBaseline": 0.012678624841783464,
+      "perFamily": {
+        "card_catalog": {
+          "trained": 0.001962732058018446,
+          "visibleLocalInterpolationBaseline": 0.009493258650001097
+        },
+        "center_hero": {
+          "trained": 0.0017478626687079668,
+          "visibleLocalInterpolationBaseline": 0.014303522667190179
+        },
+        "dashboard": {
+          "trained": 0.00181716273073107,
+          "visibleLocalInterpolationBaseline": 0.012300393406265247
+        },
+        "editorial": {
+          "trained": 0.0028780822176486254,
+          "visibleLocalInterpolationBaseline": 0.013953431805261653
+        },
+        "left_rail": {
+          "trained": 0.002126659033820033,
+          "visibleLocalInterpolationBaseline": 0.011638303374707828
+        },
+        "split_hero": {
+          "trained": 0.002413371577858925,
+          "visibleLocalInterpolationBaseline": 0.014382839147274779
+        }
+      }
+    },
+    "validation": {
+      "beforeTraining": 0.28431564569473267,
+      "trained": 0.0030423456337302923,
+      "trainingMeanBaseline": 0.0654425323009491,
+      "visibleLocalInterpolationBaseline": 0.012549136693371108,
+      "perFamily": {
+        "card_catalog": {
+          "trained": 0.002833237638697028,
+          "visibleLocalInterpolationBaseline": 0.009694628071094273
+        },
+        "center_hero": {
+          "trained": 0.0025455544237047434,
+          "visibleLocalInterpolationBaseline": 0.013749644523204136
+        },
+        "dashboard": {
+          "trained": 0.0026308875530958176,
+          "visibleLocalInterpolationBaseline": 0.012148812534329298
+        },
+        "editorial": {
+          "trained": 0.003780469996854663,
+          "visibleLocalInterpolationBaseline": 0.014675351209271237
+        },
+        "left_rail": {
+          "trained": 0.0029540781397372484,
+          "visibleLocalInterpolationBaseline": 0.010810501192476328
+        },
+        "split_hero": {
+          "trained": 0.003509849077090621,
+          "visibleLocalInterpolationBaseline": 0.014215882629851382
+        }
+      }
+    },
+    "holdout": {
+      "beforeTraining": 0.25789299607276917,
+      "trained": 0.012780839577317238,
+      "trainingMeanBaseline": 0.0697728842496872,
+      "visibleLocalInterpolationBaseline": 0.011037161473207092,
+      "perFamily": {
+        "form_preview": {
+          "trained": 0.01370666641741991,
+          "visibleLocalInterpolationBaseline": 0.013294886930198693
+        },
+        "timeline_story": {
+          "trained": 0.01185501180589199,
+          "visibleLocalInterpolationBaseline": 0.00877943601621549
+        }
+      }
+    }
+  },
+  "weightArchiveBytes": 79013,
+  "weightArchiveSHA256": "641df818f8ffab4821f38464d901e5d8b7b5725910deaeb3ca0927f4b93c4654",
+  "checkpointReplayExact": true,
+  "seconds": 1.0024839580291882,
+  "limits": "Prediction of fixed visual feature embeddings, not original image pixel reconstruction or learned target encoder. Synthetic low-res UI mosaics use rectangles and typography strokes; no real-world browser layout, accessibility, visual quality, generalization to Awwwards, or production capability claims."
+}

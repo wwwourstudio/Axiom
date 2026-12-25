@@ -1,0 +1,111 @@
+{
+  "results": [
+    {
+      "question": "Four tables seat six people each. Can 23 people sit?",
+      "kind": "seating",
+      "lean": "(23 : Nat) \u2264 4 * 6",
+      "neoTactic": "grind",
+      "verified": true,
+      "status": "verified",
+      "answer": "Yes. There are 24 seats for 23 people.",
+      "audit": "'response' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "expected": "Yes. There are 24 seats for 23 people.",
+      "passed": true
+    },
+    {
+      "question": "Three tables seat eight people each. Can 25 people sit?",
+      "kind": "seating",
+      "lean": "\u00ac ((25 : Nat) \u2264 3 * 8)",
+      "neoTactic": "grind",
+      "verified": true,
+      "status": "verified",
+      "answer": "No. There are 24 seats for 25 people.",
+      "audit": "'response' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "expected": "No. There are 24 seats for 25 people.",
+      "passed": true
+    },
+    {
+      "question": "7 tables seat 9 people each. Can 63 people sit?",
+      "kind": "seating",
+      "lean": "(63 : Nat) \u2264 7 * 9",
+      "neoTactic": "grind",
+      "verified": true,
+      "status": "verified",
+      "answer": "Yes. There are 63 seats for 63 people.",
+      "audit": "'response' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "expected": "Yes. There are 63 seats for 63 people.",
+      "passed": true
+    },
+    {
+      "question": "Six boxes contain twelve items each. How many items are there?",
+      "kind": "total",
+      "lean": "(6 : Nat) * 12 = 72",
+      "neoTactic": "grind",
+      "verified": true,
+      "status": "verified",
+      "answer": "There are 72 items.",
+      "audit": "'response' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "expected": "There are 72 items.",
+      "passed": true
+    },
+    {
+      "question": "13 boxes contain 5 items each. How many items are there?",
+      "kind": "total",
+      "lean": "(13 : Nat) * 5 = 65",
+      "neoTactic": "grind",
+      "verified": true,
+      "status": "verified",
+      "answer": "There are 65 items.",
+      "audit": "'response' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "expected": "There are 65 items.",
+      "passed": true
+    },
+    {
+      "question": "There are 87 tickets, 39 are sold. How many remain?",
+      "kind": "remaining",
+      "lean": "(87 : Nat) - 39 = 48",
+      "neoTactic": "grind",
+      "verified": true,
+      "status": "verified",
+      "answer": "48 tickets remain.",
+      "audit": "'response' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "expected": "48 tickets remain.",
+      "passed": true
+    },
+    {
+      "question": "There are 20 tickets. 20 are sold. How many remain?",
+      "kind": "remaining",
+      "lean": "(20 : Nat) - 20 = 0",
+      "neoTactic": "grind",
+      "verified": true,
+      "status": "verified",
+      "answer": "0 tickets remain.",
+      "audit": "'response' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "expected": "0 tickets remain.",
+      "passed": true
+    },
+    {
+      "question": "What goes in a hot dog bun?",
+      "status": "unsupported",
+      "answer": "I need a different task specialist or more information.",
+      "expected": null,
+      "passed": true
+    },
+    {
+      "question": "Create an image of a garden.",
+      "status": "unsupported",
+      "answer": "I need a different task specialist or more information.",
+      "expected": null,
+      "passed": true
+    },
+    {
+      "question": "There are 8 tickets, 12 are sold. How many remain?",
+      "status": "unsupported",
+      "answer": "I need a different task specialist or more information.",
+      "expected": null,
+      "passed": true
+    }
+  ],
+  "verified": 7,
+  "correct": 10
+}

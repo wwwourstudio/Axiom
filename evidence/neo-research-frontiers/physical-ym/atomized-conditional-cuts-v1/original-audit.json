@@ -1,0 +1,139 @@
+{
+  "question_sha256": "9c92c65f209c84c5feeff6c98aa58cefd0d4d4821d85835b45c2f8382f10bbef",
+  "checkpoint_sha256": {
+    "teacher-checkpoint.json": "4d78593fa9b1851af418bf2c50d5bcfc4bfe8841e3396d09b805a3f3ae494565",
+    "heads.json": "d6d49848c573438edfbc6aaf28c2e3c6011b17ad170bfb3416c423596ee7c299",
+    "neo-visual-adapter.npz": "65811958fd2090b12f20293e90c6c1fd62114439e7e56b2b13874be790910d1c",
+    "neo_runtime.py": "9aae69118804c7e2abf73c41befbd09232214cf7747491fd17bcfb4e83611a2f"
+  },
+  "one_attempt_per_goal": true,
+  "admitted": 2,
+  "pass": 0,
+  "records": [
+    {
+      "name": "weaken_conductance",
+      "statement": "∀ c d : ℝ, d ≤ c → C.ProjectedConductance K c → C.ProjectedConductance K d",
+      "relevance": "A valid lower conductance certificate must monotonically weaken, on exact source predicate.",
+      "tactic": "grind",
+      "admitted": false,
+      "admit_audit": {
+        "code": 124,
+        "stdout": "",
+        "stderr": "45s timeout"
+      },
+      "native_result": {
+        "code": 125,
+        "stdout": "",
+        "stderr": "statement failed elaboration"
+      },
+      "axioms": null,
+      "pass": false
+    },
+    {
+      "name": "minorization_to_half_rate",
+      "statement": "∀ ε : ℝ, 0 < ε → (∀ A : Set I, 0 < cutMass C A → cutMass C A ≤ 1/2 → ε * cutMass C A * (1 - cutMass C A) ≤ cutFlow C K A) → C.ProjectedConductance K (ε / 2)",
+      "relevance": "A uniform product minorization (not proved for Wilson) gives a half-rate all-cut bound.",
+      "tactic": "grind",
+      "admitted": false,
+      "admit_audit": {
+        "code": 124,
+        "stdout": "",
+        "stderr": "45s timeout"
+      },
+      "native_result": {
+        "code": 125,
+        "stdout": "",
+        "stderr": "statement failed elaboration"
+      },
+      "axioms": null,
+      "pass": false
+    },
+    {
+      "name": "relative_flow_transfer",
+      "statement": "∀ c δ : ℝ, δ < c → C.ProjectedConductance K0 c → (∀ A : Set I, 0 < cutMass C A → cutMass C A ≤ 1/2 → cutFlow C K0 A - δ * cutMass C A ≤ cutFlow C K A) → 0 < c - δ ∧ C.ProjectedConductance K (c - δ)",
+      "relevance": "Reference-to-physical transfer with relative error proportional to each cut mass; absolute error cannot suffice for arbitrarily small cuts.",
+      "tactic": "grind",
+      "admitted": false,
+      "admit_audit": {
+        "code": 124,
+        "stdout": "",
+        "stderr": "45s timeout"
+      },
+      "native_result": {
+        "code": 125,
+        "stdout": "",
+        "stderr": "statement failed elaboration"
+      },
+      "axioms": null,
+      "pass": false
+    },
+    {
+      "name": "obstructed_cut",
+      "statement": "∀ (c : ℝ) (A : Set I), 0 < cutMass C A → cutMass C A ≤ 1/2 → cutFlow C K A < c * cutMass C A → ¬ C.ProjectedConductance K c",
+      "relevance": "Exact witness rejects a claimed uniform rate; helpful for certifying failing cut.",
+      "tactic": "grind",
+      "admitted": false,
+      "admit_audit": {
+        "code": 124,
+        "stdout": "",
+        "stderr": "45s timeout"
+      },
+      "native_result": {
+        "code": 125,
+        "stdout": "",
+        "stderr": "statement failed elaboration"
+      },
+      "axioms": null,
+      "pass": false
+    },
+    {
+      "name": "normalized_cut_rate",
+      "statement": "∀ (c : ℝ) (A : Set I), 0 < cutMass C A → cutMass C A ≤ 1/2 → C.ProjectedConductance K c → c ≤ cutFlow C K A / cutMass C A",
+      "relevance": "Converts actual projected-conductance bound to escape ratio with positive mass.",
+      "tactic": "grind",
+      "admitted": true,
+      "admit_audit": {
+        "code": 0,
+        "stdout": "∀ (c : ℝ) (A : Set I),\n  0 < cutMass C A → cutMass C A ≤ 1 / 2 → C.ProjectedConductance K c → c ≤ cutFlow C K A / cutMass C A : Prop\n",
+        "stderr": ""
+      },
+      "native_result": {
+        "code": 1,
+        "stdout": "<stdin>:14:158: error: `grind` has failed, use `+verbose` to obtain diagnostic information\n'NeoHeldoutWilson.normalized_cut_rate' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n",
+        "stderr": ""
+      },
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": false
+    },
+    {
+      "name": "within_coarse_absorption",
+      "statement": "∀ (V W Q c δ E : ℝ), V = W + Q → 0 ≤ Q → 0 ≤ δ → δ < c → c * V ≤ E + δ * W → 0 < c - δ ∧ (c - δ) * V ≤ E",
+      "relevance": "Scalar margin from total variance and energy domination in finite gluing; no physical energy comparison assumed proven.",
+      "tactic": "grind",
+      "admitted": true,
+      "admit_audit": {
+        "code": 0,
+        "stdout": "∀ (V W Q c δ E : ℝ), V = W + Q → 0 ≤ Q → 0 ≤ δ → δ < c → c * V ≤ E + δ * W → 0 < c - δ ∧ (c - δ) * V ≤ E : Prop\n",
+        "stderr": ""
+      },
+      "native_result": {
+        "code": 1,
+        "stdout": "<stdin>:14:146: error: `grind` has failed, use `+verbose` to obtain diagnostic information\n'NeoHeldoutWilson.within_coarse_absorption' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n",
+        "stderr": ""
+      },
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": false
+    }
+  ],
+  "scope": "Only explicit conditional consequences of source conductance and gluing predicates; no physical Wilson lower bound proved."
+}

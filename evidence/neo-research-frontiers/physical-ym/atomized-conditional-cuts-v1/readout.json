@@ -1,0 +1,623 @@
+{
+  "model_parameters": 1542,
+  "updates": 400,
+  "seed": 44201,
+  "model_sha256": "2b148bd6839462a983d623f7d9bf976bf5c8e04cd66cebb293f48fac99f8839e",
+  "train_before": {
+    "loss": 1.7848022747780916,
+    "accuracy": 0.16666666666666666
+  },
+  "train_after": {
+    "loss": 0.06787558036033853,
+    "accuracy": 1.0
+  },
+  "train_before_1200": {
+    "loss": 1.7848022747780916,
+    "accuracy": 0.16666666666666666
+  },
+  "train_after_1200": {
+    "loss": 0.06787558036033857,
+    "accuracy": 1.0
+  },
+  "model_sha256_1200": "2f1988a09cdb71aa54d53671160609a957a0f8b1482e3427a3a5a6c869804d28",
+  "second_lesson_count": 600,
+  "heldout_initial_action_labels": [
+    3,
+    1,
+    1,
+    0,
+    3,
+    1
+  ],
+  "heldout_trained_labels": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "heldout_trained_labels_1200": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "native_counts": {
+    "stock": 2,
+    "untrained": 1,
+    "trained600": 6,
+    "trained1200": 6
+  },
+  "native_records": [
+    {
+      "name": "heldout_weaken",
+      "family": 0,
+      "statement": "∀ (c d m f : ℝ), 0 < m → d ≤ c → c*m + 1001 ≤ f → d*m + 1001 ≤ f",
+      "mode": "stock",
+      "tactic": "grind",
+      "line": 5,
+      "qualified": "stock.heldout_weaken",
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": false
+    },
+    {
+      "name": "heldout_minorization",
+      "family": 1,
+      "statement": "∀ (m c f q : ℝ), 0 < m → 0 < c → m ≤ q → c*m*(1-m) + 1018 ≤ f → c*(1-q)*m + 1018 ≤ f",
+      "mode": "stock",
+      "tactic": "grind",
+      "line": 7,
+      "qualified": "stock.heldout_minorization",
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": false
+    },
+    {
+      "name": "heldout_relative",
+      "family": 2,
+      "statement": "∀ (m ref flow c delta : ℝ), 0 < m → 0 ≤ delta → delta < c → c*m + 1035 ≤ ref → ref - delta*m - 1035 ≤ flow → 0 < c-delta ∧ (c-delta)*m ≤ flow",
+      "mode": "stock",
+      "tactic": "grind",
+      "line": 9,
+      "qualified": "stock.heldout_relative",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "heldout_obstruction",
+      "family": 3,
+      "statement": "∀ (m c f : ℝ), 0 < m → f + 1052 < c*m → ¬ c*m ≤ f + 1052",
+      "mode": "stock",
+      "tactic": "grind",
+      "line": 11,
+      "qualified": "stock.heldout_obstruction",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "heldout_normalization",
+      "family": 4,
+      "statement": "∀ (m f c : ℝ), 0 < m → c*m ≤ f + 1069 → c ≤ (f + 1069) / m",
+      "mode": "stock",
+      "tactic": "grind",
+      "line": 13,
+      "qualified": "stock.heldout_normalization",
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": false
+    },
+    {
+      "name": "heldout_absorption",
+      "family": 5,
+      "statement": "∀ (V W Q c d E : ℝ), V = W+Q → 0 ≤ Q → 0 ≤ d → d < c → c*V + 1086 ≤ E+d*W + 1086 → 0 < c-d ∧ (c-d)*V ≤ E",
+      "mode": "stock",
+      "tactic": "grind",
+      "line": 15,
+      "qualified": "stock.heldout_absorption",
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": false
+    },
+    {
+      "name": "heldout_weaken",
+      "family": 0,
+      "statement": "∀ (c d m f : ℝ), 0 < m → d ≤ c → c*m + 1001 ≤ f → d*m + 1001 ≤ f",
+      "mode": "untrained",
+      "tactic": "intro m c f hm hf hc; linarith",
+      "line": 19,
+      "qualified": "untrained.heldout_weaken",
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": false
+    },
+    {
+      "name": "heldout_minorization",
+      "family": 1,
+      "statement": "∀ (m c f q : ℝ), 0 < m → 0 < c → m ≤ q → c*m*(1-m) + 1018 ≤ f → c*(1-q)*m + 1018 ≤ f",
+      "mode": "untrained",
+      "tactic": "intro m c f q hm hc hq hf; have hmul := mul_nonneg (mul_nonneg (le_of_lt hc) (le_of_lt hm)) (sub_nonneg.mpr hq); nlinarith",
+      "line": 21,
+      "qualified": "untrained.heldout_minorization",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "heldout_relative",
+      "family": 2,
+      "statement": "∀ (m ref flow c delta : ℝ), 0 < m → 0 ≤ delta → delta < c → c*m + 1035 ≤ ref → ref - delta*m - 1035 ≤ flow → 0 < c-delta ∧ (c-delta)*m ≤ flow",
+      "mode": "untrained",
+      "tactic": "intro m c f q hm hc hq hf; have hmul := mul_nonneg (mul_nonneg (le_of_lt hc) (le_of_lt hm)) (sub_nonneg.mpr hq); nlinarith",
+      "line": 23,
+      "qualified": "untrained.heldout_relative",
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": false
+    },
+    {
+      "name": "heldout_obstruction",
+      "family": 3,
+      "statement": "∀ (m c f : ℝ), 0 < m → f + 1052 < c*m → ¬ c*m ≤ f + 1052",
+      "mode": "untrained",
+      "tactic": "intro c d m f hm hd hf; have hmul := mul_nonneg (sub_nonneg.mpr hd) (le_of_lt hm); nlinarith",
+      "line": 25,
+      "qualified": "untrained.heldout_obstruction",
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": false
+    },
+    {
+      "name": "heldout_normalization",
+      "family": 4,
+      "statement": "∀ (m f c : ℝ), 0 < m → c*m ≤ f + 1069 → c ≤ (f + 1069) / m",
+      "mode": "untrained",
+      "tactic": "intro m c f hm hf hc; linarith",
+      "line": 27,
+      "qualified": "untrained.heldout_normalization",
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": false
+    },
+    {
+      "name": "heldout_absorption",
+      "family": 5,
+      "statement": "∀ (V W Q c d E : ℝ), V = W+Q → 0 ≤ Q → 0 ≤ d → d < c → c*V + 1086 ≤ E+d*W + 1086 → 0 < c-d ∧ (c-d)*V ≤ E",
+      "mode": "untrained",
+      "tactic": "intro m c f q hm hc hq hf; have hmul := mul_nonneg (mul_nonneg (le_of_lt hc) (le_of_lt hm)) (sub_nonneg.mpr hq); nlinarith",
+      "line": 29,
+      "qualified": "untrained.heldout_absorption",
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": false
+    },
+    {
+      "name": "heldout_weaken",
+      "family": 0,
+      "statement": "∀ (c d m f : ℝ), 0 < m → d ≤ c → c*m + 1001 ≤ f → d*m + 1001 ≤ f",
+      "mode": "trained600",
+      "tactic": "intro c d m f hm hd hf; have hmul := mul_nonneg (sub_nonneg.mpr hd) (le_of_lt hm); nlinarith",
+      "line": 33,
+      "qualified": "trained600.heldout_weaken",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "heldout_minorization",
+      "family": 1,
+      "statement": "∀ (m c f q : ℝ), 0 < m → 0 < c → m ≤ q → c*m*(1-m) + 1018 ≤ f → c*(1-q)*m + 1018 ≤ f",
+      "mode": "trained600",
+      "tactic": "intro m c f q hm hc hq hf; have hmul := mul_nonneg (mul_nonneg (le_of_lt hc) (le_of_lt hm)) (sub_nonneg.mpr hq); nlinarith",
+      "line": 35,
+      "qualified": "trained600.heldout_minorization",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "heldout_relative",
+      "family": 2,
+      "statement": "∀ (m ref flow c delta : ℝ), 0 < m → 0 ≤ delta → delta < c → c*m + 1035 ≤ ref → ref - delta*m - 1035 ≤ flow → 0 < c-delta ∧ (c-delta)*m ≤ flow",
+      "mode": "trained600",
+      "tactic": "intro m ref flow c delta hm hd hc h1 h2; constructor; linarith; nlinarith",
+      "line": 37,
+      "qualified": "trained600.heldout_relative",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "heldout_obstruction",
+      "family": 3,
+      "statement": "∀ (m c f : ℝ), 0 < m → f + 1052 < c*m → ¬ c*m ≤ f + 1052",
+      "mode": "trained600",
+      "tactic": "intro m c f hm hf hc; linarith",
+      "line": 39,
+      "qualified": "trained600.heldout_obstruction",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "heldout_normalization",
+      "family": 4,
+      "statement": "∀ (m f c : ℝ), 0 < m → c*m ≤ f + 1069 → c ≤ (f + 1069) / m",
+      "mode": "trained600",
+      "tactic": "intro m f c hm hf; exact (le_div_iff₀ hm).2 hf",
+      "line": 41,
+      "qualified": "trained600.heldout_normalization",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "heldout_absorption",
+      "family": 5,
+      "statement": "∀ (V W Q c d E : ℝ), V = W+Q → 0 ≤ Q → 0 ≤ d → d < c → c*V + 1086 ≤ E+d*W + 1086 → 0 < c-d ∧ (c-d)*V ≤ E",
+      "mode": "trained600",
+      "tactic": "intro V W Q c d E hV hQ hd hm hE; constructor; linarith; have hmul := mul_nonneg hd hQ; nlinarith",
+      "line": 43,
+      "qualified": "trained600.heldout_absorption",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "heldout_weaken",
+      "family": 0,
+      "statement": "∀ (c d m f : ℝ), 0 < m → d ≤ c → c*m + 1001 ≤ f → d*m + 1001 ≤ f",
+      "mode": "trained1200",
+      "tactic": "intro c d m f hm hd hf; have hmul := mul_nonneg (sub_nonneg.mpr hd) (le_of_lt hm); nlinarith",
+      "line": 47,
+      "qualified": "trained1200.heldout_weaken",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "heldout_minorization",
+      "family": 1,
+      "statement": "∀ (m c f q : ℝ), 0 < m → 0 < c → m ≤ q → c*m*(1-m) + 1018 ≤ f → c*(1-q)*m + 1018 ≤ f",
+      "mode": "trained1200",
+      "tactic": "intro m c f q hm hc hq hf; have hmul := mul_nonneg (mul_nonneg (le_of_lt hc) (le_of_lt hm)) (sub_nonneg.mpr hq); nlinarith",
+      "line": 49,
+      "qualified": "trained1200.heldout_minorization",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "heldout_relative",
+      "family": 2,
+      "statement": "∀ (m ref flow c delta : ℝ), 0 < m → 0 ≤ delta → delta < c → c*m + 1035 ≤ ref → ref - delta*m - 1035 ≤ flow → 0 < c-delta ∧ (c-delta)*m ≤ flow",
+      "mode": "trained1200",
+      "tactic": "intro m ref flow c delta hm hd hc h1 h2; constructor; linarith; nlinarith",
+      "line": 51,
+      "qualified": "trained1200.heldout_relative",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "heldout_obstruction",
+      "family": 3,
+      "statement": "∀ (m c f : ℝ), 0 < m → f + 1052 < c*m → ¬ c*m ≤ f + 1052",
+      "mode": "trained1200",
+      "tactic": "intro m c f hm hf hc; linarith",
+      "line": 53,
+      "qualified": "trained1200.heldout_obstruction",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "heldout_normalization",
+      "family": 4,
+      "statement": "∀ (m f c : ℝ), 0 < m → c*m ≤ f + 1069 → c ≤ (f + 1069) / m",
+      "mode": "trained1200",
+      "tactic": "intro m f c hm hf; exact (le_div_iff₀ hm).2 hf",
+      "line": 55,
+      "qualified": "trained1200.heldout_normalization",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "heldout_absorption",
+      "family": 5,
+      "statement": "∀ (V W Q c d E : ℝ), V = W+Q → 0 ≤ Q → 0 ≤ d → d < c → c*V + 1086 ≤ E+d*W + 1086 → 0 < c-d ∧ (c-d)*V ≤ E",
+      "mode": "trained1200",
+      "tactic": "intro V W Q c d E hV hQ hd hm hE; constructor; linarith; have hmul := mul_nonneg hd hQ; nlinarith",
+      "line": 57,
+      "qualified": "trained1200.heldout_absorption",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    }
+  ],
+  "lesson_count": 600,
+  "scope": "Learned selector over six supplied scalar tactic primitives; no autonomous theorem discovery or physical Wilson bound. Heldout numeric variants structurally match training families, source-level transfer separate.",
+  "source_retake": [
+    {
+      "name": "trained600_weaken_conductance",
+      "statement": "∀ c d : ℝ, d ≤ c → C.ProjectedConductance K c → C.ProjectedConductance K d",
+      "mode": "trained600",
+      "action": 5,
+      "tactic": "intro V W Q c d E hV hQ hd hm hE; constructor; linarith; have hmul := mul_nonneg hd hQ; nlinarith",
+      "line": 14,
+      "qualified": "NeoHeldoutWilson.trained600_weaken_conductance",
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": false
+    },
+    {
+      "name": "trained600_minorization_to_half_rate",
+      "statement": "∀ ε : ℝ, 0 < ε → (∀ A : Set I, 0 < cutMass C A → cutMass C A ≤ 1/2 → ε * cutMass C A * (1 - cutMass C A) ≤ cutFlow C K A) → C.ProjectedConductance K (ε / 2)",
+      "mode": "trained600",
+      "action": 0,
+      "tactic": "intro c d m f hm hd hf; have hmul := mul_nonneg (sub_nonneg.mpr hd) (le_of_lt hm); nlinarith",
+      "line": 17,
+      "qualified": "NeoHeldoutWilson.trained600_minorization_to_half_rate",
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": false
+    },
+    {
+      "name": "trained600_relative_flow_transfer",
+      "statement": "∀ c δ : ℝ, δ < c → C.ProjectedConductance K0 c → (∀ A : Set I, 0 < cutMass C A → cutMass C A ≤ 1/2 → cutFlow C K0 A - δ * cutMass C A ≤ cutFlow C K A) → 0 < c - δ ∧ C.ProjectedConductance K (c - δ)",
+      "mode": "trained600",
+      "action": 2,
+      "tactic": "intro m ref flow c delta hm hd hc h1 h2; constructor; linarith; nlinarith",
+      "line": 20,
+      "qualified": "NeoHeldoutWilson.trained600_relative_flow_transfer",
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": false
+    },
+    {
+      "name": "trained600_obstructed_cut",
+      "statement": "∀ (c : ℝ) (A : Set I), 0 < cutMass C A → cutMass C A ≤ 1/2 → cutFlow C K A < c * cutMass C A → ¬ C.ProjectedConductance K c",
+      "mode": "trained600",
+      "action": 0,
+      "tactic": "intro c d m f hm hd hf; have hmul := mul_nonneg (sub_nonneg.mpr hd) (le_of_lt hm); nlinarith",
+      "line": 23,
+      "qualified": "NeoHeldoutWilson.trained600_obstructed_cut",
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": false
+    },
+    {
+      "name": "trained600_normalized_cut_rate",
+      "statement": "∀ (c : ℝ) (A : Set I), 0 < cutMass C A → cutMass C A ≤ 1/2 → C.ProjectedConductance K c → c ≤ cutFlow C K A / cutMass C A",
+      "mode": "trained600",
+      "action": 4,
+      "tactic": "intro m f c hm hf; exact (le_div_iff₀ hm).2 hf",
+      "line": 26,
+      "qualified": "NeoHeldoutWilson.trained600_normalized_cut_rate",
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": false
+    },
+    {
+      "name": "trained600_within_coarse_absorption",
+      "statement": "∀ (V W Q c δ E : ℝ), V = W + Q → 0 ≤ Q → 0 ≤ δ → δ < c → c * V ≤ E + δ * W → 0 < c - δ ∧ (c - δ) * V ≤ E",
+      "mode": "trained600",
+      "action": 5,
+      "tactic": "intro V W Q c d E hV hQ hd hm hE; constructor; linarith; have hmul := mul_nonneg hd hQ; nlinarith",
+      "line": 29,
+      "qualified": "NeoHeldoutWilson.trained600_within_coarse_absorption",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "trained1200_weaken_conductance",
+      "statement": "∀ c d : ℝ, d ≤ c → C.ProjectedConductance K c → C.ProjectedConductance K d",
+      "mode": "trained1200",
+      "action": 5,
+      "tactic": "intro V W Q c d E hV hQ hd hm hE; constructor; linarith; have hmul := mul_nonneg hd hQ; nlinarith",
+      "line": 32,
+      "qualified": "NeoHeldoutWilson.trained1200_weaken_conductance",
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": false
+    },
+    {
+      "name": "trained1200_minorization_to_half_rate",
+      "statement": "∀ ε : ℝ, 0 < ε → (∀ A : Set I, 0 < cutMass C A → cutMass C A ≤ 1/2 → ε * cutMass C A * (1 - cutMass C A) ≤ cutFlow C K A) → C.ProjectedConductance K (ε / 2)",
+      "mode": "trained1200",
+      "action": 0,
+      "tactic": "intro c d m f hm hd hf; have hmul := mul_nonneg (sub_nonneg.mpr hd) (le_of_lt hm); nlinarith",
+      "line": 35,
+      "qualified": "NeoHeldoutWilson.trained1200_minorization_to_half_rate",
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": false
+    },
+    {
+      "name": "trained1200_relative_flow_transfer",
+      "statement": "∀ c δ : ℝ, δ < c → C.ProjectedConductance K0 c → (∀ A : Set I, 0 < cutMass C A → cutMass C A ≤ 1/2 → cutFlow C K0 A - δ * cutMass C A ≤ cutFlow C K A) → 0 < c - δ ∧ C.ProjectedConductance K (c - δ)",
+      "mode": "trained1200",
+      "action": 2,
+      "tactic": "intro m ref flow c delta hm hd hc h1 h2; constructor; linarith; nlinarith",
+      "line": 38,
+      "qualified": "NeoHeldoutWilson.trained1200_relative_flow_transfer",
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": false
+    },
+    {
+      "name": "trained1200_obstructed_cut",
+      "statement": "∀ (c : ℝ) (A : Set I), 0 < cutMass C A → cutMass C A ≤ 1/2 → cutFlow C K A < c * cutMass C A → ¬ C.ProjectedConductance K c",
+      "mode": "trained1200",
+      "action": 0,
+      "tactic": "intro c d m f hm hd hf; have hmul := mul_nonneg (sub_nonneg.mpr hd) (le_of_lt hm); nlinarith",
+      "line": 41,
+      "qualified": "NeoHeldoutWilson.trained1200_obstructed_cut",
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": false
+    },
+    {
+      "name": "trained1200_normalized_cut_rate",
+      "statement": "∀ (c : ℝ) (A : Set I), 0 < cutMass C A → cutMass C A ≤ 1/2 → C.ProjectedConductance K c → c ≤ cutFlow C K A / cutMass C A",
+      "mode": "trained1200",
+      "action": 4,
+      "tactic": "intro m f c hm hf; exact (le_div_iff₀ hm).2 hf",
+      "line": 44,
+      "qualified": "NeoHeldoutWilson.trained1200_normalized_cut_rate",
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": false
+    },
+    {
+      "name": "trained1200_within_coarse_absorption",
+      "statement": "∀ (V W Q c δ E : ℝ), V = W + Q → 0 ≤ Q → 0 ≤ δ → δ < c → c * V ≤ E + δ * W → 0 < c - δ ∧ (c - δ) * V ≤ E",
+      "mode": "trained1200",
+      "action": 5,
+      "tactic": "intro V W Q c d E hV hQ hd hm hE; constructor; linarith; have hmul := mul_nonneg hd hQ; nlinarith",
+      "line": 47,
+      "qualified": "NeoHeldoutWilson.trained1200_within_coarse_absorption",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    }
+  ],
+  "source_retake_counts": {
+    "trained600": 1,
+    "trained1200": 1
+  }
+}

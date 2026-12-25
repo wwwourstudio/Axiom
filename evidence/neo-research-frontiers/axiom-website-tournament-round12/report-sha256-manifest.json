@@ -1,0 +1,95 @@
+{
+  "reports": [
+    {
+      "name": "spacing-tournament.json.gz",
+      "sha": "64aa74f5e868456b36e77eec59c3cbf444f0e113",
+      "rawSha": "b2943fa647ecc10ddc54ec306182a2f9cb050c0cc20d4a4d820053ca2ed46449",
+      "gzipSha": "5bc0088a690d1214fc920fb77679d784c379dd882c9d732aeeacc7d45b9cc059"
+    },
+    {
+      "name": "spacing-first-heldout-23em.json.gz",
+      "sha": "3cf232545e0f9e5535f9d8af007eb40309891b74",
+      "rawSha": "bae43e670f92b2fc988d0bf7c5290fcf1a75e07de5739d07fd6b95dba5140f0b",
+      "gzipSha": "5ff8eb40f2c45f4db746e967dabe343a39745b43dabcfbea1b58cd393fc23e4e"
+    },
+    {
+      "name": "spacing-holdout.json.gz",
+      "sha": "8a622a5cd76c7d89d4376dff8d65c4bf08feb250",
+      "rawSha": "3f248ed1e98772ac9f97d38ef47c33ec6427204420a44e61633c2757aae72b04",
+      "gzipSha": "f926591b17d8d121d150b7b7eaa78443c0cc13030946182699e77a207352fcfc"
+    },
+    {
+      "name": "default-screenshot-identity.json.gz",
+      "sha": "ca95d50043b3539ad36e82e4d00351c64b6168ab",
+      "rawSha": "81d0af3353fa5e10f137dac89c590f58b6bf0384da516cd3e64db8afc4d8ea91",
+      "gzipSha": "42d12006b41a35341fa769aae354af37fd1bec0a6ef50fd89cd6d4c18f8e320c"
+    },
+    {
+      "name": "original-frozen.json.gz",
+      "sha": "815b68b53d9b201ab24c46d636635ec674cae74b",
+      "rawSha": "1c03840991cc5f9a2da14900e269325c94ca11d70f4e2a1d536e5590df17f998",
+      "gzipSha": "648035a83034b74a08b239f084daa0750aa51558dd17de61028da5feadba21c1"
+    },
+    {
+      "name": "heldout-content.json.gz",
+      "sha": "d6a7dd186e60a8481b52d49f193f3a64d96df1db",
+      "rawSha": "75a28985e3ea496d7ee24d5f503d912b7a319486e2246f2228c37099a247ad1c",
+      "gzipSha": "dd95aae159aaa3ae7aaad86decf3be563a3e6ccc991857b3920e9b1afd409bb0"
+    },
+    {
+      "name": "tablet-holdout.json.gz",
+      "sha": "df6e427cbf74c801f2df11e7c5846fc9cb7da82a",
+      "rawSha": "49d766688b30877715230dce073f225a464c300baff0dc0e6d530090c99da860",
+      "gzipSha": "aa21e54db3d616133f607a6f8d7c076e9edc7bbb3391dfbf03cec920c2e18bac"
+    },
+    {
+      "name": "mobile-holdout.json.gz",
+      "sha": "120fd59496a00911d826a67dc250929e4b6407fa",
+      "rawSha": "8e536f1e9033c082c1a1890001de8b23e2ba02bf9b2dafe2d1845aa17a47700e",
+      "gzipSha": "6d09c1d71139b6a0ded617d28aa6870892430d30433ef7b3eaedb0d52c712c64"
+    },
+    {
+      "name": "g10-regression.json.gz",
+      "sha": "b97ffe8e4ac0d3d2512131f9be41c9f4661ccdbf",
+      "rawSha": "4191c38308755563571b06c1caef7e8e44b250ce9b2f05f9bc3278abdf9d391c",
+      "gzipSha": "588f45d5af860e8189d1325a46ae31dc6e4f7cb226f9d3558686777c92256637"
+    },
+    {
+      "name": "interaction-audit.json.gz",
+      "sha": "cc821c05e1dbc28e5aa5c21db76adc7065597004",
+      "rawSha": "21889d73588fb5a42779c0b8f531c47b54d8da012964fe914b0f89279934c510",
+      "gzipSha": "03f25839771bcceaf7a12f3ddf11896ed33def43b3ed42123fd5968682ffdeb6"
+    },
+    {
+      "name": "layout-audit.json.gz",
+      "sha": "35848406c5c92adde5f864a0da7e4888db470a27",
+      "rawSha": "f39c2692d94557c21fae0df0a074652cba719c291da60dffa2cface713aa63d4",
+      "gzipSha": "69e6c5b6438dbd16999a7513629192a27dcbd55728c8ff35fea96ed632dcfc0a"
+    },
+    {
+      "name": "open-state.json.gz",
+      "sha": "e5ab332084ae1d8e5ce02dca64b3f706e93a006c",
+      "rawSha": "bfceb3a64fa07a4f871fe8d7af96d7342d5dcd522c354a5ebe90512ded576ce3",
+      "gzipSha": "8f2c4384968a4336441f7e293d125b423bd1dd016d7af8f5d9d368d33db084d5"
+    },
+    {
+      "name": "font-regression.json.gz",
+      "sha": "37296ae99bc2484280f2ff0b9b4a050693cd0d65",
+      "rawSha": "dc48b1a80e3a46fa74d6c11625241e918cbc55dd31d9d4d8426b1c8082ee9ec9",
+      "gzipSha": "15b93e54b9e63528489d0c1d08c52d613222a54dce7b5b2727c300c0049c00cb"
+    }
+  ],
+  "images": [
+    {
+      "name": "G11-spacing-762-font32.png",
+      "sha": "732c7f970471b895fa84460d040f5473b19efa47",
+      "len": 161868
+    },
+    {
+      "name": "G12-spacing-762-font32.png",
+      "sha": "19bfc58b8776bc29be980a90eba86a55b9d45174",
+      "len": 154976
+    }
+  ],
+  "championSHA256": "08ff64407b868db4e13fc2594a2b0598310b5936da2308e5b550c6e263d62f8a"
+}

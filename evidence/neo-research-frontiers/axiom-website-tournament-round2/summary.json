@@ -1,0 +1,507 @@
+{
+  "author": "Uncle Ted.",
+  "priorChampionSha": "04ace6642f154f3e7217a1bb55dd41b3ab9d9e8c72e9606a8048043ab9b69b8b",
+  "priorSourceSha": "f59af7e258b9d3f2f86bff4f58f249ee7bd6e27b6106b75d2834a87ead244ea6",
+  "engine": "161.0.8219.4",
+  "moduleCandidates": 60,
+  "moduleHomeCases": 360,
+  "groups": [
+    {
+      "module": "shell",
+      "objective": "minimize body-v-shell luminance gap while preserving current content width; visual-coherence proxy, not beauty",
+      "baseScore": -0.8283520305611801,
+      "chosen": "shell-02",
+      "candidates": [
+        {
+          "id": "shell-01",
+          "score": -0.0070606865989855695,
+          "failed": [],
+          "pass": true
+        },
+        {
+          "id": "shell-02",
+          "score": 0,
+          "failed": [],
+          "pass": true
+        },
+        {
+          "id": "shell-03",
+          "score": -0.010836669460595746,
+          "failed": [],
+          "pass": true
+        },
+        {
+          "id": "shell-04",
+          "score": -0.014212498697340054,
+          "failed": [],
+          "pass": true
+        },
+        {
+          "id": "shell-05",
+          "score": -0.035856864687832196,
+          "failed": [],
+          "pass": true
+        },
+        {
+          "id": "shell-06",
+          "score": -0.0044270124066284,
+          "failed": [],
+          "pass": true
+        },
+        {
+          "id": "shell-07",
+          "score": -0.006246783128620401,
+          "failed": [],
+          "pass": true
+        },
+        {
+          "id": "shell-08",
+          "score": -0.010403428453984332,
+          "failed": [],
+          "pass": true
+        },
+        {
+          "id": "shell-09",
+          "score": 0,
+          "failed": [],
+          "pass": true
+        },
+        {
+          "id": "shell-10",
+          "score": -0.0037044999543683014,
+          "failed": [],
+          "pass": true
+        }
+      ]
+    },
+    {
+      "module": "header",
+      "objective": "minimize sum of header heights across 6 viewport/content cases",
+      "baseScore": -456,
+      "chosen": "header-02",
+      "candidates": [
+        {
+          "id": "header-01",
+          "score": -328,
+          "failed": [],
+          "pass": true
+        },
+        {
+          "id": "header-02",
+          "score": -320,
+          "failed": [],
+          "pass": true
+        },
+        {
+          "id": "header-03",
+          "score": -324,
+          "failed": [],
+          "pass": true
+        },
+        {
+          "id": "header-04",
+          "score": -326,
+          "failed": [],
+          "pass": true
+        },
+        {
+          "id": "header-05",
+          "score": -432,
+          "failed": [],
+          "pass": true
+        },
+        {
+          "id": "header-06",
+          "score": -438,
+          "failed": [],
+          "pass": true
+        },
+        {
+          "id": "header-07",
+          "score": -320,
+          "failed": [],
+          "pass": true
+        },
+        {
+          "id": "header-08",
+          "score": -320,
+          "failed": [],
+          "pass": true
+        },
+        {
+          "id": "header-09",
+          "score": -320,
+          "failed": [],
+          "pass": true
+        },
+        {
+          "id": "header-10",
+          "score": -284,
+          "failed": [
+            "target"
+          ],
+          "pass": false
+        }
+      ]
+    },
+    {
+      "module": "hero",
+      "objective": "maximize desktop headline-to-body scale with no increase of phone hero card height",
+      "baseScore": 24,
+      "chosen": "hero-07",
+      "candidates": [
+        {
+          "id": "hero-01",
+          "score": 30,
+          "failed": [],
+          "pass": true
+        },
+        {
+          "id": "hero-02",
+          "score": 34,
+          "failed": [],
+          "pass": true
+        },
+        {
+          "id": "hero-03",
+          "score": 36,
+          "failed": [],
+          "pass": true
+        },
+        {
+          "id": "hero-04",
+          "score": 38,
+          "failed": [],
+          "pass": true
+        },
+        {
+          "id": "hero-05",
+          "score": 40,
+          "failed": [],
+          "pass": true
+        },
+        {
+          "id": "hero-06",
+          "score": 42,
+          "failed": [],
+          "pass": true
+        },
+        {
+          "id": "hero-07",
+          "score": 44,
+          "failed": [],
+          "pass": true
+        },
+        {
+          "id": "hero-08",
+          "score": 32,
+          "failed": [],
+          "pass": true
+        },
+        {
+          "id": "hero-09",
+          "score": 36,
+          "failed": [],
+          "pass": true
+        },
+        {
+          "id": "hero-10",
+          "score": 20,
+          "failed": [],
+          "pass": true
+        }
+      ]
+    },
+    {
+      "module": "art",
+      "objective": "maximize desktop intrinsic artwork area without enlarging phone image or exceeding native dimensions",
+      "baseScore": 200,
+      "chosen": "art-06",
+      "candidates": [
+        {
+          "id": "art-01",
+          "score": 216,
+          "failed": [],
+          "pass": true
+        },
+        {
+          "id": "art-02",
+          "score": 224,
+          "failed": [],
+          "pass": true
+        },
+        {
+          "id": "art-03",
+          "score": 232,
+          "failed": [],
+          "pass": true
+        },
+        {
+          "id": "art-04",
+          "score": 240,
+          "failed": [],
+          "pass": true
+        },
+        {
+          "id": "art-05",
+          "score": 248,
+          "failed": [],
+          "pass": true
+        },
+        {
+          "id": "art-06",
+          "score": 256,
+          "failed": [],
+          "pass": true
+        },
+        {
+          "id": "art-07",
+          "score": 256,
+          "failed": [],
+          "pass": true
+        },
+        {
+          "id": "art-08",
+          "score": 280,
+          "failed": [
+            "artNativeSize"
+          ],
+          "pass": false
+        },
+        {
+          "id": "art-09",
+          "score": 240,
+          "failed": [],
+          "pass": true
+        },
+        {
+          "id": "art-10",
+          "score": 180,
+          "failed": [],
+          "pass": true
+        }
+      ]
+    },
+    {
+      "module": "provenance",
+      "objective": "maximize foreground-v-shell contrast while preserving text and current phone note height",
+      "baseScore": 9.74873872848062,
+      "chosen": "provenance-08",
+      "candidates": [
+        {
+          "id": "provenance-01",
+          "score": 10.649151900598747,
+          "failed": [],
+          "pass": true
+        },
+        {
+          "id": "provenance-02",
+          "score": 11.49698771265265,
+          "failed": [],
+          "pass": true
+        },
+        {
+          "id": "provenance-03",
+          "score": 12.302949778431872,
+          "failed": [],
+          "pass": true
+        },
+        {
+          "id": "provenance-04",
+          "score": 13.038316568466016,
+          "failed": [],
+          "pass": true
+        },
+        {
+          "id": "provenance-05",
+          "score": 13.466815421360321,
+          "failed": [],
+          "pass": true
+        },
+        {
+          "id": "provenance-06",
+          "score": 14.31155523834381,
+          "failed": [],
+          "pass": true
+        },
+        {
+          "id": "provenance-07",
+          "score": 14.676905898022113,
+          "failed": [],
+          "pass": true
+        },
+        {
+          "id": "provenance-08",
+          "score": 15.603093548409428,
+          "failed": [],
+          "pass": true
+        },
+        {
+          "id": "provenance-09",
+          "score": 10.649151900598747,
+          "failed": [],
+          "pass": true
+        },
+        {
+          "id": "provenance-10",
+          "score": 4.297877383899512,
+          "failed": [
+            "contrast",
+            "contrastRegression"
+          ],
+          "pass": false
+        }
+      ]
+    },
+    {
+      "module": "footer",
+      "objective": "maximize foreground-v-shell contrast while preserving text and current phone footer height",
+      "baseScore": 9.74873872848062,
+      "chosen": "footer-08",
+      "candidates": [
+        {
+          "id": "footer-01",
+          "score": 10.649151900598747,
+          "failed": [],
+          "pass": true
+        },
+        {
+          "id": "footer-02",
+          "score": 11.49698771265265,
+          "failed": [],
+          "pass": true
+        },
+        {
+          "id": "footer-03",
+          "score": 12.302949778431872,
+          "failed": [],
+          "pass": true
+        },
+        {
+          "id": "footer-04",
+          "score": 13.038316568466016,
+          "failed": [],
+          "pass": true
+        },
+        {
+          "id": "footer-05",
+          "score": 13.466815421360321,
+          "failed": [],
+          "pass": true
+        },
+        {
+          "id": "footer-06",
+          "score": 14.31155523834381,
+          "failed": [],
+          "pass": true
+        },
+        {
+          "id": "footer-07",
+          "score": 14.676905898022113,
+          "failed": [],
+          "pass": true
+        },
+        {
+          "id": "footer-08",
+          "score": 15.603093548409428,
+          "failed": [],
+          "pass": true
+        },
+        {
+          "id": "footer-09",
+          "score": 10.649151900598747,
+          "failed": [
+            "phoneFooterHeight"
+          ],
+          "pass": false
+        },
+        {
+          "id": "footer-10",
+          "score": 4.297877383899512,
+          "failed": [
+            "contrast",
+            "contrastRegression"
+          ],
+          "pass": false
+        }
+      ]
+    }
+  ],
+  "picked": [
+    {
+      "family": "shell",
+      "id": "shell-02",
+      "css": "body{background:#172438}"
+    },
+    {
+      "family": "header",
+      "id": "header-02",
+      "css": "header{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:4px}"
+    },
+    {
+      "family": "hero",
+      "id": "hero-07",
+      "css": "@media(min-width:760px){#home h1{font-size:44px;line-height:1.06}#home .card{border-color:#4d698f}}"
+    },
+    {
+      "family": "art",
+      "id": "art-06",
+      "css": "@media(min-width:760px){#art{height:256px;max-height:256px;border-radius:18px;background:#111a2d}}"
+    },
+    {
+      "family": "provenance",
+      "id": "provenance-08",
+      "css": "#home>p.muted{color:#ffffff}"
+    },
+    {
+      "family": "footer",
+      "id": "footer-08",
+      "css": "footer .muted{color:#ffffff}"
+    }
+  ],
+  "frozenFull": {
+    "pass": true,
+    "worstMobile": 982.52,
+    "minContrast": 9.749,
+    "maxOverflow": 0
+  },
+  "candidateFull": {
+    "pass": true,
+    "worstMobile": 978.52,
+    "minContrast": 9.749,
+    "maxOverflow": 0
+  },
+  "networkRequests": 0,
+  "promote": true,
+  "screenshots": {
+    "before": {
+      "before-desktop.png": {
+        "sha256": "3844866bc2f997302e4628a45e5159d84967003694053d062b407900b50a2880",
+        "width": 1440,
+        "height": 900,
+        "bytes": 72639
+      },
+      "before-mobile.png": {
+        "sha256": "dcbb70698eb4bc1042fb98b19f9c226fdf29a5eff4450f5779ade1dacb278afc",
+        "width": 390,
+        "height": 844,
+        "bytes": 63993
+      }
+    },
+    "after": {
+      "after-desktop.png": {
+        "sha256": "5ff6b7f00829d0a1ea13a1a502a38efc1e5efddcf47e90fceb03fc62419c3974",
+        "width": 1440,
+        "height": 900,
+        "bytes": 76246
+      },
+      "after-mobile.png": {
+        "sha256": "fcdd813631cb8ae8a158841cfaf52b75d2f315ac31bcb2c84487497db72b3074",
+        "width": 390,
+        "height": 844,
+        "bytes": 62848
+      }
+    }
+  },
+  "rule": "Strict previous worst-phone route improvement and no regression all fixed suite, then only keep exact tested candidate; else keep prior."
+}

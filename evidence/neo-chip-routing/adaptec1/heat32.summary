@@ -1,0 +1,17 @@
+TOF=230090 MOF=44 WL=7539128 xy_collapse_floor=229444 collapsed_hot_edges=24151 zero_capacity_edge_overflow=120 disconnected=0
+layer 1 overflow 38080
+layer 2 overflow 44104
+layer 3 overflow 65172
+layer 4 overflow 32120
+layer 5 overflow 33970
+layer 6 overflow 16644
+edge 136,220 axis=0 used=136 cap=70 excess=66
+edge 137,219 axis=0 used=136 cap=70 excess=66
+edge 138,220 axis=0 used=134 cap=70 excess=64
+edge 136,219 axis=0 used=134 cap=70 excess=64
+edge 127,220 axis=0 used=132 cap=70 excess=62
+window 64,160 size=32x32 excess=23166
+window 64,96 size=32x32 excess=22508
+window 64,192 size=32x32 excess=19940
+window 96,192 size=32x32 excess=18022
+window 96,128 size=32x32 excess=15778

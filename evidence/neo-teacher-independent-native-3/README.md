@@ -1,0 +1,4 @@
+# Independent native audit of three machine-dispatched teacher requests
+Author: Uncle Ted.
+
+The separate conditional-skill predictive teacher trial provided exact source bytes and expected SHAs for its selected requests. Independently reconstructed and verified byte-for-byte before compiling on Mac pinned Lean 4.37.0-rc2. No proof/tactic/source changed. 3/3 pass, native exit 0 each; axioms exclusively propext, Classical.choice, Quot.sound. Machine action 6 (quantified weakening) on tasks 20070 and 20072 and action17 (Dirichlet covariance scalar transfer) on 20071. All are scalar/conditional proof forms, not a physical Yang–Mills hypothesis or actual new mass-gap proof. This audit does not establish predictive teacher superiority or creativity. Exact SHA records in readout.json.

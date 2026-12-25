@@ -1,0 +1,35 @@
+[
+  {
+    "id": "20070",
+    "source_sha256": "7a4fdf737acab4fcaaae64e9c7a24a8cd2d1f0a30a69193221fc2c76510bdb57",
+    "returncode": 0,
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "pass": true
+  },
+  {
+    "id": "20071",
+    "source_sha256": "4833bbbda3fdc539ba8d940fb5dc7d9116c40e7418f1d0820e4827cb1aeb2142",
+    "returncode": 0,
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "pass": true
+  },
+  {
+    "id": "20072",
+    "source_sha256": "422aa3b5176099d21242050a5eff0d9fdd21e3079cb030431f5425a00a83faad",
+    "returncode": 0,
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "pass": true
+  }
+]

@@ -1,0 +1,34 @@
+{
+  "policy": "User-authorized doubling: for each packet, exclude its prior selected compatible action, then select next two distinct compatible actions by descending actual checkpoint rank; no human override. Prior notes passed as context to workers, not input feature training or learned feedback. If fewer than two available, abstain missing slot. No claim simultaneous live agent count.",
+  "checkpoint_sha256": "835165a7088de4a6236f6bb8d33e7ccd11458e2a3d8f59a9ea30bdeeb4f89d81",
+  "original_frozen_input_sha256": "70e1597619988508eee6f9f002a10763223cec8ac01cc3a5758bbcca76f93253",
+  "prior_dispatch_sha256": "dc348c3b6d570a04c1af9c81d2193ff4e1900b876787108304d9c1bc9fdbbc63",
+  "notes": {
+    "R-THICK-RECOVERY": {
+      "commit": "eb575a7cbc77473ba534070be28de3fd99d7d8ff",
+      "path": "evidence/ym-j18-transfer-comparison/R-THICK-CARDINALITY-FREE-RECOVERY.md",
+      "outcome": "uniform O(sqrt(a)) recovery from extensive finite thick labels, sparse local physical detection red"
+    },
+    "R-FORCE-AT": {
+      "commit": "e1e463f153d5b497d2cf293a145d395f9f43f072",
+      "path": "evidence/ym-thin-path-score-variance/CONDITIONAL-ROW-OSCILLATION-FORCE.md",
+      "outcome": "actual subspace score covariance bound for bounded/support-controlled M, uncontrolled long-range residual cross covariance red"
+    },
+    "R-MARKED-TRANSPORT": {
+      "commit": "0919254ab66c88752159e2d662d7a1054e27af4c",
+      "path": "evidence/neo-research-frontiers/physical-ym/w3-soft-modes/DECAY-A-D5-LARGE-FIELD-OBSTRUCTION.md",
+      "outcome": "actual local cancellation exterior yields beta²/4 mixed derivative, weighted large-field/multiscale source summation red"
+    },
+    "R-HIDDEN-CENTER": {
+      "commit": "66c55e6e28d7c9190f4d985a6137720cda07b1de",
+      "path": "evidence/neo-research-frontiers/physical-ym/w3-soft-modes/R-HIDDEN-CENTER-OVERLAP.md",
+      "outcome": "odd-sector true transfer Schur bound via center-twisted row overlap, regulator-uniform physical overlap and finite charged frame red; published worker note, independent mathematical review pending"
+    }
+  },
+  "packet_ids": [
+    "R-THICK-RECOVERY",
+    "R-FORCE-AT",
+    "R-MARKED-TRANSPORT",
+    "R-HIDDEN-CENTER"
+  ]
+}

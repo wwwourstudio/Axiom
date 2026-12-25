@@ -1,0 +1,160 @@
+
+===== arm 0 router =====
+policy=0 inherited_full_nets=136120 exact_start=2897577.92949906
+p=0 visited=64 proposals=512 accepted=64 global=2806481.37198371
+p=0 visited=128 proposals=1024 accepted=118 global=2771371.65912629
+p=0 visited=192 proposals=1536 accepted=172 global=2748307.36058720
+p=0 visited=256 proposals=2048 accepted=226 global=2726337.47050340
+DONE policy=0 visits=256 proposals=2048 accepted=226 pool=90005 pool_hash=3297339317584900655 score=2726337.47050340 independent_connectivity_errors=0
+real 3.88
+user 3.39
+sys 0.25
+
+===== arm 0 organizer =====
+layer 0 name=metal1  min_length=400.00 dir=0
+layer 1 name=metal2  min_length=400.00 dir=1
+layer 2 name=metal3  min_length=400.00 dir=0
+layer 3 name=metal4  min_length=400.00 dir=1
+layer 4 name=metal5  min_length=400.00 dir=0
+layer 5 name=metal6  min_length=400.00 dir=1
+layer 6 name=metal7  min_length=400.00 dir=0
+layer 7 name=metal8  min_length=400.00 dir=1
+layer 8 name=metal9  min_length=400.00 dir=0
+layer 9 name=metal10  min_length=400.00 dir=1
+Num nets = 136120
+Grid Graph Size (x, y, z)= 428 x 428 x 10
+Layer = 1, layer_overflows = 108053.007680, overflow cost = 540265.038401
+Layer = 2, layer_overflows = 21817.359217, overflow cost = 649351.834486
+Layer = 3, layer_overflows = 35978.410018, overflow cost = 829243.884575
+Layer = 4, layer_overflows = 25664.874023, overflow cost = 957568.254691
+Layer = 5, layer_overflows = 20525.099386, overflow cost = 1060193.751622
+Layer = 6, layer_overflows = 74527.743630, overflow cost = 1432832.469772
+Layer = 7, layer_overflows = 70341.759086, overflow cost = 1784541.265203
+Layer = 8, layer_overflows = 112453.336340, overflow cost = 2346807.946905
+Layer = 9, layer_overflows = 75905.904712, overflow cost = 2726337.470464
+Number of open nets : 0
+Number of incompleted nets : 0
+wirelength cost 10724030.0791
+via cost 3792540.0000
+overflow cost 2726337.4705
+total cost 17242907.5495
+
+===== arm 1 router =====
+policy=1 inherited_full_nets=136120 exact_start=2897577.92949906
+p=1 visited=64 proposals=512 accepted=64 global=2800073.09559739
+p=1 visited=128 proposals=1024 accepted=124 global=2761598.29631299
+p=1 visited=192 proposals=1536 accepted=188 global=2734654.47058248
+p=1 visited=256 proposals=2048 accepted=251 global=2708496.85638272
+DONE policy=1 visits=256 proposals=2048 accepted=251 pool=90005 pool_hash=3297339317584900655 score=2708496.85638272 independent_connectivity_errors=0
+real 3.71
+user 3.42
+sys 0.19
+
+===== arm 1 organizer =====
+layer 0 name=metal1  min_length=400.00 dir=0
+layer 1 name=metal2  min_length=400.00 dir=1
+layer 2 name=metal3  min_length=400.00 dir=0
+layer 3 name=metal4  min_length=400.00 dir=1
+layer 4 name=metal5  min_length=400.00 dir=0
+layer 5 name=metal6  min_length=400.00 dir=1
+layer 6 name=metal7  min_length=400.00 dir=0
+layer 7 name=metal8  min_length=400.00 dir=1
+layer 8 name=metal9  min_length=400.00 dir=0
+layer 9 name=metal10  min_length=400.00 dir=1
+Num nets = 136120
+Grid Graph Size (x, y, z)= 428 x 428 x 10
+Layer = 1, layer_overflows = 107152.935635, overflow cost = 535764.678177
+Layer = 2, layer_overflows = 21379.931959, overflow cost = 642664.337971
+Layer = 3, layer_overflows = 35108.199130, overflow cost = 818205.333621
+Layer = 4, layer_overflows = 24895.075876, overflow cost = 942680.713001
+Layer = 5, layer_overflows = 20571.868496, overflow cost = 1045540.055482
+Layer = 6, layer_overflows = 74269.776431, overflow cost = 1416888.937637
+Layer = 7, layer_overflows = 70067.180611, overflow cost = 1767224.840691
+Layer = 8, layer_overflows = 112370.139232, overflow cost = 2329075.536853
+Layer = 9, layer_overflows = 75884.263898, overflow cost = 2708496.856344
+Number of open nets : 0
+Number of incompleted nets : 0
+wirelength cost 10652967.1559
+via cost 3789060.0000
+overflow cost 2708496.8563
+total cost 17150524.0123
+
+===== arm 2 router =====
+policy=2 inherited_full_nets=136120 exact_start=2897577.92949906
+p=2 visited=64 proposals=512 accepted=64 global=2802204.63512294
+p=2 visited=128 proposals=1024 accepted=119 global=2768401.42413912
+p=2 visited=192 proposals=1536 accepted=175 global=2744380.19407371
+p=2 visited=256 proposals=2048 accepted=233 global=2721639.26064174
+DONE policy=2 visits=256 proposals=2048 accepted=233 pool=90005 pool_hash=3297339317584900655 score=2721639.26064174 independent_connectivity_errors=0
+real 5.18
+user 4.87
+sys 0.19
+
+===== arm 2 organizer =====
+layer 0 name=metal1  min_length=400.00 dir=0
+layer 1 name=metal2  min_length=400.00 dir=1
+layer 2 name=metal3  min_length=400.00 dir=0
+layer 3 name=metal4  min_length=400.00 dir=1
+layer 4 name=metal5  min_length=400.00 dir=0
+layer 5 name=metal6  min_length=400.00 dir=1
+layer 6 name=metal7  min_length=400.00 dir=0
+layer 7 name=metal8  min_length=400.00 dir=1
+layer 8 name=metal9  min_length=400.00 dir=0
+layer 9 name=metal10  min_length=400.00 dir=1
+Num nets = 136120
+Grid Graph Size (x, y, z)= 428 x 428 x 10
+Layer = 1, layer_overflows = 108181.784462, overflow cost = 540908.922310
+Layer = 2, layer_overflows = 22166.731527, overflow cost = 651742.579946
+Layer = 3, layer_overflows = 35135.074830, overflow cost = 827417.954097
+Layer = 4, layer_overflows = 26531.874271, overflow cost = 960077.325454
+Layer = 5, layer_overflows = 20443.636257, overflow cost = 1062295.506740
+Layer = 6, layer_overflows = 73852.233957, overflow cost = 1431556.676526
+Layer = 7, layer_overflows = 69867.956937, overflow cost = 1780896.461212
+Layer = 8, layer_overflows = 112264.295980, overflow cost = 2342217.941111
+Layer = 9, layer_overflows = 75884.263898, overflow cost = 2721639.260602
+Number of open nets : 0
+Number of incompleted nets : 0
+wirelength cost 10840668.5468
+via cost 3779628.0000
+overflow cost 2721639.2606
+total cost 17341935.8074
+
+===== arm 3 router =====
+policy=3 inherited_full_nets=136120 exact_start=2897577.92949906
+p=3 visited=64 proposals=512 accepted=62 global=2806153.32084570
+p=3 visited=128 proposals=1024 accepted=119 global=2770209.95923838
+p=3 visited=192 proposals=1536 accepted=177 global=2745809.78284507
+p=3 visited=256 proposals=2048 accepted=235 global=2721884.87853511
+DONE policy=3 visits=256 proposals=2048 accepted=235 pool=90005 pool_hash=3297339317584900655 score=2721884.87853511 independent_connectivity_errors=0
+real 5.17
+user 4.85
+sys 0.19
+
+===== arm 3 organizer =====
+layer 0 name=metal1  min_length=400.00 dir=0
+layer 1 name=metal2  min_length=400.00 dir=1
+layer 2 name=metal3  min_length=400.00 dir=0
+layer 3 name=metal4  min_length=400.00 dir=1
+layer 4 name=metal5  min_length=400.00 dir=0
+layer 5 name=metal6  min_length=400.00 dir=1
+layer 6 name=metal7  min_length=400.00 dir=0
+layer 7 name=metal8  min_length=400.00 dir=1
+layer 8 name=metal9  min_length=400.00 dir=0
+layer 9 name=metal10  min_length=400.00 dir=1
+Num nets = 136120
+Grid Graph Size (x, y, z)= 428 x 428 x 10
+Layer = 1, layer_overflows = 107797.426968, overflow cost = 538987.134839
+Layer = 2, layer_overflows = 22485.729250, overflow cost = 651415.781090
+Layer = 3, layer_overflows = 34926.297572, overflow cost = 826047.268948
+Layer = 4, layer_overflows = 25410.948867, overflow cost = 953102.013281
+Layer = 5, layer_overflows = 20423.163293, overflow cost = 1055217.829746
+Layer = 6, layer_overflows = 74273.550872, overflow cost = 1426585.584105
+Layer = 7, layer_overflows = 70800.309968, overflow cost = 1780587.133947
+Layer = 8, layer_overflows = 112356.398483, overflow cost = 2342369.126364
+Layer = 9, layer_overflows = 75903.150426, overflow cost = 2721884.878496
+Number of open nets : 0
+Number of incompleted nets : 0
+wirelength cost 10672447.4269
+via cost 3794452.0000
+overflow cost 2721884.8785
+total cost 17188784.3054

@@ -1,0 +1,116 @@
+{
+  "unique_nets_by_split": [
+    49,
+    30,
+    27
+  ],
+  "groups": 64,
+  "heuristic": "aggregate proxy only, not exact existing router baseline",
+  "metrics": [
+    {
+      "method": "mlp",
+      "k": 1,
+      "mean_regret": 1425.7737403666765,
+      "median_regret": 1587.1163778589998,
+      "best_retained": 2
+    },
+    {
+      "method": "ridge",
+      "k": 1,
+      "mean_regret": 1747.995976040293,
+      "median_regret": 1997.3094393549998,
+      "best_retained": 0
+    },
+    {
+      "method": "aggregate_heuristic",
+      "k": 1,
+      "mean_regret": 2975.517487104891,
+      "median_regret": 2608.1010508555,
+      "best_retained": 0
+    },
+    {
+      "method": "mlp",
+      "k": 5,
+      "mean_regret": 1060.7676365516295,
+      "median_regret": 746.400411905,
+      "best_retained": 3
+    },
+    {
+      "method": "ridge",
+      "k": 5,
+      "mean_regret": 1195.4085391057415,
+      "median_regret": 1306.4817536235,
+      "best_retained": 2
+    },
+    {
+      "method": "aggregate_heuristic",
+      "k": 5,
+      "mean_regret": 2701.492927014372,
+      "median_regret": 2482.0527472804997,
+      "best_retained": 1
+    },
+    {
+      "method": "mlp",
+      "k": 10,
+      "mean_regret": 956.1703188092234,
+      "median_regret": 746.400411905,
+      "best_retained": 3
+    },
+    {
+      "method": "ridge",
+      "k": 10,
+      "mean_regret": 1010.3117458222578,
+      "median_regret": 955.481078999,
+      "best_retained": 2
+    },
+    {
+      "method": "aggregate_heuristic",
+      "k": 10,
+      "mean_regret": 2668.260094968494,
+      "median_regret": 2482.0527472804997,
+      "best_retained": 1
+    },
+    {
+      "method": "mlp",
+      "k": 20,
+      "mean_regret": 757.1789500456453,
+      "median_regret": 513.96796817,
+      "best_retained": 5
+    },
+    {
+      "method": "ridge",
+      "k": 20,
+      "mean_regret": 824.1710654402375,
+      "median_regret": 638.1825089275001,
+      "best_retained": 8
+    },
+    {
+      "method": "aggregate_heuristic",
+      "k": 20,
+      "mean_regret": 1679.1772609586487,
+      "median_regret": 1788.7509656829998,
+      "best_retained": 1
+    },
+    {
+      "method": "mlp",
+      "k": 50,
+      "mean_regret": 274.3072174526765,
+      "median_regret": 93.86716730000012,
+      "best_retained": 26
+    },
+    {
+      "method": "ridge",
+      "k": 50,
+      "mean_regret": 166.44726724414056,
+      "median_regret": 69.38504705549997,
+      "best_retained": 21
+    },
+    {
+      "method": "aggregate_heuristic",
+      "k": 50,
+      "mean_regret": 985.1123046816124,
+      "median_regret": 1004.96640017605,
+      "best_retained": 3
+    }
+  ]
+}

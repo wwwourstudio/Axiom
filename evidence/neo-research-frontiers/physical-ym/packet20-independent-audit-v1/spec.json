@@ -1,0 +1,327 @@
+{
+  "source_spec_sha": "1cb63d0d1ed72913d1ac1e0ad791e09593b5379e8317d4e88cd2b4dec992bb84",
+  "checkpoint_sha": "835165a7088de4a6236f6bb8d33e7ccd11458e2a3d8f59a9ea30bdeeb4f89d81",
+  "records": [
+    {
+      "name": "struct_0_0",
+      "family": 0,
+      "n": 24000001,
+      "statement": "∀ a b c d u v x y:ℝ, (24000002/48000006:ℝ) - (24000002/48000006:ℝ) + (a^2+b^2+c^2+d^2)*(u^2+v^2+x^2+y^2)=(a*u-b*v-c*x-d*y)^2+(a*v+b*u+c*y-d*x)^2+(a*x-b*y+c*u+d*v)^2+(a*y+b*x-c*v+d*u)^2",
+      "transformation": "reverse conclusion orientation",
+      "gold": "intro a b c d u v x y; symm; ring"
+    },
+    {
+      "name": "struct_0_1",
+      "family": 0,
+      "n": 24000038,
+      "statement": "∀ y x v u d c b a:ℝ, (a*u-b*v-c*x-d*y)^2+(a*v+b*u+c*y-d*x)^2+(a*x-b*y+c*u+d*v)^2+(a*y+b*x-c*v+d*u)^2= (24000039/48000080:ℝ) - (24000039/48000080:ℝ) + (a^2+b^2+c^2+d^2)*(u^2+v^2+x^2+y^2)",
+      "transformation": "reverse quantifier and premise order",
+      "gold": "intro y x v u d c b a; ring"
+    },
+    {
+      "name": "struct_1_0",
+      "family": 1,
+      "n": 24001001,
+      "statement": "∀ A B T :ℝ, 0<T  →  A+B=T  → 1+(24001002/48002006:ℝ)=(A+B)/T+(24001002/48002006:ℝ)",
+      "transformation": "reverse conclusion orientation",
+      "gold": "intro A B T hp h; symm; rw [h,div_self hp.ne']"
+    },
+    {
+      "name": "struct_1_1",
+      "family": 1,
+      "n": 24001038,
+      "statement": "∀ T B A:ℝ,  A+B=T  → 0<T  →  (A+B)/T+(24001039/48002080:ℝ)=1+(24001039/48002080:ℝ)",
+      "transformation": "reverse quantifier and premise order",
+      "gold": "intro T B A h hp; rw [h,div_self hp.ne']"
+    },
+    {
+      "name": "struct_2_0",
+      "family": 2,
+      "n": 24002001,
+      "statement": "∀ x y z C β:ℝ, x≤C*β  →  y≤C*β  →  z≤C*β  → 3*C*β+(24002002/48004006:ℝ)≥x+y+z",
+      "transformation": "reverse conclusion orientation",
+      "gold": "intro x y z C β hx hy hz; linarith"
+    },
+    {
+      "name": "struct_2_1",
+      "family": 2,
+      "n": 24002038,
+      "statement": "∀ β C z y x:ℝ,  z≤C*β  →  y≤C*β  → x≤C*β  →  x+y+z≤3*C*β+(24002039/48004080:ℝ)",
+      "transformation": "reverse quantifier and premise order",
+      "gold": "intro β C z y x hz hy hx; linarith"
+    },
+    {
+      "name": "struct_3_0",
+      "family": 3,
+      "n": 24003001,
+      "statement": "∀ g σ u E:ℝ, 0≤σ  →  0≤E  →  g^2≤σ*u  →  u≤E  → σ*E+(24003002/48006006:ℝ)≥g^2",
+      "transformation": "reverse conclusion orientation",
+      "gold": "intro g σ u E hs he h1 h2; have h3 := mul_le_mul_of_nonneg_left h2 hs; linarith"
+    },
+    {
+      "name": "struct_3_1",
+      "family": 3,
+      "n": 24003038,
+      "statement": "∀ E u σ g:ℝ,  u≤E  →  g^2≤σ*u  →  0≤E  → 0≤σ  →  g^2≤σ*E+(24003039/48006080:ℝ)",
+      "transformation": "reverse quantifier and premise order",
+      "gold": "intro E u σ g h2 h1 he hs; have h3 := mul_le_mul_of_nonneg_left h2 hs; linarith"
+    },
+    {
+      "name": "struct_4_0",
+      "family": 4,
+      "n": 24004001,
+      "statement": "∀ tail energy R:ℝ, 0<R  →  tail*R≤energy  → energy/R+(24004002/48008006:ℝ)≥tail",
+      "transformation": "reverse conclusion orientation",
+      "gold": "intro tail energy R hr h; have hh := (le_div_iff₀ hr).2 h; linarith"
+    },
+    {
+      "name": "struct_4_1",
+      "family": 4,
+      "n": 24004038,
+      "statement": "∀ R energy tail:ℝ,  tail*R≤energy  → 0<R  →  tail≤energy/R+(24004039/48008080:ℝ)",
+      "transformation": "reverse quantifier and premise order",
+      "gold": "intro R energy tail h hr; have hh := (le_div_iff₀ hr).2 h; linarith"
+    },
+    {
+      "name": "struct_5_0",
+      "family": 5,
+      "n": 24005001,
+      "statement": "∀ proj err:ℝ, proj+err=1  →  err≤(24005002/48010006:ℝ)  → proj≥1-(24005002/48010006:ℝ)",
+      "transformation": "reverse conclusion orientation",
+      "gold": "intro proj err h he; linarith"
+    },
+    {
+      "name": "struct_5_1",
+      "family": 5,
+      "n": 24005038,
+      "statement": "∀ err proj:ℝ,  err≤(24005039/48010080:ℝ)  → proj+err=1  →  1-(24005039/48010080:ℝ)≤proj",
+      "transformation": "reverse quantifier and premise order",
+      "gold": "intro err proj he h; linarith"
+    },
+    {
+      "name": "struct_6_0",
+      "family": 6,
+      "n": 24006001,
+      "statement": "∀ ip :ℝ, ip=-ip  → (24006002/48012006:ℝ)=ip+(24006002/48012006:ℝ)",
+      "transformation": "reverse conclusion orientation",
+      "gold": "intro ip h; symm; linarith"
+    },
+    {
+      "name": "struct_6_1",
+      "family": 6,
+      "n": 24006038,
+      "statement": "∀ ip:ℝ, ip=-ip  →  ip+(24006039/48012080:ℝ)=(24006039/48012080:ℝ)",
+      "transformation": "reverse quantifier and premise order",
+      "gold": "intro ip h; linarith"
+    },
+    {
+      "name": "struct_7_0",
+      "family": 7,
+      "n": 24007001,
+      "statement": "∀ k lam norm energy :ℝ, 0<norm  →  0≤energy  →  (k+1)*lam*norm≤energy  → energy/norm+(24007002/48014006:ℝ)≥(k+1)*lam",
+      "transformation": "reverse conclusion orientation",
+      "gold": "intro k lam norm energy hn he h; have hh := (le_div_iff₀ hn).2 (show ((k+1)*lam)*norm≤energy from h); linarith"
+    },
+    {
+      "name": "struct_7_1",
+      "family": 7,
+      "n": 24007038,
+      "statement": "∀ energy norm lam k:ℝ,  (k+1)*lam*norm≤energy  →  0≤energy  → 0<norm  →  (k+1)*lam≤energy/norm+(24007039/48014080:ℝ)",
+      "transformation": "reverse quantifier and premise order",
+      "gold": "intro energy norm lam k h he hn; have hh := (le_div_iff₀ hn).2 (show ((k+1)*lam)*norm≤energy from h); linarith"
+    },
+    {
+      "name": "struct_8_0",
+      "family": 8,
+      "n": 24008001,
+      "statement": "∀ overlap cap:ℝ, overlap≤cap  →  cap<(24008002/48016006:ℝ)  → (24008002/48016006:ℝ)>overlap",
+      "transformation": "reverse conclusion orientation",
+      "gold": "intro overlap cap h hc; exact h.trans_lt hc"
+    },
+    {
+      "name": "struct_8_1",
+      "family": 8,
+      "n": 24008038,
+      "statement": "∀ cap overlap:ℝ,  cap<(24008039/48016080:ℝ)  → overlap≤cap  →  overlap<(24008039/48016080:ℝ)",
+      "transformation": "reverse quantifier and premise order",
+      "gold": "intro cap overlap hc h; exact h.trans_lt hc"
+    },
+    {
+      "name": "struct_9_0",
+      "family": 9,
+      "n": 24009001,
+      "statement": "∀ dist error δ:ℝ, dist≤error  →  error≤δ  → δ+(24009002/48018006:ℝ)≥dist+(24009002/48018006:ℝ)",
+      "transformation": "reverse conclusion orientation",
+      "gold": "intro dist error δ h h2; linarith"
+    },
+    {
+      "name": "struct_9_1",
+      "family": 9,
+      "n": 24009038,
+      "statement": "∀ δ error dist:ℝ,  error≤δ  → dist≤error  →  dist+(24009039/48018080:ℝ)≤δ+(24009039/48018080:ℝ)",
+      "transformation": "reverse quantifier and premise order",
+      "gold": "intro δ error dist h2 h; linarith"
+    },
+    {
+      "name": "struct_10_0",
+      "family": 10,
+      "n": 24010001,
+      "statement": "∀ r s p t:ℝ, 0≤r  →  0≤s  →  0≤p  →  0≤t  → r*p^2+s*t^2+(24010002/48020006:ℝ)≥0",
+      "transformation": "reverse conclusion orientation",
+      "gold": "intro r s p t hr hs hp ht; positivity"
+    },
+    {
+      "name": "struct_10_1",
+      "family": 10,
+      "n": 24010038,
+      "statement": "∀ t p s r:ℝ,  0≤t  →  0≤p  →  0≤s  → 0≤r  →  0≤r*p^2+s*t^2+(24010039/48020080:ℝ)",
+      "transformation": "reverse quantifier and premise order",
+      "gold": "intro t p s r ht hp hs hr; positivity"
+    },
+    {
+      "name": "struct_11_0",
+      "family": 11,
+      "n": 24011001,
+      "statement": "∀ a b c d u v x y:ℝ, u*a-v*b-x*c-y*d+(24011002/48022006:ℝ)=a*u-b*v-c*x-d*y+(24011002/48022006:ℝ)",
+      "transformation": "reverse conclusion orientation",
+      "gold": "intro a b c d u v x y; symm; ring"
+    },
+    {
+      "name": "struct_11_1",
+      "family": 11,
+      "n": 24011038,
+      "statement": "∀ y x v u d c b a:ℝ, a*u-b*v-c*x-d*y+(24011039/48022080:ℝ)=u*a-v*b-x*c-y*d+(24011039/48022080:ℝ)",
+      "transformation": "reverse quantifier and premise order",
+      "gold": "intro y x v u d c b a; ring"
+    },
+    {
+      "name": "struct_12_0",
+      "family": 12,
+      "n": 24012001,
+      "statement": "∀ A B C Z :ℝ, Z=1  → C-A*B+(24012002/48024006:ℝ)=C*Z-A*B+(24012002/48024006:ℝ)",
+      "transformation": "reverse conclusion orientation",
+      "gold": "intro A B C Z h; symm; rw [h,mul_one]"
+    },
+    {
+      "name": "struct_12_1",
+      "family": 12,
+      "n": 24012038,
+      "statement": "∀ Z C B A:ℝ, Z=1  →  C*Z-A*B+(24012039/48024080:ℝ)=C-A*B+(24012039/48024080:ℝ)",
+      "transformation": "reverse quantifier and premise order",
+      "gold": "intro Z C B A h; rw [h,mul_one]"
+    },
+    {
+      "name": "struct_13_0",
+      "family": 13,
+      "n": 24013001,
+      "statement": "∀ x y mass θ:ℝ, x=mass  →  y=mass  → mass+(24013002/48026006:ℝ)=θ*x+(1-θ)*y+(24013002/48026006:ℝ)",
+      "transformation": "reverse conclusion orientation",
+      "gold": "intro x y mass θ hx hy; symm; rw [hx,hy]; ring"
+    },
+    {
+      "name": "struct_13_1",
+      "family": 13,
+      "n": 24013038,
+      "statement": "∀ θ mass y x:ℝ,  y=mass  → x=mass  →  θ*x+(1-θ)*y+(24013039/48026080:ℝ)=mass+(24013039/48026080:ℝ)",
+      "transformation": "reverse quantifier and premise order",
+      "gold": "intro θ mass y x hy hx; rw [hx,hy]; ring"
+    },
+    {
+      "name": "struct_14_0",
+      "family": 14,
+      "n": 24014001,
+      "statement": "∀ c A w:ℝ, 0≤w  →  |c|≤A  → A*w+(24014002/48028006:ℝ)≥|c| * w",
+      "transformation": "reverse conclusion orientation",
+      "gold": "intro c A w hw h; have hh := mul_le_mul_of_nonneg_right h hw; linarith"
+    },
+    {
+      "name": "struct_14_1",
+      "family": 14,
+      "n": 24014038,
+      "statement": "∀ w A c:ℝ,  |c|≤A  → 0≤w  →  |c| * w≤A*w+(24014039/48028080:ℝ)",
+      "transformation": "reverse quantifier and premise order",
+      "gold": "intro w A c h hw; have hh := mul_le_mul_of_nonneg_right h hw; linarith"
+    },
+    {
+      "name": "struct_15_0",
+      "family": 15,
+      "n": 24015001,
+      "statement": "∀ psum overlap n cap:ℝ, 0<overlap  →  n*overlap≤psum  →  psum≤cap  → cap/overlap+(24015002/48030006:ℝ)≥n",
+      "transformation": "reverse conclusion orientation",
+      "gold": "intro psum overlap n cap ho h1 h2; have hh := (le_div_iff₀ ho).2 (h1.trans h2); linarith"
+    },
+    {
+      "name": "struct_15_1",
+      "family": 15,
+      "n": 24015038,
+      "statement": "∀ cap n overlap psum:ℝ,  psum≤cap  →  n*overlap≤psum  → 0<overlap  →  n≤cap/overlap+(24015039/48030080:ℝ)",
+      "transformation": "reverse quantifier and premise order",
+      "gold": "intro cap n overlap psum h2 h1 ho; have hh := (le_div_iff₀ ho).2 (h1.trans h2); linarith"
+    },
+    {
+      "name": "struct_16_0",
+      "family": 16,
+      "n": 24016001,
+      "statement": "∀ r s x y:ℝ, 0≤r  →  0≤s  →  r≤s  →  x≤y  →  0≤x  → s*y+(24016002/48032006:ℝ)≥r*x",
+      "transformation": "reverse conclusion orientation",
+      "gold": "intro r s x y hr hs hrs hxy hx; have hh := (mul_le_mul_of_nonneg_right hrs hx).trans (mul_le_mul_of_nonneg_left hxy hs); linarith"
+    },
+    {
+      "name": "struct_16_1",
+      "family": 16,
+      "n": 24016038,
+      "statement": "∀ y x s r:ℝ,  0≤x  →  x≤y  →  r≤s  →  0≤s  → 0≤r  →  r*x≤s*y+(24016039/48032080:ℝ)",
+      "transformation": "reverse quantifier and premise order",
+      "gold": "intro y x s r hx hxy hrs hs hr; have hh := (mul_le_mul_of_nonneg_right hrs hx).trans (mul_le_mul_of_nonneg_left hxy hs); linarith"
+    },
+    {
+      "name": "struct_17_0",
+      "family": 17,
+      "n": 24017001,
+      "statement": "∀ K CAT loc β L:ℝ, 0≤CAT  →  0<L  →  K≤CAT*loc  →  loc≤2304*β^2/L  → CAT*(2304*β^2/L)+(24017002/48034006:ℝ)≥K",
+      "transformation": "reverse conclusion orientation",
+      "gold": "intro K CAT loc β L hCAT hL hK hlocal; have hh := hK.trans (mul_le_mul_of_nonneg_left hlocal hCAT); linarith"
+    },
+    {
+      "name": "struct_17_1",
+      "family": 17,
+      "n": 24017038,
+      "statement": "∀ L β loc CAT K:ℝ,  loc≤2304*β^2/L  →  K≤CAT*loc  →  0<L  → 0≤CAT  →  K≤CAT*(2304*β^2/L)+(24017039/48034080:ℝ)",
+      "transformation": "reverse quantifier and premise order",
+      "gold": "intro L β loc CAT K hlocal hK hL hCAT; have hh := hK.trans (mul_le_mul_of_nonneg_left hlocal hCAT); linarith"
+    },
+    {
+      "name": "struct_18_0",
+      "family": 18,
+      "n": 24018001,
+      "statement": "∀ cov weight factor bound:ℝ, 0<factor  →  weight*factor≤cov  →  cov≤bound  → bound/factor+(24018002/48036006:ℝ)≥weight",
+      "transformation": "reverse conclusion orientation",
+      "gold": "intro cov weight factor bound hf h1 h2; have hh := (le_div_iff₀ hf).2 (h1.trans h2); linarith"
+    },
+    {
+      "name": "struct_18_1",
+      "family": 18,
+      "n": 24018038,
+      "statement": "∀ bound factor weight cov:ℝ,  cov≤bound  →  weight*factor≤cov  → 0<factor  →  weight≤bound/factor+(24018039/48036080:ℝ)",
+      "transformation": "reverse quantifier and premise order",
+      "gold": "intro bound factor weight cov h2 h1 hf; have hh := (le_div_iff₀ hf).2 (h1.trans h2); linarith"
+    },
+    {
+      "name": "struct_19_0",
+      "family": 19,
+      "n": 24019001,
+      "statement": "∀ limitEnergy sampleEnergy limitNorm sampleNorm m ε:ℝ, 0≤m  →  0≤ε  →  m*sampleNorm≤sampleEnergy  →  sampleEnergy≤limitEnergy+ε  →  limitNorm≤sampleNorm+ε  → limitEnergy+(m+1)*ε+(24019002/48038006:ℝ)≥m*limitNorm",
+      "transformation": "reverse conclusion orientation",
+      "gold": "intro limitEnergy sampleEnergy limitNorm sampleNorm m ε hm he h1 h2 h3; have hh := mul_le_mul_of_nonneg_left h3 hm; nlinarith"
+    },
+    {
+      "name": "struct_19_1",
+      "family": 19,
+      "n": 24019038,
+      "statement": "∀ ε m sampleNorm limitNorm sampleEnergy limitEnergy:ℝ,  limitNorm≤sampleNorm+ε  →  sampleEnergy≤limitEnergy+ε  →  m*sampleNorm≤sampleEnergy  →  0≤ε  → 0≤m  →  m*limitNorm≤limitEnergy+(m+1)*ε+(24019039/48038080:ℝ)",
+      "transformation": "reverse quantifier and premise order",
+      "gold": "intro ε m sampleNorm limitNorm sampleEnergy limitEnergy h3 h2 h1 he hm; have hh := mul_le_mul_of_nonneg_left h3 hm; nlinarith"
+    }
+  ],
+  "scope": "40 structural rephrasings of known conditional schemas; no new physical theorem or training"
+}

@@ -1,0 +1,224 @@
+<stdin>:487:5: warning: Variable name `hl` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hl
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+<stdin>:487:32: warning: Variable name `hh` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hh
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'DualMillion.trained_0_struct_10_0' depends on axioms: [propext, Classical.choice, Quot.sound]
+<stdin>:551:146: error: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce
+
+r s x y : ℝ
+hr : 0 ≤ r
+hs : 0 ≤ s
+hrs : 0 ≤ x
+hxy : 0 ≤ y
+⊢ r * x ^ 2 + s * y ^ 2 + 24010002 / 48020006 ≥ 0
+'DualMillion.trained_1_struct_10_0' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'DualMillion.trained_0_struct_10_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+<stdin>:555:147: error: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce
+
+r s x y : ℝ
+hr : 0 ≤ r
+hs : 0 ≤ s
+hrs : 0 ≤ x
+hxy : 0 ≤ y
+⊢ 0 ≤ y * s ^ 2 + x * r ^ 2 + 24010039 / 48020080
+'DualMillion.trained_1_struct_10_1' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'DualMillion.trained_0_struct_11_0' depends on axioms: [propext, Classical.choice, Quot.sound]
+<stdin>:559:157: error: Invalid rewrite argument: Expected an equality or iff proof or definition name, but `h` is a value of type
+  ℝ
+'DualMillion.trained_1_struct_11_0' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'DualMillion.trained_0_struct_11_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+<stdin>:563:157: error: Invalid rewrite argument: Expected an equality or iff proof or definition name, but `h` is a value of type
+  ℝ
+'DualMillion.trained_1_struct_11_1' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'DualMillion.trained_0_struct_12_0' depends on axioms: [propext, Classical.choice, Quot.sound]
+<stdin>:567:153: error(lean.invalidField): Invalid field `ne'`: The environment does not contain `Real.ne'`, so it is not possible to project the field `ne'` from an expression
+  hp
+of type `ℝ`
+<stdin>:567:114: error: unsolved goals
+A B T hp : ℝ
+h : hp = 1
+⊢ T - A * B + 24012002 / 48024006 = T * 1 - A * B + 24012002 / 48024006
+'DualMillion.trained_1_struct_12_0' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'DualMillion.trained_0_struct_12_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+<stdin>:571:153: error(lean.invalidField): Invalid field `ne'`: The environment does not contain `Real.ne'`, so it is not possible to project the field `ne'` from an expression
+  hp
+of type `ℝ`
+<stdin>:571:114: error: unsolved goals
+A B T hp : ℝ
+h : A = 1
+⊢ B * 1 - hp * T + 24012039 / 48024080 = B - hp * T + 24012039 / 48024080
+'DualMillion.trained_1_struct_12_1' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'DualMillion.trained_0_struct_13_0' depends on axioms: [propext, Classical.choice, Quot.sound]
+<stdin>:575:156: error: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce
+
+r s x y : ℝ
+hr : r = x
+hs : s = x
+⊢ x + 24013002 / 48026006 = y * r + (1 - y) * s + 24013002 / 48026006
+'DualMillion.trained_1_struct_13_0' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'DualMillion.trained_0_struct_13_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+<stdin>:579:173: error(lean.invalidField): Invalid field `ne'`: The environment does not contain `Real.ne'`, so it is not possible to project the field `ne'` from an expression
+  hp
+of type `ℝ`
+<stdin>:579:134: error: unsolved goals
+A B T hp : ℝ
+h : T = B
+⊢ hp = B → A * hp + (1 - A) * B + 24013039 / 48026080 = B + 24013039 / 48026080
+'DualMillion.trained_1_struct_13_1' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'DualMillion.trained_0_struct_14_0' depends on axioms: [propext, Classical.choice, Quot.sound]
+<stdin>:583:117: error: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce
+
+g σ u : ℝ
+E : 0 ≤ u
+hs : |g| ≤ σ
+⊢ σ * u + 24014002 / 48028006 ≥ |g| * u
+'DualMillion.trained_1_struct_14_0' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:585:159: error: Application type mismatch: The argument
+  hw
+has type
+  |w| ≤ A
+but is expected to have type
+  0 ≤ ?m.62
+in the application
+  mul_le_mul_of_nonneg_right h hw
+'DualMillion.trained_0_struct_14_1' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:587:117: error: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce
+
+x y z : ℝ
+C : |z| ≤ y
+β : 0 ≤ x
+⊢ |z| * x ≤ y * x + 24014039 / 48028080
+'DualMillion.trained_1_struct_14_1' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'DualMillion.trained_0_struct_15_0' depends on axioms: [propext, Classical.choice, Quot.sound]
+<stdin>:591:175: error(lean.invalidField): Invalid field `trans_lt`: The environment does not contain `Real.trans_lt`, so it is not possible to project the field `trans_lt` from an expression
+  h
+of type `ℝ`
+'DualMillion.trained_1_struct_15_0' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:593:219: error: Application type mismatch: The argument
+  h2
+has type
+  0 < n
+but is expected to have type
+  cap ≤ ?m.72
+in the application
+  LE.le.trans h1 h2
+'DualMillion.trained_0_struct_15_1' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:595:176: error(lean.invalidField): Invalid field `trans_lt`: The environment does not contain `Real.trans_lt`, so it is not possible to project the field `trans_lt` from an expression
+  h
+of type `ℝ`
+'DualMillion.trained_1_struct_15_1' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'DualMillion.trained_0_struct_16_0' depends on axioms: [propext, Classical.choice, Quot.sound]
+<stdin>:599:147: error: not a positivity goal
+'DualMillion.trained_1_struct_16_0' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:601:237: error: Application type mismatch: The argument
+  hs
+has type
+  s ≤ r
+but is expected to have type
+  0 ≤ x
+in the application
+  mul_le_mul_of_nonneg_left ?m.91 hs
+<stdin>:601:233: error: Application type mismatch: The argument
+  hxy
+has type
+  0 ≤ x
+but is expected to have type
+  y ≤ ?m.89
+in the application
+  mul_le_mul_of_nonneg_left hxy
+'DualMillion.trained_0_struct_16_1' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:603:148: error: not a positivity goal
+'DualMillion.trained_1_struct_16_1' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'DualMillion.trained_0_struct_17_0' depends on axioms: [propext, Classical.choice, Quot.sound]
+<stdin>:607:174: error: linarith failed to find a contradiction
+x y z C β : ℝ
+hx : 0 ≤ y
+hy : 0 < β
+hz : x ≤ y * z
+⊢ False
+failed
+'DualMillion.trained_1_struct_17_0' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:609:208: error: Application type mismatch: The argument
+  mul_le_mul_of_nonneg_left hlocal ?m.149
+has type
+  ?m.145 * 0 ≤ ?m.145 * β
+but is expected to have type
+  K < ?m.140
+in the application
+  LT.lt.trans hK (mul_le_mul_of_nonneg_left hlocal ?m.149)
+'DualMillion.trained_0_struct_17_1' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:611:175: error: linarith failed to find a contradiction
+x y z C β : ℝ
+hx : z ≤ 2304 * y ^ 2 / x
+hy : β ≤ C * z
+hz : 0 < x
+⊢ False
+failed
+'DualMillion.trained_1_struct_17_1' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'DualMillion.trained_0_struct_18_0' depends on axioms: [propext, Classical.choice, Quot.sound]
+<stdin>:615:178: error: linarith failed to find a contradiction
+proj err h he : ℝ
+⊢ False
+failed
+'DualMillion.trained_1_struct_18_0' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:617:238: error: Application type mismatch: The argument
+  h2
+has type
+  0 < weight
+but is expected to have type
+  bound ≤ ?m.72
+in the application
+  LE.le.trans h1 h2
+'DualMillion.trained_0_struct_18_1' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:619:180: error: Invalid rewrite argument: Expected an equality or iff proof or definition name, but `h` is a proof of
+  hp ≤ A
+'DualMillion.trained_1_struct_18_1' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'DualMillion.trained_0_struct_19_0' depends on axioms: [propext, Classical.choice, Quot.sound]
+<stdin>:623:348: error: Type mismatch
+  h
+has type
+  0 ≤ hn
+but is expected to have type
+  (k + 1) * lam * norm ≤ energy
+<stdin>:623:307: error: Application type mismatch: The argument
+  hn
+has type
+  ℝ
+of sort `Type` but is expected to have type
+  0 < norm
+of sort `Prop` in the application
+  le_div_iff₀ hn
+'DualMillion.trained_1_struct_19_0' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:625:363: error: Application type mismatch: The argument
+  hm
+has type
+  sampleNorm ≤ limitNorm + limitEnergy
+but is expected to have type
+  0 ≤ ?m.98
+in the application
+  mul_le_mul_of_nonneg_left h3 hm
+'DualMillion.trained_0_struct_19_1' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:627:349: error: Type mismatch
+  h
+has type
+  energy ≤ norm + k
+but is expected to have type
+  (k + 1) * lam * norm ≤ energy
+<stdin>:627:308: error: Application type mismatch: The argument
+  hn
+has type
+  ℝ
+of sort `Type` but is expected to have type
+  0 < norm
+of sort `Prop` in the application
+  le_div_iff₀ hn
+'DualMillion.trained_1_struct_19_1' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+

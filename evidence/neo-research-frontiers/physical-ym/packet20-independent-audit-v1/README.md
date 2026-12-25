@@ -1,0 +1,9 @@
+# Independent packet20 machine dispatch and structural retake audit
+
+Author: Uncle Ted.
+
+Exact checkpoint SHA 835165a7088de4a6236f6bb8d33e7ccd11458e2a3d8f59a9ea30bdeeb4f89d81, 268×119 scalars all finite, previous 268×99 bit-identical. Independently replayed all 1,000,000 unique IDs 7,000,000–7,999,999, 50,000 each family, exact n/witness coordinate/action ID mapping and SHA256 equality. Stream 67d62513d4c2d11c8cbd7609d58ec1d25a782499035c7139537c1117ff378bcd, archive f02e1e9e4abc524dee88af202a26b09c4ab8428e7ae70a2cfe594676246c4c21. Raw archive stays local.
+
+Independent feature encoder replay reproduces all 60 machine action scores and IDs exactly (max absolute error zero). Inputs only statement/name/index/branch, no expected labels. Machine-selected IDs 99–118 each three times; native worker source reproduces statement and fixed action text exactly, action hashes match, all 60 grade clean standard axioms, batch exit zero; state marks 60 resolved, round2 emits no new directive. This is bounded machine-selected fixed proof-action dispatch, not a model independently inventing research tasks or instructing arbitrary external agents. Human-authored descriptors, action library and worker mapping remain explicit.
+
+Separate pre-registered structural retake: 40/40 independent gold native statements accepted; 20 families, two changes per family (reverse conclusion presentation, reverse quantifier and premise order). Original 60 parameter-heldout result is distinct. Frozen prior meeting action head 0/40 top1 and 0/40 top2; trained packet model 29/40 top1 and 29/40 top2, 11 failed. Every candidate reached native checker; no error-ceiling censoring. No weights changed, no training run, no claim physical Wilson coverage or decay estimates solved. Exact spec, logs and reproducible read-only replay code attached. This shows limited structural generalization and preserves regression visibility.

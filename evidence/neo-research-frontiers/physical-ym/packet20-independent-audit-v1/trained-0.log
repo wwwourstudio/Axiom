@@ -1,0 +1,188 @@
+<stdin>:487:5: warning: Variable name `hl` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hl
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+<stdin>:487:32: warning: Variable name `hh` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hh
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'DualMillion.trained_0_struct_0_0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualMillion.trained_1_struct_0_0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualMillion.trained_0_struct_0_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualMillion.trained_1_struct_0_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualMillion.trained_0_struct_1_0' depends on axioms: [propext, Classical.choice, Quot.sound]
+<stdin>:559:143: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  ?a * 1
+in the target expression
+  1 + 24001002 / 48002006 = C / C + 24001002 / 48002006
+
+A B C : ℝ
+Z : 0 < C
+h : A + B = C
+⊢ 1 + 24001002 / 48002006 = C / C + 24001002 / 48002006
+'DualMillion.trained_1_struct_1_0' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:561:142: error: Invalid rewrite argument: Expected an equality or iff proof or definition name, but `h` is a proof of
+  0 < A
+'DualMillion.trained_0_struct_1_1' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:563:141: error: Invalid rewrite argument: Expected an equality or iff proof or definition name, but `h` is a proof of
+  0 < A
+'DualMillion.trained_1_struct_1_1' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'DualMillion.trained_0_struct_2_0' depends on axioms: [propext, Classical.choice, Quot.sound]
+<stdin>:567:146: error: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce
+
+K CAT loc β L : ℝ
+hCAT : K ≤ β * L
+hL : CAT ≤ β * L
+hK : loc ≤ β * L
+⊢ 3 * β * L + 24002002 / 48004006 ≥ K + CAT + loc
+'DualMillion.trained_1_struct_2_0' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'DualMillion.trained_0_struct_2_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+<stdin>:571:147: error: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce
+
+K CAT loc β L : ℝ
+hCAT : loc ≤ CAT * K
+hL : β ≤ CAT * K
+hK : L ≤ CAT * K
+⊢ L + β + loc ≤ 3 * CAT * K + 24002039 / 48004080
+'DualMillion.trained_1_struct_2_1' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'DualMillion.trained_0_struct_3_0' depends on axioms: [propext, Classical.choice, Quot.sound]
+<stdin>:575:142: error: not a positivity goal
+'DualMillion.trained_1_struct_3_0' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:577:183: error: Application type mismatch: The argument
+  hs
+has type
+  σ ≤ g
+but is expected to have type
+  0 ≤ ?m.106
+in the application
+  mul_le_mul_of_nonneg_left h2 hs
+'DualMillion.trained_0_struct_3_1' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:579:143: error: not a positivity goal
+'DualMillion.trained_1_struct_3_1' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'DualMillion.trained_0_struct_4_0' depends on axioms: [propext, Classical.choice, Quot.sound]
+<stdin>:583:144: error: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce
+
+k lam norm : ℝ
+energy : 0 < norm
+hn : k * norm ≤ lam
+⊢ lam / norm + 24004002 / 48008006 ≥ k
+'DualMillion.trained_1_struct_4_0' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:585:174: error: Application type mismatch: The argument
+  h
+has type
+  0 < tail
+but is expected to have type
+  ?m.56 * ?m.58 ≤ ?m.57
+in the application
+  (le_div_iff₀ ?m.59).mpr h
+'DualMillion.trained_0_struct_4_1' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:587:145: error: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce
+
+k lam norm : ℝ
+energy : norm * k ≤ lam
+hn : 0 < k
+⊢ norm ≤ lam / k + 24004039 / 48008080
+'DualMillion.trained_1_struct_4_1' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'DualMillion.trained_0_struct_5_0' depends on axioms: [propext, Classical.choice, Quot.sound]
+<stdin>:591:145: error: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce
+
+dist error : ℝ
+δ : dist + error = 1
+h : error ≤ 24005002 / 48010006
+⊢ dist ≥ 1 - 24005002 / 48010006
+'DualMillion.trained_1_struct_5_0' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'DualMillion.trained_0_struct_5_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+<stdin>:595:146: error: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce
+
+dist error : ℝ
+δ : dist ≤ 24005039 / 48010080
+h : error + dist = 1
+⊢ 1 - 24005039 / 48010080 ≤ error
+'DualMillion.trained_1_struct_5_1' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'DualMillion.trained_0_struct_6_0' depends on axioms: [propext, Classical.choice, Quot.sound]
+<stdin>:599:113: error: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce
+
+A : ℝ
+B : A = -A
+⊢ 24006002 / 48012006 = A + 24006002 / 48012006
+'DualMillion.trained_1_struct_6_0' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'DualMillion.trained_0_struct_6_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+<stdin>:603:113: error: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce
+
+A : ℝ
+B : A = -A
+⊢ A + 24006039 / 48012080 = 24006039 / 48012080
+'DualMillion.trained_1_struct_6_1' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'DualMillion.trained_0_struct_7_0' depends on axioms: [propext, Classical.choice, Quot.sound]
+<stdin>:607:210: error: Application type mismatch: The argument
+  h
+has type
+  0 < R
+but is expected to have type
+  ?m.80 * ?m.82 ≤ ?m.81
+in the application
+  (le_div_iff₀ ?m.83).mpr h
+'DualMillion.trained_1_struct_7_0' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:609:252: error: Type mismatch
+  h
+has type
+  0 < lam
+but is expected to have type
+  (k + 1) * lam * norm ≤ energy
+<stdin>:609:211: error: Application type mismatch: The argument
+  hn
+has type
+  (energy + 1) * norm * lam ≤ k
+but is expected to have type
+  0 < norm
+in the application
+  le_div_iff₀ hn
+'DualMillion.trained_0_struct_7_1' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:611:204: error: Application type mismatch: The argument
+  hr
+has type
+  ℝ
+of sort `Type` but is expected to have type
+  0 < energy
+of sort `Prop` in the application
+  le_div_iff₀ hr
+'DualMillion.trained_1_struct_7_1' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'DualMillion.trained_0_struct_8_0' depends on axioms: [propext, Classical.choice, Quot.sound]
+<stdin>:615:154: error: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce
+
+psum overlap : ℝ
+n : psum ≤ overlap
+cap : overlap < 24008002 / 48016006
+⊢ 24008002 / 48016006 > psum
+'DualMillion.trained_1_struct_8_0' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:617:162: error(lean.invalidField): Invalid field `trans_lt`: The environment does not contain `Quot.lift.trans_lt`, so it is not possible to project the field `trans_lt` from an expression
+  h
+of type
+  Quot.lift (fun a₁ => Quotient.lift ((fun x1 x2 => x1 < x2) a₁) ⋯ (↑24008039 * (↑48016080)⁻¹)) ⋯ overlap.cauchy
+'DualMillion.trained_0_struct_8_1' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:619:155: error: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce
+
+psum overlap : ℝ
+n : psum < 24008039 / 48016080
+cap : overlap ≤ psum
+⊢ overlap < 24008039 / 48016080
+'DualMillion.trained_1_struct_8_1' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'DualMillion.trained_0_struct_9_0' depends on axioms: [propext, Classical.choice, Quot.sound]
+<stdin>:623:153: error: linarith failed to find a contradiction
+proj err h : ℝ
+he : proj ≤ err
+⊢ False
+failed
+'DualMillion.trained_1_struct_9_0' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'DualMillion.trained_0_struct_9_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+<stdin>:627:154: error: linarith failed to find a contradiction
+proj err h : ℝ
+he : err ≤ proj
+⊢ False
+failed
+'DualMillion.trained_1_struct_9_1' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+

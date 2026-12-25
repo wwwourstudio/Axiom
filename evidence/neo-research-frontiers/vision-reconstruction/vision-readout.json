@@ -1,0 +1,99 @@
+{
+  "baseline": {
+    "sameOriginal": {
+      "latent": 24,
+      "compression": 10.666666666666666,
+      "familiar": {
+        "iou": 0.8713,
+        "mse": 0.03195,
+        "pixelAccuracy": 0.9706
+      },
+      "novel": {
+        "iou": 0.5602,
+        "mse": 0.04086,
+        "pixelAccuracy": 0.9497
+      }
+    },
+    "fresh": {
+      "overlap": 0.6324,
+      "mse": 0.03822,
+      "accuracy": 0.9536
+    },
+    "withheld": {
+      "overlap": 0.4454,
+      "mse": 0.05223,
+      "accuracy": 0.921
+    }
+  },
+  "expanded": [
+    {
+      "latent": 24,
+      "familiar": {
+        "overlap": 0.9197,
+        "mse": 0.02696,
+        "accuracy": 0.9811
+      },
+      "priorNovel": {
+        "overlap": 0.8429,
+        "mse": 0.02094,
+        "accuracy": 0.9837
+      },
+      "fresh": {
+        "overlap": 0.7687,
+        "mse": 0.02972,
+        "accuracy": 0.9705
+      },
+      "withheld": {
+        "overlap": 0.5477,
+        "mse": 0.04559,
+        "accuracy": 0.9384
+      }
+    },
+    {
+      "latent": 48,
+      "familiar": {
+        "overlap": 0.9699,
+        "mse": 0.01589,
+        "accuracy": 0.9925
+      },
+      "priorNovel": {
+        "overlap": 0.9329,
+        "mse": 0.01264,
+        "accuracy": 0.9928
+      },
+      "fresh": {
+        "overlap": 0.8875,
+        "mse": 0.01872,
+        "accuracy": 0.9868
+      },
+      "withheld": {
+        "overlap": 0.7243,
+        "mse": 0.03239,
+        "accuracy": 0.9622
+      }
+    },
+    {
+      "latent": 96,
+      "familiar": {
+        "overlap": 0.9894,
+        "mse": 0.00742,
+        "accuracy": 0.997
+      },
+      "priorNovel": {
+        "overlap": 0.9799,
+        "mse": 0.00615,
+        "accuracy": 0.9978
+      },
+      "fresh": {
+        "overlap": 0.9707,
+        "mse": 0.00895,
+        "accuracy": 0.9965
+      },
+      "withheld": {
+        "overlap": 0.9197,
+        "mse": 0.01695,
+        "accuracy": 0.9892
+      }
+    }
+  ]
+}

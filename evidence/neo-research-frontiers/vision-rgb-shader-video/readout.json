@@ -1,0 +1,20 @@
+{
+  "logical_rgb_assignments": 49766400,
+  "pixels_per_frame": 518400,
+  "workgroups_per_frame": [
+    60,
+    34
+  ],
+  "resolution": [
+    960,
+    540
+  ],
+  "fps": 24,
+  "frames": 96,
+  "mean_frame_change": 0.3180022065193849,
+  "renderer": "llvmpipe (LLVM 19.1.7, 256 bits)",
+  "dispatch_readback_seconds": 0.9274605340000903,
+  "complete_wall_seconds": 2.4061969840000046,
+  "audio": "none",
+  "scope": "actual GLSL compute shader, software Mesa CPU, independent RGB pixel invocations, scripted scene plan"
+}

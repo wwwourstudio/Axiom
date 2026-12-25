@@ -1,0 +1,5 @@
+# Thirty within-cell physical-bottleneck training atoms
+
+Author: Uncle Ted.
+
+W1 reflected stay, W2 conditional channel correlation, W3 stationary conditional law variance. Ten mapped conditional atoms per team, exactly 100,000 distinct indexed rational/finite-dimension parameter records per family. Each schema checked natively at two preregistered representative values (60/60 accepted, exit zero); these are conditional algebraic implications and not the actual physical Wilson estimates. Three real independent local workers each trained on 1M notes (489 updates each) then revalidated IDs and hashes; pooled replay 3M and 1,467 updates from prior ABC checkpoint frozen entire 15,812 weights. New native fresh 20/20 per team, 60/60. Original exact conditional source benchmark remains 5/6. Regression on prior independent 92-goal union: 82/92 versus ABC 90/92. Preserve ABC as general checkpoint and W as specialist; don't blindly replace. Full per-team receipts, compact checkpoints and measured logs included; large raw note archives stay local. All actual physical W1/W2/W3 remain open.

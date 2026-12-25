@@ -1,0 +1,1091 @@
+{
+  "labels": [
+    "stationary stay cap reflected energy",
+    "conditional row lower comparison",
+    "conditional row upper comparison",
+    "normalized density Hessian maximum cap",
+    "residual smoothing upper density",
+    "separated-loop product window",
+    "shrinking-event upper threshold",
+    "necessary reflected gap from nonzero centered variance",
+    "regrouped partition row lower bound",
+    "actual conditional row relative L2 scalar CS lower",
+    "normalized joint edge marginal",
+    "reverse conditional Doob ratio cancellation",
+    "Bayes two-sample conditional variance expansion",
+    "pair affinity lower loading",
+    "likelihood affine envelope",
+    "likelihood ratio TV bound",
+    "positive composition lower upper ratio propagation",
+    "block weighted influence elimination",
+    "two-projection correlation to residual",
+    "conditional residual product contraction",
+    "positive mass conditional law normalization",
+    "actual exterior support inclusion finite form",
+    "conditional expectation orthogonal variance identity",
+    "two-sample fiber variance expansion",
+    "actual restricted conditional Bayes positive denominator",
+    "two-sided density AT transfer variance ratio",
+    "martingale product conditional variance bound",
+    "nonproduct sweep residual contraction",
+    "uniform CAT from uniform contraction",
+    "correlated-bit AT obstruction"
+  ],
+  "actions": [
+    "intro c d m f hm hd hf; have hmul := mul_nonneg (sub_nonneg.mpr hd) (le_of_lt hm); nlinarith",
+    "intro m c f q hm hc hq hf; have hmul := mul_nonneg (mul_nonneg (le_of_lt hc) (le_of_lt hm)) (sub_nonneg.mpr hq); nlinarith",
+    "intro m ref flow c delta hm hd hc h1 h2; constructor; linarith; nlinarith",
+    "intro m c f hm hf hc; linarith",
+    "intro m f c hm hf; exact (le_div_iff₀ hm).2 hf",
+    "intro V W Q c d E hV hQ hd hm hE; constructor; linarith; have hmul := mul_nonneg hd hQ; nlinarith",
+    "intro c d hd hc i hm hh; exact (mul_le_mul_of_nonneg_right hd hm.le).trans (hc i hm hh)",
+    "intro e he h i hm hh; have hp := mul_nonneg (mul_nonneg he.le hm.le) (sub_nonneg.mpr hh); have hf := h i hm hh; nlinarith",
+    "intro c d hd hr h; refine ⟨by linarith, ?_⟩; intro i hm hh; have hx := hr i hm hh; have hy := h i hm hh; nlinarith",
+    "intro c i hm hh hf hc; exact (not_lt_of_ge (hc i hm hh)) hf",
+    "intro c i hm hh hc; exact (le_div_iff₀ hm).2 (hc i hm hh)",
+    "intro x y; nlinarith [sq_nonneg (x-y)]",
+    "intro x y h; exact Finset.sum_le_sum fun i _ => h i",
+    "intro payload α overlap hp ha ho; have h := div_le_div_of_nonneg_left hp ha ho; linarith",
+    "intro M ell r n hM hell hl; have h := mul_le_mul_of_nonneg_left (pow_le_pow_left₀ hell hl n) hM; linarith",
+    "intro w ell r n hw hl hcap; exact Finset.sum_le_sum fun i _ => mul_le_mul_of_nonneg_left (pow_le_pow_left₀ (hl i) (hcap i) n) (hw i)",
+    "intro m ref mid f c d1 d2 hm h1 h2 hmargin hR hS hT; constructor; linarith; nlinarith",
+    "intro V W Q b d R A E hV hQ hd hmargin h1 h2; have hp := mul_nonneg hd hQ; nlinarith",
+    "intro e he h i hm hh; have hp := mul_nonneg (mul_nonneg he.le hm.le) (sub_nonneg.mpr hh); have hf := h i hm hh; simp only [AM, AF] at *; nlinarith",
+    "intro c d hd hr h; refine ⟨by linarith, ?_⟩; intro i hm hh; have hx := hr i hm hh; have hy := h i hm hh; simp only [AM, AF] at *; nlinarith",
+    "intro c i hm hh hf hc; have hx := hc i hm hh; simp only [AM, AF] at *; exact (not_lt_of_ge hx) hf",
+    "intro c i hm hh hf hc; have hx := (le_div_iff₀ hm).2 (hc i hm hh); simp only [AM, AF] at *; exact (not_lt_of_ge hx) hf",
+    "intro c i hc hm hh hf h; have hx := h i hm hh; have hp := mul_pos hc hm; simp only [AM, AF] at *; nlinarith",
+    "intro c d hd hc i hm hh; exact (mul_le_mul_of_nonneg_right hd hm.le).trans (hc i hm hh)",
+    "intro c i hm hh hc; exact (le_div_iff₀ hm).2 (hc i hm hh)",
+    "intro V W Q c d E hV hQ hd hm hE; constructor; linarith; have hmul := mul_nonneg hd hQ; nlinarith",
+    "intro v u h1 h2; exact YMTransfer.Training.reciprocal_floor v u _ h1 h2",
+    "intro s v u hs1 hs2 hv1 hv2; exact YMTransfer.Training.restricted_mass_floor _ s v u hs1 hs2 hv1 hv2",
+    "intro z m hs hm; exact YMTransfer.Training.zero_loading z m hs hm",
+    "intro cap mass total payload hm hc ha ht hp; exact YMTransfer.Training.ratio_payload_bound cap mass _ total payload hm hc ha ht hp",
+    "intro load weight budget hw hcap; exact YMTransfer.Training.edge_weight_budget load weight budget _ hw hcap",
+    "intro r m l w hw; exact YMTransfer.Training.weighted_midpoint_budget r m l w hw",
+    "intro i G hε h; exact NeoWilsonDoobEscape.projected_escape_of_integrated_bound C K i G hε h",
+    "intro i G hε h; exact NeoWilsonDoobEscape.projected_escape_of_ae_bound C K i G hε h",
+    "intro f e l hb hl hlocal; exact C.within_bound _ e l hb hl hlocal",
+    "intro w eig r C hw hr h; exact NeoYMSpectralCurriculum.one_mode_rate hw hr h",
+    "intro w eig r C hw hr h; exact NeoYMSpectralCurriculum.one_mode_eventual_rate hw hr h",
+    "intro w eig r C hw heig hr h; exact NeoYMSpectralCurriculum.finite_power_mixture_rate w eig r C hw heig hr h",
+    "intro w eig r hw heig hr h n; exact NeoYMSpectralCurriculum.finite_power_mixture_envelope w eig r hw heig hr h n",
+    "intro w eig r hw heig hr; exact NeoYMSpectralCurriculum.finite_power_mixture_iff w eig r hw heig hr",
+    "intro w E a m ha hw; exact NeoYMSpectralCurriculum.finite_energy_covariance_iff w E a m ha hw",
+    "intro a b C ha ha1 hb h; exact (le_div_iff₀ (by linarith : 0<1-a)).2 (by nlinarith)",
+    "intro a b ha hb h1 h2; have hp := mul_nonneg ha (sub_nonneg.mpr (le_of_lt h2)); nlinarith",
+    "intro a m h ha hm; apply Real.exp_le_exp.mpr; have hp := mul_nonneg (le_of_lt ha) (sub_nonneg.mpr hm); nlinarith",
+    "intro l e hl he h; have hx := (lt_div_iff₀ (by positivity)).1 h; nlinarith",
+    "intro p α s k hp ha hk; linarith",
+    "intro x y C D r n hx hy; nlinarith",
+    "intro i G; rw [NeoWilsonDoobEscape.projected_row_mass C K i G]",
+    "intro i G; rw [NeoWilsonDoobEscape.projected_row_disintegration C K i G]",
+    "intro w e hw hn he hs h; exact NeoWilsonDoobEscape.defect_threshold_mass w e _ _ hw hn he hs h",
+    "intro e he hs h; exact NeoWilsonDoobEscape.stationary_good_mass_of_defect C e _ _ he hs h",
+    "intro sym i e he hs h; exact NeoWilsonDoobEscape.projected_escape_of_defect C K sym i e _ _ he hs h",
+    "intro a m E ha h; have hh := Real.exp_le_exp.mp h; nlinarith",
+    "intro a g m ha h; exact (le_div_iff₀ ha).2 (by nlinarith)",
+    "intro a b m ha hb; rw [← Real.exp_add]; congr 1; ring",
+    "intro u v w hu hv; nlinarith",
+    "intro x y t hx hy ht; exact mul_le_mul_of_nonneg_right (show x≤y from hx.trans hy) ht",
+    "intro a b c ha hb hc; exact le_trans ha (le_trans hb hc)",
+    "intro a b c ha hb hc; have hh := mul_nonneg ha (sub_nonneg.mpr hb); nlinarith",
+    "intro E s v q hE hv hq; have hh := mul_le_mul_of_nonneg_left hE hq; nlinarith",
+    "intro a s p ha h; exact mul_le_mul_of_nonneg_left h ha",
+    "intro a s p ha h; exact mul_le_mul_of_nonneg_right h ha",
+    "intro M v a ha hv h; exact (le_div_iff₀ (mul_pos ha hv)).2 h",
+    "intro α M; ring",
+    "intro P a n h; simpa only [mul_pow] using h",
+    "intro w p u h1 h2; exact h1.trans h2",
+    "intro l E s v hv h1 h2; exact le_of_mul_le_mul_right (h1.trans h2) hv",
+    "intro c p k hc hp h; exact (mul_le_mul_of_nonneg_left hp hc).trans h",
+    "intro b M r hr h1 h2; by_contra! hn; nlinarith [mul_pos (show 0<b-r by linarith) (show 0<b+r by linarith)]",
+    "intro w e h hn; rw [← Finset.sum_div, hn]; exact div_self h.ne'",
+    "intro z a b ha hb; field_simp",
+    "intro p x y; ring",
+    "intro a b ha hb; exact YMTransfer.Influence.min_sq_le_product _ b ha hb",
+    "intro l h x hl hh hlx hxh; exact YMTransfer.Influence.likelihood_envelope l _ x hl hh hlx hxh",
+    "intro l h hl hl1 hh hlh hr hratio; exact YMTransfer.Influence.likelihood_ratio_tv_bound l h _ hl hl1 hh hlh hr hratio",
+    "intro x y z a b ha hb hx hy; have hh := mul_le_mul_of_nonneg_left hy ha; nlinarith",
+    "intro a b p D ha h; exact YMTransfer.Influence.block_weighted_elimination a _ p D ha h",
+    "intro F2 U2 V2 UV2 hF hU hV hρ hUV hcs; exact YMTransfer.Influence.two_projection_variance F2 U2 V2 UV2 _ hF hU hV hρ hUV hcs",
+    "intro x r s h1 h2 hx; exact (mul_le_mul_of_nonneg_right h1 hx).trans h2",
+    "intro w h; exact div_self h.ne'",
+    "intro w S T hs hw; exact Finset.sum_le_sum_of_subset_of_nonneg hs (fun i hi hn => hw i)",
+    "intro X M R h; nlinarith",
+    "intro p x y; ring",
+    "intro u c v hc hv; field_simp",
+    "intro V R V0 R0 a b C ha hb hC h1 h2 h3; have h := mul_le_mul_of_nonneg_left h2 hb; have h4 := mul_le_mul_of_nonneg_left h3 (mul_nonneg hb hC); have ht := mul_le_mul_of_nonneg_right (h1.trans h) ha.le; exact (le_div_iff₀ ha).2 (by nlinarith)",
+    "intro v w x y a b h1 h2 h3; nlinarith",
+    "intro s t r L R hs ht hρ h1 h2 hq; have hle := (show (1-r)*s≤t by nlinarith); have hd := mul_nonneg (show 0≤1-r by linarith) hs; nlinarith [mul_nonneg (sub_nonneg.mpr hle) (add_nonneg hd ht)]",
+    "intro L L0 r C hL hr hp hq hd h; exact h.trans ((div_le_div_iff₀ hp hq).2 (by nlinarith [mul_nonneg (sub_nonneg.mpr hL) hq.le, mul_nonneg hr.le (sub_nonneg.mpr hd)]))",
+    "intro δ c hd hδ h; have h2 := le_of_mul_le_mul_right (show 1*(4*(1-δ))≤(c*(2*δ))*(4*(1-δ)) by nlinarith) (by linarith : 0<4*(1-δ)); exact (show 1/(2*δ)≤c from (div_le_iff₀ (by positivity)).2 (by nlinarith)).trans (by linarith)"
+  ],
+  "samples": [
+    {
+      "name": "schema_W_0_10000001",
+      "branch": "W1",
+      "shape": 0,
+      "n": 10000001,
+      "label": 59,
+      "statement": "∀ E s v q:ℝ,E≤s*v → 0≤v → 0≤q → q*E≤q*(s*v)+(10000002/20000006:ℝ)"
+    },
+    {
+      "name": "schema_W_1_10000002",
+      "branch": "W1",
+      "shape": 1,
+      "n": 10000002,
+      "label": 60,
+      "statement": "∀ a s p:ℝ,0≤(10000003/20000008:ℝ) → a*s≤p → (10000003/20000008:ℝ)*(a*s)≤(10000003/20000008:ℝ)*p"
+    },
+    {
+      "name": "schema_W_2_10000003",
+      "branch": "W1",
+      "shape": 2,
+      "n": 10000003,
+      "label": 61,
+      "statement": "∀ a s p:ℝ,0≤(10000004/20000010:ℝ) → p≤a*s → p*(10000004/20000010:ℝ)≤(a*s)*(10000004/20000010:ℝ)"
+    },
+    {
+      "name": "schema_W_3_10000004",
+      "branch": "W1",
+      "shape": 3,
+      "n": 10000004,
+      "label": 62,
+      "statement": "∀ M v a:ℝ,0<a → 0<v → M*(a*v)≤(10000005/20000012:ℝ) → M≤(10000005/20000012:ℝ)/(a*v)"
+    },
+    {
+      "name": "schema_W_4_10000005",
+      "branch": "W1",
+      "shape": 4,
+      "n": 10000005,
+      "label": 63,
+      "statement": "∀ α M:ℝ,(α+(1-α)*M)-1+(10000006/20000014:ℝ)=(1-α)*(M-1)+(10000006/20000014:ℝ)"
+    },
+    {
+      "name": "schema_W_5_10000006",
+      "branch": "W1",
+      "shape": 5,
+      "n": 10000006,
+      "label": 64,
+      "statement": "∀ (P a:ℝ)(n:ℕ),P≤a^n*(10000007/20000016:ℝ)^n → P≤(a*(10000007/20000016:ℝ))^n"
+    },
+    {
+      "name": "schema_W_6_10000007",
+      "branch": "W1",
+      "shape": 6,
+      "n": 10000007,
+      "label": 65,
+      "statement": "∀ w p u:ℝ,p≤u*w → u*w≤(10000008/20000018:ℝ) → p≤(10000008/20000018:ℝ)"
+    },
+    {
+      "name": "schema_W_7_10000008",
+      "branch": "W1",
+      "shape": 7,
+      "n": 10000008,
+      "label": 66,
+      "statement": "∀ l E s v:ℝ,0<v → (l+(10000009/20000020:ℝ))*v≤E → E≤s*v → l+(10000009/20000020:ℝ)≤s"
+    },
+    {
+      "name": "schema_W_8_10000009",
+      "branch": "W1",
+      "shape": 8,
+      "n": 10000009,
+      "label": 67,
+      "statement": "∀ c p k:ℝ,0≤c → (10000010/20000022:ℝ)≤p → c*p≤k → c*(10000010/20000022:ℝ)≤k"
+    },
+    {
+      "name": "schema_W_9_10000010",
+      "branch": "W1",
+      "shape": 9,
+      "n": 10000010,
+      "label": 68,
+      "statement": "∀ b M r:ℝ,0≤r → b^2≤M*(10000011/20000024:ℝ) → M*(10000011/20000024:ℝ)≤r^2 → 1-r≤1-b"
+    },
+    {
+      "name": "schema_W_10_11000011",
+      "branch": "W2",
+      "shape": 10,
+      "n": 11000011,
+      "label": 69,
+      "statement": "∀ (w:Fin 11000012 → ℝ)(e:ℝ),0<e → (∑ i,w i)=e → (∑ i,w i/e)=1"
+    },
+    {
+      "name": "schema_W_11_11000012",
+      "branch": "W2",
+      "shape": 11,
+      "n": 11000012,
+      "label": 70,
+      "statement": "∀ z a b:ℝ,a≠0 → b≠0 → ((11000013/22000028:ℝ)*z/a)/(b/a)=(11000013/22000028:ℝ)*z/b"
+    },
+    {
+      "name": "schema_W_12_11000013",
+      "branch": "W2",
+      "shape": 12,
+      "n": 11000013,
+      "label": 71,
+      "statement": "∀ p x y:ℝ,p*(x-(p*x+(1-p)*y))^2+(1-p)*(y-(p*x+(1-p)*y))^2+(11000014/22000030:ℝ)=p*(1-p)*(x-y)^2+(11000014/22000030:ℝ)"
+    },
+    {
+      "name": "schema_W_13_11000014",
+      "branch": "W2",
+      "shape": 13,
+      "n": 11000014,
+      "label": 72,
+      "statement": "∀ a b:ℝ,0≤a+(11000015/22000032:ℝ) → 0≤b → (min (a+(11000015/22000032:ℝ)) b)^2≤(a+(11000015/22000032:ℝ))*b"
+    },
+    {
+      "name": "schema_W_14_11000015",
+      "branch": "W2",
+      "shape": 14,
+      "n": 11000015,
+      "label": 73,
+      "statement": "∀ l h x:ℝ,l≤1 → 1≤h+(11000016/22000034:ℝ) → l≤x → x≤h+(11000016/22000034:ℝ) → max 0 (x-1)*(h+(11000016/22000034:ℝ)-l)≤(h+(11000016/22000034:ℝ)-1)*(x-l)"
+    },
+    {
+      "name": "schema_W_15_11000016",
+      "branch": "W2",
+      "shape": 15,
+      "n": 11000016,
+      "label": 74,
+      "statement": "∀ l h:ℝ,0<l → l≤1 → 1≤h → l<h → 1<2+(11000017/22000036:ℝ) → h≤(2+(11000017/22000036:ℝ))^2*l → (1-l)*(h-1)/(h-l)≤((2+(11000017/22000036:ℝ))-1)/((2+(11000017/22000036:ℝ))+1)"
+    },
+    {
+      "name": "schema_W_16_11000017",
+      "branch": "W2",
+      "shape": 16,
+      "n": 11000017,
+      "label": 75,
+      "statement": "∀ x y z a b:ℝ,0≤a → 0≤b → x≤a*y → y≤b*z → x≤a*b*z+(11000018/22000038:ℝ)"
+    },
+    {
+      "name": "schema_W_17_11000018",
+      "branch": "W2",
+      "shape": 17,
+      "n": 11000018,
+      "label": 76,
+      "statement": "∀ a b p D:ℝ,a<1 → p≤a*p+(b+(11000019/22000040:ℝ))*D → p≤((b+(11000019/22000040:ℝ))/(1-a))*D"
+    },
+    {
+      "name": "schema_W_18_11000019",
+      "branch": "W2",
+      "shape": 18,
+      "n": 11000019,
+      "label": 77,
+      "statement": "∀ F2 U2 V2 UV2:ℝ,0≤F2 → 0≤U2 → 0≤V2 → 0≤(11000020/22000042:ℝ) → UV2≤(1+(11000020/22000042:ℝ))*(U2+V2) → (U2+V2)^2≤F2*UV2 → (1-(11000020/22000042:ℝ))*F2≤2*F2-U2-V2"
+    },
+    {
+      "name": "schema_W_19_11000020",
+      "branch": "W2",
+      "shape": 19,
+      "n": 11000020,
+      "label": 78,
+      "statement": "∀ x r s:ℝ,x≤r → r*(11000021/22000044:ℝ)≤s → 0≤(11000021/22000044:ℝ) → x*(11000021/22000044:ℝ)≤s"
+    },
+    {
+      "name": "schema_W_20_12000021",
+      "branch": "W3",
+      "shape": 20,
+      "n": 12000021,
+      "label": 79,
+      "statement": "∀ w:ℝ,0<w+(12000022/24000046:ℝ) → (w+(12000022/24000046:ℝ))/(w+(12000022/24000046:ℝ))=1"
+    },
+    {
+      "name": "schema_W_21_12000022",
+      "branch": "W3",
+      "shape": 21,
+      "n": 12000022,
+      "label": 80,
+      "statement": "∀ (w:Fin 12000023 → ℝ)(S T:Finset (Fin 12000023)),S⊆T → (∀ i,0≤w i) → ∑ i∈S,w i≤∑ i∈T,w i"
+    },
+    {
+      "name": "schema_W_22_12000023",
+      "branch": "W3",
+      "shape": 22,
+      "n": 12000023,
+      "label": 81,
+      "statement": "∀ X M R:ℝ,X=M+R → X-M+(12000024/24000050:ℝ)=R+(12000024/24000050:ℝ)"
+    },
+    {
+      "name": "schema_W_23_12000024",
+      "branch": "W3",
+      "shape": 23,
+      "n": 12000024,
+      "label": 82,
+      "statement": "∀ p x y:ℝ,(p*x^2+(1-p)*y^2)-(p*x+(1-p)*y)^2+(12000025/24000052:ℝ)=p*(1-p)*(x-y)^2+(12000025/24000052:ℝ)"
+    },
+    {
+      "name": "schema_W_24_12000025",
+      "branch": "W3",
+      "shape": 24,
+      "n": 12000025,
+      "label": 83,
+      "statement": "∀ u c v:ℝ,c≠0 → v≠0 → ((u+(12000026/24000054:ℝ))/v)/(c/v)=(u+(12000026/24000054:ℝ))/c"
+    },
+    {
+      "name": "schema_W_25_12000026",
+      "branch": "W3",
+      "shape": 25,
+      "n": 12000026,
+      "label": 84,
+      "statement": "∀ V R V0 R0 a b C:ℝ,0<a → 0≤b → 0≤C → V≤b*V0 → V0≤C*R0 → a*R0≤R → V≤(b*C*R)/a"
+    },
+    {
+      "name": "schema_W_26_12000027",
+      "branch": "W3",
+      "shape": 26,
+      "n": 12000027,
+      "label": 85,
+      "statement": "∀ v w x y a b:ℝ,v=w+x → w≤a+(12000028/24000058:ℝ) → x≤b → v≤a+b+(12000028/24000058:ℝ)"
+    },
+    {
+      "name": "schema_W_27_12000028",
+      "branch": "W3",
+      "shape": 27,
+      "n": 12000028,
+      "label": 86,
+      "statement": "∀ s t r L R:ℝ,0≤s → 0≤t → r≤1 → s≤r*s+t → t^2≤L*R → 0≤(12000029/24000060:ℝ) → (1-r)^2*s^2≤L*R+(12000029/24000060:ℝ)"
+    },
+    {
+      "name": "schema_W_28_12000029",
+      "branch": "W3",
+      "shape": 28,
+      "n": 12000029,
+      "label": 87,
+      "statement": "∀ L L0 r C:ℝ,L≤L0 → 0<L0 → 0<(1-r)^2 → 0<(1-(12000030/24000062:ℝ))^2 → (1-(12000030/24000062:ℝ))^2≤(1-r)^2 → C≤L/(1-r)^2 → C≤L0/(1-(12000030/24000062:ℝ))^2"
+    },
+    {
+      "name": "schema_W_29_12000030",
+      "branch": "W3",
+      "shape": 29,
+      "n": 12000030,
+      "label": 88,
+      "statement": "∀ δ c:ℝ,0<δ → δ<1 → 4*(1-δ)≤c*8*δ*(1-δ) → 1/(2*δ)≤c+(12000031/24000064:ℝ)"
+    },
+    {
+      "name": "schema_W_0_11000000",
+      "branch": "W1",
+      "shape": 0,
+      "n": 11000000,
+      "label": 59,
+      "statement": "∀ E s v q:ℝ,E≤s*v → 0≤v → 0≤q → q*E≤q*(s*v)+(11000001/22000004:ℝ)"
+    },
+    {
+      "name": "schema_W_1_10999999",
+      "branch": "W1",
+      "shape": 1,
+      "n": 10999999,
+      "label": 60,
+      "statement": "∀ a s p:ℝ,0≤(11000000/22000002:ℝ) → a*s≤p → (11000000/22000002:ℝ)*(a*s)≤(11000000/22000002:ℝ)*p"
+    },
+    {
+      "name": "schema_W_2_10999998",
+      "branch": "W1",
+      "shape": 2,
+      "n": 10999998,
+      "label": 61,
+      "statement": "∀ a s p:ℝ,0≤(10999999/22000000:ℝ) → p≤a*s → p*(10999999/22000000:ℝ)≤(a*s)*(10999999/22000000:ℝ)"
+    },
+    {
+      "name": "schema_W_3_10999997",
+      "branch": "W1",
+      "shape": 3,
+      "n": 10999997,
+      "label": 62,
+      "statement": "∀ M v a:ℝ,0<a → 0<v → M*(a*v)≤(10999998/21999998:ℝ) → M≤(10999998/21999998:ℝ)/(a*v)"
+    },
+    {
+      "name": "schema_W_4_10999996",
+      "branch": "W1",
+      "shape": 4,
+      "n": 10999996,
+      "label": 63,
+      "statement": "∀ α M:ℝ,(α+(1-α)*M)-1+(10999997/21999996:ℝ)=(1-α)*(M-1)+(10999997/21999996:ℝ)"
+    },
+    {
+      "name": "schema_W_5_10999995",
+      "branch": "W1",
+      "shape": 5,
+      "n": 10999995,
+      "label": 64,
+      "statement": "∀ (P a:ℝ)(n:ℕ),P≤a^n*(10999996/21999994:ℝ)^n → P≤(a*(10999996/21999994:ℝ))^n"
+    },
+    {
+      "name": "schema_W_6_10999994",
+      "branch": "W1",
+      "shape": 6,
+      "n": 10999994,
+      "label": 65,
+      "statement": "∀ w p u:ℝ,p≤u*w → u*w≤(10999995/21999992:ℝ) → p≤(10999995/21999992:ℝ)"
+    },
+    {
+      "name": "schema_W_7_10999993",
+      "branch": "W1",
+      "shape": 7,
+      "n": 10999993,
+      "label": 66,
+      "statement": "∀ l E s v:ℝ,0<v → (l+(10999994/21999990:ℝ))*v≤E → E≤s*v → l+(10999994/21999990:ℝ)≤s"
+    },
+    {
+      "name": "schema_W_8_10999992",
+      "branch": "W1",
+      "shape": 8,
+      "n": 10999992,
+      "label": 67,
+      "statement": "∀ c p k:ℝ,0≤c → (10999993/21999988:ℝ)≤p → c*p≤k → c*(10999993/21999988:ℝ)≤k"
+    },
+    {
+      "name": "schema_W_9_10999991",
+      "branch": "W1",
+      "shape": 9,
+      "n": 10999991,
+      "label": 68,
+      "statement": "∀ b M r:ℝ,0≤r → b^2≤M*(10999992/21999986:ℝ) → M*(10999992/21999986:ℝ)≤r^2 → 1-r≤1-b"
+    },
+    {
+      "name": "schema_W_10_11999990",
+      "branch": "W2",
+      "shape": 10,
+      "n": 11999990,
+      "label": 69,
+      "statement": "∀ (w:Fin 11999991 → ℝ)(e:ℝ),0<e → (∑ i,w i)=e → (∑ i,w i/e)=1"
+    },
+    {
+      "name": "schema_W_11_11999989",
+      "branch": "W2",
+      "shape": 11,
+      "n": 11999989,
+      "label": 70,
+      "statement": "∀ z a b:ℝ,a≠0 → b≠0 → ((11999990/23999982:ℝ)*z/a)/(b/a)=(11999990/23999982:ℝ)*z/b"
+    },
+    {
+      "name": "schema_W_12_11999988",
+      "branch": "W2",
+      "shape": 12,
+      "n": 11999988,
+      "label": 71,
+      "statement": "∀ p x y:ℝ,p*(x-(p*x+(1-p)*y))^2+(1-p)*(y-(p*x+(1-p)*y))^2+(11999989/23999980:ℝ)=p*(1-p)*(x-y)^2+(11999989/23999980:ℝ)"
+    },
+    {
+      "name": "schema_W_13_11999987",
+      "branch": "W2",
+      "shape": 13,
+      "n": 11999987,
+      "label": 72,
+      "statement": "∀ a b:ℝ,0≤a+(11999988/23999978:ℝ) → 0≤b → (min (a+(11999988/23999978:ℝ)) b)^2≤(a+(11999988/23999978:ℝ))*b"
+    },
+    {
+      "name": "schema_W_14_11999986",
+      "branch": "W2",
+      "shape": 14,
+      "n": 11999986,
+      "label": 73,
+      "statement": "∀ l h x:ℝ,l≤1 → 1≤h+(11999987/23999976:ℝ) → l≤x → x≤h+(11999987/23999976:ℝ) → max 0 (x-1)*(h+(11999987/23999976:ℝ)-l)≤(h+(11999987/23999976:ℝ)-1)*(x-l)"
+    },
+    {
+      "name": "schema_W_15_11999985",
+      "branch": "W2",
+      "shape": 15,
+      "n": 11999985,
+      "label": 74,
+      "statement": "∀ l h:ℝ,0<l → l≤1 → 1≤h → l<h → 1<2+(11999986/23999974:ℝ) → h≤(2+(11999986/23999974:ℝ))^2*l → (1-l)*(h-1)/(h-l)≤((2+(11999986/23999974:ℝ))-1)/((2+(11999986/23999974:ℝ))+1)"
+    },
+    {
+      "name": "schema_W_16_11999984",
+      "branch": "W2",
+      "shape": 16,
+      "n": 11999984,
+      "label": 75,
+      "statement": "∀ x y z a b:ℝ,0≤a → 0≤b → x≤a*y → y≤b*z → x≤a*b*z+(11999985/23999972:ℝ)"
+    },
+    {
+      "name": "schema_W_17_11999983",
+      "branch": "W2",
+      "shape": 17,
+      "n": 11999983,
+      "label": 76,
+      "statement": "∀ a b p D:ℝ,a<1 → p≤a*p+(b+(11999984/23999970:ℝ))*D → p≤((b+(11999984/23999970:ℝ))/(1-a))*D"
+    },
+    {
+      "name": "schema_W_18_11999982",
+      "branch": "W2",
+      "shape": 18,
+      "n": 11999982,
+      "label": 77,
+      "statement": "∀ F2 U2 V2 UV2:ℝ,0≤F2 → 0≤U2 → 0≤V2 → 0≤(11999983/23999968:ℝ) → UV2≤(1+(11999983/23999968:ℝ))*(U2+V2) → (U2+V2)^2≤F2*UV2 → (1-(11999983/23999968:ℝ))*F2≤2*F2-U2-V2"
+    },
+    {
+      "name": "schema_W_19_11999981",
+      "branch": "W2",
+      "shape": 19,
+      "n": 11999981,
+      "label": 78,
+      "statement": "∀ x r s:ℝ,x≤r → r*(11999982/23999966:ℝ)≤s → 0≤(11999982/23999966:ℝ) → x*(11999982/23999966:ℝ)≤s"
+    },
+    {
+      "name": "schema_W_20_12999980",
+      "branch": "W3",
+      "shape": 20,
+      "n": 12999980,
+      "label": 79,
+      "statement": "∀ w:ℝ,0<w+(12999981/25999964:ℝ) → (w+(12999981/25999964:ℝ))/(w+(12999981/25999964:ℝ))=1"
+    },
+    {
+      "name": "schema_W_21_12999979",
+      "branch": "W3",
+      "shape": 21,
+      "n": 12999979,
+      "label": 80,
+      "statement": "∀ (w:Fin 12999980 → ℝ)(S T:Finset (Fin 12999980)),S⊆T → (∀ i,0≤w i) → ∑ i∈S,w i≤∑ i∈T,w i"
+    },
+    {
+      "name": "schema_W_22_12999978",
+      "branch": "W3",
+      "shape": 22,
+      "n": 12999978,
+      "label": 81,
+      "statement": "∀ X M R:ℝ,X=M+R → X-M+(12999979/25999960:ℝ)=R+(12999979/25999960:ℝ)"
+    },
+    {
+      "name": "schema_W_23_12999977",
+      "branch": "W3",
+      "shape": 23,
+      "n": 12999977,
+      "label": 82,
+      "statement": "∀ p x y:ℝ,(p*x^2+(1-p)*y^2)-(p*x+(1-p)*y)^2+(12999978/25999958:ℝ)=p*(1-p)*(x-y)^2+(12999978/25999958:ℝ)"
+    },
+    {
+      "name": "schema_W_24_12999976",
+      "branch": "W3",
+      "shape": 24,
+      "n": 12999976,
+      "label": 83,
+      "statement": "∀ u c v:ℝ,c≠0 → v≠0 → ((u+(12999977/25999956:ℝ))/v)/(c/v)=(u+(12999977/25999956:ℝ))/c"
+    },
+    {
+      "name": "schema_W_25_12999975",
+      "branch": "W3",
+      "shape": 25,
+      "n": 12999975,
+      "label": 84,
+      "statement": "∀ V R V0 R0 a b C:ℝ,0<a → 0≤b → 0≤C → V≤b*V0 → V0≤C*R0 → a*R0≤R → V≤(b*C*R)/a"
+    },
+    {
+      "name": "schema_W_26_12999974",
+      "branch": "W3",
+      "shape": 26,
+      "n": 12999974,
+      "label": 85,
+      "statement": "∀ v w x y a b:ℝ,v=w+x → w≤a+(12999975/25999952:ℝ) → x≤b → v≤a+b+(12999975/25999952:ℝ)"
+    },
+    {
+      "name": "schema_W_27_12999973",
+      "branch": "W3",
+      "shape": 27,
+      "n": 12999973,
+      "label": 86,
+      "statement": "∀ s t r L R:ℝ,0≤s → 0≤t → r≤1 → s≤r*s+t → t^2≤L*R → 0≤(12999974/25999950:ℝ) → (1-r)^2*s^2≤L*R+(12999974/25999950:ℝ)"
+    },
+    {
+      "name": "schema_W_28_12999972",
+      "branch": "W3",
+      "shape": 28,
+      "n": 12999972,
+      "label": 87,
+      "statement": "∀ L L0 r C:ℝ,L≤L0 → 0<L0 → 0<(1-r)^2 → 0<(1-(12999973/25999948:ℝ))^2 → (1-(12999973/25999948:ℝ))^2≤(1-r)^2 → C≤L/(1-r)^2 → C≤L0/(1-(12999973/25999948:ℝ))^2"
+    },
+    {
+      "name": "schema_W_29_12999971",
+      "branch": "W3",
+      "shape": 29,
+      "n": 12999971,
+      "label": 88,
+      "statement": "∀ δ c:ℝ,0<δ → δ<1 → 4*(1-δ)≤c*8*δ*(1-δ) → 1/(2*δ)≤c+(12999972/25999946:ℝ)"
+    }
+  ],
+  "heldout": [
+    {
+      "name": "holdout_W_0_14000001",
+      "branch": "W1",
+      "shape": 0,
+      "n": 14000001,
+      "label": 59,
+      "statement": "∀ E s v q:ℝ,E≤s*v → 0≤v → 0≤q → q*E≤q*(s*v)+(14000002/28000006:ℝ)"
+    },
+    {
+      "name": "holdout_W_0_14000014",
+      "branch": "W1",
+      "shape": 0,
+      "n": 14000014,
+      "label": 59,
+      "statement": "∀ E s v q:ℝ,E≤s*v → 0≤v → 0≤q → q*E≤q*(s*v)+(14000015/28000032:ℝ)"
+    },
+    {
+      "name": "holdout_W_1_14000101",
+      "branch": "W1",
+      "shape": 1,
+      "n": 14000101,
+      "label": 60,
+      "statement": "∀ a s p:ℝ,0≤(14000102/28000206:ℝ) → a*s≤p → (14000102/28000206:ℝ)*(a*s)≤(14000102/28000206:ℝ)*p"
+    },
+    {
+      "name": "holdout_W_1_14000114",
+      "branch": "W1",
+      "shape": 1,
+      "n": 14000114,
+      "label": 60,
+      "statement": "∀ a s p:ℝ,0≤(14000115/28000232:ℝ) → a*s≤p → (14000115/28000232:ℝ)*(a*s)≤(14000115/28000232:ℝ)*p"
+    },
+    {
+      "name": "holdout_W_2_14000201",
+      "branch": "W1",
+      "shape": 2,
+      "n": 14000201,
+      "label": 61,
+      "statement": "∀ a s p:ℝ,0≤(14000202/28000406:ℝ) → p≤a*s → p*(14000202/28000406:ℝ)≤(a*s)*(14000202/28000406:ℝ)"
+    },
+    {
+      "name": "holdout_W_2_14000214",
+      "branch": "W1",
+      "shape": 2,
+      "n": 14000214,
+      "label": 61,
+      "statement": "∀ a s p:ℝ,0≤(14000215/28000432:ℝ) → p≤a*s → p*(14000215/28000432:ℝ)≤(a*s)*(14000215/28000432:ℝ)"
+    },
+    {
+      "name": "holdout_W_3_14000301",
+      "branch": "W1",
+      "shape": 3,
+      "n": 14000301,
+      "label": 62,
+      "statement": "∀ M v a:ℝ,0<a → 0<v → M*(a*v)≤(14000302/28000606:ℝ) → M≤(14000302/28000606:ℝ)/(a*v)"
+    },
+    {
+      "name": "holdout_W_3_14000314",
+      "branch": "W1",
+      "shape": 3,
+      "n": 14000314,
+      "label": 62,
+      "statement": "∀ M v a:ℝ,0<a → 0<v → M*(a*v)≤(14000315/28000632:ℝ) → M≤(14000315/28000632:ℝ)/(a*v)"
+    },
+    {
+      "name": "holdout_W_4_14000401",
+      "branch": "W1",
+      "shape": 4,
+      "n": 14000401,
+      "label": 63,
+      "statement": "∀ α M:ℝ,(α+(1-α)*M)-1+(14000402/28000806:ℝ)=(1-α)*(M-1)+(14000402/28000806:ℝ)"
+    },
+    {
+      "name": "holdout_W_4_14000414",
+      "branch": "W1",
+      "shape": 4,
+      "n": 14000414,
+      "label": 63,
+      "statement": "∀ α M:ℝ,(α+(1-α)*M)-1+(14000415/28000832:ℝ)=(1-α)*(M-1)+(14000415/28000832:ℝ)"
+    },
+    {
+      "name": "holdout_W_5_14000501",
+      "branch": "W1",
+      "shape": 5,
+      "n": 14000501,
+      "label": 64,
+      "statement": "∀ (P a:ℝ)(n:ℕ),P≤a^n*(14000502/28001006:ℝ)^n → P≤(a*(14000502/28001006:ℝ))^n"
+    },
+    {
+      "name": "holdout_W_5_14000514",
+      "branch": "W1",
+      "shape": 5,
+      "n": 14000514,
+      "label": 64,
+      "statement": "∀ (P a:ℝ)(n:ℕ),P≤a^n*(14000515/28001032:ℝ)^n → P≤(a*(14000515/28001032:ℝ))^n"
+    },
+    {
+      "name": "holdout_W_6_14000601",
+      "branch": "W1",
+      "shape": 6,
+      "n": 14000601,
+      "label": 65,
+      "statement": "∀ w p u:ℝ,p≤u*w → u*w≤(14000602/28001206:ℝ) → p≤(14000602/28001206:ℝ)"
+    },
+    {
+      "name": "holdout_W_6_14000614",
+      "branch": "W1",
+      "shape": 6,
+      "n": 14000614,
+      "label": 65,
+      "statement": "∀ w p u:ℝ,p≤u*w → u*w≤(14000615/28001232:ℝ) → p≤(14000615/28001232:ℝ)"
+    },
+    {
+      "name": "holdout_W_7_14000701",
+      "branch": "W1",
+      "shape": 7,
+      "n": 14000701,
+      "label": 66,
+      "statement": "∀ l E s v:ℝ,0<v → (l+(14000702/28001406:ℝ))*v≤E → E≤s*v → l+(14000702/28001406:ℝ)≤s"
+    },
+    {
+      "name": "holdout_W_7_14000714",
+      "branch": "W1",
+      "shape": 7,
+      "n": 14000714,
+      "label": 66,
+      "statement": "∀ l E s v:ℝ,0<v → (l+(14000715/28001432:ℝ))*v≤E → E≤s*v → l+(14000715/28001432:ℝ)≤s"
+    },
+    {
+      "name": "holdout_W_8_14000801",
+      "branch": "W1",
+      "shape": 8,
+      "n": 14000801,
+      "label": 67,
+      "statement": "∀ c p k:ℝ,0≤c → (14000802/28001606:ℝ)≤p → c*p≤k → c*(14000802/28001606:ℝ)≤k"
+    },
+    {
+      "name": "holdout_W_8_14000814",
+      "branch": "W1",
+      "shape": 8,
+      "n": 14000814,
+      "label": 67,
+      "statement": "∀ c p k:ℝ,0≤c → (14000815/28001632:ℝ)≤p → c*p≤k → c*(14000815/28001632:ℝ)≤k"
+    },
+    {
+      "name": "holdout_W_9_14000901",
+      "branch": "W1",
+      "shape": 9,
+      "n": 14000901,
+      "label": 68,
+      "statement": "∀ b M r:ℝ,0≤r → b^2≤M*(14000902/28001806:ℝ) → M*(14000902/28001806:ℝ)≤r^2 → 1-r≤1-b"
+    },
+    {
+      "name": "holdout_W_9_14000914",
+      "branch": "W1",
+      "shape": 9,
+      "n": 14000914,
+      "label": 68,
+      "statement": "∀ b M r:ℝ,0≤r → b^2≤M*(14000915/28001832:ℝ) → M*(14000915/28001832:ℝ)≤r^2 → 1-r≤1-b"
+    },
+    {
+      "name": "holdout_W_10_14001001",
+      "branch": "W2",
+      "shape": 10,
+      "n": 14001001,
+      "label": 69,
+      "statement": "∀ (w:Fin 14001002 → ℝ)(e:ℝ),0<e → (∑ i,w i)=e → (∑ i,w i/e)=1"
+    },
+    {
+      "name": "holdout_W_10_14001014",
+      "branch": "W2",
+      "shape": 10,
+      "n": 14001014,
+      "label": 69,
+      "statement": "∀ (w:Fin 14001015 → ℝ)(e:ℝ),0<e → (∑ i,w i)=e → (∑ i,w i/e)=1"
+    },
+    {
+      "name": "holdout_W_11_14001101",
+      "branch": "W2",
+      "shape": 11,
+      "n": 14001101,
+      "label": 70,
+      "statement": "∀ z a b:ℝ,a≠0 → b≠0 → ((14001102/28002206:ℝ)*z/a)/(b/a)=(14001102/28002206:ℝ)*z/b"
+    },
+    {
+      "name": "holdout_W_11_14001114",
+      "branch": "W2",
+      "shape": 11,
+      "n": 14001114,
+      "label": 70,
+      "statement": "∀ z a b:ℝ,a≠0 → b≠0 → ((14001115/28002232:ℝ)*z/a)/(b/a)=(14001115/28002232:ℝ)*z/b"
+    },
+    {
+      "name": "holdout_W_12_14001201",
+      "branch": "W2",
+      "shape": 12,
+      "n": 14001201,
+      "label": 71,
+      "statement": "∀ p x y:ℝ,p*(x-(p*x+(1-p)*y))^2+(1-p)*(y-(p*x+(1-p)*y))^2+(14001202/28002406:ℝ)=p*(1-p)*(x-y)^2+(14001202/28002406:ℝ)"
+    },
+    {
+      "name": "holdout_W_12_14001214",
+      "branch": "W2",
+      "shape": 12,
+      "n": 14001214,
+      "label": 71,
+      "statement": "∀ p x y:ℝ,p*(x-(p*x+(1-p)*y))^2+(1-p)*(y-(p*x+(1-p)*y))^2+(14001215/28002432:ℝ)=p*(1-p)*(x-y)^2+(14001215/28002432:ℝ)"
+    },
+    {
+      "name": "holdout_W_13_14001301",
+      "branch": "W2",
+      "shape": 13,
+      "n": 14001301,
+      "label": 72,
+      "statement": "∀ a b:ℝ,0≤a+(14001302/28002606:ℝ) → 0≤b → (min (a+(14001302/28002606:ℝ)) b)^2≤(a+(14001302/28002606:ℝ))*b"
+    },
+    {
+      "name": "holdout_W_13_14001314",
+      "branch": "W2",
+      "shape": 13,
+      "n": 14001314,
+      "label": 72,
+      "statement": "∀ a b:ℝ,0≤a+(14001315/28002632:ℝ) → 0≤b → (min (a+(14001315/28002632:ℝ)) b)^2≤(a+(14001315/28002632:ℝ))*b"
+    },
+    {
+      "name": "holdout_W_14_14001401",
+      "branch": "W2",
+      "shape": 14,
+      "n": 14001401,
+      "label": 73,
+      "statement": "∀ l h x:ℝ,l≤1 → 1≤h+(14001402/28002806:ℝ) → l≤x → x≤h+(14001402/28002806:ℝ) → max 0 (x-1)*(h+(14001402/28002806:ℝ)-l)≤(h+(14001402/28002806:ℝ)-1)*(x-l)"
+    },
+    {
+      "name": "holdout_W_14_14001414",
+      "branch": "W2",
+      "shape": 14,
+      "n": 14001414,
+      "label": 73,
+      "statement": "∀ l h x:ℝ,l≤1 → 1≤h+(14001415/28002832:ℝ) → l≤x → x≤h+(14001415/28002832:ℝ) → max 0 (x-1)*(h+(14001415/28002832:ℝ)-l)≤(h+(14001415/28002832:ℝ)-1)*(x-l)"
+    },
+    {
+      "name": "holdout_W_15_14001501",
+      "branch": "W2",
+      "shape": 15,
+      "n": 14001501,
+      "label": 74,
+      "statement": "∀ l h:ℝ,0<l → l≤1 → 1≤h → l<h → 1<2+(14001502/28003006:ℝ) → h≤(2+(14001502/28003006:ℝ))^2*l → (1-l)*(h-1)/(h-l)≤((2+(14001502/28003006:ℝ))-1)/((2+(14001502/28003006:ℝ))+1)"
+    },
+    {
+      "name": "holdout_W_15_14001514",
+      "branch": "W2",
+      "shape": 15,
+      "n": 14001514,
+      "label": 74,
+      "statement": "∀ l h:ℝ,0<l → l≤1 → 1≤h → l<h → 1<2+(14001515/28003032:ℝ) → h≤(2+(14001515/28003032:ℝ))^2*l → (1-l)*(h-1)/(h-l)≤((2+(14001515/28003032:ℝ))-1)/((2+(14001515/28003032:ℝ))+1)"
+    },
+    {
+      "name": "holdout_W_16_14001601",
+      "branch": "W2",
+      "shape": 16,
+      "n": 14001601,
+      "label": 75,
+      "statement": "∀ x y z a b:ℝ,0≤a → 0≤b → x≤a*y → y≤b*z → x≤a*b*z+(14001602/28003206:ℝ)"
+    },
+    {
+      "name": "holdout_W_16_14001614",
+      "branch": "W2",
+      "shape": 16,
+      "n": 14001614,
+      "label": 75,
+      "statement": "∀ x y z a b:ℝ,0≤a → 0≤b → x≤a*y → y≤b*z → x≤a*b*z+(14001615/28003232:ℝ)"
+    },
+    {
+      "name": "holdout_W_17_14001701",
+      "branch": "W2",
+      "shape": 17,
+      "n": 14001701,
+      "label": 76,
+      "statement": "∀ a b p D:ℝ,a<1 → p≤a*p+(b+(14001702/28003406:ℝ))*D → p≤((b+(14001702/28003406:ℝ))/(1-a))*D"
+    },
+    {
+      "name": "holdout_W_17_14001714",
+      "branch": "W2",
+      "shape": 17,
+      "n": 14001714,
+      "label": 76,
+      "statement": "∀ a b p D:ℝ,a<1 → p≤a*p+(b+(14001715/28003432:ℝ))*D → p≤((b+(14001715/28003432:ℝ))/(1-a))*D"
+    },
+    {
+      "name": "holdout_W_18_14001801",
+      "branch": "W2",
+      "shape": 18,
+      "n": 14001801,
+      "label": 77,
+      "statement": "∀ F2 U2 V2 UV2:ℝ,0≤F2 → 0≤U2 → 0≤V2 → 0≤(14001802/28003606:ℝ) → UV2≤(1+(14001802/28003606:ℝ))*(U2+V2) → (U2+V2)^2≤F2*UV2 → (1-(14001802/28003606:ℝ))*F2≤2*F2-U2-V2"
+    },
+    {
+      "name": "holdout_W_18_14001814",
+      "branch": "W2",
+      "shape": 18,
+      "n": 14001814,
+      "label": 77,
+      "statement": "∀ F2 U2 V2 UV2:ℝ,0≤F2 → 0≤U2 → 0≤V2 → 0≤(14001815/28003632:ℝ) → UV2≤(1+(14001815/28003632:ℝ))*(U2+V2) → (U2+V2)^2≤F2*UV2 → (1-(14001815/28003632:ℝ))*F2≤2*F2-U2-V2"
+    },
+    {
+      "name": "holdout_W_19_14001901",
+      "branch": "W2",
+      "shape": 19,
+      "n": 14001901,
+      "label": 78,
+      "statement": "∀ x r s:ℝ,x≤r → r*(14001902/28003806:ℝ)≤s → 0≤(14001902/28003806:ℝ) → x*(14001902/28003806:ℝ)≤s"
+    },
+    {
+      "name": "holdout_W_19_14001914",
+      "branch": "W2",
+      "shape": 19,
+      "n": 14001914,
+      "label": 78,
+      "statement": "∀ x r s:ℝ,x≤r → r*(14001915/28003832:ℝ)≤s → 0≤(14001915/28003832:ℝ) → x*(14001915/28003832:ℝ)≤s"
+    },
+    {
+      "name": "holdout_W_20_14002001",
+      "branch": "W3",
+      "shape": 20,
+      "n": 14002001,
+      "label": 79,
+      "statement": "∀ w:ℝ,0<w+(14002002/28004006:ℝ) → (w+(14002002/28004006:ℝ))/(w+(14002002/28004006:ℝ))=1"
+    },
+    {
+      "name": "holdout_W_20_14002014",
+      "branch": "W3",
+      "shape": 20,
+      "n": 14002014,
+      "label": 79,
+      "statement": "∀ w:ℝ,0<w+(14002015/28004032:ℝ) → (w+(14002015/28004032:ℝ))/(w+(14002015/28004032:ℝ))=1"
+    },
+    {
+      "name": "holdout_W_21_14002101",
+      "branch": "W3",
+      "shape": 21,
+      "n": 14002101,
+      "label": 80,
+      "statement": "∀ (w:Fin 14002102 → ℝ)(S T:Finset (Fin 14002102)),S⊆T → (∀ i,0≤w i) → ∑ i∈S,w i≤∑ i∈T,w i"
+    },
+    {
+      "name": "holdout_W_21_14002114",
+      "branch": "W3",
+      "shape": 21,
+      "n": 14002114,
+      "label": 80,
+      "statement": "∀ (w:Fin 14002115 → ℝ)(S T:Finset (Fin 14002115)),S⊆T → (∀ i,0≤w i) → ∑ i∈S,w i≤∑ i∈T,w i"
+    },
+    {
+      "name": "holdout_W_22_14002201",
+      "branch": "W3",
+      "shape": 22,
+      "n": 14002201,
+      "label": 81,
+      "statement": "∀ X M R:ℝ,X=M+R → X-M+(14002202/28004406:ℝ)=R+(14002202/28004406:ℝ)"
+    },
+    {
+      "name": "holdout_W_22_14002214",
+      "branch": "W3",
+      "shape": 22,
+      "n": 14002214,
+      "label": 81,
+      "statement": "∀ X M R:ℝ,X=M+R → X-M+(14002215/28004432:ℝ)=R+(14002215/28004432:ℝ)"
+    },
+    {
+      "name": "holdout_W_23_14002301",
+      "branch": "W3",
+      "shape": 23,
+      "n": 14002301,
+      "label": 82,
+      "statement": "∀ p x y:ℝ,(p*x^2+(1-p)*y^2)-(p*x+(1-p)*y)^2+(14002302/28004606:ℝ)=p*(1-p)*(x-y)^2+(14002302/28004606:ℝ)"
+    },
+    {
+      "name": "holdout_W_23_14002314",
+      "branch": "W3",
+      "shape": 23,
+      "n": 14002314,
+      "label": 82,
+      "statement": "∀ p x y:ℝ,(p*x^2+(1-p)*y^2)-(p*x+(1-p)*y)^2+(14002315/28004632:ℝ)=p*(1-p)*(x-y)^2+(14002315/28004632:ℝ)"
+    },
+    {
+      "name": "holdout_W_24_14002401",
+      "branch": "W3",
+      "shape": 24,
+      "n": 14002401,
+      "label": 83,
+      "statement": "∀ u c v:ℝ,c≠0 → v≠0 → ((u+(14002402/28004806:ℝ))/v)/(c/v)=(u+(14002402/28004806:ℝ))/c"
+    },
+    {
+      "name": "holdout_W_24_14002414",
+      "branch": "W3",
+      "shape": 24,
+      "n": 14002414,
+      "label": 83,
+      "statement": "∀ u c v:ℝ,c≠0 → v≠0 → ((u+(14002415/28004832:ℝ))/v)/(c/v)=(u+(14002415/28004832:ℝ))/c"
+    },
+    {
+      "name": "holdout_W_25_14002501",
+      "branch": "W3",
+      "shape": 25,
+      "n": 14002501,
+      "label": 84,
+      "statement": "∀ V R V0 R0 a b C:ℝ,0<a → 0≤b → 0≤C → V≤b*V0 → V0≤C*R0 → a*R0≤R → V≤(b*C*R)/a"
+    },
+    {
+      "name": "holdout_W_25_14002514",
+      "branch": "W3",
+      "shape": 25,
+      "n": 14002514,
+      "label": 84,
+      "statement": "∀ V R V0 R0 a b C:ℝ,0<a → 0≤b → 0≤C → V≤b*V0 → V0≤C*R0 → a*R0≤R → V≤(b*C*R)/a"
+    },
+    {
+      "name": "holdout_W_26_14002601",
+      "branch": "W3",
+      "shape": 26,
+      "n": 14002601,
+      "label": 85,
+      "statement": "∀ v w x y a b:ℝ,v=w+x → w≤a+(14002602/28005206:ℝ) → x≤b → v≤a+b+(14002602/28005206:ℝ)"
+    },
+    {
+      "name": "holdout_W_26_14002614",
+      "branch": "W3",
+      "shape": 26,
+      "n": 14002614,
+      "label": 85,
+      "statement": "∀ v w x y a b:ℝ,v=w+x → w≤a+(14002615/28005232:ℝ) → x≤b → v≤a+b+(14002615/28005232:ℝ)"
+    },
+    {
+      "name": "holdout_W_27_14002701",
+      "branch": "W3",
+      "shape": 27,
+      "n": 14002701,
+      "label": 86,
+      "statement": "∀ s t r L R:ℝ,0≤s → 0≤t → r≤1 → s≤r*s+t → t^2≤L*R → 0≤(14002702/28005406:ℝ) → (1-r)^2*s^2≤L*R+(14002702/28005406:ℝ)"
+    },
+    {
+      "name": "holdout_W_27_14002714",
+      "branch": "W3",
+      "shape": 27,
+      "n": 14002714,
+      "label": 86,
+      "statement": "∀ s t r L R:ℝ,0≤s → 0≤t → r≤1 → s≤r*s+t → t^2≤L*R → 0≤(14002715/28005432:ℝ) → (1-r)^2*s^2≤L*R+(14002715/28005432:ℝ)"
+    },
+    {
+      "name": "holdout_W_28_14002801",
+      "branch": "W3",
+      "shape": 28,
+      "n": 14002801,
+      "label": 87,
+      "statement": "∀ L L0 r C:ℝ,L≤L0 → 0<L0 → 0<(1-r)^2 → 0<(1-(14002802/28005606:ℝ))^2 → (1-(14002802/28005606:ℝ))^2≤(1-r)^2 → C≤L/(1-r)^2 → C≤L0/(1-(14002802/28005606:ℝ))^2"
+    },
+    {
+      "name": "holdout_W_28_14002814",
+      "branch": "W3",
+      "shape": 28,
+      "n": 14002814,
+      "label": 87,
+      "statement": "∀ L L0 r C:ℝ,L≤L0 → 0<L0 → 0<(1-r)^2 → 0<(1-(14002815/28005632:ℝ))^2 → (1-(14002815/28005632:ℝ))^2≤(1-r)^2 → C≤L/(1-r)^2 → C≤L0/(1-(14002815/28005632:ℝ))^2"
+    },
+    {
+      "name": "holdout_W_29_14002901",
+      "branch": "W3",
+      "shape": 29,
+      "n": 14002901,
+      "label": 88,
+      "statement": "∀ δ c:ℝ,0<δ → δ<1 → 4*(1-δ)≤c*8*δ*(1-δ) → 1/(2*δ)≤c+(14002902/28005806:ℝ)"
+    },
+    {
+      "name": "holdout_W_29_14002914",
+      "branch": "W3",
+      "shape": 29,
+      "n": 14002914,
+      "label": 88,
+      "statement": "∀ δ c:ℝ,0<δ → δ<1 → 4*(1-δ)≤c*8*δ*(1-δ) → 1/(2*δ)≤c+(14002915/28005832:ℝ)"
+    }
+  ],
+  "original_base_sha256": "ef7a39b624a7631b07d8b846e02739ce48b1ad9c42c96dc750fac678b8675805",
+  "scope": "30 exact conditional atoms; no physical hypotheses claimed; 100000 indexed variations each, 3M total"
+}

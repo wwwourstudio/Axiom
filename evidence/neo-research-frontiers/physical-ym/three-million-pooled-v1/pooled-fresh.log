@@ -1,0 +1,131 @@
+'DualMillion.held_holdout_A_0_7000001' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualMillion.held_holdout_A_0_7000014' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualMillion.held_holdout_A_1_7000101' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualMillion.held_holdout_A_1_7000114' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualMillion.held_holdout_A_2_7000201' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualMillion.held_holdout_A_2_7000214' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualMillion.held_holdout_A_3_7000301' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualMillion.held_holdout_A_3_7000314' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualMillion.held_holdout_A_4_7000401' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualMillion.held_holdout_A_4_7000414' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualMillion.held_holdout_A_5_7000501' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualMillion.held_holdout_A_5_7000514' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualMillion.held_holdout_A_6_7000601' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualMillion.held_holdout_A_6_7000614' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualMillion.held_holdout_A_7_7000701' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualMillion.held_holdout_A_7_7000714' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualMillion.held_holdout_A_8_7000801' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualMillion.held_holdout_A_8_7000814' depends on axioms: [propext, Classical.choice, Quot.sound]
+<stdin>:517:196: error: Function expected at
+  hc
+but this term has type
+  AF flow i = 0
+
+Note: Expected a function because this term is being applied to the argument
+  i
+<stdin>:517:159: error: unsolved goals
+I : Type u_2
+inst✝¹ : Fintype I
+inst✝ : DecidableEq I
+mass flow : I → ℝ
+c : ℝ
+i : I
+hm : 0 < c
+hh : 0 < AM mass i
+hf : AM mass i ≤ 7000902 / 14001806
+hc : AF flow i = 0
+⊢ ¬Rate mass flow (7000902 / 14001806) c
+'DualMillion.held_holdout_A_9_7000901' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:519:196: error: Function expected at
+  hc
+but this term has type
+  AF flow i = 0
+
+Note: Expected a function because this term is being applied to the argument
+  i
+<stdin>:519:159: error: unsolved goals
+I : Type u_2
+inst✝¹ : Fintype I
+inst✝ : DecidableEq I
+mass flow : I → ℝ
+c : ℝ
+i : I
+hm : 0 < c
+hh : 0 < AM mass i
+hf : AM mass i ≤ 7000915 / 14001832
+hc : AF flow i = 0
+⊢ ¬Rate mass flow (7000915 / 14001832) c
+'DualMillion.held_holdout_A_9_7000914' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'DualMillion.held_holdout_A_10_7001001' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualMillion.held_holdout_A_10_7001014' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualMillion.held_holdout_A_11_7001101' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualMillion.held_holdout_A_11_7001114' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualMillion.held_holdout_A_12_7001201' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualMillion.held_holdout_A_12_7001214' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualMillion.held_holdout_A_13_7001301' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualMillion.held_holdout_A_13_7001314' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualMillion.held_holdout_A_14_7001401' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualMillion.held_holdout_A_14_7001414' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualMillion.held_holdout_A_15_7001501' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualMillion.held_holdout_A_15_7001514' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualMillion.held_holdout_A_16_7001601' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualMillion.held_holdout_A_16_7001614' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualMillion.held_holdout_A_17_7001701' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualMillion.held_holdout_A_17_7001714' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualMillion.held_holdout_A_18_7001801' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualMillion.held_holdout_A_18_7001814' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualMillion.held_holdout_A_19_7001901' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualMillion.held_holdout_A_19_7001914' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualMillion.held_holdout_A_20_7002001' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualMillion.held_holdout_A_20_7002014' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualMillion.held_holdout_A_21_7002101' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualMillion.held_holdout_A_21_7002114' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualMillion.held_holdout_B_0_7100001' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualMillion.held_holdout_B_0_7100014' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualMillion.held_holdout_B_1_7100101' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualMillion.held_holdout_B_1_7100114' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualMillion.held_holdout_B_2_7100201' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualMillion.held_holdout_B_2_7100214' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualMillion.held_holdout_B_3_7100301' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualMillion.held_holdout_B_3_7100314' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualMillion.held_holdout_B_4_7100401' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualMillion.held_holdout_B_4_7100414' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualMillion.held_holdout_B_5_7100501' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualMillion.held_holdout_B_5_7100514' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualMillion.held_holdout_B_6_7100601' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualMillion.held_holdout_B_6_7100614' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualMillion.held_holdout_B_7_7100701' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualMillion.held_holdout_B_7_7100714' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualMillion.held_holdout_B_8_7100801' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualMillion.held_holdout_B_8_7100814' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualMillion.held_holdout_B_9_7100901' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualMillion.held_holdout_B_9_7100914' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualMillion.held_holdout_B_10_7101001' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualMillion.held_holdout_B_10_7101014' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualMillion.held_holdout_B_11_7101101' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualMillion.held_holdout_B_11_7101114' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualMillion.held_holdout_C_0_9300001' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualMillion.held_holdout_C_0_9300014' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualMillion.held_holdout_C_1_9300101' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualMillion.held_holdout_C_1_9300114' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualMillion.held_holdout_C_2_9300201' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualMillion.held_holdout_C_2_9300214' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualMillion.held_holdout_C_3_9300301' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualMillion.held_holdout_C_3_9300314' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualMillion.held_holdout_C_4_9300401' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualMillion.held_holdout_C_4_9300414' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualMillion.held_holdout_C_5_9300501' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualMillion.held_holdout_C_5_9300514' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualMillion.held_holdout_C_6_9300601' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualMillion.held_holdout_C_6_9300614' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualMillion.held_holdout_C_7_9300701' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualMillion.held_holdout_C_7_9300714' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualMillion.held_holdout_C_8_9300801' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualMillion.held_holdout_C_8_9300814' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualMillion.held_holdout_C_9_9300901' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualMillion.held_holdout_C_9_9300914' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualMillion.held_holdout_C_10_9301001' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualMillion.held_holdout_C_10_9301014' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualMillion.held_holdout_C_11_9301101' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualMillion.held_holdout_C_11_9301114' depends on axioms: [propext, Classical.choice, Quot.sound]
+

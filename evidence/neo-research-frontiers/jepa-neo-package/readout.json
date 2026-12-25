@@ -1,0 +1,135 @@
+{
+  "source_commit": "08ef45e11f914ca382a41cb1e9c137e0a3282c3c",
+  "teacher_checkpoint_sha256": "4d78593fa9b1851af418bf2c50d5bcfc4bfe8841e3396d09b805a3f3ae494565",
+  "input_git_blobs": {
+    "teacher-checkpoint.json": "c6b793652e75eebaa1b9cd4b21362bb754f73bd7",
+    "neo_runtime.py": "7e607d9163d6d3deab06a54b7363b6ed582c5292",
+    "heads.json": "64933740e41a6f9dc5083a2a36360c62eb3176a2",
+    "neo-visual-adapter.npz.b64": "3139ba9e17fa348b64a628d10c3e60898f7c66e4",
+    "math-school-hard-v1.jsonl": "ffc1dc11b31b0788355466078e6d65c847067530"
+  },
+  "teacher_weight_count": 262,
+  "initial_teacher_output": {
+    "measured_state": [
+      0.5905237984027402,
+      0.5877438320233263,
+      0.5912726430766733,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "predicted_states": [
+      [
+        0.64285483578158,
+        0.634469222884462,
+        0.5468197060253376,
+        0.7555135467011033,
+        0.7863540535853193,
+        0.0869863089946199
+      ],
+      [
+        0.6428678398516662,
+        0.6332257759144484,
+        0.5480496574780829,
+        0.6880585534398974,
+        0.7609646869057107,
+        0.04819159040732779
+      ],
+      [
+        0.6206244954620075,
+        0.5980644246888983,
+        0.592132938059949,
+        0.2509565788915319,
+        0.363855313659352,
+        0.6021855352775365
+      ]
+    ],
+    "scores": [
+      0.7437857473372134,
+      0.7328156603108105,
+      0.7050237383893201
+    ],
+    "subject": "Nat",
+    "action": 0
+  },
+  "one_curriculum_step": {
+    "status": "checked_fixture_learning",
+    "plan": {
+      "measured_state": [
+        0.5905237984027402,
+        0.5877438320233263,
+        0.5912726430766733,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "predicted_states": [
+        [
+          0.64285483578158,
+          0.634469222884462,
+          0.5468197060253376,
+          0.7555135467011033,
+          0.7863540535853193,
+          0.0869863089946199
+        ],
+        [
+          0.6428678398516662,
+          0.6332257759144484,
+          0.5480496574780829,
+          0.6880585534398974,
+          0.7609646869057107,
+          0.04819159040732779
+        ],
+        [
+          0.6206244954620075,
+          0.5980644246888983,
+          0.592132938059949,
+          0.2509565788915319,
+          0.363855313659352,
+          0.6021855352775365
+        ]
+      ],
+      "scores": [
+        0.7437857473372134,
+        0.7328156603108105,
+        0.7050237383893201
+      ],
+      "subject": "Nat",
+      "action": 0
+    },
+    "after": [
+      0.610739212006426,
+      0.6158472141653997,
+      0.5744642360811366,
+      1.0,
+      1.0,
+      0.0
+    ],
+    "student_updates": 15
+  },
+  "instance_notes": {
+    "A": 6,
+    "B": 0,
+    "copy": 7
+  },
+  "specialist_outputs": {
+    "math": {
+      "status": "proposal",
+      "tactic": "grind",
+      "verified": false
+    },
+    "rust": {
+      "status": "proposal",
+      "routine": "balanced",
+      "verified": false
+    },
+    "vision_synthetic_shape_only": [
+      8,
+      8
+    ]
+  },
+  "isolation_verified": true,
+  "frozen_teacher_weights_verified": true,
+  "copy_inherits_independent_notes_and_learner": true,
+  "scope": "Actual saved research JEPA teacher predicts measured outcomes for the original logistic curriculum learner; typed Neo is separate saved specialist weights; no joint training, production readiness, general proof, or visual ground-truth claim."
+}

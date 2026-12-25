@@ -1,0 +1,392 @@
+[
+  {
+    "id": "R-THICK-RECOVERY-D1-S1",
+    "packet_id": "R-THICK-RECOVERY",
+    "instance": 1,
+    "checkpoint_sha256": "835165a7088de4a6236f6bb8d33e7ccd11458e2a3d8f59a9ea30bdeeb4f89d81",
+    "frozen_sha256": "b16fa3a192bc01f3bb167fb277fbba211e5d9e54672276a48894139dc2162cf2",
+    "prior_selected_action": 104,
+    "prior_note": {
+      "commit": "eb575a7cbc77473ba534070be28de3fd99d7d8ff",
+      "path": "evidence/ym-j18-transfer-comparison/R-THICK-CARDINALITY-FREE-RECOVERY.md",
+      "outcome": "uniform O(sqrt(a)) recovery from extensive finite thick labels, sparse local physical detection red"
+    },
+    "global_top_action": 117,
+    "all_compatible_rank": [
+      {
+        "id": 104,
+        "score": 8.672081568563447,
+        "family": "C6 projection overlap"
+      },
+      {
+        "id": 108,
+        "score": 8.382393218637548,
+        "family": "C10 thick approximate recovery"
+      },
+      {
+        "id": 106,
+        "score": 8.229987556280921,
+        "family": "C8 invisible-mode support obstruction"
+      },
+      {
+        "id": 103,
+        "score": 7.8050251202495815,
+        "family": "C5 Casimir cutoff tail"
+      }
+    ],
+    "selected_action": 103,
+    "compatible_rank": 4,
+    "score": 7.8050251202495815,
+    "selected_family": "C5 Casimir cutoff tail",
+    "actual_red": "Reduced gauge-invariant thick observation must detect actual full low states uniformly in cutoff/volume, retaining winding sectors; finite full mesh already huge.",
+    "worker_instruction": "Actual Casimir tail relative to vacuum; look for reduced physical degree/support bound.",
+    "fixed_worker_scope": "Independent new proof/obstruction or explicitly unresolved; do not copy prior result. Preserve actual measure, physical time, gauge quotient, normalization. User asks common physical-time uniform decay; if not proved identify exact missing input. No paid compute, no prewritten tactic answer/assumed target.",
+    "limitations": "Actual learned scalar proxy rank, human registered technique scopes; prior worker notes contextual only. No general model creativity claim.",
+    "parent_instance": "R-THICK-RECOVERY-D1",
+    "parent_snapshot_sha256": "a987987ae25f0a9fce24bc7b84d7eeb0d12c48e95362561cf495beff315c3ff6",
+    "inherited_manifest_sha256": "79730fe0009a496193d0e170c3c49e3234f2c60b5b3661db96659abd08ae0424",
+    "attempt_seed": "5cdb9bacd6e211b1",
+    "selection_policy": "highest unused compatible rank",
+    "inherited_results_context": [
+      {
+        "commit": "892afa2e2a6e7c6168fa5643e2f23cf28b830f33",
+        "scope": "actual χ²/soft interpolation mesh 1/(β√k or N), uniform recovery; extensive labels and no sparse physical detection"
+      }
+    ]
+  },
+  {
+    "id": "R-THICK-RECOVERY-D2-S1",
+    "packet_id": "R-THICK-RECOVERY",
+    "instance": 2,
+    "checkpoint_sha256": "835165a7088de4a6236f6bb8d33e7ccd11458e2a3d8f59a9ea30bdeeb4f89d81",
+    "frozen_sha256": "b16fa3a192bc01f3bb167fb277fbba211e5d9e54672276a48894139dc2162cf2",
+    "prior_selected_action": 104,
+    "prior_note": {
+      "commit": "eb575a7cbc77473ba534070be28de3fd99d7d8ff",
+      "path": "evidence/ym-j18-transfer-comparison/R-THICK-CARDINALITY-FREE-RECOVERY.md",
+      "outcome": "uniform O(sqrt(a)) recovery from extensive finite thick labels, sparse local physical detection red"
+    },
+    "global_top_action": 117,
+    "all_compatible_rank": [
+      {
+        "id": 104,
+        "score": 8.672081568563447,
+        "family": "C6 projection overlap"
+      },
+      {
+        "id": 108,
+        "score": 8.382393218637548,
+        "family": "C10 thick approximate recovery"
+      },
+      {
+        "id": 106,
+        "score": 8.229987556280921,
+        "family": "C8 invisible-mode support obstruction"
+      },
+      {
+        "id": 103,
+        "score": 7.8050251202495815,
+        "family": "C5 Casimir cutoff tail"
+      }
+    ],
+    "selected_action": 106,
+    "compatible_rank": 3,
+    "score": 8.229987556280921,
+    "selected_family": "C8 invisible-mode support obstruction",
+    "actual_red": "Reduced gauge-invariant thick observation must detect actual full low states uniformly in cutoff/volume, retaining winding sectors; finite full mesh already huge.",
+    "worker_instruction": "Find a genuine nonlinear invisibility obstruction for proposed sparse thick labels.",
+    "fixed_worker_scope": "Independent new proof/obstruction or explicitly unresolved; do not copy prior result. Preserve actual measure, physical time, gauge quotient, normalization. User asks common physical-time uniform decay; if not proved identify exact missing input. No paid compute, no prewritten tactic answer/assumed target.",
+    "limitations": "Actual learned scalar proxy rank, human registered technique scopes; prior worker notes contextual only. No general model creativity claim.",
+    "parent_instance": "R-THICK-RECOVERY-D2",
+    "parent_snapshot_sha256": "6e4842eaad6b2b5f23a84699d2c1b74d1431f529380fd165295cfc81fc65bc2e",
+    "inherited_manifest_sha256": "79730fe0009a496193d0e170c3c49e3234f2c60b5b3661db96659abd08ae0424",
+    "attempt_seed": "8069f0def6bd8a4f",
+    "selection_policy": "same-technique independent sibling (no unused compatible rank)",
+    "inherited_results_context": [
+      {
+        "commit": "ca937458cb1c4d72a57da22ff2f840c0217d1e78",
+        "scope": "actual reflection-fixed sparse thick labels miss neutral odd physical sector; no uniform low-energy threshold"
+      }
+    ]
+  },
+  {
+    "id": "R-FORCE-AT-D1-S1",
+    "packet_id": "R-FORCE-AT",
+    "instance": 1,
+    "checkpoint_sha256": "835165a7088de4a6236f6bb8d33e7ccd11458e2a3d8f59a9ea30bdeeb4f89d81",
+    "frozen_sha256": "b16fa3a192bc01f3bb167fb277fbba211e5d9e54672276a48894139dc2162cf2",
+    "prior_selected_action": 101,
+    "prior_note": {
+      "commit": "e1e463f153d5b497d2cf293a145d395f9f43f072",
+      "path": "evidence/ym-thin-path-score-variance/CONDITIONAL-ROW-OSCILLATION-FORCE.md",
+      "outcome": "actual subspace score covariance bound for bounded/support-controlled M, uncontrolled long-range residual cross covariance red"
+    },
+    "global_top_action": 114,
+    "all_compatible_rank": [
+      {
+        "id": 101,
+        "score": 8.084521739819436,
+        "family": "C3 score sum bound"
+      },
+      {
+        "id": 116,
+        "score": 7.970780884679449,
+        "family": "D8 conditional force class bound"
+      },
+      {
+        "id": 113,
+        "score": 7.6654665162326685,
+        "family": "D5 connected marked coefficient domination"
+      },
+      {
+        "id": 102,
+        "score": 7.565105706169455,
+        "family": "C4 low-state gradient Jensen scalar"
+      }
+    ],
+    "selected_action": 102,
+    "compatible_rank": 4,
+    "score": 7.565105706169455,
+    "selected_family": "C4 low-state gradient Jensen scalar",
+    "actual_red": "For exact conditional Wilson fiber, uniform force-class AT C=o(L/β²) (not all functions) or exact obstruction; single-coordinate vMF PI and affine gain proved, worst-boundary Dobrushin fails.",
+    "worker_instruction": "Seek force-specific conditional variance via exact Jensen/orthogonal decomposition, not arbitrary-function PI.",
+    "fixed_worker_scope": "Independent new proof/obstruction or explicitly unresolved; do not copy prior result. Preserve actual measure, physical time, gauge quotient, normalization. User asks common physical-time uniform decay; if not proved identify exact missing input. No paid compute, no prewritten tactic answer/assumed target.",
+    "limitations": "Actual learned scalar proxy rank, human registered technique scopes; prior worker notes contextual only. No general model creativity claim.",
+    "parent_instance": "R-FORCE-AT-D1",
+    "parent_snapshot_sha256": "7c47bdbfc115ad6725730698f74ce005f0cb40c4f4b35f2fcd947564791ec983",
+    "inherited_manifest_sha256": "79730fe0009a496193d0e170c3c49e3234f2c60b5b3661db96659abd08ae0424",
+    "attempt_seed": "e3747317a8d4a782",
+    "selection_policy": "highest unused compatible rank",
+    "inherited_results_context": []
+  },
+  {
+    "id": "R-FORCE-AT-D2-S1",
+    "packet_id": "R-FORCE-AT",
+    "instance": 2,
+    "checkpoint_sha256": "835165a7088de4a6236f6bb8d33e7ccd11458e2a3d8f59a9ea30bdeeb4f89d81",
+    "frozen_sha256": "b16fa3a192bc01f3bb167fb277fbba211e5d9e54672276a48894139dc2162cf2",
+    "prior_selected_action": 101,
+    "prior_note": {
+      "commit": "e1e463f153d5b497d2cf293a145d395f9f43f072",
+      "path": "evidence/ym-thin-path-score-variance/CONDITIONAL-ROW-OSCILLATION-FORCE.md",
+      "outcome": "actual subspace score covariance bound for bounded/support-controlled M, uncontrolled long-range residual cross covariance red"
+    },
+    "global_top_action": 114,
+    "all_compatible_rank": [
+      {
+        "id": 101,
+        "score": 8.084521739819436,
+        "family": "C3 score sum bound"
+      },
+      {
+        "id": 116,
+        "score": 7.970780884679449,
+        "family": "D8 conditional force class bound"
+      },
+      {
+        "id": 113,
+        "score": 7.6654665162326685,
+        "family": "D5 connected marked coefficient domination"
+      },
+      {
+        "id": 102,
+        "score": 7.565105706169455,
+        "family": "C4 low-state gradient Jensen scalar"
+      }
+    ],
+    "selected_action": 113,
+    "compatible_rank": 3,
+    "score": 7.6654665162326685,
+    "selected_family": "D5 connected marked coefficient domination",
+    "actual_red": "For exact conditional Wilson fiber, uniform force-class AT C=o(L/β²) (not all functions) or exact obstruction; single-coordinate vMF PI and affine gain proved, worst-boundary Dobrushin fails.",
+    "worker_instruction": "Seek a connecting marked influence estimate or genuine counterexample.",
+    "fixed_worker_scope": "Independent new proof/obstruction or explicitly unresolved; do not copy prior result. Preserve actual measure, physical time, gauge quotient, normalization. User asks common physical-time uniform decay; if not proved identify exact missing input. No paid compute, no prewritten tactic answer/assumed target.",
+    "limitations": "Actual learned scalar proxy rank, human registered technique scopes; prior worker notes contextual only. No general model creativity claim.",
+    "parent_instance": "R-FORCE-AT-D2",
+    "parent_snapshot_sha256": "3257c2c6d4215a8cb08da48bc8b3f53a57719ba5b28fb3139c6c82bc038a5d94",
+    "inherited_manifest_sha256": "79730fe0009a496193d0e170c3c49e3234f2c60b5b3661db96659abd08ae0424",
+    "attempt_seed": "b91b7206021b60de",
+    "selection_policy": "same-technique independent sibling (no unused compatible rank)",
+    "inherited_results_context": []
+  },
+  {
+    "id": "R-MARKED-TRANSPORT-D1-S1",
+    "packet_id": "R-MARKED-TRANSPORT",
+    "instance": 1,
+    "checkpoint_sha256": "835165a7088de4a6236f6bb8d33e7ccd11458e2a3d8f59a9ea30bdeeb4f89d81",
+    "frozen_sha256": "b16fa3a192bc01f3bb167fb277fbba211e5d9e54672276a48894139dc2162cf2",
+    "prior_selected_action": 113,
+    "prior_note": {
+      "commit": "0919254ab66c88752159e2d662d7a1054e27af4c",
+      "path": "evidence/neo-research-frontiers/physical-ym/w3-soft-modes/DECAY-A-D5-LARGE-FIELD-OBSTRUCTION.md",
+      "outcome": "actual local cancellation exterior yields beta²/4 mixed derivative, weighted large-field/multiscale source summation red"
+    },
+    "global_top_action": 117,
+    "all_compatible_rank": [
+      {
+        "id": 113,
+        "score": 7.417074488191666,
+        "family": "D5 connected marked coefficient domination"
+      },
+      {
+        "id": 115,
+        "score": 7.339782585012643,
+        "family": "D7 physical-time weighted tail conversion"
+      },
+      {
+        "id": 112,
+        "score": 7.287737093495004,
+        "family": "D4 exact marked mass transport mixture"
+      }
+    ],
+    "selected_action": 115,
+    "compatible_rank": 2,
+    "score": 7.339782585012643,
+    "selected_family": "D7 physical-time weighted tail conversion",
+    "actual_red": "Actual weak-coupling matching-scale normalized marked source transport and double-source localization, including generated interactions and large fields. No unmarked RG inference.",
+    "worker_instruction": "Attack physical-time geometry after true support propagation; distinguish unresolved weight estimate.",
+    "fixed_worker_scope": "Independent new proof/obstruction or explicitly unresolved; do not copy prior result. Preserve actual measure, physical time, gauge quotient, normalization. User asks common physical-time uniform decay; if not proved identify exact missing input. No paid compute, no prewritten tactic answer/assumed target.",
+    "limitations": "Actual learned scalar proxy rank, human registered technique scopes; prior worker notes contextual only. No general model creativity claim.",
+    "parent_instance": "R-MARKED-TRANSPORT-D1",
+    "parent_snapshot_sha256": "34f941272fda58d0f7b47574604385eea6c5e2cc056e54db66ba8d39a695fc39",
+    "inherited_manifest_sha256": "79730fe0009a496193d0e170c3c49e3234f2c60b5b3661db96659abd08ae0424",
+    "attempt_seed": "7c2085807fe9f7d1",
+    "selection_policy": "same-technique independent sibling (no unused compatible rank)",
+    "inherited_results_context": []
+  },
+  {
+    "id": "R-MARKED-TRANSPORT-D2-S1",
+    "packet_id": "R-MARKED-TRANSPORT",
+    "instance": 2,
+    "checkpoint_sha256": "835165a7088de4a6236f6bb8d33e7ccd11458e2a3d8f59a9ea30bdeeb4f89d81",
+    "frozen_sha256": "b16fa3a192bc01f3bb167fb277fbba211e5d9e54672276a48894139dc2162cf2",
+    "prior_selected_action": 113,
+    "prior_note": {
+      "commit": "0919254ab66c88752159e2d662d7a1054e27af4c",
+      "path": "evidence/neo-research-frontiers/physical-ym/w3-soft-modes/DECAY-A-D5-LARGE-FIELD-OBSTRUCTION.md",
+      "outcome": "actual local cancellation exterior yields beta²/4 mixed derivative, weighted large-field/multiscale source summation red"
+    },
+    "global_top_action": 117,
+    "all_compatible_rank": [
+      {
+        "id": 113,
+        "score": 7.417074488191666,
+        "family": "D5 connected marked coefficient domination"
+      },
+      {
+        "id": 115,
+        "score": 7.339782585012643,
+        "family": "D7 physical-time weighted tail conversion"
+      },
+      {
+        "id": 112,
+        "score": 7.287737093495004,
+        "family": "D4 exact marked mass transport mixture"
+      }
+    ],
+    "selected_action": 112,
+    "compatible_rank": 3,
+    "score": 7.287737093495004,
+    "selected_family": "D4 exact marked mass transport mixture",
+    "actual_red": "Actual weak-coupling matching-scale normalized marked source transport and double-source localization, including generated interactions and large fields. No unmarked RG inference.",
+    "worker_instruction": "Attack exact marked transport and conditional source disintegration; seek quantitative localization through actual elimination.",
+    "fixed_worker_scope": "Independent new proof/obstruction or explicitly unresolved; do not copy prior result. Preserve actual measure, physical time, gauge quotient, normalization. User asks common physical-time uniform decay; if not proved identify exact missing input. No paid compute, no prewritten tactic answer/assumed target.",
+    "limitations": "Actual learned scalar proxy rank, human registered technique scopes; prior worker notes contextual only. No general model creativity claim.",
+    "parent_instance": "R-MARKED-TRANSPORT-D2",
+    "parent_snapshot_sha256": "3c3a5a8a78cd0e7542a2b6997c04a4ab00a379a101b3b2df20db64bee5b9c8ba",
+    "inherited_manifest_sha256": "79730fe0009a496193d0e170c3c49e3234f2c60b5b3661db96659abd08ae0424",
+    "attempt_seed": "f473efe6e86d389e",
+    "selection_policy": "same-technique independent sibling (no unused compatible rank)",
+    "inherited_results_context": []
+  },
+  {
+    "id": "R-HIDDEN-CENTER-D1-S1",
+    "packet_id": "R-HIDDEN-CENTER",
+    "instance": 1,
+    "checkpoint_sha256": "835165a7088de4a6236f6bb8d33e7ccd11458e2a3d8f59a9ea30bdeeb4f89d81",
+    "frozen_sha256": "b16fa3a192bc01f3bb167fb277fbba211e5d9e54672276a48894139dc2162cf2",
+    "prior_selected_action": 107,
+    "prior_note": {
+      "commit": "66c55e6e28d7c9190f4d985a6137720cda07b1de",
+      "path": "evidence/neo-research-frontiers/physical-ym/w3-soft-modes/R-HIDDEN-CENTER-OVERLAP.md",
+      "outcome": "odd-sector true transfer Schur bound via center-twisted row overlap, regulator-uniform physical overlap and finite charged frame red; published worker note, independent mathematical review pending"
+    },
+    "global_top_action": 114,
+    "all_compatible_rank": [
+      {
+        "id": 107,
+        "score": 9.129668391753668,
+        "family": "C9 strict overlap spectral exclusion"
+      },
+      {
+        "id": 117,
+        "score": 7.281761676458937,
+        "family": "D9 spectral weight detection exclusion"
+      },
+      {
+        "id": 105,
+        "score": 5.872721334539818,
+        "family": "C7 center odd orthogonality"
+      }
+    ],
+    "selected_action": 117,
+    "compatible_rank": 2,
+    "score": 7.281761676458937,
+    "selected_family": "D9 spectral weight detection exclusion",
+    "actual_red": "Actual full periodic center/winding hidden sectors need independent low-mode detection or positive physical threshold. Twist trace identity alone insufficient.",
+    "worker_instruction": "Attack center-odd spectral weight via actual temporal twist and charged observable detection.",
+    "fixed_worker_scope": "Independent new proof/obstruction or explicitly unresolved; do not copy prior result. Preserve actual measure, physical time, gauge quotient, normalization. User asks common physical-time uniform decay; if not proved identify exact missing input. No paid compute, no prewritten tactic answer/assumed target.",
+    "limitations": "Actual learned scalar proxy rank, human registered technique scopes; prior worker notes contextual only. No general model creativity claim.",
+    "parent_instance": "R-HIDDEN-CENTER-D1",
+    "parent_snapshot_sha256": "de48bba91a37407cb2614e28a15574af03844a1f7c988bbda3263f0175863d88",
+    "inherited_manifest_sha256": "79730fe0009a496193d0e170c3c49e3234f2c60b5b3661db96659abd08ae0424",
+    "attempt_seed": "2f2e3d68b3610e00",
+    "selection_policy": "same-technique independent sibling (no unused compatible rank)",
+    "inherited_results_context": []
+  },
+  {
+    "id": "R-HIDDEN-CENTER-D2-S1",
+    "packet_id": "R-HIDDEN-CENTER",
+    "instance": 2,
+    "checkpoint_sha256": "835165a7088de4a6236f6bb8d33e7ccd11458e2a3d8f59a9ea30bdeeb4f89d81",
+    "frozen_sha256": "b16fa3a192bc01f3bb167fb277fbba211e5d9e54672276a48894139dc2162cf2",
+    "prior_selected_action": 107,
+    "prior_note": {
+      "commit": "66c55e6e28d7c9190f4d985a6137720cda07b1de",
+      "path": "evidence/neo-research-frontiers/physical-ym/w3-soft-modes/R-HIDDEN-CENTER-OVERLAP.md",
+      "outcome": "odd-sector true transfer Schur bound via center-twisted row overlap, regulator-uniform physical overlap and finite charged frame red; published worker note, independent mathematical review pending"
+    },
+    "global_top_action": 114,
+    "all_compatible_rank": [
+      {
+        "id": 107,
+        "score": 9.129668391753668,
+        "family": "C9 strict overlap spectral exclusion"
+      },
+      {
+        "id": 117,
+        "score": 7.281761676458937,
+        "family": "D9 spectral weight detection exclusion"
+      },
+      {
+        "id": 105,
+        "score": 5.872721334539818,
+        "family": "C7 center odd orthogonality"
+      }
+    ],
+    "selected_action": 105,
+    "compatible_rank": 3,
+    "score": 5.872721334539818,
+    "selected_family": "C7 center odd orthogonality",
+    "actual_red": "Actual full periodic center/winding hidden sectors need independent low-mode detection or positive physical threshold. Twist trace identity alone insufficient.",
+    "worker_instruction": "Attack genuine center-sector symmetry and detectable winding observables; seek nontrivial spectral lower bound or explicit obstruction.",
+    "fixed_worker_scope": "Independent new proof/obstruction or explicitly unresolved; do not copy prior result. Preserve actual measure, physical time, gauge quotient, normalization. User asks common physical-time uniform decay; if not proved identify exact missing input. No paid compute, no prewritten tactic answer/assumed target.",
+    "limitations": "Actual learned scalar proxy rank, human registered technique scopes; prior worker notes contextual only. No general model creativity claim.",
+    "parent_instance": "R-HIDDEN-CENTER-D2",
+    "parent_snapshot_sha256": "3a613e43f9e5b65a7ceada54fe0b2bbe9c5c4f04c8d5f631ec1c5016b5095f37",
+    "inherited_manifest_sha256": "79730fe0009a496193d0e170c3c49e3234f2c60b5b3661db96659abd08ae0424",
+    "attempt_seed": "77fe4253d0530f10",
+    "selection_policy": "same-technique independent sibling (no unused compatible rank)",
+    "inherited_results_context": []
+  }
+]

@@ -17,5 +17,7 @@ elif sys.argv[1]=='dispatch':
  _,_,id,worker=sys.argv;p=root/id;x=load(p);assert x['status']=='queued';x.update(status='dispatched',worker=worker);save(p,x);event(p,'dispatched',worker=worker,action=x['selected_action'])
 elif sys.argv[1]=='result':
  _,_,id,commit,scope=sys.argv;p=root/id;x=load(p);assert x['status']=='dispatched';x.update(status='result_reported',results=[{'commit':commit,'scope':scope}]);save(p,x);event(p,'result_reported',commit=commit,scope=scope)
+elif sys.argv[1]=='review':
+ _,_,id,reviewer,scope=sys.argv;p=root/id;x=load(p);assert x['status']=='result_reported';x.update(status='accepted_scope',review={'reviewer':reviewer,'scope':scope});save(p,x);event(p,'accepted_scope',reviewer=reviewer,scope=scope)
 else:raise RuntimeError('unknown command')
 

@@ -1,0 +1,219 @@
+{
+  "policy": "User-authorized fork existing 8 into 16 while preserving originals. Each sibling takes highest previously unused compatible saved-model rank, if any; otherwise same parent technique as independent variant. No invented technique, no human action override. Actual model rank fixed; prior result snapshots context only. No additional training; shared immutable weights. User uniform decay priority applies queue only. Seed serves distinct attempt identity, not model stochastic inference.",
+  "checkpoint_sha256": "835165a7088de4a6236f6bb8d33e7ccd11458e2a3d8f59a9ea30bdeeb4f89d81",
+  "previous_doubled_frozen_sha256": "b16fa3a192bc01f3bb167fb277fbba211e5d9e54672276a48894139dc2162cf2",
+  "previous_doubled_directives_sha256": "ec9eeb04c6d0245c777facfcc71f6f4603bc3d59f6db709ef0d391e4ab77fbfe",
+  "original_snapshot_count": 8,
+  "original_snapshots": [
+    {
+      "id": "R-THICK-RECOVERY-D1",
+      "state_sha256": "a987987ae25f0a9fce24bc7b84d7eeb0d12c48e95362561cf495beff315c3ff6",
+      "directive_sha256": "e763b6f3c5fb125b36f2f41d227ad954e4460779d0d88c759222d6fcd10a1d0f",
+      "attempt_log_sha256": "767c88b7779d51c6e800161da4e7525da8a54cfec017dda09744093821894367",
+      "parent_state_snapshot": {
+        "instance_id": "R-THICK-RECOVERY-D1",
+        "status": "accepted_scope",
+        "checkpoint_sha256": "835165a7088de4a6236f6bb8d33e7ccd11458e2a3d8f59a9ea30bdeeb4f89d81",
+        "directive_sha256": "e763b6f3c5fb125b36f2f41d227ad954e4460779d0d88c759222d6fcd10a1d0f",
+        "parent_packet": "R-THICK-RECOVERY",
+        "shared_immutable_weights": "/Users/nathandelle/NeoRuntime/neo-wilson-backward-20-million-v1/checkpoint.npz",
+        "prior_note": {
+          "commit": "eb575a7cbc77473ba534070be28de3fd99d7d8ff",
+          "path": "evidence/ym-j18-transfer-comparison/R-THICK-CARDINALITY-FREE-RECOVERY.md",
+          "outcome": "uniform O(sqrt(a)) recovery from extensive finite thick labels, sparse local physical detection red"
+        },
+        "selected_action": 108,
+        "selected_rank": 2,
+        "worker": "workbench_checkpoint",
+        "results": [
+          {
+            "commit": "892afa2e2a6e7c6168fa5643e2f23cf28b830f33",
+            "scope": "actual χ²/soft interpolation mesh 1/(β√k or N), uniform recovery; extensive labels and no sparse physical detection"
+          }
+        ],
+        "review": {
+          "reviewer": "independent_checker",
+          "scope": "parent reports accepted stated analytic scope"
+        }
+      },
+      "parent_log_snapshot": "{\"utc\": \"2026-12-25T05:28:56.431332+00:00\", \"status\": \"queued\", \"directive_sha256\": \"e763b6f3c5fb125b36f2f41d227ad954e4460779d0d88c759222d6fcd10a1d0f\", \"selected_action\": 108}\n{\"utc\": \"2026-12-25T05:28:56.470529+00:00\", \"status\": \"dispatched\", \"worker\": \"workbench_checkpoint\", \"action\": 108}\n{\"utc\": \"2026-12-25T05:32:08.784347+00:00\", \"status\": \"result_reported\", \"commit\": \"892afa2e2a6e7c6168fa5643e2f23cf28b830f33\", \"scope\": \"actual χ²/soft interpolation mesh 1/(β√k or N), uniform recovery; extensive labels and no sparse physical detection\"}\n{\"utc\": \"2026-12-25T05:32:08.815839+00:00\", \"status\": \"accepted_scope\", \"reviewer\": \"independent_checker\", \"scope\": \"parent reports accepted stated analytic scope\"}\n"
+    },
+    {
+      "id": "R-THICK-RECOVERY-D2",
+      "state_sha256": "6e4842eaad6b2b5f23a84699d2c1b74d1431f529380fd165295cfc81fc65bc2e",
+      "directive_sha256": "f8a71c30188b43dbc2dc3db89ba6e822f0a7772c6673dd1b8e958fd4546bde07",
+      "attempt_log_sha256": "7ce2c0355fb18c27d035345ed8d807dae39faef8074a0b9986c72d4870ea6704",
+      "parent_state_snapshot": {
+        "instance_id": "R-THICK-RECOVERY-D2",
+        "status": "accepted_scope",
+        "checkpoint_sha256": "835165a7088de4a6236f6bb8d33e7ccd11458e2a3d8f59a9ea30bdeeb4f89d81",
+        "directive_sha256": "f8a71c30188b43dbc2dc3db89ba6e822f0a7772c6673dd1b8e958fd4546bde07",
+        "parent_packet": "R-THICK-RECOVERY",
+        "shared_immutable_weights": "/Users/nathandelle/NeoRuntime/neo-wilson-backward-20-million-v1/checkpoint.npz",
+        "prior_note": {
+          "commit": "eb575a7cbc77473ba534070be28de3fd99d7d8ff",
+          "path": "evidence/ym-j18-transfer-comparison/R-THICK-CARDINALITY-FREE-RECOVERY.md",
+          "outcome": "uniform O(sqrt(a)) recovery from extensive finite thick labels, sparse local physical detection red"
+        },
+        "selected_action": 106,
+        "selected_rank": 3,
+        "worker": "logical_qubits_audit",
+        "results": [
+          {
+            "commit": "ca937458cb1c4d72a57da22ff2f840c0217d1e78",
+            "scope": "actual reflection-fixed sparse thick labels miss neutral odd physical sector; no uniform low-energy threshold"
+          }
+        ],
+        "review": {
+          "reviewer": "independent_checker",
+          "scope": "parent reports accepted stated analytic scope"
+        }
+      },
+      "parent_log_snapshot": "{\"utc\": \"2026-12-25T05:28:56.432148+00:00\", \"status\": \"queued\", \"directive_sha256\": \"f8a71c30188b43dbc2dc3db89ba6e822f0a7772c6673dd1b8e958fd4546bde07\", \"selected_action\": 106}\n{\"utc\": \"2026-12-25T05:28:56.503444+00:00\", \"status\": \"dispatched\", \"worker\": \"logical_qubits_audit\", \"action\": 106}\n{\"utc\": \"2026-12-25T05:32:08.846878+00:00\", \"status\": \"result_reported\", \"commit\": \"ca937458cb1c4d72a57da22ff2f840c0217d1e78\", \"scope\": \"actual reflection-fixed sparse thick labels miss neutral odd physical sector; no uniform low-energy threshold\"}\n{\"utc\": \"2026-12-25T05:32:08.877823+00:00\", \"status\": \"accepted_scope\", \"reviewer\": \"independent_checker\", \"scope\": \"parent reports accepted stated analytic scope\"}\n"
+    },
+    {
+      "id": "R-FORCE-AT-D1",
+      "state_sha256": "7c47bdbfc115ad6725730698f74ce005f0cb40c4f4b35f2fcd947564791ec983",
+      "directive_sha256": "8d2f2ad9a332a7a19df416449dfc3fdb044806ae42ac0a37e465be5658a6d582",
+      "attempt_log_sha256": "bbbed27f49ee1dd4ef1de50243d44ea4c6ced90caba3399329fcc847a6c0938d",
+      "parent_state_snapshot": {
+        "instance_id": "R-FORCE-AT-D1",
+        "status": "dispatched",
+        "checkpoint_sha256": "835165a7088de4a6236f6bb8d33e7ccd11458e2a3d8f59a9ea30bdeeb4f89d81",
+        "directive_sha256": "8d2f2ad9a332a7a19df416449dfc3fdb044806ae42ac0a37e465be5658a6d582",
+        "parent_packet": "R-FORCE-AT",
+        "shared_immutable_weights": "/Users/nathandelle/NeoRuntime/neo-wilson-backward-20-million-v1/checkpoint.npz",
+        "prior_note": {
+          "commit": "e1e463f153d5b497d2cf293a145d395f9f43f072",
+          "path": "evidence/ym-thin-path-score-variance/CONDITIONAL-ROW-OSCILLATION-FORCE.md",
+          "outcome": "actual subspace score covariance bound for bounded/support-controlled M, uncontrolled long-range residual cross covariance red"
+        },
+        "selected_action": 116,
+        "selected_rank": 2,
+        "worker": "compute_audit",
+        "results": []
+      },
+      "parent_log_snapshot": "{\"utc\": \"2026-12-25T05:28:56.433302+00:00\", \"status\": \"queued\", \"directive_sha256\": \"8d2f2ad9a332a7a19df416449dfc3fdb044806ae42ac0a37e465be5658a6d582\", \"selected_action\": 116}\n{\"utc\": \"2026-12-25T05:28:56.534737+00:00\", \"status\": \"dispatched\", \"worker\": \"compute_audit\", \"action\": 116}\n"
+    },
+    {
+      "id": "R-FORCE-AT-D2",
+      "state_sha256": "3257c2c6d4215a8cb08da48bc8b3f53a57719ba5b28fb3139c6c82bc038a5d94",
+      "directive_sha256": "0e07bb323b5e019e406698429bc501a80bbe68a32b310ec9bf185874e8da0dd5",
+      "attempt_log_sha256": "d2272ed84f65cb19b2f296223b19506f9295fc3704cecbd200e87e8f6accb62d",
+      "parent_state_snapshot": {
+        "instance_id": "R-FORCE-AT-D2",
+        "status": "dispatched",
+        "checkpoint_sha256": "835165a7088de4a6236f6bb8d33e7ccd11458e2a3d8f59a9ea30bdeeb4f89d81",
+        "directive_sha256": "0e07bb323b5e019e406698429bc501a80bbe68a32b310ec9bf185874e8da0dd5",
+        "parent_packet": "R-FORCE-AT",
+        "shared_immutable_weights": "/Users/nathandelle/NeoRuntime/neo-wilson-backward-20-million-v1/checkpoint.npz",
+        "prior_note": {
+          "commit": "e1e463f153d5b497d2cf293a145d395f9f43f072",
+          "path": "evidence/ym-thin-path-score-variance/CONDITIONAL-ROW-OSCILLATION-FORCE.md",
+          "outcome": "actual subspace score covariance bound for bounded/support-controlled M, uncontrolled long-range residual cross covariance red"
+        },
+        "selected_action": 113,
+        "selected_rank": 3,
+        "worker": "logical_qubits_audit",
+        "results": []
+      },
+      "parent_log_snapshot": "{\"utc\": \"2026-12-25T05:28:56.434114+00:00\", \"status\": \"queued\", \"directive_sha256\": \"0e07bb323b5e019e406698429bc501a80bbe68a32b310ec9bf185874e8da0dd5\", \"selected_action\": 113}\n{\"utc\": \"2026-12-25T05:32:08.906721+00:00\", \"status\": \"dispatched\", \"worker\": \"logical_qubits_audit\", \"action\": 113}\n"
+    },
+    {
+      "id": "R-MARKED-TRANSPORT-D1",
+      "state_sha256": "34f941272fda58d0f7b47574604385eea6c5e2cc056e54db66ba8d39a695fc39",
+      "directive_sha256": "34515838c4272e8805ea57f8ed573a05bdf59b33f476737b81df6d7775a953b7",
+      "attempt_log_sha256": "b6a16de6c21d07100ecc07fd39e6675433ef8440d19f863d4e006d6ebd82eb37",
+      "parent_state_snapshot": {
+        "instance_id": "R-MARKED-TRANSPORT-D1",
+        "status": "dispatched",
+        "checkpoint_sha256": "835165a7088de4a6236f6bb8d33e7ccd11458e2a3d8f59a9ea30bdeeb4f89d81",
+        "directive_sha256": "34515838c4272e8805ea57f8ed573a05bdf59b33f476737b81df6d7775a953b7",
+        "parent_packet": "R-MARKED-TRANSPORT",
+        "shared_immutable_weights": "/Users/nathandelle/NeoRuntime/neo-wilson-backward-20-million-v1/checkpoint.npz",
+        "prior_note": {
+          "commit": "0919254ab66c88752159e2d662d7a1054e27af4c",
+          "path": "evidence/neo-research-frontiers/physical-ym/w3-soft-modes/DECAY-A-D5-LARGE-FIELD-OBSTRUCTION.md",
+          "outcome": "actual local cancellation exterior yields beta²/4 mixed derivative, weighted large-field/multiscale source summation red"
+        },
+        "selected_action": 115,
+        "selected_rank": 2,
+        "worker": "workbench_checkpoint",
+        "results": []
+      },
+      "parent_log_snapshot": "{\"utc\": \"2026-12-25T05:28:56.434783+00:00\", \"status\": \"queued\", \"directive_sha256\": \"34515838c4272e8805ea57f8ed573a05bdf59b33f476737b81df6d7775a953b7\", \"selected_action\": 115}\n{\"utc\": \"2026-12-25T05:32:08.937150+00:00\", \"status\": \"dispatched\", \"worker\": \"workbench_checkpoint\", \"action\": 115}\n"
+    },
+    {
+      "id": "R-MARKED-TRANSPORT-D2",
+      "state_sha256": "3c3a5a8a78cd0e7542a2b6997c04a4ab00a379a101b3b2df20db64bee5b9c8ba",
+      "directive_sha256": "2ac08d864c7c553423207c868fd27fdc5da93bc3edb154a945b733597ddde7c6",
+      "attempt_log_sha256": "46b5f532eada6fa55b98e8674a6d8754e00962df0d2af805717baa604602760b",
+      "parent_state_snapshot": {
+        "instance_id": "R-MARKED-TRANSPORT-D2",
+        "status": "queued",
+        "checkpoint_sha256": "835165a7088de4a6236f6bb8d33e7ccd11458e2a3d8f59a9ea30bdeeb4f89d81",
+        "directive_sha256": "2ac08d864c7c553423207c868fd27fdc5da93bc3edb154a945b733597ddde7c6",
+        "parent_packet": "R-MARKED-TRANSPORT",
+        "shared_immutable_weights": "/Users/nathandelle/NeoRuntime/neo-wilson-backward-20-million-v1/checkpoint.npz",
+        "prior_note": {
+          "commit": "0919254ab66c88752159e2d662d7a1054e27af4c",
+          "path": "evidence/neo-research-frontiers/physical-ym/w3-soft-modes/DECAY-A-D5-LARGE-FIELD-OBSTRUCTION.md",
+          "outcome": "actual local cancellation exterior yields beta²/4 mixed derivative, weighted large-field/multiscale source summation red"
+        },
+        "selected_action": 112,
+        "selected_rank": 3,
+        "worker": null,
+        "results": []
+      },
+      "parent_log_snapshot": "{\"utc\": \"2026-12-25T05:28:56.435457+00:00\", \"status\": \"queued\", \"directive_sha256\": \"2ac08d864c7c553423207c868fd27fdc5da93bc3edb154a945b733597ddde7c6\", \"selected_action\": 112}\n"
+    },
+    {
+      "id": "R-HIDDEN-CENTER-D1",
+      "state_sha256": "de48bba91a37407cb2614e28a15574af03844a1f7c988bbda3263f0175863d88",
+      "directive_sha256": "9671b81fdc910928d17fc4c46b2cb7eae2d2638b46303ca68b52785dc1305b35",
+      "attempt_log_sha256": "21eb42868e1f8d3073d28ac02f6bcdb15dea382087a17aa6c8f92fac29371a77",
+      "parent_state_snapshot": {
+        "instance_id": "R-HIDDEN-CENTER-D1",
+        "status": "queued",
+        "checkpoint_sha256": "835165a7088de4a6236f6bb8d33e7ccd11458e2a3d8f59a9ea30bdeeb4f89d81",
+        "directive_sha256": "9671b81fdc910928d17fc4c46b2cb7eae2d2638b46303ca68b52785dc1305b35",
+        "parent_packet": "R-HIDDEN-CENTER",
+        "shared_immutable_weights": "/Users/nathandelle/NeoRuntime/neo-wilson-backward-20-million-v1/checkpoint.npz",
+        "prior_note": {
+          "commit": "66c55e6e28d7c9190f4d985a6137720cda07b1de",
+          "path": "evidence/neo-research-frontiers/physical-ym/w3-soft-modes/R-HIDDEN-CENTER-OVERLAP.md",
+          "outcome": "odd-sector true transfer Schur bound via center-twisted row overlap, regulator-uniform physical overlap and finite charged frame red; published worker note, independent mathematical review pending"
+        },
+        "selected_action": 117,
+        "selected_rank": 2,
+        "worker": null,
+        "results": []
+      },
+      "parent_log_snapshot": "{\"utc\": \"2026-12-25T05:28:56.436092+00:00\", \"status\": \"queued\", \"directive_sha256\": \"9671b81fdc910928d17fc4c46b2cb7eae2d2638b46303ca68b52785dc1305b35\", \"selected_action\": 117}\n"
+    },
+    {
+      "id": "R-HIDDEN-CENTER-D2",
+      "state_sha256": "3a613e43f9e5b65a7ceada54fe0b2bbe9c5c4f04c8d5f631ec1c5016b5095f37",
+      "directive_sha256": "e0f2cfbcbaa2bc11108ce2315abd0f7061d2f32398dcc12383568b1d1cc41fa5",
+      "attempt_log_sha256": "a72ade270dddc71aa7ccc113266211f0f13b1b10d8e56d6eb6eefa5a59fbb003",
+      "parent_state_snapshot": {
+        "instance_id": "R-HIDDEN-CENTER-D2",
+        "status": "queued",
+        "checkpoint_sha256": "835165a7088de4a6236f6bb8d33e7ccd11458e2a3d8f59a9ea30bdeeb4f89d81",
+        "directive_sha256": "e0f2cfbcbaa2bc11108ce2315abd0f7061d2f32398dcc12383568b1d1cc41fa5",
+        "parent_packet": "R-HIDDEN-CENTER",
+        "shared_immutable_weights": "/Users/nathandelle/NeoRuntime/neo-wilson-backward-20-million-v1/checkpoint.npz",
+        "prior_note": {
+          "commit": "66c55e6e28d7c9190f4d985a6137720cda07b1de",
+          "path": "evidence/neo-research-frontiers/physical-ym/w3-soft-modes/R-HIDDEN-CENTER-OVERLAP.md",
+          "outcome": "odd-sector true transfer Schur bound via center-twisted row overlap, regulator-uniform physical overlap and finite charged frame red; published worker note, independent mathematical review pending"
+        },
+        "selected_action": 105,
+        "selected_rank": 3,
+        "worker": null,
+        "results": []
+      },
+      "parent_log_snapshot": "{\"utc\": \"2026-12-25T05:28:56.437931+00:00\", \"status\": \"queued\", \"directive_sha256\": \"e0f2cfbcbaa2bc11108ce2315abd0f7061d2f32398dcc12383568b1d1cc41fa5\", \"selected_action\": 105}\n"
+    }
+  ]
+}

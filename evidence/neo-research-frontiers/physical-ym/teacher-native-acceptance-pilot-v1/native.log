@@ -1,0 +1,1168 @@
+'WilsonMillion.pilot_practice_0_0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WilsonMillion.pilot_practice_0_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WilsonMillion.pilot_practice_1_0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WilsonMillion.pilot_practice_1_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WilsonMillion.pilot_practice_2_0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WilsonMillion.pilot_practice_2_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WilsonMillion.pilot_practice_3_0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WilsonMillion.pilot_practice_3_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WilsonMillion.pilot_practice_4_0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WilsonMillion.pilot_practice_4_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WilsonMillion.pilot_practice_5_0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WilsonMillion.pilot_practice_5_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WilsonMillion.pilot_practice_6_0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WilsonMillion.pilot_practice_6_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WilsonMillion.pilot_practice_7_0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WilsonMillion.pilot_practice_7_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WilsonMillion.pilot_practice_8_0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WilsonMillion.pilot_practice_8_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WilsonMillion.pilot_practice_9_0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WilsonMillion.pilot_practice_9_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WilsonMillion.pilot_practice_10_0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WilsonMillion.pilot_practice_10_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WilsonMillion.pilot_practice_11_0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WilsonMillion.pilot_practice_11_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WilsonMillion.pilot_practice_12_0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WilsonMillion.pilot_practice_12_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WilsonMillion.pilot_practice_13_0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WilsonMillion.pilot_practice_13_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WilsonMillion.pilot_practice_14_0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WilsonMillion.pilot_practice_14_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WilsonMillion.pilot_practice_15_0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WilsonMillion.pilot_practice_15_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WilsonMillion.pilot_practice_16_0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WilsonMillion.pilot_practice_16_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WilsonMillion.pilot_practice_17_0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WilsonMillion.pilot_practice_17_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WilsonMillion.pilot_cal_0_act_0' depends on axioms: [propext, Classical.choice, Quot.sound]
+<stdin>:84:402: error: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce
+
+m c f q : ℝ
+hm : 0 < f
+hc : c ≤ m
+hq : m * f + 4200001 / 42000020000 ≤ q
+⊢ c * f + 4200001 / 42000020000 ≤ q
+'WilsonMillion.pilot_cal_0_act_1' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:86:410: error: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce
+
+m ref flow c : ℝ
+delta : 0 < flow
+hm : ref ≤ m
+hd : m * flow + 4200001 / 42000020000 ≤ c
+⊢ ref * flow + 4200001 / 42000020000 ≤ c
+'WilsonMillion.pilot_cal_0_act_2' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:88:401: error: linarith failed to find a contradiction
+m c f hm : ℝ
+hf : 0 < f
+hc : c ≤ m
+⊢ False
+failed
+'WilsonMillion.pilot_cal_0_act_3' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:90:423: error: Application type mismatch: The argument
+  hf
+has type
+  0 < c
+but is expected to have type
+  ?m.58 * ?m.60 ≤ ?m.59
+in the application
+  (le_div_iff₀ ?m.61).mpr hf
+'WilsonMillion.pilot_cal_0_act_4' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:92:400: error: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce
+
+V W Q c : ℝ
+d : 0 < Q
+E : W ≤ V
+hV : V * Q + 4200001 / 42000020000 ≤ c
+⊢ W * Q + 4200001 / 42000020000 ≤ c
+'WilsonMillion.pilot_cal_0_act_5' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:94:444: error(lean.invalidField): Invalid field `le`: The environment does not contain `Or.le`, so it is not possible to project the field `le` from an expression
+  hm
+of type `d < c ∨ d = c`
+<stdin>:94:455: error: Function expected at
+  hc
+but this term has type
+  ℝ
+
+Note: Expected a function because this term is being applied to the argument
+  i
+<stdin>:94:438: error: Application type mismatch: The argument
+  hd
+has type
+  ℝ
+of sort `Type` but is expected to have type
+  ?m.63 ≤ ?m.64
+of sort `Prop` in the application
+  mul_le_mul_of_nonneg_right hd
+'WilsonMillion.pilot_cal_0_act_6' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:96:438: error(lean.invalidField): Invalid field `le`: The environment does not contain `Real.le`, so it is not possible to project the field `le` from an expression
+  he
+of type `ℝ`
+<stdin>:96:376: error: unsolved goals
+e he h i : ℝ
+hm : 0 < h
+hh : he ≤ e
+⊢ e * h + 4200001 / 42000020000 ≤ i → he * h + 4200001 / 42000020000 ≤ i
+'WilsonMillion.pilot_cal_0_act_7' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:98:405: error: Invalid `⟨...⟩` notation: The expected type
+  d ≤ c → c * hd + 4200001 / 42000020000 ≤ hr → d * hd + 4200001 / 42000020000 ≤ hr
+is not an inductive type
+
+Note: This notation can only be used when the expected type is an inductive type with a single constructor
+<stdin>:98:430: error: No goals to be solved
+'WilsonMillion.pilot_cal_0_act_8' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:100:423: error: Function expected at
+  hc
+but this term has type
+  i ≤ c
+
+Note: Expected a function because this term is being applied to the argument
+  i
+'WilsonMillion.pilot_cal_0_act_9' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:102:426: error: Function expected at
+  hc
+but this term has type
+  0 < hm
+
+Note: Expected a function because this term is being applied to the argument
+  i
+<stdin>:102:419: error: Application type mismatch: The argument
+  hm
+has type
+  ℝ
+of sort `Type` but is expected to have type
+  0 < ?m.60
+of sort `Prop` in the application
+  le_div_iff₀ hm
+'WilsonMillion.pilot_cal_0_act_10' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:104:391: error: linarith failed to find a contradiction
+x y : ℝ
+⊢ False
+failed
+'WilsonMillion.pilot_cal_0_act_11' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:106:428: error: Function expected at
+  h
+but this term has type
+  ℝ
+
+Note: Expected a function because this term is being applied to the argument
+  i
+'WilsonMillion.pilot_cal_0_act_12' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:108:456: error: Application type mismatch: The argument
+  ho
+has type
+  α ≤ payload
+but is expected to have type
+  overlap ≤ ?m.63
+in the application
+  div_le_div_of_nonneg_left ?m.65 ha ho
+'WilsonMillion.pilot_cal_0_act_13' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:110:470: error: Application type mismatch: The argument
+  n
+has type
+  ℝ
+but is expected to have type
+  ℕ
+in the application
+  pow_le_pow_left₀ ?m.74 hl n
+'WilsonMillion.pilot_cal_0_act_14' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:112:488: error: Function expected at
+  hl
+but this term has type
+  ell ≤ w
+
+Note: Expected a function because this term is being applied to the argument
+  i
+<stdin>:112:495: error: Function expected at
+  hcap
+but this term has type
+  w * r + 4200001 / 42000020000 ≤ n
+
+Note: Expected a function because this term is being applied to the argument
+  i
+<stdin>:112:507: error: Function expected at
+  hw
+but this term has type
+  0 < r
+
+Note: Expected a function because this term is being applied to the argument
+  i
+'WilsonMillion.pilot_cal_0_act_15' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:114:406: error: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce
+
+m ref mid f : ℝ
+c : 0 < mid
+d1 : ref ≤ m
+d2 : m * mid + 4200001 / 42000020000 ≤ f
+⊢ ref * mid + 4200001 / 42000020000 ≤ f
+'WilsonMillion.pilot_cal_0_act_16' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:116:400: error: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce
+
+V W Q b : ℝ
+d : 0 < Q
+R : W ≤ V
+A : V * Q + 4200001 / 42000020000 ≤ b
+⊢ W * Q + 4200001 / 42000020000 ≤ b
+'WilsonMillion.pilot_cal_0_act_17' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:118:659: error: Application type mismatch: The argument
+  hm
+has type
+  ℝ
+of sort `Type` but is expected to have type
+  0 < ?m.104
+of sort `Prop` in the application
+  le_of_lt hm
+'WilsonMillion.pilot_cal_1_act_0' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:120:668: error: Application type mismatch: The argument
+  hm
+has type
+  ℝ
+of sort `Type` but is expected to have type
+  0 < ?m.106
+of sort `Prop` in the application
+  le_of_lt hm
+<stdin>:120:578: error: unsolved goals
+m c f q hm : ℝ
+hc : 0 < m
+hq : 0 ≤ hm
+hf : hm < q
+⊢ q * m + 4200207 / 42002080000 ≤ c → c - hm * m - 4200207 / 42002080000 ≤ f → 0 < q - hm ∧ (q - hm) * m ≤ f
+'WilsonMillion.pilot_cal_1_act_1' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'WilsonMillion.pilot_cal_1_act_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+<stdin>:124:603: error: linarith failed to find a contradiction
+m c f hm hf : ℝ
+hc : 0 < m
+⊢ False
+failed
+'WilsonMillion.pilot_cal_1_act_3' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:126:625: error: Application type mismatch: The argument
+  hf
+has type
+  ℝ
+of sort `Type` but is expected to have type
+  ?m.84 * ?m.86 ≤ ?m.85
+of sort `Prop` in the application
+  (le_div_iff₀ ?m.87).mpr hf
+'WilsonMillion.pilot_cal_1_act_4' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:128:611: error: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce
+
+V W Q c d : ℝ
+E : 0 < V
+hV : 0 ≤ d
+hQ : d < c
+hd : c * V + 4200207 / 42002080000 ≤ W
+hm : W - d * V - 4200207 / 42002080000 ≤ Q
+⊢ 0 < c - d ∧ (c - d) * V ≤ Q
+'WilsonMillion.pilot_cal_1_act_5' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:130:657: error: Function expected at
+  hc
+but this term has type
+  ℝ
+
+Note: Expected a function because this term is being applied to the argument
+  i
+<stdin>:130:640: error: Application type mismatch: The argument
+  hd
+has type
+  ℝ
+of sort `Type` but is expected to have type
+  ?m.89 ≤ ?m.90
+of sort `Prop` in the application
+  mul_le_mul_of_nonneg_right hd
+'WilsonMillion.pilot_cal_1_act_6' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:132:640: error(lean.invalidField): Invalid field `le`: The environment does not contain `Real.le`, so it is not possible to project the field `le` from an expression
+  he
+of type `ℝ`
+<stdin>:132:646: error(lean.invalidField): Invalid field `le`: The environment does not contain `Real.le`, so it is not possible to project the field `le` from an expression
+  hm
+of type `ℝ`
+'WilsonMillion.pilot_cal_1_act_7' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:134:607: error: Invalid `⟨...⟩` notation: The expected type
+  0 < c →
+    0 ≤ h →
+      h < hr →
+        hr * c + 4200207 / 42002080000 ≤ d → d - h * c - 4200207 / 42002080000 ≤ hd → 0 < hr - h ∧ (hr - h) * c ≤ hd
+is not an inductive type
+
+Note: This notation can only be used when the expected type is an inductive type with a single constructor
+<stdin>:134:632: error: No goals to be solved
+'WilsonMillion.pilot_cal_1_act_8' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:136:625: error: Function expected at
+  hc
+but this term has type
+  0 < c
+
+Note: Expected a function because this term is being applied to the argument
+  i
+'WilsonMillion.pilot_cal_1_act_9' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:138:628: error: Function expected at
+  hc
+but this term has type
+  ℝ
+
+Note: Expected a function because this term is being applied to the argument
+  i
+<stdin>:138:621: error: Application type mismatch: The argument
+  hm
+has type
+  ℝ
+of sort `Type` but is expected to have type
+  0 < ?m.86
+of sort `Prop` in the application
+  le_div_iff₀ hm
+'WilsonMillion.pilot_cal_1_act_10' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:140:593: error: linarith failed to find a contradiction
+x y : ℝ
+⊢ False
+failed
+'WilsonMillion.pilot_cal_1_act_11' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:142:630: error: Function expected at
+  h
+but this term has type
+  ℝ
+
+Note: Expected a function because this term is being applied to the argument
+  i
+'WilsonMillion.pilot_cal_1_act_12' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:144:658: error: Application type mismatch: The argument
+  ho
+has type
+  0 < payload
+but is expected to have type
+  ?m.90 ≤ ?m.89
+in the application
+  div_le_div_of_nonneg_left ?m.91 ?m.92 ho
+'WilsonMillion.pilot_cal_1_act_13' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:146:672: error: Application type mismatch: The argument
+  n
+has type
+  ℝ
+but is expected to have type
+  ℕ
+in the application
+  pow_le_pow_left₀ ?m.100 hl n
+<stdin>:146:664: error: Application type mismatch: The argument
+  hell
+has type
+  0 < M
+but is expected to have type
+  0 ≤ 0
+in the application
+  pow_le_pow_left₀ hell
+'WilsonMillion.pilot_cal_1_act_14' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:148:690: error: Function expected at
+  hl
+but this term has type
+  0 < w
+
+Note: Expected a function because this term is being applied to the argument
+  i
+<stdin>:148:697: error: Function expected at
+  hcap
+but this term has type
+  0 ≤ hw
+
+Note: Expected a function because this term is being applied to the argument
+  i
+<stdin>:148:709: error: Function expected at
+  hw
+but this term has type
+  ℝ
+
+Note: Expected a function because this term is being applied to the argument
+  i
+'WilsonMillion.pilot_cal_1_act_15' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:150:617: error: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce
+
+m ref mid f c : ℝ
+d1 : 0 < m
+d2 : 0 ≤ c
+hm : c < f
+h1 : f * m + 4200207 / 42002080000 ≤ ref
+h2 : ref - c * m - 4200207 / 42002080000 ≤ mid
+⊢ 0 < f - c ∧ (f - c) * m ≤ mid
+'WilsonMillion.pilot_cal_1_act_16' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:152:610: error: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce
+
+V W Q b d : ℝ
+R : 0 < V
+A : 0 ≤ d
+E : d < b
+hV : b * V + 4200207 / 42002080000 ≤ W
+hQ : W - d * V - 4200207 / 42002080000 ≤ Q
+⊢ 0 < b - d ∧ (b - d) * V ≤ Q
+'WilsonMillion.pilot_cal_1_act_17' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:154:323: error: Application type mismatch: The argument
+  hm
+has type
+  I
+of sort `Type u_1` but is expected to have type
+  0 < ?m.58
+of sort `Prop` in the application
+  le_of_lt hm
+'WilsonMillion.pilot_cal_2_act_0' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:156:268: error: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce
+
+I : Type u_1
+mass flow : I → ℝ
+m c : ℝ
+f : c ≤ m
+q : Rate mass flow (4200619 / 8401240) m
+hm : I
+hc : 0 < mass hm
+hq : mass hm ≤ 4200619 / 8401240
+⊢ c * mass hm ≤ flow hm
+'WilsonMillion.pilot_cal_2_act_1' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:158:276: error: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce
+
+I : Type u_1
+mass flow✝ : I → ℝ
+m ref : ℝ
+flow : ref ≤ m
+c : Rate mass flow✝ (4200619 / 8401240) m
+delta : I
+hm : 0 < mass delta
+hd : mass delta ≤ 4200619 / 8401240
+⊢ ref * mass delta ≤ flow✝ delta
+'WilsonMillion.pilot_cal_2_act_2' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:160:267: error: linarith failed to find a contradiction
+I : Type u_1
+mass flow : I → ℝ
+m c : ℝ
+f : c ≤ m
+hm : Rate mass flow (4200619 / 8401240) m
+hf : I
+hc : 0 < mass hf
+⊢ False
+failed
+'WilsonMillion.pilot_cal_2_act_3' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:162:289: error: Application type mismatch: The argument
+  hf
+has type
+  I
+of sort `Type u_1` but is expected to have type
+  ?m.38 * ?m.40 ≤ ?m.39
+of sort `Prop` in the application
+  (le_div_iff₀ ?m.41).mpr hf
+'WilsonMillion.pilot_cal_2_act_4' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:164:266: error: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce
+
+I : Type u_1
+mass flow : I → ℝ
+V W : ℝ
+Q : W ≤ V
+c : Rate mass flow (4200619 / 8401240) V
+d : I
+E : 0 < mass d
+hV : mass d ≤ 4200619 / 8401240
+⊢ W * mass d ≤ flow d
+'WilsonMillion.pilot_cal_2_act_5' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'WilsonMillion.pilot_cal_2_act_6' depends on axioms: [propext, Classical.choice, Quot.sound]
+<stdin>:168:304: error(lean.invalidField): Invalid field `le`: The environment does not contain `Real.le`, so it is not possible to project the field `le` from an expression
+  he
+of type `ℝ`
+<stdin>:168:307: error(lean.invalidField): Invalid field notation: Field projection operates on types of the form `C ...` where C is a constant. The expression
+  hm
+has type `I` which does not have the necessary form.
+'WilsonMillion.pilot_cal_2_act_7' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:170:271: error: Invalid `⟨...⟩` notation: The expected type
+  0 < mass h → mass h ≤ 4200619 / 8401240 → d * mass h ≤ flow h
+is not an inductive type
+
+Note: This notation can only be used when the expected type is an inductive type with a single constructor
+<stdin>:170:296: error: No goals to be solved
+'WilsonMillion.pilot_cal_2_act_8' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:172:289: error: Function expected at
+  hc
+but this term has type
+  0 < mass hf
+
+Note: Expected a function because this term is being applied to the argument
+  i
+'WilsonMillion.pilot_cal_2_act_9' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:174:292: error: Function expected at
+  hc
+but this term has type
+  I
+
+Note: Expected a function because this term is being applied to the argument
+  i
+<stdin>:174:285: error: Application type mismatch: The argument
+  hm
+has type
+  i ≤ c
+but is expected to have type
+  0 < ?m.40
+in the application
+  le_div_iff₀ hm
+'WilsonMillion.pilot_cal_2_act_10' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:176:257: error: linarith failed to find a contradiction
+I : Type u_1
+mass flow : I → ℝ
+x y : ℝ
+⊢ False
+failed
+'WilsonMillion.pilot_cal_2_act_11' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:178:294: error: Function expected at
+  h
+but this term has type
+  y ≤ x
+
+Note: Expected a function because this term is being applied to the argument
+  i
+'WilsonMillion.pilot_cal_2_act_12' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:180:322: error: Application type mismatch: The argument
+  ho
+has type
+  0 < mass ha
+but is expected to have type
+  ?m.44 ≤ ?m.43
+in the application
+  div_le_div_of_nonneg_left ?m.45 ?m.46 ho
+'WilsonMillion.pilot_cal_2_act_13' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:182:336: error: Application type mismatch: The argument
+  n
+has type
+  Rate mass flow (4200619 / 8401240) M
+of sort `Prop` but is expected to have type
+  ℕ
+of sort `Type` in the application
+  pow_le_pow_left₀ ?m.54 hl n
+<stdin>:182:328: error: Application type mismatch: The argument
+  hell
+has type
+  0 < mass hM
+but is expected to have type
+  0 ≤ mass hM
+in the application
+  pow_le_pow_left₀ hell
+'WilsonMillion.pilot_cal_2_act_14' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:184:354: error: Function expected at
+  hl
+but this term has type
+  0 < mass hw
+
+Note: Expected a function because this term is being applied to the argument
+  i
+<stdin>:184:361: error: Function expected at
+  hcap
+but this term has type
+  mass hw ≤ 4200619 / 8401240
+
+Note: Expected a function because this term is being applied to the argument
+  i
+<stdin>:184:373: error: Function expected at
+  hw
+but this term has type
+  I
+
+Note: Expected a function because this term is being applied to the argument
+  i
+'WilsonMillion.pilot_cal_2_act_15' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:186:272: error: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce
+
+I : Type u_1
+mass flow : I → ℝ
+m ref : ℝ
+mid : ref ≤ m
+f : Rate mass flow (4200619 / 8401240) m
+c : I
+d1 : 0 < mass c
+d2 : mass c ≤ 4200619 / 8401240
+⊢ ref * mass c ≤ flow c
+'WilsonMillion.pilot_cal_2_act_16' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:188:266: error: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce
+
+I : Type u_1
+mass flow : I → ℝ
+V W : ℝ
+Q : W ≤ V
+b : Rate mass flow (4200619 / 8401240) V
+d : I
+R : 0 < mass d
+A : mass d ≤ 4200619 / 8401240
+⊢ W * mass d ≤ flow d
+'WilsonMillion.pilot_cal_2_act_17' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:190:518: error: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce
+
+I : Type u_1
+mass flow ref : I → ℝ
+c d : ℝ
+m : d < c
+f : Rate mass ref (4200825 / 8401652) c
+hm :
+  ∀ (retake_cellIndex : I),
+    0 < mass retake_cellIndex →
+      mass retake_cellIndex ≤ 4200825 / 8401652 →
+        ref retake_cellIndex - d * mass retake_cellIndex ≤ flow retake_cellIndex
+⊢ 0 < c - d ∧ Rate mass flow (4200825 / 8401652) (c - d)
+'WilsonMillion.pilot_cal_3_act_0' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:192:518: error: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce
+
+I : Type u_1
+mass flow ref : I → ℝ
+m c : ℝ
+f : c < m
+q : Rate mass ref (4200825 / 8401652) m
+hm :
+  ∀ (retake_cellIndex : I),
+    0 < mass retake_cellIndex →
+      mass retake_cellIndex ≤ 4200825 / 8401652 →
+        ref retake_cellIndex - c * mass retake_cellIndex ≤ flow retake_cellIndex
+⊢ 0 < m - c ∧ Rate mass flow (4200825 / 8401652) (m - c)
+'WilsonMillion.pilot_cal_3_act_1' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:194:526: error: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce
+
+I : Type u_1
+mass flow✝ ref✝ : I → ℝ
+m ref : ℝ
+flow : ref < m
+c : Rate mass ref✝ (4200825 / 8401652) m
+delta :
+  ∀ (retake_cellIndex : I),
+    0 < mass retake_cellIndex →
+      mass retake_cellIndex ≤ 4200825 / 8401652 →
+        ref✝ retake_cellIndex - ref * mass retake_cellIndex ≤ flow✝ retake_cellIndex
+⊢ 0 < m - ref ∧ Rate mass flow✝ (4200825 / 8401652) (m - ref)
+'WilsonMillion.pilot_cal_3_act_2' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:196:519: error: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce
+
+I : Type u_1
+mass flow ref : I → ℝ
+m c : ℝ
+f : c < m
+hm : Rate mass ref (4200825 / 8401652) m
+hf :
+  ∀ (retake_cellIndex : I),
+    0 < mass retake_cellIndex →
+      mass retake_cellIndex ≤ 4200825 / 8401652 →
+        ref retake_cellIndex - c * mass retake_cellIndex ≤ flow retake_cellIndex
+⊢ 0 < m - c ∧ Rate mass flow (4200825 / 8401652) (m - c)
+'WilsonMillion.pilot_cal_3_act_3' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:198:545: error: Application type mismatch: The argument
+  hf
+has type
+  ∀ (retake_cellIndex : I),
+    0 < mass retake_cellIndex →
+      mass retake_cellIndex ≤ 4200825 / 8401652 →
+        ref retake_cellIndex - f * mass retake_cellIndex ≤ flow retake_cellIndex
+but is expected to have type
+  ?m.73 * ?m.75 ≤ ?m.74
+in the application
+  (le_div_iff₀ ?m.76).mpr hf
+'WilsonMillion.pilot_cal_3_act_4' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:200:517: error: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce
+
+I : Type u_1
+mass flow ref : I → ℝ
+V W : ℝ
+Q : W < V
+c : Rate mass ref (4200825 / 8401652) V
+d :
+  ∀ (retake_cellIndex : I),
+    0 < mass retake_cellIndex →
+      mass retake_cellIndex ≤ 4200825 / 8401652 →
+        ref retake_cellIndex - W * mass retake_cellIndex ≤ flow retake_cellIndex
+⊢ 0 < V - W ∧ Rate mass flow (4200825 / 8401652) (V - W)
+'WilsonMillion.pilot_cal_3_act_5' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:202:519: error: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce
+
+I : Type u_1
+mass flow ref : I → ℝ
+c d : ℝ
+hd : d < c
+hc : Rate mass ref (4200825 / 8401652) c
+i :
+  ∀ (retake_cellIndex : I),
+    0 < mass retake_cellIndex →
+      mass retake_cellIndex ≤ 4200825 / 8401652 →
+        ref retake_cellIndex - d * mass retake_cellIndex ≤ flow retake_cellIndex
+⊢ 0 < c - d ∧ Rate mass flow (4200825 / 8401652) (c - d)
+'WilsonMillion.pilot_cal_3_act_6' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:204:519: error: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce
+
+I : Type u_1
+mass flow ref : I → ℝ
+e he : ℝ
+h : he < e
+i : Rate mass ref (4200825 / 8401652) e
+hm :
+  ∀ (retake_cellIndex : I),
+    0 < mass retake_cellIndex →
+      mass retake_cellIndex ≤ 4200825 / 8401652 →
+        ref retake_cellIndex - he * mass retake_cellIndex ≤ flow retake_cellIndex
+⊢ 0 < e - he ∧ Rate mass flow (4200825 / 8401652) (e - he)
+'WilsonMillion.pilot_cal_3_act_7' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'WilsonMillion.pilot_cal_3_act_8' depends on axioms: [propext, Classical.choice, Quot.sound]
+<stdin>:208:520: error: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce
+
+I : Type u_1
+mass flow ref : I → ℝ
+c i : ℝ
+hm : i < c
+hh : Rate mass ref (4200825 / 8401652) c
+hf :
+  ∀ (retake_cellIndex : I),
+    0 < mass retake_cellIndex →
+      mass retake_cellIndex ≤ 4200825 / 8401652 →
+        ref retake_cellIndex - i * mass retake_cellIndex ≤ flow retake_cellIndex
+⊢ 0 < c - i ∧ Rate mass flow (4200825 / 8401652) (c - i)
+'WilsonMillion.pilot_cal_3_act_9' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:210:551: error: Application type mismatch: The argument
+  i
+has type
+  ℝ
+of sort `Type` but is expected to have type
+  I
+of sort `Type u_1` in the application
+  hc i
+'WilsonMillion.pilot_cal_3_act_10' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:212:513: error: linarith failed to find a contradiction
+I : Type u_1
+mass flow ref : I → ℝ
+x y : ℝ
+⊢ False
+failed
+'WilsonMillion.pilot_cal_3_act_11' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:214:550: error: Function expected at
+  h
+but this term has type
+  y < x
+
+Note: Expected a function because this term is being applied to the argument
+  i
+'WilsonMillion.pilot_cal_3_act_12' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:216:532: error: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce
+
+I : Type u_1
+mass flow ref : I → ℝ
+payload α : ℝ
+overlap : α < payload
+hp : Rate mass ref (4200825 / 8401652) payload
+ha :
+  ∀ (retake_cellIndex : I),
+    0 < mass retake_cellIndex →
+      mass retake_cellIndex ≤ 4200825 / 8401652 →
+        ref retake_cellIndex - α * mass retake_cellIndex ≤ flow retake_cellIndex
+⊢ 0 < payload - α ∧ Rate mass flow (4200825 / 8401652) (payload - α)
+'WilsonMillion.pilot_cal_3_act_13' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:218:521: error: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce
+
+I : Type u_1
+mass flow ref : I → ℝ
+M ell : ℝ
+r : ell < M
+n : Rate mass ref (4200825 / 8401652) M
+hM :
+  ∀ (retake_cellIndex : I),
+    0 < mass retake_cellIndex →
+      mass retake_cellIndex ≤ 4200825 / 8401652 →
+        ref retake_cellIndex - ell * mass retake_cellIndex ≤ flow retake_cellIndex
+⊢ 0 < M - ell ∧ Rate mass flow (4200825 / 8401652) (M - ell)
+'WilsonMillion.pilot_cal_3_act_14' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:220:521: error: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce
+
+I : Type u_1
+mass flow ref : I → ℝ
+w ell : ℝ
+r : ell < w
+n : Rate mass ref (4200825 / 8401652) w
+hw :
+  ∀ (retake_cellIndex : I),
+    0 < mass retake_cellIndex →
+      mass retake_cellIndex ≤ 4200825 / 8401652 →
+        ref retake_cellIndex - ell * mass retake_cellIndex ≤ flow retake_cellIndex
+⊢ 0 < w - ell ∧ Rate mass flow (4200825 / 8401652) (w - ell)
+'WilsonMillion.pilot_cal_3_act_15' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:222:522: error: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce
+
+I : Type u_1
+mass flow ref✝ : I → ℝ
+m ref : ℝ
+mid : ref < m
+f : Rate mass ref✝ (4200825 / 8401652) m
+c :
+  ∀ (retake_cellIndex : I),
+    0 < mass retake_cellIndex →
+      mass retake_cellIndex ≤ 4200825 / 8401652 →
+        ref✝ retake_cellIndex - ref * mass retake_cellIndex ≤ flow retake_cellIndex
+⊢ 0 < m - ref ∧ Rate mass flow (4200825 / 8401652) (m - ref)
+'WilsonMillion.pilot_cal_3_act_16' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:224:518: error: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce
+
+I : Type u_1
+mass flow ref : I → ℝ
+V W : ℝ
+Q : W < V
+b : Rate mass ref (4200825 / 8401652) V
+d :
+  ∀ (retake_cellIndex : I),
+    0 < mass retake_cellIndex →
+      mass retake_cellIndex ≤ 4200825 / 8401652 →
+        ref retake_cellIndex - W * mass retake_cellIndex ≤ flow retake_cellIndex
+⊢ 0 < V - W ∧ Rate mass flow (4200825 / 8401652) (V - W)
+'WilsonMillion.pilot_cal_3_act_17' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:226:480: error: Application type mismatch: The argument
+  hm
+has type
+  0 ≤ c
+but is expected to have type
+  0 < ?m.74
+in the application
+  le_of_lt hm
+'WilsonMillion.pilot_cal_4_act_0' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:228:425: error: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce
+
+m c f : ℝ
+q : ℕ
+hm : 0 ≤ m
+hc : 0 ≤ c
+hq : c ≤ f
+⊢ m * c ^ q ≤ m * f ^ q + 4201443 / 42014440000
+'WilsonMillion.pilot_cal_4_act_1' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:230:433: error: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce
+
+m ref flow : ℝ
+c : ℕ
+delta : 0 ≤ m
+hm : 0 ≤ ref
+hd : ref ≤ flow
+⊢ m * ref ^ c ≤ m * flow ^ c + 4201443 / 42014440000
+'WilsonMillion.pilot_cal_4_act_2' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:232:424: error: linarith failed to find a contradiction
+m c f : ℝ
+hm : ℕ
+hf : 0 ≤ m
+hc : 0 ≤ c
+⊢ False
+failed
+'WilsonMillion.pilot_cal_4_act_3' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:234:446: error: Application type mismatch: The argument
+  hf
+has type
+  0 ≤ m
+but is expected to have type
+  ?m.56 * ?m.58 ≤ ?m.57
+in the application
+  (le_div_iff₀ ?m.59).mpr hf
+'WilsonMillion.pilot_cal_4_act_4' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:236:423: error: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce
+
+V W Q : ℝ
+c : ℕ
+d : 0 ≤ V
+E : 0 ≤ W
+hV : W ≤ Q
+⊢ V * W ^ c ≤ V * Q ^ c + 4201443 / 42014440000
+'WilsonMillion.pilot_cal_4_act_5' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:238:467: error(lean.invalidField): Invalid field `le`: The environment does not contain `Or.le`, so it is not possible to project the field `le` from an expression
+  hm
+of type `0 < d ∨ 0 = d`
+<stdin>:238:478: error: Function expected at
+  hc
+but this term has type
+  ℕ
+
+Note: Expected a function because this term is being applied to the argument
+  i
+<stdin>:238:461: error: Application type mismatch: The argument
+  hd
+has type
+  ℝ
+of sort `Type` but is expected to have type
+  c ≤ ?m.62
+of sort `Prop` in the application
+  mul_le_mul_of_nonneg_right hd
+'WilsonMillion.pilot_cal_4_act_6' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:240:461: error(lean.invalidField): Invalid field `le`: The environment does not contain `Real.le`, so it is not possible to project the field `le` from an expression
+  he
+of type `ℝ`
+<stdin>:240:467: error(lean.invalidField): Invalid field `le`: The environment does not contain `Or.le`, so it is not possible to project the field `le` from an expression
+  hm
+of type `0 < e ∨ 0 = e`
+<stdin>:240:399: error: unsolved goals
+e he h : ℝ
+i : ℕ
+hm : 0 ≤ e
+hh : 0 ≤ he
+⊢ he ≤ h → e * he ^ i ≤ e * h ^ i + 4201443 / 42014440000
+'WilsonMillion.pilot_cal_4_act_7' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:242:428: error: Invalid `⟨...⟩` notation: The expected type
+  0 ≤ d → d ≤ hd → c * d ^ hr ≤ c * hd ^ hr + 4201443 / 42014440000
+is not an inductive type
+
+Note: This notation can only be used when the expected type is an inductive type with a single constructor
+<stdin>:242:453: error: No goals to be solved
+'WilsonMillion.pilot_cal_4_act_8' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:244:446: error: Function expected at
+  hc
+but this term has type
+  0 ≤ i
+
+Note: Expected a function because this term is being applied to the argument
+  i
+'WilsonMillion.pilot_cal_4_act_9' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:246:449: error: Function expected at
+  hc
+but this term has type
+  0 ≤ c
+
+Note: Expected a function because this term is being applied to the argument
+  i
+<stdin>:246:442: error: Application type mismatch: The argument
+  hm
+has type
+  ℝ
+of sort `Type` but is expected to have type
+  0 < ?m.58
+of sort `Prop` in the application
+  le_div_iff₀ hm
+'WilsonMillion.pilot_cal_4_act_10' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:248:414: error: linarith failed to find a contradiction
+x y : ℝ
+⊢ False
+failed
+'WilsonMillion.pilot_cal_4_act_11' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:250:451: error: Function expected at
+  h
+but this term has type
+  ℝ
+
+Note: Expected a function because this term is being applied to the argument
+  i
+'WilsonMillion.pilot_cal_4_act_12' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:252:476: error: Application type mismatch: The argument
+  ha
+has type
+  0 ≤ payload
+but is expected to have type
+  0 < 0
+in the application
+  div_le_div_of_nonneg_left ?m.63 ha
+'WilsonMillion.pilot_cal_4_act_13' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'WilsonMillion.pilot_cal_4_act_14' depends on axioms: [propext, Classical.choice, Quot.sound]
+<stdin>:256:511: error: Function expected at
+  hl
+but this term has type
+  0 ≤ ell
+
+Note: Expected a function because this term is being applied to the argument
+  i
+<stdin>:256:518: error: Function expected at
+  hcap
+but this term has type
+  ell ≤ r
+
+Note: Expected a function because this term is being applied to the argument
+  i
+<stdin>:256:530: error: Function expected at
+  hw
+but this term has type
+  0 ≤ w
+
+Note: Expected a function because this term is being applied to the argument
+  i
+'WilsonMillion.pilot_cal_4_act_15' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:258:429: error: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce
+
+m ref mid : ℝ
+f : ℕ
+c : 0 ≤ m
+d1 : 0 ≤ ref
+d2 : ref ≤ mid
+⊢ m * ref ^ f ≤ m * mid ^ f + 4201443 / 42014440000
+'WilsonMillion.pilot_cal_4_act_16' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:260:423: error: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce
+
+V W Q : ℝ
+b : ℕ
+d : 0 ≤ V
+R : 0 ≤ W
+A : W ≤ Q
+⊢ V * W ^ b ≤ V * Q ^ b + 4201443 / 42014440000
+'WilsonMillion.pilot_cal_4_act_17' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:262:759: error: Application type mismatch: The argument
+  hm
+has type
+  ℝ
+of sort `Type` but is expected to have type
+  0 < ?m.109
+of sort `Prop` in the application
+  le_of_lt hm
+'WilsonMillion.pilot_cal_5_act_0' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:264:773: error: Application type mismatch: The argument
+  sub_nonneg.mpr ?m.122
+has type
+  @OfNat.ofNat ?m.114 0 (@Zero.toOfNat0 ?m.114 SubtractionMonoid.toSubNegZeroMonoid.toNegZeroClass.toZero) ≤
+    ?m.118 - ?m.119
+but is expected to have type
+  @OfNat.ofNat ?m.109 0 (@Zero.toOfNat0 ?m.109 MulZeroClass.toZero) ≤ ?m.95
+in the application
+  mul_nonneg (mul_nonneg (le_of_lt ?m.108) (le_of_lt ?m.113)) (sub_nonneg.mpr ?m.122)
+'WilsonMillion.pilot_cal_5_act_1' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:266:722: error: Tactic `constructor` failed: target is not an inductive datatype
+
+m ref flow c delta hm hd hc : ℝ
+h1 : m = ref + flow
+h2 : 0 ≤ flow
+⊢ 0 ≤ delta →
+    delta < c →
+      c * m + 4201752 / 42017530000 ≤ hm + delta * ref + 4201752 / 42017530000 →
+        hm ≤ hd * hc → (c - delta) * m ≤ hd * hc
+'WilsonMillion.pilot_cal_5_act_2' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:268:703: error: linarith failed to find a contradiction
+m c f hm hf hc : ℝ
+⊢ False
+failed
+'WilsonMillion.pilot_cal_5_act_3' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:270:725: error: Application type mismatch: The argument
+  hf
+has type
+  ℝ
+of sort `Type` but is expected to have type
+  ?m.89 * ?m.91 ≤ ?m.90
+of sort `Prop` in the application
+  (le_div_iff₀ ?m.92).mpr hf
+'WilsonMillion.pilot_cal_5_act_4' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:272:715: error: Tactic `constructor` failed: target is not an inductive datatype
+
+V W Q c d E hV hQ : ℝ
+hd : V = W + Q
+hm : 0 ≤ Q
+hE : 0 ≤ d
+⊢ d < c → c * V + 4201752 / 42017530000 ≤ E + d * W + 4201752 / 42017530000 → E ≤ hV * hQ → (c - d) * V ≤ hV * hQ
+'WilsonMillion.pilot_cal_5_act_5' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:274:746: error(lean.invalidField): Invalid field `le`: The environment does not contain `Real.le`, so it is not possible to project the field `le` from an expression
+  hm
+of type `ℝ`
+<stdin>:274:757: error: Function expected at
+  hc
+but this term has type
+  ℝ
+
+Note: Expected a function because this term is being applied to the argument
+  i
+<stdin>:274:740: error: Application type mismatch: The argument
+  hd
+has type
+  ℝ
+of sort `Type` but is expected to have type
+  ?m.94 ≤ ?m.95
+of sort `Prop` in the application
+  mul_le_mul_of_nonneg_right hd
+'WilsonMillion.pilot_cal_5_act_6' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:276:740: error(lean.invalidField): Invalid field `le`: The environment does not contain `Real.le`, so it is not possible to project the field `le` from an expression
+  he
+of type `ℝ`
+<stdin>:276:746: error(lean.invalidField): Invalid field `le`: The environment does not contain `Real.le`, so it is not possible to project the field `le` from an expression
+  hm
+of type `ℝ`
+'WilsonMillion.pilot_cal_5_act_7' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:278:707: error: Invalid `⟨...⟩` notation: The expected type
+  ∀ (retake_referenceValue retake_energyScale retake_energyBound : ℝ),
+    c = d + hd →
+      0 ≤ hd →
+        0 ≤ h →
+          h < hr →
+            hr * c + 4201752 / 42017530000 ≤ retake_referenceValue + h * d + 4201752 / 42017530000 →
+              retake_referenceValue ≤ retake_energyScale * retake_energyBound →
+                (hr - h) * c ≤ retake_energyScale * retake_energyBound
+is not an inductive type
+
+Note: This notation can only be used when the expected type is an inductive type with a single constructor
+<stdin>:278:732: error: No goals to be solved
+'WilsonMillion.pilot_cal_5_act_8' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:280:725: error: Function expected at
+  hc
+but this term has type
+  ℝ
+
+Note: Expected a function because this term is being applied to the argument
+  i
+'WilsonMillion.pilot_cal_5_act_9' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:282:728: error: Function expected at
+  hc
+but this term has type
+  ℝ
+
+Note: Expected a function because this term is being applied to the argument
+  i
+<stdin>:282:721: error: Application type mismatch: The argument
+  hm
+has type
+  ℝ
+of sort `Type` but is expected to have type
+  0 < ?m.91
+of sort `Prop` in the application
+  le_div_iff₀ hm
+'WilsonMillion.pilot_cal_5_act_10' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:284:693: error: linarith failed to find a contradiction
+x y : ℝ
+⊢ False
+failed
+'WilsonMillion.pilot_cal_5_act_11' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:286:730: error: Function expected at
+  h
+but this term has type
+  ℝ
+
+Note: Expected a function because this term is being applied to the argument
+  i
+'WilsonMillion.pilot_cal_5_act_12' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:288:758: error: Application type mismatch: The argument
+  ho
+has type
+  ℝ
+of sort `Type` but is expected to have type
+  ?m.95 ≤ ?m.94
+of sort `Prop` in the application
+  div_le_div_of_nonneg_left ?m.96 ?m.97 ho
+'WilsonMillion.pilot_cal_5_act_13' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:290:772: error: Application type mismatch: The argument
+  n
+has type
+  ℝ
+but is expected to have type
+  ℕ
+in the application
+  pow_le_pow_left₀ ?m.105 ?m.106 n
+'WilsonMillion.pilot_cal_5_act_14' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:292:790: error: Function expected at
+  hl
+but this term has type
+  ℝ
+
+Note: Expected a function because this term is being applied to the argument
+  i
+<stdin>:292:797: error: Function expected at
+  hcap
+but this term has type
+  ℝ
+
+Note: Expected a function because this term is being applied to the argument
+  i
+<stdin>:292:809: error: Function expected at
+  hw
+but this term has type
+  ℝ
+
+Note: Expected a function because this term is being applied to the argument
+  i
+'WilsonMillion.pilot_cal_5_act_15' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:294:735: warning: Tactic `constructor` applied constructor `Or.inl`, but `Or.inr` also matches the goal.
+
+Hint: Use `constructor!` to apply the first matching constructor without this warning:
+  [apply] constructor!
+<stdin>:294:748: error: linarith failed to find a contradiction
+m ref mid f c d1 d2 hm : ℝ
+h1 : m = ref + mid
+h2 : 0 ≤ mid
+hmargin : 0 ≤ c
+hR : c < f
+hS : f * m + 4201752 / 42017530000 ≤ d1 + c * ref + 4201752 / 42017530000
+hT : d1 ≤ d2 * hm
+a✝ : d2 * hm ≤ (f - c) * m
+⊢ False
+failed
+'WilsonMillion.pilot_cal_5_act_16' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'WilsonMillion.pilot_cal_5_act_17' depends on axioms: [propext, Classical.choice, Quot.sound]
+

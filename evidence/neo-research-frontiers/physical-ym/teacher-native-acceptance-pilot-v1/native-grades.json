@@ -1,0 +1,2806 @@
+{
+  "source_sha256": "cad90bc4b7731587cb45924a070bf3dd031c09fe78dc45fb9498ea35e37a4bb2",
+  "log_sha256": "beefdf95ca226c190cfa1118ec3263ba4416e39360a69a4126aa9f92f0e0c722",
+  "native_returncode": 1,
+  "declarations": 144,
+  "axiom_prints": 144,
+  "practice_pass": 36,
+  "practice_total": 36,
+  "calibration_candidates_pass": 6,
+  "candidate_total": 108,
+  "calibration_gold_pass": 6,
+  "calibration_gold_total": 6,
+  "rows": [
+    {
+      "name": "pilot_practice_0_0",
+      "qualified": "WilsonMillion.pilot_practice_0_0",
+      "line": 10,
+      "kind": "practice",
+      "family": 0,
+      "action": 0,
+      "statement_sha256": "08c780cf4278b90405038d291c9ec71744e2a4395c6f792d2c625454611468d1",
+      "axiom_print_found": true,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "local_error_or_warning_lines": [],
+      "pass": true
+    },
+    {
+      "name": "pilot_practice_0_1",
+      "qualified": "WilsonMillion.pilot_practice_0_1",
+      "line": 12,
+      "kind": "practice",
+      "family": 0,
+      "action": 0,
+      "statement_sha256": "786a0721d4d47f7dace247aa9161d53b637a40779fd32541d94d0b7e8bb2addc",
+      "axiom_print_found": true,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "local_error_or_warning_lines": [],
+      "pass": true
+    },
+    {
+      "name": "pilot_practice_1_0",
+      "qualified": "WilsonMillion.pilot_practice_1_0",
+      "line": 14,
+      "kind": "practice",
+      "family": 1,
+      "action": 1,
+      "statement_sha256": "e1b959a2f3595b89cb4f413abc82269005089c517de034eaffbe2e2d9184aae6",
+      "axiom_print_found": true,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "local_error_or_warning_lines": [],
+      "pass": true
+    },
+    {
+      "name": "pilot_practice_1_1",
+      "qualified": "WilsonMillion.pilot_practice_1_1",
+      "line": 16,
+      "kind": "practice",
+      "family": 1,
+      "action": 1,
+      "statement_sha256": "bd643e379a402805dd9911e1b3d561ef7e564248b1e986d835e9231f225e5169",
+      "axiom_print_found": true,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "local_error_or_warning_lines": [],
+      "pass": true
+    },
+    {
+      "name": "pilot_practice_2_0",
+      "qualified": "WilsonMillion.pilot_practice_2_0",
+      "line": 18,
+      "kind": "practice",
+      "family": 2,
+      "action": 2,
+      "statement_sha256": "135d154c1332d270c025dbf717de57cab6f8803cbc623fd499be9cc2f7bedbaa",
+      "axiom_print_found": true,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "local_error_or_warning_lines": [],
+      "pass": true
+    },
+    {
+      "name": "pilot_practice_2_1",
+      "qualified": "WilsonMillion.pilot_practice_2_1",
+      "line": 20,
+      "kind": "practice",
+      "family": 2,
+      "action": 2,
+      "statement_sha256": "efe223009118e9cc3a527adfd07590638935736facdeb2007490622759172891",
+      "axiom_print_found": true,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "local_error_or_warning_lines": [],
+      "pass": true
+    },
+    {
+      "name": "pilot_practice_3_0",
+      "qualified": "WilsonMillion.pilot_practice_3_0",
+      "line": 22,
+      "kind": "practice",
+      "family": 3,
+      "action": 3,
+      "statement_sha256": "ceb8de42671055577a829d129bc7b27fad0701834753f463c62ad80beef4ed60",
+      "axiom_print_found": true,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "local_error_or_warning_lines": [],
+      "pass": true
+    },
+    {
+      "name": "pilot_practice_3_1",
+      "qualified": "WilsonMillion.pilot_practice_3_1",
+      "line": 24,
+      "kind": "practice",
+      "family": 3,
+      "action": 3,
+      "statement_sha256": "6008cbd2ff8eb14098397b64e131c7debfa79215a290f2aa93f1bec4c6cbdda9",
+      "axiom_print_found": true,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "local_error_or_warning_lines": [],
+      "pass": true
+    },
+    {
+      "name": "pilot_practice_4_0",
+      "qualified": "WilsonMillion.pilot_practice_4_0",
+      "line": 26,
+      "kind": "practice",
+      "family": 4,
+      "action": 4,
+      "statement_sha256": "33e51ce18fc9c9a7c17dc709170974b6693567a8132fb90584bdd4f3a5bf3317",
+      "axiom_print_found": true,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "local_error_or_warning_lines": [],
+      "pass": true
+    },
+    {
+      "name": "pilot_practice_4_1",
+      "qualified": "WilsonMillion.pilot_practice_4_1",
+      "line": 28,
+      "kind": "practice",
+      "family": 4,
+      "action": 4,
+      "statement_sha256": "a9d6a559ed502373acca1386aaf7b5365f6738eeaffe369971bd5851946de81b",
+      "axiom_print_found": true,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "local_error_or_warning_lines": [],
+      "pass": true
+    },
+    {
+      "name": "pilot_practice_5_0",
+      "qualified": "WilsonMillion.pilot_practice_5_0",
+      "line": 30,
+      "kind": "practice",
+      "family": 5,
+      "action": 5,
+      "statement_sha256": "ce2b5dbeac3e60b4e926b3891e213e9f94b827a4762ce68bedbf72b914e517bf",
+      "axiom_print_found": true,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "local_error_or_warning_lines": [],
+      "pass": true
+    },
+    {
+      "name": "pilot_practice_5_1",
+      "qualified": "WilsonMillion.pilot_practice_5_1",
+      "line": 32,
+      "kind": "practice",
+      "family": 5,
+      "action": 5,
+      "statement_sha256": "a334b225a36172eede61138e62509d4c423a0a45044566925e970d36240a1aed",
+      "axiom_print_found": true,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "local_error_or_warning_lines": [],
+      "pass": true
+    },
+    {
+      "name": "pilot_practice_6_0",
+      "qualified": "WilsonMillion.pilot_practice_6_0",
+      "line": 34,
+      "kind": "practice",
+      "family": 6,
+      "action": 6,
+      "statement_sha256": "9c3ed9c114e9f395bf62c670e35f03be68c353f3055d701877b87b28f314077f",
+      "axiom_print_found": true,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "local_error_or_warning_lines": [],
+      "pass": true
+    },
+    {
+      "name": "pilot_practice_6_1",
+      "qualified": "WilsonMillion.pilot_practice_6_1",
+      "line": 36,
+      "kind": "practice",
+      "family": 6,
+      "action": 6,
+      "statement_sha256": "0baff073cabd36a6ee58639eded285e753b1c99d71aa3665ff67633d20886deb",
+      "axiom_print_found": true,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "local_error_or_warning_lines": [],
+      "pass": true
+    },
+    {
+      "name": "pilot_practice_7_0",
+      "qualified": "WilsonMillion.pilot_practice_7_0",
+      "line": 38,
+      "kind": "practice",
+      "family": 7,
+      "action": 7,
+      "statement_sha256": "59d1c1515cab4082f6b818c9a65668608057198f293cad0b8d0336d91db84d20",
+      "axiom_print_found": true,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "local_error_or_warning_lines": [],
+      "pass": true
+    },
+    {
+      "name": "pilot_practice_7_1",
+      "qualified": "WilsonMillion.pilot_practice_7_1",
+      "line": 40,
+      "kind": "practice",
+      "family": 7,
+      "action": 7,
+      "statement_sha256": "77401983320a193cf087d091080e81e953afac3245cfd3b3307b0f98546d7550",
+      "axiom_print_found": true,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "local_error_or_warning_lines": [],
+      "pass": true
+    },
+    {
+      "name": "pilot_practice_8_0",
+      "qualified": "WilsonMillion.pilot_practice_8_0",
+      "line": 42,
+      "kind": "practice",
+      "family": 8,
+      "action": 8,
+      "statement_sha256": "bf277bf65e5a7a48fd442ad65558da33ace1a490e453d0abb25f1ede6ad7e88e",
+      "axiom_print_found": true,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "local_error_or_warning_lines": [],
+      "pass": true
+    },
+    {
+      "name": "pilot_practice_8_1",
+      "qualified": "WilsonMillion.pilot_practice_8_1",
+      "line": 44,
+      "kind": "practice",
+      "family": 8,
+      "action": 8,
+      "statement_sha256": "8b2eeb5007ad4ba7f814d20c9c57a4f6303552995c421e5b0b027d8d8979f27d",
+      "axiom_print_found": true,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "local_error_or_warning_lines": [],
+      "pass": true
+    },
+    {
+      "name": "pilot_practice_9_0",
+      "qualified": "WilsonMillion.pilot_practice_9_0",
+      "line": 46,
+      "kind": "practice",
+      "family": 9,
+      "action": 9,
+      "statement_sha256": "6b36dbc403ca16caf348a48ee47f419d1fd366105dc20a1a87258c74c22ad187",
+      "axiom_print_found": true,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "local_error_or_warning_lines": [],
+      "pass": true
+    },
+    {
+      "name": "pilot_practice_9_1",
+      "qualified": "WilsonMillion.pilot_practice_9_1",
+      "line": 48,
+      "kind": "practice",
+      "family": 9,
+      "action": 9,
+      "statement_sha256": "99471be1fa46744f8f7e24a0c2e2856d3066ac03435bf03d2702483fec78cbe8",
+      "axiom_print_found": true,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "local_error_or_warning_lines": [],
+      "pass": true
+    },
+    {
+      "name": "pilot_practice_10_0",
+      "qualified": "WilsonMillion.pilot_practice_10_0",
+      "line": 50,
+      "kind": "practice",
+      "family": 10,
+      "action": 10,
+      "statement_sha256": "fcfe6bbe845e658a517076720ff49a7fadc6570737f6bcd85bec276415486892",
+      "axiom_print_found": true,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "local_error_or_warning_lines": [],
+      "pass": true
+    },
+    {
+      "name": "pilot_practice_10_1",
+      "qualified": "WilsonMillion.pilot_practice_10_1",
+      "line": 52,
+      "kind": "practice",
+      "family": 10,
+      "action": 10,
+      "statement_sha256": "8f355359c6ff36559d1b0d8aada3d2d08e779638a8e34136bc3d43f2b112e7f4",
+      "axiom_print_found": true,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "local_error_or_warning_lines": [],
+      "pass": true
+    },
+    {
+      "name": "pilot_practice_11_0",
+      "qualified": "WilsonMillion.pilot_practice_11_0",
+      "line": 54,
+      "kind": "practice",
+      "family": 11,
+      "action": 11,
+      "statement_sha256": "1431b3b33c149aa619dd0021bd7ab0efe766dd2aa9deed8b938c42482bc9492f",
+      "axiom_print_found": true,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "local_error_or_warning_lines": [],
+      "pass": true
+    },
+    {
+      "name": "pilot_practice_11_1",
+      "qualified": "WilsonMillion.pilot_practice_11_1",
+      "line": 56,
+      "kind": "practice",
+      "family": 11,
+      "action": 11,
+      "statement_sha256": "2d9490ba8e925555b0fb75289d21b14d2908c513c715aee0c8ea6149b63dcbc7",
+      "axiom_print_found": true,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "local_error_or_warning_lines": [],
+      "pass": true
+    },
+    {
+      "name": "pilot_practice_12_0",
+      "qualified": "WilsonMillion.pilot_practice_12_0",
+      "line": 58,
+      "kind": "practice",
+      "family": 12,
+      "action": 12,
+      "statement_sha256": "32ea6422b034dbf1a9cd9f03eb0d9a1f606a86bbda77e1db733af790ebdfda51",
+      "axiom_print_found": true,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "local_error_or_warning_lines": [],
+      "pass": true
+    },
+    {
+      "name": "pilot_practice_12_1",
+      "qualified": "WilsonMillion.pilot_practice_12_1",
+      "line": 60,
+      "kind": "practice",
+      "family": 12,
+      "action": 12,
+      "statement_sha256": "b146eb77163cdb1dce1bc5c262733ab188ce2f17a600f2beb5f5f8243ba2e9ce",
+      "axiom_print_found": true,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "local_error_or_warning_lines": [],
+      "pass": true
+    },
+    {
+      "name": "pilot_practice_13_0",
+      "qualified": "WilsonMillion.pilot_practice_13_0",
+      "line": 62,
+      "kind": "practice",
+      "family": 13,
+      "action": 13,
+      "statement_sha256": "baa80ed5d3e29b8cb3eaa46c881bea3eab6411ba64b3e5a77748e06595e5ff6d",
+      "axiom_print_found": true,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "local_error_or_warning_lines": [],
+      "pass": true
+    },
+    {
+      "name": "pilot_practice_13_1",
+      "qualified": "WilsonMillion.pilot_practice_13_1",
+      "line": 64,
+      "kind": "practice",
+      "family": 13,
+      "action": 13,
+      "statement_sha256": "27dd31d9ac559389e954881a4425b89a27ca6f8b65c7bafa38eaa5f033db9543",
+      "axiom_print_found": true,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "local_error_or_warning_lines": [],
+      "pass": true
+    },
+    {
+      "name": "pilot_practice_14_0",
+      "qualified": "WilsonMillion.pilot_practice_14_0",
+      "line": 66,
+      "kind": "practice",
+      "family": 14,
+      "action": 14,
+      "statement_sha256": "3ce72504ab9ab67008680be16f146b4b6627ffa75b3d1682ed2a878dbbdaa76d",
+      "axiom_print_found": true,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "local_error_or_warning_lines": [],
+      "pass": true
+    },
+    {
+      "name": "pilot_practice_14_1",
+      "qualified": "WilsonMillion.pilot_practice_14_1",
+      "line": 68,
+      "kind": "practice",
+      "family": 14,
+      "action": 14,
+      "statement_sha256": "61df01e727641f494b62aecb3f9d4b528cae3f6e5e46cbc0af0676e3be2f6cc8",
+      "axiom_print_found": true,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "local_error_or_warning_lines": [],
+      "pass": true
+    },
+    {
+      "name": "pilot_practice_15_0",
+      "qualified": "WilsonMillion.pilot_practice_15_0",
+      "line": 70,
+      "kind": "practice",
+      "family": 15,
+      "action": 15,
+      "statement_sha256": "10603bdd67a838b19869772cc32ddcad6d59d84743f6ea5322b58b3869f54f8a",
+      "axiom_print_found": true,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "local_error_or_warning_lines": [],
+      "pass": true
+    },
+    {
+      "name": "pilot_practice_15_1",
+      "qualified": "WilsonMillion.pilot_practice_15_1",
+      "line": 72,
+      "kind": "practice",
+      "family": 15,
+      "action": 15,
+      "statement_sha256": "fbb6256a584f8485f93c095add22ace5192ab709283e4d0c23ab3f604a494183",
+      "axiom_print_found": true,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "local_error_or_warning_lines": [],
+      "pass": true
+    },
+    {
+      "name": "pilot_practice_16_0",
+      "qualified": "WilsonMillion.pilot_practice_16_0",
+      "line": 74,
+      "kind": "practice",
+      "family": 16,
+      "action": 16,
+      "statement_sha256": "e62f5fb13b6a748acc0a855b99770c922909f49eed4ca80fdce81ac6a0297b74",
+      "axiom_print_found": true,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "local_error_or_warning_lines": [],
+      "pass": true
+    },
+    {
+      "name": "pilot_practice_16_1",
+      "qualified": "WilsonMillion.pilot_practice_16_1",
+      "line": 76,
+      "kind": "practice",
+      "family": 16,
+      "action": 16,
+      "statement_sha256": "47d9394d18fb015485b231d2cabc71839acef4c3d0432ae8ebda5b708fd44230",
+      "axiom_print_found": true,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "local_error_or_warning_lines": [],
+      "pass": true
+    },
+    {
+      "name": "pilot_practice_17_0",
+      "qualified": "WilsonMillion.pilot_practice_17_0",
+      "line": 78,
+      "kind": "practice",
+      "family": 17,
+      "action": 17,
+      "statement_sha256": "586f6cdc04835e5981a4e4ecaf10850a08511395d197ebda983a58aec30c9c94",
+      "axiom_print_found": true,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "local_error_or_warning_lines": [],
+      "pass": true
+    },
+    {
+      "name": "pilot_practice_17_1",
+      "qualified": "WilsonMillion.pilot_practice_17_1",
+      "line": 80,
+      "kind": "practice",
+      "family": 17,
+      "action": 17,
+      "statement_sha256": "f6003a65dbfbd9552a9c729e59d3690859949cc00c68b5afd62585fbdeb70acc",
+      "axiom_print_found": true,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "local_error_or_warning_lines": [],
+      "pass": true
+    },
+    {
+      "name": "pilot_cal_0_act_0",
+      "qualified": "WilsonMillion.pilot_cal_0_act_0",
+      "line": 82,
+      "kind": "calibration_candidate",
+      "family": 0,
+      "action": 0,
+      "statement_sha256": "3430c6c59b396cdf193523e8f6217d4320da804dad04c231b2f8724ea4db05ab",
+      "axiom_print_found": true,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "local_error_or_warning_lines": [],
+      "pass": true
+    },
+    {
+      "name": "pilot_cal_0_act_1",
+      "qualified": "WilsonMillion.pilot_cal_0_act_1",
+      "line": 84,
+      "kind": "calibration_candidate",
+      "family": 0,
+      "action": 1,
+      "statement_sha256": "3430c6c59b396cdf193523e8f6217d4320da804dad04c231b2f8724ea4db05ab",
+      "axiom_print_found": true,
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "local_error_or_warning_lines": [
+        "84"
+      ],
+      "pass": false
+    },
+    {
+      "name": "pilot_cal_0_act_2",
+      "qualified": "WilsonMillion.pilot_cal_0_act_2",
+      "line": 86,
+      "kind": "calibration_candidate",
+      "family": 0,
+      "action": 2,
+      "statement_sha256": "3430c6c59b396cdf193523e8f6217d4320da804dad04c231b2f8724ea4db05ab",
+      "axiom_print_found": true,
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "local_error_or_warning_lines": [
+        "86"
+      ],
+      "pass": false
+    },
+    {
+      "name": "pilot_cal_0_act_3",
+      "qualified": "WilsonMillion.pilot_cal_0_act_3",
+      "line": 88,
+      "kind": "calibration_candidate",
+      "family": 0,
+      "action": 3,
+      "statement_sha256": "3430c6c59b396cdf193523e8f6217d4320da804dad04c231b2f8724ea4db05ab",
+      "axiom_print_found": true,
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "local_error_or_warning_lines": [
+        "88"
+      ],
+      "pass": false
+    },
+    {
+      "name": "pilot_cal_0_act_4",
+      "qualified": "WilsonMillion.pilot_cal_0_act_4",
+      "line": 90,
+      "kind": "calibration_candidate",
+      "family": 0,
+      "action": 4,
+      "statement_sha256": "3430c6c59b396cdf193523e8f6217d4320da804dad04c231b2f8724ea4db05ab",
+      "axiom_print_found": true,
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "local_error_or_warning_lines": [
+        "90"
+      ],
+      "pass": false
+    },
+    {
+      "name": "pilot_cal_0_act_5",
+      "qualified": "WilsonMillion.pilot_cal_0_act_5",
+      "line": 92,
+      "kind": "calibration_candidate",
+      "family": 0,
+      "action": 5,
+      "statement_sha256": "3430c6c59b396cdf193523e8f6217d4320da804dad04c231b2f8724ea4db05ab",
+      "axiom_print_found": true,
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "local_error_or_warning_lines": [
+        "92"
+      ],
+      "pass": false
+    },
+    {
+      "name": "pilot_cal_0_act_6",
+      "qualified": "WilsonMillion.pilot_cal_0_act_6",
+      "line": 94,
+      "kind": "calibration_candidate",
+      "family": 0,
+      "action": 6,
+      "statement_sha256": "3430c6c59b396cdf193523e8f6217d4320da804dad04c231b2f8724ea4db05ab",
+      "axiom_print_found": true,
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "local_error_or_warning_lines": [
+        "94",
+        "94",
+        "94"
+      ],
+      "pass": false
+    },
+    {
+      "name": "pilot_cal_0_act_7",
+      "qualified": "WilsonMillion.pilot_cal_0_act_7",
+      "line": 96,
+      "kind": "calibration_candidate",
+      "family": 0,
+      "action": 7,
+      "statement_sha256": "3430c6c59b396cdf193523e8f6217d4320da804dad04c231b2f8724ea4db05ab",
+      "axiom_print_found": true,
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "local_error_or_warning_lines": [
+        "96",
+        "96"
+      ],
+      "pass": false
+    },
+    {
+      "name": "pilot_cal_0_act_8",
+      "qualified": "WilsonMillion.pilot_cal_0_act_8",
+      "line": 98,
+      "kind": "calibration_candidate",
+      "family": 0,
+      "action": 8,
+      "statement_sha256": "3430c6c59b396cdf193523e8f6217d4320da804dad04c231b2f8724ea4db05ab",
+      "axiom_print_found": true,
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "local_error_or_warning_lines": [
+        "98",
+        "98"
+      ],
+      "pass": false
+    },
+    {
+      "name": "pilot_cal_0_act_9",
+      "qualified": "WilsonMillion.pilot_cal_0_act_9",
+      "line": 100,
+      "kind": "calibration_candidate",
+      "family": 0,
+      "action": 9,
+      "statement_sha256": "3430c6c59b396cdf193523e8f6217d4320da804dad04c231b2f8724ea4db05ab",
+      "axiom_print_found": true,
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "local_error_or_warning_lines": [
+        "100"
+      ],
+      "pass": false
+    },
+    {
+      "name": "pilot_cal_0_act_10",
+      "qualified": "WilsonMillion.pilot_cal_0_act_10",
+      "line": 102,
+      "kind": "calibration_candidate",
+      "family": 0,
+      "action": 10,
+      "statement_sha256": "3430c6c59b396cdf193523e8f6217d4320da804dad04c231b2f8724ea4db05ab",
+      "axiom_print_found": true,
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "local_error_or_warning_lines": [
+        "102",
+        "102"
+      ],
+      "pass": false
+    },
+    {
+      "name": "pilot_cal_0_act_11",
+      "qualified": "WilsonMillion.pilot_cal_0_act_11",
+      "line": 104,
+      "kind": "calibration_candidate",
+      "family": 0,
+      "action": 11,
+      "statement_sha256": "3430c6c59b396cdf193523e8f6217d4320da804dad04c231b2f8724ea4db05ab",
+      "axiom_print_found": true,
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "local_error_or_warning_lines": [
+        "104"
+      ],
+      "pass": false
+    },
+    {
+      "name": "pilot_cal_0_act_12",
+      "qualified": "WilsonMillion.pilot_cal_0_act_12",
+      "line": 106,
+      "kind": "calibration_candidate",
+      "family": 0,
+      "action": 12,
+      "statement_sha256": "3430c6c59b396cdf193523e8f6217d4320da804dad04c231b2f8724ea4db05ab",
+      "axiom_print_found": true,
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "local_error_or_warning_lines": [
+        "106"
+      ],
+      "pass": false
+    },
+    {
+      "name": "pilot_cal_0_act_13",
+      "qualified": "WilsonMillion.pilot_cal_0_act_13",
+      "line": 108,
+      "kind": "calibration_candidate",
+      "family": 0,
+      "action": 13,
+      "statement_sha256": "3430c6c59b396cdf193523e8f6217d4320da804dad04c231b2f8724ea4db05ab",
+      "axiom_print_found": true,
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "local_error_or_warning_lines": [
+        "108"
+      ],
+      "pass": false
+    },
+    {
+      "name": "pilot_cal_0_act_14",
+      "qualified": "WilsonMillion.pilot_cal_0_act_14",
+      "line": 110,
+      "kind": "calibration_candidate",
+      "family": 0,
+      "action": 14,
+      "statement_sha256": "3430c6c59b396cdf193523e8f6217d4320da804dad04c231b2f8724ea4db05ab",
+      "axiom_print_found": true,
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "local_error_or_warning_lines": [
+        "110"
+      ],
+      "pass": false
+    },
+    {
+      "name": "pilot_cal_0_act_15",
+      "qualified": "WilsonMillion.pilot_cal_0_act_15",
+      "line": 112,
+      "kind": "calibration_candidate",
+      "family": 0,
+      "action": 15,
+      "statement_sha256": "3430c6c59b396cdf193523e8f6217d4320da804dad04c231b2f8724ea4db05ab",
+      "axiom_print_found": true,
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "local_error_or_warning_lines": [
+        "112",
+        "112",
+        "112"
+      ],
+      "pass": false
+    },
+    {
+      "name": "pilot_cal_0_act_16",
+      "qualified": "WilsonMillion.pilot_cal_0_act_16",
+      "line": 114,
+      "kind": "calibration_candidate",
+      "family": 0,
+      "action": 16,
+      "statement_sha256": "3430c6c59b396cdf193523e8f6217d4320da804dad04c231b2f8724ea4db05ab",
+      "axiom_print_found": true,
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "local_error_or_warning_lines": [
+        "114"
+      ],
+      "pass": false
+    },
+    {
+      "name": "pilot_cal_0_act_17",
+      "qualified": "WilsonMillion.pilot_cal_0_act_17",
+      "line": 116,
+      "kind": "calibration_candidate",
+      "family": 0,
+      "action": 17,
+      "statement_sha256": "3430c6c59b396cdf193523e8f6217d4320da804dad04c231b2f8724ea4db05ab",
+      "axiom_print_found": true,
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "local_error_or_warning_lines": [
+        "116"
+      ],
+      "pass": false
+    },
+    {
+      "name": "pilot_cal_1_act_0",
+      "qualified": "WilsonMillion.pilot_cal_1_act_0",
+      "line": 118,
+      "kind": "calibration_candidate",
+      "family": 2,
+      "action": 0,
+      "statement_sha256": "3a4da43dcabc5c41cdec73ae6f1eaaf6ea881982668c734ec7a0c76887f49139",
+      "axiom_print_found": true,
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "local_error_or_warning_lines": [
+        "118"
+      ],
+      "pass": false
+    },
+    {
+      "name": "pilot_cal_1_act_1",
+      "qualified": "WilsonMillion.pilot_cal_1_act_1",
+      "line": 120,
+      "kind": "calibration_candidate",
+      "family": 2,
+      "action": 1,
+      "statement_sha256": "3a4da43dcabc5c41cdec73ae6f1eaaf6ea881982668c734ec7a0c76887f49139",
+      "axiom_print_found": true,
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "local_error_or_warning_lines": [
+        "120",
+        "120"
+      ],
+      "pass": false
+    },
+    {
+      "name": "pilot_cal_1_act_2",
+      "qualified": "WilsonMillion.pilot_cal_1_act_2",
+      "line": 122,
+      "kind": "calibration_candidate",
+      "family": 2,
+      "action": 2,
+      "statement_sha256": "3a4da43dcabc5c41cdec73ae6f1eaaf6ea881982668c734ec7a0c76887f49139",
+      "axiom_print_found": true,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "local_error_or_warning_lines": [],
+      "pass": true
+    },
+    {
+      "name": "pilot_cal_1_act_3",
+      "qualified": "WilsonMillion.pilot_cal_1_act_3",
+      "line": 124,
+      "kind": "calibration_candidate",
+      "family": 2,
+      "action": 3,
+      "statement_sha256": "3a4da43dcabc5c41cdec73ae6f1eaaf6ea881982668c734ec7a0c76887f49139",
+      "axiom_print_found": true,
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "local_error_or_warning_lines": [
+        "124"
+      ],
+      "pass": false
+    },
+    {
+      "name": "pilot_cal_1_act_4",
+      "qualified": "WilsonMillion.pilot_cal_1_act_4",
+      "line": 126,
+      "kind": "calibration_candidate",
+      "family": 2,
+      "action": 4,
+      "statement_sha256": "3a4da43dcabc5c41cdec73ae6f1eaaf6ea881982668c734ec7a0c76887f49139",
+      "axiom_print_found": true,
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "local_error_or_warning_lines": [
+        "126"
+      ],
+      "pass": false
+    },
+    {
+      "name": "pilot_cal_1_act_5",
+      "qualified": "WilsonMillion.pilot_cal_1_act_5",
+      "line": 128,
+      "kind": "calibration_candidate",
+      "family": 2,
+      "action": 5,
+      "statement_sha256": "3a4da43dcabc5c41cdec73ae6f1eaaf6ea881982668c734ec7a0c76887f49139",
+      "axiom_print_found": true,
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "local_error_or_warning_lines": [
+        "128"
+      ],
+      "pass": false
+    },
+    {
+      "name": "pilot_cal_1_act_6",
+      "qualified": "WilsonMillion.pilot_cal_1_act_6",
+      "line": 130,
+      "kind": "calibration_candidate",
+      "family": 2,
+      "action": 6,
+      "statement_sha256": "3a4da43dcabc5c41cdec73ae6f1eaaf6ea881982668c734ec7a0c76887f49139",
+      "axiom_print_found": true,
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "local_error_or_warning_lines": [
+        "130",
+        "130"
+      ],
+      "pass": false
+    },
+    {
+      "name": "pilot_cal_1_act_7",
+      "qualified": "WilsonMillion.pilot_cal_1_act_7",
+      "line": 132,
+      "kind": "calibration_candidate",
+      "family": 2,
+      "action": 7,
+      "statement_sha256": "3a4da43dcabc5c41cdec73ae6f1eaaf6ea881982668c734ec7a0c76887f49139",
+      "axiom_print_found": true,
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "local_error_or_warning_lines": [
+        "132",
+        "132"
+      ],
+      "pass": false
+    },
+    {
+      "name": "pilot_cal_1_act_8",
+      "qualified": "WilsonMillion.pilot_cal_1_act_8",
+      "line": 134,
+      "kind": "calibration_candidate",
+      "family": 2,
+      "action": 8,
+      "statement_sha256": "3a4da43dcabc5c41cdec73ae6f1eaaf6ea881982668c734ec7a0c76887f49139",
+      "axiom_print_found": true,
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "local_error_or_warning_lines": [
+        "134",
+        "134"
+      ],
+      "pass": false
+    },
+    {
+      "name": "pilot_cal_1_act_9",
+      "qualified": "WilsonMillion.pilot_cal_1_act_9",
+      "line": 136,
+      "kind": "calibration_candidate",
+      "family": 2,
+      "action": 9,
+      "statement_sha256": "3a4da43dcabc5c41cdec73ae6f1eaaf6ea881982668c734ec7a0c76887f49139",
+      "axiom_print_found": true,
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "local_error_or_warning_lines": [
+        "136"
+      ],
+      "pass": false
+    },
+    {
+      "name": "pilot_cal_1_act_10",
+      "qualified": "WilsonMillion.pilot_cal_1_act_10",
+      "line": 138,
+      "kind": "calibration_candidate",
+      "family": 2,
+      "action": 10,
+      "statement_sha256": "3a4da43dcabc5c41cdec73ae6f1eaaf6ea881982668c734ec7a0c76887f49139",
+      "axiom_print_found": true,
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "local_error_or_warning_lines": [
+        "138",
+        "138"
+      ],
+      "pass": false
+    },
+    {
+      "name": "pilot_cal_1_act_11",
+      "qualified": "WilsonMillion.pilot_cal_1_act_11",
+      "line": 140,
+      "kind": "calibration_candidate",
+      "family": 2,
+      "action": 11,
+      "statement_sha256": "3a4da43dcabc5c41cdec73ae6f1eaaf6ea881982668c734ec7a0c76887f49139",
+      "axiom_print_found": true,
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "local_error_or_warning_lines": [
+        "140"
+      ],
+      "pass": false
+    },
+    {
+      "name": "pilot_cal_1_act_12",
+      "qualified": "WilsonMillion.pilot_cal_1_act_12",
+      "line": 142,
+      "kind": "calibration_candidate",
+      "family": 2,
+      "action": 12,
+      "statement_sha256": "3a4da43dcabc5c41cdec73ae6f1eaaf6ea881982668c734ec7a0c76887f49139",
+      "axiom_print_found": true,
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "local_error_or_warning_lines": [
+        "142"
+      ],
+      "pass": false
+    },
+    {
+      "name": "pilot_cal_1_act_13",
+      "qualified": "WilsonMillion.pilot_cal_1_act_13",
+      "line": 144,
+      "kind": "calibration_candidate",
+      "family": 2,
+      "action": 13,
+      "statement_sha256": "3a4da43dcabc5c41cdec73ae6f1eaaf6ea881982668c734ec7a0c76887f49139",
+      "axiom_print_found": true,
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "local_error_or_warning_lines": [
+        "144"
+      ],
+      "pass": false
+    },
+    {
+      "name": "pilot_cal_1_act_14",
+      "qualified": "WilsonMillion.pilot_cal_1_act_14",
+      "line": 146,
+      "kind": "calibration_candidate",
+      "family": 2,
+      "action": 14,
+      "statement_sha256": "3a4da43dcabc5c41cdec73ae6f1eaaf6ea881982668c734ec7a0c76887f49139",
+      "axiom_print_found": true,
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "local_error_or_warning_lines": [
+        "146",
+        "146"
+      ],
+      "pass": false
+    },
+    {
+      "name": "pilot_cal_1_act_15",
+      "qualified": "WilsonMillion.pilot_cal_1_act_15",
+      "line": 148,
+      "kind": "calibration_candidate",
+      "family": 2,
+      "action": 15,
+      "statement_sha256": "3a4da43dcabc5c41cdec73ae6f1eaaf6ea881982668c734ec7a0c76887f49139",
+      "axiom_print_found": true,
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "local_error_or_warning_lines": [
+        "148",
+        "148",
+        "148"
+      ],
+      "pass": false
+    },
+    {
+      "name": "pilot_cal_1_act_16",
+      "qualified": "WilsonMillion.pilot_cal_1_act_16",
+      "line": 150,
+      "kind": "calibration_candidate",
+      "family": 2,
+      "action": 16,
+      "statement_sha256": "3a4da43dcabc5c41cdec73ae6f1eaaf6ea881982668c734ec7a0c76887f49139",
+      "axiom_print_found": true,
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "local_error_or_warning_lines": [
+        "150"
+      ],
+      "pass": false
+    },
+    {
+      "name": "pilot_cal_1_act_17",
+      "qualified": "WilsonMillion.pilot_cal_1_act_17",
+      "line": 152,
+      "kind": "calibration_candidate",
+      "family": 2,
+      "action": 17,
+      "statement_sha256": "3a4da43dcabc5c41cdec73ae6f1eaaf6ea881982668c734ec7a0c76887f49139",
+      "axiom_print_found": true,
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "local_error_or_warning_lines": [
+        "152"
+      ],
+      "pass": false
+    },
+    {
+      "name": "pilot_cal_2_act_0",
+      "qualified": "WilsonMillion.pilot_cal_2_act_0",
+      "line": 154,
+      "kind": "calibration_candidate",
+      "family": 6,
+      "action": 0,
+      "statement_sha256": "1a9290063fd28bd3217347f5efd0285e05fd9430f1fb242fddac7843f542194f",
+      "axiom_print_found": true,
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "local_error_or_warning_lines": [
+        "154"
+      ],
+      "pass": false
+    },
+    {
+      "name": "pilot_cal_2_act_1",
+      "qualified": "WilsonMillion.pilot_cal_2_act_1",
+      "line": 156,
+      "kind": "calibration_candidate",
+      "family": 6,
+      "action": 1,
+      "statement_sha256": "1a9290063fd28bd3217347f5efd0285e05fd9430f1fb242fddac7843f542194f",
+      "axiom_print_found": true,
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "local_error_or_warning_lines": [
+        "156"
+      ],
+      "pass": false
+    },
+    {
+      "name": "pilot_cal_2_act_2",
+      "qualified": "WilsonMillion.pilot_cal_2_act_2",
+      "line": 158,
+      "kind": "calibration_candidate",
+      "family": 6,
+      "action": 2,
+      "statement_sha256": "1a9290063fd28bd3217347f5efd0285e05fd9430f1fb242fddac7843f542194f",
+      "axiom_print_found": true,
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "local_error_or_warning_lines": [
+        "158"
+      ],
+      "pass": false
+    },
+    {
+      "name": "pilot_cal_2_act_3",
+      "qualified": "WilsonMillion.pilot_cal_2_act_3",
+      "line": 160,
+      "kind": "calibration_candidate",
+      "family": 6,
+      "action": 3,
+      "statement_sha256": "1a9290063fd28bd3217347f5efd0285e05fd9430f1fb242fddac7843f542194f",
+      "axiom_print_found": true,
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "local_error_or_warning_lines": [
+        "160"
+      ],
+      "pass": false
+    },
+    {
+      "name": "pilot_cal_2_act_4",
+      "qualified": "WilsonMillion.pilot_cal_2_act_4",
+      "line": 162,
+      "kind": "calibration_candidate",
+      "family": 6,
+      "action": 4,
+      "statement_sha256": "1a9290063fd28bd3217347f5efd0285e05fd9430f1fb242fddac7843f542194f",
+      "axiom_print_found": true,
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "local_error_or_warning_lines": [
+        "162"
+      ],
+      "pass": false
+    },
+    {
+      "name": "pilot_cal_2_act_5",
+      "qualified": "WilsonMillion.pilot_cal_2_act_5",
+      "line": 164,
+      "kind": "calibration_candidate",
+      "family": 6,
+      "action": 5,
+      "statement_sha256": "1a9290063fd28bd3217347f5efd0285e05fd9430f1fb242fddac7843f542194f",
+      "axiom_print_found": true,
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "local_error_or_warning_lines": [
+        "164"
+      ],
+      "pass": false
+    },
+    {
+      "name": "pilot_cal_2_act_6",
+      "qualified": "WilsonMillion.pilot_cal_2_act_6",
+      "line": 166,
+      "kind": "calibration_candidate",
+      "family": 6,
+      "action": 6,
+      "statement_sha256": "1a9290063fd28bd3217347f5efd0285e05fd9430f1fb242fddac7843f542194f",
+      "axiom_print_found": true,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "local_error_or_warning_lines": [],
+      "pass": true
+    },
+    {
+      "name": "pilot_cal_2_act_7",
+      "qualified": "WilsonMillion.pilot_cal_2_act_7",
+      "line": 168,
+      "kind": "calibration_candidate",
+      "family": 6,
+      "action": 7,
+      "statement_sha256": "1a9290063fd28bd3217347f5efd0285e05fd9430f1fb242fddac7843f542194f",
+      "axiom_print_found": true,
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "local_error_or_warning_lines": [
+        "168",
+        "168"
+      ],
+      "pass": false
+    },
+    {
+      "name": "pilot_cal_2_act_8",
+      "qualified": "WilsonMillion.pilot_cal_2_act_8",
+      "line": 170,
+      "kind": "calibration_candidate",
+      "family": 6,
+      "action": 8,
+      "statement_sha256": "1a9290063fd28bd3217347f5efd0285e05fd9430f1fb242fddac7843f542194f",
+      "axiom_print_found": true,
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "local_error_or_warning_lines": [
+        "170",
+        "170"
+      ],
+      "pass": false
+    },
+    {
+      "name": "pilot_cal_2_act_9",
+      "qualified": "WilsonMillion.pilot_cal_2_act_9",
+      "line": 172,
+      "kind": "calibration_candidate",
+      "family": 6,
+      "action": 9,
+      "statement_sha256": "1a9290063fd28bd3217347f5efd0285e05fd9430f1fb242fddac7843f542194f",
+      "axiom_print_found": true,
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "local_error_or_warning_lines": [
+        "172"
+      ],
+      "pass": false
+    },
+    {
+      "name": "pilot_cal_2_act_10",
+      "qualified": "WilsonMillion.pilot_cal_2_act_10",
+      "line": 174,
+      "kind": "calibration_candidate",
+      "family": 6,
+      "action": 10,
+      "statement_sha256": "1a9290063fd28bd3217347f5efd0285e05fd9430f1fb242fddac7843f542194f",
+      "axiom_print_found": true,
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "local_error_or_warning_lines": [
+        "174",
+        "174"
+      ],
+      "pass": false
+    },
+    {
+      "name": "pilot_cal_2_act_11",
+      "qualified": "WilsonMillion.pilot_cal_2_act_11",
+      "line": 176,
+      "kind": "calibration_candidate",
+      "family": 6,
+      "action": 11,
+      "statement_sha256": "1a9290063fd28bd3217347f5efd0285e05fd9430f1fb242fddac7843f542194f",
+      "axiom_print_found": true,
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "local_error_or_warning_lines": [
+        "176"
+      ],
+      "pass": false
+    },
+    {
+      "name": "pilot_cal_2_act_12",
+      "qualified": "WilsonMillion.pilot_cal_2_act_12",
+      "line": 178,
+      "kind": "calibration_candidate",
+      "family": 6,
+      "action": 12,
+      "statement_sha256": "1a9290063fd28bd3217347f5efd0285e05fd9430f1fb242fddac7843f542194f",
+      "axiom_print_found": true,
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "local_error_or_warning_lines": [
+        "178"
+      ],
+      "pass": false
+    },
+    {
+      "name": "pilot_cal_2_act_13",
+      "qualified": "WilsonMillion.pilot_cal_2_act_13",
+      "line": 180,
+      "kind": "calibration_candidate",
+      "family": 6,
+      "action": 13,
+      "statement_sha256": "1a9290063fd28bd3217347f5efd0285e05fd9430f1fb242fddac7843f542194f",
+      "axiom_print_found": true,
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "local_error_or_warning_lines": [
+        "180"
+      ],
+      "pass": false
+    },
+    {
+      "name": "pilot_cal_2_act_14",
+      "qualified": "WilsonMillion.pilot_cal_2_act_14",
+      "line": 182,
+      "kind": "calibration_candidate",
+      "family": 6,
+      "action": 14,
+      "statement_sha256": "1a9290063fd28bd3217347f5efd0285e05fd9430f1fb242fddac7843f542194f",
+      "axiom_print_found": true,
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "local_error_or_warning_lines": [
+        "182",
+        "182"
+      ],
+      "pass": false
+    },
+    {
+      "name": "pilot_cal_2_act_15",
+      "qualified": "WilsonMillion.pilot_cal_2_act_15",
+      "line": 184,
+      "kind": "calibration_candidate",
+      "family": 6,
+      "action": 15,
+      "statement_sha256": "1a9290063fd28bd3217347f5efd0285e05fd9430f1fb242fddac7843f542194f",
+      "axiom_print_found": true,
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "local_error_or_warning_lines": [
+        "184",
+        "184",
+        "184"
+      ],
+      "pass": false
+    },
+    {
+      "name": "pilot_cal_2_act_16",
+      "qualified": "WilsonMillion.pilot_cal_2_act_16",
+      "line": 186,
+      "kind": "calibration_candidate",
+      "family": 6,
+      "action": 16,
+      "statement_sha256": "1a9290063fd28bd3217347f5efd0285e05fd9430f1fb242fddac7843f542194f",
+      "axiom_print_found": true,
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "local_error_or_warning_lines": [
+        "186"
+      ],
+      "pass": false
+    },
+    {
+      "name": "pilot_cal_2_act_17",
+      "qualified": "WilsonMillion.pilot_cal_2_act_17",
+      "line": 188,
+      "kind": "calibration_candidate",
+      "family": 6,
+      "action": 17,
+      "statement_sha256": "1a9290063fd28bd3217347f5efd0285e05fd9430f1fb242fddac7843f542194f",
+      "axiom_print_found": true,
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "local_error_or_warning_lines": [
+        "188"
+      ],
+      "pass": false
+    },
+    {
+      "name": "pilot_cal_3_act_0",
+      "qualified": "WilsonMillion.pilot_cal_3_act_0",
+      "line": 190,
+      "kind": "calibration_candidate",
+      "family": 8,
+      "action": 0,
+      "statement_sha256": "2bfc087b4b869f132e117d1085dcca6066969f2023374ca2a0665fb3c0c6ab87",
+      "axiom_print_found": true,
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "local_error_or_warning_lines": [
+        "190"
+      ],
+      "pass": false
+    },
+    {
+      "name": "pilot_cal_3_act_1",
+      "qualified": "WilsonMillion.pilot_cal_3_act_1",
+      "line": 192,
+      "kind": "calibration_candidate",
+      "family": 8,
+      "action": 1,
+      "statement_sha256": "2bfc087b4b869f132e117d1085dcca6066969f2023374ca2a0665fb3c0c6ab87",
+      "axiom_print_found": true,
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "local_error_or_warning_lines": [
+        "192"
+      ],
+      "pass": false
+    },
+    {
+      "name": "pilot_cal_3_act_2",
+      "qualified": "WilsonMillion.pilot_cal_3_act_2",
+      "line": 194,
+      "kind": "calibration_candidate",
+      "family": 8,
+      "action": 2,
+      "statement_sha256": "2bfc087b4b869f132e117d1085dcca6066969f2023374ca2a0665fb3c0c6ab87",
+      "axiom_print_found": true,
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "local_error_or_warning_lines": [
+        "194"
+      ],
+      "pass": false
+    },
+    {
+      "name": "pilot_cal_3_act_3",
+      "qualified": "WilsonMillion.pilot_cal_3_act_3",
+      "line": 196,
+      "kind": "calibration_candidate",
+      "family": 8,
+      "action": 3,
+      "statement_sha256": "2bfc087b4b869f132e117d1085dcca6066969f2023374ca2a0665fb3c0c6ab87",
+      "axiom_print_found": true,
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "local_error_or_warning_lines": [
+        "196"
+      ],
+      "pass": false
+    },
+    {
+      "name": "pilot_cal_3_act_4",
+      "qualified": "WilsonMillion.pilot_cal_3_act_4",
+      "line": 198,
+      "kind": "calibration_candidate",
+      "family": 8,
+      "action": 4,
+      "statement_sha256": "2bfc087b4b869f132e117d1085dcca6066969f2023374ca2a0665fb3c0c6ab87",
+      "axiom_print_found": true,
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "local_error_or_warning_lines": [
+        "198"
+      ],
+      "pass": false
+    },
+    {
+      "name": "pilot_cal_3_act_5",
+      "qualified": "WilsonMillion.pilot_cal_3_act_5",
+      "line": 200,
+      "kind": "calibration_candidate",
+      "family": 8,
+      "action": 5,
+      "statement_sha256": "2bfc087b4b869f132e117d1085dcca6066969f2023374ca2a0665fb3c0c6ab87",
+      "axiom_print_found": true,
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "local_error_or_warning_lines": [
+        "200"
+      ],
+      "pass": false
+    },
+    {
+      "name": "pilot_cal_3_act_6",
+      "qualified": "WilsonMillion.pilot_cal_3_act_6",
+      "line": 202,
+      "kind": "calibration_candidate",
+      "family": 8,
+      "action": 6,
+      "statement_sha256": "2bfc087b4b869f132e117d1085dcca6066969f2023374ca2a0665fb3c0c6ab87",
+      "axiom_print_found": true,
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "local_error_or_warning_lines": [
+        "202"
+      ],
+      "pass": false
+    },
+    {
+      "name": "pilot_cal_3_act_7",
+      "qualified": "WilsonMillion.pilot_cal_3_act_7",
+      "line": 204,
+      "kind": "calibration_candidate",
+      "family": 8,
+      "action": 7,
+      "statement_sha256": "2bfc087b4b869f132e117d1085dcca6066969f2023374ca2a0665fb3c0c6ab87",
+      "axiom_print_found": true,
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "local_error_or_warning_lines": [
+        "204"
+      ],
+      "pass": false
+    },
+    {
+      "name": "pilot_cal_3_act_8",
+      "qualified": "WilsonMillion.pilot_cal_3_act_8",
+      "line": 206,
+      "kind": "calibration_candidate",
+      "family": 8,
+      "action": 8,
+      "statement_sha256": "2bfc087b4b869f132e117d1085dcca6066969f2023374ca2a0665fb3c0c6ab87",
+      "axiom_print_found": true,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "local_error_or_warning_lines": [],
+      "pass": true
+    },
+    {
+      "name": "pilot_cal_3_act_9",
+      "qualified": "WilsonMillion.pilot_cal_3_act_9",
+      "line": 208,
+      "kind": "calibration_candidate",
+      "family": 8,
+      "action": 9,
+      "statement_sha256": "2bfc087b4b869f132e117d1085dcca6066969f2023374ca2a0665fb3c0c6ab87",
+      "axiom_print_found": true,
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "local_error_or_warning_lines": [
+        "208"
+      ],
+      "pass": false
+    },
+    {
+      "name": "pilot_cal_3_act_10",
+      "qualified": "WilsonMillion.pilot_cal_3_act_10",
+      "line": 210,
+      "kind": "calibration_candidate",
+      "family": 8,
+      "action": 10,
+      "statement_sha256": "2bfc087b4b869f132e117d1085dcca6066969f2023374ca2a0665fb3c0c6ab87",
+      "axiom_print_found": true,
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "local_error_or_warning_lines": [
+        "210"
+      ],
+      "pass": false
+    },
+    {
+      "name": "pilot_cal_3_act_11",
+      "qualified": "WilsonMillion.pilot_cal_3_act_11",
+      "line": 212,
+      "kind": "calibration_candidate",
+      "family": 8,
+      "action": 11,
+      "statement_sha256": "2bfc087b4b869f132e117d1085dcca6066969f2023374ca2a0665fb3c0c6ab87",
+      "axiom_print_found": true,
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "local_error_or_warning_lines": [
+        "212"
+      ],
+      "pass": false
+    },
+    {
+      "name": "pilot_cal_3_act_12",
+      "qualified": "WilsonMillion.pilot_cal_3_act_12",
+      "line": 214,
+      "kind": "calibration_candidate",
+      "family": 8,
+      "action": 12,
+      "statement_sha256": "2bfc087b4b869f132e117d1085dcca6066969f2023374ca2a0665fb3c0c6ab87",
+      "axiom_print_found": true,
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "local_error_or_warning_lines": [
+        "214"
+      ],
+      "pass": false
+    },
+    {
+      "name": "pilot_cal_3_act_13",
+      "qualified": "WilsonMillion.pilot_cal_3_act_13",
+      "line": 216,
+      "kind": "calibration_candidate",
+      "family": 8,
+      "action": 13,
+      "statement_sha256": "2bfc087b4b869f132e117d1085dcca6066969f2023374ca2a0665fb3c0c6ab87",
+      "axiom_print_found": true,
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "local_error_or_warning_lines": [
+        "216"
+      ],
+      "pass": false
+    },
+    {
+      "name": "pilot_cal_3_act_14",
+      "qualified": "WilsonMillion.pilot_cal_3_act_14",
+      "line": 218,
+      "kind": "calibration_candidate",
+      "family": 8,
+      "action": 14,
+      "statement_sha256": "2bfc087b4b869f132e117d1085dcca6066969f2023374ca2a0665fb3c0c6ab87",
+      "axiom_print_found": true,
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "local_error_or_warning_lines": [
+        "218"
+      ],
+      "pass": false
+    },
+    {
+      "name": "pilot_cal_3_act_15",
+      "qualified": "WilsonMillion.pilot_cal_3_act_15",
+      "line": 220,
+      "kind": "calibration_candidate",
+      "family": 8,
+      "action": 15,
+      "statement_sha256": "2bfc087b4b869f132e117d1085dcca6066969f2023374ca2a0665fb3c0c6ab87",
+      "axiom_print_found": true,
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "local_error_or_warning_lines": [
+        "220"
+      ],
+      "pass": false
+    },
+    {
+      "name": "pilot_cal_3_act_16",
+      "qualified": "WilsonMillion.pilot_cal_3_act_16",
+      "line": 222,
+      "kind": "calibration_candidate",
+      "family": 8,
+      "action": 16,
+      "statement_sha256": "2bfc087b4b869f132e117d1085dcca6066969f2023374ca2a0665fb3c0c6ab87",
+      "axiom_print_found": true,
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "local_error_or_warning_lines": [
+        "222"
+      ],
+      "pass": false
+    },
+    {
+      "name": "pilot_cal_3_act_17",
+      "qualified": "WilsonMillion.pilot_cal_3_act_17",
+      "line": 224,
+      "kind": "calibration_candidate",
+      "family": 8,
+      "action": 17,
+      "statement_sha256": "2bfc087b4b869f132e117d1085dcca6066969f2023374ca2a0665fb3c0c6ab87",
+      "axiom_print_found": true,
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "local_error_or_warning_lines": [
+        "224"
+      ],
+      "pass": false
+    },
+    {
+      "name": "pilot_cal_4_act_0",
+      "qualified": "WilsonMillion.pilot_cal_4_act_0",
+      "line": 226,
+      "kind": "calibration_candidate",
+      "family": 14,
+      "action": 0,
+      "statement_sha256": "f512af0db5cdaa3084f901ef08cae813bf8d5c6658ac847134785b75dcce08f5",
+      "axiom_print_found": true,
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "local_error_or_warning_lines": [
+        "226"
+      ],
+      "pass": false
+    },
+    {
+      "name": "pilot_cal_4_act_1",
+      "qualified": "WilsonMillion.pilot_cal_4_act_1",
+      "line": 228,
+      "kind": "calibration_candidate",
+      "family": 14,
+      "action": 1,
+      "statement_sha256": "f512af0db5cdaa3084f901ef08cae813bf8d5c6658ac847134785b75dcce08f5",
+      "axiom_print_found": true,
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "local_error_or_warning_lines": [
+        "228"
+      ],
+      "pass": false
+    },
+    {
+      "name": "pilot_cal_4_act_2",
+      "qualified": "WilsonMillion.pilot_cal_4_act_2",
+      "line": 230,
+      "kind": "calibration_candidate",
+      "family": 14,
+      "action": 2,
+      "statement_sha256": "f512af0db5cdaa3084f901ef08cae813bf8d5c6658ac847134785b75dcce08f5",
+      "axiom_print_found": true,
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "local_error_or_warning_lines": [
+        "230"
+      ],
+      "pass": false
+    },
+    {
+      "name": "pilot_cal_4_act_3",
+      "qualified": "WilsonMillion.pilot_cal_4_act_3",
+      "line": 232,
+      "kind": "calibration_candidate",
+      "family": 14,
+      "action": 3,
+      "statement_sha256": "f512af0db5cdaa3084f901ef08cae813bf8d5c6658ac847134785b75dcce08f5",
+      "axiom_print_found": true,
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "local_error_or_warning_lines": [
+        "232"
+      ],
+      "pass": false
+    },
+    {
+      "name": "pilot_cal_4_act_4",
+      "qualified": "WilsonMillion.pilot_cal_4_act_4",
+      "line": 234,
+      "kind": "calibration_candidate",
+      "family": 14,
+      "action": 4,
+      "statement_sha256": "f512af0db5cdaa3084f901ef08cae813bf8d5c6658ac847134785b75dcce08f5",
+      "axiom_print_found": true,
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "local_error_or_warning_lines": [
+        "234"
+      ],
+      "pass": false
+    },
+    {
+      "name": "pilot_cal_4_act_5",
+      "qualified": "WilsonMillion.pilot_cal_4_act_5",
+      "line": 236,
+      "kind": "calibration_candidate",
+      "family": 14,
+      "action": 5,
+      "statement_sha256": "f512af0db5cdaa3084f901ef08cae813bf8d5c6658ac847134785b75dcce08f5",
+      "axiom_print_found": true,
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "local_error_or_warning_lines": [
+        "236"
+      ],
+      "pass": false
+    },
+    {
+      "name": "pilot_cal_4_act_6",
+      "qualified": "WilsonMillion.pilot_cal_4_act_6",
+      "line": 238,
+      "kind": "calibration_candidate",
+      "family": 14,
+      "action": 6,
+      "statement_sha256": "f512af0db5cdaa3084f901ef08cae813bf8d5c6658ac847134785b75dcce08f5",
+      "axiom_print_found": true,
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "local_error_or_warning_lines": [
+        "238",
+        "238",
+        "238"
+      ],
+      "pass": false
+    },
+    {
+      "name": "pilot_cal_4_act_7",
+      "qualified": "WilsonMillion.pilot_cal_4_act_7",
+      "line": 240,
+      "kind": "calibration_candidate",
+      "family": 14,
+      "action": 7,
+      "statement_sha256": "f512af0db5cdaa3084f901ef08cae813bf8d5c6658ac847134785b75dcce08f5",
+      "axiom_print_found": true,
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "local_error_or_warning_lines": [
+        "240",
+        "240",
+        "240"
+      ],
+      "pass": false
+    },
+    {
+      "name": "pilot_cal_4_act_8",
+      "qualified": "WilsonMillion.pilot_cal_4_act_8",
+      "line": 242,
+      "kind": "calibration_candidate",
+      "family": 14,
+      "action": 8,
+      "statement_sha256": "f512af0db5cdaa3084f901ef08cae813bf8d5c6658ac847134785b75dcce08f5",
+      "axiom_print_found": true,
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "local_error_or_warning_lines": [
+        "242",
+        "242"
+      ],
+      "pass": false
+    },
+    {
+      "name": "pilot_cal_4_act_9",
+      "qualified": "WilsonMillion.pilot_cal_4_act_9",
+      "line": 244,
+      "kind": "calibration_candidate",
+      "family": 14,
+      "action": 9,
+      "statement_sha256": "f512af0db5cdaa3084f901ef08cae813bf8d5c6658ac847134785b75dcce08f5",
+      "axiom_print_found": true,
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "local_error_or_warning_lines": [
+        "244"
+      ],
+      "pass": false
+    },
+    {
+      "name": "pilot_cal_4_act_10",
+      "qualified": "WilsonMillion.pilot_cal_4_act_10",
+      "line": 246,
+      "kind": "calibration_candidate",
+      "family": 14,
+      "action": 10,
+      "statement_sha256": "f512af0db5cdaa3084f901ef08cae813bf8d5c6658ac847134785b75dcce08f5",
+      "axiom_print_found": true,
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "local_error_or_warning_lines": [
+        "246",
+        "246"
+      ],
+      "pass": false
+    },
+    {
+      "name": "pilot_cal_4_act_11",
+      "qualified": "WilsonMillion.pilot_cal_4_act_11",
+      "line": 248,
+      "kind": "calibration_candidate",
+      "family": 14,
+      "action": 11,
+      "statement_sha256": "f512af0db5cdaa3084f901ef08cae813bf8d5c6658ac847134785b75dcce08f5",
+      "axiom_print_found": true,
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "local_error_or_warning_lines": [
+        "248"
+      ],
+      "pass": false
+    },
+    {
+      "name": "pilot_cal_4_act_12",
+      "qualified": "WilsonMillion.pilot_cal_4_act_12",
+      "line": 250,
+      "kind": "calibration_candidate",
+      "family": 14,
+      "action": 12,
+      "statement_sha256": "f512af0db5cdaa3084f901ef08cae813bf8d5c6658ac847134785b75dcce08f5",
+      "axiom_print_found": true,
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "local_error_or_warning_lines": [
+        "250"
+      ],
+      "pass": false
+    },
+    {
+      "name": "pilot_cal_4_act_13",
+      "qualified": "WilsonMillion.pilot_cal_4_act_13",
+      "line": 252,
+      "kind": "calibration_candidate",
+      "family": 14,
+      "action": 13,
+      "statement_sha256": "f512af0db5cdaa3084f901ef08cae813bf8d5c6658ac847134785b75dcce08f5",
+      "axiom_print_found": true,
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "local_error_or_warning_lines": [
+        "252"
+      ],
+      "pass": false
+    },
+    {
+      "name": "pilot_cal_4_act_14",
+      "qualified": "WilsonMillion.pilot_cal_4_act_14",
+      "line": 254,
+      "kind": "calibration_candidate",
+      "family": 14,
+      "action": 14,
+      "statement_sha256": "f512af0db5cdaa3084f901ef08cae813bf8d5c6658ac847134785b75dcce08f5",
+      "axiom_print_found": true,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "local_error_or_warning_lines": [],
+      "pass": true
+    },
+    {
+      "name": "pilot_cal_4_act_15",
+      "qualified": "WilsonMillion.pilot_cal_4_act_15",
+      "line": 256,
+      "kind": "calibration_candidate",
+      "family": 14,
+      "action": 15,
+      "statement_sha256": "f512af0db5cdaa3084f901ef08cae813bf8d5c6658ac847134785b75dcce08f5",
+      "axiom_print_found": true,
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "local_error_or_warning_lines": [
+        "256",
+        "256",
+        "256"
+      ],
+      "pass": false
+    },
+    {
+      "name": "pilot_cal_4_act_16",
+      "qualified": "WilsonMillion.pilot_cal_4_act_16",
+      "line": 258,
+      "kind": "calibration_candidate",
+      "family": 14,
+      "action": 16,
+      "statement_sha256": "f512af0db5cdaa3084f901ef08cae813bf8d5c6658ac847134785b75dcce08f5",
+      "axiom_print_found": true,
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "local_error_or_warning_lines": [
+        "258"
+      ],
+      "pass": false
+    },
+    {
+      "name": "pilot_cal_4_act_17",
+      "qualified": "WilsonMillion.pilot_cal_4_act_17",
+      "line": 260,
+      "kind": "calibration_candidate",
+      "family": 14,
+      "action": 17,
+      "statement_sha256": "f512af0db5cdaa3084f901ef08cae813bf8d5c6658ac847134785b75dcce08f5",
+      "axiom_print_found": true,
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "local_error_or_warning_lines": [
+        "260"
+      ],
+      "pass": false
+    },
+    {
+      "name": "pilot_cal_5_act_0",
+      "qualified": "WilsonMillion.pilot_cal_5_act_0",
+      "line": 262,
+      "kind": "calibration_candidate",
+      "family": 17,
+      "action": 0,
+      "statement_sha256": "c6dc6b411278f1292e1914b35de5ad90a67cc49123572431f91f93e77f6478e1",
+      "axiom_print_found": true,
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "local_error_or_warning_lines": [
+        "262"
+      ],
+      "pass": false
+    },
+    {
+      "name": "pilot_cal_5_act_1",
+      "qualified": "WilsonMillion.pilot_cal_5_act_1",
+      "line": 264,
+      "kind": "calibration_candidate",
+      "family": 17,
+      "action": 1,
+      "statement_sha256": "c6dc6b411278f1292e1914b35de5ad90a67cc49123572431f91f93e77f6478e1",
+      "axiom_print_found": true,
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "local_error_or_warning_lines": [
+        "264"
+      ],
+      "pass": false
+    },
+    {
+      "name": "pilot_cal_5_act_2",
+      "qualified": "WilsonMillion.pilot_cal_5_act_2",
+      "line": 266,
+      "kind": "calibration_candidate",
+      "family": 17,
+      "action": 2,
+      "statement_sha256": "c6dc6b411278f1292e1914b35de5ad90a67cc49123572431f91f93e77f6478e1",
+      "axiom_print_found": true,
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "local_error_or_warning_lines": [
+        "266"
+      ],
+      "pass": false
+    },
+    {
+      "name": "pilot_cal_5_act_3",
+      "qualified": "WilsonMillion.pilot_cal_5_act_3",
+      "line": 268,
+      "kind": "calibration_candidate",
+      "family": 17,
+      "action": 3,
+      "statement_sha256": "c6dc6b411278f1292e1914b35de5ad90a67cc49123572431f91f93e77f6478e1",
+      "axiom_print_found": true,
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "local_error_or_warning_lines": [
+        "268"
+      ],
+      "pass": false
+    },
+    {
+      "name": "pilot_cal_5_act_4",
+      "qualified": "WilsonMillion.pilot_cal_5_act_4",
+      "line": 270,
+      "kind": "calibration_candidate",
+      "family": 17,
+      "action": 4,
+      "statement_sha256": "c6dc6b411278f1292e1914b35de5ad90a67cc49123572431f91f93e77f6478e1",
+      "axiom_print_found": true,
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "local_error_or_warning_lines": [
+        "270"
+      ],
+      "pass": false
+    },
+    {
+      "name": "pilot_cal_5_act_5",
+      "qualified": "WilsonMillion.pilot_cal_5_act_5",
+      "line": 272,
+      "kind": "calibration_candidate",
+      "family": 17,
+      "action": 5,
+      "statement_sha256": "c6dc6b411278f1292e1914b35de5ad90a67cc49123572431f91f93e77f6478e1",
+      "axiom_print_found": true,
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "local_error_or_warning_lines": [
+        "272"
+      ],
+      "pass": false
+    },
+    {
+      "name": "pilot_cal_5_act_6",
+      "qualified": "WilsonMillion.pilot_cal_5_act_6",
+      "line": 274,
+      "kind": "calibration_candidate",
+      "family": 17,
+      "action": 6,
+      "statement_sha256": "c6dc6b411278f1292e1914b35de5ad90a67cc49123572431f91f93e77f6478e1",
+      "axiom_print_found": true,
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "local_error_or_warning_lines": [
+        "274",
+        "274",
+        "274"
+      ],
+      "pass": false
+    },
+    {
+      "name": "pilot_cal_5_act_7",
+      "qualified": "WilsonMillion.pilot_cal_5_act_7",
+      "line": 276,
+      "kind": "calibration_candidate",
+      "family": 17,
+      "action": 7,
+      "statement_sha256": "c6dc6b411278f1292e1914b35de5ad90a67cc49123572431f91f93e77f6478e1",
+      "axiom_print_found": true,
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "local_error_or_warning_lines": [
+        "276",
+        "276"
+      ],
+      "pass": false
+    },
+    {
+      "name": "pilot_cal_5_act_8",
+      "qualified": "WilsonMillion.pilot_cal_5_act_8",
+      "line": 278,
+      "kind": "calibration_candidate",
+      "family": 17,
+      "action": 8,
+      "statement_sha256": "c6dc6b411278f1292e1914b35de5ad90a67cc49123572431f91f93e77f6478e1",
+      "axiom_print_found": true,
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "local_error_or_warning_lines": [
+        "278",
+        "278"
+      ],
+      "pass": false
+    },
+    {
+      "name": "pilot_cal_5_act_9",
+      "qualified": "WilsonMillion.pilot_cal_5_act_9",
+      "line": 280,
+      "kind": "calibration_candidate",
+      "family": 17,
+      "action": 9,
+      "statement_sha256": "c6dc6b411278f1292e1914b35de5ad90a67cc49123572431f91f93e77f6478e1",
+      "axiom_print_found": true,
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "local_error_or_warning_lines": [
+        "280"
+      ],
+      "pass": false
+    },
+    {
+      "name": "pilot_cal_5_act_10",
+      "qualified": "WilsonMillion.pilot_cal_5_act_10",
+      "line": 282,
+      "kind": "calibration_candidate",
+      "family": 17,
+      "action": 10,
+      "statement_sha256": "c6dc6b411278f1292e1914b35de5ad90a67cc49123572431f91f93e77f6478e1",
+      "axiom_print_found": true,
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "local_error_or_warning_lines": [
+        "282",
+        "282"
+      ],
+      "pass": false
+    },
+    {
+      "name": "pilot_cal_5_act_11",
+      "qualified": "WilsonMillion.pilot_cal_5_act_11",
+      "line": 284,
+      "kind": "calibration_candidate",
+      "family": 17,
+      "action": 11,
+      "statement_sha256": "c6dc6b411278f1292e1914b35de5ad90a67cc49123572431f91f93e77f6478e1",
+      "axiom_print_found": true,
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "local_error_or_warning_lines": [
+        "284"
+      ],
+      "pass": false
+    },
+    {
+      "name": "pilot_cal_5_act_12",
+      "qualified": "WilsonMillion.pilot_cal_5_act_12",
+      "line": 286,
+      "kind": "calibration_candidate",
+      "family": 17,
+      "action": 12,
+      "statement_sha256": "c6dc6b411278f1292e1914b35de5ad90a67cc49123572431f91f93e77f6478e1",
+      "axiom_print_found": true,
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "local_error_or_warning_lines": [
+        "286"
+      ],
+      "pass": false
+    },
+    {
+      "name": "pilot_cal_5_act_13",
+      "qualified": "WilsonMillion.pilot_cal_5_act_13",
+      "line": 288,
+      "kind": "calibration_candidate",
+      "family": 17,
+      "action": 13,
+      "statement_sha256": "c6dc6b411278f1292e1914b35de5ad90a67cc49123572431f91f93e77f6478e1",
+      "axiom_print_found": true,
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "local_error_or_warning_lines": [
+        "288"
+      ],
+      "pass": false
+    },
+    {
+      "name": "pilot_cal_5_act_14",
+      "qualified": "WilsonMillion.pilot_cal_5_act_14",
+      "line": 290,
+      "kind": "calibration_candidate",
+      "family": 17,
+      "action": 14,
+      "statement_sha256": "c6dc6b411278f1292e1914b35de5ad90a67cc49123572431f91f93e77f6478e1",
+      "axiom_print_found": true,
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "local_error_or_warning_lines": [
+        "290"
+      ],
+      "pass": false
+    },
+    {
+      "name": "pilot_cal_5_act_15",
+      "qualified": "WilsonMillion.pilot_cal_5_act_15",
+      "line": 292,
+      "kind": "calibration_candidate",
+      "family": 17,
+      "action": 15,
+      "statement_sha256": "c6dc6b411278f1292e1914b35de5ad90a67cc49123572431f91f93e77f6478e1",
+      "axiom_print_found": true,
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "local_error_or_warning_lines": [
+        "292",
+        "292",
+        "292"
+      ],
+      "pass": false
+    },
+    {
+      "name": "pilot_cal_5_act_16",
+      "qualified": "WilsonMillion.pilot_cal_5_act_16",
+      "line": 294,
+      "kind": "calibration_candidate",
+      "family": 17,
+      "action": 16,
+      "statement_sha256": "c6dc6b411278f1292e1914b35de5ad90a67cc49123572431f91f93e77f6478e1",
+      "axiom_print_found": true,
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "local_error_or_warning_lines": [
+        "294",
+        "294"
+      ],
+      "pass": false
+    },
+    {
+      "name": "pilot_cal_5_act_17",
+      "qualified": "WilsonMillion.pilot_cal_5_act_17",
+      "line": 296,
+      "kind": "calibration_candidate",
+      "family": 17,
+      "action": 17,
+      "statement_sha256": "c6dc6b411278f1292e1914b35de5ad90a67cc49123572431f91f93e77f6478e1",
+      "axiom_print_found": true,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "local_error_or_warning_lines": [],
+      "pass": true
+    }
+  ]
+}

@@ -1,0 +1,1083 @@
+{
+  "router": "metadata actual-within-cell source -> specialist, all others general; fixed top2 fallback only for original six and new minorization family; no labels at routing",
+  "general_sha256": "ef7a39b624a7631b07d8b846e02739ce48b1ad9c42c96dc750fac678b8675805",
+  "special_sha256": "a04ab88b5892d9f4ae7d806e71ae537685d57637344750af4cd742b65432fa4e",
+  "new": [
+    {
+      "name": "fresh_A_0_15000001",
+      "branch": "A",
+      "shape": 0,
+      "n": 15000001,
+      "label": 18,
+      "statement": "∀ e : ℝ, 0<e → (∀ i, 0<AM mass i → AM mass i≤(15000002/30000006:ℝ) → e * AM mass i * (1-AM mass i)≤AF flow i) → Rate mass flow (15000002/30000006:ℝ) (e*(1-(15000002/30000006:ℝ)))",
+      "source": "archive-general/A",
+      "candidates": [
+        18
+      ]
+    },
+    {
+      "name": "fresh_A_1_15001002",
+      "branch": "A",
+      "shape": 1,
+      "n": 15001002,
+      "label": 18,
+      "statement": "∀ e : ℝ, 0<e → (∀ i, 0<AM mass i → AM mass i≤(15001003/30002008:ℝ) → (1-AM mass i)*e*AM mass i≤AF flow i) → Rate mass flow (15001003/30002008:ℝ) (e*(1-(15001003/30002008:ℝ)))",
+      "source": "archive-general/A",
+      "candidates": [
+        18
+      ]
+    },
+    {
+      "name": "fresh_A_2_15002003",
+      "branch": "A",
+      "shape": 2,
+      "n": 15002003,
+      "label": 18,
+      "statement": "∀ e : ℝ, 0<e → (∀ i, 0<AM mass i → AM mass i≤(15002004/30004010:ℝ) → e*(AM mass i-(AM mass i)^2)≤AF flow i) → Rate mass flow (15002004/30004010:ℝ) (e*(1-(15002004/30004010:ℝ)))",
+      "source": "archive-general/A",
+      "candidates": [
+        18
+      ]
+    },
+    {
+      "name": "fresh_A_3_15003004",
+      "branch": "A",
+      "shape": 3,
+      "n": 15003004,
+      "label": 19,
+      "statement": "∀ c d : ℝ, d<c → Rate mass ref (15003005/30006012:ℝ) c → (∀ i, 0<AM mass i → AM mass i≤(15003005/30006012:ℝ) → AF ref i - d*AM mass i ≤ AF flow i) → 0<c-d ∧ Rate mass flow (15003005/30006012:ℝ) (c-d)",
+      "source": "archive-general/A",
+      "candidates": [
+        19
+      ]
+    },
+    {
+      "name": "fresh_A_4_15004005",
+      "branch": "A",
+      "shape": 4,
+      "n": 15004005,
+      "label": 19,
+      "statement": "∀ c d : ℝ, d<c → Rate mass ref (15004006/30008014:ℝ) c → (∀ i, 0<AM mass i → AM mass i≤(15004006/30008014:ℝ) → AF ref i ≤ AF flow i + d*AM mass i) → 0<c-d ∧ Rate mass flow (15004006/30008014:ℝ) (c-d)",
+      "source": "archive-general/A",
+      "candidates": [
+        19
+      ]
+    },
+    {
+      "name": "fresh_A_5_15005006",
+      "branch": "A",
+      "shape": 5,
+      "n": 15005006,
+      "label": 19,
+      "statement": "∀ c d : ℝ, d<c → Rate mass ref (15005007/30010016:ℝ) c → (∀ i, 0<AM mass i → AM mass i≤(15005007/30010016:ℝ) → AF flow i + d*AM mass i ≥ AF ref i) → 0<c-d ∧ Rate mass flow (15005007/30010016:ℝ) (c-d)",
+      "source": "archive-general/A",
+      "candidates": [
+        19
+      ]
+    },
+    {
+      "name": "fresh_A_6_15006007",
+      "branch": "A",
+      "shape": 6,
+      "n": 15006007,
+      "label": 20,
+      "statement": "∀ (c:ℝ)(i:I), 0<AM mass i → AM mass i≤(15006008/30012018:ℝ) → AF flow i<c*AM mass i → ¬ Rate mass flow (15006008/30012018:ℝ) c",
+      "source": "archive-general/A",
+      "candidates": [
+        20
+      ]
+    },
+    {
+      "name": "fresh_A_7_15007008",
+      "branch": "A",
+      "shape": 7,
+      "n": 15007008,
+      "label": 20,
+      "statement": "∀ (c:ℝ)(i:I), 0<AM mass i → AM mass i≤(15007009/30014020:ℝ) → c*AM mass i>AF flow i → ¬ Rate mass flow (15007009/30014020:ℝ) c",
+      "source": "archive-general/A",
+      "candidates": [
+        20
+      ]
+    },
+    {
+      "name": "fresh_A_8_15008009",
+      "branch": "A",
+      "shape": 8,
+      "n": 15008009,
+      "label": 21,
+      "statement": "∀ (c:ℝ)(i:I), 0<AM mass i → AM mass i≤(15008010/30016022:ℝ) → AF flow i / AM mass i<c → ¬ Rate mass flow (15008010/30016022:ℝ) c",
+      "source": "archive-general/A",
+      "candidates": [
+        21
+      ]
+    },
+    {
+      "name": "fresh_A_9_15009010",
+      "branch": "A",
+      "shape": 9,
+      "n": 15009010,
+      "label": 22,
+      "statement": "∀ (c:ℝ)(i:I), 0<c → 0<AM mass i → AM mass i≤(15009011/30018024:ℝ) → AF flow i=0 → ¬ Rate mass flow (15009011/30018024:ℝ) c",
+      "source": "archive-general/A",
+      "candidates": [
+        20
+      ]
+    },
+    {
+      "name": "fresh_A_10_15010011",
+      "branch": "A",
+      "shape": 10,
+      "n": 15010011,
+      "label": 23,
+      "statement": "∀ c d:ℝ, d≤c → Rate mass flow (15010012/30020026:ℝ) c → Rate mass flow (15010012/30020026:ℝ) d",
+      "source": "archive-general/A",
+      "candidates": [
+        23
+      ]
+    },
+    {
+      "name": "fresh_A_11_15011012",
+      "branch": "A",
+      "shape": 11,
+      "n": 15011012,
+      "label": 24,
+      "statement": "∀ (c:ℝ)(i:I), 0<AM mass i → AM mass i≤(15011013/30022028:ℝ) → Rate mass flow (15011013/30022028:ℝ) c → c≤AF flow i / AM mass i",
+      "source": "archive-general/A",
+      "candidates": [
+        24
+      ]
+    },
+    {
+      "name": "fresh_A_12_15012013",
+      "branch": "A",
+      "shape": 12,
+      "n": 15012013,
+      "label": 25,
+      "statement": "∀ (V W Q c d E:ℝ), V=W+Q → 0≤Q → 0≤d → d<c → c*V+(15012014/150120150000:ℝ)≤E+d*W+(15012014/150120150000:ℝ) → 0<c-d ∧ (c-d)*V≤E",
+      "source": "archive-general/A",
+      "candidates": [
+        25
+      ]
+    },
+    {
+      "name": "fresh_A_13_15013014",
+      "branch": "A",
+      "shape": 13,
+      "n": 15013014,
+      "label": 26,
+      "statement": "∀ v u:ℝ, v≤(1+(15013015/30026032:ℝ))*u → u≤(1+(15013015/30026032:ℝ))*v → u+v≤(1+(1+(15013015/30026032:ℝ)))*min u v",
+      "source": "archive-general/A",
+      "candidates": [
+        26
+      ]
+    },
+    {
+      "name": "fresh_A_14_15014015",
+      "branch": "A",
+      "shape": 14,
+      "n": 15014015,
+      "label": 27,
+      "statement": "∀ (s:ℝ)(v u:Fin 15014016→ℝ), s≤∑ z,v z → s≤∑ z,u z → (∀ z,v z≤(1+(15014016/30028034:ℝ))*u z) → (∀ z,u z≤(1+(15014016/30028034:ℝ))*v z) → 2*s≤(1+(1+(15014016/30028034:ℝ)))*(∑ z,min (u z) (v z))",
+      "source": "archive-general/A",
+      "candidates": [
+        27
+      ]
+    },
+    {
+      "name": "fresh_A_15_15015016",
+      "branch": "A",
+      "shape": 15,
+      "n": 15015016,
+      "label": 28,
+      "statement": "∀ (z:Fin 15015017)(m:Fin 15015017→ℝ), (∑ j,m j)=0 → (∀ j,0≤m j) → m z=0",
+      "source": "archive-general/A",
+      "candidates": [
+        28
+      ]
+    },
+    {
+      "name": "fresh_A_16_15016017",
+      "branch": "A",
+      "shape": 16,
+      "n": 15016017,
+      "label": 29,
+      "statement": "∀ cap mass total payload:ℝ, 0≤mass → 0≤cap → 0<(15016018/30032038:ℝ) → (15016018/30032038:ℝ)≤total → payload≤cap → mass*(payload/total)≤mass*(cap/(15016018/30032038:ℝ))",
+      "source": "archive-general/A",
+      "candidates": [
+        29
+      ]
+    },
+    {
+      "name": "fresh_A_17_15017018",
+      "branch": "A",
+      "shape": 17,
+      "n": 15017018,
+      "label": 30,
+      "statement": "∀ (load weight budget:Fin 15017019→ℝ), (∀ e,0≤weight e) → (∀ e,load e≤(1+(15017019/30034040:ℝ))*budget e) → (∑ e,weight e*load e)≤(1+(15017019/30034040:ℝ))*(∑ e,weight e*budget e)",
+      "source": "archive-general/A",
+      "candidates": [
+        30
+      ]
+    },
+    {
+      "name": "fresh_A_18_15018019",
+      "branch": "A",
+      "shape": 18,
+      "n": 15018019,
+      "label": 31,
+      "statement": "∀ (r m l w:Fin 15018020→ℝ), (∀ z,0≤w z) → (∑ z,w z*(l z-r z)^2)≤2*(∑ z,w z*((l z-m z)^2+(m z-r z)^2))",
+      "source": "archive-general/A",
+      "candidates": [
+        31
+      ]
+    },
+    {
+      "name": "fresh_A_19_15019020",
+      "branch": "A",
+      "shape": 19,
+      "n": 15019020,
+      "label": 32,
+      "statement": "∀ (i:I)(G:Finset I), 0≤(15019021/30038044:ℝ) → ENNReal.ofReal (15019021/30038044:ℝ) * π (C.cell i) ≤ ∫⁻ x in C.cell i, K x (NeoWilsonDoobEscape.cellUnion C G) ∂π → (15019021/30038044:ℝ)≤∑ j ∈ G,C.projected K i j",
+      "source": "archive-general/A",
+      "candidates": [
+        32
+      ]
+    },
+    {
+      "name": "fresh_A_20_15020021",
+      "branch": "A",
+      "shape": 20,
+      "n": 15020021,
+      "label": 33,
+      "statement": "∀ (i:I)(G:Finset I), 0≤(15020022/30040046:ℝ) → (∀ᵐ x ∂π.restrict (C.cell i), ENNReal.ofReal (15020022/30040046:ℝ) ≤ K x (NeoWilsonDoobEscape.cellUnion C G)) → (15020022/30040046:ℝ)≤∑ j ∈ G,C.projected K i j",
+      "source": "archive-general/A",
+      "candidates": [
+        33
+      ]
+    },
+    {
+      "name": "fresh_A_21_15021022",
+      "branch": "A",
+      "shape": 21,
+      "n": 15021022,
+      "label": 34,
+      "statement": "∀ (f:X→ℝ)(e l:I→ℝ), 0<(15021023/30042048:ℝ) → (∀ i,(15021023/30042048:ℝ)≤l i) → (∀ i,YM.Variance.variance (C.law i) f ≤ (l i)⁻¹*e i) → (15021023/30042048:ℝ)*C.within f≤∑ i,C.mass i*e i",
+      "source": "archive-general/A",
+      "candidates": [
+        34
+      ]
+    },
+    {
+      "name": "fresh_B_0_15100001",
+      "branch": "B",
+      "shape": 0,
+      "n": 15100001,
+      "label": 35,
+      "statement": "∀ w eig r C:ℝ, 0<w+(15100002/30200006:ℝ) → 0≤r → (∀ n:ℕ,(w+(15100002/30200006:ℝ))*eig^n≤C*r^n) → eig≤r",
+      "source": "archive-general/B",
+      "candidates": [
+        35
+      ]
+    },
+    {
+      "name": "fresh_B_1_15101002",
+      "branch": "B",
+      "shape": 1,
+      "n": 15101002,
+      "label": 36,
+      "statement": "∀ w eig r C:ℝ, 0<w+(15101003/30202008:ℝ) → 0≤r → (∀ᶠ n:ℕ in atTop,(w+(15101003/30202008:ℝ))*eig^n≤C*r^n) → eig≤r",
+      "source": "archive-general/B",
+      "candidates": [
+        36
+      ]
+    },
+    {
+      "name": "fresh_B_2_15102003",
+      "branch": "B",
+      "shape": 2,
+      "n": 15102003,
+      "label": 37,
+      "statement": "∀ (w eig:Fin 15102004→ℝ)(r C:ℝ), (∀ i,0≤w i) → (∀ i,0≤eig i) → 0≤r → (∀ n:ℕ,(∑ i,w i*(eig i)^n)≤C*r^n) → ∀ i,0<w i→eig i≤r",
+      "source": "archive-general/B",
+      "candidates": [
+        37
+      ]
+    },
+    {
+      "name": "fresh_B_3_15103004",
+      "branch": "B",
+      "shape": 3,
+      "n": 15103004,
+      "label": 38,
+      "statement": "∀ (w eig:Fin 15103005→ℝ)(r:ℝ), (∀ i,0≤w i) → (∀ i,0≤eig i) → 0≤r → (∀ i,0<w i→eig i≤r) → ∀ n:ℕ,(∑ i,w i*(eig i)^n)≤(∑ i,w i)*r^n",
+      "source": "archive-general/B",
+      "candidates": [
+        38
+      ]
+    },
+    {
+      "name": "fresh_B_4_15104005",
+      "branch": "B",
+      "shape": 4,
+      "n": 15104005,
+      "label": 39,
+      "statement": "∀ (w eig:Fin 15104006→ℝ)(r:ℝ), (∀ i,0≤w i) → (∀ i,0≤eig i) → 0≤r → ((∃ C:ℝ,∀ n:ℕ,(∑ i,w i*(eig i)^n)≤C*r^n) ↔ (∀ i,0<w i→eig i≤r))",
+      "source": "archive-general/B",
+      "candidates": [
+        39
+      ]
+    },
+    {
+      "name": "fresh_B_5_15105006",
+      "branch": "B",
+      "shape": 5,
+      "n": 15105006,
+      "label": 40,
+      "statement": "∀ (w E:Fin 15105007→ℝ)(a m:ℝ), 0<a → (∀ i,0≤w i) → ((∃ C:ℝ,∀ n:ℕ,(∑ i,w i*Real.exp ((n:ℝ)*(-(2*a*E i))))≤C*Real.exp ((n:ℝ)*(-(2*a*m)))) ↔ (∀ i,0<w i→m≤E i))",
+      "source": "archive-general/B",
+      "candidates": [
+        40
+      ]
+    },
+    {
+      "name": "fresh_B_6_15106007",
+      "branch": "B",
+      "shape": 6,
+      "n": 15106007,
+      "label": 41,
+      "statement": "∀ a b C:ℝ, 0≤a → a<1 → 0≤b → (1-a)*C≤b+(15106008/30212018:ℝ) → C≤(b+(15106008/30212018:ℝ))/(1-a)",
+      "source": "archive-general/B",
+      "candidates": [
+        41
+      ]
+    },
+    {
+      "name": "fresh_B_7_15107008",
+      "branch": "B",
+      "shape": 7,
+      "n": 15107008,
+      "label": 42,
+      "statement": "∀ a b:ℝ, 0≤a → 0≤b → a≤(15107009/30214020:ℝ) → b<1 → a*b<1",
+      "source": "archive-general/B",
+      "candidates": [
+        42
+      ]
+    },
+    {
+      "name": "fresh_B_8_15108009",
+      "branch": "B",
+      "shape": 8,
+      "n": 15108009,
+      "label": 43,
+      "statement": "∀ a m h:ℝ, 0<a → m+(15108010/30216022:ℝ)≤h → Real.exp (-(2*a*h))≤Real.exp (-(2*a*(m+(15108010/30216022:ℝ))))",
+      "source": "archive-general/B",
+      "candidates": [
+        43
+      ]
+    },
+    {
+      "name": "fresh_B_9_15109010",
+      "branch": "B",
+      "shape": 9,
+      "n": 15109010,
+      "label": 44,
+      "statement": "∀ l e:ℝ, 0<l → 0≤e → e<l/(l+18+(15109011/30218024:ℝ)) → 0<(1-e)*l-(18+(15109011/30218024:ℝ))*e",
+      "source": "archive-general/B",
+      "candidates": [
+        44
+      ]
+    },
+    {
+      "name": "fresh_B_10_15110011",
+      "branch": "B",
+      "shape": 10,
+      "n": 15110011,
+      "label": 45,
+      "statement": "∀ p α s k:ℝ, p≤α*s+(1-α) → α*s≤k → 0≤(15110012/30220026:ℝ) → p-1+α≤k+(15110012/30220026:ℝ)",
+      "source": "archive-general/B",
+      "candidates": [
+        45
+      ]
+    },
+    {
+      "name": "fresh_B_11_15111012",
+      "branch": "B",
+      "shape": 11,
+      "n": 15111012,
+      "label": 46,
+      "statement": "∀ (x y C D r:ℝ)(n:ℕ), x≤C*r^n → y≤D*r^n → x+y≤(C+D)*r^n+(15111013/30222028:ℝ)",
+      "source": "archive-general/B",
+      "candidates": [
+        46
+      ]
+    },
+    {
+      "name": "fresh_C_0_15150001",
+      "branch": "C",
+      "shape": 0,
+      "n": 15150001,
+      "label": 47,
+      "statement": "∀ (i:I)(G:Finset I), (15150002/30300006:ℝ)*(C.mass i*(∑ j ∈ G,C.projected K i j)) = (15150002/30300006:ℝ)*(π ⊗ₘ K).real (C.cell i ×ˢ NeoWilsonDoobEscape.cellUnion C G)",
+      "source": "archive-general/C",
+      "candidates": [
+        47
+      ]
+    },
+    {
+      "name": "fresh_C_1_15151002",
+      "branch": "C",
+      "shape": 1,
+      "n": 15151002,
+      "label": 48,
+      "statement": "∀ (i:I)(G:Finset I), (15151003/30302008:ℝ)*(∑ j ∈ G,C.projected K i j) = (15151003/30302008:ℝ)*((∫⁻ x in C.cell i,K x (NeoWilsonDoobEscape.cellUnion C G) ∂π).toReal/C.mass i)",
+      "source": "archive-general/C",
+      "candidates": [
+        48
+      ]
+    },
+    {
+      "name": "fresh_C_2_15152003",
+      "branch": "C",
+      "shape": 2,
+      "n": 15152003,
+      "label": 49,
+      "statement": "∀ (w e:Fin 15152004→ℝ), (∀ j,0≤w j) → (∑ j,w j)=1 → (∀ j,0≤e j) → 0<(15152004/30304010:ℝ) → (∑ j,w j*e j)≤(15152004/60608020:ℝ) → 1-(15152004/60608020:ℝ)/(15152004/30304010:ℝ)≤∑ j ∈ NeoWilsonDoobEscape.goodCells e (15152004/30304010:ℝ),w j",
+      "source": "archive-general/C",
+      "candidates": [
+        49
+      ]
+    },
+    {
+      "name": "fresh_C_3_15153004",
+      "branch": "C",
+      "shape": 3,
+      "n": 15153004,
+      "label": 50,
+      "statement": "∀ (e:I→ℝ), (∀ j,0≤e j) → 0<(15153005/30306012:ℝ) → (∑ j,C.mass j*e j)≤(15153005/60612024:ℝ) → 1-(15153005/60612024:ℝ)/(15153005/30306012:ℝ)≤∑ j ∈ NeoWilsonDoobEscape.goodCells e (15153005/30306012:ℝ),C.mass j",
+      "source": "archive-general/C",
+      "candidates": [
+        50
+      ]
+    },
+    {
+      "name": "fresh_C_4_15154005",
+      "branch": "C",
+      "shape": 4,
+      "n": 15154005,
+      "label": 51,
+      "statement": "∀ (_sym:(π ⊗ₘ K).map Prod.swap=π ⊗ₘ K)(i:I)(e:I→ℝ), (∀ j,0≤e j) → 0<(15154006/30308014:ℝ) → (∑ j,C.projected K i j*e j)≤(15154006/60616028:ℝ) → 1-(15154006/60616028:ℝ)/(15154006/30308014:ℝ)≤∑ j ∈ NeoWilsonDoobEscape.goodCells e (15154006/30308014:ℝ),C.projected K i j",
+      "source": "archive-general/C",
+      "candidates": [
+        51
+      ]
+    },
+    {
+      "name": "fresh_C_5_15155006",
+      "branch": "C",
+      "shape": 5,
+      "n": 15155006,
+      "label": 52,
+      "statement": "∀ a m E:ℝ, 0<a → Real.exp (-a*E)≤Real.exp (-a*(m+(15155007/30310016:ℝ))) → m+(15155007/30310016:ℝ)≤E",
+      "source": "archive-general/C",
+      "candidates": [
+        52
+      ]
+    },
+    {
+      "name": "fresh_C_6_15156007",
+      "branch": "C",
+      "shape": 6,
+      "n": 15156007,
+      "label": 53,
+      "statement": "∀ a g m:ℝ, 0<a → a*(m+(15156008/30312018:ℝ))≤g → m+(15156008/30312018:ℝ)≤g/a",
+      "source": "archive-general/C",
+      "candidates": [
+        53
+      ]
+    },
+    {
+      "name": "fresh_C_7_15157008",
+      "branch": "C",
+      "shape": 7,
+      "n": 15157008,
+      "label": 54,
+      "statement": "∀ a b m:ℝ, 0≤a → 0≤b → Real.exp (-a*(m+(15157009/30314020:ℝ)))*Real.exp (-b*(m+(15157009/30314020:ℝ)))=Real.exp (-(a+b)*(m+(15157009/30314020:ℝ)))",
+      "source": "archive-general/C",
+      "candidates": [
+        54
+      ]
+    },
+    {
+      "name": "fresh_C_8_15158009",
+      "branch": "C",
+      "shape": 8,
+      "n": 15158009,
+      "label": 55,
+      "statement": "∀ u v w:ℝ,u≤v+(15158010/30316022:ℝ)→v≤w+(15158010/30316022:ℝ)→u≤w+2*(15158010/30316022:ℝ)",
+      "source": "archive-general/C",
+      "candidates": [
+        55
+      ]
+    },
+    {
+      "name": "fresh_C_9_15159010",
+      "branch": "C",
+      "shape": 9,
+      "n": 15159010,
+      "label": 56,
+      "statement": "∀ x y t:ℝ,x≤(15159011/30318024:ℝ)→(15159011/30318024:ℝ)≤y→0≤t→x*t≤y*t",
+      "source": "archive-general/C",
+      "candidates": [
+        56
+      ]
+    },
+    {
+      "name": "fresh_C_10_15160011",
+      "branch": "C",
+      "shape": 10,
+      "n": 15160011,
+      "label": 57,
+      "statement": "∀ a b c:ℝ,a≤(15160012/30320026:ℝ)→(15160012/30320026:ℝ)≤b→b≤c→a≤c",
+      "source": "archive-general/C",
+      "candidates": [
+        57
+      ]
+    },
+    {
+      "name": "fresh_C_11_15161012",
+      "branch": "C",
+      "shape": 11,
+      "n": 15161012,
+      "label": 58,
+      "statement": "∀ a b c:ℝ,0≤a→b≤c→c≤(15161013/30322028:ℝ)→a*b≤a*(15161013/30322028:ℝ)",
+      "source": "archive-general/C",
+      "candidates": [
+        58
+      ]
+    },
+    {
+      "name": "fresh_W_0_16000001",
+      "branch": "W1",
+      "shape": 0,
+      "n": 16000001,
+      "label": 59,
+      "statement": "∀ E s v q:ℝ,E≤s*v → 0≤v → 0≤q → q*E≤q*(s*v)+(16000002/32000006:ℝ)",
+      "source": "actual-within-cell/1",
+      "candidates": [
+        59
+      ]
+    },
+    {
+      "name": "fresh_W_1_16001002",
+      "branch": "W1",
+      "shape": 1,
+      "n": 16001002,
+      "label": 60,
+      "statement": "∀ a s p:ℝ,0≤(16001003/32002008:ℝ) → a*s≤p → (16001003/32002008:ℝ)*(a*s)≤(16001003/32002008:ℝ)*p",
+      "source": "actual-within-cell/1",
+      "candidates": [
+        60
+      ]
+    },
+    {
+      "name": "fresh_W_2_16002003",
+      "branch": "W1",
+      "shape": 2,
+      "n": 16002003,
+      "label": 61,
+      "statement": "∀ a s p:ℝ,0≤(16002004/32004010:ℝ) → p≤a*s → p*(16002004/32004010:ℝ)≤(a*s)*(16002004/32004010:ℝ)",
+      "source": "actual-within-cell/1",
+      "candidates": [
+        61
+      ]
+    },
+    {
+      "name": "fresh_W_3_16003004",
+      "branch": "W1",
+      "shape": 3,
+      "n": 16003004,
+      "label": 62,
+      "statement": "∀ M v a:ℝ,0<a → 0<v → M*(a*v)≤(16003005/32006012:ℝ) → M≤(16003005/32006012:ℝ)/(a*v)",
+      "source": "actual-within-cell/1",
+      "candidates": [
+        62
+      ]
+    },
+    {
+      "name": "fresh_W_4_16004005",
+      "branch": "W1",
+      "shape": 4,
+      "n": 16004005,
+      "label": 63,
+      "statement": "∀ α M:ℝ,(α+(1-α)*M)-1+(16004006/32008014:ℝ)=(1-α)*(M-1)+(16004006/32008014:ℝ)",
+      "source": "actual-within-cell/1",
+      "candidates": [
+        63
+      ]
+    },
+    {
+      "name": "fresh_W_5_16005006",
+      "branch": "W1",
+      "shape": 5,
+      "n": 16005006,
+      "label": 64,
+      "statement": "∀ (P a:ℝ)(n:ℕ),P≤a^n*(16005007/32010016:ℝ)^n → P≤(a*(16005007/32010016:ℝ))^n",
+      "source": "actual-within-cell/1",
+      "candidates": [
+        64
+      ]
+    },
+    {
+      "name": "fresh_W_6_16006007",
+      "branch": "W1",
+      "shape": 6,
+      "n": 16006007,
+      "label": 65,
+      "statement": "∀ w p u:ℝ,p≤u*w → u*w≤(16006008/32012018:ℝ) → p≤(16006008/32012018:ℝ)",
+      "source": "actual-within-cell/1",
+      "candidates": [
+        65
+      ]
+    },
+    {
+      "name": "fresh_W_7_16007008",
+      "branch": "W1",
+      "shape": 7,
+      "n": 16007008,
+      "label": 66,
+      "statement": "∀ l E s v:ℝ,0<v → (l+(16007009/32014020:ℝ))*v≤E → E≤s*v → l+(16007009/32014020:ℝ)≤s",
+      "source": "actual-within-cell/1",
+      "candidates": [
+        66
+      ]
+    },
+    {
+      "name": "fresh_W_8_16008009",
+      "branch": "W1",
+      "shape": 8,
+      "n": 16008009,
+      "label": 67,
+      "statement": "∀ c p k:ℝ,0≤c → (16008010/32016022:ℝ)≤p → c*p≤k → c*(16008010/32016022:ℝ)≤k",
+      "source": "actual-within-cell/1",
+      "candidates": [
+        67
+      ]
+    },
+    {
+      "name": "fresh_W_9_16009010",
+      "branch": "W1",
+      "shape": 9,
+      "n": 16009010,
+      "label": 68,
+      "statement": "∀ b M r:ℝ,0≤r → b^2≤M*(16009011/32018024:ℝ) → M*(16009011/32018024:ℝ)≤r^2 → 1-r≤1-b",
+      "source": "actual-within-cell/1",
+      "candidates": [
+        68
+      ]
+    },
+    {
+      "name": "fresh_W_10_16010011",
+      "branch": "W2",
+      "shape": 10,
+      "n": 16010011,
+      "label": 69,
+      "statement": "∀ (w:Fin 16010012 → ℝ)(e:ℝ),0<e → (∑ i,w i)=e → (∑ i,w i/e)=1",
+      "source": "actual-within-cell/2",
+      "candidates": [
+        69
+      ]
+    },
+    {
+      "name": "fresh_W_11_16011012",
+      "branch": "W2",
+      "shape": 11,
+      "n": 16011012,
+      "label": 70,
+      "statement": "∀ z a b:ℝ,a≠0 → b≠0 → ((16011013/32022028:ℝ)*z/a)/(b/a)=(16011013/32022028:ℝ)*z/b",
+      "source": "actual-within-cell/2",
+      "candidates": [
+        70
+      ]
+    },
+    {
+      "name": "fresh_W_12_16012013",
+      "branch": "W2",
+      "shape": 12,
+      "n": 16012013,
+      "label": 71,
+      "statement": "∀ p x y:ℝ,p*(x-(p*x+(1-p)*y))^2+(1-p)*(y-(p*x+(1-p)*y))^2+(16012014/32024030:ℝ)=p*(1-p)*(x-y)^2+(16012014/32024030:ℝ)",
+      "source": "actual-within-cell/2",
+      "candidates": [
+        71
+      ]
+    },
+    {
+      "name": "fresh_W_13_16013014",
+      "branch": "W2",
+      "shape": 13,
+      "n": 16013014,
+      "label": 72,
+      "statement": "∀ a b:ℝ,0≤a+(16013015/32026032:ℝ) → 0≤b → (min (a+(16013015/32026032:ℝ)) b)^2≤(a+(16013015/32026032:ℝ))*b",
+      "source": "actual-within-cell/2",
+      "candidates": [
+        72
+      ]
+    },
+    {
+      "name": "fresh_W_14_16014015",
+      "branch": "W2",
+      "shape": 14,
+      "n": 16014015,
+      "label": 73,
+      "statement": "∀ l h x:ℝ,l≤1 → 1≤h+(16014016/32028034:ℝ) → l≤x → x≤h+(16014016/32028034:ℝ) → max 0 (x-1)*(h+(16014016/32028034:ℝ)-l)≤(h+(16014016/32028034:ℝ)-1)*(x-l)",
+      "source": "actual-within-cell/2",
+      "candidates": [
+        73
+      ]
+    },
+    {
+      "name": "fresh_W_15_16015016",
+      "branch": "W2",
+      "shape": 15,
+      "n": 16015016,
+      "label": 74,
+      "statement": "∀ l h:ℝ,0<l → l≤1 → 1≤h → l<h → 1<2+(16015017/32030036:ℝ) → h≤(2+(16015017/32030036:ℝ))^2*l → (1-l)*(h-1)/(h-l)≤((2+(16015017/32030036:ℝ))-1)/((2+(16015017/32030036:ℝ))+1)",
+      "source": "actual-within-cell/2",
+      "candidates": [
+        74
+      ]
+    },
+    {
+      "name": "fresh_W_16_16016017",
+      "branch": "W2",
+      "shape": 16,
+      "n": 16016017,
+      "label": 75,
+      "statement": "∀ x y z a b:ℝ,0≤a → 0≤b → x≤a*y → y≤b*z → x≤a*b*z+(16016018/32032038:ℝ)",
+      "source": "actual-within-cell/2",
+      "candidates": [
+        75
+      ]
+    },
+    {
+      "name": "fresh_W_17_16017018",
+      "branch": "W2",
+      "shape": 17,
+      "n": 16017018,
+      "label": 76,
+      "statement": "∀ a b p D:ℝ,a<1 → p≤a*p+(b+(16017019/32034040:ℝ))*D → p≤((b+(16017019/32034040:ℝ))/(1-a))*D",
+      "source": "actual-within-cell/2",
+      "candidates": [
+        76
+      ]
+    },
+    {
+      "name": "fresh_W_18_16018019",
+      "branch": "W2",
+      "shape": 18,
+      "n": 16018019,
+      "label": 77,
+      "statement": "∀ F2 U2 V2 UV2:ℝ,0≤F2 → 0≤U2 → 0≤V2 → 0≤(16018020/32036042:ℝ) → UV2≤(1+(16018020/32036042:ℝ))*(U2+V2) → (U2+V2)^2≤F2*UV2 → (1-(16018020/32036042:ℝ))*F2≤2*F2-U2-V2",
+      "source": "actual-within-cell/2",
+      "candidates": [
+        77
+      ]
+    },
+    {
+      "name": "fresh_W_19_16019020",
+      "branch": "W2",
+      "shape": 19,
+      "n": 16019020,
+      "label": 78,
+      "statement": "∀ x r s:ℝ,x≤r → r*(16019021/32038044:ℝ)≤s → 0≤(16019021/32038044:ℝ) → x*(16019021/32038044:ℝ)≤s",
+      "source": "actual-within-cell/2",
+      "candidates": [
+        78
+      ]
+    },
+    {
+      "name": "fresh_W_20_16020021",
+      "branch": "W3",
+      "shape": 20,
+      "n": 16020021,
+      "label": 79,
+      "statement": "∀ w:ℝ,0<w+(16020022/32040046:ℝ) → (w+(16020022/32040046:ℝ))/(w+(16020022/32040046:ℝ))=1",
+      "source": "actual-within-cell/3",
+      "candidates": [
+        79
+      ]
+    },
+    {
+      "name": "fresh_W_21_16021022",
+      "branch": "W3",
+      "shape": 21,
+      "n": 16021022,
+      "label": 80,
+      "statement": "∀ (w:Fin 16021023 → ℝ)(S T:Finset (Fin 16021023)),S⊆T → (∀ i,0≤w i) → ∑ i∈S,w i≤∑ i∈T,w i",
+      "source": "actual-within-cell/3",
+      "candidates": [
+        80
+      ]
+    },
+    {
+      "name": "fresh_W_22_16022023",
+      "branch": "W3",
+      "shape": 22,
+      "n": 16022023,
+      "label": 81,
+      "statement": "∀ X M R:ℝ,X=M+R → X-M+(16022024/32044050:ℝ)=R+(16022024/32044050:ℝ)",
+      "source": "actual-within-cell/3",
+      "candidates": [
+        81
+      ]
+    },
+    {
+      "name": "fresh_W_23_16023024",
+      "branch": "W3",
+      "shape": 23,
+      "n": 16023024,
+      "label": 82,
+      "statement": "∀ p x y:ℝ,(p*x^2+(1-p)*y^2)-(p*x+(1-p)*y)^2+(16023025/32046052:ℝ)=p*(1-p)*(x-y)^2+(16023025/32046052:ℝ)",
+      "source": "actual-within-cell/3",
+      "candidates": [
+        82
+      ]
+    },
+    {
+      "name": "fresh_W_24_16024025",
+      "branch": "W3",
+      "shape": 24,
+      "n": 16024025,
+      "label": 83,
+      "statement": "∀ u c v:ℝ,c≠0 → v≠0 → ((u+(16024026/32048054:ℝ))/v)/(c/v)=(u+(16024026/32048054:ℝ))/c",
+      "source": "actual-within-cell/3",
+      "candidates": [
+        83
+      ]
+    },
+    {
+      "name": "fresh_W_25_16025026",
+      "branch": "W3",
+      "shape": 25,
+      "n": 16025026,
+      "label": 84,
+      "statement": "∀ V R V0 R0 a b C:ℝ,0<a → 0≤b → 0≤C → V≤b*V0 → V0≤C*R0 → a*R0≤R → V≤(b*C*R)/a",
+      "source": "actual-within-cell/3",
+      "candidates": [
+        84
+      ]
+    },
+    {
+      "name": "fresh_W_26_16026027",
+      "branch": "W3",
+      "shape": 26,
+      "n": 16026027,
+      "label": 85,
+      "statement": "∀ v w x y a b:ℝ,v=w+x → w≤a+(16026028/32052058:ℝ) → x≤b → v≤a+b+(16026028/32052058:ℝ)",
+      "source": "actual-within-cell/3",
+      "candidates": [
+        85
+      ]
+    },
+    {
+      "name": "fresh_W_27_16027028",
+      "branch": "W3",
+      "shape": 27,
+      "n": 16027028,
+      "label": 86,
+      "statement": "∀ s t r L R:ℝ,0≤s → 0≤t → r≤1 → s≤r*s+t → t^2≤L*R → 0≤(16027029/32054060:ℝ) → (1-r)^2*s^2≤L*R+(16027029/32054060:ℝ)",
+      "source": "actual-within-cell/3",
+      "candidates": [
+        86
+      ]
+    },
+    {
+      "name": "fresh_W_28_16028029",
+      "branch": "W3",
+      "shape": 28,
+      "n": 16028029,
+      "label": 87,
+      "statement": "∀ L L0 r C:ℝ,L≤L0 → 0<L0 → 0<(1-r)^2 → 0<(1-(16028030/32056062:ℝ))^2 → (1-(16028030/32056062:ℝ))^2≤(1-r)^2 → C≤L/(1-r)^2 → C≤L0/(1-(16028030/32056062:ℝ))^2",
+      "source": "actual-within-cell/3",
+      "candidates": [
+        87
+      ]
+    },
+    {
+      "name": "fresh_W_29_16029030",
+      "branch": "W3",
+      "shape": 29,
+      "n": 16029030,
+      "label": 88,
+      "statement": "∀ δ c:ℝ,0<δ → δ<1 → 4*(1-δ)≤c*8*δ*(1-δ) → 1/(2*δ)≤c+(16029031/32058064:ℝ)",
+      "source": "actual-within-cell/3",
+      "candidates": [
+        88
+      ]
+    },
+    {
+      "name": "novel_product_0",
+      "branch": "minorization-shape",
+      "shape": 0,
+      "n": 17000001,
+      "statement": "∀ e:ℝ,0<e → (∀ i, 0<AM mass i → AM mass i≤(17000002/51000009:ℝ) → (e*AM mass i) - e*AM mass i^2≤AF flow i) → Rate mass flow (17000002/51000009:ℝ) (e*(1-(17000002/51000009:ℝ)))",
+      "source": "archive-general/minorization",
+      "candidates": [
+        18,
+        23
+      ]
+    },
+    {
+      "name": "novel_product_1",
+      "branch": "minorization-shape",
+      "shape": 1,
+      "n": 17001002,
+      "statement": "∀ e:ℝ,0<e → (∀ i, 0<AM mass i → AM mass i≤(17001003/51003012:ℝ) → (1-AM mass i)*(AM mass i*e)≤AF flow i) → Rate mass flow (17001003/51003012:ℝ) (e*(1-(17001003/51003012:ℝ)))",
+      "source": "archive-general/minorization",
+      "candidates": [
+        18,
+        23
+      ]
+    },
+    {
+      "name": "novel_product_2",
+      "branch": "minorization-shape",
+      "shape": 2,
+      "n": 17002003,
+      "statement": "∀ e:ℝ,0<e → (∀ i, 0<AM mass i → AM mass i≤(17002004/51006015:ℝ) → (AM mass i - AM mass i*AM mass i)*e≤AF flow i) → Rate mass flow (17002004/51006015:ℝ) (e*(1-(17002004/51006015:ℝ)))",
+      "source": "archive-general/minorization",
+      "candidates": [
+        18,
+        23
+      ]
+    },
+    {
+      "name": "novel_product_3",
+      "branch": "minorization-shape",
+      "shape": 3,
+      "n": 17003004,
+      "statement": "∀ e:ℝ,0<e → (∀ i, 0<AM mass i → AM mass i≤(17003005/51009018:ℝ) → e*(AM mass i*(1-AM mass i))≤AF flow i) → Rate mass flow (17003005/51009018:ℝ) (e*(1-(17003005/51009018:ℝ)))",
+      "source": "archive-general/minorization",
+      "candidates": [
+        18,
+        23
+      ]
+    },
+    {
+      "name": "novel_product_4",
+      "branch": "minorization-shape",
+      "shape": 4,
+      "n": 17004005,
+      "statement": "∀ e:ℝ,0<e → (∀ i, 0<AM mass i → AM mass i≤(17004006/51012021:ℝ) → (AM mass i*(1-AM mass i))*e≤AF flow i) → Rate mass flow (17004006/51012021:ℝ) (e*(1-(17004006/51012021:ℝ)))",
+      "source": "archive-general/minorization",
+      "candidates": [
+        18,
+        23
+      ]
+    },
+    {
+      "name": "novel_product_5",
+      "branch": "minorization-shape",
+      "shape": 5,
+      "n": 17005006,
+      "statement": "∀ e:ℝ,0<e → (∀ i, 0<AM mass i → AM mass i≤(17005007/51015024:ℝ) → AM mass i*e*(1-AM mass i)≤AF flow i) → Rate mass flow (17005007/51015024:ℝ) (e*(1-(17005007/51015024:ℝ)))",
+      "source": "archive-general/minorization",
+      "candidates": [
+        18,
+        23
+      ]
+    },
+    {
+      "name": "novel_product_6",
+      "branch": "minorization-shape",
+      "shape": 6,
+      "n": 17006007,
+      "statement": "∀ e:ℝ,0<e → (∀ i, 0<AM mass i → AM mass i≤(17006008/51018027:ℝ) → (AM mass i*e)-(AM mass i*AM mass i*e)≤AF flow i) → Rate mass flow (17006008/51018027:ℝ) (e*(1-(17006008/51018027:ℝ)))",
+      "source": "archive-general/minorization",
+      "candidates": [
+        18,
+        23
+      ]
+    },
+    {
+      "name": "novel_product_7",
+      "branch": "minorization-shape",
+      "shape": 7,
+      "n": 17007008,
+      "statement": "∀ e:ℝ,0<e → (∀ i, 0<AM mass i → AM mass i≤(17007009/51021030:ℝ) → e*AM mass i*(1-AM mass i) + 0≤AF flow i) → Rate mass flow (17007009/51021030:ℝ) (e*(1-(17007009/51021030:ℝ)))",
+      "source": "archive-general/minorization",
+      "candidates": [
+        18,
+        23
+      ]
+    }
+  ],
+  "original": [
+    {
+      "name": "weaken_conductance",
+      "statement": "∀ c d : ℝ, d ≤ c → C.ProjectedConductance K c → C.ProjectedConductance K d",
+      "n": 2001000,
+      "source": "archive-general/exact",
+      "branch": "original",
+      "candidates": [
+        23,
+        6
+      ]
+    },
+    {
+      "name": "minorization_to_half_rate",
+      "statement": "∀ ε : ℝ, 0 < ε → (∀ A : Set I, 0 < cutMass C A → cutMass C A ≤ 1/2 → ε * cutMass C A * (1 - cutMass C A) ≤ cutFlow C K A) → C.ProjectedConductance K (ε / 2)",
+      "n": 2001000,
+      "source": "archive-general/exact",
+      "branch": "original",
+      "candidates": [
+        23,
+        18
+      ]
+    },
+    {
+      "name": "relative_flow_transfer",
+      "statement": "∀ c δ : ℝ, δ < c → C.ProjectedConductance K0 c → (∀ A : Set I, 0 < cutMass C A → cutMass C A ≤ 1/2 → cutFlow C K0 A - δ * cutMass C A ≤ cutFlow C K A) → 0 < c - δ ∧ C.ProjectedConductance K (c - δ)",
+      "n": 2001000,
+      "source": "archive-general/exact",
+      "branch": "original",
+      "candidates": [
+        19,
+        23
+      ]
+    },
+    {
+      "name": "obstructed_cut",
+      "statement": "∀ (c : ℝ) (A : Set I), 0 < cutMass C A → cutMass C A ≤ 1/2 → cutFlow C K A < c * cutMass C A → ¬ C.ProjectedConductance K c",
+      "n": 2001000,
+      "source": "archive-general/exact",
+      "branch": "original",
+      "candidates": [
+        20,
+        22
+      ]
+    },
+    {
+      "name": "normalized_cut_rate",
+      "statement": "∀ (c : ℝ) (A : Set I), 0 < cutMass C A → cutMass C A ≤ 1/2 → C.ProjectedConductance K c → c ≤ cutFlow C K A / cutMass C A",
+      "n": 2001000,
+      "source": "archive-general/exact",
+      "branch": "original",
+      "candidates": [
+        24,
+        21
+      ]
+    },
+    {
+      "name": "within_coarse_absorption",
+      "statement": "∀ (V W Q c δ E : ℝ), V = W + Q → 0 ≤ Q → 0 ≤ δ → δ < c → c * V ≤ E + δ * W → 0 < c - δ ∧ (c - δ) * V ≤ E",
+      "n": 2001000,
+      "source": "archive-general/exact",
+      "branch": "original",
+      "candidates": [
+        25,
+        5
+      ]
+    }
+  ]
+}

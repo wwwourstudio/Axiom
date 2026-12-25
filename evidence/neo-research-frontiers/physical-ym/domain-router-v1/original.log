@@ -1,0 +1,86 @@
+<stdin>:487:5: warning: Variable name `hl` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hl
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+<stdin>:487:32: warning: Variable name `hh` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hh
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'DualMillion.try0_weaken_conductance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualMillion.try1_weaken_conductance' depends on axioms: [propext, Classical.choice, Quot.sound]
+<stdin>:560:225: error: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce
+
+X : Type u_1
+I : Type u_2
+inst✝ : MeasurableSpace X
+μ : Measure X
+C : YM.Variance.Cells μ I
+K : Kernel X X
+c : ℝ
+d : 0 < c
+hd : ∀ (A : Set I), 0 < cutMass C A → cutMass C A ≤ 1 / 2 → c * cutMass C A * (1 - cutMass C A) ≤ cutFlow C K A
+hc : Set I
+i : 0 < μ.real (C.label ⁻¹' hc)
+hm : μ.real (C.label ⁻¹' hc) ≤ 1 / 2
+⊢ c / 2 * μ.real (C.label ⁻¹' hc) ≤ (μ ⊗ₘ K).real ((C.label ⁻¹' hc) ×ˢ (C.label ⁻¹' hc)ᶜ)
+'DualMillion.try0_minorization_to_half_rate' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'DualMillion.try1_minorization_to_half_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualMillion.try0_relative_flow_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+<stdin>:566:260: error: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce
+
+X : Type u_1
+I : Type u_2
+inst✝ : MeasurableSpace X
+μ : Measure X
+C : YM.Variance.Cells μ I
+K K0 : Kernel X X
+c d : ℝ
+hd : d < c
+hc : C.ProjectedConductance K0 c
+i : ∀ (A : Set I), 0 < cutMass C A → cutMass C A ≤ 1 / 2 → cutFlow C K0 A - d * cutMass C A ≤ cutFlow C K A
+⊢ 0 < c - d ∧ C.ProjectedConductance K (c - d)
+'DualMillion.try1_relative_flow_transfer' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'DualMillion.try0_obstructed_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+<stdin>:570:182: error: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce
+
+X : Type u_1
+I : Type u_2
+inst✝ : MeasurableSpace X
+μ : Measure X
+C : YM.Variance.Cells μ I
+K : Kernel X X
+c : ℝ
+i : Set I
+hc : 0 < cutMass C i
+hm : cutMass C i ≤ 1 / 2
+hh : cutFlow C K i < c * cutMass C i
+hf : C.ProjectedConductance K c
+⊢ False
+'DualMillion.try1_obstructed_cut' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'DualMillion.try0_normalized_cut_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+<stdin>:574:182: error: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce
+
+X : Type u_1
+I : Type u_2
+inst✝ : MeasurableSpace X
+μ : Measure X
+C : YM.Variance.Cells μ I
+K : Kernel X X
+c : ℝ
+i : Set I
+hm : 0 < cutMass C i
+hh : cutMass C i ≤ 1 / 2
+hf : C.ProjectedConductance K c
+⊢ c ≤ cutFlow C K i / cutMass C i
+'DualMillion.try1_normalized_cut_rate' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'DualMillion.try0_within_coarse_absorption' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualMillion.try1_within_coarse_absorption' depends on axioms: [propext, Classical.choice, Quot.sound]
+<stdin>:580:0: error: Unexpected name `DualMillion` after `end`: The current section is unnamed
+
+Hint: Delete the name `DualMillion` to end the current unnamed scope; outer named scopes can then be closed using additional `end` command(s):
+  end ̵D̵u̵a̵l̵M̵i̵l̵l̵i̵o̵n̵
+

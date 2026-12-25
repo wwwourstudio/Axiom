@@ -1,0 +1,133 @@
+<stdin>:487:5: warning: Variable name `hl` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hl
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+<stdin>:487:32: warning: Variable name `hh` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hh
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'DualMillion.try0_novel_product_0' depends on axioms: [propext, Classical.choice, Quot.sound]
+<stdin>:551:234: error: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce
+
+I : Type u_2
+inst✝¹ : Fintype I
+inst✝ : DecidableEq I
+mass flow : I → ℝ
+c : ℝ
+d : 0 < c
+hd : ∀ (i : I), 0 < AM mass i → AM mass i ≤ 17000002 / 51000009 → c * AM mass i - c * AM mass i ^ 2 ≤ AF flow i
+hc : I
+i : 0 < mass hc
+hm : mass hc ≤ 17000002 / 51000009
+⊢ c * (1 - 17000002 / 51000009) * mass hc ≤ flow hc
+'DualMillion.try1_novel_product_0' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'DualMillion.try0_novel_product_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+<stdin>:555:232: error: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce
+
+I : Type u_2
+inst✝¹ : Fintype I
+inst✝ : DecidableEq I
+mass flow : I → ℝ
+c : ℝ
+d : 0 < c
+hd : ∀ (i : I), 0 < AM mass i → AM mass i ≤ 17001003 / 51003012 → (1 - AM mass i) * (AM mass i * c) ≤ AF flow i
+hc : I
+i : 0 < mass hc
+hm : mass hc ≤ 17001003 / 51003012
+⊢ c * (1 - 17001003 / 51003012) * mass hc ≤ flow hc
+'DualMillion.try1_novel_product_1' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'DualMillion.try0_novel_product_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+<stdin>:559:240: error: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce
+
+I : Type u_2
+inst✝¹ : Fintype I
+inst✝ : DecidableEq I
+mass flow : I → ℝ
+c : ℝ
+d : 0 < c
+hd : ∀ (i : I), 0 < AM mass i → AM mass i ≤ 17002004 / 51006015 → (AM mass i - AM mass i * AM mass i) * c ≤ AF flow i
+hc : I
+i : 0 < mass hc
+hm : mass hc ≤ 17002004 / 51006015
+⊢ c * (1 - 17002004 / 51006015) * mass hc ≤ flow hc
+'DualMillion.try1_novel_product_2' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'DualMillion.try0_novel_product_3' depends on axioms: [propext, Classical.choice, Quot.sound]
+<stdin>:563:232: error: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce
+
+I : Type u_2
+inst✝¹ : Fintype I
+inst✝ : DecidableEq I
+mass flow : I → ℝ
+c : ℝ
+d : 0 < c
+hd : ∀ (i : I), 0 < AM mass i → AM mass i ≤ 17003005 / 51009018 → c * (AM mass i * (1 - AM mass i)) ≤ AF flow i
+hc : I
+i : 0 < mass hc
+hm : mass hc ≤ 17003005 / 51009018
+⊢ c * (1 - 17003005 / 51009018) * mass hc ≤ flow hc
+'DualMillion.try1_novel_product_3' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'DualMillion.try0_novel_product_4' depends on axioms: [propext, Classical.choice, Quot.sound]
+<stdin>:567:232: error: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce
+
+I : Type u_2
+inst✝¹ : Fintype I
+inst✝ : DecidableEq I
+mass flow : I → ℝ
+c : ℝ
+d : 0 < c
+hd : ∀ (i : I), 0 < AM mass i → AM mass i ≤ 17004006 / 51012021 → AM mass i * (1 - AM mass i) * c ≤ AF flow i
+hc : I
+i : 0 < mass hc
+hm : mass hc ≤ 17004006 / 51012021
+⊢ c * (1 - 17004006 / 51012021) * mass hc ≤ flow hc
+'DualMillion.try1_novel_product_4' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'DualMillion.try0_novel_product_5' depends on axioms: [propext, Classical.choice, Quot.sound]
+<stdin>:571:230: error: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce
+
+I : Type u_2
+inst✝¹ : Fintype I
+inst✝ : DecidableEq I
+mass flow : I → ℝ
+c : ℝ
+d : 0 < c
+hd : ∀ (i : I), 0 < AM mass i → AM mass i ≤ 17005007 / 51015024 → AM mass i * c * (1 - AM mass i) ≤ AF flow i
+hc : I
+i : 0 < mass hc
+hm : mass hc ≤ 17005007 / 51015024
+⊢ c * (1 - 17005007 / 51015024) * mass hc ≤ flow hc
+'DualMillion.try1_novel_product_5' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'DualMillion.try0_novel_product_6' depends on axioms: [propext, Classical.choice, Quot.sound]
+<stdin>:575:242: error: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce
+
+I : Type u_2
+inst✝¹ : Fintype I
+inst✝ : DecidableEq I
+mass flow : I → ℝ
+c : ℝ
+d : 0 < c
+hd : ∀ (i : I), 0 < AM mass i → AM mass i ≤ 17006008 / 51018027 → AM mass i * c - AM mass i * AM mass i * c ≤ AF flow i
+hc : I
+i : 0 < mass hc
+hm : mass hc ≤ 17006008 / 51018027
+⊢ c * (1 - 17006008 / 51018027) * mass hc ≤ flow hc
+'DualMillion.try1_novel_product_6' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'DualMillion.try0_novel_product_7' depends on axioms: [propext, Classical.choice, Quot.sound]
+<stdin>:579:234: error: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce
+
+I : Type u_2
+inst✝¹ : Fintype I
+inst✝ : DecidableEq I
+mass flow : I → ℝ
+c : ℝ
+d : 0 < c
+hd : ∀ (i : I), 0 < AM mass i → AM mass i ≤ 17007009 / 51021030 → c * AM mass i * (1 - AM mass i) + 0 ≤ AF flow i
+hc : I
+i : 0 < mass hc
+hm : mass hc ≤ 17007009 / 51021030
+⊢ c * (1 - 17007009 / 51021030) * mass hc ≤ flow hc
+'DualMillion.try1_novel_product_7' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+

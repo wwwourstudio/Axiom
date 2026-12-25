@@ -1,0 +1,2442 @@
+{
+  "scores": {
+    "W1": {
+      "top1": 10,
+      "bounded": 10,
+      "count": 10
+    },
+    "minorization-shape": {
+      "top1": 8,
+      "bounded": 8,
+      "count": 8
+    },
+    "original": {
+      "top1": 5,
+      "bounded": 6,
+      "count": 6
+    },
+    "W2": {
+      "top1": 10,
+      "bounded": 10,
+      "count": 10
+    },
+    "B": {
+      "top1": 12,
+      "bounded": 12,
+      "count": 12
+    },
+    "W3": {
+      "top1": 10,
+      "bounded": 10,
+      "count": 10
+    },
+    "A": {
+      "top1": 21,
+      "bounded": 21,
+      "count": 22
+    },
+    "C": {
+      "top1": 12,
+      "bounded": 12,
+      "count": 12
+    }
+  },
+  "attempts": 104,
+  "records": [
+    {
+      "name": "fresh_A_0_15000001",
+      "branch": "A",
+      "shape": 0,
+      "n": 15000001,
+      "label": 18,
+      "statement": "∀ e : ℝ, 0<e → (∀ i, 0<AM mass i → AM mass i≤(15000002/30000006:ℝ) → e * AM mass i * (1-AM mass i)≤AF flow i) → Rate mass flow (15000002/30000006:ℝ) (e*(1-(15000002/30000006:ℝ)))",
+      "source": "archive-general/A",
+      "candidates": [
+        18
+      ],
+      "rank": 1,
+      "selected": 18,
+      "qualified": "DualMillion.try0_fresh_A_0_15000001",
+      "line": 549,
+      "action": "intro e he h i hm hh; have hp := mul_nonneg (mul_nonneg he.le hm.le) (sub_nonneg.mpr hh); have hf := h i hm hh; simp only [AM, AF] at *; nlinarith",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "fresh_A_1_15001002",
+      "branch": "A",
+      "shape": 1,
+      "n": 15001002,
+      "label": 18,
+      "statement": "∀ e : ℝ, 0<e → (∀ i, 0<AM mass i → AM mass i≤(15001003/30002008:ℝ) → (1-AM mass i)*e*AM mass i≤AF flow i) → Rate mass flow (15001003/30002008:ℝ) (e*(1-(15001003/30002008:ℝ)))",
+      "source": "archive-general/A",
+      "candidates": [
+        18
+      ],
+      "rank": 1,
+      "selected": 18,
+      "qualified": "DualMillion.try0_fresh_A_1_15001002",
+      "line": 551,
+      "action": "intro e he h i hm hh; have hp := mul_nonneg (mul_nonneg he.le hm.le) (sub_nonneg.mpr hh); have hf := h i hm hh; simp only [AM, AF] at *; nlinarith",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "fresh_A_2_15002003",
+      "branch": "A",
+      "shape": 2,
+      "n": 15002003,
+      "label": 18,
+      "statement": "∀ e : ℝ, 0<e → (∀ i, 0<AM mass i → AM mass i≤(15002004/30004010:ℝ) → e*(AM mass i-(AM mass i)^2)≤AF flow i) → Rate mass flow (15002004/30004010:ℝ) (e*(1-(15002004/30004010:ℝ)))",
+      "source": "archive-general/A",
+      "candidates": [
+        18
+      ],
+      "rank": 1,
+      "selected": 18,
+      "qualified": "DualMillion.try0_fresh_A_2_15002003",
+      "line": 553,
+      "action": "intro e he h i hm hh; have hp := mul_nonneg (mul_nonneg he.le hm.le) (sub_nonneg.mpr hh); have hf := h i hm hh; simp only [AM, AF] at *; nlinarith",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "fresh_A_3_15003004",
+      "branch": "A",
+      "shape": 3,
+      "n": 15003004,
+      "label": 19,
+      "statement": "∀ c d : ℝ, d<c → Rate mass ref (15003005/30006012:ℝ) c → (∀ i, 0<AM mass i → AM mass i≤(15003005/30006012:ℝ) → AF ref i - d*AM mass i ≤ AF flow i) → 0<c-d ∧ Rate mass flow (15003005/30006012:ℝ) (c-d)",
+      "source": "archive-general/A",
+      "candidates": [
+        19
+      ],
+      "rank": 1,
+      "selected": 19,
+      "qualified": "DualMillion.try0_fresh_A_3_15003004",
+      "line": 555,
+      "action": "intro c d hd hr h; refine ⟨by linarith, ?_⟩; intro i hm hh; have hx := hr i hm hh; have hy := h i hm hh; simp only [AM, AF] at *; nlinarith",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "fresh_A_4_15004005",
+      "branch": "A",
+      "shape": 4,
+      "n": 15004005,
+      "label": 19,
+      "statement": "∀ c d : ℝ, d<c → Rate mass ref (15004006/30008014:ℝ) c → (∀ i, 0<AM mass i → AM mass i≤(15004006/30008014:ℝ) → AF ref i ≤ AF flow i + d*AM mass i) → 0<c-d ∧ Rate mass flow (15004006/30008014:ℝ) (c-d)",
+      "source": "archive-general/A",
+      "candidates": [
+        19
+      ],
+      "rank": 1,
+      "selected": 19,
+      "qualified": "DualMillion.try0_fresh_A_4_15004005",
+      "line": 557,
+      "action": "intro c d hd hr h; refine ⟨by linarith, ?_⟩; intro i hm hh; have hx := hr i hm hh; have hy := h i hm hh; simp only [AM, AF] at *; nlinarith",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "fresh_A_5_15005006",
+      "branch": "A",
+      "shape": 5,
+      "n": 15005006,
+      "label": 19,
+      "statement": "∀ c d : ℝ, d<c → Rate mass ref (15005007/30010016:ℝ) c → (∀ i, 0<AM mass i → AM mass i≤(15005007/30010016:ℝ) → AF flow i + d*AM mass i ≥ AF ref i) → 0<c-d ∧ Rate mass flow (15005007/30010016:ℝ) (c-d)",
+      "source": "archive-general/A",
+      "candidates": [
+        19
+      ],
+      "rank": 1,
+      "selected": 19,
+      "qualified": "DualMillion.try0_fresh_A_5_15005006",
+      "line": 559,
+      "action": "intro c d hd hr h; refine ⟨by linarith, ?_⟩; intro i hm hh; have hx := hr i hm hh; have hy := h i hm hh; simp only [AM, AF] at *; nlinarith",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "fresh_A_6_15006007",
+      "branch": "A",
+      "shape": 6,
+      "n": 15006007,
+      "label": 20,
+      "statement": "∀ (c:ℝ)(i:I), 0<AM mass i → AM mass i≤(15006008/30012018:ℝ) → AF flow i<c*AM mass i → ¬ Rate mass flow (15006008/30012018:ℝ) c",
+      "source": "archive-general/A",
+      "candidates": [
+        20
+      ],
+      "rank": 1,
+      "selected": 20,
+      "qualified": "DualMillion.try0_fresh_A_6_15006007",
+      "line": 561,
+      "action": "intro c i hm hh hf hc; have hx := hc i hm hh; simp only [AM, AF] at *; exact (not_lt_of_ge hx) hf",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "fresh_A_7_15007008",
+      "branch": "A",
+      "shape": 7,
+      "n": 15007008,
+      "label": 20,
+      "statement": "∀ (c:ℝ)(i:I), 0<AM mass i → AM mass i≤(15007009/30014020:ℝ) → c*AM mass i>AF flow i → ¬ Rate mass flow (15007009/30014020:ℝ) c",
+      "source": "archive-general/A",
+      "candidates": [
+        20
+      ],
+      "rank": 1,
+      "selected": 20,
+      "qualified": "DualMillion.try0_fresh_A_7_15007008",
+      "line": 563,
+      "action": "intro c i hm hh hf hc; have hx := hc i hm hh; simp only [AM, AF] at *; exact (not_lt_of_ge hx) hf",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "fresh_A_8_15008009",
+      "branch": "A",
+      "shape": 8,
+      "n": 15008009,
+      "label": 21,
+      "statement": "∀ (c:ℝ)(i:I), 0<AM mass i → AM mass i≤(15008010/30016022:ℝ) → AF flow i / AM mass i<c → ¬ Rate mass flow (15008010/30016022:ℝ) c",
+      "source": "archive-general/A",
+      "candidates": [
+        21
+      ],
+      "rank": 1,
+      "selected": 21,
+      "qualified": "DualMillion.try0_fresh_A_8_15008009",
+      "line": 565,
+      "action": "intro c i hm hh hf hc; have hx := (le_div_iff₀ hm).2 (hc i hm hh); simp only [AM, AF] at *; exact (not_lt_of_ge hx) hf",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "fresh_A_9_15009010",
+      "branch": "A",
+      "shape": 9,
+      "n": 15009010,
+      "label": 22,
+      "statement": "∀ (c:ℝ)(i:I), 0<c → 0<AM mass i → AM mass i≤(15009011/30018024:ℝ) → AF flow i=0 → ¬ Rate mass flow (15009011/30018024:ℝ) c",
+      "source": "archive-general/A",
+      "candidates": [
+        20
+      ],
+      "rank": 1,
+      "selected": 20,
+      "qualified": "DualMillion.try0_fresh_A_9_15009010",
+      "line": 567,
+      "action": "intro c i hm hh hf hc; have hx := hc i hm hh; simp only [AM, AF] at *; exact (not_lt_of_ge hx) hf",
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": false
+    },
+    {
+      "name": "fresh_A_10_15010011",
+      "branch": "A",
+      "shape": 10,
+      "n": 15010011,
+      "label": 23,
+      "statement": "∀ c d:ℝ, d≤c → Rate mass flow (15010012/30020026:ℝ) c → Rate mass flow (15010012/30020026:ℝ) d",
+      "source": "archive-general/A",
+      "candidates": [
+        23
+      ],
+      "rank": 1,
+      "selected": 23,
+      "qualified": "DualMillion.try0_fresh_A_10_15010011",
+      "line": 569,
+      "action": "intro c d hd hc i hm hh; exact (mul_le_mul_of_nonneg_right hd hm.le).trans (hc i hm hh)",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "fresh_A_11_15011012",
+      "branch": "A",
+      "shape": 11,
+      "n": 15011012,
+      "label": 24,
+      "statement": "∀ (c:ℝ)(i:I), 0<AM mass i → AM mass i≤(15011013/30022028:ℝ) → Rate mass flow (15011013/30022028:ℝ) c → c≤AF flow i / AM mass i",
+      "source": "archive-general/A",
+      "candidates": [
+        24
+      ],
+      "rank": 1,
+      "selected": 24,
+      "qualified": "DualMillion.try0_fresh_A_11_15011012",
+      "line": 571,
+      "action": "intro c i hm hh hc; exact (le_div_iff₀ hm).2 (hc i hm hh)",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "fresh_A_12_15012013",
+      "branch": "A",
+      "shape": 12,
+      "n": 15012013,
+      "label": 25,
+      "statement": "∀ (V W Q c d E:ℝ), V=W+Q → 0≤Q → 0≤d → d<c → c*V+(15012014/150120150000:ℝ)≤E+d*W+(15012014/150120150000:ℝ) → 0<c-d ∧ (c-d)*V≤E",
+      "source": "archive-general/A",
+      "candidates": [
+        25
+      ],
+      "rank": 1,
+      "selected": 25,
+      "qualified": "DualMillion.try0_fresh_A_12_15012013",
+      "line": 573,
+      "action": "intro V W Q c d E hV hQ hd hm hE; constructor; linarith; have hmul := mul_nonneg hd hQ; nlinarith",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "fresh_A_13_15013014",
+      "branch": "A",
+      "shape": 13,
+      "n": 15013014,
+      "label": 26,
+      "statement": "∀ v u:ℝ, v≤(1+(15013015/30026032:ℝ))*u → u≤(1+(15013015/30026032:ℝ))*v → u+v≤(1+(1+(15013015/30026032:ℝ)))*min u v",
+      "source": "archive-general/A",
+      "candidates": [
+        26
+      ],
+      "rank": 1,
+      "selected": 26,
+      "qualified": "DualMillion.try0_fresh_A_13_15013014",
+      "line": 575,
+      "action": "intro v u h1 h2; exact YMTransfer.Training.reciprocal_floor v u _ h1 h2",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "fresh_A_14_15014015",
+      "branch": "A",
+      "shape": 14,
+      "n": 15014015,
+      "label": 27,
+      "statement": "∀ (s:ℝ)(v u:Fin 15014016→ℝ), s≤∑ z,v z → s≤∑ z,u z → (∀ z,v z≤(1+(15014016/30028034:ℝ))*u z) → (∀ z,u z≤(1+(15014016/30028034:ℝ))*v z) → 2*s≤(1+(1+(15014016/30028034:ℝ)))*(∑ z,min (u z) (v z))",
+      "source": "archive-general/A",
+      "candidates": [
+        27
+      ],
+      "rank": 1,
+      "selected": 27,
+      "qualified": "DualMillion.try0_fresh_A_14_15014015",
+      "line": 577,
+      "action": "intro s v u hs1 hs2 hv1 hv2; exact YMTransfer.Training.restricted_mass_floor _ s v u hs1 hs2 hv1 hv2",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "fresh_A_15_15015016",
+      "branch": "A",
+      "shape": 15,
+      "n": 15015016,
+      "label": 28,
+      "statement": "∀ (z:Fin 15015017)(m:Fin 15015017→ℝ), (∑ j,m j)=0 → (∀ j,0≤m j) → m z=0",
+      "source": "archive-general/A",
+      "candidates": [
+        28
+      ],
+      "rank": 1,
+      "selected": 28,
+      "qualified": "DualMillion.try0_fresh_A_15_15015016",
+      "line": 579,
+      "action": "intro z m hs hm; exact YMTransfer.Training.zero_loading z m hs hm",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "fresh_A_16_15016017",
+      "branch": "A",
+      "shape": 16,
+      "n": 15016017,
+      "label": 29,
+      "statement": "∀ cap mass total payload:ℝ, 0≤mass → 0≤cap → 0<(15016018/30032038:ℝ) → (15016018/30032038:ℝ)≤total → payload≤cap → mass*(payload/total)≤mass*(cap/(15016018/30032038:ℝ))",
+      "source": "archive-general/A",
+      "candidates": [
+        29
+      ],
+      "rank": 1,
+      "selected": 29,
+      "qualified": "DualMillion.try0_fresh_A_16_15016017",
+      "line": 581,
+      "action": "intro cap mass total payload hm hc ha ht hp; exact YMTransfer.Training.ratio_payload_bound cap mass _ total payload hm hc ha ht hp",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "fresh_A_17_15017018",
+      "branch": "A",
+      "shape": 17,
+      "n": 15017018,
+      "label": 30,
+      "statement": "∀ (load weight budget:Fin 15017019→ℝ), (∀ e,0≤weight e) → (∀ e,load e≤(1+(15017019/30034040:ℝ))*budget e) → (∑ e,weight e*load e)≤(1+(15017019/30034040:ℝ))*(∑ e,weight e*budget e)",
+      "source": "archive-general/A",
+      "candidates": [
+        30
+      ],
+      "rank": 1,
+      "selected": 30,
+      "qualified": "DualMillion.try0_fresh_A_17_15017018",
+      "line": 583,
+      "action": "intro load weight budget hw hcap; exact YMTransfer.Training.edge_weight_budget load weight budget _ hw hcap",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "fresh_A_18_15018019",
+      "branch": "A",
+      "shape": 18,
+      "n": 15018019,
+      "label": 31,
+      "statement": "∀ (r m l w:Fin 15018020→ℝ), (∀ z,0≤w z) → (∑ z,w z*(l z-r z)^2)≤2*(∑ z,w z*((l z-m z)^2+(m z-r z)^2))",
+      "source": "archive-general/A",
+      "candidates": [
+        31
+      ],
+      "rank": 1,
+      "selected": 31,
+      "qualified": "DualMillion.try0_fresh_A_18_15018019",
+      "line": 585,
+      "action": "intro r m l w hw; exact YMTransfer.Training.weighted_midpoint_budget r m l w hw",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "fresh_A_19_15019020",
+      "branch": "A",
+      "shape": 19,
+      "n": 15019020,
+      "label": 32,
+      "statement": "∀ (i:I)(G:Finset I), 0≤(15019021/30038044:ℝ) → ENNReal.ofReal (15019021/30038044:ℝ) * π (C.cell i) ≤ ∫⁻ x in C.cell i, K x (NeoWilsonDoobEscape.cellUnion C G) ∂π → (15019021/30038044:ℝ)≤∑ j ∈ G,C.projected K i j",
+      "source": "archive-general/A",
+      "candidates": [
+        32
+      ],
+      "rank": 1,
+      "selected": 32,
+      "qualified": "DualMillion.try0_fresh_A_19_15019020",
+      "line": 587,
+      "action": "intro i G hε h; exact NeoWilsonDoobEscape.projected_escape_of_integrated_bound C K i G hε h",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "fresh_A_20_15020021",
+      "branch": "A",
+      "shape": 20,
+      "n": 15020021,
+      "label": 33,
+      "statement": "∀ (i:I)(G:Finset I), 0≤(15020022/30040046:ℝ) → (∀ᵐ x ∂π.restrict (C.cell i), ENNReal.ofReal (15020022/30040046:ℝ) ≤ K x (NeoWilsonDoobEscape.cellUnion C G)) → (15020022/30040046:ℝ)≤∑ j ∈ G,C.projected K i j",
+      "source": "archive-general/A",
+      "candidates": [
+        33
+      ],
+      "rank": 1,
+      "selected": 33,
+      "qualified": "DualMillion.try0_fresh_A_20_15020021",
+      "line": 589,
+      "action": "intro i G hε h; exact NeoWilsonDoobEscape.projected_escape_of_ae_bound C K i G hε h",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "fresh_A_21_15021022",
+      "branch": "A",
+      "shape": 21,
+      "n": 15021022,
+      "label": 34,
+      "statement": "∀ (f:X→ℝ)(e l:I→ℝ), 0<(15021023/30042048:ℝ) → (∀ i,(15021023/30042048:ℝ)≤l i) → (∀ i,YM.Variance.variance (C.law i) f ≤ (l i)⁻¹*e i) → (15021023/30042048:ℝ)*C.within f≤∑ i,C.mass i*e i",
+      "source": "archive-general/A",
+      "candidates": [
+        34
+      ],
+      "rank": 1,
+      "selected": 34,
+      "qualified": "DualMillion.try0_fresh_A_21_15021022",
+      "line": 591,
+      "action": "intro f e l hb hl hlocal; exact C.within_bound _ e l hb hl hlocal",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "fresh_B_0_15100001",
+      "branch": "B",
+      "shape": 0,
+      "n": 15100001,
+      "label": 35,
+      "statement": "∀ w eig r C:ℝ, 0<w+(15100002/30200006:ℝ) → 0≤r → (∀ n:ℕ,(w+(15100002/30200006:ℝ))*eig^n≤C*r^n) → eig≤r",
+      "source": "archive-general/B",
+      "candidates": [
+        35
+      ],
+      "rank": 1,
+      "selected": 35,
+      "qualified": "DualMillion.try0_fresh_B_0_15100001",
+      "line": 549,
+      "action": "intro w eig r C hw hr h; exact NeoYMSpectralCurriculum.one_mode_rate hw hr h",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "fresh_B_1_15101002",
+      "branch": "B",
+      "shape": 1,
+      "n": 15101002,
+      "label": 36,
+      "statement": "∀ w eig r C:ℝ, 0<w+(15101003/30202008:ℝ) → 0≤r → (∀ᶠ n:ℕ in atTop,(w+(15101003/30202008:ℝ))*eig^n≤C*r^n) → eig≤r",
+      "source": "archive-general/B",
+      "candidates": [
+        36
+      ],
+      "rank": 1,
+      "selected": 36,
+      "qualified": "DualMillion.try0_fresh_B_1_15101002",
+      "line": 551,
+      "action": "intro w eig r C hw hr h; exact NeoYMSpectralCurriculum.one_mode_eventual_rate hw hr h",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "fresh_B_2_15102003",
+      "branch": "B",
+      "shape": 2,
+      "n": 15102003,
+      "label": 37,
+      "statement": "∀ (w eig:Fin 15102004→ℝ)(r C:ℝ), (∀ i,0≤w i) → (∀ i,0≤eig i) → 0≤r → (∀ n:ℕ,(∑ i,w i*(eig i)^n)≤C*r^n) → ∀ i,0<w i→eig i≤r",
+      "source": "archive-general/B",
+      "candidates": [
+        37
+      ],
+      "rank": 1,
+      "selected": 37,
+      "qualified": "DualMillion.try0_fresh_B_2_15102003",
+      "line": 553,
+      "action": "intro w eig r C hw heig hr h; exact NeoYMSpectralCurriculum.finite_power_mixture_rate w eig r C hw heig hr h",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "fresh_B_3_15103004",
+      "branch": "B",
+      "shape": 3,
+      "n": 15103004,
+      "label": 38,
+      "statement": "∀ (w eig:Fin 15103005→ℝ)(r:ℝ), (∀ i,0≤w i) → (∀ i,0≤eig i) → 0≤r → (∀ i,0<w i→eig i≤r) → ∀ n:ℕ,(∑ i,w i*(eig i)^n)≤(∑ i,w i)*r^n",
+      "source": "archive-general/B",
+      "candidates": [
+        38
+      ],
+      "rank": 1,
+      "selected": 38,
+      "qualified": "DualMillion.try0_fresh_B_3_15103004",
+      "line": 555,
+      "action": "intro w eig r hw heig hr h n; exact NeoYMSpectralCurriculum.finite_power_mixture_envelope w eig r hw heig hr h n",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "fresh_B_4_15104005",
+      "branch": "B",
+      "shape": 4,
+      "n": 15104005,
+      "label": 39,
+      "statement": "∀ (w eig:Fin 15104006→ℝ)(r:ℝ), (∀ i,0≤w i) → (∀ i,0≤eig i) → 0≤r → ((∃ C:ℝ,∀ n:ℕ,(∑ i,w i*(eig i)^n)≤C*r^n) ↔ (∀ i,0<w i→eig i≤r))",
+      "source": "archive-general/B",
+      "candidates": [
+        39
+      ],
+      "rank": 1,
+      "selected": 39,
+      "qualified": "DualMillion.try0_fresh_B_4_15104005",
+      "line": 557,
+      "action": "intro w eig r hw heig hr; exact NeoYMSpectralCurriculum.finite_power_mixture_iff w eig r hw heig hr",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "fresh_B_5_15105006",
+      "branch": "B",
+      "shape": 5,
+      "n": 15105006,
+      "label": 40,
+      "statement": "∀ (w E:Fin 15105007→ℝ)(a m:ℝ), 0<a → (∀ i,0≤w i) → ((∃ C:ℝ,∀ n:ℕ,(∑ i,w i*Real.exp ((n:ℝ)*(-(2*a*E i))))≤C*Real.exp ((n:ℝ)*(-(2*a*m)))) ↔ (∀ i,0<w i→m≤E i))",
+      "source": "archive-general/B",
+      "candidates": [
+        40
+      ],
+      "rank": 1,
+      "selected": 40,
+      "qualified": "DualMillion.try0_fresh_B_5_15105006",
+      "line": 559,
+      "action": "intro w E a m ha hw; exact NeoYMSpectralCurriculum.finite_energy_covariance_iff w E a m ha hw",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "fresh_B_6_15106007",
+      "branch": "B",
+      "shape": 6,
+      "n": 15106007,
+      "label": 41,
+      "statement": "∀ a b C:ℝ, 0≤a → a<1 → 0≤b → (1-a)*C≤b+(15106008/30212018:ℝ) → C≤(b+(15106008/30212018:ℝ))/(1-a)",
+      "source": "archive-general/B",
+      "candidates": [
+        41
+      ],
+      "rank": 1,
+      "selected": 41,
+      "qualified": "DualMillion.try0_fresh_B_6_15106007",
+      "line": 561,
+      "action": "intro a b C ha ha1 hb h; exact (le_div_iff₀ (by linarith : 0<1-a)).2 (by nlinarith)",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "fresh_B_7_15107008",
+      "branch": "B",
+      "shape": 7,
+      "n": 15107008,
+      "label": 42,
+      "statement": "∀ a b:ℝ, 0≤a → 0≤b → a≤(15107009/30214020:ℝ) → b<1 → a*b<1",
+      "source": "archive-general/B",
+      "candidates": [
+        42
+      ],
+      "rank": 1,
+      "selected": 42,
+      "qualified": "DualMillion.try0_fresh_B_7_15107008",
+      "line": 563,
+      "action": "intro a b ha hb h1 h2; have hp := mul_nonneg ha (sub_nonneg.mpr (le_of_lt h2)); nlinarith",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "fresh_B_8_15108009",
+      "branch": "B",
+      "shape": 8,
+      "n": 15108009,
+      "label": 43,
+      "statement": "∀ a m h:ℝ, 0<a → m+(15108010/30216022:ℝ)≤h → Real.exp (-(2*a*h))≤Real.exp (-(2*a*(m+(15108010/30216022:ℝ))))",
+      "source": "archive-general/B",
+      "candidates": [
+        43
+      ],
+      "rank": 1,
+      "selected": 43,
+      "qualified": "DualMillion.try0_fresh_B_8_15108009",
+      "line": 565,
+      "action": "intro a m h ha hm; apply Real.exp_le_exp.mpr; have hp := mul_nonneg (le_of_lt ha) (sub_nonneg.mpr hm); nlinarith",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "fresh_B_9_15109010",
+      "branch": "B",
+      "shape": 9,
+      "n": 15109010,
+      "label": 44,
+      "statement": "∀ l e:ℝ, 0<l → 0≤e → e<l/(l+18+(15109011/30218024:ℝ)) → 0<(1-e)*l-(18+(15109011/30218024:ℝ))*e",
+      "source": "archive-general/B",
+      "candidates": [
+        44
+      ],
+      "rank": 1,
+      "selected": 44,
+      "qualified": "DualMillion.try0_fresh_B_9_15109010",
+      "line": 567,
+      "action": "intro l e hl he h; have hx := (lt_div_iff₀ (by positivity)).1 h; nlinarith",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "fresh_B_10_15110011",
+      "branch": "B",
+      "shape": 10,
+      "n": 15110011,
+      "label": 45,
+      "statement": "∀ p α s k:ℝ, p≤α*s+(1-α) → α*s≤k → 0≤(15110012/30220026:ℝ) → p-1+α≤k+(15110012/30220026:ℝ)",
+      "source": "archive-general/B",
+      "candidates": [
+        45
+      ],
+      "rank": 1,
+      "selected": 45,
+      "qualified": "DualMillion.try0_fresh_B_10_15110011",
+      "line": 569,
+      "action": "intro p α s k hp ha hk; linarith",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "fresh_B_11_15111012",
+      "branch": "B",
+      "shape": 11,
+      "n": 15111012,
+      "label": 46,
+      "statement": "∀ (x y C D r:ℝ)(n:ℕ), x≤C*r^n → y≤D*r^n → x+y≤(C+D)*r^n+(15111013/30222028:ℝ)",
+      "source": "archive-general/B",
+      "candidates": [
+        46
+      ],
+      "rank": 1,
+      "selected": 46,
+      "qualified": "DualMillion.try0_fresh_B_11_15111012",
+      "line": 571,
+      "action": "intro x y C D r n hx hy; nlinarith",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "fresh_C_0_15150001",
+      "branch": "C",
+      "shape": 0,
+      "n": 15150001,
+      "label": 47,
+      "statement": "∀ (i:I)(G:Finset I), (15150002/30300006:ℝ)*(C.mass i*(∑ j ∈ G,C.projected K i j)) = (15150002/30300006:ℝ)*(π ⊗ₘ K).real (C.cell i ×ˢ NeoWilsonDoobEscape.cellUnion C G)",
+      "source": "archive-general/C",
+      "candidates": [
+        47
+      ],
+      "rank": 1,
+      "selected": 47,
+      "qualified": "DualMillion.try0_fresh_C_0_15150001",
+      "line": 549,
+      "action": "intro i G; rw [NeoWilsonDoobEscape.projected_row_mass C K i G]",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "fresh_C_1_15151002",
+      "branch": "C",
+      "shape": 1,
+      "n": 15151002,
+      "label": 48,
+      "statement": "∀ (i:I)(G:Finset I), (15151003/30302008:ℝ)*(∑ j ∈ G,C.projected K i j) = (15151003/30302008:ℝ)*((∫⁻ x in C.cell i,K x (NeoWilsonDoobEscape.cellUnion C G) ∂π).toReal/C.mass i)",
+      "source": "archive-general/C",
+      "candidates": [
+        48
+      ],
+      "rank": 1,
+      "selected": 48,
+      "qualified": "DualMillion.try0_fresh_C_1_15151002",
+      "line": 551,
+      "action": "intro i G; rw [NeoWilsonDoobEscape.projected_row_disintegration C K i G]",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "fresh_C_2_15152003",
+      "branch": "C",
+      "shape": 2,
+      "n": 15152003,
+      "label": 49,
+      "statement": "∀ (w e:Fin 15152004→ℝ), (∀ j,0≤w j) → (∑ j,w j)=1 → (∀ j,0≤e j) → 0<(15152004/30304010:ℝ) → (∑ j,w j*e j)≤(15152004/60608020:ℝ) → 1-(15152004/60608020:ℝ)/(15152004/30304010:ℝ)≤∑ j ∈ NeoWilsonDoobEscape.goodCells e (15152004/30304010:ℝ),w j",
+      "source": "archive-general/C",
+      "candidates": [
+        49
+      ],
+      "rank": 1,
+      "selected": 49,
+      "qualified": "DualMillion.try0_fresh_C_2_15152003",
+      "line": 553,
+      "action": "intro w e hw hn he hs h; exact NeoWilsonDoobEscape.defect_threshold_mass w e _ _ hw hn he hs h",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "fresh_C_3_15153004",
+      "branch": "C",
+      "shape": 3,
+      "n": 15153004,
+      "label": 50,
+      "statement": "∀ (e:I→ℝ), (∀ j,0≤e j) → 0<(15153005/30306012:ℝ) → (∑ j,C.mass j*e j)≤(15153005/60612024:ℝ) → 1-(15153005/60612024:ℝ)/(15153005/30306012:ℝ)≤∑ j ∈ NeoWilsonDoobEscape.goodCells e (15153005/30306012:ℝ),C.mass j",
+      "source": "archive-general/C",
+      "candidates": [
+        50
+      ],
+      "rank": 1,
+      "selected": 50,
+      "qualified": "DualMillion.try0_fresh_C_3_15153004",
+      "line": 555,
+      "action": "intro e he hs h; exact NeoWilsonDoobEscape.stationary_good_mass_of_defect C e _ _ he hs h",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "fresh_C_4_15154005",
+      "branch": "C",
+      "shape": 4,
+      "n": 15154005,
+      "label": 51,
+      "statement": "∀ (_sym:(π ⊗ₘ K).map Prod.swap=π ⊗ₘ K)(i:I)(e:I→ℝ), (∀ j,0≤e j) → 0<(15154006/30308014:ℝ) → (∑ j,C.projected K i j*e j)≤(15154006/60616028:ℝ) → 1-(15154006/60616028:ℝ)/(15154006/30308014:ℝ)≤∑ j ∈ NeoWilsonDoobEscape.goodCells e (15154006/30308014:ℝ),C.projected K i j",
+      "source": "archive-general/C",
+      "candidates": [
+        51
+      ],
+      "rank": 1,
+      "selected": 51,
+      "qualified": "DualMillion.try0_fresh_C_4_15154005",
+      "line": 557,
+      "action": "intro sym i e he hs h; exact NeoWilsonDoobEscape.projected_escape_of_defect C K sym i e _ _ he hs h",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "fresh_C_5_15155006",
+      "branch": "C",
+      "shape": 5,
+      "n": 15155006,
+      "label": 52,
+      "statement": "∀ a m E:ℝ, 0<a → Real.exp (-a*E)≤Real.exp (-a*(m+(15155007/30310016:ℝ))) → m+(15155007/30310016:ℝ)≤E",
+      "source": "archive-general/C",
+      "candidates": [
+        52
+      ],
+      "rank": 1,
+      "selected": 52,
+      "qualified": "DualMillion.try0_fresh_C_5_15155006",
+      "line": 559,
+      "action": "intro a m E ha h; have hh := Real.exp_le_exp.mp h; nlinarith",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "fresh_C_6_15156007",
+      "branch": "C",
+      "shape": 6,
+      "n": 15156007,
+      "label": 53,
+      "statement": "∀ a g m:ℝ, 0<a → a*(m+(15156008/30312018:ℝ))≤g → m+(15156008/30312018:ℝ)≤g/a",
+      "source": "archive-general/C",
+      "candidates": [
+        53
+      ],
+      "rank": 1,
+      "selected": 53,
+      "qualified": "DualMillion.try0_fresh_C_6_15156007",
+      "line": 561,
+      "action": "intro a g m ha h; exact (le_div_iff₀ ha).2 (by nlinarith)",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "fresh_C_7_15157008",
+      "branch": "C",
+      "shape": 7,
+      "n": 15157008,
+      "label": 54,
+      "statement": "∀ a b m:ℝ, 0≤a → 0≤b → Real.exp (-a*(m+(15157009/30314020:ℝ)))*Real.exp (-b*(m+(15157009/30314020:ℝ)))=Real.exp (-(a+b)*(m+(15157009/30314020:ℝ)))",
+      "source": "archive-general/C",
+      "candidates": [
+        54
+      ],
+      "rank": 1,
+      "selected": 54,
+      "qualified": "DualMillion.try0_fresh_C_7_15157008",
+      "line": 563,
+      "action": "intro a b m ha hb; rw [← Real.exp_add]; congr 1; ring",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "fresh_C_8_15158009",
+      "branch": "C",
+      "shape": 8,
+      "n": 15158009,
+      "label": 55,
+      "statement": "∀ u v w:ℝ,u≤v+(15158010/30316022:ℝ)→v≤w+(15158010/30316022:ℝ)→u≤w+2*(15158010/30316022:ℝ)",
+      "source": "archive-general/C",
+      "candidates": [
+        55
+      ],
+      "rank": 1,
+      "selected": 55,
+      "qualified": "DualMillion.try0_fresh_C_8_15158009",
+      "line": 565,
+      "action": "intro u v w hu hv; nlinarith",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "fresh_C_9_15159010",
+      "branch": "C",
+      "shape": 9,
+      "n": 15159010,
+      "label": 56,
+      "statement": "∀ x y t:ℝ,x≤(15159011/30318024:ℝ)→(15159011/30318024:ℝ)≤y→0≤t→x*t≤y*t",
+      "source": "archive-general/C",
+      "candidates": [
+        56
+      ],
+      "rank": 1,
+      "selected": 56,
+      "qualified": "DualMillion.try0_fresh_C_9_15159010",
+      "line": 567,
+      "action": "intro x y t hx hy ht; exact mul_le_mul_of_nonneg_right (show x≤y from hx.trans hy) ht",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "fresh_C_10_15160011",
+      "branch": "C",
+      "shape": 10,
+      "n": 15160011,
+      "label": 57,
+      "statement": "∀ a b c:ℝ,a≤(15160012/30320026:ℝ)→(15160012/30320026:ℝ)≤b→b≤c→a≤c",
+      "source": "archive-general/C",
+      "candidates": [
+        57
+      ],
+      "rank": 1,
+      "selected": 57,
+      "qualified": "DualMillion.try0_fresh_C_10_15160011",
+      "line": 569,
+      "action": "intro a b c ha hb hc; exact le_trans ha (le_trans hb hc)",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "fresh_C_11_15161012",
+      "branch": "C",
+      "shape": 11,
+      "n": 15161012,
+      "label": 58,
+      "statement": "∀ a b c:ℝ,0≤a→b≤c→c≤(15161013/30322028:ℝ)→a*b≤a*(15161013/30322028:ℝ)",
+      "source": "archive-general/C",
+      "candidates": [
+        58
+      ],
+      "rank": 1,
+      "selected": 58,
+      "qualified": "DualMillion.try0_fresh_C_11_15161012",
+      "line": 571,
+      "action": "intro a b c ha hb hc; have hh := mul_nonneg ha (sub_nonneg.mpr hb); nlinarith",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "fresh_W_0_16000001",
+      "branch": "W1",
+      "shape": 0,
+      "n": 16000001,
+      "label": 59,
+      "statement": "∀ E s v q:ℝ,E≤s*v → 0≤v → 0≤q → q*E≤q*(s*v)+(16000002/32000006:ℝ)",
+      "source": "actual-within-cell/1",
+      "candidates": [
+        59
+      ],
+      "rank": 1,
+      "selected": 59,
+      "qualified": "DualMillion.try0_fresh_W_0_16000001",
+      "line": 549,
+      "action": "intro E s v q hE hv hq; have hh := mul_le_mul_of_nonneg_left hE hq; nlinarith",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "fresh_W_1_16001002",
+      "branch": "W1",
+      "shape": 1,
+      "n": 16001002,
+      "label": 60,
+      "statement": "∀ a s p:ℝ,0≤(16001003/32002008:ℝ) → a*s≤p → (16001003/32002008:ℝ)*(a*s)≤(16001003/32002008:ℝ)*p",
+      "source": "actual-within-cell/1",
+      "candidates": [
+        60
+      ],
+      "rank": 1,
+      "selected": 60,
+      "qualified": "DualMillion.try0_fresh_W_1_16001002",
+      "line": 551,
+      "action": "intro a s p ha h; exact mul_le_mul_of_nonneg_left h ha",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "fresh_W_2_16002003",
+      "branch": "W1",
+      "shape": 2,
+      "n": 16002003,
+      "label": 61,
+      "statement": "∀ a s p:ℝ,0≤(16002004/32004010:ℝ) → p≤a*s → p*(16002004/32004010:ℝ)≤(a*s)*(16002004/32004010:ℝ)",
+      "source": "actual-within-cell/1",
+      "candidates": [
+        61
+      ],
+      "rank": 1,
+      "selected": 61,
+      "qualified": "DualMillion.try0_fresh_W_2_16002003",
+      "line": 553,
+      "action": "intro a s p ha h; exact mul_le_mul_of_nonneg_right h ha",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "fresh_W_3_16003004",
+      "branch": "W1",
+      "shape": 3,
+      "n": 16003004,
+      "label": 62,
+      "statement": "∀ M v a:ℝ,0<a → 0<v → M*(a*v)≤(16003005/32006012:ℝ) → M≤(16003005/32006012:ℝ)/(a*v)",
+      "source": "actual-within-cell/1",
+      "candidates": [
+        62
+      ],
+      "rank": 1,
+      "selected": 62,
+      "qualified": "DualMillion.try0_fresh_W_3_16003004",
+      "line": 555,
+      "action": "intro M v a ha hv h; exact (le_div_iff₀ (mul_pos ha hv)).2 h",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "fresh_W_4_16004005",
+      "branch": "W1",
+      "shape": 4,
+      "n": 16004005,
+      "label": 63,
+      "statement": "∀ α M:ℝ,(α+(1-α)*M)-1+(16004006/32008014:ℝ)=(1-α)*(M-1)+(16004006/32008014:ℝ)",
+      "source": "actual-within-cell/1",
+      "candidates": [
+        63
+      ],
+      "rank": 1,
+      "selected": 63,
+      "qualified": "DualMillion.try0_fresh_W_4_16004005",
+      "line": 557,
+      "action": "intro α M; ring",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "fresh_W_5_16005006",
+      "branch": "W1",
+      "shape": 5,
+      "n": 16005006,
+      "label": 64,
+      "statement": "∀ (P a:ℝ)(n:ℕ),P≤a^n*(16005007/32010016:ℝ)^n → P≤(a*(16005007/32010016:ℝ))^n",
+      "source": "actual-within-cell/1",
+      "candidates": [
+        64
+      ],
+      "rank": 1,
+      "selected": 64,
+      "qualified": "DualMillion.try0_fresh_W_5_16005006",
+      "line": 559,
+      "action": "intro P a n h; simpa only [mul_pow] using h",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "fresh_W_6_16006007",
+      "branch": "W1",
+      "shape": 6,
+      "n": 16006007,
+      "label": 65,
+      "statement": "∀ w p u:ℝ,p≤u*w → u*w≤(16006008/32012018:ℝ) → p≤(16006008/32012018:ℝ)",
+      "source": "actual-within-cell/1",
+      "candidates": [
+        65
+      ],
+      "rank": 1,
+      "selected": 65,
+      "qualified": "DualMillion.try0_fresh_W_6_16006007",
+      "line": 561,
+      "action": "intro w p u h1 h2; exact h1.trans h2",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "fresh_W_7_16007008",
+      "branch": "W1",
+      "shape": 7,
+      "n": 16007008,
+      "label": 66,
+      "statement": "∀ l E s v:ℝ,0<v → (l+(16007009/32014020:ℝ))*v≤E → E≤s*v → l+(16007009/32014020:ℝ)≤s",
+      "source": "actual-within-cell/1",
+      "candidates": [
+        66
+      ],
+      "rank": 1,
+      "selected": 66,
+      "qualified": "DualMillion.try0_fresh_W_7_16007008",
+      "line": 563,
+      "action": "intro l E s v hv h1 h2; exact le_of_mul_le_mul_right (h1.trans h2) hv",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "fresh_W_8_16008009",
+      "branch": "W1",
+      "shape": 8,
+      "n": 16008009,
+      "label": 67,
+      "statement": "∀ c p k:ℝ,0≤c → (16008010/32016022:ℝ)≤p → c*p≤k → c*(16008010/32016022:ℝ)≤k",
+      "source": "actual-within-cell/1",
+      "candidates": [
+        67
+      ],
+      "rank": 1,
+      "selected": 67,
+      "qualified": "DualMillion.try0_fresh_W_8_16008009",
+      "line": 565,
+      "action": "intro c p k hc hp h; exact (mul_le_mul_of_nonneg_left hp hc).trans h",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "fresh_W_9_16009010",
+      "branch": "W1",
+      "shape": 9,
+      "n": 16009010,
+      "label": 68,
+      "statement": "∀ b M r:ℝ,0≤r → b^2≤M*(16009011/32018024:ℝ) → M*(16009011/32018024:ℝ)≤r^2 → 1-r≤1-b",
+      "source": "actual-within-cell/1",
+      "candidates": [
+        68
+      ],
+      "rank": 1,
+      "selected": 68,
+      "qualified": "DualMillion.try0_fresh_W_9_16009010",
+      "line": 567,
+      "action": "intro b M r hr h1 h2; by_contra! hn; nlinarith [mul_pos (show 0<b-r by linarith) (show 0<b+r by linarith)]",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "fresh_W_10_16010011",
+      "branch": "W2",
+      "shape": 10,
+      "n": 16010011,
+      "label": 69,
+      "statement": "∀ (w:Fin 16010012 → ℝ)(e:ℝ),0<e → (∑ i,w i)=e → (∑ i,w i/e)=1",
+      "source": "actual-within-cell/2",
+      "candidates": [
+        69
+      ],
+      "rank": 1,
+      "selected": 69,
+      "qualified": "DualMillion.try0_fresh_W_10_16010011",
+      "line": 549,
+      "action": "intro w e h hn; rw [← Finset.sum_div, hn]; exact div_self h.ne'",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "fresh_W_11_16011012",
+      "branch": "W2",
+      "shape": 11,
+      "n": 16011012,
+      "label": 70,
+      "statement": "∀ z a b:ℝ,a≠0 → b≠0 → ((16011013/32022028:ℝ)*z/a)/(b/a)=(16011013/32022028:ℝ)*z/b",
+      "source": "actual-within-cell/2",
+      "candidates": [
+        70
+      ],
+      "rank": 1,
+      "selected": 70,
+      "qualified": "DualMillion.try0_fresh_W_11_16011012",
+      "line": 551,
+      "action": "intro z a b ha hb; field_simp",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "fresh_W_12_16012013",
+      "branch": "W2",
+      "shape": 12,
+      "n": 16012013,
+      "label": 71,
+      "statement": "∀ p x y:ℝ,p*(x-(p*x+(1-p)*y))^2+(1-p)*(y-(p*x+(1-p)*y))^2+(16012014/32024030:ℝ)=p*(1-p)*(x-y)^2+(16012014/32024030:ℝ)",
+      "source": "actual-within-cell/2",
+      "candidates": [
+        71
+      ],
+      "rank": 1,
+      "selected": 71,
+      "qualified": "DualMillion.try0_fresh_W_12_16012013",
+      "line": 553,
+      "action": "intro p x y; ring",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "fresh_W_13_16013014",
+      "branch": "W2",
+      "shape": 13,
+      "n": 16013014,
+      "label": 72,
+      "statement": "∀ a b:ℝ,0≤a+(16013015/32026032:ℝ) → 0≤b → (min (a+(16013015/32026032:ℝ)) b)^2≤(a+(16013015/32026032:ℝ))*b",
+      "source": "actual-within-cell/2",
+      "candidates": [
+        72
+      ],
+      "rank": 1,
+      "selected": 72,
+      "qualified": "DualMillion.try0_fresh_W_13_16013014",
+      "line": 555,
+      "action": "intro a b ha hb; exact YMTransfer.Influence.min_sq_le_product _ b ha hb",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "fresh_W_14_16014015",
+      "branch": "W2",
+      "shape": 14,
+      "n": 16014015,
+      "label": 73,
+      "statement": "∀ l h x:ℝ,l≤1 → 1≤h+(16014016/32028034:ℝ) → l≤x → x≤h+(16014016/32028034:ℝ) → max 0 (x-1)*(h+(16014016/32028034:ℝ)-l)≤(h+(16014016/32028034:ℝ)-1)*(x-l)",
+      "source": "actual-within-cell/2",
+      "candidates": [
+        73
+      ],
+      "rank": 1,
+      "selected": 73,
+      "qualified": "DualMillion.try0_fresh_W_14_16014015",
+      "line": 557,
+      "action": "intro l h x hl hh hlx hxh; exact YMTransfer.Influence.likelihood_envelope l _ x hl hh hlx hxh",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "fresh_W_15_16015016",
+      "branch": "W2",
+      "shape": 15,
+      "n": 16015016,
+      "label": 74,
+      "statement": "∀ l h:ℝ,0<l → l≤1 → 1≤h → l<h → 1<2+(16015017/32030036:ℝ) → h≤(2+(16015017/32030036:ℝ))^2*l → (1-l)*(h-1)/(h-l)≤((2+(16015017/32030036:ℝ))-1)/((2+(16015017/32030036:ℝ))+1)",
+      "source": "actual-within-cell/2",
+      "candidates": [
+        74
+      ],
+      "rank": 1,
+      "selected": 74,
+      "qualified": "DualMillion.try0_fresh_W_15_16015016",
+      "line": 559,
+      "action": "intro l h hl hl1 hh hlh hr hratio; exact YMTransfer.Influence.likelihood_ratio_tv_bound l h _ hl hl1 hh hlh hr hratio",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "fresh_W_16_16016017",
+      "branch": "W2",
+      "shape": 16,
+      "n": 16016017,
+      "label": 75,
+      "statement": "∀ x y z a b:ℝ,0≤a → 0≤b → x≤a*y → y≤b*z → x≤a*b*z+(16016018/32032038:ℝ)",
+      "source": "actual-within-cell/2",
+      "candidates": [
+        75
+      ],
+      "rank": 1,
+      "selected": 75,
+      "qualified": "DualMillion.try0_fresh_W_16_16016017",
+      "line": 561,
+      "action": "intro x y z a b ha hb hx hy; have hh := mul_le_mul_of_nonneg_left hy ha; nlinarith",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "fresh_W_17_16017018",
+      "branch": "W2",
+      "shape": 17,
+      "n": 16017018,
+      "label": 76,
+      "statement": "∀ a b p D:ℝ,a<1 → p≤a*p+(b+(16017019/32034040:ℝ))*D → p≤((b+(16017019/32034040:ℝ))/(1-a))*D",
+      "source": "actual-within-cell/2",
+      "candidates": [
+        76
+      ],
+      "rank": 1,
+      "selected": 76,
+      "qualified": "DualMillion.try0_fresh_W_17_16017018",
+      "line": 563,
+      "action": "intro a b p D ha h; exact YMTransfer.Influence.block_weighted_elimination a _ p D ha h",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "fresh_W_18_16018019",
+      "branch": "W2",
+      "shape": 18,
+      "n": 16018019,
+      "label": 77,
+      "statement": "∀ F2 U2 V2 UV2:ℝ,0≤F2 → 0≤U2 → 0≤V2 → 0≤(16018020/32036042:ℝ) → UV2≤(1+(16018020/32036042:ℝ))*(U2+V2) → (U2+V2)^2≤F2*UV2 → (1-(16018020/32036042:ℝ))*F2≤2*F2-U2-V2",
+      "source": "actual-within-cell/2",
+      "candidates": [
+        77
+      ],
+      "rank": 1,
+      "selected": 77,
+      "qualified": "DualMillion.try0_fresh_W_18_16018019",
+      "line": 565,
+      "action": "intro F2 U2 V2 UV2 hF hU hV hρ hUV hcs; exact YMTransfer.Influence.two_projection_variance F2 U2 V2 UV2 _ hF hU hV hρ hUV hcs",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "fresh_W_19_16019020",
+      "branch": "W2",
+      "shape": 19,
+      "n": 16019020,
+      "label": 78,
+      "statement": "∀ x r s:ℝ,x≤r → r*(16019021/32038044:ℝ)≤s → 0≤(16019021/32038044:ℝ) → x*(16019021/32038044:ℝ)≤s",
+      "source": "actual-within-cell/2",
+      "candidates": [
+        78
+      ],
+      "rank": 1,
+      "selected": 78,
+      "qualified": "DualMillion.try0_fresh_W_19_16019020",
+      "line": 567,
+      "action": "intro x r s h1 h2 hx; exact (mul_le_mul_of_nonneg_right h1 hx).trans h2",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "fresh_W_20_16020021",
+      "branch": "W3",
+      "shape": 20,
+      "n": 16020021,
+      "label": 79,
+      "statement": "∀ w:ℝ,0<w+(16020022/32040046:ℝ) → (w+(16020022/32040046:ℝ))/(w+(16020022/32040046:ℝ))=1",
+      "source": "actual-within-cell/3",
+      "candidates": [
+        79
+      ],
+      "rank": 1,
+      "selected": 79,
+      "qualified": "DualMillion.try0_fresh_W_20_16020021",
+      "line": 549,
+      "action": "intro w h; exact div_self h.ne'",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "fresh_W_21_16021022",
+      "branch": "W3",
+      "shape": 21,
+      "n": 16021022,
+      "label": 80,
+      "statement": "∀ (w:Fin 16021023 → ℝ)(S T:Finset (Fin 16021023)),S⊆T → (∀ i,0≤w i) → ∑ i∈S,w i≤∑ i∈T,w i",
+      "source": "actual-within-cell/3",
+      "candidates": [
+        80
+      ],
+      "rank": 1,
+      "selected": 80,
+      "qualified": "DualMillion.try0_fresh_W_21_16021022",
+      "line": 551,
+      "action": "intro w S T hs hw; exact Finset.sum_le_sum_of_subset_of_nonneg hs (fun i hi hn => hw i)",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "fresh_W_22_16022023",
+      "branch": "W3",
+      "shape": 22,
+      "n": 16022023,
+      "label": 81,
+      "statement": "∀ X M R:ℝ,X=M+R → X-M+(16022024/32044050:ℝ)=R+(16022024/32044050:ℝ)",
+      "source": "actual-within-cell/3",
+      "candidates": [
+        81
+      ],
+      "rank": 1,
+      "selected": 81,
+      "qualified": "DualMillion.try0_fresh_W_22_16022023",
+      "line": 553,
+      "action": "intro X M R h; nlinarith",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "fresh_W_23_16023024",
+      "branch": "W3",
+      "shape": 23,
+      "n": 16023024,
+      "label": 82,
+      "statement": "∀ p x y:ℝ,(p*x^2+(1-p)*y^2)-(p*x+(1-p)*y)^2+(16023025/32046052:ℝ)=p*(1-p)*(x-y)^2+(16023025/32046052:ℝ)",
+      "source": "actual-within-cell/3",
+      "candidates": [
+        82
+      ],
+      "rank": 1,
+      "selected": 82,
+      "qualified": "DualMillion.try0_fresh_W_23_16023024",
+      "line": 555,
+      "action": "intro p x y; ring",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "fresh_W_24_16024025",
+      "branch": "W3",
+      "shape": 24,
+      "n": 16024025,
+      "label": 83,
+      "statement": "∀ u c v:ℝ,c≠0 → v≠0 → ((u+(16024026/32048054:ℝ))/v)/(c/v)=(u+(16024026/32048054:ℝ))/c",
+      "source": "actual-within-cell/3",
+      "candidates": [
+        83
+      ],
+      "rank": 1,
+      "selected": 83,
+      "qualified": "DualMillion.try0_fresh_W_24_16024025",
+      "line": 557,
+      "action": "intro u c v hc hv; field_simp",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "fresh_W_25_16025026",
+      "branch": "W3",
+      "shape": 25,
+      "n": 16025026,
+      "label": 84,
+      "statement": "∀ V R V0 R0 a b C:ℝ,0<a → 0≤b → 0≤C → V≤b*V0 → V0≤C*R0 → a*R0≤R → V≤(b*C*R)/a",
+      "source": "actual-within-cell/3",
+      "candidates": [
+        84
+      ],
+      "rank": 1,
+      "selected": 84,
+      "qualified": "DualMillion.try0_fresh_W_25_16025026",
+      "line": 559,
+      "action": "intro V R V0 R0 a b C ha hb hC h1 h2 h3; have h := mul_le_mul_of_nonneg_left h2 hb; have h4 := mul_le_mul_of_nonneg_left h3 (mul_nonneg hb hC); have ht := mul_le_mul_of_nonneg_right (h1.trans h) ha.le; exact (le_div_iff₀ ha).2 (by nlinarith)",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "fresh_W_26_16026027",
+      "branch": "W3",
+      "shape": 26,
+      "n": 16026027,
+      "label": 85,
+      "statement": "∀ v w x y a b:ℝ,v=w+x → w≤a+(16026028/32052058:ℝ) → x≤b → v≤a+b+(16026028/32052058:ℝ)",
+      "source": "actual-within-cell/3",
+      "candidates": [
+        85
+      ],
+      "rank": 1,
+      "selected": 85,
+      "qualified": "DualMillion.try0_fresh_W_26_16026027",
+      "line": 561,
+      "action": "intro v w x y a b h1 h2 h3; nlinarith",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "fresh_W_27_16027028",
+      "branch": "W3",
+      "shape": 27,
+      "n": 16027028,
+      "label": 86,
+      "statement": "∀ s t r L R:ℝ,0≤s → 0≤t → r≤1 → s≤r*s+t → t^2≤L*R → 0≤(16027029/32054060:ℝ) → (1-r)^2*s^2≤L*R+(16027029/32054060:ℝ)",
+      "source": "actual-within-cell/3",
+      "candidates": [
+        86
+      ],
+      "rank": 1,
+      "selected": 86,
+      "qualified": "DualMillion.try0_fresh_W_27_16027028",
+      "line": 563,
+      "action": "intro s t r L R hs ht hρ h1 h2 hq; have hle := (show (1-r)*s≤t by nlinarith); have hd := mul_nonneg (show 0≤1-r by linarith) hs; nlinarith [mul_nonneg (sub_nonneg.mpr hle) (add_nonneg hd ht)]",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "fresh_W_28_16028029",
+      "branch": "W3",
+      "shape": 28,
+      "n": 16028029,
+      "label": 87,
+      "statement": "∀ L L0 r C:ℝ,L≤L0 → 0<L0 → 0<(1-r)^2 → 0<(1-(16028030/32056062:ℝ))^2 → (1-(16028030/32056062:ℝ))^2≤(1-r)^2 → C≤L/(1-r)^2 → C≤L0/(1-(16028030/32056062:ℝ))^2",
+      "source": "actual-within-cell/3",
+      "candidates": [
+        87
+      ],
+      "rank": 1,
+      "selected": 87,
+      "qualified": "DualMillion.try0_fresh_W_28_16028029",
+      "line": 565,
+      "action": "intro L L0 r C hL hr hp hq hd h; exact h.trans ((div_le_div_iff₀ hp hq).2 (by nlinarith [mul_nonneg (sub_nonneg.mpr hL) hq.le, mul_nonneg hr.le (sub_nonneg.mpr hd)]))",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "fresh_W_29_16029030",
+      "branch": "W3",
+      "shape": 29,
+      "n": 16029030,
+      "label": 88,
+      "statement": "∀ δ c:ℝ,0<δ → δ<1 → 4*(1-δ)≤c*8*δ*(1-δ) → 1/(2*δ)≤c+(16029031/32058064:ℝ)",
+      "source": "actual-within-cell/3",
+      "candidates": [
+        88
+      ],
+      "rank": 1,
+      "selected": 88,
+      "qualified": "DualMillion.try0_fresh_W_29_16029030",
+      "line": 567,
+      "action": "intro δ c hd hδ h; have h2 := le_of_mul_le_mul_right (show 1*(4*(1-δ))≤(c*(2*δ))*(4*(1-δ)) by nlinarith) (by linarith : 0<4*(1-δ)); exact (show 1/(2*δ)≤c from (div_le_iff₀ (by positivity)).2 (by nlinarith)).trans (by linarith)",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "novel_product_0",
+      "branch": "minorization-shape",
+      "shape": 0,
+      "n": 17000001,
+      "statement": "∀ e:ℝ,0<e → (∀ i, 0<AM mass i → AM mass i≤(17000002/51000009:ℝ) → (e*AM mass i) - e*AM mass i^2≤AF flow i) → Rate mass flow (17000002/51000009:ℝ) (e*(1-(17000002/51000009:ℝ)))",
+      "source": "archive-general/minorization",
+      "candidates": [
+        18,
+        23
+      ],
+      "rank": 1,
+      "selected": 18,
+      "qualified": "DualMillion.try0_novel_product_0",
+      "line": 549,
+      "action": "intro e he h i hm hh; have hp := mul_nonneg (mul_nonneg he.le hm.le) (sub_nonneg.mpr hh); have hf := h i hm hh; simp only [AM, AF] at *; nlinarith",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "novel_product_0",
+      "branch": "minorization-shape",
+      "shape": 0,
+      "n": 17000001,
+      "statement": "∀ e:ℝ,0<e → (∀ i, 0<AM mass i → AM mass i≤(17000002/51000009:ℝ) → (e*AM mass i) - e*AM mass i^2≤AF flow i) → Rate mass flow (17000002/51000009:ℝ) (e*(1-(17000002/51000009:ℝ)))",
+      "source": "archive-general/minorization",
+      "candidates": [
+        18,
+        23
+      ],
+      "rank": 2,
+      "selected": 23,
+      "qualified": "DualMillion.try1_novel_product_0",
+      "line": 551,
+      "action": "intro c d hd hc i hm hh; exact (mul_le_mul_of_nonneg_right hd hm.le).trans (hc i hm hh)",
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": false
+    },
+    {
+      "name": "novel_product_1",
+      "branch": "minorization-shape",
+      "shape": 1,
+      "n": 17001002,
+      "statement": "∀ e:ℝ,0<e → (∀ i, 0<AM mass i → AM mass i≤(17001003/51003012:ℝ) → (1-AM mass i)*(AM mass i*e)≤AF flow i) → Rate mass flow (17001003/51003012:ℝ) (e*(1-(17001003/51003012:ℝ)))",
+      "source": "archive-general/minorization",
+      "candidates": [
+        18,
+        23
+      ],
+      "rank": 1,
+      "selected": 18,
+      "qualified": "DualMillion.try0_novel_product_1",
+      "line": 553,
+      "action": "intro e he h i hm hh; have hp := mul_nonneg (mul_nonneg he.le hm.le) (sub_nonneg.mpr hh); have hf := h i hm hh; simp only [AM, AF] at *; nlinarith",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "novel_product_1",
+      "branch": "minorization-shape",
+      "shape": 1,
+      "n": 17001002,
+      "statement": "∀ e:ℝ,0<e → (∀ i, 0<AM mass i → AM mass i≤(17001003/51003012:ℝ) → (1-AM mass i)*(AM mass i*e)≤AF flow i) → Rate mass flow (17001003/51003012:ℝ) (e*(1-(17001003/51003012:ℝ)))",
+      "source": "archive-general/minorization",
+      "candidates": [
+        18,
+        23
+      ],
+      "rank": 2,
+      "selected": 23,
+      "qualified": "DualMillion.try1_novel_product_1",
+      "line": 555,
+      "action": "intro c d hd hc i hm hh; exact (mul_le_mul_of_nonneg_right hd hm.le).trans (hc i hm hh)",
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": false
+    },
+    {
+      "name": "novel_product_2",
+      "branch": "minorization-shape",
+      "shape": 2,
+      "n": 17002003,
+      "statement": "∀ e:ℝ,0<e → (∀ i, 0<AM mass i → AM mass i≤(17002004/51006015:ℝ) → (AM mass i - AM mass i*AM mass i)*e≤AF flow i) → Rate mass flow (17002004/51006015:ℝ) (e*(1-(17002004/51006015:ℝ)))",
+      "source": "archive-general/minorization",
+      "candidates": [
+        18,
+        23
+      ],
+      "rank": 1,
+      "selected": 18,
+      "qualified": "DualMillion.try0_novel_product_2",
+      "line": 557,
+      "action": "intro e he h i hm hh; have hp := mul_nonneg (mul_nonneg he.le hm.le) (sub_nonneg.mpr hh); have hf := h i hm hh; simp only [AM, AF] at *; nlinarith",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "novel_product_2",
+      "branch": "minorization-shape",
+      "shape": 2,
+      "n": 17002003,
+      "statement": "∀ e:ℝ,0<e → (∀ i, 0<AM mass i → AM mass i≤(17002004/51006015:ℝ) → (AM mass i - AM mass i*AM mass i)*e≤AF flow i) → Rate mass flow (17002004/51006015:ℝ) (e*(1-(17002004/51006015:ℝ)))",
+      "source": "archive-general/minorization",
+      "candidates": [
+        18,
+        23
+      ],
+      "rank": 2,
+      "selected": 23,
+      "qualified": "DualMillion.try1_novel_product_2",
+      "line": 559,
+      "action": "intro c d hd hc i hm hh; exact (mul_le_mul_of_nonneg_right hd hm.le).trans (hc i hm hh)",
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": false
+    },
+    {
+      "name": "novel_product_3",
+      "branch": "minorization-shape",
+      "shape": 3,
+      "n": 17003004,
+      "statement": "∀ e:ℝ,0<e → (∀ i, 0<AM mass i → AM mass i≤(17003005/51009018:ℝ) → e*(AM mass i*(1-AM mass i))≤AF flow i) → Rate mass flow (17003005/51009018:ℝ) (e*(1-(17003005/51009018:ℝ)))",
+      "source": "archive-general/minorization",
+      "candidates": [
+        18,
+        23
+      ],
+      "rank": 1,
+      "selected": 18,
+      "qualified": "DualMillion.try0_novel_product_3",
+      "line": 561,
+      "action": "intro e he h i hm hh; have hp := mul_nonneg (mul_nonneg he.le hm.le) (sub_nonneg.mpr hh); have hf := h i hm hh; simp only [AM, AF] at *; nlinarith",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "novel_product_3",
+      "branch": "minorization-shape",
+      "shape": 3,
+      "n": 17003004,
+      "statement": "∀ e:ℝ,0<e → (∀ i, 0<AM mass i → AM mass i≤(17003005/51009018:ℝ) → e*(AM mass i*(1-AM mass i))≤AF flow i) → Rate mass flow (17003005/51009018:ℝ) (e*(1-(17003005/51009018:ℝ)))",
+      "source": "archive-general/minorization",
+      "candidates": [
+        18,
+        23
+      ],
+      "rank": 2,
+      "selected": 23,
+      "qualified": "DualMillion.try1_novel_product_3",
+      "line": 563,
+      "action": "intro c d hd hc i hm hh; exact (mul_le_mul_of_nonneg_right hd hm.le).trans (hc i hm hh)",
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": false
+    },
+    {
+      "name": "novel_product_4",
+      "branch": "minorization-shape",
+      "shape": 4,
+      "n": 17004005,
+      "statement": "∀ e:ℝ,0<e → (∀ i, 0<AM mass i → AM mass i≤(17004006/51012021:ℝ) → (AM mass i*(1-AM mass i))*e≤AF flow i) → Rate mass flow (17004006/51012021:ℝ) (e*(1-(17004006/51012021:ℝ)))",
+      "source": "archive-general/minorization",
+      "candidates": [
+        18,
+        23
+      ],
+      "rank": 1,
+      "selected": 18,
+      "qualified": "DualMillion.try0_novel_product_4",
+      "line": 565,
+      "action": "intro e he h i hm hh; have hp := mul_nonneg (mul_nonneg he.le hm.le) (sub_nonneg.mpr hh); have hf := h i hm hh; simp only [AM, AF] at *; nlinarith",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "novel_product_4",
+      "branch": "minorization-shape",
+      "shape": 4,
+      "n": 17004005,
+      "statement": "∀ e:ℝ,0<e → (∀ i, 0<AM mass i → AM mass i≤(17004006/51012021:ℝ) → (AM mass i*(1-AM mass i))*e≤AF flow i) → Rate mass flow (17004006/51012021:ℝ) (e*(1-(17004006/51012021:ℝ)))",
+      "source": "archive-general/minorization",
+      "candidates": [
+        18,
+        23
+      ],
+      "rank": 2,
+      "selected": 23,
+      "qualified": "DualMillion.try1_novel_product_4",
+      "line": 567,
+      "action": "intro c d hd hc i hm hh; exact (mul_le_mul_of_nonneg_right hd hm.le).trans (hc i hm hh)",
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": false
+    },
+    {
+      "name": "novel_product_5",
+      "branch": "minorization-shape",
+      "shape": 5,
+      "n": 17005006,
+      "statement": "∀ e:ℝ,0<e → (∀ i, 0<AM mass i → AM mass i≤(17005007/51015024:ℝ) → AM mass i*e*(1-AM mass i)≤AF flow i) → Rate mass flow (17005007/51015024:ℝ) (e*(1-(17005007/51015024:ℝ)))",
+      "source": "archive-general/minorization",
+      "candidates": [
+        18,
+        23
+      ],
+      "rank": 1,
+      "selected": 18,
+      "qualified": "DualMillion.try0_novel_product_5",
+      "line": 569,
+      "action": "intro e he h i hm hh; have hp := mul_nonneg (mul_nonneg he.le hm.le) (sub_nonneg.mpr hh); have hf := h i hm hh; simp only [AM, AF] at *; nlinarith",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "novel_product_5",
+      "branch": "minorization-shape",
+      "shape": 5,
+      "n": 17005006,
+      "statement": "∀ e:ℝ,0<e → (∀ i, 0<AM mass i → AM mass i≤(17005007/51015024:ℝ) → AM mass i*e*(1-AM mass i)≤AF flow i) → Rate mass flow (17005007/51015024:ℝ) (e*(1-(17005007/51015024:ℝ)))",
+      "source": "archive-general/minorization",
+      "candidates": [
+        18,
+        23
+      ],
+      "rank": 2,
+      "selected": 23,
+      "qualified": "DualMillion.try1_novel_product_5",
+      "line": 571,
+      "action": "intro c d hd hc i hm hh; exact (mul_le_mul_of_nonneg_right hd hm.le).trans (hc i hm hh)",
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": false
+    },
+    {
+      "name": "novel_product_6",
+      "branch": "minorization-shape",
+      "shape": 6,
+      "n": 17006007,
+      "statement": "∀ e:ℝ,0<e → (∀ i, 0<AM mass i → AM mass i≤(17006008/51018027:ℝ) → (AM mass i*e)-(AM mass i*AM mass i*e)≤AF flow i) → Rate mass flow (17006008/51018027:ℝ) (e*(1-(17006008/51018027:ℝ)))",
+      "source": "archive-general/minorization",
+      "candidates": [
+        18,
+        23
+      ],
+      "rank": 1,
+      "selected": 18,
+      "qualified": "DualMillion.try0_novel_product_6",
+      "line": 573,
+      "action": "intro e he h i hm hh; have hp := mul_nonneg (mul_nonneg he.le hm.le) (sub_nonneg.mpr hh); have hf := h i hm hh; simp only [AM, AF] at *; nlinarith",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "novel_product_6",
+      "branch": "minorization-shape",
+      "shape": 6,
+      "n": 17006007,
+      "statement": "∀ e:ℝ,0<e → (∀ i, 0<AM mass i → AM mass i≤(17006008/51018027:ℝ) → (AM mass i*e)-(AM mass i*AM mass i*e)≤AF flow i) → Rate mass flow (17006008/51018027:ℝ) (e*(1-(17006008/51018027:ℝ)))",
+      "source": "archive-general/minorization",
+      "candidates": [
+        18,
+        23
+      ],
+      "rank": 2,
+      "selected": 23,
+      "qualified": "DualMillion.try1_novel_product_6",
+      "line": 575,
+      "action": "intro c d hd hc i hm hh; exact (mul_le_mul_of_nonneg_right hd hm.le).trans (hc i hm hh)",
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": false
+    },
+    {
+      "name": "novel_product_7",
+      "branch": "minorization-shape",
+      "shape": 7,
+      "n": 17007008,
+      "statement": "∀ e:ℝ,0<e → (∀ i, 0<AM mass i → AM mass i≤(17007009/51021030:ℝ) → e*AM mass i*(1-AM mass i) + 0≤AF flow i) → Rate mass flow (17007009/51021030:ℝ) (e*(1-(17007009/51021030:ℝ)))",
+      "source": "archive-general/minorization",
+      "candidates": [
+        18,
+        23
+      ],
+      "rank": 1,
+      "selected": 18,
+      "qualified": "DualMillion.try0_novel_product_7",
+      "line": 577,
+      "action": "intro e he h i hm hh; have hp := mul_nonneg (mul_nonneg he.le hm.le) (sub_nonneg.mpr hh); have hf := h i hm hh; simp only [AM, AF] at *; nlinarith",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "novel_product_7",
+      "branch": "minorization-shape",
+      "shape": 7,
+      "n": 17007008,
+      "statement": "∀ e:ℝ,0<e → (∀ i, 0<AM mass i → AM mass i≤(17007009/51021030:ℝ) → e*AM mass i*(1-AM mass i) + 0≤AF flow i) → Rate mass flow (17007009/51021030:ℝ) (e*(1-(17007009/51021030:ℝ)))",
+      "source": "archive-general/minorization",
+      "candidates": [
+        18,
+        23
+      ],
+      "rank": 2,
+      "selected": 23,
+      "qualified": "DualMillion.try1_novel_product_7",
+      "line": 579,
+      "action": "intro c d hd hc i hm hh; exact (mul_le_mul_of_nonneg_right hd hm.le).trans (hc i hm hh)",
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": false
+    },
+    {
+      "name": "weaken_conductance",
+      "statement": "∀ c d : ℝ, d ≤ c → C.ProjectedConductance K c → C.ProjectedConductance K d",
+      "n": 2001000,
+      "source": "archive-general/exact",
+      "branch": "original",
+      "candidates": [
+        23,
+        6
+      ],
+      "rank": 1,
+      "selected": 23,
+      "qualified": "DualMillion.try0_weaken_conductance",
+      "line": 556,
+      "action": "intro c d hd hc i hm hh; exact (mul_le_mul_of_nonneg_right hd hm.le).trans (hc i hm hh)",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "weaken_conductance",
+      "statement": "∀ c d : ℝ, d ≤ c → C.ProjectedConductance K c → C.ProjectedConductance K d",
+      "n": 2001000,
+      "source": "archive-general/exact",
+      "branch": "original",
+      "candidates": [
+        23,
+        6
+      ],
+      "rank": 2,
+      "selected": 6,
+      "qualified": "DualMillion.try1_weaken_conductance",
+      "line": 558,
+      "action": "intro c d hd hc i hm hh; exact (mul_le_mul_of_nonneg_right hd hm.le).trans (hc i hm hh)",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "minorization_to_half_rate",
+      "statement": "∀ ε : ℝ, 0 < ε → (∀ A : Set I, 0 < cutMass C A → cutMass C A ≤ 1/2 → ε * cutMass C A * (1 - cutMass C A) ≤ cutFlow C K A) → C.ProjectedConductance K (ε / 2)",
+      "n": 2001000,
+      "source": "archive-general/exact",
+      "branch": "original",
+      "candidates": [
+        23,
+        18
+      ],
+      "rank": 1,
+      "selected": 23,
+      "qualified": "DualMillion.try0_minorization_to_half_rate",
+      "line": 560,
+      "action": "intro c d hd hc i hm hh; exact (mul_le_mul_of_nonneg_right hd hm.le).trans (hc i hm hh)",
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": false
+    },
+    {
+      "name": "minorization_to_half_rate",
+      "statement": "∀ ε : ℝ, 0 < ε → (∀ A : Set I, 0 < cutMass C A → cutMass C A ≤ 1/2 → ε * cutMass C A * (1 - cutMass C A) ≤ cutFlow C K A) → C.ProjectedConductance K (ε / 2)",
+      "n": 2001000,
+      "source": "archive-general/exact",
+      "branch": "original",
+      "candidates": [
+        23,
+        18
+      ],
+      "rank": 2,
+      "selected": 18,
+      "qualified": "DualMillion.try1_minorization_to_half_rate",
+      "line": 562,
+      "action": "intro e he h i hm hh; have hp := mul_nonneg (mul_nonneg he.le hm.le) (sub_nonneg.mpr hh); have hf := h i hm hh; simp only [cutMass, cutFlow] at *; nlinarith",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "relative_flow_transfer",
+      "statement": "∀ c δ : ℝ, δ < c → C.ProjectedConductance K0 c → (∀ A : Set I, 0 < cutMass C A → cutMass C A ≤ 1/2 → cutFlow C K0 A - δ * cutMass C A ≤ cutFlow C K A) → 0 < c - δ ∧ C.ProjectedConductance K (c - δ)",
+      "n": 2001000,
+      "source": "archive-general/exact",
+      "branch": "original",
+      "candidates": [
+        19,
+        23
+      ],
+      "rank": 1,
+      "selected": 19,
+      "qualified": "DualMillion.try0_relative_flow_transfer",
+      "line": 564,
+      "action": "intro c d hd hr h; refine ⟨by linarith, ?_⟩; intro i hm hh; have hx := hr i hm hh; have hy := h i hm hh; simp only [cutMass, cutFlow] at *; nlinarith",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "relative_flow_transfer",
+      "statement": "∀ c δ : ℝ, δ < c → C.ProjectedConductance K0 c → (∀ A : Set I, 0 < cutMass C A → cutMass C A ≤ 1/2 → cutFlow C K0 A - δ * cutMass C A ≤ cutFlow C K A) → 0 < c - δ ∧ C.ProjectedConductance K (c - δ)",
+      "n": 2001000,
+      "source": "archive-general/exact",
+      "branch": "original",
+      "candidates": [
+        19,
+        23
+      ],
+      "rank": 2,
+      "selected": 23,
+      "qualified": "DualMillion.try1_relative_flow_transfer",
+      "line": 566,
+      "action": "intro c d hd hc i hm hh; exact (mul_le_mul_of_nonneg_right hd hm.le).trans (hc i hm hh)",
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": false
+    },
+    {
+      "name": "obstructed_cut",
+      "statement": "∀ (c : ℝ) (A : Set I), 0 < cutMass C A → cutMass C A ≤ 1/2 → cutFlow C K A < c * cutMass C A → ¬ C.ProjectedConductance K c",
+      "n": 2001000,
+      "source": "archive-general/exact",
+      "branch": "original",
+      "candidates": [
+        20,
+        22
+      ],
+      "rank": 1,
+      "selected": 20,
+      "qualified": "DualMillion.try0_obstructed_cut",
+      "line": 568,
+      "action": "intro c i hm hh hf hc; have hx := hc i hm hh; simp only [cutMass, cutFlow] at *; exact (not_lt_of_ge hx) hf",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "obstructed_cut",
+      "statement": "∀ (c : ℝ) (A : Set I), 0 < cutMass C A → cutMass C A ≤ 1/2 → cutFlow C K A < c * cutMass C A → ¬ C.ProjectedConductance K c",
+      "n": 2001000,
+      "source": "archive-general/exact",
+      "branch": "original",
+      "candidates": [
+        20,
+        22
+      ],
+      "rank": 2,
+      "selected": 22,
+      "qualified": "DualMillion.try1_obstructed_cut",
+      "line": 570,
+      "action": "intro c i hc hm hh hf h; have hx := h i hm hh; have hp := mul_pos hc hm; simp only [cutMass, cutFlow] at *; nlinarith",
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": false
+    },
+    {
+      "name": "normalized_cut_rate",
+      "statement": "∀ (c : ℝ) (A : Set I), 0 < cutMass C A → cutMass C A ≤ 1/2 → C.ProjectedConductance K c → c ≤ cutFlow C K A / cutMass C A",
+      "n": 2001000,
+      "source": "archive-general/exact",
+      "branch": "original",
+      "candidates": [
+        24,
+        21
+      ],
+      "rank": 1,
+      "selected": 24,
+      "qualified": "DualMillion.try0_normalized_cut_rate",
+      "line": 572,
+      "action": "intro c i hm hh hc; exact (le_div_iff₀ hm).2 (hc i hm hh)",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "normalized_cut_rate",
+      "statement": "∀ (c : ℝ) (A : Set I), 0 < cutMass C A → cutMass C A ≤ 1/2 → C.ProjectedConductance K c → c ≤ cutFlow C K A / cutMass C A",
+      "n": 2001000,
+      "source": "archive-general/exact",
+      "branch": "original",
+      "candidates": [
+        24,
+        21
+      ],
+      "rank": 2,
+      "selected": 21,
+      "qualified": "DualMillion.try1_normalized_cut_rate",
+      "line": 574,
+      "action": "intro c i hm hh hf hc; have hx := (le_div_iff₀ hm).2 (hc i hm hh); simp only [cutMass, cutFlow] at *; exact (not_lt_of_ge hx) hf",
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": false
+    },
+    {
+      "name": "within_coarse_absorption",
+      "statement": "∀ (V W Q c δ E : ℝ), V = W + Q → 0 ≤ Q → 0 ≤ δ → δ < c → c * V ≤ E + δ * W → 0 < c - δ ∧ (c - δ) * V ≤ E",
+      "n": 2001000,
+      "source": "archive-general/exact",
+      "branch": "original",
+      "candidates": [
+        25,
+        5
+      ],
+      "rank": 1,
+      "selected": 25,
+      "qualified": "DualMillion.try0_within_coarse_absorption",
+      "line": 576,
+      "action": "intro V W Q c d E hV hQ hd hm hE; constructor; linarith; have hmul := mul_nonneg hd hQ; nlinarith",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "within_coarse_absorption",
+      "statement": "∀ (V W Q c δ E : ℝ), V = W + Q → 0 ≤ Q → 0 ≤ δ → δ < c → c * V ≤ E + δ * W → 0 < c - δ ∧ (c - δ) * V ≤ E",
+      "n": 2001000,
+      "source": "archive-general/exact",
+      "branch": "original",
+      "candidates": [
+        25,
+        5
+      ],
+      "rank": 2,
+      "selected": 5,
+      "qualified": "DualMillion.try1_within_coarse_absorption",
+      "line": 578,
+      "action": "intro V W Q c d E hV hQ hd hm hE; constructor; linarith; have hmul := mul_nonneg hd hQ; nlinarith",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    }
+  ],
+  "training_updates": 0,
+  "scope": "metadata router and frozen model top-2 native verifier fallback; fresh parameter variants and eight novel algebraic shapes; repeated original six not a virgin exam; no physical statement proved"
+}

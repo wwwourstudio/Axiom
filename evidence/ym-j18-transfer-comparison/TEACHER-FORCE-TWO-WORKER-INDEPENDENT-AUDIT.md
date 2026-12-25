@@ -1,0 +1,31 @@
+# Independent review of two problem-only teacher research outcomes
+
+Author: Uncle Ted.
+
+Scope: analytic review of exact saved source, not native Lean certification or new model training. Independent replay of actual teacher decision and evidence is in physical-ym/teacher-next-problem-independent-audit-v1 (a84cd57280d364105eee73a9c1c0f1f08448ef34). The frozen learned teacher selected R-FORCE-AT as problem only. Two independent workers chose their own proof methods; their techniques were not model outputs.
+
+## Conditional path theorem: accepted at precise scope
+
+Source bef6238fe5611f19ce09e74bc2de92549123dc6d, R-FORCE-AT-PATH-CONDITIONAL-FORCE-CLASS.md. In actual independent, trimmed, noninteracting straight-path geometry, conditioning the full exterior makes selected fine links independent vMF, with exact product endpoint pins. Quaternion prefix substitution P_j=Q_j A_j (A_j=A_{j-1}a_j) is Haar-preserving and turns a_j dot U_j into Q_{j-1} dot Q_j by cyclic real quaternion trace. Spread twist yields affine force coefficient B_j=X(κ_j Q_{j-1}−κ_{j+1}Q_{j+1})/m; the sign follows skew symmetry of left multiplication by unit imaginary X. Conditional strength ≤2κ_max.
+
+Two radial intervals u∈[1/(4k),1/(2k)] and [1/k,3/(2k)], compared with denominator sqrt(2)Γ(3/2)k^-3/2, give fixed probabilities, radial variance ≥c/k² and tangent variance ≥c/k; low k covered by positive density lower vs Haar. Mean defect ≥c/(1+k) and E x≤min(1,k) hold. Prior uniform relative Haar pin amplification even after omitting up to three links yields Bayes density ratios ≥3/5 for two selected increments. Consequently the conditional path AT variance denominator is ≥cW/[m²(1+2κ_max)²], W=Σκ_j²/(1+κ_j); this avoids an invalid nonzero uniform-staple hypothesis.
+
+The numerator is relative to same W, not an additive error that would dominate arbitrarily weak staples. Convolution with centered small-strength factor bounds one-increment pin bias by O(ε min(1,κ_i)), with i the weakest other link. Summing κ_j times this cost ≤O(εW) by splitting off one global weakest link. Endpoint Hessian via left and right differentiation of two weakest central convolution factors is bounded by ε κ_i κ_j, since derivatives integrate zero and the remaining density differs uniformly from Haar by ε. The product ≤(1+κ_max)W/(m−1); ε≤(m−1)/(m²(1+κ_max)) establishes Hessian contribution O(W/m²). Thus conditional path force variance ≤O(W/m²) and conditional AT ratio ≤C(1+β)². Zero strength case is genuinely trivial, not division by zero.
+
+Returning to actual full force: original weights j/L scale fluctuating selected path force by m/L; other terms are deterministic given exterior and endpoints. Independent paths add variances. Each selected interior prefix variation changes only adjacent selected raw links, so those conditional variances appear among terms of original full denominator. Therefore
+
+    E_{ξ|V} Var(F_X^spread | ξ,V) ≤ C(1+β)^2 D_full(F_X^spread).
+
+Under β=O(log L), C(1+β)²=o(L/β²) (for positive β). The theorem is genuine and uniform over allowed volumes/exteriors. It bounds only the first component in law of total variance, not Var_{ξ|V}(E[F|ξ,V]). Deterministic exterior contributions to the actual original spread mean must remain in the second term; one must not identify it blindly with selected-path mean alone.
+
+## Sibling gauge-cycle theorem and structural obstruction: accepted at precise scope
+
+Source 3c50637b8016bc6e3b5f8dc299787190eb4d42a8, TEACHER-FORCE-SIBLING-GAUGE-CYCLE-COVARIANCE.md. Exact actual endpoint disintegration p(V)=∫∏q_c(V_c|ξ)dν, with ν unpinned true exterior, is gauge covariant. Formal markers give multilinear coefficients ψ_S with zero Haar mean in each selected edge. Degree-one vertex gauge action on its sole edge is transitive, so leaf support vanishes; forests vanish. No unjustified claim that arbitrary bridges vanish. For vertex-disjoint simple cycles C,D, only C,D,C∪D are leafless nonempty subsets of their union. The squarefree coefficient of formal log is therefore ψ_{C∪D}−ψ_Cψ_D, exactly covariance of independently vertex-Haar-gauge-averaged actual local exterior marks. Vertex disjointness makes joint averaging factor; gauge invariance follows by endpoint covariance and Haar invariance. Differentiated bounds 2B² ε^{|C|+|D|−2} use inherited normalized twist slope sqrt(12βδ/m). Bounds are small but independent of cycle distance and cannot sum over arbitrary volume. Formal expansion near zero is no convergence proof at markers all equal one.
+
+At actual markers one, normalized posterior differentiation gives off-diagonal mixed Hess log p equal to conditional covariance of the corresponding endpoint scores. This is one exact contribution to the exterior force mean correlation obstruction, not generally the entire original spread mean.
+
+Countermodel uses fixed 1/2 global latent prior, independent Haar vertex gauges, genuine rotated central vMF convolution path factors and disjoint cycles. Cycle density after averaging gauges is h_κ^{*ℓL} on holonomy, nonconstant by nonzero fundamental representation scalar Fourier multiplier. Opposite regular levels exp(±s) exist by continuity and Sard; balanced pinned cycles make product likelihood exactly one, so posterior remains 1/2. Unit collective direction with individually aligned derivative magnitudes ≥b and weights 1/sqrt(M) has mean difference ≥b sqrt(M). Total variance gives ≥Mb²/4. Thus gauge invariance, true convolution families, product conditional structure and tiny local amplitudes alone cannot prove uniform-in-volume exterior force control. Global latent mixture is a logical countermodel, **not actual Wilson exterior law**, so does not prove failure of physical claim.
+
+## Shared remaining exact gate
+
+The two independent worker results fit together: conditional-interior force class is now controlled at the requested rate, gauge pruning identifies where actual exterior marked correlation remains, and the structural countermodel rules out dropping this premise. Neither proves the full actual pinned Wilson force-class AT estimate. No uniform physical-time decay, hidden complement/center gap, continuum existence or Yang–Mills mass gap established. No new task selection was made in this audit.

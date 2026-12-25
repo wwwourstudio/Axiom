@@ -1,0 +1,14 @@
+'NeoYMExamStrict.exam_cut_complement_invariance' depends on axioms: [propext, Classical.choice, Quot.sound]
+Try this:
+  [apply] (expose_names; exact Real.exp_pos (-t * m))
+'NeoYMExamStrict.exam_exp_positivity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NeoYMExamStrict.exam_scaled_gap_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NeoYMExamStrict.exam_variance_translation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NeoYMExamStrict.exam_exponential_contraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NeoYMExamStrict.exam_transfer_semigroup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NeoYMExamStrict.exam_generator_dominance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NeoYMExamStrict.exam_sector_norm_coercivity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NeoYMExamStrict.exam_perturbation_margin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NeoYMExamStrict.exam_two_step_loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NeoYMExamStrict.exam_reversible_balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NeoYMExamStrict.exam_scaled_time_order' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,463 @@
+{
+  "author": "Uncle Ted.",
+  "engine": "158.0.8127.0",
+  "prior_sha256": "3e6150cc9b8c40ffc1c9b4b941e03244eb8361ef3652c7fbcae4fbca626c651a",
+  "source_sha256": "f59af7e258b9d3f2f86bff4f58f249ee7bd6e27b6106b75d2834a87ead244ea6",
+  "module_candidates": 60,
+  "module_home_cases": 360,
+  "module_passes": 54,
+  "modules": [
+    {
+      "id": "shell",
+      "winner": "shell-10",
+      "scores": [
+        {
+          "id": "shell-01",
+          "score": -857.1875,
+          "failed": []
+        },
+        {
+          "id": "shell-02",
+          "score": -829.1875,
+          "failed": []
+        },
+        {
+          "id": "shell-03",
+          "score": -825.1875,
+          "failed": []
+        },
+        {
+          "id": "shell-04",
+          "score": -833.1875,
+          "failed": []
+        },
+        {
+          "id": "shell-05",
+          "score": -829.1875,
+          "failed": []
+        },
+        {
+          "id": "shell-06",
+          "score": -837.1875,
+          "failed": []
+        },
+        {
+          "id": "shell-07",
+          "score": -853.1875,
+          "failed": []
+        },
+        {
+          "id": "shell-08",
+          "score": -857.1875,
+          "failed": []
+        },
+        {
+          "id": "shell-09",
+          "score": -853.1875,
+          "failed": []
+        },
+        {
+          "id": "shell-10",
+          "score": -813.1875,
+          "failed": []
+        }
+      ]
+    },
+    {
+      "id": "header",
+      "winner": "header-08",
+      "scores": [
+        {
+          "id": "header-01",
+          "score": -324,
+          "failed": []
+        },
+        {
+          "id": "header-02",
+          "score": -318,
+          "failed": []
+        },
+        {
+          "id": "header-03",
+          "score": -320,
+          "failed": []
+        },
+        {
+          "id": "header-04",
+          "score": -320,
+          "failed": []
+        },
+        {
+          "id": "header-05",
+          "score": -320,
+          "failed": []
+        },
+        {
+          "id": "header-06",
+          "score": -320,
+          "failed": []
+        },
+        {
+          "id": "header-07",
+          "score": -320,
+          "failed": []
+        },
+        {
+          "id": "header-08",
+          "score": -316,
+          "failed": []
+        },
+        {
+          "id": "header-09",
+          "score": -320,
+          "failed": []
+        },
+        {
+          "id": "header-10",
+          "score": -304,
+          "failed": [
+            "target"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hero",
+      "winner": "hero-07",
+      "scores": [
+        {
+          "id": "hero-01",
+          "score": -337.1875,
+          "failed": []
+        },
+        {
+          "id": "hero-02",
+          "score": -341.1875,
+          "failed": []
+        },
+        {
+          "id": "hero-03",
+          "score": -341.1875,
+          "failed": []
+        },
+        {
+          "id": "hero-04",
+          "score": -345.1875,
+          "failed": []
+        },
+        {
+          "id": "hero-05",
+          "score": -345.1875,
+          "failed": []
+        },
+        {
+          "id": "hero-06",
+          "score": -337.1875,
+          "failed": []
+        },
+        {
+          "id": "hero-07",
+          "score": -335.25,
+          "failed": []
+        },
+        {
+          "id": "hero-08",
+          "score": -342,
+          "failed": []
+        },
+        {
+          "id": "hero-09",
+          "score": -346.75,
+          "failed": []
+        },
+        {
+          "id": "hero-10",
+          "score": -280,
+          "failed": [
+            "headline-size-regression"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art",
+      "winner": null,
+      "scores": [
+        {
+          "id": "art-01",
+          "score": 248,
+          "failed": []
+        },
+        {
+          "id": "art-02",
+          "score": 240,
+          "failed": []
+        },
+        {
+          "id": "art-03",
+          "score": 252,
+          "failed": []
+        },
+        {
+          "id": "art-04",
+          "score": 256,
+          "failed": []
+        },
+        {
+          "id": "art-05",
+          "score": 256,
+          "failed": []
+        },
+        {
+          "id": "art-06",
+          "score": 256,
+          "failed": []
+        },
+        {
+          "id": "art-07",
+          "score": 256,
+          "failed": []
+        },
+        {
+          "id": "art-08",
+          "score": 256,
+          "failed": []
+        },
+        {
+          "id": "art-09",
+          "score": 260,
+          "failed": [
+            "native-art"
+          ]
+        },
+        {
+          "id": "art-10",
+          "score": 256,
+          "failed": [
+            "phone-art-scale"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "provenance",
+      "winner": "provenance-02",
+      "scores": [
+        {
+          "id": "provenance-01",
+          "score": -92.75,
+          "failed": []
+        },
+        {
+          "id": "provenance-02",
+          "score": -89.5625,
+          "failed": []
+        },
+        {
+          "id": "provenance-03",
+          "score": -99.1875,
+          "failed": []
+        },
+        {
+          "id": "provenance-04",
+          "score": -102.375,
+          "failed": []
+        },
+        {
+          "id": "provenance-05",
+          "score": -96,
+          "failed": []
+        },
+        {
+          "id": "provenance-06",
+          "score": -96,
+          "failed": []
+        },
+        {
+          "id": "provenance-07",
+          "score": -96,
+          "failed": []
+        },
+        {
+          "id": "provenance-08",
+          "score": -96,
+          "failed": []
+        },
+        {
+          "id": "provenance-09",
+          "score": -89.5625,
+          "failed": []
+        },
+        {
+          "id": "provenance-10",
+          "score": -81,
+          "failed": [
+            "reading"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "footer",
+      "winner": "footer-02",
+      "scores": [
+        {
+          "id": "footer-01",
+          "score": -69.5625,
+          "failed": []
+        },
+        {
+          "id": "footer-02",
+          "score": -67.171875,
+          "failed": []
+        },
+        {
+          "id": "footer-03",
+          "score": -74.390625,
+          "failed": []
+        },
+        {
+          "id": "footer-04",
+          "score": -76.78125,
+          "failed": []
+        },
+        {
+          "id": "footer-05",
+          "score": -72,
+          "failed": []
+        },
+        {
+          "id": "footer-06",
+          "score": -72,
+          "failed": []
+        },
+        {
+          "id": "footer-07",
+          "score": -72,
+          "failed": []
+        },
+        {
+          "id": "footer-08",
+          "score": -72,
+          "failed": []
+        },
+        {
+          "id": "footer-09",
+          "score": -67.171875,
+          "failed": []
+        },
+        {
+          "id": "footer-10",
+          "score": -39,
+          "failed": [
+            "reading"
+          ]
+        }
+      ]
+    }
+  ],
+  "initial_composition": {
+    "promote": false,
+    "height": 919.3,
+    "failed": [
+      "stability"
+    ]
+  },
+  "repairs": [
+    {
+      "id": "repair-01",
+      "height": 957.3,
+      "pass": true,
+      "eligible": true,
+      "failed": []
+    },
+    {
+      "id": "repair-02",
+      "height": 961.3,
+      "pass": true,
+      "eligible": true,
+      "failed": []
+    },
+    {
+      "id": "repair-03",
+      "height": 987.69,
+      "pass": true,
+      "eligible": true,
+      "failed": []
+    },
+    {
+      "id": "repair-04",
+      "height": 935.3,
+      "pass": false,
+      "eligible": false,
+      "failed": [
+        "stability"
+      ]
+    },
+    {
+      "id": "repair-05",
+      "height": 995.69,
+      "pass": true,
+      "eligible": true,
+      "failed": []
+    },
+    {
+      "id": "diagnostic-06",
+      "height": 919.3,
+      "pass": true,
+      "eligible": false,
+      "failed": []
+    },
+    {
+      "id": "repair-07",
+      "height": 957.3,
+      "pass": true,
+      "eligible": true,
+      "failed": []
+    },
+    {
+      "id": "repair-08",
+      "height": 961.3,
+      "pass": true,
+      "eligible": true,
+      "failed": []
+    },
+    {
+      "id": "repair-09",
+      "height": 987.69,
+      "pass": true,
+      "eligible": true,
+      "failed": []
+    }
+  ],
+  "pick": "repair-01",
+  "promote": true,
+  "baseline_320": 1002.52,
+  "champion_320": 957.3,
+  "baseline_fixed_pass": true,
+  "champion_fixed_pass": true,
+  "heldout_widths": [
+    390,
+    1024,
+    1920
+  ],
+  "heldout_pass": true,
+  "network": 0,
+  "min_contrast": 9.749,
+  "max_overflow": 0,
+  "sha256": {
+    "champion.html": "2871d1300cc1a5b5b80287d864bbeba9ab29a49f25a26f3774e08f1bd3258dbc",
+    "round3.cjs": "234a48e685dc255aeb7e072c81f57bdaf59dba293d27b4c0e670eb78f1586873",
+    "repair.cjs": "79dd60fb91a4f349e5a9ef15024c855a17f10933c8ca1ad0c2da721677163453",
+    "readout.json": "366c17be6364ba3d371331278a8d132d34985b2150eb990431067da0fb0616d0",
+    "repair-readout.json": "3d0557aeabd9d6d17adf6a2b409bef0f03cce0cf0f4d0ae1dc9e08d2fd83cf21",
+    "readout.json.gz": "47bc7bb7134e56ee800e24c32c0ae97eca078c92045bffe49f10aa3623f71453",
+    "repair-readout.json.gz": "a796455446757a863567ab4785bbadfc966260e1aa82d033106f1ca21043765d",
+    "before-desktop.png": "91dd09f14da89048eca9d6bc9c8f5cc7d110c5c4b6e8a63009b705938d5d89c6",
+    "before-mobile.png": "7a9baf695f2dce91af28af99ec99df6fda3d645ba18bf8ec5a6f2a9e1e4ba848",
+    "after-desktop.png": "7feeb92af65ba119e2f508b3263c7d04bb478c384517790152d7fe20060bc7de",
+    "after-mobile.png": "9abaf9b7b361ff52c7c232a05775ad07fbcf9164f998e5c49fa99190596317ef",
+    "repair-desktop.png": "7feeb92af65ba119e2f508b3263c7d04bb478c384517790152d7fe20060bc7de",
+    "repair-mobile.png": "5cd8d19bdf6889611007c3c80544cca7a8217bededc6117124632b6a868349cd"
+  }
+}

@@ -1,0 +1,30 @@
+.hero { position: relative; overflow: hidden; border-bottom: 1px solid var(--line); }
+.hero-copy { position: relative; z-index: 1; padding: calc(2.75rem * var(--m-pad)) 1.25rem 0; }
+.hero-top { position: relative; }
+.hero-copy h1 { max-width: 13ch; }
+.hero-copy .lead { margin-top: calc(1.25rem * var(--m-gap)); }
+.hero-copy .actions { margin-top: calc(1.75rem * var(--m-gap)); }
+.stage { position: relative; height: 440px; touch-action: pan-y; }
+.stage-still, .stage canvas { position: absolute; inset: 0; width: 100%; height: 100%; }
+.stage-still polyline { fill: none; stroke: #5a6b80; stroke-width: 1.25; vector-effect: non-scaling-stroke; }
+.stage-still rect { fill: #15223a; stroke: var(--luminous); stroke-width: 1.5; vector-effect: non-scaling-stroke; }
+.has-shader .stage-still { display: none; }
+.ports { position: absolute; inset: auto 20px 2px; height: 84px; display: flex; align-items: flex-end; }
+.ports i { flex: 1; height: var(--v); min-height: 2px; margin-inline: 1px; border-radius: 3px 3px 0 0; background: var(--blue); transition: background-color 0.15s; }
+.ports i.is-hot { background: #cfe0ff; }
+.hero-key { display: grid; gap: 0.75rem 3rem; width: min(1240px, 100% - 2.5rem); margin-inline: auto; padding: 1.25rem 0 1.5rem; }
+.hero-key .button { justify-self: start; }
+.hero-key details { min-width: 0; }
+.hero-key details .scroller { max-height: 22rem; overflow: auto; }
+.hero-key .plain { min-width: 0; }
+@media (max-width: 859px) { .hero .stage-still { display: none; } }
+@media (min-width: 860px) {
+  .hero-copy { min-height: clamp(680px, 100svh - 156px, 840px); padding: calc(clamp(2.5rem, 7vh, 5rem) * var(--m-pad)) max(20px, (100% - 1240px) / 2) 310px; pointer-events: none; }
+  .hero-copy > * { pointer-events: auto; width: fit-content; }
+  .hero-copy h1 { max-width: none; width: min(62%, 11.2em); font-size: clamp(2.5rem, 0.9rem + 3.4vw, 4.25rem); }
+  .hero-copy .lead { max-width: min(var(--m-measure), 56%); }
+  .hero-top .stage { position: absolute; inset: 0; height: auto; }
+  .ports { inset-inline: max(20px, (100% - 1240px) / 2); height: 150px; }
+  .hero-key { grid-template-columns: 1fr 1fr auto; align-items: start; }
+  .hero-key details { grid-column: 1 / -1; }
+}

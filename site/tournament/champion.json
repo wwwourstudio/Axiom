@@ -1,0 +1,53 @@
+{
+  "version": 2,
+  "modules": {
+    "header": {
+      "pad": 1,
+      "gap": 1,
+      "measure": 60,
+      "lead": 1
+    },
+    "hero": {
+      "pad": 0.924,
+      "gap": 1.225,
+      "measure": 51.422,
+      "lead": 1.133
+    },
+    "demo": {
+      "pad": 0.876,
+      "gap": 1.057,
+      "measure": 52.54,
+      "lead": 1.112
+    },
+    "catalog": {
+      "pad": 0.951,
+      "gap": 0.804,
+      "measure": 50.901,
+      "lead": 1.259
+    },
+    "packages": {
+      "pad": 1.182,
+      "gap": 0.767,
+      "measure": 50.374,
+      "lead": 1.103
+    },
+    "benchmarks": {
+      "pad": 1,
+      "gap": 1,
+      "measure": 62,
+      "lead": 1.125
+    },
+    "training": {
+      "pad": 0.762,
+      "gap": 0.973,
+      "measure": 54.058,
+      "lead": 1.169
+    },
+    "footer": {
+      "pad": 0.753,
+      "gap": 0.901,
+      "measure": 49.077,
+      "lead": 1.02
+    }
+  }
+}

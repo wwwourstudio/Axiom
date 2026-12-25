@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "modules": {
+    "header": {
+      "pad": 1,
+      "gap": 1,
+      "measure": 60,
+      "lead": 1
+    },
+    "hero": {
+      "pad": 1,
+      "gap": 1,
+      "measure": 52,
+      "lead": 1.25
+    },
+    "demo": {
+      "pad": 1,
+      "gap": 1,
+      "measure": 62,
+      "lead": 1.125
+    },
+    "catalog": {
+      "pad": 1,
+      "gap": 1,
+      "measure": 60,
+      "lead": 1.125
+    },
+    "packages": {
+      "pad": 1,
+      "gap": 1,
+      "measure": 60,
+      "lead": 1.125
+    },
+    "benchmarks": {
+      "pad": 1,
+      "gap": 1,
+      "measure": 62,
+      "lead": 1.125
+    },
+    "training": {
+      "pad": 1,
+      "gap": 1,
+      "measure": 62,
+      "lead": 1.125
+    },
+    "footer": {
+      "pad": 1,
+      "gap": 1,
+      "measure": 60,
+      "lead": 1
+    }
+  }
+}

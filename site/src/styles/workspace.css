@@ -1,0 +1,38 @@
+.workspace { display: grid; gap: 1.25rem; }
+.notice { width: fit-content; max-width: 62ch; padding: 0.875rem 1.25rem; border: 1px dashed var(--line-strong); border-radius: var(--radius); }
+.request { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1rem 2rem; padding: 1.25rem 1.5rem; border: 1px solid #8d6c3b; border-radius: var(--radius); background: var(--raised); }
+.request:not([data-request='']) { border-color: var(--line); }
+.request p { margin-top: 0.35rem; }
+.request .actions { margin: 0; }
+.workspace h2 { font-size: var(--step-1); font-stretch: 100%; letter-spacing: 0; }
+.workspace h3 { font-size: 1rem; }
+.ws-grid { display: grid; gap: 1.25rem; }
+.ws-grid > section { min-width: 0; padding: 1.5rem; border: 1px solid var(--line); border-radius: var(--radius); background: var(--raised); }
+.ws-grid h2 { margin-bottom: 0.75rem; }
+.ws-grid section > p { font-size: 0.9375rem; }
+.ws-budget > * + *, .ws-permissions > p + *, .ws-export > p + * { margin-top: 0.75rem; }
+.ws-grid li { padding: 0.875rem 0; border-top: 1px solid var(--line); }
+.ws-grid li p { font-size: 0.9375rem; }
+.ws-jobs li { display: grid; grid-template-columns: 1fr auto; gap: 0.6rem 1rem; align-items: center; }
+.job-count { text-align: right; }
+.ws-budget li { display: flex; justify-content: space-between; gap: 1rem; font-size: 0.9375rem; }
+.ws-agents li, .ws-results li { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.4rem 1rem; }
+.ws-results li > div { flex: 1 1 14rem; }
+.state { color: var(--silver); }
+.state::before { content: ''; display: inline-block; width: 9px; height: 9px; margin-right: 0.5rem; border: 1.5px solid var(--muted); border-radius: 50%; }
+.state[data-state='Running']::before { border-color: var(--luminous); background: var(--luminous); }
+.state[data-state='Waiting for you']::before { border-color: var(--amber); border-radius: 2px; background: var(--amber); }
+.state[data-state='Finished']::before { background: var(--muted); }
+.figure { color: var(--text); font-size: var(--step-3) !important; font-weight: 600; }
+.figure span { color: var(--silver); font-size: 1rem; font-weight: 400; }
+.switch { display: flex; align-items: center; gap: 0.875rem; min-height: 48px; border-top: 1px solid var(--line); color: var(--text); cursor: pointer; }
+.switch input { appearance: none; flex: none; position: relative; width: 44px; height: 26px; margin: 0; border: 1.5px solid var(--muted); border-radius: 13px; cursor: inherit; }
+.switch input::after { content: ''; position: absolute; left: 4px; top: 4px; width: 15px; height: 15px; border-radius: 50%; background: var(--silver); transition: translate 0.15s; }
+.switch input:checked { border-color: var(--luminous); background: var(--luminous); }
+.switch input:checked::after { background: var(--ink); translate: 18px 0; }
+@media (min-width: 960px) {
+  .ws-grid { grid-template-columns: repeat(6, 1fr); }
+  .ws-jobs, .ws-agents { grid-column: span 4; }
+  .ws-budget, .ws-permissions { grid-column: span 2; }
+  .ws-results, .ws-notes, .ws-export { grid-column: span 2; }
+}

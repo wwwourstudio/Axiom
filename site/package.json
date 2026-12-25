@@ -1,0 +1,25 @@
+{
+  "name": "axiom-site",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "build": "node build.ts",
+    "dev": "node serve.ts",
+    "typecheck": "tsc --noEmit",
+    "test": "npm run typecheck && npm run build && node --test \"test/*.test.ts\"",
+    "tournament": "node tournament/run.ts",
+    "rollback": "node tournament/rollback.ts"
+  },
+  "devDependencies": {
+    "@fontsource-variable/mona-sans": "^5.3.1",
+    "@types/node": "^26.6.12",
+    "axe-core": "^4.14.1",
+    "esbuild": "^0.28.2",
+    "playwright": "^1.63.0",
+    "typescript": "^7.1.2"
+  }
+}

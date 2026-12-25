@@ -1,0 +1,1350 @@
+{
+  "seed": 1,
+  "suiteVersion": 1,
+  "budget": {
+    "bytes": 220000,
+    "elements": 1500,
+    "shift": 0.1
+  },
+  "started": "2026-12-25T04:18:18.539Z",
+  "seconds": 19.499,
+  "coordinator": "script",
+  "modules": {
+    "packages": {
+      "champion": {
+        "settings": {
+          "pad": 1,
+          "gap": 1,
+          "measure": 60,
+          "lead": 1.125
+        },
+        "failures": [],
+        "height": 7357,
+        "measureError": 6.354322206420778
+      },
+      "candidates": [
+        {
+          "id": 1,
+          "settings": {
+            "pad": 1.345,
+            "gap": 1.276,
+            "measure": 65.561,
+            "lead": 1.044
+          },
+          "failures": [],
+          "height": 7611,
+          "measureError": 9.0644602756781,
+          "wins": false,
+          "reason": "Worse on at least one measure (height -3.5%, line length -42.7% better)"
+        },
+        {
+          "id": 2,
+          "settings": {
+            "pad": 0.956,
+            "gap": 0.724,
+            "measure": 68.624,
+            "lead": 1.128
+          },
+          "failures": [],
+          "height": 7199,
+          "measureError": 9.0644602756781,
+          "wins": false,
+          "reason": "Worse on at least one measure (height 2.1%, line length -42.7% better)"
+        },
+        {
+          "id": 3,
+          "settings": {
+            "pad": 0.785,
+            "gap": 0.733,
+            "measure": 71.051,
+            "lead": 1.164
+          },
+          "failures": [
+            "lines over 90 characters"
+          ],
+          "height": 7147,
+          "measureError": 10.63673786169302,
+          "wins": false,
+          "reason": "Failed checks: lines over 90 characters"
+        },
+        {
+          "id": 4,
+          "settings": {
+            "pad": 1.193,
+            "gap": 1.012,
+            "measure": 61.264,
+            "lead": 1.252
+          },
+          "failures": [],
+          "height": 7474,
+          "measureError": 6.354322206420778,
+          "wins": false,
+          "reason": "Worse on at least one measure (height -1.6%, line length 0.0% better)"
+        },
+        {
+          "id": 5,
+          "settings": {
+            "pad": 0.938,
+            "gap": 1.267,
+            "measure": 57.058,
+            "lead": 1.15
+          },
+          "failures": [],
+          "height": 7528,
+          "measureError": 3.7622742009356713,
+          "wins": false,
+          "reason": "Worse on at least one measure (height -2.3%, line length 40.8% better)"
+        },
+        {
+          "id": 6,
+          "settings": {
+            "pad": 1.119,
+            "gap": 0.704,
+            "measure": 63.839,
+            "lead": 1.032
+          },
+          "failures": [],
+          "height": 7226,
+          "measureError": 7.474052056995743,
+          "wins": false,
+          "reason": "Worse on at least one measure (height 1.8%, line length -17.6% better)"
+        },
+        {
+          "id": 7,
+          "settings": {
+            "pad": 1.081,
+            "gap": 1.137,
+            "measure": 71.943,
+            "lead": 1.03
+          },
+          "failures": [
+            "lines over 90 characters"
+          ],
+          "height": 7431,
+          "measureError": 10.63673786169302,
+          "wins": false,
+          "reason": "Failed checks: lines over 90 characters"
+        },
+        {
+          "id": 8,
+          "settings": {
+            "pad": 1.095,
+            "gap": 1.274,
+            "measure": 58.817,
+            "lead": 1.043
+          },
+          "failures": [],
+          "height": 7536,
+          "measureError": 3.7622742009356713,
+          "wins": false,
+          "reason": "Worse on at least one measure (height -2.4%, line length 40.8% better)"
+        },
+        {
+          "id": 9,
+          "settings": {
+            "pad": 1.225,
+            "gap": 1.056,
+            "measure": 67.06,
+            "lead": 1.24
+          },
+          "failures": [],
+          "height": 7506,
+          "measureError": 9.0644602756781,
+          "wins": false,
+          "reason": "Worse on at least one measure (height -2.0%, line length -42.7% better)"
+        },
+        {
+          "id": 10,
+          "settings": {
+            "pad": 1.182,
+            "gap": 0.767,
+            "measure": 50.374,
+            "lead": 1.103
+          },
+          "failures": [],
+          "height": 7354,
+          "measureError": 2.008221519216555,
+          "wins": true,
+          "reason": "Better or equal on both measures (height 0.0%, line length 68.4% better)"
+        }
+      ],
+      "chosen": 10
+    },
+    "training": {
+      "champion": {
+        "settings": {
+          "pad": 1,
+          "gap": 1,
+          "measure": 62,
+          "lead": 1.125
+        },
+        "failures": [],
+        "height": 8205,
+        "measureError": 7.929309997794281
+      },
+      "candidates": [
+        {
+          "id": 1,
+          "settings": {
+            "pad": 0.797,
+            "gap": 1.093,
+            "measure": 52.836,
+            "lead": 1.214
+          },
+          "failures": [],
+          "height": 8254,
+          "measureError": 3.9134434431757152,
+          "wins": false,
+          "reason": "Worse on at least one measure (height -0.6%, line length 50.6% better)"
+        },
+        {
+          "id": 2,
+          "settings": {
+            "pad": 0.82,
+            "gap": 1.042,
+            "measure": 69.131,
+            "lead": 1.215
+          },
+          "failures": [],
+          "height": 8140,
+          "measureError": 11.636549890811779,
+          "wins": false,
+          "reason": "Worse on at least one measure (height 0.8%, line length -46.8% better)"
+        },
+        {
+          "id": 3,
+          "settings": {
+            "pad": 0.669,
+            "gap": 0.769,
+            "measure": 64.338,
+            "lead": 1.271
+          },
+          "failures": [],
+          "height": 8005,
+          "measureError": 8.767250562769837,
+          "wins": false,
+          "reason": "Worse on at least one measure (height 2.4%, line length -10.6% better)"
+        },
+        {
+          "id": 4,
+          "settings": {
+            "pad": 0.762,
+            "gap": 0.973,
+            "measure": 54.058,
+            "lead": 1.169
+          },
+          "failures": [],
+          "height": 8175,
+          "measureError": 3.591146170754533,
+          "wins": true,
+          "reason": "Better or equal on both measures (height 0.4%, line length 54.7% better)"
+        },
+        {
+          "id": 5,
+          "settings": {
+            "pad": 0.97,
+            "gap": 1.122,
+            "measure": 73.335,
+            "lead": 1.156
+          },
+          "failures": [
+            "lines over 90 characters"
+          ],
+          "height": 8238,
+          "measureError": 12.610077992017546,
+          "wins": false,
+          "reason": "Failed checks: lines over 90 characters"
+        },
+        {
+          "id": 6,
+          "settings": {
+            "pad": 0.733,
+            "gap": 1.044,
+            "measure": 56.759,
+            "lead": 1.036
+          },
+          "failures": [],
+          "height": 8132,
+          "measureError": 5.730487940971792,
+          "wins": true,
+          "reason": "Better or equal on both measures (height 0.9%, line length 27.7% better)"
+        },
+        {
+          "id": 7,
+          "settings": {
+            "pad": 0.752,
+            "gap": 0.897,
+            "measure": 56.268,
+            "lead": 1.248
+          },
+          "failures": [],
+          "height": 8173,
+          "measureError": 4.88826851342503,
+          "wins": true,
+          "reason": "Better or equal on both measures (height 0.4%, line length 38.4% better)"
+        },
+        {
+          "id": 8,
+          "settings": {
+            "pad": 1.054,
+            "gap": 0.839,
+            "measure": 58.239,
+            "lead": 1.109
+          },
+          "failures": [],
+          "height": 8258,
+          "measureError": 5.730610978234335,
+          "wins": false,
+          "reason": "Worse on at least one measure (height -0.6%, line length 27.7% better)"
+        },
+        {
+          "id": 9,
+          "settings": {
+            "pad": 1.274,
+            "gap": 1.015,
+            "measure": 59.605,
+            "lead": 1.053
+          },
+          "failures": [],
+          "height": 8430,
+          "measureError": 7.530388937385864,
+          "wins": false,
+          "reason": "Worse on at least one measure (height -2.7%, line length 5.0% better)"
+        },
+        {
+          "id": 10,
+          "settings": {
+            "pad": 1.027,
+            "gap": 0.849,
+            "measure": 50.327,
+            "lead": 1.062
+          },
+          "failures": [],
+          "height": 8303,
+          "measureError": 6.2915867499177685,
+          "wins": false,
+          "reason": "Worse on at least one measure (height -1.2%, line length 20.7% better)"
+        }
+      ],
+      "chosen": 4
+    },
+    "catalog": {
+      "champion": {
+        "settings": {
+          "pad": 1,
+          "gap": 1,
+          "measure": 60,
+          "lead": 1.125
+        },
+        "failures": [],
+        "height": 10735,
+        "measureError": 8.233844352299606
+      },
+      "candidates": [
+        {
+          "id": 1,
+          "settings": {
+            "pad": 0.85,
+            "gap": 1.268,
+            "measure": 51.203,
+            "lead": 1.24
+          },
+          "failures": [],
+          "height": 11135,
+          "measureError": 2.823740991456056,
+          "wins": false,
+          "reason": "Worse on at least one measure (height -3.7%, line length 65.7% better)"
+        },
+        {
+          "id": 2,
+          "settings": {
+            "pad": 0.877,
+            "gap": 0.826,
+            "measure": 59.427,
+            "lead": 1
+          },
+          "failures": [],
+          "height": 10241,
+          "measureError": 8.233844352299606,
+          "wins": true,
+          "reason": "Better or equal on both measures (height 4.6%, line length 0.0% better)"
+        },
+        {
+          "id": 3,
+          "settings": {
+            "pad": 1.169,
+            "gap": 0.789,
+            "measure": 49.115,
+            "lead": 1
+          },
+          "failures": [],
+          "height": 10641,
+          "measureError": 2.823740991456056,
+          "wins": true,
+          "reason": "Better or equal on both measures (height 0.9%, line length 65.7% better)"
+        },
+        {
+          "id": 4,
+          "settings": {
+            "pad": 0.807,
+            "gap": 1.013,
+            "measure": 56.874,
+            "lead": 1
+          },
+          "failures": [],
+          "height": 10418,
+          "measureError": 8.233844352299606,
+          "wins": true,
+          "reason": "Better or equal on both measures (height 3.0%, line length 0.0% better)"
+        },
+        {
+          "id": 5,
+          "settings": {
+            "pad": 0.938,
+            "gap": 1.088,
+            "measure": 66.867,
+            "lead": 1.154
+          },
+          "failures": [],
+          "height": 10750,
+          "measureError": 18.462186340936377,
+          "wins": false,
+          "reason": "Worse on at least one measure (height -0.1%, line length -124.2% better)"
+        },
+        {
+          "id": 6,
+          "settings": {
+            "pad": 1.248,
+            "gap": 1.076,
+            "measure": 60.605,
+            "lead": 1.159
+          },
+          "failures": [],
+          "height": 11159,
+          "measureError": 8.233844352299606,
+          "wins": false,
+          "reason": "Worse on at least one measure (height -3.9%, line length 0.0% better)"
+        },
+        {
+          "id": 7,
+          "settings": {
+            "pad": 0.951,
+            "gap": 0.804,
+            "measure": 50.901,
+            "lead": 1.259
+          },
+          "failures": [],
+          "height": 10618,
+          "measureError": 2.823740991456056,
+          "wins": true,
+          "reason": "Better or equal on both measures (height 1.1%, line length 65.7% better)"
+        },
+        {
+          "id": 8,
+          "settings": {
+            "pad": 0.681,
+            "gap": 1.201,
+            "measure": 59.41,
+            "lead": 1.121
+          },
+          "failures": [],
+          "height": 10629,
+          "measureError": 8.233844352299606,
+          "wins": false,
+          "reason": "Gain is too small (height 1.0%, line length 0.0% better)"
+        },
+        {
+          "id": 9,
+          "settings": {
+            "pad": 0.757,
+            "gap": 1.153,
+            "measure": 61.943,
+            "lead": 1
+          },
+          "failures": [],
+          "height": 10554,
+          "measureError": 14.008835194198456,
+          "wins": false,
+          "reason": "Worse on at least one measure (height 1.7%, line length -70.1% better)"
+        },
+        {
+          "id": 10,
+          "settings": {
+            "pad": 0.837,
+            "gap": 0.739,
+            "measure": 68.231,
+            "lead": 1.176
+          },
+          "failures": [],
+          "height": 10153,
+          "measureError": 18.462186340936377,
+          "wins": false,
+          "reason": "Worse on at least one measure (height 5.4%, line length -124.2% better)"
+        }
+      ],
+      "chosen": 7
+    },
+    "header": {
+      "champion": {
+        "settings": {
+          "pad": 1,
+          "gap": 1,
+          "measure": 60,
+          "lead": 1
+        },
+        "failures": [],
+        "height": 192,
+        "measureError": 0
+      },
+      "candidates": [
+        {
+          "id": 1,
+          "settings": {
+            "pad": 0.793,
+            "gap": 0.889,
+            "measure": 60.766,
+            "lead": 1.117
+          },
+          "failures": [],
+          "height": 192,
+          "measureError": 0,
+          "wins": false,
+          "reason": "Gain is too small (height 0.0%, line length 0.0% better)"
+        },
+        {
+          "id": 2,
+          "settings": {
+            "pad": 1.037,
+            "gap": 1.112,
+            "measure": 48.334,
+            "lead": 1.006
+          },
+          "failures": [],
+          "height": 192,
+          "measureError": 0,
+          "wins": false,
+          "reason": "Gain is too small (height 0.0%, line length 0.0% better)"
+        },
+        {
+          "id": 3,
+          "settings": {
+            "pad": 0.811,
+            "gap": 1.001,
+            "measure": 63.154,
+            "lead": 1
+          },
+          "failures": [],
+          "height": 192,
+          "measureError": 0,
+          "wins": false,
+          "reason": "Gain is too small (height 0.0%, line length 0.0% better)"
+        },
+        {
+          "id": 4,
+          "settings": {
+            "pad": 0.745,
+            "gap": 0.847,
+            "measure": 56.451,
+            "lead": 1.139
+          },
+          "failures": [],
+          "height": 192,
+          "measureError": 0,
+          "wins": false,
+          "reason": "Gain is too small (height 0.0%, line length 0.0% better)"
+        },
+        {
+          "id": 5,
+          "settings": {
+            "pad": 0.688,
+            "gap": 1.003,
+            "measure": 53.599,
+            "lead": 1
+          },
+          "failures": [],
+          "height": 192,
+          "measureError": 0,
+          "wins": false,
+          "reason": "Gain is too small (height 0.0%, line length 0.0% better)"
+        },
+        {
+          "id": 6,
+          "settings": {
+            "pad": 1.154,
+            "gap": 1.038,
+            "measure": 68.804,
+            "lead": 1
+          },
+          "failures": [],
+          "height": 192,
+          "measureError": 0,
+          "wins": false,
+          "reason": "Gain is too small (height 0.0%, line length 0.0% better)"
+        },
+        {
+          "id": 7,
+          "settings": {
+            "pad": 1.097,
+            "gap": 1.106,
+            "measure": 53.653,
+            "lead": 1
+          },
+          "failures": [],
+          "height": 192,
+          "measureError": 0,
+          "wins": false,
+          "reason": "Gain is too small (height 0.0%, line length 0.0% better)"
+        },
+        {
+          "id": 8,
+          "settings": {
+            "pad": 1.255,
+            "gap": 0.742,
+            "measure": 71.64,
+            "lead": 1.144
+          },
+          "failures": [],
+          "height": 195,
+          "measureError": 0,
+          "wins": false,
+          "reason": "Worse on at least one measure (height -1.6%, line length 0.0% better)"
+        },
+        {
+          "id": 9,
+          "settings": {
+            "pad": 1.174,
+            "gap": 0.923,
+            "measure": 56.558,
+            "lead": 1.048
+          },
+          "failures": [],
+          "height": 192,
+          "measureError": 0,
+          "wins": false,
+          "reason": "Gain is too small (height 0.0%, line length 0.0% better)"
+        },
+        {
+          "id": 10,
+          "settings": {
+            "pad": 0.748,
+            "gap": 1.011,
+            "measure": 56.834,
+            "lead": 1.116
+          },
+          "failures": [],
+          "height": 192,
+          "measureError": 0,
+          "wins": false,
+          "reason": "Gain is too small (height 0.0%, line length 0.0% better)"
+        }
+      ],
+      "chosen": null
+    },
+    "footer": {
+      "champion": {
+        "settings": {
+          "pad": 1,
+          "gap": 1,
+          "measure": 60,
+          "lead": 1
+        },
+        "failures": [],
+        "height": 923,
+        "measureError": 8.768948255606915
+      },
+      "candidates": [
+        {
+          "id": 1,
+          "settings": {
+            "pad": 1.316,
+            "gap": 0.915,
+            "measure": 64.732,
+            "lead": 1.001
+          },
+          "failures": [],
+          "height": 1005,
+          "measureError": 15.10904059523503,
+          "wins": false,
+          "reason": "Worse on at least one measure (height -8.9%, line length -72.3% better)"
+        },
+        {
+          "id": 2,
+          "settings": {
+            "pad": 1.332,
+            "gap": 0.901,
+            "measure": 51.892,
+            "lead": 1.118
+          },
+          "failures": [],
+          "height": 1117,
+          "measureError": 2.6274853409048666,
+          "wins": false,
+          "reason": "Worse on at least one measure (height -21.0%, line length 70.0% better)"
+        },
+        {
+          "id": 3,
+          "settings": {
+            "pad": 0.753,
+            "gap": 0.901,
+            "measure": 49.077,
+            "lead": 1.02
+          },
+          "failures": [],
+          "height": 897,
+          "measureError": 2.1056225504695028,
+          "wins": true,
+          "reason": "Better or equal on both measures (height 2.8%, line length 76.0% better)"
+        },
+        {
+          "id": 4,
+          "settings": {
+            "pad": 1.268,
+            "gap": 1.003,
+            "measure": 49.312,
+            "lead": 1
+          },
+          "failures": [],
+          "height": 1053,
+          "measureError": 1.2731884784395409,
+          "wins": false,
+          "reason": "Worse on at least one measure (height -14.1%, line length 85.5% better)"
+        },
+        {
+          "id": 5,
+          "settings": {
+            "pad": 0.659,
+            "gap": 1.126,
+            "measure": 52.523,
+            "lead": 1
+          },
+          "failures": [],
+          "height": 840,
+          "measureError": 4.647942085254414,
+          "wins": true,
+          "reason": "Better or equal on both measures (height 9.0%, line length 47.0% better)"
+        },
+        {
+          "id": 6,
+          "settings": {
+            "pad": 0.897,
+            "gap": 1.197,
+            "measure": 51.432,
+            "lead": 1.028
+          },
+          "failures": [],
+          "height": 976,
+          "measureError": 2.106108485384181,
+          "wins": false,
+          "reason": "Worse on at least one measure (height -5.7%, line length 76.0% better)"
+        },
+        {
+          "id": 7,
+          "settings": {
+            "pad": 1.032,
+            "gap": 0.749,
+            "measure": 53.343,
+            "lead": 1
+          },
+          "failures": [],
+          "height": 902,
+          "measureError": 4.647942085254414,
+          "wins": true,
+          "reason": "Better or equal on both measures (height 2.3%, line length 47.0% better)"
+        },
+        {
+          "id": 8,
+          "settings": {
+            "pad": 1.296,
+            "gap": 1.185,
+            "measure": 61.005,
+            "lead": 1.101
+          },
+          "failures": [],
+          "height": 1080,
+          "measureError": 10.123883466756686,
+          "wins": false,
+          "reason": "Worse on at least one measure (height -17.0%, line length -15.5% better)"
+        },
+        {
+          "id": 9,
+          "settings": {
+            "pad": 1.276,
+            "gap": 0.946,
+            "measure": 69.771,
+            "lead": 1
+          },
+          "failures": [],
+          "height": 996,
+          "measureError": 16.347025036251285,
+          "wins": false,
+          "reason": "Worse on at least one measure (height -7.9%, line length -86.4% better)"
+        },
+        {
+          "id": 10,
+          "settings": {
+            "pad": 1.199,
+            "gap": 1.238,
+            "measure": 48.075,
+            "lead": 1.066
+          },
+          "failures": [],
+          "height": 1078,
+          "measureError": 2.4496354440543064,
+          "wins": false,
+          "reason": "Worse on at least one measure (height -16.8%, line length 72.1% better)"
+        }
+      ],
+      "chosen": 3
+    },
+    "hero": {
+      "champion": {
+        "settings": {
+          "pad": 1,
+          "gap": 1,
+          "measure": 52,
+          "lead": 1.25
+        },
+        "failures": [],
+        "height": 3233,
+        "measureError": 2.8033398403088476
+      },
+      "candidates": [
+        {
+          "id": 1,
+          "settings": {
+            "pad": 0.745,
+            "gap": 1.159,
+            "measure": 52.975,
+            "lead": 1.293
+          },
+          "failures": [],
+          "height": 3233,
+          "measureError": 2.8032015333309332,
+          "wins": false,
+          "reason": "Gain is too small (height 0.0%, line length 0.0% better)"
+        },
+        {
+          "id": 2,
+          "settings": {
+            "pad": 0.919,
+            "gap": 1.116,
+            "measure": 54.101,
+            "lead": 1.389
+          },
+          "failures": [],
+          "height": 3295,
+          "measureError": 3.5163459896982094,
+          "wins": false,
+          "reason": "Worse on at least one measure (height -1.9%, line length -25.4% better)"
+        },
+        {
+          "id": 3,
+          "settings": {
+            "pad": 0.81,
+            "gap": 0.747,
+            "measure": 49.257,
+            "lead": 1.338
+          },
+          "failures": [],
+          "height": 3240,
+          "measureError": 2.983833095781078,
+          "wins": false,
+          "reason": "Worse on at least one measure (height -0.2%, line length -6.4% better)"
+        },
+        {
+          "id": 4,
+          "settings": {
+            "pad": 0.924,
+            "gap": 1.225,
+            "measure": 51.422,
+            "lead": 1.133
+          },
+          "failures": [],
+          "height": 3228,
+          "measureError": 2.3347633279183686,
+          "wins": true,
+          "reason": "Better or equal on both measures (height 0.2%, line length 16.7% better)"
+        },
+        {
+          "id": 5,
+          "settings": {
+            "pad": 0.693,
+            "gap": 0.951,
+            "measure": 44,
+            "lead": 1.159
+          },
+          "failures": [],
+          "height": 3214,
+          "measureError": 8.1839406607766,
+          "wins": false,
+          "reason": "Worse on at least one measure (height 0.6%, line length -191.9% better)"
+        },
+        {
+          "id": 6,
+          "settings": {
+            "pad": 1.182,
+            "gap": 0.863,
+            "measure": 44,
+            "lead": 1.294
+          },
+          "failures": [],
+          "height": 3285,
+          "measureError": 8.651850121060184,
+          "wins": false,
+          "reason": "Worse on at least one measure (height -1.6%, line length -208.6% better)"
+        },
+        {
+          "id": 7,
+          "settings": {
+            "pad": 0.68,
+            "gap": 1.054,
+            "measure": 44,
+            "lead": 1.231
+          },
+          "failures": [],
+          "height": 3237,
+          "measureError": 8.652500500731344,
+          "wins": false,
+          "reason": "Worse on at least one measure (height -0.1%, line length -208.6% better)"
+        },
+        {
+          "id": 8,
+          "settings": {
+            "pad": 1.252,
+            "gap": 0.961,
+            "measure": 57.909,
+            "lead": 1.376
+          },
+          "failures": [],
+          "height": 3308,
+          "measureError": 5.010153348970123,
+          "wins": false,
+          "reason": "Worse on at least one measure (height -2.3%, line length -78.7% better)"
+        },
+        {
+          "id": 9,
+          "settings": {
+            "pad": 1.089,
+            "gap": 0.741,
+            "measure": 44,
+            "lead": 1.144
+          },
+          "failures": [],
+          "height": 3226,
+          "measureError": 8.184056866927765,
+          "wins": false,
+          "reason": "Worse on at least one measure (height 0.2%, line length -191.9% better)"
+        },
+        {
+          "id": 10,
+          "settings": {
+            "pad": 1.011,
+            "gap": 0.701,
+            "measure": 55.42,
+            "lead": 1.137
+          },
+          "failures": [],
+          "height": 3186,
+          "measureError": 4.779786881222873,
+          "wins": false,
+          "reason": "Worse on at least one measure (height 1.5%, line length -70.5% better)"
+        }
+      ],
+      "chosen": 4
+    },
+    "demo": {
+      "champion": {
+        "settings": {
+          "pad": 1,
+          "gap": 1,
+          "measure": 62,
+          "lead": 1.125
+        },
+        "failures": [],
+        "height": 3341,
+        "measureError": 11.280183503100892
+      },
+      "candidates": [
+        {
+          "id": 1,
+          "settings": {
+            "pad": 1.132,
+            "gap": 1.026,
+            "measure": 68.144,
+            "lead": 1.271
+          },
+          "failures": [
+            "lines over 90 characters"
+          ],
+          "height": 3396,
+          "measureError": 18.306380339475314,
+          "wins": false,
+          "reason": "Failed checks: lines over 90 characters"
+        },
+        {
+          "id": 2,
+          "settings": {
+            "pad": 1.297,
+            "gap": 1.125,
+            "measure": 66.457,
+            "lead": 1.216
+          },
+          "failures": [],
+          "height": 3465,
+          "measureError": 14.364274516700553,
+          "wins": false,
+          "reason": "Worse on at least one measure (height -3.7%, line length -27.3% better)"
+        },
+        {
+          "id": 3,
+          "settings": {
+            "pad": 0.993,
+            "gap": 0.795,
+            "measure": 62.527,
+            "lead": 1.251
+          },
+          "failures": [],
+          "height": 3307,
+          "measureError": 11.280183503100892,
+          "wins": true,
+          "reason": "Better or equal on both measures (height 1.0%, line length 0.0% better)"
+        },
+        {
+          "id": 4,
+          "settings": {
+            "pad": 1.219,
+            "gap": 1.186,
+            "measure": 67.019,
+            "lead": 1.218
+          },
+          "failures": [
+            "lines over 90 characters"
+          ],
+          "height": 3459,
+          "measureError": 16.900916006134903,
+          "wins": false,
+          "reason": "Failed checks: lines over 90 characters"
+        },
+        {
+          "id": 5,
+          "settings": {
+            "pad": 0.876,
+            "gap": 1.057,
+            "measure": 52.54,
+            "lead": 1.112
+          },
+          "failures": [],
+          "height": 3326,
+          "measureError": 4.60617676003024,
+          "wins": true,
+          "reason": "Better or equal on both measures (height 0.4%, line length 59.2% better)"
+        },
+        {
+          "id": 6,
+          "settings": {
+            "pad": 1.117,
+            "gap": 1.228,
+            "measure": 59.878,
+            "lead": 1.12
+          },
+          "failures": [],
+          "height": 3425,
+          "measureError": 8.799999087245794,
+          "wins": false,
+          "reason": "Worse on at least one measure (height -2.5%, line length 22.0% better)"
+        },
+        {
+          "id": 7,
+          "settings": {
+            "pad": 1.293,
+            "gap": 1.156,
+            "measure": 56.593,
+            "lead": 1.225
+          },
+          "failures": [],
+          "height": 3474,
+          "measureError": 6.300416751461694,
+          "wins": false,
+          "reason": "Worse on at least one measure (height -4.0%, line length 44.1% better)"
+        },
+        {
+          "id": 8,
+          "settings": {
+            "pad": 0.847,
+            "gap": 1.139,
+            "measure": 56.786,
+            "lead": 1
+          },
+          "failures": [],
+          "height": 3298,
+          "measureError": 6.300416751461694,
+          "wins": true,
+          "reason": "Better or equal on both measures (height 1.3%, line length 44.1% better)"
+        },
+        {
+          "id": 9,
+          "settings": {
+            "pad": 0.993,
+            "gap": 0.778,
+            "measure": 73.919,
+            "lead": 1.009
+          },
+          "failures": [
+            "lines over 90 characters"
+          ],
+          "height": 3272,
+          "measureError": 19.63114416340918,
+          "wins": false,
+          "reason": "Failed checks: lines over 90 characters"
+        },
+        {
+          "id": 10,
+          "settings": {
+            "pad": 0.972,
+            "gap": 1.248,
+            "measure": 52.663,
+            "lead": 1.121
+          },
+          "failures": [],
+          "height": 3394,
+          "measureError": 4.60617676003024,
+          "wins": false,
+          "reason": "Worse on at least one measure (height -1.6%, line length 59.2% better)"
+        }
+      ],
+      "chosen": 5
+    },
+    "benchmarks": {
+      "champion": {
+        "settings": {
+          "pad": 1,
+          "gap": 1,
+          "measure": 62,
+          "lead": 1.125
+        },
+        "failures": [],
+        "height": 26251,
+        "measureError": 11.613377329712511
+      },
+      "candidates": [
+        {
+          "id": 1,
+          "settings": {
+            "pad": 0.742,
+            "gap": 0.886,
+            "measure": 72.607,
+            "lead": 1.202
+          },
+          "failures": [
+            "lines over 90 characters"
+          ],
+          "height": 25579,
+          "measureError": 13.315807150269512,
+          "wins": false,
+          "reason": "Failed checks: lines over 90 characters"
+        },
+        {
+          "id": 2,
+          "settings": {
+            "pad": 1.08,
+            "gap": 0.887,
+            "measure": 70.316,
+            "lead": 1.25
+          },
+          "failures": [
+            "lines over 90 characters"
+          ],
+          "height": 25866,
+          "measureError": 13.315807150269512,
+          "wins": false,
+          "reason": "Failed checks: lines over 90 characters"
+        },
+        {
+          "id": 3,
+          "settings": {
+            "pad": 1.059,
+            "gap": 0.863,
+            "measure": 71.472,
+            "lead": 1.112
+          },
+          "failures": [
+            "lines over 90 characters"
+          ],
+          "height": 25773,
+          "measureError": 13.315807150269512,
+          "wins": false,
+          "reason": "Failed checks: lines over 90 characters"
+        },
+        {
+          "id": 4,
+          "settings": {
+            "pad": 0.987,
+            "gap": 0.893,
+            "measure": 71.277,
+            "lead": 1.258
+          },
+          "failures": [
+            "lines over 90 characters"
+          ],
+          "height": 25807,
+          "measureError": 13.315807150269512,
+          "wins": false,
+          "reason": "Failed checks: lines over 90 characters"
+        },
+        {
+          "id": 5,
+          "settings": {
+            "pad": 1.283,
+            "gap": 1.291,
+            "measure": 72.053,
+            "lead": 1.268
+          },
+          "failures": [
+            "lines over 90 characters"
+          ],
+          "height": 27283,
+          "measureError": 13.315807150269512,
+          "wins": false,
+          "reason": "Failed checks: lines over 90 characters"
+        },
+        {
+          "id": 6,
+          "settings": {
+            "pad": 0.963,
+            "gap": 1.145,
+            "measure": 50.985,
+            "lead": 1.154
+          },
+          "failures": [],
+          "height": 26692,
+          "measureError": 4.970821852769264,
+          "wins": false,
+          "reason": "Worse on at least one measure (height -1.7%, line length 57.2% better)"
+        },
+        {
+          "id": 7,
+          "settings": {
+            "pad": 0.715,
+            "gap": 1.163,
+            "measure": 55.075,
+            "lead": 1.151
+          },
+          "failures": [],
+          "height": 26514,
+          "measureError": 8.085022019026745,
+          "wins": false,
+          "reason": "Worse on at least one measure (height -1.0%, line length 30.4% better)"
+        },
+        {
+          "id": 8,
+          "settings": {
+            "pad": 1.246,
+            "gap": 1.2,
+            "measure": 58.856,
+            "lead": 1.088
+          },
+          "failures": [],
+          "height": 27073,
+          "measureError": 10.214773215235475,
+          "wins": false,
+          "reason": "Worse on at least one measure (height -3.1%, line length 12.0% better)"
+        },
+        {
+          "id": 9,
+          "settings": {
+            "pad": 0.752,
+            "gap": 0.721,
+            "measure": 64.592,
+            "lead": 1.039
+          },
+          "failures": [],
+          "height": 25181,
+          "measureError": 12.59182028596719,
+          "wins": false,
+          "reason": "Worse on at least one measure (height 4.1%, line length -8.4% better)"
+        },
+        {
+          "id": 10,
+          "settings": {
+            "pad": 1.032,
+            "gap": 0.783,
+            "measure": 71.991,
+            "lead": 1.213
+          },
+          "failures": [
+            "lines over 90 characters"
+          ],
+          "height": 25504,
+          "measureError": 13.315807150269512,
+          "wins": false,
+          "reason": "Failed checks: lines over 90 characters"
+        }
+      ],
+      "chosen": null
+    }
+  },
+  "site": {
+    "champion": {
+      "failures": [],
+      "height": 93232,
+      "measureError": 9.28829474786852
+    },
+    "challenger": {
+      "failures": [],
+      "height": 92872,
+      "measureError": 5.7607318582609635
+    },
+    "challengerModules": {
+      "header": {
+        "pad": 1,
+        "gap": 1,
+        "measure": 60,
+        "lead": 1
+      },
+      "hero": {
+        "pad": 0.924,
+        "gap": 1.225,
+        "measure": 51.422,
+        "lead": 1.133
+      },
+      "demo": {
+        "pad": 0.876,
+        "gap": 1.057,
+        "measure": 52.54,
+        "lead": 1.112
+      },
+      "catalog": {
+        "pad": 0.951,
+        "gap": 0.804,
+        "measure": 50.901,
+        "lead": 1.259
+      },
+      "packages": {
+        "pad": 1.182,
+        "gap": 0.767,
+        "measure": 50.374,
+        "lead": 1.103
+      },
+      "benchmarks": {
+        "pad": 1,
+        "gap": 1,
+        "measure": 62,
+        "lead": 1.125
+      },
+      "training": {
+        "pad": 0.762,
+        "gap": 0.973,
+        "measure": 54.058,
+        "lead": 1.169
+      },
+      "footer": {
+        "pad": 0.753,
+        "gap": 0.901,
+        "measure": 49.077,
+        "lead": 1.02
+      }
+    },
+    "wins": true,
+    "reason": "Better or equal on both measures (height 0.4%, line length 38.0% better)"
+  }
+}

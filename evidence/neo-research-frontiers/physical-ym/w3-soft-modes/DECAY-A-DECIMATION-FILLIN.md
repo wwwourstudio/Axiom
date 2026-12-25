@@ -1,0 +1,30 @@
+# Repeated exact decimation: support growth and actual SU(2) fill-in
+Author: Uncle Ted.
+
+This refines DECAY-A-LOCAL-R-ERROR. It quantifies what one-step locality does and does not buy; no weak-coupling physical gap is claimed.
+
+## Exact interaction support growth
+
+At any elimination stage write the true retained log density as a sum of arbitrary interaction factors indexed by finite supports A, so that each support diameter in the original fine-link graph metric is <=r_k. Initially Wilson plaquette factors have r_0=O(1), even with fixed path pins. Choose an independent set E_k of retained variables relative to the CURRENT interaction graph (no factor contains two members). For each eliminated variable e, collect all its factors, integrate exactly holding others fixed, and form new effective factor on N_e=∪_{A contains e}(A except e). Each x,y∈N_e satisfies d(x,e)<=r_k and d(y,e)<=r_k, hence d(x,y)<=2r_k. Untouched factors retain previous bound. Thus
+r_{k+1}<=2 r_k, and r_k<=2^k r_0
+as a deterministic support upper bound. A source mark with current support S_k transforms by conditional expectation over eliminated independent variables it touches; its new support is contained in S_k's r_k-neighborhood (intersect retained variables), because each affected eliminated variable's neighbor union lies within r_k of that variable. After k passes, possible source enlargement from initial support is at most
+Σ_{j=0}^{k−1} r_j <=(2^k−1)r_0.
+These estimates are in fixed ORIGINAL fine units, not physical matching scale. They do not establish that actual interactions attain these ranges, nor decay of their amplitudes. Multiple color passes per scale can enlarge the naive bound much faster than intended coarse spacing; the previous stage's independent colors may no longer be independent after fill-in.
+
+For arbitrary eliminated set E, bypass the ordering: in original factor graph, connected components of the induced eliminated interaction graph separate when conditioning on retained variables. Exact final component integral yields one possible factor per component, supported on its original exterior factor-neighbor boundary. This may be much sharper than 2^k support growth but also may span huge distance if E contains a giant connected component. Thin time-zero path retention leaves large connected free layers; arbitrary thick overlapping observable retention requires its own component geometry; sparse pins alone do not prevent a giant component. Actual weighted amplitude decay of generated interactions/marks, not graph support alone, is therefore the missing RG input.
+
+## Actual Wilson fill-in: nonzero generated coupling between two formerly nonadjacent links
+
+Work on a nondegenerate 4D periodic SU(2) lattice where each link lies in six distinct plaquettes and opposite neighboring parallel links at transverse offsets ±a are not in a common plaquette (period at least four). Select one fine oriented link e along direction1 for elimination. Parameterize U_e by unit quaternion q. For fixed surrounding links, each normalized plaquette trace involving e is a linear form q·h_p with unit staple quaternion h_p (possibly conjugated according to orientation); six such terms sum. Exact single-link integral (constant action shift irrelevant) is
+Z_e(h_1,...,h_6)=∫_{S³} exp(β q·Σ_p h_p) dh(q).
+By Haar rotational invariance, log Z_e=F(β||Σ h_p||), F(t)=log∫ exp(t q_0) dh(q), F(0)=0, F(t)>0 for t>0 by strict Jensen (q_0 nonconstant and mean0).
+
+Choose the two opposite plaquettes in the (direction1,direction2) plane touching e. Their opposite parallel fine links j_+,j_- at transverse offsets +a and −a are distinct and do not share any original plaquette. Set other surrounding edges to identity except independently choosing their opposite parallel links as central ±1. This sets h_1=±u,h_2=±u, u=(1,0,0,0); the other four staples can independently be chosen in cancelling ±u pairs via their own opposite parallel links in directions3,4. Each opposite parallel link enters only its one selected plaquette of the e-star, so these assignments are permitted in the actual unpinned Wilson law (or a pinned law with these links free). Gauge orientation does not affect central real signs. Hold all other variables fixed.
+
+For equal signs on j_+,j_-, log Z_e=F(2β); opposite signs yield F(0)=0. The four-point mixed difference in the generated log factor is 2F(2β)>0 for all β>0. No original untouched plaquette term contains both j_+ and j_- so its mixed difference is zero. Thus the exact retained log density has a genuine nonseparable coupling between these formerly nonadjacent variables, not simply a pessimistic graph fill-in possibility. This is a finite exact Wilson calculation. It does not assert that every long-distance effective coupling is nonzero or large.
+
+## Why amplitude control is essential: exact illustrative decimation
+
+In the simple stationary 1D zero-field Ising chain with nearest-neighbor coupling J>0, transition eigenvalue for sign observable is t=tanh J. Eliminating every other site produces exact retained nearest-neighbor transition T² with same stationary uniform sign and eigenvalue t²; after k such decimations t_eff=t^{2^k}. Original fine support length grows as 2^k. For fixed J this decays, but as J→∞, t→1 and for any fixed k t_eff→1. Even number-independent local exact integration and support structure give no uniform decay in a joint weak-fluctuation scaling. This is NOT a Wilson model, only an exact counterexample to inference from decimation geometry alone.
+
+Next red propagation estimate in the actual Wilson source chain: bound generated interactions and marked source coefficients in a weighted local norm small enough that each step's range growth is offset by amplitude suppression, including connected giant-component elimination and actual large-field source errors. Mere upper support growth or one-step integral preservation cannot establish this. A connected marked RG theorem with source-dependent derivative bounds on the actual weak-coupling physical trajectory is still absent.

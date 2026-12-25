@@ -1,0 +1,21 @@
+{
+  "checkpoint_sha256": "835165a7088de4a6236f6bb8d33e7ccd11458e2a3d8f59a9ea30bdeeb4f89d81",
+  "actual_model": "268x119 linear learned action-ranking specialist; not compact JEPA world model or general strategy generator",
+  "input_count": 60,
+  "rounds": [
+    {
+      "round": 1,
+      "issued": 60,
+      "passed": 60
+    },
+    {
+      "round": 2,
+      "issued": 0,
+      "passed": 0
+    }
+  ],
+  "resolved": 60,
+  "weights_unchanged": true,
+  "feedback_rule": "exclude previously compiler-failed IDs; completed tasks stop; no training on frozen exam",
+  "human_action_override": false
+}

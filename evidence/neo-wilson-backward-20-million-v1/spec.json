@@ -1,0 +1,973 @@
+{
+  "labels": [
+    "C1 quaternion product compact metric",
+    "C2 normalized Doob row balance",
+    "C3 score sum bound",
+    "C4 low-state gradient Jensen scalar",
+    "C5 Casimir cutoff tail",
+    "C6 projection overlap",
+    "C7 center odd orthogonality",
+    "C8 invisible-mode support obstruction",
+    "C9 strict overlap spectral exclusion",
+    "C10 thick approximate recovery",
+    "D1 positive spectral covariance",
+    "D2 cyclic quaternion scalar trace",
+    "D3 normalized mixed log coefficient",
+    "D4 exact marked mass transport mixture",
+    "D5 connected marked coefficient domination",
+    "D6 susceptibility partial sum obstruction",
+    "D7 physical-time weighted tail conversion",
+    "D8 conditional force class bound",
+    "D9 spectral weight detection exclusion",
+    "D10 continuum form gap limit margin"
+  ],
+  "scope_by_family": [
+    "finite identity",
+    "finite identity",
+    "conditional scalar",
+    "conditional scalar",
+    "conditional scalar",
+    "finite variance identity",
+    "finite symmetry",
+    "conditional obstruction",
+    "conditional obstruction",
+    "conditional recovery",
+    "finite positive spectral sample",
+    "finite identity",
+    "finite identity",
+    "finite identity",
+    "conditional scalar tail",
+    "conditional obstruction",
+    "conditional scalar ratio",
+    "conditional scalar; actual AT open",
+    "conditional spectral obstruction",
+    "conditional limit margin"
+  ],
+  "actions": [
+    "intro c d m f hm hd hf; have hmul := mul_nonneg (sub_nonneg.mpr hd) (le_of_lt hm); nlinarith",
+    "intro m c f q hm hc hq hf; have hmul := mul_nonneg (mul_nonneg (le_of_lt hc) (le_of_lt hm)) (sub_nonneg.mpr hq); nlinarith",
+    "intro m ref flow c delta hm hd hc h1 h2; constructor; linarith; nlinarith",
+    "intro m c f hm hf hc; linarith",
+    "intro m f c hm hf; exact (le_div_iff₀ hm).2 hf",
+    "intro V W Q c d E hV hQ hd hm hE; constructor; linarith; have hmul := mul_nonneg hd hQ; nlinarith",
+    "intro c d hd hc i hm hh; exact (mul_le_mul_of_nonneg_right hd hm.le).trans (hc i hm hh)",
+    "intro e he h i hm hh; have hp := mul_nonneg (mul_nonneg he.le hm.le) (sub_nonneg.mpr hh); have hf := h i hm hh; nlinarith",
+    "intro c d hd hr h; refine ⟨by linarith, ?_⟩; intro i hm hh; have hx := hr i hm hh; have hy := h i hm hh; nlinarith",
+    "intro c i hm hh hf hc; exact (not_lt_of_ge (hc i hm hh)) hf",
+    "intro c i hm hh hc; exact (le_div_iff₀ hm).2 (hc i hm hh)",
+    "intro x y; nlinarith [sq_nonneg (x-y)]",
+    "intro x y h; exact Finset.sum_le_sum fun i _ => h i",
+    "intro payload α overlap hp ha ho; have h := div_le_div_of_nonneg_left hp ha ho; linarith",
+    "intro M ell r n hM hell hl; have h := mul_le_mul_of_nonneg_left (pow_le_pow_left₀ hell hl n) hM; linarith",
+    "intro w ell r n hw hl hcap; exact Finset.sum_le_sum fun i _ => mul_le_mul_of_nonneg_left (pow_le_pow_left₀ (hl i) (hcap i) n) (hw i)",
+    "intro m ref mid f c d1 d2 hm h1 h2 hmargin hR hS hT; constructor; linarith; nlinarith",
+    "intro V W Q b d R A E hV hQ hd hmargin h1 h2; have hp := mul_nonneg hd hQ; nlinarith",
+    "intro e he h i hm hh; have hp := mul_nonneg (mul_nonneg he.le hm.le) (sub_nonneg.mpr hh); have hf := h i hm hh; simp only [AM, AF] at *; nlinarith",
+    "intro c d hd hr h; refine ⟨by linarith, ?_⟩; intro i hm hh; have hx := hr i hm hh; have hy := h i hm hh; simp only [AM, AF] at *; nlinarith",
+    "intro c i hm hh hf hc; have hx := hc i hm hh; simp only [AM, AF] at *; exact (not_lt_of_ge hx) hf",
+    "intro c i hm hh hf hc; have hx := (le_div_iff₀ hm).2 (hc i hm hh); simp only [AM, AF] at *; exact (not_lt_of_ge hx) hf",
+    "intro c i hc hm hh hf h; have hx := h i hm hh; have hp := mul_pos hc hm; simp only [AM, AF] at *; nlinarith",
+    "intro c d hd hc i hm hh; exact (mul_le_mul_of_nonneg_right hd hm.le).trans (hc i hm hh)",
+    "intro c i hm hh hc; exact (le_div_iff₀ hm).2 (hc i hm hh)",
+    "intro V W Q c d E hV hQ hd hm hE; constructor; linarith; have hmul := mul_nonneg hd hQ; nlinarith",
+    "intro v u h1 h2; exact YMTransfer.Training.reciprocal_floor v u _ h1 h2",
+    "intro s v u hs1 hs2 hv1 hv2; exact YMTransfer.Training.restricted_mass_floor _ s v u hs1 hs2 hv1 hv2",
+    "intro z m hs hm; exact YMTransfer.Training.zero_loading z m hs hm",
+    "intro cap mass total payload hm hc ha ht hp; exact YMTransfer.Training.ratio_payload_bound cap mass _ total payload hm hc ha ht hp",
+    "intro load weight budget hw hcap; exact YMTransfer.Training.edge_weight_budget load weight budget _ hw hcap",
+    "intro r m l w hw; exact YMTransfer.Training.weighted_midpoint_budget r m l w hw",
+    "intro i G hε h; exact NeoWilsonDoobEscape.projected_escape_of_integrated_bound C K i G hε h",
+    "intro i G hε h; exact NeoWilsonDoobEscape.projected_escape_of_ae_bound C K i G hε h",
+    "intro f e l hb hl hlocal; exact C.within_bound _ e l hb hl hlocal",
+    "intro w eig r C hw hr h; exact NeoYMSpectralCurriculum.one_mode_rate hw hr h",
+    "intro w eig r C hw hr h; exact NeoYMSpectralCurriculum.one_mode_eventual_rate hw hr h",
+    "intro w eig r C hw heig hr h; exact NeoYMSpectralCurriculum.finite_power_mixture_rate w eig r C hw heig hr h",
+    "intro w eig r hw heig hr h n; exact NeoYMSpectralCurriculum.finite_power_mixture_envelope w eig r hw heig hr h n",
+    "intro w eig r hw heig hr; exact NeoYMSpectralCurriculum.finite_power_mixture_iff w eig r hw heig hr",
+    "intro w E a m ha hw; exact NeoYMSpectralCurriculum.finite_energy_covariance_iff w E a m ha hw",
+    "intro a b C ha ha1 hb h; exact (le_div_iff₀ (by linarith : 0<1-a)).2 (by nlinarith)",
+    "intro a b ha hb h1 h2; have hp := mul_nonneg ha (sub_nonneg.mpr (le_of_lt h2)); nlinarith",
+    "intro a m h ha hm; apply Real.exp_le_exp.mpr; have hp := mul_nonneg (le_of_lt ha) (sub_nonneg.mpr hm); nlinarith",
+    "intro l e hl he h; have hx := (lt_div_iff₀ (by positivity)).1 h; nlinarith",
+    "intro p α s k hp ha hk; linarith",
+    "intro x y C D r n hx hy; nlinarith",
+    "intro i G; rw [NeoWilsonDoobEscape.projected_row_mass C K i G]",
+    "intro i G; rw [NeoWilsonDoobEscape.projected_row_disintegration C K i G]",
+    "intro w e hw hn he hs h; exact NeoWilsonDoobEscape.defect_threshold_mass w e _ _ hw hn he hs h",
+    "intro e he hs h; exact NeoWilsonDoobEscape.stationary_good_mass_of_defect C e _ _ he hs h",
+    "intro sym i e he hs h; exact NeoWilsonDoobEscape.projected_escape_of_defect C K sym i e _ _ he hs h",
+    "intro a m E ha h; have hh := Real.exp_le_exp.mp h; nlinarith",
+    "intro a g m ha h; exact (le_div_iff₀ ha).2 (by nlinarith)",
+    "intro a b m ha hb; rw [← Real.exp_add]; congr 1; ring",
+    "intro u v w hu hv; nlinarith",
+    "intro x y t hx hy ht; exact mul_le_mul_of_nonneg_right (show x≤y from hx.trans hy) ht",
+    "intro a b c ha hb hc; exact le_trans ha (le_trans hb hc)",
+    "intro a b c ha hb hc; have hh := mul_nonneg ha (sub_nonneg.mpr hb); nlinarith",
+    "intro E s v q hE hv hq; have hh := mul_le_mul_of_nonneg_left hE hq; nlinarith",
+    "intro a s p ha h; exact mul_le_mul_of_nonneg_left h ha",
+    "intro a s p ha h; exact mul_le_mul_of_nonneg_right h ha",
+    "intro M v a ha hv h; exact (le_div_iff₀ (mul_pos ha hv)).2 h",
+    "intro α M; ring",
+    "intro P a n h; simpa only [mul_pow] using h",
+    "intro w p u h1 h2; exact h1.trans h2",
+    "intro l E s v hv h1 h2; exact le_of_mul_le_mul_right (h1.trans h2) hv",
+    "intro c p k hc hp h; exact (mul_le_mul_of_nonneg_left hp hc).trans h",
+    "intro b M r hr h1 h2; by_contra! hn; nlinarith [mul_pos (show 0<b-r by linarith) (show 0<b+r by linarith)]",
+    "intro w e h hn; rw [← Finset.sum_div, hn]; exact div_self h.ne'",
+    "intro z a b ha hb; field_simp",
+    "intro p x y; ring",
+    "intro a b ha hb; exact YMTransfer.Influence.min_sq_le_product _ b ha hb",
+    "intro l h x hl hh hlx hxh; exact YMTransfer.Influence.likelihood_envelope l _ x hl hh hlx hxh",
+    "intro l h hl hl1 hh hlh hr hratio; exact YMTransfer.Influence.likelihood_ratio_tv_bound l h _ hl hl1 hh hlh hr hratio",
+    "intro x y z a b ha hb hx hy; have hh := mul_le_mul_of_nonneg_left hy ha; nlinarith",
+    "intro a b p D ha h; exact YMTransfer.Influence.block_weighted_elimination a _ p D ha h",
+    "intro F2 U2 V2 UV2 hF hU hV hρ hUV hcs; exact YMTransfer.Influence.two_projection_variance F2 U2 V2 UV2 _ hF hU hV hρ hUV hcs",
+    "intro x r s h1 h2 hx; exact (mul_le_mul_of_nonneg_right h1 hx).trans h2",
+    "intro w h; exact div_self h.ne'",
+    "intro w S T hs hw; exact Finset.sum_le_sum_of_subset_of_nonneg hs (fun i hi hn => hw i)",
+    "intro X M R h; nlinarith",
+    "intro p x y; ring",
+    "intro u c v hc hv; field_simp",
+    "intro V R V0 R0 a b C ha hb hC h1 h2 h3; have h := mul_le_mul_of_nonneg_left h2 hb; have h4 := mul_le_mul_of_nonneg_left h3 (mul_nonneg hb hC); have ht := mul_le_mul_of_nonneg_right (h1.trans h) ha.le; exact (le_div_iff₀ ha).2 (by nlinarith)",
+    "intro v w x y a b h1 h2 h3; nlinarith",
+    "intro s t r L R hs ht hρ h1 h2 hq; have hle := (show (1-r)*s≤t by nlinarith); have hd := mul_nonneg (show 0≤1-r by linarith) hs; nlinarith [mul_nonneg (sub_nonneg.mpr hle) (add_nonneg hd ht)]",
+    "intro L L0 r C hL hr hp hq hd h; exact h.trans ((div_le_div_iff₀ hp hq).2 (by nlinarith [mul_nonneg (sub_nonneg.mpr hL) hq.le, mul_nonneg hr.le (sub_nonneg.mpr hd)]))",
+    "intro δ c hd hδ h; have h2 := le_of_mul_le_mul_right (show 1*(4*(1-δ))≤(c*(2*δ))*(4*(1-δ)) by nlinarith) (by linarith : 0<4*(1-δ)); exact (show 1/(2*δ)≤c from (div_le_iff₀ (by positivity)).2 (by nlinarith)).trans (by linarith)",
+    "intro K v c e he h1 h2; linarith",
+    "intro R K hR hK h; have hpos := (show 0<2-R by linarith); refine ⟨by linarith,hpos,?_⟩; apply (div_lt_iff₀ hpos).2; linarith",
+    "intro g s v K hs hv h1 h2; exact h1.trans (mul_le_mul_of_nonneg_right h2 hv)",
+    "intro c k T U V hc hk h hv; have hp := add_pos_of_pos_of_nonneg (show (0:ℝ)<1 by norm_num) (mul_nonneg hc hk); have hh := (le_div_iff₀ hp).2 (show T*(1+c*k)≤(c*k)*V by nlinarith); exact hh.trans (by linarith)",
+    "intro R K T U V hK hp h hv; have hh := (show 0<2-R-K by linarith); have hpos := (show 0<2-R by linarith); have ht := (le_div_iff₀ hh).1 (show T≤K*U/(2-R-K) by simpa only [div_mul_eq_mul_div] using h); have hh2 := (le_div_iff₀ hpos).2 (show T*(2-R)≤K*V by nlinarith); exact hh2.trans (by linarith)",
+    "intro β L K hβ hL hK h; exact ⟨div_nonneg (by positivity) hL.le,by linarith⟩",
+    "intro R m a b V hR hm h1 h2 h3; exact (le_div_iff₀ (show 0<1-a by linarith)).2 (by nlinarith)",
+    "\n  intro a b c x y ha hb hc hdet\n  by_cases haz : a = 0\n  · have hz : c=0 := by nlinarith\n    rw [haz,hz]\n    nlinarith [mul_nonneg hb (sq_nonneg y)]\n  · have hp := lt_of_le_of_ne ha (Ne.symm haz)\n    have hn := sq_nonneg (a*x-c*y)\n    have hm := mul_nonneg (sub_nonneg.mpr hdet) (sq_nonneg y)\n    have hq : 0≤a*(a*x^2+b*y^2-2*c*x*y) := by nlinarith\n    have hh := nonneg_of_mul_nonneg_right hq hp\n    linarith",
+    "intro N e s C hN he hs h; have hpos := (show 0<N by linarith); have hh := le_of_mul_le_mul_right (show (s+(N-1)*e^2*s^2)*N≤C*N by nlinarith) hpos; linarith",
+    "intro a ha h; exact max_eq_right (by linarith)",
+    "intro a b c d u v x y; ring",
+    "intro A B T hp h; rw [h,div_self hp.ne']",
+    "intro x y z C β hx hy hz; linarith",
+    "intro g σ u E hs he h1 h2; have h3 := mul_le_mul_of_nonneg_left h2 hs; linarith",
+    "intro tail energy R hr h; have hh := (le_div_iff₀ hr).2 h; linarith",
+    "intro proj err h he; linarith",
+    "intro ip h; linarith",
+    "intro k lam norm energy hn he h; have hh := (le_div_iff₀ hn).2 (show ((k+1)*lam)*norm≤energy from h); linarith",
+    "intro overlap cap h hc; exact h.trans_lt hc",
+    "intro dist error δ h h2; linarith",
+    "intro r s p t hr hs hp ht; positivity",
+    "intro a b c d u v x y; ring",
+    "intro A B C Z h; rw [h,mul_one]",
+    "intro x y mass θ hx hy; rw [hx,hy]; ring",
+    "intro c A w hw h; have hh := mul_le_mul_of_nonneg_right h hw; linarith",
+    "intro psum overlap n cap ho h1 h2; have hh := (le_div_iff₀ ho).2 (h1.trans h2); linarith",
+    "intro r s x y hr hs hrs hxy hx; have hh := (mul_le_mul_of_nonneg_right hrs hx).trans (mul_le_mul_of_nonneg_left hxy hs); linarith",
+    "intro K CAT loc β L hCAT hL hK hlocal; have hh := hK.trans (mul_le_mul_of_nonneg_left hlocal hCAT); linarith",
+    "intro cov weight factor bound hf h1 h2; have hh := (le_div_iff₀ hf).2 (h1.trans h2); linarith",
+    "intro limitEnergy sampleEnergy limitNorm sampleNorm m ε hm he h1 h2 h3; have hh := mul_le_mul_of_nonneg_left h3 hm; nlinarith"
+  ],
+  "gate": [
+    {
+      "name": "gate_0_20000001",
+      "branch": "packet20",
+      "family": 0,
+      "n": 20000001,
+      "label": 99,
+      "statement": "∀ a b c d u v x y:ℝ, (a*u-b*v-c*x-d*y)^2+(a*v+b*u+c*y-d*x)^2+(a*x-b*y+c*u+d*v)^2+(a*y+b*x-c*v+d*u)^2= (20000002/40000006:ℝ) - (20000002/40000006:ℝ) + (a^2+b^2+c^2+d^2)*(u^2+v^2+x^2+y^2)"
+    },
+    {
+      "name": "gate_0_20050000",
+      "branch": "packet20",
+      "family": 0,
+      "n": 20050000,
+      "label": 99,
+      "statement": "∀ a b c d u v x y:ℝ, (a*u-b*v-c*x-d*y)^2+(a*v+b*u+c*y-d*x)^2+(a*x-b*y+c*u+d*v)^2+(a*y+b*x-c*v+d*u)^2= (20050001/40100004:ℝ) - (20050001/40100004:ℝ) + (a^2+b^2+c^2+d^2)*(u^2+v^2+x^2+y^2)"
+    },
+    {
+      "name": "gate_1_20050001",
+      "branch": "packet20",
+      "family": 1,
+      "n": 20050001,
+      "label": 100,
+      "statement": "∀ A B T :ℝ,0<T  →  A+B=T  →  (A+B)/T+(20050002/40100006:ℝ)=1+(20050002/40100006:ℝ)"
+    },
+    {
+      "name": "gate_1_20100000",
+      "branch": "packet20",
+      "family": 1,
+      "n": 20100000,
+      "label": 100,
+      "statement": "∀ A B T :ℝ,0<T  →  A+B=T  →  (A+B)/T+(20100001/40200004:ℝ)=1+(20100001/40200004:ℝ)"
+    },
+    {
+      "name": "gate_2_20100001",
+      "branch": "packet20",
+      "family": 2,
+      "n": 20100001,
+      "label": 101,
+      "statement": "∀ x y z C β:ℝ,x≤C*β  →  y≤C*β  →  z≤C*β  →  x+y+z≤3*C*β+(20100002/40200006:ℝ)"
+    },
+    {
+      "name": "gate_2_20150000",
+      "branch": "packet20",
+      "family": 2,
+      "n": 20150000,
+      "label": 101,
+      "statement": "∀ x y z C β:ℝ,x≤C*β  →  y≤C*β  →  z≤C*β  →  x+y+z≤3*C*β+(20150001/40300004:ℝ)"
+    },
+    {
+      "name": "gate_3_20150001",
+      "branch": "packet20",
+      "family": 3,
+      "n": 20150001,
+      "label": 102,
+      "statement": "∀ g σ u E:ℝ,0≤σ  →  0≤E  →  g^2≤σ*u  →  u≤E  →  g^2≤σ*E+(20150002/40300006:ℝ)"
+    },
+    {
+      "name": "gate_3_20200000",
+      "branch": "packet20",
+      "family": 3,
+      "n": 20200000,
+      "label": 102,
+      "statement": "∀ g σ u E:ℝ,0≤σ  →  0≤E  →  g^2≤σ*u  →  u≤E  →  g^2≤σ*E+(20200001/40400004:ℝ)"
+    },
+    {
+      "name": "gate_4_20200001",
+      "branch": "packet20",
+      "family": 4,
+      "n": 20200001,
+      "label": 103,
+      "statement": "∀ tail energy R:ℝ,0<R  →  tail*R≤energy  →  tail≤energy/R+(20200002/40400006:ℝ)"
+    },
+    {
+      "name": "gate_4_20250000",
+      "branch": "packet20",
+      "family": 4,
+      "n": 20250000,
+      "label": 103,
+      "statement": "∀ tail energy R:ℝ,0<R  →  tail*R≤energy  →  tail≤energy/R+(20250001/40500004:ℝ)"
+    },
+    {
+      "name": "gate_5_20250001",
+      "branch": "packet20",
+      "family": 5,
+      "n": 20250001,
+      "label": 104,
+      "statement": "∀ proj err:ℝ,proj+err=1  →  err≤(20250002/40500006:ℝ)  →  1-(20250002/40500006:ℝ)≤proj"
+    },
+    {
+      "name": "gate_5_20300000",
+      "branch": "packet20",
+      "family": 5,
+      "n": 20300000,
+      "label": 104,
+      "statement": "∀ proj err:ℝ,proj+err=1  →  err≤(20300001/40600004:ℝ)  →  1-(20300001/40600004:ℝ)≤proj"
+    },
+    {
+      "name": "gate_6_20300001",
+      "branch": "packet20",
+      "family": 6,
+      "n": 20300001,
+      "label": 105,
+      "statement": "∀ ip :ℝ,ip=-ip  →  ip+(20300002/40600006:ℝ)=(20300002/40600006:ℝ)"
+    },
+    {
+      "name": "gate_6_20350000",
+      "branch": "packet20",
+      "family": 6,
+      "n": 20350000,
+      "label": 105,
+      "statement": "∀ ip :ℝ,ip=-ip  →  ip+(20350001/40700004:ℝ)=(20350001/40700004:ℝ)"
+    },
+    {
+      "name": "gate_7_20350001",
+      "branch": "packet20",
+      "family": 7,
+      "n": 20350001,
+      "label": 106,
+      "statement": "∀ k lam norm energy :ℝ,0<norm  →  0≤energy  →  (k+1)*lam*norm≤energy  →  (k+1)*lam≤energy/norm+(20350002/40700006:ℝ)"
+    },
+    {
+      "name": "gate_7_20400000",
+      "branch": "packet20",
+      "family": 7,
+      "n": 20400000,
+      "label": 106,
+      "statement": "∀ k lam norm energy :ℝ,0<norm  →  0≤energy  →  (k+1)*lam*norm≤energy  →  (k+1)*lam≤energy/norm+(20400001/40800004:ℝ)"
+    },
+    {
+      "name": "gate_8_20400001",
+      "branch": "packet20",
+      "family": 8,
+      "n": 20400001,
+      "label": 107,
+      "statement": "∀ overlap cap:ℝ,overlap≤cap  →  cap<(20400002/40800006:ℝ)  →  overlap<(20400002/40800006:ℝ)"
+    },
+    {
+      "name": "gate_8_20450000",
+      "branch": "packet20",
+      "family": 8,
+      "n": 20450000,
+      "label": 107,
+      "statement": "∀ overlap cap:ℝ,overlap≤cap  →  cap<(20450001/40900004:ℝ)  →  overlap<(20450001/40900004:ℝ)"
+    },
+    {
+      "name": "gate_9_20450001",
+      "branch": "packet20",
+      "family": 9,
+      "n": 20450001,
+      "label": 108,
+      "statement": "∀ dist error δ:ℝ,dist≤error  →  error≤δ  →  dist+(20450002/40900006:ℝ)≤δ+(20450002/40900006:ℝ)"
+    },
+    {
+      "name": "gate_9_20500000",
+      "branch": "packet20",
+      "family": 9,
+      "n": 20500000,
+      "label": 108,
+      "statement": "∀ dist error δ:ℝ,dist≤error  →  error≤δ  →  dist+(20500001/41000004:ℝ)≤δ+(20500001/41000004:ℝ)"
+    },
+    {
+      "name": "gate_10_20500001",
+      "branch": "packet20",
+      "family": 10,
+      "n": 20500001,
+      "label": 109,
+      "statement": "∀ r s p t:ℝ,0≤r  →  0≤s  →  0≤p  →  0≤t  →  0≤r*p^2+s*t^2+(20500002/41000006:ℝ)"
+    },
+    {
+      "name": "gate_10_20550000",
+      "branch": "packet20",
+      "family": 10,
+      "n": 20550000,
+      "label": 109,
+      "statement": "∀ r s p t:ℝ,0≤r  →  0≤s  →  0≤p  →  0≤t  →  0≤r*p^2+s*t^2+(20550001/41100004:ℝ)"
+    },
+    {
+      "name": "gate_11_20550001",
+      "branch": "packet20",
+      "family": 11,
+      "n": 20550001,
+      "label": 110,
+      "statement": "∀ a b c d u v x y:ℝ,a*u-b*v-c*x-d*y+(20550002/41100006:ℝ)=u*a-v*b-x*c-y*d+(20550002/41100006:ℝ)"
+    },
+    {
+      "name": "gate_11_20600000",
+      "branch": "packet20",
+      "family": 11,
+      "n": 20600000,
+      "label": 110,
+      "statement": "∀ a b c d u v x y:ℝ,a*u-b*v-c*x-d*y+(20600001/41200004:ℝ)=u*a-v*b-x*c-y*d+(20600001/41200004:ℝ)"
+    },
+    {
+      "name": "gate_12_20600001",
+      "branch": "packet20",
+      "family": 12,
+      "n": 20600001,
+      "label": 111,
+      "statement": "∀ A B C Z :ℝ,Z=1  →  C*Z-A*B+(20600002/41200006:ℝ)=C-A*B+(20600002/41200006:ℝ)"
+    },
+    {
+      "name": "gate_12_20650000",
+      "branch": "packet20",
+      "family": 12,
+      "n": 20650000,
+      "label": 111,
+      "statement": "∀ A B C Z :ℝ,Z=1  →  C*Z-A*B+(20650001/41300004:ℝ)=C-A*B+(20650001/41300004:ℝ)"
+    },
+    {
+      "name": "gate_13_20650001",
+      "branch": "packet20",
+      "family": 13,
+      "n": 20650001,
+      "label": 112,
+      "statement": "∀ x y mass θ:ℝ,x=mass  →  y=mass  →  θ*x+(1-θ)*y+(20650002/41300006:ℝ)=mass+(20650002/41300006:ℝ)"
+    },
+    {
+      "name": "gate_13_20700000",
+      "branch": "packet20",
+      "family": 13,
+      "n": 20700000,
+      "label": 112,
+      "statement": "∀ x y mass θ:ℝ,x=mass  →  y=mass  →  θ*x+(1-θ)*y+(20700001/41400004:ℝ)=mass+(20700001/41400004:ℝ)"
+    },
+    {
+      "name": "gate_14_20700001",
+      "branch": "packet20",
+      "family": 14,
+      "n": 20700001,
+      "label": 113,
+      "statement": "∀ c A w:ℝ,0≤w  →  |c|≤A  →  |c| * w≤A*w+(20700002/41400006:ℝ)"
+    },
+    {
+      "name": "gate_14_20750000",
+      "branch": "packet20",
+      "family": 14,
+      "n": 20750000,
+      "label": 113,
+      "statement": "∀ c A w:ℝ,0≤w  →  |c|≤A  →  |c| * w≤A*w+(20750001/41500004:ℝ)"
+    },
+    {
+      "name": "gate_15_20750001",
+      "branch": "packet20",
+      "family": 15,
+      "n": 20750001,
+      "label": 114,
+      "statement": "∀ psum overlap n cap:ℝ,0<overlap  →  n*overlap≤psum  →  psum≤cap  →  n≤cap/overlap+(20750002/41500006:ℝ)"
+    },
+    {
+      "name": "gate_15_20800000",
+      "branch": "packet20",
+      "family": 15,
+      "n": 20800000,
+      "label": 114,
+      "statement": "∀ psum overlap n cap:ℝ,0<overlap  →  n*overlap≤psum  →  psum≤cap  →  n≤cap/overlap+(20800001/41600004:ℝ)"
+    },
+    {
+      "name": "gate_16_20800001",
+      "branch": "packet20",
+      "family": 16,
+      "n": 20800001,
+      "label": 115,
+      "statement": "∀ r s x y:ℝ,0≤r  →  0≤s  →  r≤s  →  x≤y  →  0≤x  →  r*x≤s*y+(20800002/41600006:ℝ)"
+    },
+    {
+      "name": "gate_16_20850000",
+      "branch": "packet20",
+      "family": 16,
+      "n": 20850000,
+      "label": 115,
+      "statement": "∀ r s x y:ℝ,0≤r  →  0≤s  →  r≤s  →  x≤y  →  0≤x  →  r*x≤s*y+(20850001/41700004:ℝ)"
+    },
+    {
+      "name": "gate_17_20850001",
+      "branch": "packet20",
+      "family": 17,
+      "n": 20850001,
+      "label": 116,
+      "statement": "∀ K CAT loc β L:ℝ,0≤CAT  →  0<L  →  K≤CAT*loc  →  loc≤2304*β^2/L  →  K≤CAT*(2304*β^2/L)+(20850002/41700006:ℝ)"
+    },
+    {
+      "name": "gate_17_20900000",
+      "branch": "packet20",
+      "family": 17,
+      "n": 20900000,
+      "label": 116,
+      "statement": "∀ K CAT loc β L:ℝ,0≤CAT  →  0<L  →  K≤CAT*loc  →  loc≤2304*β^2/L  →  K≤CAT*(2304*β^2/L)+(20900001/41800004:ℝ)"
+    },
+    {
+      "name": "gate_18_20900001",
+      "branch": "packet20",
+      "family": 18,
+      "n": 20900001,
+      "label": 117,
+      "statement": "∀ cov weight factor bound:ℝ,0<factor  →  weight*factor≤cov  →  cov≤bound  →  weight≤bound/factor+(20900002/41800006:ℝ)"
+    },
+    {
+      "name": "gate_18_20950000",
+      "branch": "packet20",
+      "family": 18,
+      "n": 20950000,
+      "label": 117,
+      "statement": "∀ cov weight factor bound:ℝ,0<factor  →  weight*factor≤cov  →  cov≤bound  →  weight≤bound/factor+(20950001/41900004:ℝ)"
+    },
+    {
+      "name": "gate_19_20950001",
+      "branch": "packet20",
+      "family": 19,
+      "n": 20950001,
+      "label": 118,
+      "statement": "∀ limitEnergy sampleEnergy limitNorm sampleNorm m ε:ℝ,0≤m  →  0≤ε  →  m*sampleNorm≤sampleEnergy  →  sampleEnergy≤limitEnergy+ε  →  limitNorm≤sampleNorm+ε  →  m*limitNorm≤limitEnergy+(m+1)*ε+(20950002/41900006:ℝ)"
+    },
+    {
+      "name": "gate_19_21000000",
+      "branch": "packet20",
+      "family": 19,
+      "n": 21000000,
+      "label": 118,
+      "statement": "∀ limitEnergy sampleEnergy limitNorm sampleNorm m ε:ℝ,0≤m  →  0≤ε  →  m*sampleNorm≤sampleEnergy  →  sampleEnergy≤limitEnergy+ε  →  limitNorm≤sampleNorm+ε  →  m*limitNorm≤limitEnergy+(m+1)*ε+(21000001/42000004:ℝ)"
+    }
+  ],
+  "fresh_holdout": [
+    {
+      "name": "fresh_0_22000032",
+      "branch": "packet20",
+      "family": 0,
+      "n": 22000032,
+      "label": 99,
+      "statement": "∀ a b c d u v x y:ℝ, (a*u-b*v-c*x-d*y)^2+(a*v+b*u+c*y-d*x)^2+(a*x-b*y+c*u+d*v)^2+(a*y+b*x-c*v+d*u)^2= (22000033/44000068:ℝ) - (22000033/44000068:ℝ) + (a^2+b^2+c^2+d^2)*(u^2+v^2+x^2+y^2)"
+    },
+    {
+      "name": "fresh_0_22000063",
+      "branch": "packet20",
+      "family": 0,
+      "n": 22000063,
+      "label": 99,
+      "statement": "∀ a b c d u v x y:ℝ, (a*u-b*v-c*x-d*y)^2+(a*v+b*u+c*y-d*x)^2+(a*x-b*y+c*u+d*v)^2+(a*y+b*x-c*v+d*u)^2= (22000064/44000130:ℝ) - (22000064/44000130:ℝ) + (a^2+b^2+c^2+d^2)*(u^2+v^2+x^2+y^2)"
+    },
+    {
+      "name": "fresh_0_22000094",
+      "branch": "packet20",
+      "family": 0,
+      "n": 22000094,
+      "label": 99,
+      "statement": "∀ a b c d u v x y:ℝ, (a*u-b*v-c*x-d*y)^2+(a*v+b*u+c*y-d*x)^2+(a*x-b*y+c*u+d*v)^2+(a*y+b*x-c*v+d*u)^2= (22000095/44000192:ℝ) - (22000095/44000192:ℝ) + (a^2+b^2+c^2+d^2)*(u^2+v^2+x^2+y^2)"
+    },
+    {
+      "name": "fresh_1_22001032",
+      "branch": "packet20",
+      "family": 1,
+      "n": 22001032,
+      "label": 100,
+      "statement": "∀ A B T :ℝ,0<T  →  A+B=T  →  (A+B)/T+(22001033/44002068:ℝ)=1+(22001033/44002068:ℝ)"
+    },
+    {
+      "name": "fresh_1_22001063",
+      "branch": "packet20",
+      "family": 1,
+      "n": 22001063,
+      "label": 100,
+      "statement": "∀ A B T :ℝ,0<T  →  A+B=T  →  (A+B)/T+(22001064/44002130:ℝ)=1+(22001064/44002130:ℝ)"
+    },
+    {
+      "name": "fresh_1_22001094",
+      "branch": "packet20",
+      "family": 1,
+      "n": 22001094,
+      "label": 100,
+      "statement": "∀ A B T :ℝ,0<T  →  A+B=T  →  (A+B)/T+(22001095/44002192:ℝ)=1+(22001095/44002192:ℝ)"
+    },
+    {
+      "name": "fresh_2_22002032",
+      "branch": "packet20",
+      "family": 2,
+      "n": 22002032,
+      "label": 101,
+      "statement": "∀ x y z C β:ℝ,x≤C*β  →  y≤C*β  →  z≤C*β  →  x+y+z≤3*C*β+(22002033/44004068:ℝ)"
+    },
+    {
+      "name": "fresh_2_22002063",
+      "branch": "packet20",
+      "family": 2,
+      "n": 22002063,
+      "label": 101,
+      "statement": "∀ x y z C β:ℝ,x≤C*β  →  y≤C*β  →  z≤C*β  →  x+y+z≤3*C*β+(22002064/44004130:ℝ)"
+    },
+    {
+      "name": "fresh_2_22002094",
+      "branch": "packet20",
+      "family": 2,
+      "n": 22002094,
+      "label": 101,
+      "statement": "∀ x y z C β:ℝ,x≤C*β  →  y≤C*β  →  z≤C*β  →  x+y+z≤3*C*β+(22002095/44004192:ℝ)"
+    },
+    {
+      "name": "fresh_3_22003032",
+      "branch": "packet20",
+      "family": 3,
+      "n": 22003032,
+      "label": 102,
+      "statement": "∀ g σ u E:ℝ,0≤σ  →  0≤E  →  g^2≤σ*u  →  u≤E  →  g^2≤σ*E+(22003033/44006068:ℝ)"
+    },
+    {
+      "name": "fresh_3_22003063",
+      "branch": "packet20",
+      "family": 3,
+      "n": 22003063,
+      "label": 102,
+      "statement": "∀ g σ u E:ℝ,0≤σ  →  0≤E  →  g^2≤σ*u  →  u≤E  →  g^2≤σ*E+(22003064/44006130:ℝ)"
+    },
+    {
+      "name": "fresh_3_22003094",
+      "branch": "packet20",
+      "family": 3,
+      "n": 22003094,
+      "label": 102,
+      "statement": "∀ g σ u E:ℝ,0≤σ  →  0≤E  →  g^2≤σ*u  →  u≤E  →  g^2≤σ*E+(22003095/44006192:ℝ)"
+    },
+    {
+      "name": "fresh_4_22004032",
+      "branch": "packet20",
+      "family": 4,
+      "n": 22004032,
+      "label": 103,
+      "statement": "∀ tail energy R:ℝ,0<R  →  tail*R≤energy  →  tail≤energy/R+(22004033/44008068:ℝ)"
+    },
+    {
+      "name": "fresh_4_22004063",
+      "branch": "packet20",
+      "family": 4,
+      "n": 22004063,
+      "label": 103,
+      "statement": "∀ tail energy R:ℝ,0<R  →  tail*R≤energy  →  tail≤energy/R+(22004064/44008130:ℝ)"
+    },
+    {
+      "name": "fresh_4_22004094",
+      "branch": "packet20",
+      "family": 4,
+      "n": 22004094,
+      "label": 103,
+      "statement": "∀ tail energy R:ℝ,0<R  →  tail*R≤energy  →  tail≤energy/R+(22004095/44008192:ℝ)"
+    },
+    {
+      "name": "fresh_5_22005032",
+      "branch": "packet20",
+      "family": 5,
+      "n": 22005032,
+      "label": 104,
+      "statement": "∀ proj err:ℝ,proj+err=1  →  err≤(22005033/44010068:ℝ)  →  1-(22005033/44010068:ℝ)≤proj"
+    },
+    {
+      "name": "fresh_5_22005063",
+      "branch": "packet20",
+      "family": 5,
+      "n": 22005063,
+      "label": 104,
+      "statement": "∀ proj err:ℝ,proj+err=1  →  err≤(22005064/44010130:ℝ)  →  1-(22005064/44010130:ℝ)≤proj"
+    },
+    {
+      "name": "fresh_5_22005094",
+      "branch": "packet20",
+      "family": 5,
+      "n": 22005094,
+      "label": 104,
+      "statement": "∀ proj err:ℝ,proj+err=1  →  err≤(22005095/44010192:ℝ)  →  1-(22005095/44010192:ℝ)≤proj"
+    },
+    {
+      "name": "fresh_6_22006032",
+      "branch": "packet20",
+      "family": 6,
+      "n": 22006032,
+      "label": 105,
+      "statement": "∀ ip :ℝ,ip=-ip  →  ip+(22006033/44012068:ℝ)=(22006033/44012068:ℝ)"
+    },
+    {
+      "name": "fresh_6_22006063",
+      "branch": "packet20",
+      "family": 6,
+      "n": 22006063,
+      "label": 105,
+      "statement": "∀ ip :ℝ,ip=-ip  →  ip+(22006064/44012130:ℝ)=(22006064/44012130:ℝ)"
+    },
+    {
+      "name": "fresh_6_22006094",
+      "branch": "packet20",
+      "family": 6,
+      "n": 22006094,
+      "label": 105,
+      "statement": "∀ ip :ℝ,ip=-ip  →  ip+(22006095/44012192:ℝ)=(22006095/44012192:ℝ)"
+    },
+    {
+      "name": "fresh_7_22007032",
+      "branch": "packet20",
+      "family": 7,
+      "n": 22007032,
+      "label": 106,
+      "statement": "∀ k lam norm energy :ℝ,0<norm  →  0≤energy  →  (k+1)*lam*norm≤energy  →  (k+1)*lam≤energy/norm+(22007033/44014068:ℝ)"
+    },
+    {
+      "name": "fresh_7_22007063",
+      "branch": "packet20",
+      "family": 7,
+      "n": 22007063,
+      "label": 106,
+      "statement": "∀ k lam norm energy :ℝ,0<norm  →  0≤energy  →  (k+1)*lam*norm≤energy  →  (k+1)*lam≤energy/norm+(22007064/44014130:ℝ)"
+    },
+    {
+      "name": "fresh_7_22007094",
+      "branch": "packet20",
+      "family": 7,
+      "n": 22007094,
+      "label": 106,
+      "statement": "∀ k lam norm energy :ℝ,0<norm  →  0≤energy  →  (k+1)*lam*norm≤energy  →  (k+1)*lam≤energy/norm+(22007095/44014192:ℝ)"
+    },
+    {
+      "name": "fresh_8_22008032",
+      "branch": "packet20",
+      "family": 8,
+      "n": 22008032,
+      "label": 107,
+      "statement": "∀ overlap cap:ℝ,overlap≤cap  →  cap<(22008033/44016068:ℝ)  →  overlap<(22008033/44016068:ℝ)"
+    },
+    {
+      "name": "fresh_8_22008063",
+      "branch": "packet20",
+      "family": 8,
+      "n": 22008063,
+      "label": 107,
+      "statement": "∀ overlap cap:ℝ,overlap≤cap  →  cap<(22008064/44016130:ℝ)  →  overlap<(22008064/44016130:ℝ)"
+    },
+    {
+      "name": "fresh_8_22008094",
+      "branch": "packet20",
+      "family": 8,
+      "n": 22008094,
+      "label": 107,
+      "statement": "∀ overlap cap:ℝ,overlap≤cap  →  cap<(22008095/44016192:ℝ)  →  overlap<(22008095/44016192:ℝ)"
+    },
+    {
+      "name": "fresh_9_22009032",
+      "branch": "packet20",
+      "family": 9,
+      "n": 22009032,
+      "label": 108,
+      "statement": "∀ dist error δ:ℝ,dist≤error  →  error≤δ  →  dist+(22009033/44018068:ℝ)≤δ+(22009033/44018068:ℝ)"
+    },
+    {
+      "name": "fresh_9_22009063",
+      "branch": "packet20",
+      "family": 9,
+      "n": 22009063,
+      "label": 108,
+      "statement": "∀ dist error δ:ℝ,dist≤error  →  error≤δ  →  dist+(22009064/44018130:ℝ)≤δ+(22009064/44018130:ℝ)"
+    },
+    {
+      "name": "fresh_9_22009094",
+      "branch": "packet20",
+      "family": 9,
+      "n": 22009094,
+      "label": 108,
+      "statement": "∀ dist error δ:ℝ,dist≤error  →  error≤δ  →  dist+(22009095/44018192:ℝ)≤δ+(22009095/44018192:ℝ)"
+    },
+    {
+      "name": "fresh_10_22010032",
+      "branch": "packet20",
+      "family": 10,
+      "n": 22010032,
+      "label": 109,
+      "statement": "∀ r s p t:ℝ,0≤r  →  0≤s  →  0≤p  →  0≤t  →  0≤r*p^2+s*t^2+(22010033/44020068:ℝ)"
+    },
+    {
+      "name": "fresh_10_22010063",
+      "branch": "packet20",
+      "family": 10,
+      "n": 22010063,
+      "label": 109,
+      "statement": "∀ r s p t:ℝ,0≤r  →  0≤s  →  0≤p  →  0≤t  →  0≤r*p^2+s*t^2+(22010064/44020130:ℝ)"
+    },
+    {
+      "name": "fresh_10_22010094",
+      "branch": "packet20",
+      "family": 10,
+      "n": 22010094,
+      "label": 109,
+      "statement": "∀ r s p t:ℝ,0≤r  →  0≤s  →  0≤p  →  0≤t  →  0≤r*p^2+s*t^2+(22010095/44020192:ℝ)"
+    },
+    {
+      "name": "fresh_11_22011032",
+      "branch": "packet20",
+      "family": 11,
+      "n": 22011032,
+      "label": 110,
+      "statement": "∀ a b c d u v x y:ℝ,a*u-b*v-c*x-d*y+(22011033/44022068:ℝ)=u*a-v*b-x*c-y*d+(22011033/44022068:ℝ)"
+    },
+    {
+      "name": "fresh_11_22011063",
+      "branch": "packet20",
+      "family": 11,
+      "n": 22011063,
+      "label": 110,
+      "statement": "∀ a b c d u v x y:ℝ,a*u-b*v-c*x-d*y+(22011064/44022130:ℝ)=u*a-v*b-x*c-y*d+(22011064/44022130:ℝ)"
+    },
+    {
+      "name": "fresh_11_22011094",
+      "branch": "packet20",
+      "family": 11,
+      "n": 22011094,
+      "label": 110,
+      "statement": "∀ a b c d u v x y:ℝ,a*u-b*v-c*x-d*y+(22011095/44022192:ℝ)=u*a-v*b-x*c-y*d+(22011095/44022192:ℝ)"
+    },
+    {
+      "name": "fresh_12_22012032",
+      "branch": "packet20",
+      "family": 12,
+      "n": 22012032,
+      "label": 111,
+      "statement": "∀ A B C Z :ℝ,Z=1  →  C*Z-A*B+(22012033/44024068:ℝ)=C-A*B+(22012033/44024068:ℝ)"
+    },
+    {
+      "name": "fresh_12_22012063",
+      "branch": "packet20",
+      "family": 12,
+      "n": 22012063,
+      "label": 111,
+      "statement": "∀ A B C Z :ℝ,Z=1  →  C*Z-A*B+(22012064/44024130:ℝ)=C-A*B+(22012064/44024130:ℝ)"
+    },
+    {
+      "name": "fresh_12_22012094",
+      "branch": "packet20",
+      "family": 12,
+      "n": 22012094,
+      "label": 111,
+      "statement": "∀ A B C Z :ℝ,Z=1  →  C*Z-A*B+(22012095/44024192:ℝ)=C-A*B+(22012095/44024192:ℝ)"
+    },
+    {
+      "name": "fresh_13_22013032",
+      "branch": "packet20",
+      "family": 13,
+      "n": 22013032,
+      "label": 112,
+      "statement": "∀ x y mass θ:ℝ,x=mass  →  y=mass  →  θ*x+(1-θ)*y+(22013033/44026068:ℝ)=mass+(22013033/44026068:ℝ)"
+    },
+    {
+      "name": "fresh_13_22013063",
+      "branch": "packet20",
+      "family": 13,
+      "n": 22013063,
+      "label": 112,
+      "statement": "∀ x y mass θ:ℝ,x=mass  →  y=mass  →  θ*x+(1-θ)*y+(22013064/44026130:ℝ)=mass+(22013064/44026130:ℝ)"
+    },
+    {
+      "name": "fresh_13_22013094",
+      "branch": "packet20",
+      "family": 13,
+      "n": 22013094,
+      "label": 112,
+      "statement": "∀ x y mass θ:ℝ,x=mass  →  y=mass  →  θ*x+(1-θ)*y+(22013095/44026192:ℝ)=mass+(22013095/44026192:ℝ)"
+    },
+    {
+      "name": "fresh_14_22014032",
+      "branch": "packet20",
+      "family": 14,
+      "n": 22014032,
+      "label": 113,
+      "statement": "∀ c A w:ℝ,0≤w  →  |c|≤A  →  |c| * w≤A*w+(22014033/44028068:ℝ)"
+    },
+    {
+      "name": "fresh_14_22014063",
+      "branch": "packet20",
+      "family": 14,
+      "n": 22014063,
+      "label": 113,
+      "statement": "∀ c A w:ℝ,0≤w  →  |c|≤A  →  |c| * w≤A*w+(22014064/44028130:ℝ)"
+    },
+    {
+      "name": "fresh_14_22014094",
+      "branch": "packet20",
+      "family": 14,
+      "n": 22014094,
+      "label": 113,
+      "statement": "∀ c A w:ℝ,0≤w  →  |c|≤A  →  |c| * w≤A*w+(22014095/44028192:ℝ)"
+    },
+    {
+      "name": "fresh_15_22015032",
+      "branch": "packet20",
+      "family": 15,
+      "n": 22015032,
+      "label": 114,
+      "statement": "∀ psum overlap n cap:ℝ,0<overlap  →  n*overlap≤psum  →  psum≤cap  →  n≤cap/overlap+(22015033/44030068:ℝ)"
+    },
+    {
+      "name": "fresh_15_22015063",
+      "branch": "packet20",
+      "family": 15,
+      "n": 22015063,
+      "label": 114,
+      "statement": "∀ psum overlap n cap:ℝ,0<overlap  →  n*overlap≤psum  →  psum≤cap  →  n≤cap/overlap+(22015064/44030130:ℝ)"
+    },
+    {
+      "name": "fresh_15_22015094",
+      "branch": "packet20",
+      "family": 15,
+      "n": 22015094,
+      "label": 114,
+      "statement": "∀ psum overlap n cap:ℝ,0<overlap  →  n*overlap≤psum  →  psum≤cap  →  n≤cap/overlap+(22015095/44030192:ℝ)"
+    },
+    {
+      "name": "fresh_16_22016032",
+      "branch": "packet20",
+      "family": 16,
+      "n": 22016032,
+      "label": 115,
+      "statement": "∀ r s x y:ℝ,0≤r  →  0≤s  →  r≤s  →  x≤y  →  0≤x  →  r*x≤s*y+(22016033/44032068:ℝ)"
+    },
+    {
+      "name": "fresh_16_22016063",
+      "branch": "packet20",
+      "family": 16,
+      "n": 22016063,
+      "label": 115,
+      "statement": "∀ r s x y:ℝ,0≤r  →  0≤s  →  r≤s  →  x≤y  →  0≤x  →  r*x≤s*y+(22016064/44032130:ℝ)"
+    },
+    {
+      "name": "fresh_16_22016094",
+      "branch": "packet20",
+      "family": 16,
+      "n": 22016094,
+      "label": 115,
+      "statement": "∀ r s x y:ℝ,0≤r  →  0≤s  →  r≤s  →  x≤y  →  0≤x  →  r*x≤s*y+(22016095/44032192:ℝ)"
+    },
+    {
+      "name": "fresh_17_22017032",
+      "branch": "packet20",
+      "family": 17,
+      "n": 22017032,
+      "label": 116,
+      "statement": "∀ K CAT loc β L:ℝ,0≤CAT  →  0<L  →  K≤CAT*loc  →  loc≤2304*β^2/L  →  K≤CAT*(2304*β^2/L)+(22017033/44034068:ℝ)"
+    },
+    {
+      "name": "fresh_17_22017063",
+      "branch": "packet20",
+      "family": 17,
+      "n": 22017063,
+      "label": 116,
+      "statement": "∀ K CAT loc β L:ℝ,0≤CAT  →  0<L  →  K≤CAT*loc  →  loc≤2304*β^2/L  →  K≤CAT*(2304*β^2/L)+(22017064/44034130:ℝ)"
+    },
+    {
+      "name": "fresh_17_22017094",
+      "branch": "packet20",
+      "family": 17,
+      "n": 22017094,
+      "label": 116,
+      "statement": "∀ K CAT loc β L:ℝ,0≤CAT  →  0<L  →  K≤CAT*loc  →  loc≤2304*β^2/L  →  K≤CAT*(2304*β^2/L)+(22017095/44034192:ℝ)"
+    },
+    {
+      "name": "fresh_18_22018032",
+      "branch": "packet20",
+      "family": 18,
+      "n": 22018032,
+      "label": 117,
+      "statement": "∀ cov weight factor bound:ℝ,0<factor  →  weight*factor≤cov  →  cov≤bound  →  weight≤bound/factor+(22018033/44036068:ℝ)"
+    },
+    {
+      "name": "fresh_18_22018063",
+      "branch": "packet20",
+      "family": 18,
+      "n": 22018063,
+      "label": 117,
+      "statement": "∀ cov weight factor bound:ℝ,0<factor  →  weight*factor≤cov  →  cov≤bound  →  weight≤bound/factor+(22018064/44036130:ℝ)"
+    },
+    {
+      "name": "fresh_18_22018094",
+      "branch": "packet20",
+      "family": 18,
+      "n": 22018094,
+      "label": 117,
+      "statement": "∀ cov weight factor bound:ℝ,0<factor  →  weight*factor≤cov  →  cov≤bound  →  weight≤bound/factor+(22018095/44036192:ℝ)"
+    },
+    {
+      "name": "fresh_19_22019032",
+      "branch": "packet20",
+      "family": 19,
+      "n": 22019032,
+      "label": 118,
+      "statement": "∀ limitEnergy sampleEnergy limitNorm sampleNorm m ε:ℝ,0≤m  →  0≤ε  →  m*sampleNorm≤sampleEnergy  →  sampleEnergy≤limitEnergy+ε  →  limitNorm≤sampleNorm+ε  →  m*limitNorm≤limitEnergy+(m+1)*ε+(22019033/44038068:ℝ)"
+    },
+    {
+      "name": "fresh_19_22019063",
+      "branch": "packet20",
+      "family": 19,
+      "n": 22019063,
+      "label": 118,
+      "statement": "∀ limitEnergy sampleEnergy limitNorm sampleNorm m ε:ℝ,0≤m  →  0≤ε  →  m*sampleNorm≤sampleEnergy  →  sampleEnergy≤limitEnergy+ε  →  limitNorm≤sampleNorm+ε  →  m*limitNorm≤limitEnergy+(m+1)*ε+(22019064/44038130:ℝ)"
+    },
+    {
+      "name": "fresh_19_22019094",
+      "branch": "packet20",
+      "family": 19,
+      "n": 22019094,
+      "label": 118,
+      "statement": "∀ limitEnergy sampleEnergy limitNorm sampleNorm m ε:ℝ,0≤m  →  0≤ε  →  m*sampleNorm≤sampleEnergy  →  sampleEnergy≤limitEnergy+ε  →  limitNorm≤sampleNorm+ε  →  m*limitNorm≤limitEnergy+(m+1)*ε+(22019095/44038192:ℝ)"
+    }
+  ],
+  "source": "COVERAGE-TEN-DEPENDENCY-LEAVES, DECAY-TEN-ATOMS, DECAY-A-MARKED-RG, BACKWARD-DECAY-D6-D10",
+  "base_sha": "6f989173c596d18376e796e94a043d6f517b1da7ccafdc73218fa789baee2933"
+}

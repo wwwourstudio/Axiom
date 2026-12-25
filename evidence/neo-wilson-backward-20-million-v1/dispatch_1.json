@@ -1,0 +1,1382 @@
+[
+  {
+    "problem": {
+      "name": "fresh_0_22000032",
+      "statement": "∀ a b c d u v x y:ℝ, (a*u-b*v-c*x-d*y)^2+(a*v+b*u+c*y-d*x)^2+(a*x-b*y+c*u+d*v)^2+(a*y+b*x-c*v+d*u)^2= (22000033/44000068:ℝ) - (22000033/44000068:ℝ) + (a^2+b^2+c^2+d^2)*(u^2+v^2+x^2+y^2)",
+      "n": 22000032,
+      "branch": "teacher_dispatch"
+    },
+    "problem_sha256": "e593432158fa1baac065a60b8fcb7c70c2211b0cb079fd715337d9fa2aa4b396",
+    "policy": "frozen learned action selector; rank unchecked candidate; native compiler decides",
+    "checkpoint_sha256": "835165a7088de4a6236f6bb8d33e7ccd11458e2a3d8f59a9ea30bdeeb4f89d81",
+    "round": 1,
+    "action_id": 99,
+    "rank_original": 1,
+    "score": 12.23737611324372,
+    "attempted": [],
+    "scope": {
+      "worker": "local native Lean process",
+      "max_candidates": 1,
+      "no_network": true,
+      "no_edit_statement": true,
+      "no_new_axioms": true
+    }
+  },
+  {
+    "problem": {
+      "name": "fresh_0_22000063",
+      "statement": "∀ a b c d u v x y:ℝ, (a*u-b*v-c*x-d*y)^2+(a*v+b*u+c*y-d*x)^2+(a*x-b*y+c*u+d*v)^2+(a*y+b*x-c*v+d*u)^2= (22000064/44000130:ℝ) - (22000064/44000130:ℝ) + (a^2+b^2+c^2+d^2)*(u^2+v^2+x^2+y^2)",
+      "n": 22000063,
+      "branch": "teacher_dispatch"
+    },
+    "problem_sha256": "d19cd20ca810834d86428becb5b3745a9a31b3da49dd09ba43732fb45923ec0c",
+    "policy": "frozen learned action selector; rank unchecked candidate; native compiler decides",
+    "checkpoint_sha256": "835165a7088de4a6236f6bb8d33e7ccd11458e2a3d8f59a9ea30bdeeb4f89d81",
+    "round": 1,
+    "action_id": 99,
+    "rank_original": 1,
+    "score": 12.237376507774954,
+    "attempted": [],
+    "scope": {
+      "worker": "local native Lean process",
+      "max_candidates": 1,
+      "no_network": true,
+      "no_edit_statement": true,
+      "no_new_axioms": true
+    }
+  },
+  {
+    "problem": {
+      "name": "fresh_0_22000094",
+      "statement": "∀ a b c d u v x y:ℝ, (a*u-b*v-c*x-d*y)^2+(a*v+b*u+c*y-d*x)^2+(a*x-b*y+c*u+d*v)^2+(a*y+b*x-c*v+d*u)^2= (22000095/44000192:ℝ) - (22000095/44000192:ℝ) + (a^2+b^2+c^2+d^2)*(u^2+v^2+x^2+y^2)",
+      "n": 22000094,
+      "branch": "teacher_dispatch"
+    },
+    "problem_sha256": "1fcc288f82abbe902c3d2753297bc3f6697dee7e0cde45d9fa32033b9f510a3e",
+    "policy": "frozen learned action selector; rank unchecked candidate; native compiler decides",
+    "checkpoint_sha256": "835165a7088de4a6236f6bb8d33e7ccd11458e2a3d8f59a9ea30bdeeb4f89d81",
+    "round": 1,
+    "action_id": 99,
+    "rank_original": 1,
+    "score": 12.23737690230563,
+    "attempted": [],
+    "scope": {
+      "worker": "local native Lean process",
+      "max_candidates": 1,
+      "no_network": true,
+      "no_edit_statement": true,
+      "no_new_axioms": true
+    }
+  },
+  {
+    "problem": {
+      "name": "fresh_1_22001032",
+      "statement": "∀ A B T :ℝ,0<T  →  A+B=T  →  (A+B)/T+(22001033/44002068:ℝ)=1+(22001033/44002068:ℝ)",
+      "n": 22001032,
+      "branch": "teacher_dispatch"
+    },
+    "problem_sha256": "a9867390d41bb534efc71fa556ad960f93c2230e5bf887204dc4afae6f6d6a16",
+    "policy": "frozen learned action selector; rank unchecked candidate; native compiler decides",
+    "checkpoint_sha256": "835165a7088de4a6236f6bb8d33e7ccd11458e2a3d8f59a9ea30bdeeb4f89d81",
+    "round": 1,
+    "action_id": 100,
+    "rank_original": 1,
+    "score": 12.057059994461722,
+    "attempted": [],
+    "scope": {
+      "worker": "local native Lean process",
+      "max_candidates": 1,
+      "no_network": true,
+      "no_edit_statement": true,
+      "no_new_axioms": true
+    }
+  },
+  {
+    "problem": {
+      "name": "fresh_1_22001063",
+      "statement": "∀ A B T :ℝ,0<T  →  A+B=T  →  (A+B)/T+(22001064/44002130:ℝ)=1+(22001064/44002130:ℝ)",
+      "n": 22001063,
+      "branch": "teacher_dispatch"
+    },
+    "problem_sha256": "4adfdba57fabee4fa089504857863ae7f89216dfb44b3855226d507e3721df52",
+    "policy": "frozen learned action selector; rank unchecked candidate; native compiler decides",
+    "checkpoint_sha256": "835165a7088de4a6236f6bb8d33e7ccd11458e2a3d8f59a9ea30bdeeb4f89d81",
+    "round": 1,
+    "action_id": 100,
+    "rank_original": 1,
+    "score": 12.057060370230984,
+    "attempted": [],
+    "scope": {
+      "worker": "local native Lean process",
+      "max_candidates": 1,
+      "no_network": true,
+      "no_edit_statement": true,
+      "no_new_axioms": true
+    }
+  },
+  {
+    "problem": {
+      "name": "fresh_1_22001094",
+      "statement": "∀ A B T :ℝ,0<T  →  A+B=T  →  (A+B)/T+(22001095/44002192:ℝ)=1+(22001095/44002192:ℝ)",
+      "n": 22001094,
+      "branch": "teacher_dispatch"
+    },
+    "problem_sha256": "019bb2a4a9adf161ef83485f11a993afe20cd46b35ed56eb71cb33418a5c8842",
+    "policy": "frozen learned action selector; rank unchecked candidate; native compiler decides",
+    "checkpoint_sha256": "835165a7088de4a6236f6bb8d33e7ccd11458e2a3d8f59a9ea30bdeeb4f89d81",
+    "round": 1,
+    "action_id": 100,
+    "rank_original": 1,
+    "score": 12.057060745999713,
+    "attempted": [],
+    "scope": {
+      "worker": "local native Lean process",
+      "max_candidates": 1,
+      "no_network": true,
+      "no_edit_statement": true,
+      "no_new_axioms": true
+    }
+  },
+  {
+    "problem": {
+      "name": "fresh_2_22002032",
+      "statement": "∀ x y z C β:ℝ,x≤C*β  →  y≤C*β  →  z≤C*β  →  x+y+z≤3*C*β+(22002033/44004068:ℝ)",
+      "n": 22002032,
+      "branch": "teacher_dispatch"
+    },
+    "problem_sha256": "6092b27aae35692a1abe25d05dd5efb295f1900f46a5f48404f32fe7f0a4b399",
+    "policy": "frozen learned action selector; rank unchecked candidate; native compiler decides",
+    "checkpoint_sha256": "835165a7088de4a6236f6bb8d33e7ccd11458e2a3d8f59a9ea30bdeeb4f89d81",
+    "round": 1,
+    "action_id": 101,
+    "rank_original": 1,
+    "score": 12.236284506272792,
+    "attempted": [],
+    "scope": {
+      "worker": "local native Lean process",
+      "max_candidates": 1,
+      "no_network": true,
+      "no_edit_statement": true,
+      "no_new_axioms": true
+    }
+  },
+  {
+    "problem": {
+      "name": "fresh_2_22002063",
+      "statement": "∀ x y z C β:ℝ,x≤C*β  →  y≤C*β  →  z≤C*β  →  x+y+z≤3*C*β+(22002064/44004130:ℝ)",
+      "n": 22002063,
+      "branch": "teacher_dispatch"
+    },
+    "problem_sha256": "af137092070ef034c01c3643dc18951860a5caae923a220abc2815fd2afe5bc8",
+    "policy": "frozen learned action selector; rank unchecked candidate; native compiler decides",
+    "checkpoint_sha256": "835165a7088de4a6236f6bb8d33e7ccd11458e2a3d8f59a9ea30bdeeb4f89d81",
+    "round": 1,
+    "action_id": 101,
+    "rank_original": 1,
+    "score": 12.23628489222011,
+    "attempted": [],
+    "scope": {
+      "worker": "local native Lean process",
+      "max_candidates": 1,
+      "no_network": true,
+      "no_edit_statement": true,
+      "no_new_axioms": true
+    }
+  },
+  {
+    "problem": {
+      "name": "fresh_2_22002094",
+      "statement": "∀ x y z C β:ℝ,x≤C*β  →  y≤C*β  →  z≤C*β  →  x+y+z≤3*C*β+(22002095/44004192:ℝ)",
+      "n": 22002094,
+      "branch": "teacher_dispatch"
+    },
+    "problem_sha256": "2d79e6dab2d55c9ae6c3dee1cfaea6008332c3ef6df4b9f1a8987abe46170aac",
+    "policy": "frozen learned action selector; rank unchecked candidate; native compiler decides",
+    "checkpoint_sha256": "835165a7088de4a6236f6bb8d33e7ccd11458e2a3d8f59a9ea30bdeeb4f89d81",
+    "round": 1,
+    "action_id": 101,
+    "rank_original": 1,
+    "score": 12.236285278166886,
+    "attempted": [],
+    "scope": {
+      "worker": "local native Lean process",
+      "max_candidates": 1,
+      "no_network": true,
+      "no_edit_statement": true,
+      "no_new_axioms": true
+    }
+  },
+  {
+    "problem": {
+      "name": "fresh_3_22003032",
+      "statement": "∀ g σ u E:ℝ,0≤σ  →  0≤E  →  g^2≤σ*u  →  u≤E  →  g^2≤σ*E+(22003033/44006068:ℝ)",
+      "n": 22003032,
+      "branch": "teacher_dispatch"
+    },
+    "problem_sha256": "f12270362c2423a62a5d4a41000260652a49eeccb3c8a6c31e7f5a986c80d9fb",
+    "policy": "frozen learned action selector; rank unchecked candidate; native compiler decides",
+    "checkpoint_sha256": "835165a7088de4a6236f6bb8d33e7ccd11458e2a3d8f59a9ea30bdeeb4f89d81",
+    "round": 1,
+    "action_id": 102,
+    "rank_original": 1,
+    "score": 12.197452141659584,
+    "attempted": [],
+    "scope": {
+      "worker": "local native Lean process",
+      "max_candidates": 1,
+      "no_network": true,
+      "no_edit_statement": true,
+      "no_new_axioms": true
+    }
+  },
+  {
+    "problem": {
+      "name": "fresh_3_22003063",
+      "statement": "∀ g σ u E:ℝ,0≤σ  →  0≤E  →  g^2≤σ*u  →  u≤E  →  g^2≤σ*E+(22003064/44006130:ℝ)",
+      "n": 22003063,
+      "branch": "teacher_dispatch"
+    },
+    "problem_sha256": "3da6ad80673199ed6b287396e63192d75c4b8d4b92b8d533b488c59bc322e5e9",
+    "policy": "frozen learned action selector; rank unchecked candidate; native compiler decides",
+    "checkpoint_sha256": "835165a7088de4a6236f6bb8d33e7ccd11458e2a3d8f59a9ea30bdeeb4f89d81",
+    "round": 1,
+    "action_id": 102,
+    "rank_original": 1,
+    "score": 12.197452524385689,
+    "attempted": [],
+    "scope": {
+      "worker": "local native Lean process",
+      "max_candidates": 1,
+      "no_network": true,
+      "no_edit_statement": true,
+      "no_new_axioms": true
+    }
+  },
+  {
+    "problem": {
+      "name": "fresh_3_22003094",
+      "statement": "∀ g σ u E:ℝ,0≤σ  →  0≤E  →  g^2≤σ*u  →  u≤E  →  g^2≤σ*E+(22003095/44006192:ℝ)",
+      "n": 22003094,
+      "branch": "teacher_dispatch"
+    },
+    "problem_sha256": "5dc30ba98501fa29ac99e1b044a3164dc612be371c7af6c5d600815898357a97",
+    "policy": "frozen learned action selector; rank unchecked candidate; native compiler decides",
+    "checkpoint_sha256": "835165a7088de4a6236f6bb8d33e7ccd11458e2a3d8f59a9ea30bdeeb4f89d81",
+    "round": 1,
+    "action_id": 102,
+    "rank_original": 1,
+    "score": 12.197452907111256,
+    "attempted": [],
+    "scope": {
+      "worker": "local native Lean process",
+      "max_candidates": 1,
+      "no_network": true,
+      "no_edit_statement": true,
+      "no_new_axioms": true
+    }
+  },
+  {
+    "problem": {
+      "name": "fresh_4_22004032",
+      "statement": "∀ tail energy R:ℝ,0<R  →  tail*R≤energy  →  tail≤energy/R+(22004033/44008068:ℝ)",
+      "n": 22004032,
+      "branch": "teacher_dispatch"
+    },
+    "problem_sha256": "5b80d2252a6c7357a494a0a00f5f03afb65fe5aa617a751a421ac213d3dadfa7",
+    "policy": "frozen learned action selector; rank unchecked candidate; native compiler decides",
+    "checkpoint_sha256": "835165a7088de4a6236f6bb8d33e7ccd11458e2a3d8f59a9ea30bdeeb4f89d81",
+    "round": 1,
+    "action_id": 103,
+    "rank_original": 1,
+    "score": 12.226739047898349,
+    "attempted": [],
+    "scope": {
+      "worker": "local native Lean process",
+      "max_candidates": 1,
+      "no_network": true,
+      "no_edit_statement": true,
+      "no_new_axioms": true
+    }
+  },
+  {
+    "problem": {
+      "name": "fresh_4_22004063",
+      "statement": "∀ tail energy R:ℝ,0<R  →  tail*R≤energy  →  tail≤energy/R+(22004064/44008130:ℝ)",
+      "n": 22004063,
+      "branch": "teacher_dispatch"
+    },
+    "problem_sha256": "0775c90ea25bee3318043b96711caaccad65f639df00564c47148477f6784710",
+    "policy": "frozen learned action selector; rank unchecked candidate; native compiler decides",
+    "checkpoint_sha256": "835165a7088de4a6236f6bb8d33e7ccd11458e2a3d8f59a9ea30bdeeb4f89d81",
+    "round": 1,
+    "action_id": 103,
+    "rank_original": 1,
+    "score": 12.226739436158251,
+    "attempted": [],
+    "scope": {
+      "worker": "local native Lean process",
+      "max_candidates": 1,
+      "no_network": true,
+      "no_edit_statement": true,
+      "no_new_axioms": true
+    }
+  },
+  {
+    "problem": {
+      "name": "fresh_4_22004094",
+      "statement": "∀ tail energy R:ℝ,0<R  →  tail*R≤energy  →  tail≤energy/R+(22004095/44008192:ℝ)",
+      "n": 22004094,
+      "branch": "teacher_dispatch"
+    },
+    "problem_sha256": "ebac504c44d9bc0c6187754462d9e765a24cbb9e37bdc92c21d764b8f812d7db",
+    "policy": "frozen learned action selector; rank unchecked candidate; native compiler decides",
+    "checkpoint_sha256": "835165a7088de4a6236f6bb8d33e7ccd11458e2a3d8f59a9ea30bdeeb4f89d81",
+    "round": 1,
+    "action_id": 103,
+    "rank_original": 1,
+    "score": 12.226739824417606,
+    "attempted": [],
+    "scope": {
+      "worker": "local native Lean process",
+      "max_candidates": 1,
+      "no_network": true,
+      "no_edit_statement": true,
+      "no_new_axioms": true
+    }
+  },
+  {
+    "problem": {
+      "name": "fresh_5_22005032",
+      "statement": "∀ proj err:ℝ,proj+err=1  →  err≤(22005033/44010068:ℝ)  →  1-(22005033/44010068:ℝ)≤proj",
+      "n": 22005032,
+      "branch": "teacher_dispatch"
+    },
+    "problem_sha256": "820ad72b5a0a38d19d4d9822be5c60963da76431e6977696a2d00ee4a4a45318",
+    "policy": "frozen learned action selector; rank unchecked candidate; native compiler decides",
+    "checkpoint_sha256": "835165a7088de4a6236f6bb8d33e7ccd11458e2a3d8f59a9ea30bdeeb4f89d81",
+    "round": 1,
+    "action_id": 104,
+    "rank_original": 1,
+    "score": 12.170173531998724,
+    "attempted": [],
+    "scope": {
+      "worker": "local native Lean process",
+      "max_candidates": 1,
+      "no_network": true,
+      "no_edit_statement": true,
+      "no_new_axioms": true
+    }
+  },
+  {
+    "problem": {
+      "name": "fresh_5_22005063",
+      "statement": "∀ proj err:ℝ,proj+err=1  →  err≤(22005064/44010130:ℝ)  →  1-(22005064/44010130:ℝ)≤proj",
+      "n": 22005063,
+      "branch": "teacher_dispatch"
+    },
+    "problem_sha256": "fed83067b2dff25fa67a789e0ed61bf4ee9a2fb4ed83cacd8cddf1f938bb0d35",
+    "policy": "frozen learned action selector; rank unchecked candidate; native compiler decides",
+    "checkpoint_sha256": "835165a7088de4a6236f6bb8d33e7ccd11458e2a3d8f59a9ea30bdeeb4f89d81",
+    "round": 1,
+    "action_id": 104,
+    "rank_original": 1,
+    "score": 12.170173914261767,
+    "attempted": [],
+    "scope": {
+      "worker": "local native Lean process",
+      "max_candidates": 1,
+      "no_network": true,
+      "no_edit_statement": true,
+      "no_new_axioms": true
+    }
+  },
+  {
+    "problem": {
+      "name": "fresh_5_22005094",
+      "statement": "∀ proj err:ℝ,proj+err=1  →  err≤(22005095/44010192:ℝ)  →  1-(22005095/44010192:ℝ)≤proj",
+      "n": 22005094,
+      "branch": "teacher_dispatch"
+    },
+    "problem_sha256": "d460dd1284d155807378847ff59bf245b410eb4ce3427e597fe5237715706673",
+    "policy": "frozen learned action selector; rank unchecked candidate; native compiler decides",
+    "checkpoint_sha256": "835165a7088de4a6236f6bb8d33e7ccd11458e2a3d8f59a9ea30bdeeb4f89d81",
+    "round": 1,
+    "action_id": 104,
+    "rank_original": 1,
+    "score": 12.17017429652427,
+    "attempted": [],
+    "scope": {
+      "worker": "local native Lean process",
+      "max_candidates": 1,
+      "no_network": true,
+      "no_edit_statement": true,
+      "no_new_axioms": true
+    }
+  },
+  {
+    "problem": {
+      "name": "fresh_6_22006032",
+      "statement": "∀ ip :ℝ,ip=-ip  →  ip+(22006033/44012068:ℝ)=(22006033/44012068:ℝ)",
+      "n": 22006032,
+      "branch": "teacher_dispatch"
+    },
+    "problem_sha256": "0daddd28df89c5aedb81c3b88f544d6454207c6adde41e9d8646436938d7d756",
+    "policy": "frozen learned action selector; rank unchecked candidate; native compiler decides",
+    "checkpoint_sha256": "835165a7088de4a6236f6bb8d33e7ccd11458e2a3d8f59a9ea30bdeeb4f89d81",
+    "round": 1,
+    "action_id": 105,
+    "rank_original": 1,
+    "score": 13.351516406952921,
+    "attempted": [],
+    "scope": {
+      "worker": "local native Lean process",
+      "max_candidates": 1,
+      "no_network": true,
+      "no_edit_statement": true,
+      "no_new_axioms": true
+    }
+  },
+  {
+    "problem": {
+      "name": "fresh_6_22006063",
+      "statement": "∀ ip :ℝ,ip=-ip  →  ip+(22006064/44012130:ℝ)=(22006064/44012130:ℝ)",
+      "n": 22006063,
+      "branch": "teacher_dispatch"
+    },
+    "problem_sha256": "0a6c48340787fbbb280cc5a7d1a316c2bf620db2fbd68b64465abfc88b9548c0",
+    "policy": "frozen learned action selector; rank unchecked candidate; native compiler decides",
+    "checkpoint_sha256": "835165a7088de4a6236f6bb8d33e7ccd11458e2a3d8f59a9ea30bdeeb4f89d81",
+    "round": 1,
+    "action_id": 105,
+    "rank_original": 1,
+    "score": 13.351516736408705,
+    "attempted": [],
+    "scope": {
+      "worker": "local native Lean process",
+      "max_candidates": 1,
+      "no_network": true,
+      "no_edit_statement": true,
+      "no_new_axioms": true
+    }
+  },
+  {
+    "problem": {
+      "name": "fresh_6_22006094",
+      "statement": "∀ ip :ℝ,ip=-ip  →  ip+(22006095/44012192:ℝ)=(22006095/44012192:ℝ)",
+      "n": 22006094,
+      "branch": "teacher_dispatch"
+    },
+    "problem_sha256": "2876d0ea09f4c3a66d4d2a2478fd536c0dd60441b91935cbac5159af67026b9a",
+    "policy": "frozen learned action selector; rank unchecked candidate; native compiler decides",
+    "checkpoint_sha256": "835165a7088de4a6236f6bb8d33e7ccd11458e2a3d8f59a9ea30bdeeb4f89d81",
+    "round": 1,
+    "action_id": 105,
+    "rank_original": 1,
+    "score": 13.351517065864025,
+    "attempted": [],
+    "scope": {
+      "worker": "local native Lean process",
+      "max_candidates": 1,
+      "no_network": true,
+      "no_edit_statement": true,
+      "no_new_axioms": true
+    }
+  },
+  {
+    "problem": {
+      "name": "fresh_7_22007032",
+      "statement": "∀ k lam norm energy :ℝ,0<norm  →  0≤energy  →  (k+1)*lam*norm≤energy  →  (k+1)*lam≤energy/norm+(22007033/44014068:ℝ)",
+      "n": 22007032,
+      "branch": "teacher_dispatch"
+    },
+    "problem_sha256": "d0b38fe050af29590ddb481cc329a8235e58f695a2605c45e3f9433109ea111b",
+    "policy": "frozen learned action selector; rank unchecked candidate; native compiler decides",
+    "checkpoint_sha256": "835165a7088de4a6236f6bb8d33e7ccd11458e2a3d8f59a9ea30bdeeb4f89d81",
+    "round": 1,
+    "action_id": 106,
+    "rank_original": 1,
+    "score": 12.214760894555258,
+    "attempted": [],
+    "scope": {
+      "worker": "local native Lean process",
+      "max_candidates": 1,
+      "no_network": true,
+      "no_edit_statement": true,
+      "no_new_axioms": true
+    }
+  },
+  {
+    "problem": {
+      "name": "fresh_7_22007063",
+      "statement": "∀ k lam norm energy :ℝ,0<norm  →  0≤energy  →  (k+1)*lam*norm≤energy  →  (k+1)*lam≤energy/norm+(22007064/44014130:ℝ)",
+      "n": 22007063,
+      "branch": "teacher_dispatch"
+    },
+    "problem_sha256": "7c7ca906d2ca1b2dac61fec9163deef92b68d6b72be740dc0ab5ed1b81f5f79c",
+    "policy": "frozen learned action selector; rank unchecked candidate; native compiler decides",
+    "checkpoint_sha256": "835165a7088de4a6236f6bb8d33e7ccd11458e2a3d8f59a9ea30bdeeb4f89d81",
+    "round": 1,
+    "action_id": 106,
+    "rank_original": 1,
+    "score": 12.214761281093681,
+    "attempted": [],
+    "scope": {
+      "worker": "local native Lean process",
+      "max_candidates": 1,
+      "no_network": true,
+      "no_edit_statement": true,
+      "no_new_axioms": true
+    }
+  },
+  {
+    "problem": {
+      "name": "fresh_7_22007094",
+      "statement": "∀ k lam norm energy :ℝ,0<norm  →  0≤energy  →  (k+1)*lam*norm≤energy  →  (k+1)*lam≤energy/norm+(22007095/44014192:ℝ)",
+      "n": 22007094,
+      "branch": "teacher_dispatch"
+    },
+    "problem_sha256": "1202c2793ed6b1a460d31103b19de76eb641dcc805e33ccf4e3580c4a15349a4",
+    "policy": "frozen learned action selector; rank unchecked candidate; native compiler decides",
+    "checkpoint_sha256": "835165a7088de4a6236f6bb8d33e7ccd11458e2a3d8f59a9ea30bdeeb4f89d81",
+    "round": 1,
+    "action_id": 106,
+    "rank_original": 1,
+    "score": 12.214761667631558,
+    "attempted": [],
+    "scope": {
+      "worker": "local native Lean process",
+      "max_candidates": 1,
+      "no_network": true,
+      "no_edit_statement": true,
+      "no_new_axioms": true
+    }
+  },
+  {
+    "problem": {
+      "name": "fresh_8_22008032",
+      "statement": "∀ overlap cap:ℝ,overlap≤cap  →  cap<(22008033/44016068:ℝ)  →  overlap<(22008033/44016068:ℝ)",
+      "n": 22008032,
+      "branch": "teacher_dispatch"
+    },
+    "problem_sha256": "f2936813cd4d28850d15846fbc1cf3e1b54b1f4650f3a18dadbc1535083adbed",
+    "policy": "frozen learned action selector; rank unchecked candidate; native compiler decides",
+    "checkpoint_sha256": "835165a7088de4a6236f6bb8d33e7ccd11458e2a3d8f59a9ea30bdeeb4f89d81",
+    "round": 1,
+    "action_id": 107,
+    "rank_original": 1,
+    "score": 12.14546385063922,
+    "attempted": [],
+    "scope": {
+      "worker": "local native Lean process",
+      "max_candidates": 1,
+      "no_network": true,
+      "no_edit_statement": true,
+      "no_new_axioms": true
+    }
+  },
+  {
+    "problem": {
+      "name": "fresh_8_22008063",
+      "statement": "∀ overlap cap:ℝ,overlap≤cap  →  cap<(22008064/44016130:ℝ)  →  overlap<(22008064/44016130:ℝ)",
+      "n": 22008063,
+      "branch": "teacher_dispatch"
+    },
+    "problem_sha256": "991ae5a6ece251514c1170fad67f3be7db48be660dcf313a02277800c34e00e5",
+    "policy": "frozen learned action selector; rank unchecked candidate; native compiler decides",
+    "checkpoint_sha256": "835165a7088de4a6236f6bb8d33e7ccd11458e2a3d8f59a9ea30bdeeb4f89d81",
+    "round": 1,
+    "action_id": 107,
+    "rank_original": 1,
+    "score": 12.14546423554582,
+    "attempted": [],
+    "scope": {
+      "worker": "local native Lean process",
+      "max_candidates": 1,
+      "no_network": true,
+      "no_edit_statement": true,
+      "no_new_axioms": true
+    }
+  },
+  {
+    "problem": {
+      "name": "fresh_8_22008094",
+      "statement": "∀ overlap cap:ℝ,overlap≤cap  →  cap<(22008095/44016192:ℝ)  →  overlap<(22008095/44016192:ℝ)",
+      "n": 22008094,
+      "branch": "teacher_dispatch"
+    },
+    "problem_sha256": "c3bb92716fd25a98d3020865c412a9fd32dd746f8b9cc102e78eb1590734a6ab",
+    "policy": "frozen learned action selector; rank unchecked candidate; native compiler decides",
+    "checkpoint_sha256": "835165a7088de4a6236f6bb8d33e7ccd11458e2a3d8f59a9ea30bdeeb4f89d81",
+    "round": 1,
+    "action_id": 107,
+    "rank_original": 1,
+    "score": 12.145464620451875,
+    "attempted": [],
+    "scope": {
+      "worker": "local native Lean process",
+      "max_candidates": 1,
+      "no_network": true,
+      "no_edit_statement": true,
+      "no_new_axioms": true
+    }
+  },
+  {
+    "problem": {
+      "name": "fresh_9_22009032",
+      "statement": "∀ dist error δ:ℝ,dist≤error  →  error≤δ  →  dist+(22009033/44018068:ℝ)≤δ+(22009033/44018068:ℝ)",
+      "n": 22009032,
+      "branch": "teacher_dispatch"
+    },
+    "problem_sha256": "eaeb921a71f186d8ce7c9d35a31d42c0b94c1ea4716edd45f524b8c42939a173",
+    "policy": "frozen learned action selector; rank unchecked candidate; native compiler decides",
+    "checkpoint_sha256": "835165a7088de4a6236f6bb8d33e7ccd11458e2a3d8f59a9ea30bdeeb4f89d81",
+    "round": 1,
+    "action_id": 108,
+    "rank_original": 1,
+    "score": 12.215277032355907,
+    "attempted": [],
+    "scope": {
+      "worker": "local native Lean process",
+      "max_candidates": 1,
+      "no_network": true,
+      "no_edit_statement": true,
+      "no_new_axioms": true
+    }
+  },
+  {
+    "problem": {
+      "name": "fresh_9_22009063",
+      "statement": "∀ dist error δ:ℝ,dist≤error  →  error≤δ  →  dist+(22009064/44018130:ℝ)≤δ+(22009064/44018130:ℝ)",
+      "n": 22009063,
+      "branch": "teacher_dispatch"
+    },
+    "problem_sha256": "db28121bda2034fa4fc6e138e3ab21f0d4a354f7a7284bdcd6f3676d9c9c1ebf",
+    "policy": "frozen learned action selector; rank unchecked candidate; native compiler decides",
+    "checkpoint_sha256": "835165a7088de4a6236f6bb8d33e7ccd11458e2a3d8f59a9ea30bdeeb4f89d81",
+    "round": 1,
+    "action_id": 108,
+    "rank_original": 1,
+    "score": 12.21527741942283,
+    "attempted": [],
+    "scope": {
+      "worker": "local native Lean process",
+      "max_candidates": 1,
+      "no_network": true,
+      "no_edit_statement": true,
+      "no_new_axioms": true
+    }
+  },
+  {
+    "problem": {
+      "name": "fresh_9_22009094",
+      "statement": "∀ dist error δ:ℝ,dist≤error  →  error≤δ  →  dist+(22009095/44018192:ℝ)≤δ+(22009095/44018192:ℝ)",
+      "n": 22009094,
+      "branch": "teacher_dispatch"
+    },
+    "problem_sha256": "e5f05f99d64b467290702435cfe6bd65015bb0ee53034b0735399a995032dff0",
+    "policy": "frozen learned action selector; rank unchecked candidate; native compiler decides",
+    "checkpoint_sha256": "835165a7088de4a6236f6bb8d33e7ccd11458e2a3d8f59a9ea30bdeeb4f89d81",
+    "round": 1,
+    "action_id": 108,
+    "rank_original": 1,
+    "score": 12.215277806489208,
+    "attempted": [],
+    "scope": {
+      "worker": "local native Lean process",
+      "max_candidates": 1,
+      "no_network": true,
+      "no_edit_statement": true,
+      "no_new_axioms": true
+    }
+  },
+  {
+    "problem": {
+      "name": "fresh_10_22010032",
+      "statement": "∀ r s p t:ℝ,0≤r  →  0≤s  →  0≤p  →  0≤t  →  0≤r*p^2+s*t^2+(22010033/44020068:ℝ)",
+      "n": 22010032,
+      "branch": "teacher_dispatch"
+    },
+    "problem_sha256": "e69dd212c3642f1677f6ec964cde95c5aa3dd7a1ec0f3108b647c099ef853cbc",
+    "policy": "frozen learned action selector; rank unchecked candidate; native compiler decides",
+    "checkpoint_sha256": "835165a7088de4a6236f6bb8d33e7ccd11458e2a3d8f59a9ea30bdeeb4f89d81",
+    "round": 1,
+    "action_id": 109,
+    "rank_original": 1,
+    "score": 12.181374919437339,
+    "attempted": [],
+    "scope": {
+      "worker": "local native Lean process",
+      "max_candidates": 1,
+      "no_network": true,
+      "no_edit_statement": true,
+      "no_new_axioms": true
+    }
+  },
+  {
+    "problem": {
+      "name": "fresh_10_22010063",
+      "statement": "∀ r s p t:ℝ,0≤r  →  0≤s  →  0≤p  →  0≤t  →  0≤r*p^2+s*t^2+(22010064/44020130:ℝ)",
+      "n": 22010063,
+      "branch": "teacher_dispatch"
+    },
+    "problem_sha256": "65ddb21e0df0b4c1569af06f35eae419537c5f9023f1bdca9c7afe4590dfccbd",
+    "policy": "frozen learned action selector; rank unchecked candidate; native compiler decides",
+    "checkpoint_sha256": "835165a7088de4a6236f6bb8d33e7ccd11458e2a3d8f59a9ea30bdeeb4f89d81",
+    "round": 1,
+    "action_id": 109,
+    "rank_original": 1,
+    "score": 12.181375301814366,
+    "attempted": [],
+    "scope": {
+      "worker": "local native Lean process",
+      "max_candidates": 1,
+      "no_network": true,
+      "no_edit_statement": true,
+      "no_new_axioms": true
+    }
+  },
+  {
+    "problem": {
+      "name": "fresh_10_22010094",
+      "statement": "∀ r s p t:ℝ,0≤r  →  0≤s  →  0≤p  →  0≤t  →  0≤r*p^2+s*t^2+(22010095/44020192:ℝ)",
+      "n": 22010094,
+      "branch": "teacher_dispatch"
+    },
+    "problem_sha256": "c0faeeb00ab9f892d147c4dc52c33a4ca390163bf33a1454302f101fbc2e6546",
+    "policy": "frozen learned action selector; rank unchecked candidate; native compiler decides",
+    "checkpoint_sha256": "835165a7088de4a6236f6bb8d33e7ccd11458e2a3d8f59a9ea30bdeeb4f89d81",
+    "round": 1,
+    "action_id": 109,
+    "rank_original": 1,
+    "score": 12.181375684190858,
+    "attempted": [],
+    "scope": {
+      "worker": "local native Lean process",
+      "max_candidates": 1,
+      "no_network": true,
+      "no_edit_statement": true,
+      "no_new_axioms": true
+    }
+  },
+  {
+    "problem": {
+      "name": "fresh_11_22011032",
+      "statement": "∀ a b c d u v x y:ℝ,a*u-b*v-c*x-d*y+(22011033/44022068:ℝ)=u*a-v*b-x*c-y*d+(22011033/44022068:ℝ)",
+      "n": 22011032,
+      "branch": "teacher_dispatch"
+    },
+    "problem_sha256": "ffc63de8c2a4a4f00b462e6a11ef29e900fb45065c4c912c0458963e01560cf5",
+    "policy": "frozen learned action selector; rank unchecked candidate; native compiler decides",
+    "checkpoint_sha256": "835165a7088de4a6236f6bb8d33e7ccd11458e2a3d8f59a9ea30bdeeb4f89d81",
+    "round": 1,
+    "action_id": 110,
+    "rank_original": 1,
+    "score": 12.182607857610908,
+    "attempted": [],
+    "scope": {
+      "worker": "local native Lean process",
+      "max_candidates": 1,
+      "no_network": true,
+      "no_edit_statement": true,
+      "no_new_axioms": true
+    }
+  },
+  {
+    "problem": {
+      "name": "fresh_11_22011063",
+      "statement": "∀ a b c d u v x y:ℝ,a*u-b*v-c*x-d*y+(22011064/44022130:ℝ)=u*a-v*b-x*c-y*d+(22011064/44022130:ℝ)",
+      "n": 22011063,
+      "branch": "teacher_dispatch"
+    },
+    "problem_sha256": "96b8aad0d3b892785518a0f57f81d61348db6672be20113921ed3a2048b015ce",
+    "policy": "frozen learned action selector; rank unchecked candidate; native compiler decides",
+    "checkpoint_sha256": "835165a7088de4a6236f6bb8d33e7ccd11458e2a3d8f59a9ea30bdeeb4f89d81",
+    "round": 1,
+    "action_id": 110,
+    "rank_original": 1,
+    "score": 12.182608245982543,
+    "attempted": [],
+    "scope": {
+      "worker": "local native Lean process",
+      "max_candidates": 1,
+      "no_network": true,
+      "no_edit_statement": true,
+      "no_new_axioms": true
+    }
+  },
+  {
+    "problem": {
+      "name": "fresh_11_22011094",
+      "statement": "∀ a b c d u v x y:ℝ,a*u-b*v-c*x-d*y+(22011095/44022192:ℝ)=u*a-v*b-x*c-y*d+(22011095/44022192:ℝ)",
+      "n": 22011094,
+      "branch": "teacher_dispatch"
+    },
+    "problem_sha256": "d1e2d157b76b046c6d0a4cba25878df599b5abd36a09468ee27b9a4400676971",
+    "policy": "frozen learned action selector; rank unchecked candidate; native compiler decides",
+    "checkpoint_sha256": "835165a7088de4a6236f6bb8d33e7ccd11458e2a3d8f59a9ea30bdeeb4f89d81",
+    "round": 1,
+    "action_id": 110,
+    "rank_original": 1,
+    "score": 12.182608634353628,
+    "attempted": [],
+    "scope": {
+      "worker": "local native Lean process",
+      "max_candidates": 1,
+      "no_network": true,
+      "no_edit_statement": true,
+      "no_new_axioms": true
+    }
+  },
+  {
+    "problem": {
+      "name": "fresh_12_22012032",
+      "statement": "∀ A B C Z :ℝ,Z=1  →  C*Z-A*B+(22012033/44024068:ℝ)=C-A*B+(22012033/44024068:ℝ)",
+      "n": 22012032,
+      "branch": "teacher_dispatch"
+    },
+    "problem_sha256": "fbc3500567398674e632e9b940cb41e335872351aa8011adefb1ee616d991bce",
+    "policy": "frozen learned action selector; rank unchecked candidate; native compiler decides",
+    "checkpoint_sha256": "835165a7088de4a6236f6bb8d33e7ccd11458e2a3d8f59a9ea30bdeeb4f89d81",
+    "round": 1,
+    "action_id": 111,
+    "rank_original": 1,
+    "score": 12.162548759722245,
+    "attempted": [],
+    "scope": {
+      "worker": "local native Lean process",
+      "max_candidates": 1,
+      "no_network": true,
+      "no_edit_statement": true,
+      "no_new_axioms": true
+    }
+  },
+  {
+    "problem": {
+      "name": "fresh_12_22012063",
+      "statement": "∀ A B C Z :ℝ,Z=1  →  C*Z-A*B+(22012064/44024130:ℝ)=C-A*B+(22012064/44024130:ℝ)",
+      "n": 22012063,
+      "branch": "teacher_dispatch"
+    },
+    "problem_sha256": "a81bea8bd5a7571ed71abb85c096b7d42dd35a0b4f7da99d3589c3ef2673c245",
+    "policy": "frozen learned action selector; rank unchecked candidate; native compiler decides",
+    "checkpoint_sha256": "835165a7088de4a6236f6bb8d33e7ccd11458e2a3d8f59a9ea30bdeeb4f89d81",
+    "round": 1,
+    "action_id": 111,
+    "rank_original": 1,
+    "score": 12.162549145599703,
+    "attempted": [],
+    "scope": {
+      "worker": "local native Lean process",
+      "max_candidates": 1,
+      "no_network": true,
+      "no_edit_statement": true,
+      "no_new_axioms": true
+    }
+  },
+  {
+    "problem": {
+      "name": "fresh_12_22012094",
+      "statement": "∀ A B C Z :ℝ,Z=1  →  C*Z-A*B+(22012095/44024192:ℝ)=C-A*B+(22012095/44024192:ℝ)",
+      "n": 22012094,
+      "branch": "teacher_dispatch"
+    },
+    "problem_sha256": "043083e6b9a6afe2403d513b050fbb1c9967b8ea75bb066cf9d39862479fc94e",
+    "policy": "frozen learned action selector; rank unchecked candidate; native compiler decides",
+    "checkpoint_sha256": "835165a7088de4a6236f6bb8d33e7ccd11458e2a3d8f59a9ea30bdeeb4f89d81",
+    "round": 1,
+    "action_id": 111,
+    "rank_original": 1,
+    "score": 12.162549531476618,
+    "attempted": [],
+    "scope": {
+      "worker": "local native Lean process",
+      "max_candidates": 1,
+      "no_network": true,
+      "no_edit_statement": true,
+      "no_new_axioms": true
+    }
+  },
+  {
+    "problem": {
+      "name": "fresh_13_22013032",
+      "statement": "∀ x y mass θ:ℝ,x=mass  →  y=mass  →  θ*x+(1-θ)*y+(22013033/44026068:ℝ)=mass+(22013033/44026068:ℝ)",
+      "n": 22013032,
+      "branch": "teacher_dispatch"
+    },
+    "problem_sha256": "cc1d13952bc67cbc185da3fa9442739fdb5c4b2abb0ce3c2c7a2a81973bc4334",
+    "policy": "frozen learned action selector; rank unchecked candidate; native compiler decides",
+    "checkpoint_sha256": "835165a7088de4a6236f6bb8d33e7ccd11458e2a3d8f59a9ea30bdeeb4f89d81",
+    "round": 1,
+    "action_id": 112,
+    "rank_original": 1,
+    "score": 12.159652123311592,
+    "attempted": [],
+    "scope": {
+      "worker": "local native Lean process",
+      "max_candidates": 1,
+      "no_network": true,
+      "no_edit_statement": true,
+      "no_new_axioms": true
+    }
+  },
+  {
+    "problem": {
+      "name": "fresh_13_22013063",
+      "statement": "∀ x y mass θ:ℝ,x=mass  →  y=mass  →  θ*x+(1-θ)*y+(22013064/44026130:ℝ)=mass+(22013064/44026130:ℝ)",
+      "n": 22013063,
+      "branch": "teacher_dispatch"
+    },
+    "problem_sha256": "9e0433ae64a924ae5e1498c47b9d316b33c5f60b444e875656ba3c3fa212208f",
+    "policy": "frozen learned action selector; rank unchecked candidate; native compiler decides",
+    "checkpoint_sha256": "835165a7088de4a6236f6bb8d33e7ccd11458e2a3d8f59a9ea30bdeeb4f89d81",
+    "round": 1,
+    "action_id": 112,
+    "rank_original": 1,
+    "score": 12.159652508953972,
+    "attempted": [],
+    "scope": {
+      "worker": "local native Lean process",
+      "max_candidates": 1,
+      "no_network": true,
+      "no_edit_statement": true,
+      "no_new_axioms": true
+    }
+  },
+  {
+    "problem": {
+      "name": "fresh_13_22013094",
+      "statement": "∀ x y mass θ:ℝ,x=mass  →  y=mass  →  θ*x+(1-θ)*y+(22013095/44026192:ℝ)=mass+(22013095/44026192:ℝ)",
+      "n": 22013094,
+      "branch": "teacher_dispatch"
+    },
+    "problem_sha256": "773fb4b9522dbd21429fadaf1486dd079c5ad3a72be2f28101e94d6fc4996ac0",
+    "policy": "frozen learned action selector; rank unchecked candidate; native compiler decides",
+    "checkpoint_sha256": "835165a7088de4a6236f6bb8d33e7ccd11458e2a3d8f59a9ea30bdeeb4f89d81",
+    "round": 1,
+    "action_id": 112,
+    "rank_original": 1,
+    "score": 12.159652894595808,
+    "attempted": [],
+    "scope": {
+      "worker": "local native Lean process",
+      "max_candidates": 1,
+      "no_network": true,
+      "no_edit_statement": true,
+      "no_new_axioms": true
+    }
+  },
+  {
+    "problem": {
+      "name": "fresh_14_22014032",
+      "statement": "∀ c A w:ℝ,0≤w  →  |c|≤A  →  |c| * w≤A*w+(22014033/44028068:ℝ)",
+      "n": 22014032,
+      "branch": "teacher_dispatch"
+    },
+    "problem_sha256": "25b3d389f863473e6e7fc5c479695ea63ed40cd069a7410dbfe954a7b4bd0a5d",
+    "policy": "frozen learned action selector; rank unchecked candidate; native compiler decides",
+    "checkpoint_sha256": "835165a7088de4a6236f6bb8d33e7ccd11458e2a3d8f59a9ea30bdeeb4f89d81",
+    "round": 1,
+    "action_id": 113,
+    "rank_original": 1,
+    "score": 12.210975205084779,
+    "attempted": [],
+    "scope": {
+      "worker": "local native Lean process",
+      "max_candidates": 1,
+      "no_network": true,
+      "no_edit_statement": true,
+      "no_new_axioms": true
+    }
+  },
+  {
+    "problem": {
+      "name": "fresh_14_22014063",
+      "statement": "∀ c A w:ℝ,0≤w  →  |c|≤A  →  |c| * w≤A*w+(22014064/44028130:ℝ)",
+      "n": 22014063,
+      "branch": "teacher_dispatch"
+    },
+    "problem_sha256": "48f3ac902b9620f9bbb8afc11e847f62a5f9294540c4d5b51721f1fa66e32c36",
+    "policy": "frozen learned action selector; rank unchecked candidate; native compiler decides",
+    "checkpoint_sha256": "835165a7088de4a6236f6bb8d33e7ccd11458e2a3d8f59a9ea30bdeeb4f89d81",
+    "round": 1,
+    "action_id": 113,
+    "rank_original": 1,
+    "score": 12.21097558836577,
+    "attempted": [],
+    "scope": {
+      "worker": "local native Lean process",
+      "max_candidates": 1,
+      "no_network": true,
+      "no_edit_statement": true,
+      "no_new_axioms": true
+    }
+  },
+  {
+    "problem": {
+      "name": "fresh_14_22014094",
+      "statement": "∀ c A w:ℝ,0≤w  →  |c|≤A  →  |c| * w≤A*w+(22014095/44028192:ℝ)",
+      "n": 22014094,
+      "branch": "teacher_dispatch"
+    },
+    "problem_sha256": "aba1bb11690765a0d2e87eee2afe07ce5b7881ac8212b35cda2ab1275955aa1a",
+    "policy": "frozen learned action selector; rank unchecked candidate; native compiler decides",
+    "checkpoint_sha256": "835165a7088de4a6236f6bb8d33e7ccd11458e2a3d8f59a9ea30bdeeb4f89d81",
+    "round": 1,
+    "action_id": 113,
+    "rank_original": 1,
+    "score": 12.21097597164622,
+    "attempted": [],
+    "scope": {
+      "worker": "local native Lean process",
+      "max_candidates": 1,
+      "no_network": true,
+      "no_edit_statement": true,
+      "no_new_axioms": true
+    }
+  },
+  {
+    "problem": {
+      "name": "fresh_15_22015032",
+      "statement": "∀ psum overlap n cap:ℝ,0<overlap  →  n*overlap≤psum  →  psum≤cap  →  n≤cap/overlap+(22015033/44030068:ℝ)",
+      "n": 22015032,
+      "branch": "teacher_dispatch"
+    },
+    "problem_sha256": "c5bd1fbe32cfb8c575872c9f470b68d0ff54d494d98103059fc709de69f07e97",
+    "policy": "frozen learned action selector; rank unchecked candidate; native compiler decides",
+    "checkpoint_sha256": "835165a7088de4a6236f6bb8d33e7ccd11458e2a3d8f59a9ea30bdeeb4f89d81",
+    "round": 1,
+    "action_id": 114,
+    "rank_original": 1,
+    "score": 12.23452721105808,
+    "attempted": [],
+    "scope": {
+      "worker": "local native Lean process",
+      "max_candidates": 1,
+      "no_network": true,
+      "no_edit_statement": true,
+      "no_new_axioms": true
+    }
+  },
+  {
+    "problem": {
+      "name": "fresh_15_22015063",
+      "statement": "∀ psum overlap n cap:ℝ,0<overlap  →  n*overlap≤psum  →  psum≤cap  →  n≤cap/overlap+(22015064/44030130:ℝ)",
+      "n": 22015063,
+      "branch": "teacher_dispatch"
+    },
+    "problem_sha256": "ef358dc75d1ebdded363f0d97bff50f516af12d086dfa967033e66dc17ae765a",
+    "policy": "frozen learned action selector; rank unchecked candidate; native compiler decides",
+    "checkpoint_sha256": "835165a7088de4a6236f6bb8d33e7ccd11458e2a3d8f59a9ea30bdeeb4f89d81",
+    "round": 1,
+    "action_id": 114,
+    "rank_original": 1,
+    "score": 12.234527602572722,
+    "attempted": [],
+    "scope": {
+      "worker": "local native Lean process",
+      "max_candidates": 1,
+      "no_network": true,
+      "no_edit_statement": true,
+      "no_new_axioms": true
+    }
+  },
+  {
+    "problem": {
+      "name": "fresh_15_22015094",
+      "statement": "∀ psum overlap n cap:ℝ,0<overlap  →  n*overlap≤psum  →  psum≤cap  →  n≤cap/overlap+(22015095/44030192:ℝ)",
+      "n": 22015094,
+      "branch": "teacher_dispatch"
+    },
+    "problem_sha256": "86b6c50106ed16de1cebe9397d7f2ea7044add3505247ea7afd7d9a699db91b1",
+    "policy": "frozen learned action selector; rank unchecked candidate; native compiler decides",
+    "checkpoint_sha256": "835165a7088de4a6236f6bb8d33e7ccd11458e2a3d8f59a9ea30bdeeb4f89d81",
+    "round": 1,
+    "action_id": 114,
+    "rank_original": 1,
+    "score": 12.234527994086811,
+    "attempted": [],
+    "scope": {
+      "worker": "local native Lean process",
+      "max_candidates": 1,
+      "no_network": true,
+      "no_edit_statement": true,
+      "no_new_axioms": true
+    }
+  },
+  {
+    "problem": {
+      "name": "fresh_16_22016032",
+      "statement": "∀ r s x y:ℝ,0≤r  →  0≤s  →  r≤s  →  x≤y  →  0≤x  →  r*x≤s*y+(22016033/44032068:ℝ)",
+      "n": 22016032,
+      "branch": "teacher_dispatch"
+    },
+    "problem_sha256": "e3aa0fc2d4461cba6a774e5124541ce4d361c5433ca6891f0b44dfa682897be0",
+    "policy": "frozen learned action selector; rank unchecked candidate; native compiler decides",
+    "checkpoint_sha256": "835165a7088de4a6236f6bb8d33e7ccd11458e2a3d8f59a9ea30bdeeb4f89d81",
+    "round": 1,
+    "action_id": 115,
+    "rank_original": 1,
+    "score": 12.104905629542747,
+    "attempted": [],
+    "scope": {
+      "worker": "local native Lean process",
+      "max_candidates": 1,
+      "no_network": true,
+      "no_edit_statement": true,
+      "no_new_axioms": true
+    }
+  },
+  {
+    "problem": {
+      "name": "fresh_16_22016063",
+      "statement": "∀ r s x y:ℝ,0≤r  →  0≤s  →  r≤s  →  x≤y  →  0≤x  →  r*x≤s*y+(22016064/44032130:ℝ)",
+      "n": 22016063,
+      "branch": "teacher_dispatch"
+    },
+    "problem_sha256": "b4aae04948e1f704901702b931052abf9d68e37c06f9fa2b378031644d13d3e0",
+    "policy": "frozen learned action selector; rank unchecked candidate; native compiler decides",
+    "checkpoint_sha256": "835165a7088de4a6236f6bb8d33e7ccd11458e2a3d8f59a9ea30bdeeb4f89d81",
+    "round": 1,
+    "action_id": 115,
+    "rank_original": 1,
+    "score": 12.104906008905008,
+    "attempted": [],
+    "scope": {
+      "worker": "local native Lean process",
+      "max_candidates": 1,
+      "no_network": true,
+      "no_edit_statement": true,
+      "no_new_axioms": true
+    }
+  },
+  {
+    "problem": {
+      "name": "fresh_16_22016094",
+      "statement": "∀ r s x y:ℝ,0≤r  →  0≤s  →  r≤s  →  x≤y  →  0≤x  →  r*x≤s*y+(22016095/44032192:ℝ)",
+      "n": 22016094,
+      "branch": "teacher_dispatch"
+    },
+    "problem_sha256": "31d3e474edd721017d66eeef5824451fde45a9b0c91efa17ae0bbe8e88209d64",
+    "policy": "frozen learned action selector; rank unchecked candidate; native compiler decides",
+    "checkpoint_sha256": "835165a7088de4a6236f6bb8d33e7ccd11458e2a3d8f59a9ea30bdeeb4f89d81",
+    "round": 1,
+    "action_id": 115,
+    "rank_original": 1,
+    "score": 12.104906388266734,
+    "attempted": [],
+    "scope": {
+      "worker": "local native Lean process",
+      "max_candidates": 1,
+      "no_network": true,
+      "no_edit_statement": true,
+      "no_new_axioms": true
+    }
+  },
+  {
+    "problem": {
+      "name": "fresh_17_22017032",
+      "statement": "∀ K CAT loc β L:ℝ,0≤CAT  →  0<L  →  K≤CAT*loc  →  loc≤2304*β^2/L  →  K≤CAT*(2304*β^2/L)+(22017033/44034068:ℝ)",
+      "n": 22017032,
+      "branch": "teacher_dispatch"
+    },
+    "problem_sha256": "e9838009f17ffe719f2d2ed462a736be5d3db58aa8b043cff437d4f2ff1d3010",
+    "policy": "frozen learned action selector; rank unchecked candidate; native compiler decides",
+    "checkpoint_sha256": "835165a7088de4a6236f6bb8d33e7ccd11458e2a3d8f59a9ea30bdeeb4f89d81",
+    "round": 1,
+    "action_id": 116,
+    "rank_original": 1,
+    "score": 12.24576558237974,
+    "attempted": [],
+    "scope": {
+      "worker": "local native Lean process",
+      "max_candidates": 1,
+      "no_network": true,
+      "no_edit_statement": true,
+      "no_new_axioms": true
+    }
+  },
+  {
+    "problem": {
+      "name": "fresh_17_22017063",
+      "statement": "∀ K CAT loc β L:ℝ,0≤CAT  →  0<L  →  K≤CAT*loc  →  loc≤2304*β^2/L  →  K≤CAT*(2304*β^2/L)+(22017064/44034130:ℝ)",
+      "n": 22017063,
+      "branch": "teacher_dispatch"
+    },
+    "problem_sha256": "9458235d206dca3f8a2d6f2a8374d27ed8248b2d14a272f1abcff91eda77b6c9",
+    "policy": "frozen learned action selector; rank unchecked candidate; native compiler decides",
+    "checkpoint_sha256": "835165a7088de4a6236f6bb8d33e7ccd11458e2a3d8f59a9ea30bdeeb4f89d81",
+    "round": 1,
+    "action_id": 116,
+    "rank_original": 1,
+    "score": 12.245765968781225,
+    "attempted": [],
+    "scope": {
+      "worker": "local native Lean process",
+      "max_candidates": 1,
+      "no_network": true,
+      "no_edit_statement": true,
+      "no_new_axioms": true
+    }
+  },
+  {
+    "problem": {
+      "name": "fresh_17_22017094",
+      "statement": "∀ K CAT loc β L:ℝ,0≤CAT  →  0<L  →  K≤CAT*loc  →  loc≤2304*β^2/L  →  K≤CAT*(2304*β^2/L)+(22017095/44034192:ℝ)",
+      "n": 22017094,
+      "branch": "teacher_dispatch"
+    },
+    "problem_sha256": "ae593e6fe5540d684524a6b8fa0a04feb17b257d8cd8537082f17289ecba6a68",
+    "policy": "frozen learned action selector; rank unchecked candidate; native compiler decides",
+    "checkpoint_sha256": "835165a7088de4a6236f6bb8d33e7ccd11458e2a3d8f59a9ea30bdeeb4f89d81",
+    "round": 1,
+    "action_id": 116,
+    "rank_original": 1,
+    "score": 12.245766355182166,
+    "attempted": [],
+    "scope": {
+      "worker": "local native Lean process",
+      "max_candidates": 1,
+      "no_network": true,
+      "no_edit_statement": true,
+      "no_new_axioms": true
+    }
+  },
+  {
+    "problem": {
+      "name": "fresh_18_22018032",
+      "statement": "∀ cov weight factor bound:ℝ,0<factor  →  weight*factor≤cov  →  cov≤bound  →  weight≤bound/factor+(22018033/44036068:ℝ)",
+      "n": 22018032,
+      "branch": "teacher_dispatch"
+    },
+    "problem_sha256": "f9c337f63097e1dfd8fd5a59fc0572590793549acbb6a03dd5b860abb2e983f0",
+    "policy": "frozen learned action selector; rank unchecked candidate; native compiler decides",
+    "checkpoint_sha256": "835165a7088de4a6236f6bb8d33e7ccd11458e2a3d8f59a9ea30bdeeb4f89d81",
+    "round": 1,
+    "action_id": 117,
+    "rank_original": 1,
+    "score": 12.28638779468979,
+    "attempted": [],
+    "scope": {
+      "worker": "local native Lean process",
+      "max_candidates": 1,
+      "no_network": true,
+      "no_edit_statement": true,
+      "no_new_axioms": true
+    }
+  },
+  {
+    "problem": {
+      "name": "fresh_18_22018063",
+      "statement": "∀ cov weight factor bound:ℝ,0<factor  →  weight*factor≤cov  →  cov≤bound  →  weight≤bound/factor+(22018064/44036130:ℝ)",
+      "n": 22018063,
+      "branch": "teacher_dispatch"
+    },
+    "problem_sha256": "91122f4c4d4cbf8dd4231eb5cbd8951c5a0e2af3ac5546db8141a04d7b68a7f4",
+    "policy": "frozen learned action selector; rank unchecked candidate; native compiler decides",
+    "checkpoint_sha256": "835165a7088de4a6236f6bb8d33e7ccd11458e2a3d8f59a9ea30bdeeb4f89d81",
+    "round": 1,
+    "action_id": 117,
+    "rank_original": 1,
+    "score": 12.286388188041766,
+    "attempted": [],
+    "scope": {
+      "worker": "local native Lean process",
+      "max_candidates": 1,
+      "no_network": true,
+      "no_edit_statement": true,
+      "no_new_axioms": true
+    }
+  },
+  {
+    "problem": {
+      "name": "fresh_18_22018094",
+      "statement": "∀ cov weight factor bound:ℝ,0<factor  →  weight*factor≤cov  →  cov≤bound  →  weight≤bound/factor+(22018095/44036192:ℝ)",
+      "n": 22018094,
+      "branch": "teacher_dispatch"
+    },
+    "problem_sha256": "179e7bd67fefd748506ec0922f4d1bfa8724f81a47b7d6a5b18d1c4a8af6dca5",
+    "policy": "frozen learned action selector; rank unchecked candidate; native compiler decides",
+    "checkpoint_sha256": "835165a7088de4a6236f6bb8d33e7ccd11458e2a3d8f59a9ea30bdeeb4f89d81",
+    "round": 1,
+    "action_id": 117,
+    "rank_original": 1,
+    "score": 12.286388581393188,
+    "attempted": [],
+    "scope": {
+      "worker": "local native Lean process",
+      "max_candidates": 1,
+      "no_network": true,
+      "no_edit_statement": true,
+      "no_new_axioms": true
+    }
+  },
+  {
+    "problem": {
+      "name": "fresh_19_22019032",
+      "statement": "∀ limitEnergy sampleEnergy limitNorm sampleNorm m ε:ℝ,0≤m  →  0≤ε  →  m*sampleNorm≤sampleEnergy  →  sampleEnergy≤limitEnergy+ε  →  limitNorm≤sampleNorm+ε  →  m*limitNorm≤limitEnergy+(m+1)*ε+(22019033/44038068:ℝ)",
+      "n": 22019032,
+      "branch": "teacher_dispatch"
+    },
+    "problem_sha256": "46234a46e63d486efc13f8a1ecd67a3dca98e3e2b716fa00f06b2c61f258cc56",
+    "policy": "frozen learned action selector; rank unchecked candidate; native compiler decides",
+    "checkpoint_sha256": "835165a7088de4a6236f6bb8d33e7ccd11458e2a3d8f59a9ea30bdeeb4f89d81",
+    "round": 1,
+    "action_id": 118,
+    "rank_original": 1,
+    "score": 12.242458075762247,
+    "attempted": [],
+    "scope": {
+      "worker": "local native Lean process",
+      "max_candidates": 1,
+      "no_network": true,
+      "no_edit_statement": true,
+      "no_new_axioms": true
+    }
+  },
+  {
+    "problem": {
+      "name": "fresh_19_22019063",
+      "statement": "∀ limitEnergy sampleEnergy limitNorm sampleNorm m ε:ℝ,0≤m  →  0≤ε  →  m*sampleNorm≤sampleEnergy  →  sampleEnergy≤limitEnergy+ε  →  limitNorm≤sampleNorm+ε  →  m*limitNorm≤limitEnergy+(m+1)*ε+(22019064/44038130:ℝ)",
+      "n": 22019063,
+      "branch": "teacher_dispatch"
+    },
+    "problem_sha256": "4d9387af1c28986983f8eac6fb65f34604066d7b3dd6afa7478404424e3e6c0d",
+    "policy": "frozen learned action selector; rank unchecked candidate; native compiler decides",
+    "checkpoint_sha256": "835165a7088de4a6236f6bb8d33e7ccd11458e2a3d8f59a9ea30bdeeb4f89d81",
+    "round": 1,
+    "action_id": 118,
+    "rank_original": 1,
+    "score": 12.242458466111987,
+    "attempted": [],
+    "scope": {
+      "worker": "local native Lean process",
+      "max_candidates": 1,
+      "no_network": true,
+      "no_edit_statement": true,
+      "no_new_axioms": true
+    }
+  },
+  {
+    "problem": {
+      "name": "fresh_19_22019094",
+      "statement": "∀ limitEnergy sampleEnergy limitNorm sampleNorm m ε:ℝ,0≤m  →  0≤ε  →  m*sampleNorm≤sampleEnergy  →  sampleEnergy≤limitEnergy+ε  →  limitNorm≤sampleNorm+ε  →  m*limitNorm≤limitEnergy+(m+1)*ε+(22019095/44038192:ℝ)",
+      "n": 22019094,
+      "branch": "teacher_dispatch"
+    },
+    "problem_sha256": "20e1866a325850a654476f829373be9da0e03f82171bf703a7047b7285546c48",
+    "policy": "frozen learned action selector; rank unchecked candidate; native compiler decides",
+    "checkpoint_sha256": "835165a7088de4a6236f6bb8d33e7ccd11458e2a3d8f59a9ea30bdeeb4f89d81",
+    "round": 1,
+    "action_id": 118,
+    "rank_original": 1,
+    "score": 12.242458856461177,
+    "attempted": [],
+    "scope": {
+      "worker": "local native Lean process",
+      "max_candidates": 1,
+      "no_network": true,
+      "no_edit_statement": true,
+      "no_new_axioms": true
+    }
+  }
+]

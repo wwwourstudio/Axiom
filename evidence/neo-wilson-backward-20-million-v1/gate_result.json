@@ -1,0 +1,762 @@
+[
+  {
+    "name": "gate_0_20000001",
+    "branch": "packet20",
+    "family": 0,
+    "n": 20000001,
+    "label": 99,
+    "statement": "∀ a b c d u v x y:ℝ, (a*u-b*v-c*x-d*y)^2+(a*v+b*u+c*y-d*x)^2+(a*x-b*y+c*u+d*v)^2+(a*y+b*x-c*v+d*u)^2= (20000002/40000006:ℝ) - (20000002/40000006:ℝ) + (a^2+b^2+c^2+d^2)*(u^2+v^2+x^2+y^2)",
+    "mode": "native_gate",
+    "selected": 99,
+    "qualified": "DualMillion.native_gate_gate_0_20000001",
+    "line": 11,
+    "action": "intro a b c d u v x y; ring",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "pass": true
+  },
+  {
+    "name": "gate_0_20050000",
+    "branch": "packet20",
+    "family": 0,
+    "n": 20050000,
+    "label": 99,
+    "statement": "∀ a b c d u v x y:ℝ, (a*u-b*v-c*x-d*y)^2+(a*v+b*u+c*y-d*x)^2+(a*x-b*y+c*u+d*v)^2+(a*y+b*x-c*v+d*u)^2= (20050001/40100004:ℝ) - (20050001/40100004:ℝ) + (a^2+b^2+c^2+d^2)*(u^2+v^2+x^2+y^2)",
+    "mode": "native_gate",
+    "selected": 99,
+    "qualified": "DualMillion.native_gate_gate_0_20050000",
+    "line": 13,
+    "action": "intro a b c d u v x y; ring",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "pass": true
+  },
+  {
+    "name": "gate_1_20050001",
+    "branch": "packet20",
+    "family": 1,
+    "n": 20050001,
+    "label": 100,
+    "statement": "∀ A B T :ℝ,0<T  →  A+B=T  →  (A+B)/T+(20050002/40100006:ℝ)=1+(20050002/40100006:ℝ)",
+    "mode": "native_gate",
+    "selected": 100,
+    "qualified": "DualMillion.native_gate_gate_1_20050001",
+    "line": 15,
+    "action": "intro A B T hp h; rw [h,div_self hp.ne']",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "pass": true
+  },
+  {
+    "name": "gate_1_20100000",
+    "branch": "packet20",
+    "family": 1,
+    "n": 20100000,
+    "label": 100,
+    "statement": "∀ A B T :ℝ,0<T  →  A+B=T  →  (A+B)/T+(20100001/40200004:ℝ)=1+(20100001/40200004:ℝ)",
+    "mode": "native_gate",
+    "selected": 100,
+    "qualified": "DualMillion.native_gate_gate_1_20100000",
+    "line": 17,
+    "action": "intro A B T hp h; rw [h,div_self hp.ne']",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "pass": true
+  },
+  {
+    "name": "gate_2_20100001",
+    "branch": "packet20",
+    "family": 2,
+    "n": 20100001,
+    "label": 101,
+    "statement": "∀ x y z C β:ℝ,x≤C*β  →  y≤C*β  →  z≤C*β  →  x+y+z≤3*C*β+(20100002/40200006:ℝ)",
+    "mode": "native_gate",
+    "selected": 101,
+    "qualified": "DualMillion.native_gate_gate_2_20100001",
+    "line": 19,
+    "action": "intro x y z C β hx hy hz; linarith",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "pass": true
+  },
+  {
+    "name": "gate_2_20150000",
+    "branch": "packet20",
+    "family": 2,
+    "n": 20150000,
+    "label": 101,
+    "statement": "∀ x y z C β:ℝ,x≤C*β  →  y≤C*β  →  z≤C*β  →  x+y+z≤3*C*β+(20150001/40300004:ℝ)",
+    "mode": "native_gate",
+    "selected": 101,
+    "qualified": "DualMillion.native_gate_gate_2_20150000",
+    "line": 21,
+    "action": "intro x y z C β hx hy hz; linarith",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "pass": true
+  },
+  {
+    "name": "gate_3_20150001",
+    "branch": "packet20",
+    "family": 3,
+    "n": 20150001,
+    "label": 102,
+    "statement": "∀ g σ u E:ℝ,0≤σ  →  0≤E  →  g^2≤σ*u  →  u≤E  →  g^2≤σ*E+(20150002/40300006:ℝ)",
+    "mode": "native_gate",
+    "selected": 102,
+    "qualified": "DualMillion.native_gate_gate_3_20150001",
+    "line": 23,
+    "action": "intro g σ u E hs he h1 h2; have h3 := mul_le_mul_of_nonneg_left h2 hs; linarith",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "pass": true
+  },
+  {
+    "name": "gate_3_20200000",
+    "branch": "packet20",
+    "family": 3,
+    "n": 20200000,
+    "label": 102,
+    "statement": "∀ g σ u E:ℝ,0≤σ  →  0≤E  →  g^2≤σ*u  →  u≤E  →  g^2≤σ*E+(20200001/40400004:ℝ)",
+    "mode": "native_gate",
+    "selected": 102,
+    "qualified": "DualMillion.native_gate_gate_3_20200000",
+    "line": 25,
+    "action": "intro g σ u E hs he h1 h2; have h3 := mul_le_mul_of_nonneg_left h2 hs; linarith",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "pass": true
+  },
+  {
+    "name": "gate_4_20200001",
+    "branch": "packet20",
+    "family": 4,
+    "n": 20200001,
+    "label": 103,
+    "statement": "∀ tail energy R:ℝ,0<R  →  tail*R≤energy  →  tail≤energy/R+(20200002/40400006:ℝ)",
+    "mode": "native_gate",
+    "selected": 103,
+    "qualified": "DualMillion.native_gate_gate_4_20200001",
+    "line": 27,
+    "action": "intro tail energy R hr h; have hh := (le_div_iff₀ hr).2 h; linarith",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "pass": true
+  },
+  {
+    "name": "gate_4_20250000",
+    "branch": "packet20",
+    "family": 4,
+    "n": 20250000,
+    "label": 103,
+    "statement": "∀ tail energy R:ℝ,0<R  →  tail*R≤energy  →  tail≤energy/R+(20250001/40500004:ℝ)",
+    "mode": "native_gate",
+    "selected": 103,
+    "qualified": "DualMillion.native_gate_gate_4_20250000",
+    "line": 29,
+    "action": "intro tail energy R hr h; have hh := (le_div_iff₀ hr).2 h; linarith",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "pass": true
+  },
+  {
+    "name": "gate_5_20250001",
+    "branch": "packet20",
+    "family": 5,
+    "n": 20250001,
+    "label": 104,
+    "statement": "∀ proj err:ℝ,proj+err=1  →  err≤(20250002/40500006:ℝ)  →  1-(20250002/40500006:ℝ)≤proj",
+    "mode": "native_gate",
+    "selected": 104,
+    "qualified": "DualMillion.native_gate_gate_5_20250001",
+    "line": 31,
+    "action": "intro proj err h he; linarith",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "pass": true
+  },
+  {
+    "name": "gate_5_20300000",
+    "branch": "packet20",
+    "family": 5,
+    "n": 20300000,
+    "label": 104,
+    "statement": "∀ proj err:ℝ,proj+err=1  →  err≤(20300001/40600004:ℝ)  →  1-(20300001/40600004:ℝ)≤proj",
+    "mode": "native_gate",
+    "selected": 104,
+    "qualified": "DualMillion.native_gate_gate_5_20300000",
+    "line": 33,
+    "action": "intro proj err h he; linarith",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "pass": true
+  },
+  {
+    "name": "gate_6_20300001",
+    "branch": "packet20",
+    "family": 6,
+    "n": 20300001,
+    "label": 105,
+    "statement": "∀ ip :ℝ,ip=-ip  →  ip+(20300002/40600006:ℝ)=(20300002/40600006:ℝ)",
+    "mode": "native_gate",
+    "selected": 105,
+    "qualified": "DualMillion.native_gate_gate_6_20300001",
+    "line": 35,
+    "action": "intro ip h; linarith",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "pass": true
+  },
+  {
+    "name": "gate_6_20350000",
+    "branch": "packet20",
+    "family": 6,
+    "n": 20350000,
+    "label": 105,
+    "statement": "∀ ip :ℝ,ip=-ip  →  ip+(20350001/40700004:ℝ)=(20350001/40700004:ℝ)",
+    "mode": "native_gate",
+    "selected": 105,
+    "qualified": "DualMillion.native_gate_gate_6_20350000",
+    "line": 37,
+    "action": "intro ip h; linarith",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "pass": true
+  },
+  {
+    "name": "gate_7_20350001",
+    "branch": "packet20",
+    "family": 7,
+    "n": 20350001,
+    "label": 106,
+    "statement": "∀ k lam norm energy :ℝ,0<norm  →  0≤energy  →  (k+1)*lam*norm≤energy  →  (k+1)*lam≤energy/norm+(20350002/40700006:ℝ)",
+    "mode": "native_gate",
+    "selected": 106,
+    "qualified": "DualMillion.native_gate_gate_7_20350001",
+    "line": 39,
+    "action": "intro k lam norm energy hn he h; have hh := (le_div_iff₀ hn).2 (show ((k+1)*lam)*norm≤energy from h); linarith",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "pass": true
+  },
+  {
+    "name": "gate_7_20400000",
+    "branch": "packet20",
+    "family": 7,
+    "n": 20400000,
+    "label": 106,
+    "statement": "∀ k lam norm energy :ℝ,0<norm  →  0≤energy  →  (k+1)*lam*norm≤energy  →  (k+1)*lam≤energy/norm+(20400001/40800004:ℝ)",
+    "mode": "native_gate",
+    "selected": 106,
+    "qualified": "DualMillion.native_gate_gate_7_20400000",
+    "line": 41,
+    "action": "intro k lam norm energy hn he h; have hh := (le_div_iff₀ hn).2 (show ((k+1)*lam)*norm≤energy from h); linarith",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "pass": true
+  },
+  {
+    "name": "gate_8_20400001",
+    "branch": "packet20",
+    "family": 8,
+    "n": 20400001,
+    "label": 107,
+    "statement": "∀ overlap cap:ℝ,overlap≤cap  →  cap<(20400002/40800006:ℝ)  →  overlap<(20400002/40800006:ℝ)",
+    "mode": "native_gate",
+    "selected": 107,
+    "qualified": "DualMillion.native_gate_gate_8_20400001",
+    "line": 43,
+    "action": "intro overlap cap h hc; exact h.trans_lt hc",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "pass": true
+  },
+  {
+    "name": "gate_8_20450000",
+    "branch": "packet20",
+    "family": 8,
+    "n": 20450000,
+    "label": 107,
+    "statement": "∀ overlap cap:ℝ,overlap≤cap  →  cap<(20450001/40900004:ℝ)  →  overlap<(20450001/40900004:ℝ)",
+    "mode": "native_gate",
+    "selected": 107,
+    "qualified": "DualMillion.native_gate_gate_8_20450000",
+    "line": 45,
+    "action": "intro overlap cap h hc; exact h.trans_lt hc",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "pass": true
+  },
+  {
+    "name": "gate_9_20450001",
+    "branch": "packet20",
+    "family": 9,
+    "n": 20450001,
+    "label": 108,
+    "statement": "∀ dist error δ:ℝ,dist≤error  →  error≤δ  →  dist+(20450002/40900006:ℝ)≤δ+(20450002/40900006:ℝ)",
+    "mode": "native_gate",
+    "selected": 108,
+    "qualified": "DualMillion.native_gate_gate_9_20450001",
+    "line": 47,
+    "action": "intro dist error δ h h2; linarith",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "pass": true
+  },
+  {
+    "name": "gate_9_20500000",
+    "branch": "packet20",
+    "family": 9,
+    "n": 20500000,
+    "label": 108,
+    "statement": "∀ dist error δ:ℝ,dist≤error  →  error≤δ  →  dist+(20500001/41000004:ℝ)≤δ+(20500001/41000004:ℝ)",
+    "mode": "native_gate",
+    "selected": 108,
+    "qualified": "DualMillion.native_gate_gate_9_20500000",
+    "line": 49,
+    "action": "intro dist error δ h h2; linarith",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "pass": true
+  },
+  {
+    "name": "gate_10_20500001",
+    "branch": "packet20",
+    "family": 10,
+    "n": 20500001,
+    "label": 109,
+    "statement": "∀ r s p t:ℝ,0≤r  →  0≤s  →  0≤p  →  0≤t  →  0≤r*p^2+s*t^2+(20500002/41000006:ℝ)",
+    "mode": "native_gate",
+    "selected": 109,
+    "qualified": "DualMillion.native_gate_gate_10_20500001",
+    "line": 51,
+    "action": "intro r s p t hr hs hp ht; positivity",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "pass": true
+  },
+  {
+    "name": "gate_10_20550000",
+    "branch": "packet20",
+    "family": 10,
+    "n": 20550000,
+    "label": 109,
+    "statement": "∀ r s p t:ℝ,0≤r  →  0≤s  →  0≤p  →  0≤t  →  0≤r*p^2+s*t^2+(20550001/41100004:ℝ)",
+    "mode": "native_gate",
+    "selected": 109,
+    "qualified": "DualMillion.native_gate_gate_10_20550000",
+    "line": 53,
+    "action": "intro r s p t hr hs hp ht; positivity",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "pass": true
+  },
+  {
+    "name": "gate_11_20550001",
+    "branch": "packet20",
+    "family": 11,
+    "n": 20550001,
+    "label": 110,
+    "statement": "∀ a b c d u v x y:ℝ,a*u-b*v-c*x-d*y+(20550002/41100006:ℝ)=u*a-v*b-x*c-y*d+(20550002/41100006:ℝ)",
+    "mode": "native_gate",
+    "selected": 110,
+    "qualified": "DualMillion.native_gate_gate_11_20550001",
+    "line": 55,
+    "action": "intro a b c d u v x y; ring",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "pass": true
+  },
+  {
+    "name": "gate_11_20600000",
+    "branch": "packet20",
+    "family": 11,
+    "n": 20600000,
+    "label": 110,
+    "statement": "∀ a b c d u v x y:ℝ,a*u-b*v-c*x-d*y+(20600001/41200004:ℝ)=u*a-v*b-x*c-y*d+(20600001/41200004:ℝ)",
+    "mode": "native_gate",
+    "selected": 110,
+    "qualified": "DualMillion.native_gate_gate_11_20600000",
+    "line": 57,
+    "action": "intro a b c d u v x y; ring",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "pass": true
+  },
+  {
+    "name": "gate_12_20600001",
+    "branch": "packet20",
+    "family": 12,
+    "n": 20600001,
+    "label": 111,
+    "statement": "∀ A B C Z :ℝ,Z=1  →  C*Z-A*B+(20600002/41200006:ℝ)=C-A*B+(20600002/41200006:ℝ)",
+    "mode": "native_gate",
+    "selected": 111,
+    "qualified": "DualMillion.native_gate_gate_12_20600001",
+    "line": 59,
+    "action": "intro A B C Z h; rw [h,mul_one]",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "pass": true
+  },
+  {
+    "name": "gate_12_20650000",
+    "branch": "packet20",
+    "family": 12,
+    "n": 20650000,
+    "label": 111,
+    "statement": "∀ A B C Z :ℝ,Z=1  →  C*Z-A*B+(20650001/41300004:ℝ)=C-A*B+(20650001/41300004:ℝ)",
+    "mode": "native_gate",
+    "selected": 111,
+    "qualified": "DualMillion.native_gate_gate_12_20650000",
+    "line": 61,
+    "action": "intro A B C Z h; rw [h,mul_one]",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "pass": true
+  },
+  {
+    "name": "gate_13_20650001",
+    "branch": "packet20",
+    "family": 13,
+    "n": 20650001,
+    "label": 112,
+    "statement": "∀ x y mass θ:ℝ,x=mass  →  y=mass  →  θ*x+(1-θ)*y+(20650002/41300006:ℝ)=mass+(20650002/41300006:ℝ)",
+    "mode": "native_gate",
+    "selected": 112,
+    "qualified": "DualMillion.native_gate_gate_13_20650001",
+    "line": 63,
+    "action": "intro x y mass θ hx hy; rw [hx,hy]; ring",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "pass": true
+  },
+  {
+    "name": "gate_13_20700000",
+    "branch": "packet20",
+    "family": 13,
+    "n": 20700000,
+    "label": 112,
+    "statement": "∀ x y mass θ:ℝ,x=mass  →  y=mass  →  θ*x+(1-θ)*y+(20700001/41400004:ℝ)=mass+(20700001/41400004:ℝ)",
+    "mode": "native_gate",
+    "selected": 112,
+    "qualified": "DualMillion.native_gate_gate_13_20700000",
+    "line": 65,
+    "action": "intro x y mass θ hx hy; rw [hx,hy]; ring",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "pass": true
+  },
+  {
+    "name": "gate_14_20700001",
+    "branch": "packet20",
+    "family": 14,
+    "n": 20700001,
+    "label": 113,
+    "statement": "∀ c A w:ℝ,0≤w  →  |c|≤A  →  |c| * w≤A*w+(20700002/41400006:ℝ)",
+    "mode": "native_gate",
+    "selected": 113,
+    "qualified": "DualMillion.native_gate_gate_14_20700001",
+    "line": 67,
+    "action": "intro c A w hw h; have hh := mul_le_mul_of_nonneg_right h hw; linarith",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "pass": true
+  },
+  {
+    "name": "gate_14_20750000",
+    "branch": "packet20",
+    "family": 14,
+    "n": 20750000,
+    "label": 113,
+    "statement": "∀ c A w:ℝ,0≤w  →  |c|≤A  →  |c| * w≤A*w+(20750001/41500004:ℝ)",
+    "mode": "native_gate",
+    "selected": 113,
+    "qualified": "DualMillion.native_gate_gate_14_20750000",
+    "line": 69,
+    "action": "intro c A w hw h; have hh := mul_le_mul_of_nonneg_right h hw; linarith",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "pass": true
+  },
+  {
+    "name": "gate_15_20750001",
+    "branch": "packet20",
+    "family": 15,
+    "n": 20750001,
+    "label": 114,
+    "statement": "∀ psum overlap n cap:ℝ,0<overlap  →  n*overlap≤psum  →  psum≤cap  →  n≤cap/overlap+(20750002/41500006:ℝ)",
+    "mode": "native_gate",
+    "selected": 114,
+    "qualified": "DualMillion.native_gate_gate_15_20750001",
+    "line": 71,
+    "action": "intro psum overlap n cap ho h1 h2; have hh := (le_div_iff₀ ho).2 (h1.trans h2); linarith",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "pass": true
+  },
+  {
+    "name": "gate_15_20800000",
+    "branch": "packet20",
+    "family": 15,
+    "n": 20800000,
+    "label": 114,
+    "statement": "∀ psum overlap n cap:ℝ,0<overlap  →  n*overlap≤psum  →  psum≤cap  →  n≤cap/overlap+(20800001/41600004:ℝ)",
+    "mode": "native_gate",
+    "selected": 114,
+    "qualified": "DualMillion.native_gate_gate_15_20800000",
+    "line": 73,
+    "action": "intro psum overlap n cap ho h1 h2; have hh := (le_div_iff₀ ho).2 (h1.trans h2); linarith",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "pass": true
+  },
+  {
+    "name": "gate_16_20800001",
+    "branch": "packet20",
+    "family": 16,
+    "n": 20800001,
+    "label": 115,
+    "statement": "∀ r s x y:ℝ,0≤r  →  0≤s  →  r≤s  →  x≤y  →  0≤x  →  r*x≤s*y+(20800002/41600006:ℝ)",
+    "mode": "native_gate",
+    "selected": 115,
+    "qualified": "DualMillion.native_gate_gate_16_20800001",
+    "line": 75,
+    "action": "intro r s x y hr hs hrs hxy hx; have hh := (mul_le_mul_of_nonneg_right hrs hx).trans (mul_le_mul_of_nonneg_left hxy hs); linarith",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "pass": true
+  },
+  {
+    "name": "gate_16_20850000",
+    "branch": "packet20",
+    "family": 16,
+    "n": 20850000,
+    "label": 115,
+    "statement": "∀ r s x y:ℝ,0≤r  →  0≤s  →  r≤s  →  x≤y  →  0≤x  →  r*x≤s*y+(20850001/41700004:ℝ)",
+    "mode": "native_gate",
+    "selected": 115,
+    "qualified": "DualMillion.native_gate_gate_16_20850000",
+    "line": 77,
+    "action": "intro r s x y hr hs hrs hxy hx; have hh := (mul_le_mul_of_nonneg_right hrs hx).trans (mul_le_mul_of_nonneg_left hxy hs); linarith",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "pass": true
+  },
+  {
+    "name": "gate_17_20850001",
+    "branch": "packet20",
+    "family": 17,
+    "n": 20850001,
+    "label": 116,
+    "statement": "∀ K CAT loc β L:ℝ,0≤CAT  →  0<L  →  K≤CAT*loc  →  loc≤2304*β^2/L  →  K≤CAT*(2304*β^2/L)+(20850002/41700006:ℝ)",
+    "mode": "native_gate",
+    "selected": 116,
+    "qualified": "DualMillion.native_gate_gate_17_20850001",
+    "line": 79,
+    "action": "intro K CAT loc β L hCAT hL hK hlocal; have hh := hK.trans (mul_le_mul_of_nonneg_left hlocal hCAT); linarith",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "pass": true
+  },
+  {
+    "name": "gate_17_20900000",
+    "branch": "packet20",
+    "family": 17,
+    "n": 20900000,
+    "label": 116,
+    "statement": "∀ K CAT loc β L:ℝ,0≤CAT  →  0<L  →  K≤CAT*loc  →  loc≤2304*β^2/L  →  K≤CAT*(2304*β^2/L)+(20900001/41800004:ℝ)",
+    "mode": "native_gate",
+    "selected": 116,
+    "qualified": "DualMillion.native_gate_gate_17_20900000",
+    "line": 81,
+    "action": "intro K CAT loc β L hCAT hL hK hlocal; have hh := hK.trans (mul_le_mul_of_nonneg_left hlocal hCAT); linarith",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "pass": true
+  },
+  {
+    "name": "gate_18_20900001",
+    "branch": "packet20",
+    "family": 18,
+    "n": 20900001,
+    "label": 117,
+    "statement": "∀ cov weight factor bound:ℝ,0<factor  →  weight*factor≤cov  →  cov≤bound  →  weight≤bound/factor+(20900002/41800006:ℝ)",
+    "mode": "native_gate",
+    "selected": 117,
+    "qualified": "DualMillion.native_gate_gate_18_20900001",
+    "line": 83,
+    "action": "intro cov weight factor bound hf h1 h2; have hh := (le_div_iff₀ hf).2 (h1.trans h2); linarith",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "pass": true
+  },
+  {
+    "name": "gate_18_20950000",
+    "branch": "packet20",
+    "family": 18,
+    "n": 20950000,
+    "label": 117,
+    "statement": "∀ cov weight factor bound:ℝ,0<factor  →  weight*factor≤cov  →  cov≤bound  →  weight≤bound/factor+(20950001/41900004:ℝ)",
+    "mode": "native_gate",
+    "selected": 117,
+    "qualified": "DualMillion.native_gate_gate_18_20950000",
+    "line": 85,
+    "action": "intro cov weight factor bound hf h1 h2; have hh := (le_div_iff₀ hf).2 (h1.trans h2); linarith",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "pass": true
+  },
+  {
+    "name": "gate_19_20950001",
+    "branch": "packet20",
+    "family": 19,
+    "n": 20950001,
+    "label": 118,
+    "statement": "∀ limitEnergy sampleEnergy limitNorm sampleNorm m ε:ℝ,0≤m  →  0≤ε  →  m*sampleNorm≤sampleEnergy  →  sampleEnergy≤limitEnergy+ε  →  limitNorm≤sampleNorm+ε  →  m*limitNorm≤limitEnergy+(m+1)*ε+(20950002/41900006:ℝ)",
+    "mode": "native_gate",
+    "selected": 118,
+    "qualified": "DualMillion.native_gate_gate_19_20950001",
+    "line": 87,
+    "action": "intro limitEnergy sampleEnergy limitNorm sampleNorm m ε hm he h1 h2 h3; have hh := mul_le_mul_of_nonneg_left h3 hm; nlinarith",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "pass": true
+  },
+  {
+    "name": "gate_19_21000000",
+    "branch": "packet20",
+    "family": 19,
+    "n": 21000000,
+    "label": 118,
+    "statement": "∀ limitEnergy sampleEnergy limitNorm sampleNorm m ε:ℝ,0≤m  →  0≤ε  →  m*sampleNorm≤sampleEnergy  →  sampleEnergy≤limitEnergy+ε  →  limitNorm≤sampleNorm+ε  →  m*limitNorm≤limitEnergy+(m+1)*ε+(21000001/42000004:ℝ)",
+    "mode": "native_gate",
+    "selected": 118,
+    "qualified": "DualMillion.native_gate_gate_19_21000000",
+    "line": 89,
+    "action": "intro limitEnergy sampleEnergy limitNorm sampleNorm m ε hm he h1 h2 h3; have hh := mul_le_mul_of_nonneg_left h3 hm; nlinarith",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "pass": true
+  }
+]

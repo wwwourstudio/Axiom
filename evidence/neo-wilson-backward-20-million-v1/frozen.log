@@ -1,0 +1,532 @@
+<stdin>:487:5: warning: Variable name `hl` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hl
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+<stdin>:487:32: warning: Variable name `hh` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hh
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+<stdin>:550:27: error: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce
+
+a b c x y ha hb hc : ℝ
+⊢ (a * y - b * ha - c * hb - x * hc) ^ 2 + (a * ha + b * y + c * hc - x * hb) ^ 2 +
+        (a * hb - b * hc + c * y + x * ha) ^ 2 +
+      (a * hc + b * hb - c * ha + x * y) ^ 2 =
+    22000033 / 44000068 - 22000033 / 44000068 + (a ^ 2 + b ^ 2 + c ^ 2 + x ^ 2) * (y ^ 2 + ha ^ 2 + hb ^ 2 + hc ^ 2)
+'DualMillion.frozen_fresh_0_22000032' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:563:27: error: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce
+
+a b c x y ha hb hc : ℝ
+⊢ (a * y - b * ha - c * hb - x * hc) ^ 2 + (a * ha + b * y + c * hc - x * hb) ^ 2 +
+        (a * hb - b * hc + c * y + x * ha) ^ 2 +
+      (a * hc + b * hb - c * ha + x * y) ^ 2 =
+    22000064 / 44000130 - 22000064 / 44000130 + (a ^ 2 + b ^ 2 + c ^ 2 + x ^ 2) * (y ^ 2 + ha ^ 2 + hb ^ 2 + hc ^ 2)
+'DualMillion.frozen_fresh_0_22000063' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:576:27: error: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce
+
+a b c x y ha hb hc : ℝ
+⊢ (a * y - b * ha - c * hb - x * hc) ^ 2 + (a * ha + b * y + c * hc - x * hb) ^ 2 +
+        (a * hb - b * hc + c * y + x * ha) ^ 2 +
+      (a * hc + b * hb - c * ha + x * y) ^ 2 =
+    22000095 / 44000192 - 22000095 / 44000192 + (a ^ 2 + b ^ 2 + c ^ 2 + x ^ 2) * (y ^ 2 + ha ^ 2 + hb ^ 2 + hc ^ 2)
+'DualMillion.frozen_fresh_0_22000094' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:588:139: error: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce
+
+R m a : ℝ
+b : 0 < a
+V : R + m = a
+⊢ (R + m) / a + 22001033 / 44002068 = 1 + 22001033 / 44002068
+'DualMillion.frozen_fresh_1_22001032' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:590:139: error: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce
+
+R m a : ℝ
+b : 0 < a
+V : R + m = a
+⊢ (R + m) / a + 22001064 / 44002130 = 1 + 22001064 / 44002130
+'DualMillion.frozen_fresh_1_22001063' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:592:139: error: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce
+
+R m a : ℝ
+b : 0 < a
+V : R + m = a
+⊢ (R + m) / a + 22001095 / 44002192 = 1 + 22001095 / 44002192
+'DualMillion.frozen_fresh_1_22001094' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:595:27: error: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce
+
+a b c x y : ℝ
+ha : a ≤ x * y
+hb : b ≤ x * y
+hc : c ≤ x * y
+⊢ a + b + c ≤ 3 * x * y + 22002033 / 44004068
+'DualMillion.frozen_fresh_2_22002032' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:608:27: error: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce
+
+a b c x y : ℝ
+ha : a ≤ x * y
+hb : b ≤ x * y
+hc : c ≤ x * y
+⊢ a + b + c ≤ 3 * x * y + 22002064 / 44004130
+'DualMillion.frozen_fresh_2_22002063' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:621:27: error: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce
+
+a b c x y : ℝ
+ha : a ≤ x * y
+hb : b ≤ x * y
+hc : c ≤ x * y
+⊢ a + b + c ≤ 3 * x * y + 22002095 / 44004192
+'DualMillion.frozen_fresh_2_22002094' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:633:160: error: Application type mismatch: The argument
+  mul_le_mul_of_nonneg_right h2 hv
+has type
+  v * K ≤ K * K
+but is expected to have type
+  s * v ≤ s * K + 22003033 / 44006068
+in the application
+  LE.le.trans h1 (mul_le_mul_of_nonneg_right h2 hv)
+'DualMillion.frozen_fresh_3_22003032' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:635:160: error: Application type mismatch: The argument
+  mul_le_mul_of_nonneg_right h2 hv
+has type
+  v * K ≤ K * K
+but is expected to have type
+  s * v ≤ s * K + 22003064 / 44006130
+in the application
+  LE.le.trans h1 (mul_le_mul_of_nonneg_right h2 hv)
+'DualMillion.frozen_fresh_3_22003063' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:637:160: error: Application type mismatch: The argument
+  mul_le_mul_of_nonneg_right h2 hv
+has type
+  v * K ≤ K * K
+but is expected to have type
+  s * v ≤ s * K + 22003095 / 44006192
+in the application
+  LE.le.trans h1 (mul_le_mul_of_nonneg_right h2 hv)
+'DualMillion.frozen_fresh_3_22003094' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:639:137: error: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce
+
+g s v : ℝ
+K : 0 < v
+hs : g * v ≤ s
+⊢ g ≤ s / v + 22004033 / 44008068
+'DualMillion.frozen_fresh_4_22004032' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:641:137: error: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce
+
+g s v : ℝ
+K : 0 < v
+hs : g * v ≤ s
+⊢ g ≤ s / v + 22004064 / 44008130
+'DualMillion.frozen_fresh_4_22004063' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:643:137: error: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce
+
+g s v : ℝ
+K : 0 < v
+hs : g * v ≤ s
+⊢ g ≤ s / v + 22004095 / 44008192
+'DualMillion.frozen_fresh_4_22004094' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:645:141: error: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce
+
+K v : ℝ
+c : K + v = 1
+e : v ≤ 22005033 / 44010068
+⊢ 1 - 22005033 / 44010068 ≤ K
+'DualMillion.frozen_fresh_5_22005032' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:647:141: error: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce
+
+K v : ℝ
+c : K + v = 1
+e : v ≤ 22005064 / 44010130
+⊢ 1 - 22005064 / 44010130 ≤ K
+'DualMillion.frozen_fresh_5_22005063' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:649:141: error: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce
+
+K v : ℝ
+c : K + v = 1
+e : v ≤ 22005095 / 44010192
+⊢ 1 - 22005095 / 44010192 ≤ K
+'DualMillion.frozen_fresh_5_22005094' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:651:116: error: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce
+
+g : ℝ
+s : g = -g
+⊢ g + 22006033 / 44012068 = 22006033 / 44012068
+'DualMillion.frozen_fresh_6_22006032' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:653:116: error: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce
+
+g : ℝ
+s : g = -g
+⊢ g + 22006064 / 44012130 = 22006064 / 44012130
+'DualMillion.frozen_fresh_6_22006063' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:655:116: error: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce
+
+g : ℝ
+s : g = -g
+⊢ g + 22006095 / 44012192 = 22006095 / 44012192
+'DualMillion.frozen_fresh_6_22006094' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:657:180: error: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce
+
+g s v K : ℝ
+hs : 0 < v
+hv : 0 ≤ K
+h1 : (g + 1) * s * v ≤ K
+⊢ (g + 1) * s ≤ K / v + 22007033 / 44014068
+'DualMillion.frozen_fresh_7_22007032' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:659:180: error: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce
+
+g s v K : ℝ
+hs : 0 < v
+hv : 0 ≤ K
+h1 : (g + 1) * s * v ≤ K
+⊢ (g + 1) * s ≤ K / v + 22007064 / 44014130
+'DualMillion.frozen_fresh_7_22007063' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:661:180: error: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce
+
+g s v K : ℝ
+hs : 0 < v
+hv : 0 ≤ K
+h1 : (g + 1) * s * v ≤ K
+⊢ (g + 1) * s ≤ K / v + 22007095 / 44014192
+'DualMillion.frozen_fresh_7_22007094' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:663:146: error: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce
+
+g s : ℝ
+v : g ≤ s
+K : s < 22008033 / 44016068
+⊢ g < 22008033 / 44016068
+'DualMillion.frozen_fresh_8_22008032' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:665:146: error: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce
+
+g s : ℝ
+v : g ≤ s
+K : s < 22008064 / 44016130
+⊢ g < 22008064 / 44016130
+'DualMillion.frozen_fresh_8_22008063' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:667:146: error: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce
+
+g s : ℝ
+v : g ≤ s
+K : s < 22008095 / 44016192
+⊢ g < 22008095 / 44016192
+'DualMillion.frozen_fresh_8_22008094' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:669:152: error: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce
+
+g s v : ℝ
+K : g ≤ s
+hs : s ≤ v
+⊢ g + 22009033 / 44018068 ≤ v + 22009033 / 44018068
+'DualMillion.frozen_fresh_9_22009032' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:671:152: error: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce
+
+g s v : ℝ
+K : g ≤ s
+hs : s ≤ v
+⊢ g + 22009064 / 44018130 ≤ v + 22009064 / 44018130
+'DualMillion.frozen_fresh_9_22009063' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:673:152: error: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce
+
+g s v : ℝ
+K : g ≤ s
+hs : s ≤ v
+⊢ g + 22009095 / 44018192 ≤ v + 22009095 / 44018192
+'DualMillion.frozen_fresh_9_22009094' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:676:27: error: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce
+
+a b c x : ℝ
+y : 0 ≤ a
+ha : 0 ≤ b
+hb : 0 ≤ c
+hc : 0 ≤ x
+⊢ 0 ≤ a * c ^ 2 + b * x ^ 2 + 22010033 / 44020068
+'DualMillion.frozen_fresh_10_22010032' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:689:27: error: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce
+
+a b c x : ℝ
+y : 0 ≤ a
+ha : 0 ≤ b
+hb : 0 ≤ c
+hc : 0 ≤ x
+⊢ 0 ≤ a * c ^ 2 + b * x ^ 2 + 22010064 / 44020130
+'DualMillion.frozen_fresh_10_22010063' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:702:27: error: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce
+
+a b c x : ℝ
+y : 0 ≤ a
+ha : 0 ≤ b
+hb : 0 ≤ c
+hc : 0 ≤ x
+⊢ 0 ≤ a * c ^ 2 + b * x ^ 2 + 22010095 / 44020192
+'DualMillion.frozen_fresh_10_22010094' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:714:173: error(lean.invalidField): Invalid field `trans`: The environment does not contain `Real.trans`, so it is not possible to project the field `trans` from an expression
+  h1
+of type `ℝ`
+'DualMillion.frozen_fresh_11_22011032' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:716:173: error(lean.invalidField): Invalid field `trans`: The environment does not contain `Real.trans`, so it is not possible to project the field `trans` from an expression
+  h1
+of type `ℝ`
+'DualMillion.frozen_fresh_11_22011063' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:718:173: error(lean.invalidField): Invalid field `trans`: The environment does not contain `Real.trans`, so it is not possible to project the field `trans` from an expression
+  h1
+of type `ℝ`
+'DualMillion.frozen_fresh_11_22011094' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:720:137: error: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce
+
+g s v K : ℝ
+hs : K = 1
+⊢ v * K - g * s + 22012033 / 44024068 = v - g * s + 22012033 / 44024068
+'DualMillion.frozen_fresh_12_22012032' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:722:137: error: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce
+
+g s v K : ℝ
+hs : K = 1
+⊢ v * K - g * s + 22012064 / 44024130 = v - g * s + 22012064 / 44024130
+'DualMillion.frozen_fresh_12_22012063' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:724:137: error: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce
+
+g s v K : ℝ
+hs : K = 1
+⊢ v * K - g * s + 22012095 / 44024192 = v - g * s + 22012095 / 44024192
+'DualMillion.frozen_fresh_12_22012094' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:726:159: error: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce
+
+g s v K : ℝ
+hs : g = v
+hv : s = v
+⊢ K * g + (1 - K) * s + 22013033 / 44026068 = v + 22013033 / 44026068
+'DualMillion.frozen_fresh_13_22013032' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:728:159: error: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce
+
+g s v K : ℝ
+hs : g = v
+hv : s = v
+⊢ K * g + (1 - K) * s + 22013064 / 44026130 = v + 22013064 / 44026130
+'DualMillion.frozen_fresh_13_22013063' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:730:159: error: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce
+
+g s v K : ℝ
+hs : g = v
+hv : s = v
+⊢ K * g + (1 - K) * s + 22013095 / 44026192 = v + 22013095 / 44026192
+'DualMillion.frozen_fresh_13_22013094' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:732:119: error: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce
+
+R m a : ℝ
+b : 0 ≤ a
+V : |R| ≤ m
+⊢ |R| * a ≤ m * a + 22014033 / 44028068
+'DualMillion.frozen_fresh_14_22014032' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:734:119: error: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce
+
+R m a : ℝ
+b : 0 ≤ a
+V : |R| ≤ m
+⊢ |R| * a ≤ m * a + 22014064 / 44028130
+'DualMillion.frozen_fresh_14_22014063' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:736:119: error: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce
+
+R m a : ℝ
+b : 0 ≤ a
+V : |R| ≤ m
+⊢ |R| * a ≤ m * a + 22014095 / 44028192
+'DualMillion.frozen_fresh_14_22014094' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:738:169: error: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce
+
+N e s C : ℝ
+hN : 0 < e
+he : s * e ≤ N
+hs : N ≤ C
+⊢ s ≤ C / e + 22015033 / 44030068
+'DualMillion.frozen_fresh_15_22015032' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:740:169: error: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce
+
+N e s C : ℝ
+hN : 0 < e
+he : s * e ≤ N
+hs : N ≤ C
+⊢ s ≤ C / e + 22015064 / 44030130
+'DualMillion.frozen_fresh_15_22015063' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:742:169: error: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce
+
+N e s C : ℝ
+hN : 0 < e
+he : s * e ≤ N
+hs : N ≤ C
+⊢ s ≤ C / e + 22015095 / 44030192
+'DualMillion.frozen_fresh_15_22015094' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:747:24: error: linarith failed to find a contradiction
+case h2
+a b c x : ℝ
+y : 0 ≤ a
+ha : 0 ≤ b
+hb : a ≤ b
+hc : c ≤ x
+hdet : 0 ≤ c
+haz : a = 0
+a✝ : 0 < c
+⊢ False
+failed
+<stdin>:749:40: error: Application type mismatch: The argument
+  y
+has type
+  0 ≤ a
+of sort `Prop` but is expected to have type
+  ?m.96
+of sort `Type ?u.87` in the application
+  sq_nonneg y
+<stdin>:750:42: error: Application type mismatch: The argument
+  haz
+has type
+  ¬a = 0
+but is expected to have type
+  b ≠ 0
+in the application
+  Ne.symm haz
+<stdin>:751:30: error: Application type mismatch: The argument
+  y
+has type
+  0 ≤ a
+of sort `Prop` but is expected to have type
+  ℝ
+of sort `Type` in the application
+  c * y
+'DualMillion.frozen_fresh_16_22016032' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:760:24: error: linarith failed to find a contradiction
+case h2
+a b c x : ℝ
+y : 0 ≤ a
+ha : 0 ≤ b
+hb : a ≤ b
+hc : c ≤ x
+hdet : 0 ≤ c
+haz : a = 0
+a✝ : 0 < c
+⊢ False
+failed
+<stdin>:762:40: error: Application type mismatch: The argument
+  y
+has type
+  0 ≤ a
+of sort `Prop` but is expected to have type
+  ?m.96
+of sort `Type ?u.87` in the application
+  sq_nonneg y
+<stdin>:763:42: error: Application type mismatch: The argument
+  haz
+has type
+  ¬a = 0
+but is expected to have type
+  b ≠ 0
+in the application
+  Ne.symm haz
+<stdin>:764:30: error: Application type mismatch: The argument
+  y
+has type
+  0 ≤ a
+of sort `Prop` but is expected to have type
+  ℝ
+of sort `Type` in the application
+  c * y
+'DualMillion.frozen_fresh_16_22016063' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:773:24: error: linarith failed to find a contradiction
+case h2
+a b c x : ℝ
+y : 0 ≤ a
+ha : 0 ≤ b
+hb : a ≤ b
+hc : c ≤ x
+hdet : 0 ≤ c
+haz : a = 0
+a✝ : 0 < c
+⊢ False
+failed
+<stdin>:775:40: error: Application type mismatch: The argument
+  y
+has type
+  0 ≤ a
+of sort `Prop` but is expected to have type
+  ?m.96
+of sort `Type ?u.87` in the application
+  sq_nonneg y
+<stdin>:776:42: error: Application type mismatch: The argument
+  haz
+has type
+  ¬a = 0
+but is expected to have type
+  b ≠ 0
+in the application
+  Ne.symm haz
+<stdin>:777:30: error: Application type mismatch: The argument
+  y
+has type
+  0 ≤ a
+of sort `Prop` but is expected to have type
+  ℝ
+of sort `Type` in the application
+  c * y
+'DualMillion.frozen_fresh_16_22016094' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:783:175: error: linarith failed to find a contradiction
+K v c e he : ℝ
+h1 : 0 ≤ v
+h2 : 0 < he
+⊢ False
+failed
+'DualMillion.frozen_fresh_17_22017032' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:785:175: error: linarith failed to find a contradiction
+K v c e he : ℝ
+h1 : 0 ≤ v
+h2 : 0 < he
+⊢ False
+failed
+'DualMillion.frozen_fresh_17_22017063' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:787:175: error: linarith failed to find a contradiction
+K v c e he : ℝ
+h1 : 0 ≤ v
+h2 : 0 < he
+⊢ False
+failed
+'DualMillion.frozen_fresh_17_22017094' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:789:182: error: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce
+
+R K T U : ℝ
+V : 0 < T
+hK : K * T ≤ R
+hp : R ≤ U
+⊢ K ≤ U / T + 22018033 / 44036068
+'DualMillion.frozen_fresh_18_22018032' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:791:182: error: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce
+
+R K T U : ℝ
+V : 0 < T
+hK : K * T ≤ R
+hp : R ≤ U
+⊢ K ≤ U / T + 22018064 / 44036130
+'DualMillion.frozen_fresh_18_22018063' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:793:182: error: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce
+
+R K T U : ℝ
+V : 0 < T
+hK : K * T ≤ R
+hp : R ≤ U
+⊢ K ≤ U / T + 22018095 / 44036192
+'DualMillion.frozen_fresh_18_22018094' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:795:277: error: linarith failed to find a contradiction
+K v c e he h1 : ℝ
+h2 : 0 ≤ he
+⊢ False
+failed
+'DualMillion.frozen_fresh_19_22019032' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:797:277: error: linarith failed to find a contradiction
+K v c e he h1 : ℝ
+h2 : 0 ≤ he
+⊢ False
+failed
+'DualMillion.frozen_fresh_19_22019063' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:799:277: error: linarith failed to find a contradiction
+K v c e he h1 : ℝ
+h2 : 0 ≤ he
+⊢ False
+failed
+'DualMillion.frozen_fresh_19_22019094' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+

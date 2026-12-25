@@ -1,0 +1,362 @@
+[
+  {
+    "name": "fresh_0_22000032",
+    "statement": "∀ a b c d u v x y:ℝ, (a*u-b*v-c*x-d*y)^2+(a*v+b*u+c*y-d*x)^2+(a*x-b*y+c*u+d*v)^2+(a*y+b*x-c*v+d*u)^2= (22000033/44000068:ℝ) - (22000033/44000068:ℝ) + (a^2+b^2+c^2+d^2)*(u^2+v^2+x^2+y^2)",
+    "n": 22000032,
+    "branch": "teacher_dispatch"
+  },
+  {
+    "name": "fresh_0_22000063",
+    "statement": "∀ a b c d u v x y:ℝ, (a*u-b*v-c*x-d*y)^2+(a*v+b*u+c*y-d*x)^2+(a*x-b*y+c*u+d*v)^2+(a*y+b*x-c*v+d*u)^2= (22000064/44000130:ℝ) - (22000064/44000130:ℝ) + (a^2+b^2+c^2+d^2)*(u^2+v^2+x^2+y^2)",
+    "n": 22000063,
+    "branch": "teacher_dispatch"
+  },
+  {
+    "name": "fresh_0_22000094",
+    "statement": "∀ a b c d u v x y:ℝ, (a*u-b*v-c*x-d*y)^2+(a*v+b*u+c*y-d*x)^2+(a*x-b*y+c*u+d*v)^2+(a*y+b*x-c*v+d*u)^2= (22000095/44000192:ℝ) - (22000095/44000192:ℝ) + (a^2+b^2+c^2+d^2)*(u^2+v^2+x^2+y^2)",
+    "n": 22000094,
+    "branch": "teacher_dispatch"
+  },
+  {
+    "name": "fresh_1_22001032",
+    "statement": "∀ A B T :ℝ,0<T  →  A+B=T  →  (A+B)/T+(22001033/44002068:ℝ)=1+(22001033/44002068:ℝ)",
+    "n": 22001032,
+    "branch": "teacher_dispatch"
+  },
+  {
+    "name": "fresh_1_22001063",
+    "statement": "∀ A B T :ℝ,0<T  →  A+B=T  →  (A+B)/T+(22001064/44002130:ℝ)=1+(22001064/44002130:ℝ)",
+    "n": 22001063,
+    "branch": "teacher_dispatch"
+  },
+  {
+    "name": "fresh_1_22001094",
+    "statement": "∀ A B T :ℝ,0<T  →  A+B=T  →  (A+B)/T+(22001095/44002192:ℝ)=1+(22001095/44002192:ℝ)",
+    "n": 22001094,
+    "branch": "teacher_dispatch"
+  },
+  {
+    "name": "fresh_2_22002032",
+    "statement": "∀ x y z C β:ℝ,x≤C*β  →  y≤C*β  →  z≤C*β  →  x+y+z≤3*C*β+(22002033/44004068:ℝ)",
+    "n": 22002032,
+    "branch": "teacher_dispatch"
+  },
+  {
+    "name": "fresh_2_22002063",
+    "statement": "∀ x y z C β:ℝ,x≤C*β  →  y≤C*β  →  z≤C*β  →  x+y+z≤3*C*β+(22002064/44004130:ℝ)",
+    "n": 22002063,
+    "branch": "teacher_dispatch"
+  },
+  {
+    "name": "fresh_2_22002094",
+    "statement": "∀ x y z C β:ℝ,x≤C*β  →  y≤C*β  →  z≤C*β  →  x+y+z≤3*C*β+(22002095/44004192:ℝ)",
+    "n": 22002094,
+    "branch": "teacher_dispatch"
+  },
+  {
+    "name": "fresh_3_22003032",
+    "statement": "∀ g σ u E:ℝ,0≤σ  →  0≤E  →  g^2≤σ*u  →  u≤E  →  g^2≤σ*E+(22003033/44006068:ℝ)",
+    "n": 22003032,
+    "branch": "teacher_dispatch"
+  },
+  {
+    "name": "fresh_3_22003063",
+    "statement": "∀ g σ u E:ℝ,0≤σ  →  0≤E  →  g^2≤σ*u  →  u≤E  →  g^2≤σ*E+(22003064/44006130:ℝ)",
+    "n": 22003063,
+    "branch": "teacher_dispatch"
+  },
+  {
+    "name": "fresh_3_22003094",
+    "statement": "∀ g σ u E:ℝ,0≤σ  →  0≤E  →  g^2≤σ*u  →  u≤E  →  g^2≤σ*E+(22003095/44006192:ℝ)",
+    "n": 22003094,
+    "branch": "teacher_dispatch"
+  },
+  {
+    "name": "fresh_4_22004032",
+    "statement": "∀ tail energy R:ℝ,0<R  →  tail*R≤energy  →  tail≤energy/R+(22004033/44008068:ℝ)",
+    "n": 22004032,
+    "branch": "teacher_dispatch"
+  },
+  {
+    "name": "fresh_4_22004063",
+    "statement": "∀ tail energy R:ℝ,0<R  →  tail*R≤energy  →  tail≤energy/R+(22004064/44008130:ℝ)",
+    "n": 22004063,
+    "branch": "teacher_dispatch"
+  },
+  {
+    "name": "fresh_4_22004094",
+    "statement": "∀ tail energy R:ℝ,0<R  →  tail*R≤energy  →  tail≤energy/R+(22004095/44008192:ℝ)",
+    "n": 22004094,
+    "branch": "teacher_dispatch"
+  },
+  {
+    "name": "fresh_5_22005032",
+    "statement": "∀ proj err:ℝ,proj+err=1  →  err≤(22005033/44010068:ℝ)  →  1-(22005033/44010068:ℝ)≤proj",
+    "n": 22005032,
+    "branch": "teacher_dispatch"
+  },
+  {
+    "name": "fresh_5_22005063",
+    "statement": "∀ proj err:ℝ,proj+err=1  →  err≤(22005064/44010130:ℝ)  →  1-(22005064/44010130:ℝ)≤proj",
+    "n": 22005063,
+    "branch": "teacher_dispatch"
+  },
+  {
+    "name": "fresh_5_22005094",
+    "statement": "∀ proj err:ℝ,proj+err=1  →  err≤(22005095/44010192:ℝ)  →  1-(22005095/44010192:ℝ)≤proj",
+    "n": 22005094,
+    "branch": "teacher_dispatch"
+  },
+  {
+    "name": "fresh_6_22006032",
+    "statement": "∀ ip :ℝ,ip=-ip  →  ip+(22006033/44012068:ℝ)=(22006033/44012068:ℝ)",
+    "n": 22006032,
+    "branch": "teacher_dispatch"
+  },
+  {
+    "name": "fresh_6_22006063",
+    "statement": "∀ ip :ℝ,ip=-ip  →  ip+(22006064/44012130:ℝ)=(22006064/44012130:ℝ)",
+    "n": 22006063,
+    "branch": "teacher_dispatch"
+  },
+  {
+    "name": "fresh_6_22006094",
+    "statement": "∀ ip :ℝ,ip=-ip  →  ip+(22006095/44012192:ℝ)=(22006095/44012192:ℝ)",
+    "n": 22006094,
+    "branch": "teacher_dispatch"
+  },
+  {
+    "name": "fresh_7_22007032",
+    "statement": "∀ k lam norm energy :ℝ,0<norm  →  0≤energy  →  (k+1)*lam*norm≤energy  →  (k+1)*lam≤energy/norm+(22007033/44014068:ℝ)",
+    "n": 22007032,
+    "branch": "teacher_dispatch"
+  },
+  {
+    "name": "fresh_7_22007063",
+    "statement": "∀ k lam norm energy :ℝ,0<norm  →  0≤energy  →  (k+1)*lam*norm≤energy  →  (k+1)*lam≤energy/norm+(22007064/44014130:ℝ)",
+    "n": 22007063,
+    "branch": "teacher_dispatch"
+  },
+  {
+    "name": "fresh_7_22007094",
+    "statement": "∀ k lam norm energy :ℝ,0<norm  →  0≤energy  →  (k+1)*lam*norm≤energy  →  (k+1)*lam≤energy/norm+(22007095/44014192:ℝ)",
+    "n": 22007094,
+    "branch": "teacher_dispatch"
+  },
+  {
+    "name": "fresh_8_22008032",
+    "statement": "∀ overlap cap:ℝ,overlap≤cap  →  cap<(22008033/44016068:ℝ)  →  overlap<(22008033/44016068:ℝ)",
+    "n": 22008032,
+    "branch": "teacher_dispatch"
+  },
+  {
+    "name": "fresh_8_22008063",
+    "statement": "∀ overlap cap:ℝ,overlap≤cap  →  cap<(22008064/44016130:ℝ)  →  overlap<(22008064/44016130:ℝ)",
+    "n": 22008063,
+    "branch": "teacher_dispatch"
+  },
+  {
+    "name": "fresh_8_22008094",
+    "statement": "∀ overlap cap:ℝ,overlap≤cap  →  cap<(22008095/44016192:ℝ)  →  overlap<(22008095/44016192:ℝ)",
+    "n": 22008094,
+    "branch": "teacher_dispatch"
+  },
+  {
+    "name": "fresh_9_22009032",
+    "statement": "∀ dist error δ:ℝ,dist≤error  →  error≤δ  →  dist+(22009033/44018068:ℝ)≤δ+(22009033/44018068:ℝ)",
+    "n": 22009032,
+    "branch": "teacher_dispatch"
+  },
+  {
+    "name": "fresh_9_22009063",
+    "statement": "∀ dist error δ:ℝ,dist≤error  →  error≤δ  →  dist+(22009064/44018130:ℝ)≤δ+(22009064/44018130:ℝ)",
+    "n": 22009063,
+    "branch": "teacher_dispatch"
+  },
+  {
+    "name": "fresh_9_22009094",
+    "statement": "∀ dist error δ:ℝ,dist≤error  →  error≤δ  →  dist+(22009095/44018192:ℝ)≤δ+(22009095/44018192:ℝ)",
+    "n": 22009094,
+    "branch": "teacher_dispatch"
+  },
+  {
+    "name": "fresh_10_22010032",
+    "statement": "∀ r s p t:ℝ,0≤r  →  0≤s  →  0≤p  →  0≤t  →  0≤r*p^2+s*t^2+(22010033/44020068:ℝ)",
+    "n": 22010032,
+    "branch": "teacher_dispatch"
+  },
+  {
+    "name": "fresh_10_22010063",
+    "statement": "∀ r s p t:ℝ,0≤r  →  0≤s  →  0≤p  →  0≤t  →  0≤r*p^2+s*t^2+(22010064/44020130:ℝ)",
+    "n": 22010063,
+    "branch": "teacher_dispatch"
+  },
+  {
+    "name": "fresh_10_22010094",
+    "statement": "∀ r s p t:ℝ,0≤r  →  0≤s  →  0≤p  →  0≤t  →  0≤r*p^2+s*t^2+(22010095/44020192:ℝ)",
+    "n": 22010094,
+    "branch": "teacher_dispatch"
+  },
+  {
+    "name": "fresh_11_22011032",
+    "statement": "∀ a b c d u v x y:ℝ,a*u-b*v-c*x-d*y+(22011033/44022068:ℝ)=u*a-v*b-x*c-y*d+(22011033/44022068:ℝ)",
+    "n": 22011032,
+    "branch": "teacher_dispatch"
+  },
+  {
+    "name": "fresh_11_22011063",
+    "statement": "∀ a b c d u v x y:ℝ,a*u-b*v-c*x-d*y+(22011064/44022130:ℝ)=u*a-v*b-x*c-y*d+(22011064/44022130:ℝ)",
+    "n": 22011063,
+    "branch": "teacher_dispatch"
+  },
+  {
+    "name": "fresh_11_22011094",
+    "statement": "∀ a b c d u v x y:ℝ,a*u-b*v-c*x-d*y+(22011095/44022192:ℝ)=u*a-v*b-x*c-y*d+(22011095/44022192:ℝ)",
+    "n": 22011094,
+    "branch": "teacher_dispatch"
+  },
+  {
+    "name": "fresh_12_22012032",
+    "statement": "∀ A B C Z :ℝ,Z=1  →  C*Z-A*B+(22012033/44024068:ℝ)=C-A*B+(22012033/44024068:ℝ)",
+    "n": 22012032,
+    "branch": "teacher_dispatch"
+  },
+  {
+    "name": "fresh_12_22012063",
+    "statement": "∀ A B C Z :ℝ,Z=1  →  C*Z-A*B+(22012064/44024130:ℝ)=C-A*B+(22012064/44024130:ℝ)",
+    "n": 22012063,
+    "branch": "teacher_dispatch"
+  },
+  {
+    "name": "fresh_12_22012094",
+    "statement": "∀ A B C Z :ℝ,Z=1  →  C*Z-A*B+(22012095/44024192:ℝ)=C-A*B+(22012095/44024192:ℝ)",
+    "n": 22012094,
+    "branch": "teacher_dispatch"
+  },
+  {
+    "name": "fresh_13_22013032",
+    "statement": "∀ x y mass θ:ℝ,x=mass  →  y=mass  →  θ*x+(1-θ)*y+(22013033/44026068:ℝ)=mass+(22013033/44026068:ℝ)",
+    "n": 22013032,
+    "branch": "teacher_dispatch"
+  },
+  {
+    "name": "fresh_13_22013063",
+    "statement": "∀ x y mass θ:ℝ,x=mass  →  y=mass  →  θ*x+(1-θ)*y+(22013064/44026130:ℝ)=mass+(22013064/44026130:ℝ)",
+    "n": 22013063,
+    "branch": "teacher_dispatch"
+  },
+  {
+    "name": "fresh_13_22013094",
+    "statement": "∀ x y mass θ:ℝ,x=mass  →  y=mass  →  θ*x+(1-θ)*y+(22013095/44026192:ℝ)=mass+(22013095/44026192:ℝ)",
+    "n": 22013094,
+    "branch": "teacher_dispatch"
+  },
+  {
+    "name": "fresh_14_22014032",
+    "statement": "∀ c A w:ℝ,0≤w  →  |c|≤A  →  |c| * w≤A*w+(22014033/44028068:ℝ)",
+    "n": 22014032,
+    "branch": "teacher_dispatch"
+  },
+  {
+    "name": "fresh_14_22014063",
+    "statement": "∀ c A w:ℝ,0≤w  →  |c|≤A  →  |c| * w≤A*w+(22014064/44028130:ℝ)",
+    "n": 22014063,
+    "branch": "teacher_dispatch"
+  },
+  {
+    "name": "fresh_14_22014094",
+    "statement": "∀ c A w:ℝ,0≤w  →  |c|≤A  →  |c| * w≤A*w+(22014095/44028192:ℝ)",
+    "n": 22014094,
+    "branch": "teacher_dispatch"
+  },
+  {
+    "name": "fresh_15_22015032",
+    "statement": "∀ psum overlap n cap:ℝ,0<overlap  →  n*overlap≤psum  →  psum≤cap  →  n≤cap/overlap+(22015033/44030068:ℝ)",
+    "n": 22015032,
+    "branch": "teacher_dispatch"
+  },
+  {
+    "name": "fresh_15_22015063",
+    "statement": "∀ psum overlap n cap:ℝ,0<overlap  →  n*overlap≤psum  →  psum≤cap  →  n≤cap/overlap+(22015064/44030130:ℝ)",
+    "n": 22015063,
+    "branch": "teacher_dispatch"
+  },
+  {
+    "name": "fresh_15_22015094",
+    "statement": "∀ psum overlap n cap:ℝ,0<overlap  →  n*overlap≤psum  →  psum≤cap  →  n≤cap/overlap+(22015095/44030192:ℝ)",
+    "n": 22015094,
+    "branch": "teacher_dispatch"
+  },
+  {
+    "name": "fresh_16_22016032",
+    "statement": "∀ r s x y:ℝ,0≤r  →  0≤s  →  r≤s  →  x≤y  →  0≤x  →  r*x≤s*y+(22016033/44032068:ℝ)",
+    "n": 22016032,
+    "branch": "teacher_dispatch"
+  },
+  {
+    "name": "fresh_16_22016063",
+    "statement": "∀ r s x y:ℝ,0≤r  →  0≤s  →  r≤s  →  x≤y  →  0≤x  →  r*x≤s*y+(22016064/44032130:ℝ)",
+    "n": 22016063,
+    "branch": "teacher_dispatch"
+  },
+  {
+    "name": "fresh_16_22016094",
+    "statement": "∀ r s x y:ℝ,0≤r  →  0≤s  →  r≤s  →  x≤y  →  0≤x  →  r*x≤s*y+(22016095/44032192:ℝ)",
+    "n": 22016094,
+    "branch": "teacher_dispatch"
+  },
+  {
+    "name": "fresh_17_22017032",
+    "statement": "∀ K CAT loc β L:ℝ,0≤CAT  →  0<L  →  K≤CAT*loc  →  loc≤2304*β^2/L  →  K≤CAT*(2304*β^2/L)+(22017033/44034068:ℝ)",
+    "n": 22017032,
+    "branch": "teacher_dispatch"
+  },
+  {
+    "name": "fresh_17_22017063",
+    "statement": "∀ K CAT loc β L:ℝ,0≤CAT  →  0<L  →  K≤CAT*loc  →  loc≤2304*β^2/L  →  K≤CAT*(2304*β^2/L)+(22017064/44034130:ℝ)",
+    "n": 22017063,
+    "branch": "teacher_dispatch"
+  },
+  {
+    "name": "fresh_17_22017094",
+    "statement": "∀ K CAT loc β L:ℝ,0≤CAT  →  0<L  →  K≤CAT*loc  →  loc≤2304*β^2/L  →  K≤CAT*(2304*β^2/L)+(22017095/44034192:ℝ)",
+    "n": 22017094,
+    "branch": "teacher_dispatch"
+  },
+  {
+    "name": "fresh_18_22018032",
+    "statement": "∀ cov weight factor bound:ℝ,0<factor  →  weight*factor≤cov  →  cov≤bound  →  weight≤bound/factor+(22018033/44036068:ℝ)",
+    "n": 22018032,
+    "branch": "teacher_dispatch"
+  },
+  {
+    "name": "fresh_18_22018063",
+    "statement": "∀ cov weight factor bound:ℝ,0<factor  →  weight*factor≤cov  →  cov≤bound  →  weight≤bound/factor+(22018064/44036130:ℝ)",
+    "n": 22018063,
+    "branch": "teacher_dispatch"
+  },
+  {
+    "name": "fresh_18_22018094",
+    "statement": "∀ cov weight factor bound:ℝ,0<factor  →  weight*factor≤cov  →  cov≤bound  →  weight≤bound/factor+(22018095/44036192:ℝ)",
+    "n": 22018094,
+    "branch": "teacher_dispatch"
+  },
+  {
+    "name": "fresh_19_22019032",
+    "statement": "∀ limitEnergy sampleEnergy limitNorm sampleNorm m ε:ℝ,0≤m  →  0≤ε  →  m*sampleNorm≤sampleEnergy  →  sampleEnergy≤limitEnergy+ε  →  limitNorm≤sampleNorm+ε  →  m*limitNorm≤limitEnergy+(m+1)*ε+(22019033/44038068:ℝ)",
+    "n": 22019032,
+    "branch": "teacher_dispatch"
+  },
+  {
+    "name": "fresh_19_22019063",
+    "statement": "∀ limitEnergy sampleEnergy limitNorm sampleNorm m ε:ℝ,0≤m  →  0≤ε  →  m*sampleNorm≤sampleEnergy  →  sampleEnergy≤limitEnergy+ε  →  limitNorm≤sampleNorm+ε  →  m*limitNorm≤limitEnergy+(m+1)*ε+(22019064/44038130:ℝ)",
+    "n": 22019063,
+    "branch": "teacher_dispatch"
+  },
+  {
+    "name": "fresh_19_22019094",
+    "statement": "∀ limitEnergy sampleEnergy limitNorm sampleNorm m ε:ℝ,0≤m  →  0≤ε  →  m*sampleNorm≤sampleEnergy  →  sampleEnergy≤limitEnergy+ε  →  limitNorm≤sampleNorm+ε  →  m*limitNorm≤limitEnergy+(m+1)*ε+(22019095/44038192:ℝ)",
+    "n": 22019094,
+    "branch": "teacher_dispatch"
+  }
+]

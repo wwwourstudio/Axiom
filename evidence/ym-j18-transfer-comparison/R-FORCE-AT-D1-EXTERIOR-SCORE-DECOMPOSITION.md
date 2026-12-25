@@ -2,7 +2,7 @@
 
 Author: Uncle Ted.
 
-**Provenance:** saved immutable checkpoint SHA 835165a7088de4a6236f6bb8d33e7ccd11458e2a3d8f59a9ea30bdeeb4f89d81, model-selected next compatible rank 2, action 116 (D8 conditional force class), score 7.970780884679449; prior action 101 excluded. This is human-frozen action registry and learned proxy routing, not free-form autonomous proof generation. Worker-authored independent analytic result. Inherited actual path amplification and support-limited force estimate: e1e463f, evidence/ym-thin-path-score-variance/CONDITIONAL-ROW-OSCILLATION-FORCE.md.
+**Provenance:** saved immutable checkpoint SHA 835165a7088de4a6236f6bb8d33e7ccd11458e2a3d8f59a9ea30bdeeb4f89d81, model-selected next compatible rank 2, action 116 (D8 conditional force class), score 7.970780884679449; prior action 101 excluded. Exact directive trace: Axiom commit 5c8e8b8393d4c4de116a378a6dd6a97396cd3eca, `evidence/neo-wilson-backward-20-million-v1/red_doubled_directives.json`. This is human-frozen action registry and learned proxy routing, not free-form autonomous proof generation. Worker-authored independent analytic result. Inherited actual path amplification and support-limited force estimate: e1e463f, evidence/ym-thin-path-score-variance/CONDITIONAL-ROW-OSCILLATION-FORCE.md.
 
 **Status:** exact new volume-uniform bound for *within-selected-fiber* fluctuations of collective force and exact reduction to residual exterior mean-force covariance. Does not prove residual uniform covariance, full force-class AT or actual mass gap. No new native Lean compilation.
 

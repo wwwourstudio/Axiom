@@ -1,0 +1,57 @@
+{
+  "version": 9,
+  "scope": "Checked v7 conditional reductions narrow FORCE to necessary actual unpinned local conditional moment field covariance. This is only a necessary subgate, not sufficient CT/direct gauge-mean score estimate. Fixed existing proxy family cannot distinguish proof alternatives; other three problem statements and all six compatible course links unchanged. No new native measured learner state or training.",
+  "prior_registry_commit": "4f3b22b0709e5d35d8f6260a5d2f0a53d1e81907",
+  "original_red_target_registry_commit": "30abe2f318a81ff5d610c79ac3de74abaf3125cb",
+  "teacher_checkpoint_sha256": "6283fb56115887e94f116c4ee466210d65c328b6c4e03137c5150f39cfa2bc18",
+  "learner_checkpoint_sha256": "f44abf5f5316212319b29ec4b4dd5a94c5402cb421235d035180d81ddb1373e9",
+  "learner_state_source_commit": "2cd361dcab8f9048ff0757e708a8ef9351de2509",
+  "state_rule": "Latest observed after-course6 actual learner state (2/6 confirmed), exact saved clone checkpoint and state record. No additional learner updates or manual score adjustment.",
+  "decision": "Evaluate existing teacher all 18 course scores on exact updated measured state, group the six frozen eligible course IDs by their mapped problem. Problem score = max mean predicted native calibration acceptance of its eligible courses. Select highest-scored open problem; ties lexicographic packet ID. No positive-improvement gate per owner's correction. These scores are conditional learner proxy scores, not chances of solving physical problems. Issue exact actual_red problem statement ONLY, no technique or proof body.",
+  "problems": [
+    {
+      "id": "R-THICK-RECOVERY",
+      "statement": "Reduced gauge-invariant thick observation must detect actual full low states uniformly in cutoff/volume, retaining winding sectors; finite full mesh already huge.",
+      "eligible_course_ids": [
+        13
+      ]
+    },
+    {
+      "id": "R-FORCE-AT",
+      "statement": "For actual unpinned weak-coupling Wilson exterior ν, prove the summable spatial covariance of the genuine local conditional variance fields of separated exterior links: m_i=E_ν[W_i²|ξ_{≠i}] for the gauge-invariant local Ward mark W_i, or v_i=E_ν[r_i²|ξ_{≠i}] for the centered actual plaquette-trace innovation r_i. Writing g_i=W_i or r_i, Q_i=E_ν[g_i²|ξ_{≠i}], A_i=ω(U_i,U_i), C=ω(U_i,U_j) with coarse enlarged actual support labels U_i, prove |Cov_ν(Q_i,Q_j)| ≤ 4 K_L⁴ ||g_i||∞² ||g_j||∞² [A_i A_j C+(A_i+A_j) C²+C³], fixed s>3 in ω(U,W)=Σ_{x∈U,y∈W}(1+d_coarse(x,y))^(−s), K_L independent of volume and with cutoff tolerances C_0 K_L δ≤1/2, K_L² B² ε^(g0−2)=o(1); or a comparably strong actual summable bound. If obtainable, extend to actual connected cumulants of these moment fields.",
+      "eligible_course_ids": [
+        12,
+        17
+      ],
+      "remaining_target_scope": "Necessary subgate of all-order CT, not sufficient to infer CT, pinned direct collective covariance or physical gap. ν actual unpinned exterior marginal of pure full Wilson law (not arbitrary pinned model). Independent sites separated so no actual local factor spans two chosen sites and each mark depends on its own link plus common remainder only; enlarged fixed local Markov halo U_i includes designated plaquette and outside staple arguments. W_i=ρ^{-1}div_i(ρ∇_i f_i) for chosen smooth normalized exterior trace f_i; ||W_i||∞=O(1+β); r_i=f_i−E[f_i|ξ_{≠i}]. Actual κ_ν(g_i,g_i,g_j,g_j)=Cov_ν(Q_i,Q_j); nonconstant variance not evidence of long-range order. General repeated-pair identity κ_ν(g_1,g_1,...,g_m,g_m)=κ_ν(Q_1,...,Q_m), weighted duplicate count τ_{2m}=2^(2m−2) τ_m ∏_i(w_ii+Σ_{j≠i}w_ij), w_ij=ω(U_i,U_j), τ_m=Σ_tree∏ w_ij. Thus necessary bound K_L^(2m)∏||g_i||∞² τ_{2m}; fixed singleton/bounded-halo labels summable row gives exponential per-pair constant C_s K_L² with mark norm squares. These are full CT consequences, not proof of CT from this one family. Existing conditional independent fiber tree bound and actual dynamic instantaneous merger tree geometry accepted; outer-marginal CT on generated conditional mean/moment marks and time-integrable all-order localized relaxation remain higher red. Actual microscopic unresummed absolute activity route obstruction does not refute CT or resummation. Retain inherited δ, B, ε, g0 from v7, weak β→∞ logarithmic regime. No method prescribed."
+    },
+    {
+      "id": "R-MARKED-TRANSPORT",
+      "statement": "Actual weak-coupling matching-scale normalized marked source transport and double-source localization, including generated interactions and large fields. No unmarked RG inference.",
+      "eligible_course_ids": [
+        14,
+        16
+      ]
+    },
+    {
+      "id": "R-HIDDEN-CENTER",
+      "statement": "Actual full periodic center/winding hidden sectors need independent low-mode detection or positive physical threshold. Twist trace identity alone insufficient.",
+      "eligible_course_ids": [
+        15
+      ]
+    }
+  ],
+  "prior_problem_registry_commit": "97d6575134b34c869258565aa268c55d40b7068a",
+  "accepted_partial_proof_refs": [
+    "c6c07d015af6b86b5adfe77633f08ff88c090155",
+    "aa80a067e1c23b9d02af7cbc977650e30779d935",
+    "dcb2bdeefce80de79c1af621f3203d8d4408b078",
+    "8b3d344775a7622189bdf46b940b59d050fe5364",
+    "2011bfab6bd23a3c553759db31468e555826fdc2",
+    "36e65024699d7b68c568a52441aeb4a3744d99ac",
+    "c47e5f82ff9723f579db3aa8b7382b6f1757c8ff",
+    "b752b9462c11779f261490843e5c72de2472b5ec"
+  ],
+  "problem_statement_provenance": "Exact necessary two-pair tree sum from dcb2bde §4b, checked 8b3d344; Ward m_i from 2011bfab §4-5 audited 36e6502; m-pair weighted duplicate formula c47e5f82 §4 audited b752b946; CT cutoff tolerances remain from v7 registry. No invented model technique label.",
+  "diagnostic_only": "b479f4eab21702a9279c01ead01aa636da2a182c: 1M indexed finite arithmetic diagnostics, 260664 bounds hold/739336 designed counterexamples, 100 holdouts, zero model updates and zero native Lean proof labels; not measured learner feedback."
+}

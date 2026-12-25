@@ -1,0 +1,27 @@
+layer 0 name=metal1  min_length=400.00 dir=0
+layer 1 name=metal2  min_length=400.00 dir=1
+layer 2 name=metal3  min_length=400.00 dir=0
+layer 3 name=metal4  min_length=400.00 dir=1
+layer 4 name=metal5  min_length=400.00 dir=0
+layer 5 name=metal6  min_length=400.00 dir=1
+layer 6 name=metal7  min_length=400.00 dir=0
+layer 7 name=metal8  min_length=400.00 dir=1
+layer 8 name=metal9  min_length=400.00 dir=0
+layer 9 name=metal10  min_length=400.00 dir=1
+Num nets = 136120
+Grid Graph Size (x, y, z)= 428 x 428 x 10
+Layer = 1, layer_overflows = 158104.353386, overflow cost = 790521.766931
+Layer = 2, layer_overflows = 24990.757805, overflow cost = 915475.555954
+Layer = 3, layer_overflows = 34284.468515, overflow cost = 1086897.898526
+Layer = 4, layer_overflows = 23545.588149, overflow cost = 1204625.839271
+Layer = 5, layer_overflows = 17586.065603, overflow cost = 1292556.167286
+Layer = 6, layer_overflows = 73848.793274, overflow cost = 1661800.133654
+Layer = 7, layer_overflows = 69780.459084, overflow cost = 2010702.429075
+Layer = 8, layer_overflows = 112264.295980, overflow cost = 2572023.908975
+Layer = 9, layer_overflows = 75884.263898, overflow cost = 2951445.228465
+Number of open nets : 0
+Number of incompleted nets : 0
+wirelength cost 10633663.7271
+via cost 3701304.0000
+overflow cost 2951445.2285
+total cost 17286412.9556

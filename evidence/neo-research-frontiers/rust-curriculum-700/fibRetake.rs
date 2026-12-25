@@ -1,0 +1,2 @@
+fn solve(input:&str)->String{let Ok(n)=input.trim().parse::<usize>()else{return "invalid".into()};if n>100{return "invalid".into()}let(mut a,mut b)=(0u128,1u128);let mut out=Vec::new();for _ in 0..n{out.push(a.to_string());let Some(c)=a.checked_add(b)else{return "invalid".into()};a=b;b=c;}out.join(" ")}
+#[test] fn original(){assert_eq!(solve("6"),"0 1 1 2 3 5");}

@@ -1,0 +1,7 @@
+round=4 policy=2 seed=20261302 incumbent_overflowed_nets=69215 incumbent_disconnected=0
+pass=1 evaluations=250000 accepted=3704 total_overflow=498836 max_overflow=48
+evaluations=250000 unchanged_proposals=70754 rejected_before_scoring=10974 corridor_scored=135825 maze_scored=81555 trunk_scored=32620 accepted=3704 corridor_accepted=233 maze_accepted=3128 trunk_accepted=343 total_overflow=498836 max_overflow=48 wirelength=7544408 disconnected_nets=0 overflowed_nets=68090 cleared_nets=2263 newly_overflowed_nets=1138 overloaded_edges=81877 zero_capacity_edges_used=170
+
+real	0m8.143s
+user	0m7.645s
+sys	0m0.489s

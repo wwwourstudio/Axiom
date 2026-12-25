@@ -40,3 +40,5 @@ SHA-256:
 - Generator: `de9f1a3ec1197db992ac3feccd3b3e6a5fb35d68040cc2c0faaf077bf03807a8`.
 
 Large raw files stay local; this is reproducibility evidence, not a pretrained model claim.
+
+Local archive: lossless deterministic gzip (`gzip -n -c`), 4,608,732 bytes, SHA-256 `d00dd73756da5b345250cdbc619469e30fe3f65eb67f2eeee4fc2a1473b71b33`. Decompressed bytes were explicitly compared with the 15,006,280-byte original CSV, which was retained. No raw notes were uploaded.

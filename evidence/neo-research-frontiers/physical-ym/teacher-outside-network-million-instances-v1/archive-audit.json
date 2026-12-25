@@ -1,0 +1,451 @@
+{
+  "all_numeric_ordinal_features_strictly_distinct": true,
+  "heldout": {
+    "first_examples": {
+      "gauge_cycle|bound_holds": {
+        "checker": {
+          "bound_denominator": "4",
+          "bound_numerator": "4004",
+          "independent_exact_agreement": true,
+          "numeric_denominator": "10201",
+          "numeric_numerator": "1553552",
+          "outcome": "bound_holds",
+          "route": "covariance_energy"
+        },
+        "id": "outside-cov-v1/heldout/8/0",
+        "input": "third neutral spectator cycle with zero leaf contribution finite Z2 gauge-pruned cycle surrogate; mark amplitudes 1001,4, latent weight 4/101; absolute connected coefficient \u2264 amplitude product/4"
+      },
+      "geometric_row|bound_holds": {
+        "checker": {
+          "bound_denominator": "124",
+          "bound_numerator": "128256128",
+          "independent_exact_agreement": true,
+          "numeric_denominator": "19342813113834066795298816",
+          "numeric_numerator": "20006728343612747109606061244416",
+          "outcome": "bound_holds",
+          "route": "covariance_energy"
+        },
+        "id": "outside-cov-v1/heldout/3/0",
+        "input": "one-sided boundary row finite covariance row, mark scale 1001, depth 12, decay 4/128; compare geometric sum tail factor 1"
+      },
+      "latent_rank_one|bound_holds": {
+        "checker": {
+          "bound_denominator": "64",
+          "bound_numerator": "1",
+          "independent_exact_agreement": true,
+          "numeric_denominator": "4206601",
+          "numeric_numerator": "16032",
+          "outcome": "bound_holds",
+          "route": "covariance_energy"
+        },
+        "id": "outside-cov-v1/heldout/1/0",
+        "input": "rank one common exterior latent permuted signed shared latent normalized direction; 1002 disjoint marks amplitude 4/2051; collective variance \u2264 1/64"
+      },
+      "latent_rank_one|counterexample": {
+        "checker": {
+          "bound_denominator": "64",
+          "bound_numerator": "1",
+          "independent_exact_agreement": true,
+          "numeric_denominator": "4243600",
+          "numeric_numerator": "169507",
+          "outcome": "counterexample",
+          "route": "covariance_energy"
+        },
+        "id": "outside-cov-v1/heldout/1/1",
+        "input": "rank one common exterior latent permuted signed shared latent normalized direction; 1003 disjoint marks amplitude 13/2060; collective variance \u2264 1/64"
+      },
+      "outside_network|counterexample": {
+        "checker": {
+          "bound_denominator": "1",
+          "bound_numerator": "64",
+          "independent_exact_agreement": true,
+          "numeric_denominator": "1002",
+          "numeric_numerator": "5014013004",
+          "outcome": "counterexample",
+          "route": "covariance_energy"
+        },
+        "id": "outside-cov-v1/heldout/9/0",
+        "input": "clustered block exterior latent M=1002, mark amplitude 1001, local centered noise 4, block size 5; outside collective covariance \u2264 4 local noise variances"
+      },
+      "pin_average|counterexample": {
+        "checker": {
+          "bound_denominator": "48",
+          "bound_numerator": "24024",
+          "independent_exact_agreement": true,
+          "numeric_denominator": "2",
+          "numeric_numerator": "4004",
+          "outcome": "counterexample",
+          "route": "covariance_energy"
+        },
+        "id": "outside-cov-v1/heldout/7/0",
+        "input": "third independent pin stratum actual finite conditional covariance proxy, amplitudes 1001,4, weights [1, 1, 4]; fixed-pin max \u2264 absolute averaged covariance plus amplitude product/8"
+      },
+      "posterior_balance|bound_holds": {
+        "checker": {
+          "bound_denominator": "8",
+          "bound_numerator": "32032",
+          "independent_exact_agreement": true,
+          "numeric_denominator": "11025",
+          "numeric_numerator": "12940928",
+          "outcome": "bound_holds",
+          "route": "covariance_energy"
+        },
+        "id": "outside-cov-v1/heldout/2/0",
+        "input": "nonuniform prior with balanced pairs; 2002 network marks, residual score gap sqrt(M)*4, posterior weights 4,101; variance \u2264 M*score\u00b2/8"
+      },
+      "posterior_balance|counterexample": {
+        "checker": {
+          "bound_denominator": "8",
+          "bound_numerator": "970904",
+          "independent_exact_agreement": true,
+          "numeric_denominator": "15129",
+          "numeric_numerator": "2157348688",
+          "outcome": "counterexample",
+          "route": "covariance_energy"
+        },
+        "id": "outside-cov-v1/heldout/2/2",
+        "input": "nonuniform prior with balanced pairs; 2006 network marks, residual score gap sqrt(M)*22, posterior weights 22,101; variance \u2264 M*score\u00b2/8"
+      },
+      "shell_row|bound_holds": {
+        "checker": {
+          "bound_denominator": "1",
+          "bound_numerator": "6012006",
+          "independent_exact_agreement": true,
+          "numeric_denominator": "562949953421312",
+          "numeric_numerator": "685643617554382462976",
+          "outcome": "bound_holds",
+          "route": "covariance_energy"
+        },
+        "id": "outside-cov-v1/heldout/4/0",
+        "input": "half shell reflected boundary finite exterior mark shells, amplitude 1001, radius 6, decay 4/256; row sum \u2264 6 amplitudes squared"
+      },
+      "shell_row|counterexample": {
+        "checker": {
+          "bound_denominator": "1",
+          "bound_numerator": "6072216",
+          "independent_exact_agreement": true,
+          "numeric_denominator": "618970019642690137449562112",
+          "numeric_numerator": "4017137470697736111048954213010536",
+          "outcome": "counterexample",
+          "route": "covariance_energy"
+        },
+        "id": "outside-cov-v1/heldout/4/5",
+        "input": "half shell reflected boundary finite exterior mark shells, amplitude 1006, radius 11, decay 49/256; row sum \u2264 6 amplitudes squared"
+      },
+      "signed_pair|bound_holds": {
+        "checker": {
+          "bound_denominator": "4",
+          "bound_numerator": "40200",
+          "independent_exact_agreement": true,
+          "numeric_denominator": "128",
+          "numeric_numerator": "1005000",
+          "outcome": "bound_holds",
+          "route": "covariance_energy"
+        },
+        "id": "outside-cov-v1/heldout/0/4",
+        "input": "center crossing weighted finite sign pair covariance, amplitudes 1005,40, signed likelihood 25/128; bound abs covariance \u2264 amplitude product/4"
+      },
+      "signed_pair|counterexample": {
+        "checker": {
+          "bound_denominator": "4",
+          "bound_numerator": "4004",
+          "independent_exact_agreement": true,
+          "numeric_denominator": "128",
+          "numeric_numerator": "244244",
+          "outcome": "counterexample",
+          "route": "covariance_energy"
+        },
+        "id": "outside-cov-v1/heldout/0/0",
+        "input": "center crossing weighted finite sign pair covariance, amplitudes 1001,4, signed likelihood 61/128; bound abs covariance \u2264 amplitude product/4"
+      },
+      "spectral_high|bound_holds": {
+        "checker": {
+          "bound_denominator": "128",
+          "bound_numerator": "11279",
+          "independent_exact_agreement": true,
+          "numeric_denominator": "128",
+          "numeric_numerator": "264",
+          "outcome": "bound_holds",
+          "route": "covariance_energy"
+        },
+        "id": "outside-cov-v1/heldout/5/0",
+        "input": "interior spectral threshold two-mode spectral projector energy; low=11/128 high=67/128 weights 1001,4 cutoff=66/128; high weighted threshold \u2264 Dirichlet energy"
+      },
+      "total_variance|counterexample": {
+        "checker": {
+          "bound_denominator": "1",
+          "bound_numerator": "980",
+          "independent_exact_agreement": true,
+          "numeric_denominator": "10201",
+          "numeric_numerator": "1555605401",
+          "outcome": "counterexample",
+          "route": "covariance_energy"
+        },
+        "id": "outside-cov-v1/heldout/6/0",
+        "input": "heldout wide variance budget exterior conditional mean law with weight 4/101, outside amplitude 1001, inner independent amplitude 7; total variance \u2264 20 local variance"
+      }
+    },
+    "gzip_sha256": "e0effc5febf814163621a7e1d46f5e20f676d140424661e749ea764bac905358",
+    "inference_and_case_samples_replayed": 100,
+    "integer_comparisons_checked": 100,
+    "ordered_unique_ids": 100,
+    "raw_sha256": "6845fc4598cf9a183d8ad287cbf3f508e97c4009f3455680cda2ec31c063aa47"
+  },
+  "million": {
+    "first_examples": {
+      "gauge_cycle|bound_holds": {
+        "checker": {
+          "bound_denominator": "8",
+          "bound_numerator": "1",
+          "independent_exact_agreement": true,
+          "numeric_denominator": "10201",
+          "numeric_numerator": "100",
+          "outcome": "bound_holds",
+          "route": "covariance_energy"
+        },
+        "id": "outside-cov-v1/8/0/0",
+        "input": "same latent disjoint cycles finite Z2 gauge-pruned cycle surrogate; mark amplitudes 1,1, latent weight 1/101; absolute connected coefficient \u2264 amplitude product/8"
+      },
+      "gauge_cycle|counterexample": {
+        "checker": {
+          "bound_denominator": "8",
+          "bound_numerator": "15",
+          "independent_exact_agreement": true,
+          "numeric_denominator": "10201",
+          "numeric_numerator": "19350",
+          "outcome": "counterexample",
+          "route": "covariance_energy"
+        },
+        "id": "outside-cov-v1/8/0/14",
+        "input": "same latent disjoint cycles finite Z2 gauge-pruned cycle surrogate; mark amplitudes 1,15, latent weight 15/101; absolute connected coefficient \u2264 amplitude product/8"
+      },
+      "geometric_row|bound_holds": {
+        "checker": {
+          "bound_denominator": "126",
+          "bound_numerator": "130",
+          "independent_exact_agreement": true,
+          "numeric_denominator": "16384",
+          "numeric_numerator": "16904",
+          "outcome": "bound_holds",
+          "route": "covariance_energy"
+        },
+        "id": "outside-cov-v1/3/0/1",
+        "input": "two-sided geometric tail majorant finite covariance row, mark scale 1, depth 2, decay 2/128; compare geometric sum tail factor 2"
+      },
+      "geometric_row|counterexample": {
+        "checker": {
+          "bound_denominator": "127",
+          "bound_numerator": "128",
+          "independent_exact_agreement": true,
+          "numeric_denominator": "16384",
+          "numeric_numerator": "16642",
+          "outcome": "counterexample",
+          "route": "covariance_energy"
+        },
+        "id": "outside-cov-v1/3/0/0",
+        "input": "two-sided weakened tail factor finite covariance row, mark scale 1, depth 2, decay 1/128; compare geometric sum tail factor 1"
+      },
+      "latent_rank_one|bound_holds": {
+        "checker": {
+          "bound_denominator": "64",
+          "bound_numerator": "1",
+          "independent_exact_agreement": true,
+          "numeric_denominator": "4194304",
+          "numeric_numerator": "2",
+          "outcome": "bound_holds",
+          "route": "covariance_energy"
+        },
+        "id": "outside-cov-v1/1/0/0",
+        "input": "rank one common exterior latent same sign normalized collective direction; 2 disjoint marks amplitude 1/2048; collective variance \u2264 1/64"
+      },
+      "latent_rank_one|counterexample": {
+        "checker": {
+          "bound_denominator": "64",
+          "bound_numerator": "1",
+          "independent_exact_agreement": true,
+          "numeric_denominator": "4588164",
+          "numeric_numerator": "72200",
+          "outcome": "counterexample",
+          "route": "covariance_energy"
+        },
+        "id": "outside-cov-v1/1/6/94",
+        "input": "rank one common exterior latent same sign normalized collective direction; 8 disjoint marks amplitude 95/2142; collective variance \u2264 1/64"
+      },
+      "outside_network|bound_holds": {
+        "checker": {
+          "bound_denominator": "1",
+          "bound_numerator": "4",
+          "independent_exact_agreement": true,
+          "numeric_denominator": "2",
+          "numeric_numerator": "2",
+          "outcome": "bound_holds",
+          "route": "covariance_energy"
+        },
+        "id": "outside-cov-v1/9/0/0",
+        "input": "independent exterior networks M=2, mark amplitude 1, local centered noise 1, block size 1; outside collective covariance \u2264 4 local noise variances"
+      },
+      "outside_network|counterexample": {
+        "checker": {
+          "bound_denominator": "1",
+          "bound_numerator": "4",
+          "independent_exact_agreement": true,
+          "numeric_denominator": "3",
+          "numeric_numerator": "36",
+          "outcome": "counterexample",
+          "route": "covariance_energy"
+        },
+        "id": "outside-cov-v1/9/1/0",
+        "input": "globally shared exterior latent M=3, mark amplitude 2, local centered noise 1, block size 3; outside collective covariance \u2264 4 local noise variances"
+      },
+      "pin_average|bound_holds": {
+        "checker": {
+          "bound_denominator": "808",
+          "bound_numerator": "978",
+          "independent_exact_agreement": true,
+          "numeric_denominator": "2",
+          "numeric_numerator": "2",
+          "outcome": "bound_holds",
+          "route": "covariance_energy"
+        },
+        "id": "outside-cov-v1/7/0/1",
+        "input": "asymmetric pin average actual finite conditional covariance proxy, amplitudes 1,2, weights [2, 99]; fixed-pin max \u2264 absolute averaged covariance plus amplitude product/8"
+      },
+      "pin_average|counterexample": {
+        "checker": {
+          "bound_denominator": "16",
+          "bound_numerator": "2",
+          "independent_exact_agreement": true,
+          "numeric_denominator": "2",
+          "numeric_numerator": "1",
+          "outcome": "counterexample",
+          "route": "covariance_energy"
+        },
+        "id": "outside-cov-v1/7/0/0",
+        "input": "balanced opposite pin covariance actual finite conditional covariance proxy, amplitudes 1,1, weights [1, 1]; fixed-pin max \u2264 absolute averaged covariance plus amplitude product/8"
+      },
+      "posterior_balance|counterexample": {
+        "checker": {
+          "bound_denominator": "8",
+          "bound_numerator": "2",
+          "independent_exact_agreement": true,
+          "numeric_denominator": "4",
+          "numeric_numerator": "2",
+          "outcome": "counterexample",
+          "route": "covariance_energy"
+        },
+        "id": "outside-cov-v1/2/0/0",
+        "input": "balanced reciprocal pin likelihood pairs; 2 network marks, residual score gap sqrt(M)*1, posterior weights 1,1; variance \u2264 M*score\u00b2/8"
+      },
+      "shell_row|bound_holds": {
+        "checker": {
+          "bound_denominator": "1",
+          "bound_numerator": "4",
+          "independent_exact_agreement": true,
+          "numeric_denominator": "65536",
+          "numeric_numerator": "72290",
+          "outcome": "bound_holds",
+          "route": "covariance_energy"
+        },
+        "id": "outside-cov-v1/4/0/0",
+        "input": "full cubic low budget finite exterior mark shells, amplitude 1, radius 2, decay 1/256; row sum \u2264 4 amplitudes squared"
+      },
+      "shell_row|counterexample": {
+        "checker": {
+          "bound_denominator": "1",
+          "bound_numerator": "4",
+          "independent_exact_agreement": true,
+          "numeric_denominator": "65536",
+          "numeric_numerator": "270466",
+          "outcome": "counterexample",
+          "route": "covariance_energy"
+        },
+        "id": "outside-cov-v1/4/0/22",
+        "input": "full cubic low budget finite exterior mark shells, amplitude 1, radius 2, decay 23/256; row sum \u2264 4 amplitudes squared"
+      },
+      "signed_pair|bound_holds": {
+        "checker": {
+          "bound_denominator": "4",
+          "bound_numerator": "1",
+          "independent_exact_agreement": true,
+          "numeric_denominator": "128",
+          "numeric_numerator": "1",
+          "outcome": "bound_holds",
+          "route": "covariance_energy"
+        },
+        "id": "outside-cov-v1/0/0/0",
+        "input": "positive aligned weighted finite sign pair covariance, amplitudes 1,1, signed likelihood 1/128; bound abs covariance \u2264 amplitude product/4"
+      },
+      "signed_pair|counterexample": {
+        "checker": {
+          "bound_denominator": "4",
+          "bound_numerator": "33",
+          "independent_exact_agreement": true,
+          "numeric_denominator": "128",
+          "numeric_numerator": "1089",
+          "outcome": "counterexample",
+          "route": "covariance_energy"
+        },
+        "id": "outside-cov-v1/0/0/32",
+        "input": "positive aligned weighted finite sign pair covariance, amplitudes 1,33, signed likelihood 33/128; bound abs covariance \u2264 amplitude product/4"
+      },
+      "spectral_high|bound_holds": {
+        "checker": {
+          "bound_denominator": "128",
+          "bound_numerator": "64",
+          "independent_exact_agreement": true,
+          "numeric_denominator": "128",
+          "numeric_numerator": "64",
+          "outcome": "bound_holds",
+          "route": "covariance_energy"
+        },
+        "id": "outside-cov-v1/5/0/0",
+        "input": "valid high eigencut threshold two-mode spectral projector energy; low=0/128 high=64/128 weights 1,1 cutoff=64/128; high weighted threshold \u2264 Dirichlet energy"
+      },
+      "spectral_high|counterexample": {
+        "checker": {
+          "bound_denominator": "128",
+          "bound_numerator": "130",
+          "independent_exact_agreement": true,
+          "numeric_denominator": "128",
+          "numeric_numerator": "134",
+          "outcome": "counterexample",
+          "route": "covariance_energy"
+        },
+        "id": "outside-cov-v1/5/0/1",
+        "input": "overstated high cutoff two-mode spectral projector energy; low=0/128 high=65/128 weights 1,2 cutoff=67/128; high weighted threshold \u2264 Dirichlet energy"
+      },
+      "total_variance|bound_holds": {
+        "checker": {
+          "bound_denominator": "1",
+          "bound_numerator": "2",
+          "independent_exact_agreement": true,
+          "numeric_denominator": "10201",
+          "numeric_numerator": "10601",
+          "outcome": "bound_holds",
+          "route": "covariance_energy"
+        },
+        "id": "outside-cov-v1/6/0/0",
+        "input": "tight local variance multiplier exterior conditional mean law with weight 1/101, outside amplitude 1, inner independent amplitude 1; total variance \u2264 2 local variance"
+      },
+      "total_variance|counterexample": {
+        "checker": {
+          "bound_denominator": "1",
+          "bound_numerator": "2",
+          "independent_exact_agreement": true,
+          "numeric_denominator": "10201",
+          "numeric_numerator": "60889",
+          "outcome": "counterexample",
+          "route": "covariance_energy"
+        },
+        "id": "outside-cov-v1/6/7/1",
+        "input": "tight local variance multiplier exterior conditional mean law with weight 2/101, outside amplitude 8, inner independent amplitude 1; total variance \u2264 2 local variance"
+      }
+    },
+    "gzip_sha256": "06a64fd3783c364a018a47bd0288060ce94a79a11afe134d367c74af81e014d1",
+    "inference_and_case_samples_replayed": 1004,
+    "integer_comparisons_checked": 1000000,
+    "ordered_unique_ids": 1000000,
+    "raw_sha256": "5179c01541adf3c17d6766ba38c413daca7abe3a3b247427e22c30904eb8c1fc"
+  },
+  "verdict": "exact archive audit passed"
+}

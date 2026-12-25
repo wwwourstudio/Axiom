@@ -1,0 +1,158 @@
+{
+  "distinct_instances": 1000000,
+  "feature_cache": "CacheInfo(hits=1000069, misses=31, maxsize=4096, currsize=31)",
+  "heldout": {
+    "count": 100,
+    "gzip_bytes": 9207,
+    "gzip_sha256": "e0effc5febf814163621a7e1d46f5e20f676d140424661e749ea764bac905358",
+    "raw_sha256": "6845fc4598cf9a183d8ad287cbf3f508e97c4009f3455680cda2ec31c063aa47",
+    "seconds": 0.009977579116821289,
+    "stats": {
+      "all": {
+        "action_17": 100,
+        "bound_holds": 44,
+        "counterexample": 56,
+        "global_outside_compatible": 30
+      },
+      "gauge_cycle": {
+        "action_17": 10,
+        "bound_holds": 10
+      },
+      "geometric_row": {
+        "action_17": 10,
+        "bound_holds": 10
+      },
+      "latent_rank_one": {
+        "action_17": 10,
+        "bound_holds": 1,
+        "counterexample": 9
+      },
+      "outside_network": {
+        "action_17": 10,
+        "counterexample": 10
+      },
+      "pin_average": {
+        "action_17": 10,
+        "counterexample": 10
+      },
+      "posterior_balance": {
+        "action_17": 10,
+        "bound_holds": 2,
+        "counterexample": 8
+      },
+      "shell_row": {
+        "action_17": 10,
+        "bound_holds": 5,
+        "counterexample": 5
+      },
+      "signed_pair": {
+        "action_17": 10,
+        "bound_holds": 6,
+        "counterexample": 4
+      },
+      "spectral_high": {
+        "action_17": 10,
+        "bound_holds": 10
+      },
+      "total_variance": {
+        "action_17": 10,
+        "counterexample": 10
+      }
+    }
+  },
+  "million": {
+    "count": 1000000,
+    "gzip_bytes": 58383391,
+    "gzip_sha256": "06a64fd3783c364a018a47bd0288060ce94a79a11afe134d367c74af81e014d1",
+    "raw_sha256": "5179c01541adf3c17d6766ba38c413daca7abe3a3b247427e22c30904eb8c1fc",
+    "seconds": 42.259620666503906,
+    "stats": {
+      "all": {
+        "action_17": 1000000,
+        "bound_holds": 260664,
+        "counterexample": 739336,
+        "global_outside_compatible": 300035
+      },
+      "gauge_cycle": {
+        "action_17": 100000,
+        "bound_holds": 28000,
+        "counterexample": 72000
+      },
+      "geometric_row": {
+        "action_17": 100000,
+        "bound_holds": 50280,
+        "counterexample": 49720
+      },
+      "latent_rank_one": {
+        "action_17": 100000,
+        "bound_holds": 15066,
+        "counterexample": 84934
+      },
+      "outside_network": {
+        "action_17": 100000,
+        "bound_holds": 6042,
+        "counterexample": 93958
+      },
+      "pin_average": {
+        "action_17": 100000,
+        "bound_holds": 12000,
+        "counterexample": 88000
+      },
+      "posterior_balance": {
+        "action_17": 100000,
+        "counterexample": 100000
+      },
+      "shell_row": {
+        "action_17": 100000,
+        "bound_holds": 35504,
+        "counterexample": 64496
+      },
+      "signed_pair": {
+        "action_17": 100000,
+        "bound_holds": 32000,
+        "counterexample": 68000
+      },
+      "spectral_high": {
+        "action_17": 100000,
+        "bound_holds": 80661,
+        "counterexample": 19339
+      },
+      "total_variance": {
+        "action_17": 100000,
+        "bound_holds": 1111,
+        "counterexample": 98889
+      }
+    }
+  },
+  "model_sha256": "f44abf5f5316212319b29ec4b4dd5a94c5402cb421235d035180d81ddb1373e9",
+  "native_lean_proofs": 0,
+  "notes_git_blob": "525eb1c6a48d6a6964a8f7c2bc2d04dd9bfcb3ca",
+  "notes_sha256": "e18a26f6a78e997db5b8df86bb12f7a147ff698c48415f82441485dd822fd8f9",
+  "prereg_sha256": "b7ab2df73ab3b63295a83225ff622c01c454e1d2f19b5441c123a69f14e0ac25",
+  "scope": "One million evaluated logical instances of saved-model selected R-FORCE-AT outside-network covariance problem. All case models are finite conditional algebra or counterexample surrogates; not actual Wilson gauge posterior, Lean theorem proofs, independent LLMs or physical gap.",
+  "teacher_decision": {
+    "problem_id": "R-FORCE-AT",
+    "problem_statement": "Uniform smallness of this collective conditional mean covariance is not proved: the physical exterior may correlate far disjoint networks.",
+    "scope": "Independently choose and test any rigorous method for this exact open problem. Return proof, exact obstruction, or explicitly unresolved result; preserve true physical Wilson law, physical time, gauge quotient, normalization, and assumptions. No proof tactic, intermediate lemma or answer prescribed. No mass-gap claim without independent verification."
+  },
+  "teacher_rank": [
+    [
+      "R-FORCE-AT",
+      0.2811744920025052
+    ],
+    [
+      "R-MARKED-TRANSPORT",
+      0.19179949586774944
+    ],
+    [
+      "R-THICK-RECOVERY",
+      0.09438409469081072
+    ],
+    [
+      "R-HIDDEN-CENTER",
+      0.036901263781222285
+    ]
+  ],
+  "teacher_sha256": "6283fb56115887e94f116c4ee466210d65c328b6c4e03137c5150f39cfa2bc18",
+  "training_updates": 0
+}

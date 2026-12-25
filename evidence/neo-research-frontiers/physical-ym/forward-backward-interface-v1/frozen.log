@@ -1,0 +1,327 @@
+<stdin>:487:5: warning: Variable name `hl` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hl
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+<stdin>:487:32: warning: Variable name `hh` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hh
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+<stdin>:549:151: error: linarith failed to find a contradiction
+a g m ha : ℝ
+h : 0 ≤ m
+⊢ False
+failed
+<stdin>:549:141: error: Application type mismatch: The argument
+  ha
+has type
+  ℝ
+of sort `Type` but is expected to have type
+  0 < ?m.50
+of sort `Prop` in the application
+  le_div_iff₀ ha
+'DualMillion.frozen_holdout_0_19000001' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:551:151: error: linarith failed to find a contradiction
+a g m ha : ℝ
+h : 0 ≤ m
+⊢ False
+failed
+<stdin>:551:141: error: Application type mismatch: The argument
+  ha
+has type
+  ℝ
+of sort `Type` but is expected to have type
+  0 < ?m.50
+of sort `Prop` in the application
+  le_div_iff₀ ha
+'DualMillion.frozen_holdout_0_19000014' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:553:151: error: linarith failed to find a contradiction
+a g m ha : ℝ
+h : 0 ≤ m
+⊢ False
+failed
+<stdin>:553:141: error: Application type mismatch: The argument
+  ha
+has type
+  ℝ
+of sort `Type` but is expected to have type
+  0 < ?m.50
+of sort `Prop` in the application
+  le_div_iff₀ ha
+'DualMillion.frozen_holdout_0_19000027' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:555:142: error: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce
+
+V W : ℝ
+Q : 0 ≤ V
+c : 0 ≤ W
+d : V + W + 19010002 / 57030009 ≤ 2
+⊢ 0 < 2 - V - W ∧ 0 < 2 - V ∧ W / (2 - V) < 1
+'DualMillion.frozen_holdout_1_19010001' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:557:142: error: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce
+
+V W : ℝ
+Q : 0 ≤ V
+c : 0 ≤ W
+d : V + W + 19010015 / 57030048 ≤ 2
+⊢ 0 < 2 - V - W ∧ 0 < 2 - V ∧ W / (2 - V) < 1
+'DualMillion.frozen_holdout_1_19010014' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:559:142: error: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce
+
+V W : ℝ
+Q : 0 ≤ V
+c : 0 ≤ W
+d : V + W + 19010028 / 57030087 ≤ 2
+⊢ 0 < 2 - V - W ∧ 0 < 2 - V ∧ W / (2 - V) < 1
+'DualMillion.frozen_holdout_1_19010027' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:561:221: error: Application type mismatch: The argument
+  h
+has type
+  (w + 19020002 / 57060009) ^ 2 ≤ eig * r
+but is expected to have type
+  ∀ (n : ℕ), ?m.111 * ?m.112 ^ n ≤ ?m.114 * r ^ n
+in the application
+  NeoYMSpectralCurriculum.one_mode_rate ?m.115 hr h
+<stdin>:561:215: error: Application type mismatch: The argument
+  hw
+has type
+  0 ≤ eig
+but is expected to have type
+  0 < ?m.111
+in the application
+  NeoYMSpectralCurriculum.one_mode_rate hw
+'DualMillion.frozen_holdout_2_19020001' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:563:190: error: Application type mismatch: The argument
+  ha
+has type
+  ℝ
+of sort `Type` but is expected to have type
+  0 ≤ ?m.112
+of sort `Prop` in the application
+  mul_nonneg ha
+'DualMillion.frozen_holdout_2_19020014' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:565:241: error: linarith failed to find a contradiction
+a g m ha : ℝ
+h : 0 ≤ g
+⊢ False
+failed
+<stdin>:565:231: error: Application type mismatch: The argument
+  ha
+has type
+  ℝ
+of sort `Type` but is expected to have type
+  0 < ?m.107
+of sort `Prop` in the application
+  le_div_iff₀ ha
+'DualMillion.frozen_holdout_2_19020027' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:567:162: error: linarith failed to find a contradiction
+p α s k hp : ℝ
+ha : 0 ≤ p
+hk : 0 ≤ α
+⊢ False
+failed
+'DualMillion.frozen_holdout_3_19030001' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:569:185: error: failed to synthesize
+  Zero ?m.83
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+'DualMillion.frozen_holdout_3_19030014' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:571:162: error: linarith failed to find a contradiction
+p α s k hp : ℝ
+ha : 0 ≤ p
+hk : 0 ≤ α
+⊢ False
+failed
+'DualMillion.frozen_holdout_3_19030027' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:573:164: error: linarith failed to find a contradiction
+p α s k hp : ℝ
+ha : 0 ≤ α
+hk : p + α < 2
+⊢ False
+failed
+'DualMillion.frozen_holdout_4_19040001' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:575:188: error: linarith failed to find a contradiction
+a b C ha ha1 : ℝ
+hb : 0 ≤ b
+h : a + b < 2
+a✝ : 1 - a ≤ 0
+⊢ False
+failed
+<stdin>:575:213: error: linarith failed to find a contradiction
+a b C ha ha1 : ℝ
+hb : 0 ≤ b
+h : a + b < 2
+a✝ : ?m.97 < (1 - a) * (1 - a)
+⊢ False
+failed
+'DualMillion.frozen_holdout_4_19040014' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:577:164: error: linarith failed to find a contradiction
+p α s k hp : ℝ
+ha : 0 ≤ α
+hk : p + α < 2
+⊢ False
+failed
+'DualMillion.frozen_holdout_4_19040027' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:579:174: error: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce
+
+V W Q : ℝ
+c : 0 ≤ V
+d : 0 < W
+E : Q ≤ 19050002 / 57150009
+hV : 24 * V / W + 19050002 / 57150009 < 2
+⊢ 0 ≤ 24 * V / W ∧ 24 * V / W + Q < 2
+'DualMillion.frozen_holdout_5_19050001' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:581:180: error: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce
+
+V W Q : ℝ
+c : 0 ≤ V
+d : 0 < W
+E : Q ≤ 19050015 / 57150048
+hV : 24 * V / W + 19050015 / 57150048 < 2
+⊢ 0 ≤ 24 * V / W ∧ 24 * V / W + Q < 2
+'DualMillion.frozen_holdout_5_19050014' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:583:174: error: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce
+
+V W Q : ℝ
+c : 0 ≤ V
+d : 0 < W
+E : Q ≤ 19050028 / 57150087
+hV : 24 * V / W + 19050028 / 57150087 < 2
+⊢ 0 ≤ 24 * V / W ∧ 24 * V / W + Q < 2
+'DualMillion.frozen_holdout_5_19050027' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:585:184: error: linarith failed to find a contradiction
+a b C ha ha1 : ℝ
+hb : 0 ≤ a
+h : 0 ≤ b
+a✝ : 1 - a ≤ 0
+⊢ False
+failed
+<stdin>:585:209: error: linarith failed to find a contradiction
+a b C ha ha1 : ℝ
+hb : 0 ≤ a
+h : 0 ≤ b
+a✝ : ?m.86 < (1 - a) * (1 - a)
+⊢ False
+failed
+'DualMillion.frozen_holdout_6_19060001' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:587:184: error: linarith failed to find a contradiction
+a b C ha ha1 : ℝ
+hb : 0 ≤ a
+h : 0 ≤ b
+a✝ : 1 - a ≤ 0
+⊢ False
+failed
+<stdin>:587:209: error: linarith failed to find a contradiction
+a b C ha ha1 : ℝ
+hb : 0 ≤ a
+h : 0 ≤ b
+a✝ : ?m.86 < (1 - a) * (1 - a)
+⊢ False
+failed
+'DualMillion.frozen_holdout_6_19060014' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:589:184: error: linarith failed to find a contradiction
+a b C ha ha1 : ℝ
+hb : 0 ≤ a
+h : 0 ≤ b
+a✝ : 1 - a ≤ 0
+⊢ False
+failed
+<stdin>:589:209: error: linarith failed to find a contradiction
+a b C ha ha1 : ℝ
+hb : 0 ≤ a
+h : 0 ≤ b
+a✝ : ?m.86 < (1 - a) * (1 - a)
+⊢ False
+failed
+'DualMillion.frozen_holdout_6_19060027' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:591:184: error: Application type mismatch: The argument
+  sub_nonneg.mpr (le_of_lt ?m.177)
+has type
+  @OfNat.ofNat ?m.173 0 (@Zero.toOfNat0 ?m.173 SubtractionMonoid.toSubNegZeroMonoid.toNegZeroClass.toZero) ≤
+    ?m.176 - ?m.175
+but is expected to have type
+  @OfNat.ofNat ?m.158 0 (@Zero.toOfNat0 ?m.158 MulZeroClass.toZero) ≤ ?m.161
+in the application
+  mul_nonneg ?m.164 (sub_nonneg.mpr (le_of_lt ?m.177))
+'DualMillion.frozen_holdout_7_19070001' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:593:184: error: Application type mismatch: The argument
+  sub_nonneg.mpr (le_of_lt ?m.177)
+has type
+  @OfNat.ofNat ?m.173 0 (@Zero.toOfNat0 ?m.173 SubtractionMonoid.toSubNegZeroMonoid.toNegZeroClass.toZero) ≤
+    ?m.176 - ?m.175
+but is expected to have type
+  @OfNat.ofNat ?m.158 0 (@Zero.toOfNat0 ?m.158 MulZeroClass.toZero) ≤ ?m.161
+in the application
+  mul_nonneg ?m.164 (sub_nonneg.mpr (le_of_lt ?m.177))
+'DualMillion.frozen_holdout_7_19070014' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:595:184: error: Application type mismatch: The argument
+  sub_nonneg.mpr (le_of_lt ?m.177)
+has type
+  @OfNat.ofNat ?m.173 0 (@Zero.toOfNat0 ?m.173 SubtractionMonoid.toSubNegZeroMonoid.toNegZeroClass.toZero) ≤
+    ?m.176 - ?m.175
+but is expected to have type
+  @OfNat.ofNat ?m.158 0 (@Zero.toOfNat0 ?m.158 MulZeroClass.toZero) ≤ ?m.161
+in the application
+  mul_nonneg ?m.164 (sub_nonneg.mpr (le_of_lt ?m.177))
+'DualMillion.frozen_holdout_7_19070027' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:597:194: error: Application type mismatch: The argument
+  sub_nonneg.mpr (le_of_lt ?m.211)
+has type
+  @OfNat.ofNat ?m.207 0 (@Zero.toOfNat0 ?m.207 SubtractionMonoid.toSubNegZeroMonoid.toNegZeroClass.toZero) ≤
+    ?m.210 - ?m.209
+but is expected to have type
+  @OfNat.ofNat ?m.192 0 (@Zero.toOfNat0 ?m.192 MulZeroClass.toZero) ≤ ?m.195
+in the application
+  mul_nonneg ?m.198 (sub_nonneg.mpr (le_of_lt ?m.211))
+'DualMillion.frozen_holdout_8_19080001' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:599:194: error: Application type mismatch: The argument
+  sub_nonneg.mpr (le_of_lt ?m.211)
+has type
+  @OfNat.ofNat ?m.207 0 (@Zero.toOfNat0 ?m.207 SubtractionMonoid.toSubNegZeroMonoid.toNegZeroClass.toZero) ≤
+    ?m.210 - ?m.209
+but is expected to have type
+  @OfNat.ofNat ?m.192 0 (@Zero.toOfNat0 ?m.192 MulZeroClass.toZero) ≤ ?m.195
+in the application
+  mul_nonneg ?m.198 (sub_nonneg.mpr (le_of_lt ?m.211))
+'DualMillion.frozen_holdout_8_19080014' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:601:194: error: linarith failed to find a contradiction
+a b C ha : ℝ
+ha1 : 1 ≤ a
+hb : 0 ≤ b
+h : 0 ≤ C
+a✝ : 1 - a ≤ 0
+⊢ False
+failed
+<stdin>:601:219: error: linarith failed to find a contradiction
+a b C ha : ℝ
+ha1 : 1 ≤ a
+hb : 0 ≤ b
+h : 0 ≤ C
+a✝ : ?m.196 < (1 - a) * (1 - a)
+⊢ False
+failed
+'DualMillion.frozen_holdout_8_19080027' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:603:109: error: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce
+
+a : ℝ
+b : 0 ≤ a
+ha : a ≤ 1 - 19090002 / 57270009
+⊢ max a 1 = 1
+'DualMillion.frozen_holdout_9_19090001' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:605:109: error: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce
+
+a : ℝ
+b : 0 ≤ a
+ha : a ≤ 1 - 19090015 / 57270048
+⊢ max a 1 = 1
+'DualMillion.frozen_holdout_9_19090014' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:607:109: error: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce
+
+a : ℝ
+b : 0 ≤ a
+ha : a ≤ 1 - 19090028 / 57270087
+⊢ max a 1 = 1
+'DualMillion.frozen_holdout_9_19090027' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+

@@ -1,0 +1,1446 @@
+{
+  "native_training_count": 1000,
+  "representative_gate": 30,
+  "updates": 400,
+  "parameters": 26532,
+  "base_unchanged": true,
+  "initial_loss": 9.340359263071113,
+  "final_loss": 0.27589074003464115,
+  "checkpoint_sha256": "6f989173c596d18376e796e94a043d6f517b1da7ccafdc73218fa789baee2933",
+  "fresh_scores": {
+    "frozen": 0,
+    "trained": 30
+  },
+  "original_router_score": 6,
+  "fresh_records": [
+    {
+      "name": "holdout_0_19000001",
+      "branch": "meeting",
+      "family": 0,
+      "n": 19000001,
+      "variant": 0,
+      "label": 89,
+      "statement": "∀ K v c e:ℝ,0≤c  →  v+c≤K  →  e=(19000002/57000009:ℝ)  →  v≤K",
+      "mode": "frozen",
+      "selected": 53,
+      "qualified": "DualMillion.frozen_holdout_0_19000001",
+      "line": 549,
+      "action": "intro a g m ha h; exact (le_div_iff₀ ha).2 (by nlinarith)",
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": false
+    },
+    {
+      "name": "holdout_0_19000014",
+      "branch": "meeting",
+      "family": 0,
+      "n": 19000014,
+      "variant": 1,
+      "label": 89,
+      "statement": "∀ K v c e:ℝ,0≤c  →  v+c≤K  →  e=(19000015/57000048:ℝ)  →  v≤K",
+      "mode": "frozen",
+      "selected": 53,
+      "qualified": "DualMillion.frozen_holdout_0_19000014",
+      "line": 551,
+      "action": "intro a g m ha h; exact (le_div_iff₀ ha).2 (by nlinarith)",
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": false
+    },
+    {
+      "name": "holdout_0_19000027",
+      "branch": "meeting",
+      "family": 0,
+      "n": 19000027,
+      "variant": 2,
+      "label": 89,
+      "statement": "∀ K v c e:ℝ,0≤c  →  c+v≤K  →  e=(19000028/57000087:ℝ)  →  v≤K",
+      "mode": "frozen",
+      "selected": 53,
+      "qualified": "DualMillion.frozen_holdout_0_19000027",
+      "line": 553,
+      "action": "intro a g m ha h; exact (le_div_iff₀ ha).2 (by nlinarith)",
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": false
+    },
+    {
+      "name": "holdout_1_19010001",
+      "branch": "meeting",
+      "family": 1,
+      "n": 19010001,
+      "variant": 0,
+      "label": 90,
+      "statement": "∀ R K:ℝ,0≤R  →  0≤K  →  R+K+(19010002/57030009:ℝ)≤2  →  0<2-R-K ∧ 0<2-R ∧ K/(2-R)<1",
+      "mode": "frozen",
+      "selected": 25,
+      "qualified": "DualMillion.frozen_holdout_1_19010001",
+      "line": 555,
+      "action": "intro V W Q c d E hV hQ hd hm hE; constructor; linarith; have hmul := mul_nonneg hd hQ; nlinarith",
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": false
+    },
+    {
+      "name": "holdout_1_19010014",
+      "branch": "meeting",
+      "family": 1,
+      "n": 19010014,
+      "variant": 1,
+      "label": 90,
+      "statement": "∀ R K:ℝ,0≤R  →  0≤K  →  R+K+(19010015/57030048:ℝ)≤2  →  0<2-R-K ∧ 0<2-R ∧ K/(2-R)<1",
+      "mode": "frozen",
+      "selected": 25,
+      "qualified": "DualMillion.frozen_holdout_1_19010014",
+      "line": 557,
+      "action": "intro V W Q c d E hV hQ hd hm hE; constructor; linarith; have hmul := mul_nonneg hd hQ; nlinarith",
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": false
+    },
+    {
+      "name": "holdout_1_19010027",
+      "branch": "meeting",
+      "family": 1,
+      "n": 19010027,
+      "variant": 2,
+      "label": 90,
+      "statement": "∀ R K:ℝ,0≤R  →  0≤K  →  R+K+(19010028/57030087:ℝ)≤2  →  0<2-R-K ∧ 0<2-R ∧ K/(2-R)<1",
+      "mode": "frozen",
+      "selected": 25,
+      "qualified": "DualMillion.frozen_holdout_1_19010027",
+      "line": 559,
+      "action": "intro V W Q c d E hV hQ hd hm hE; constructor; linarith; have hmul := mul_nonneg hd hQ; nlinarith",
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": false
+    },
+    {
+      "name": "holdout_2_19020001",
+      "branch": "meeting",
+      "family": 2,
+      "n": 19020001,
+      "variant": 0,
+      "label": 91,
+      "statement": "∀ g s v K:ℝ,0≤s  →  0≤v  →  (g+(19020002/57060009:ℝ))^2≤s*v  →  s≤K  →  (g+(19020002/57060009:ℝ))^2≤K*v",
+      "mode": "frozen",
+      "selected": 35,
+      "qualified": "DualMillion.frozen_holdout_2_19020001",
+      "line": 561,
+      "action": "intro w eig r C hw hr h; exact NeoYMSpectralCurriculum.one_mode_rate hw hr h",
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": false
+    },
+    {
+      "name": "holdout_2_19020014",
+      "branch": "meeting",
+      "family": 2,
+      "n": 19020014,
+      "variant": 1,
+      "label": 91,
+      "statement": "∀ g s v K:ℝ,0≤s  →  0≤v  →  ((19020015/57060048:ℝ)+g)^2≤s*v  →  s≤K  →  ((19020015/57060048:ℝ)+g)^2≤K*v",
+      "mode": "frozen",
+      "selected": 58,
+      "qualified": "DualMillion.frozen_holdout_2_19020014",
+      "line": 563,
+      "action": "intro a b c ha hb hc; have hh := mul_nonneg ha (sub_nonneg.mpr hb); nlinarith",
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": false
+    },
+    {
+      "name": "holdout_2_19020027",
+      "branch": "meeting",
+      "family": 2,
+      "n": 19020027,
+      "variant": 2,
+      "label": 91,
+      "statement": "∀ g s v K:ℝ,0≤s  →  0≤v  →  (g+(19020028/57060087:ℝ))*(g+(19020028/57060087:ℝ))≤s*v  →  s≤K  →  (g+(19020028/57060087:ℝ))*(g+(19020028/57060087:ℝ))≤K*v",
+      "mode": "frozen",
+      "selected": 53,
+      "qualified": "DualMillion.frozen_holdout_2_19020027",
+      "line": 565,
+      "action": "intro a g m ha h; exact (le_div_iff₀ ha).2 (by nlinarith)",
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": false
+    },
+    {
+      "name": "holdout_3_19030001",
+      "branch": "meeting",
+      "family": 3,
+      "n": 19030001,
+      "variant": 0,
+      "label": 92,
+      "statement": "∀ c k T U V:ℝ,0≤c  →  0≤k  →  T≤(c*k)*U  →  V=T+U  →  T≤((c*k)*V)/(1+c*k)+(19030002/57090009:ℝ)",
+      "mode": "frozen",
+      "selected": 45,
+      "qualified": "DualMillion.frozen_holdout_3_19030001",
+      "line": 567,
+      "action": "intro p α s k hp ha hk; linarith",
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": false
+    },
+    {
+      "name": "holdout_3_19030014",
+      "branch": "meeting",
+      "family": 3,
+      "n": 19030014,
+      "variant": 1,
+      "label": 92,
+      "statement": "∀ c k T U V:ℝ,0≤c  →  0≤k  →  T≤(c*k)*U  →  V=U+T  →  T≤((c*k)*V)/(1+c*k)+(19030015/57090048:ℝ)",
+      "mode": "frozen",
+      "selected": 44,
+      "qualified": "DualMillion.frozen_holdout_3_19030014",
+      "line": 569,
+      "action": "intro l e hl he h; have hx := (lt_div_iff₀ (by positivity)).1 h; nlinarith",
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": false
+    },
+    {
+      "name": "holdout_3_19030027",
+      "branch": "meeting",
+      "family": 3,
+      "n": 19030027,
+      "variant": 2,
+      "label": 92,
+      "statement": "∀ c k T U V:ℝ,0≤c  →  0≤k  →  T≤(c*k)*U  →  T+U=V  →  T≤((c*k)*V)/(1+c*k)+(19030028/57090087:ℝ)",
+      "mode": "frozen",
+      "selected": 45,
+      "qualified": "DualMillion.frozen_holdout_3_19030027",
+      "line": 571,
+      "action": "intro p α s k hp ha hk; linarith",
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": false
+    },
+    {
+      "name": "holdout_4_19040001",
+      "branch": "meeting",
+      "family": 4,
+      "n": 19040001,
+      "variant": 0,
+      "label": 93,
+      "statement": "∀ R K T U V:ℝ,0≤K  →  R+K<2  →  T≤(K/(2-R-K))*U  →  V=T+U  →  T≤(K*V)/(2-R)+(19040002/57120009:ℝ)",
+      "mode": "frozen",
+      "selected": 45,
+      "qualified": "DualMillion.frozen_holdout_4_19040001",
+      "line": 573,
+      "action": "intro p α s k hp ha hk; linarith",
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": false
+    },
+    {
+      "name": "holdout_4_19040014",
+      "branch": "meeting",
+      "family": 4,
+      "n": 19040014,
+      "variant": 1,
+      "label": 93,
+      "statement": "∀ R K T U V:ℝ,0≤K  →  R+K<2  →  T≤(K/(2-R-K))*U  →  V=U+T  →  T≤(K*V)/(2-R)+(19040015/57120048:ℝ)",
+      "mode": "frozen",
+      "selected": 41,
+      "qualified": "DualMillion.frozen_holdout_4_19040014",
+      "line": 575,
+      "action": "intro a b C ha ha1 hb h; exact (le_div_iff₀ (by linarith : 0<1-a)).2 (by nlinarith)",
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": false
+    },
+    {
+      "name": "holdout_4_19040027",
+      "branch": "meeting",
+      "family": 4,
+      "n": 19040027,
+      "variant": 2,
+      "label": 93,
+      "statement": "∀ R K T U V:ℝ,0≤K  →  R+K<2  →  T≤(K/(2-R-K))*U  →  T+U=V  →  T≤(K*V)/(2-R)+(19040028/57120087:ℝ)",
+      "mode": "frozen",
+      "selected": 45,
+      "qualified": "DualMillion.frozen_holdout_4_19040027",
+      "line": 577,
+      "action": "intro p α s k hp ha hk; linarith",
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": false
+    },
+    {
+      "name": "holdout_5_19050001",
+      "branch": "meeting",
+      "family": 5,
+      "n": 19050001,
+      "variant": 0,
+      "label": 94,
+      "statement": "∀ β L K:ℝ,0≤β  →  0<L  →  K≤(19050002/57150009:ℝ)  →  24*β/L+(19050002/57150009:ℝ)<2  →  0≤24*β/L ∧ 24*β/L+K<2",
+      "mode": "frozen",
+      "selected": 25,
+      "qualified": "DualMillion.frozen_holdout_5_19050001",
+      "line": 579,
+      "action": "intro V W Q c d E hV hQ hd hm hE; constructor; linarith; have hmul := mul_nonneg hd hQ; nlinarith",
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": false
+    },
+    {
+      "name": "holdout_5_19050014",
+      "branch": "meeting",
+      "family": 5,
+      "n": 19050014,
+      "variant": 1,
+      "label": 94,
+      "statement": "∀ β L K:ℝ,0≤β  →  0<L  →  K≤(19050015/57150048:ℝ)  →  (24*β)/L+(19050015/57150048:ℝ)<2  →  0≤(24*β)/L ∧ (24*β)/L+K<2",
+      "mode": "frozen",
+      "selected": 25,
+      "qualified": "DualMillion.frozen_holdout_5_19050014",
+      "line": 581,
+      "action": "intro V W Q c d E hV hQ hd hm hE; constructor; linarith; have hmul := mul_nonneg hd hQ; nlinarith",
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": false
+    },
+    {
+      "name": "holdout_5_19050027",
+      "branch": "meeting",
+      "family": 5,
+      "n": 19050027,
+      "variant": 2,
+      "label": 94,
+      "statement": "∀ β L K:ℝ,0≤β  →  0<L  →  K≤(19050028/57150087:ℝ)  →  24*β/L+(19050028/57150087:ℝ)<2  →  0≤24*β/L ∧ 24*β/L+K<2",
+      "mode": "frozen",
+      "selected": 25,
+      "qualified": "DualMillion.frozen_holdout_5_19050027",
+      "line": 583,
+      "action": "intro V W Q c d E hV hQ hd hm hE; constructor; linarith; have hmul := mul_nonneg hd hQ; nlinarith",
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": false
+    },
+    {
+      "name": "holdout_6_19060001",
+      "branch": "meeting",
+      "family": 6,
+      "n": 19060001,
+      "variant": 0,
+      "label": 95,
+      "statement": "∀ R m a b V:ℝ,0≤R  →  0≤m  →  m*R≤a  →  a+(19060002/57180009:ℝ)≤1  →  (1-a)*V≤b  →  V≤b/(1-a)",
+      "mode": "frozen",
+      "selected": 41,
+      "qualified": "DualMillion.frozen_holdout_6_19060001",
+      "line": 585,
+      "action": "intro a b C ha ha1 hb h; exact (le_div_iff₀ (by linarith : 0<1-a)).2 (by nlinarith)",
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": false
+    },
+    {
+      "name": "holdout_6_19060014",
+      "branch": "meeting",
+      "family": 6,
+      "n": 19060014,
+      "variant": 1,
+      "label": 95,
+      "statement": "∀ R m a b V:ℝ,0≤R  →  0≤m  →  m*R≤a  →  a+(19060015/57180048:ℝ)≤1  →  (1-a)*V≤b  →  V≤b/(1-a)",
+      "mode": "frozen",
+      "selected": 41,
+      "qualified": "DualMillion.frozen_holdout_6_19060014",
+      "line": 587,
+      "action": "intro a b C ha ha1 hb h; exact (le_div_iff₀ (by linarith : 0<1-a)).2 (by nlinarith)",
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": false
+    },
+    {
+      "name": "holdout_6_19060027",
+      "branch": "meeting",
+      "family": 6,
+      "n": 19060027,
+      "variant": 2,
+      "label": 95,
+      "statement": "∀ R m a b V:ℝ,0≤R  →  0≤m  →  m*R≤a  →  a+(19060028/57180087:ℝ)≤1  →  (1-a)*V≤b  →  V≤b/(1-a)",
+      "mode": "frozen",
+      "selected": 41,
+      "qualified": "DualMillion.frozen_holdout_6_19060027",
+      "line": 589,
+      "action": "intro a b C ha ha1 hb h; exact (le_div_iff₀ (by linarith : 0<1-a)).2 (by nlinarith)",
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": false
+    },
+    {
+      "name": "holdout_7_19070001",
+      "branch": "meeting",
+      "family": 7,
+      "n": 19070001,
+      "variant": 0,
+      "label": 96,
+      "statement": "∀ a b c x y:ℝ,0≤a  →  0≤b  →  0≤c  →  c^2≤a*b  →  0≤a*x^2+b*y^2-2*c*x*y+(19070002/57210009:ℝ)",
+      "mode": "frozen",
+      "selected": 42,
+      "qualified": "DualMillion.frozen_holdout_7_19070001",
+      "line": 591,
+      "action": "intro a b ha hb h1 h2; have hp := mul_nonneg ha (sub_nonneg.mpr (le_of_lt h2)); nlinarith",
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": false
+    },
+    {
+      "name": "holdout_7_19070014",
+      "branch": "meeting",
+      "family": 7,
+      "n": 19070014,
+      "variant": 1,
+      "label": 96,
+      "statement": "∀ a b c x y:ℝ,0≤a  →  0≤b  →  0≤c  →  c^2≤a*b  →  0≤a*x^2+b*y^2-2*c*x*y+(19070015/57210048:ℝ)",
+      "mode": "frozen",
+      "selected": 42,
+      "qualified": "DualMillion.frozen_holdout_7_19070014",
+      "line": 593,
+      "action": "intro a b ha hb h1 h2; have hp := mul_nonneg ha (sub_nonneg.mpr (le_of_lt h2)); nlinarith",
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": false
+    },
+    {
+      "name": "holdout_7_19070027",
+      "branch": "meeting",
+      "family": 7,
+      "n": 19070027,
+      "variant": 2,
+      "label": 96,
+      "statement": "∀ a b c x y:ℝ,0≤a  →  0≤b  →  0≤c  →  c^2≤a*b  →  0≤b*y^2+a*x^2-2*c*x*y+(19070028/57210087:ℝ)",
+      "mode": "frozen",
+      "selected": 42,
+      "qualified": "DualMillion.frozen_holdout_7_19070027",
+      "line": 595,
+      "action": "intro a b ha hb h1 h2; have hp := mul_nonneg ha (sub_nonneg.mpr (le_of_lt h2)); nlinarith",
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": false
+    },
+    {
+      "name": "holdout_8_19080001",
+      "branch": "meeting",
+      "family": 8,
+      "n": 19080001,
+      "variant": 0,
+      "label": 97,
+      "statement": "∀ N e s C:ℝ,1≤N  →  0≤e  →  0≤s  →  N*s+N*(N-1)*e^2*s^2≤C*N  →  s+(N-1)*e^2*s^2≤C+(19080002/57240009:ℝ)",
+      "mode": "frozen",
+      "selected": 42,
+      "qualified": "DualMillion.frozen_holdout_8_19080001",
+      "line": 597,
+      "action": "intro a b ha hb h1 h2; have hp := mul_nonneg ha (sub_nonneg.mpr (le_of_lt h2)); nlinarith",
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": false
+    },
+    {
+      "name": "holdout_8_19080014",
+      "branch": "meeting",
+      "family": 8,
+      "n": 19080014,
+      "variant": 1,
+      "label": 97,
+      "statement": "∀ N e s C:ℝ,1≤N  →  0≤e  →  0≤s  →  N*(N-1)*e^2*s^2+N*s≤C*N  →  s+(N-1)*e^2*s^2≤C+(19080015/57240048:ℝ)",
+      "mode": "frozen",
+      "selected": 42,
+      "qualified": "DualMillion.frozen_holdout_8_19080014",
+      "line": 599,
+      "action": "intro a b ha hb h1 h2; have hp := mul_nonneg ha (sub_nonneg.mpr (le_of_lt h2)); nlinarith",
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": false
+    },
+    {
+      "name": "holdout_8_19080027",
+      "branch": "meeting",
+      "family": 8,
+      "n": 19080027,
+      "variant": 2,
+      "label": 97,
+      "statement": "∀ N e s C:ℝ,1≤N  →  0≤e  →  0≤s  →  N*(s+(N-1)*e^2*s^2)≤C*N  →  s+(N-1)*e^2*s^2≤C+(19080028/57240087:ℝ)",
+      "mode": "frozen",
+      "selected": 41,
+      "qualified": "DualMillion.frozen_holdout_8_19080027",
+      "line": 601,
+      "action": "intro a b C ha ha1 hb h; exact (le_div_iff₀ (by linarith : 0<1-a)).2 (by nlinarith)",
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": false
+    },
+    {
+      "name": "holdout_9_19090001",
+      "branch": "meeting",
+      "family": 9,
+      "n": 19090001,
+      "variant": 0,
+      "label": 98,
+      "statement": "∀ a:ℝ,0≤a  →  a≤1-(19090002/57270009:ℝ)  →  max a 1=1",
+      "mode": "frozen",
+      "selected": 42,
+      "qualified": "DualMillion.frozen_holdout_9_19090001",
+      "line": 603,
+      "action": "intro a b ha hb h1 h2; have hp := mul_nonneg ha (sub_nonneg.mpr (le_of_lt h2)); nlinarith",
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": false
+    },
+    {
+      "name": "holdout_9_19090014",
+      "branch": "meeting",
+      "family": 9,
+      "n": 19090014,
+      "variant": 1,
+      "label": 98,
+      "statement": "∀ a:ℝ,0≤a  →  a≤1-(19090015/57270048:ℝ)  →  max a 1=1",
+      "mode": "frozen",
+      "selected": 42,
+      "qualified": "DualMillion.frozen_holdout_9_19090014",
+      "line": 605,
+      "action": "intro a b ha hb h1 h2; have hp := mul_nonneg ha (sub_nonneg.mpr (le_of_lt h2)); nlinarith",
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": false
+    },
+    {
+      "name": "holdout_9_19090027",
+      "branch": "meeting",
+      "family": 9,
+      "n": 19090027,
+      "variant": 2,
+      "label": 98,
+      "statement": "∀ a:ℝ,0≤a  →  a≤1-(19090028/57270087:ℝ)  →  max a 1=1",
+      "mode": "frozen",
+      "selected": 42,
+      "qualified": "DualMillion.frozen_holdout_9_19090027",
+      "line": 607,
+      "action": "intro a b ha hb h1 h2; have hp := mul_nonneg ha (sub_nonneg.mpr (le_of_lt h2)); nlinarith",
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": false
+    },
+    {
+      "name": "holdout_0_19000001",
+      "branch": "meeting",
+      "family": 0,
+      "n": 19000001,
+      "variant": 0,
+      "label": 89,
+      "statement": "∀ K v c e:ℝ,0≤c  →  v+c≤K  →  e=(19000002/57000009:ℝ)  →  v≤K",
+      "mode": "trained",
+      "selected": 89,
+      "qualified": "DualMillion.trained_holdout_0_19000001",
+      "line": 549,
+      "action": "intro K v c e he h1 h2; linarith",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "holdout_0_19000014",
+      "branch": "meeting",
+      "family": 0,
+      "n": 19000014,
+      "variant": 1,
+      "label": 89,
+      "statement": "∀ K v c e:ℝ,0≤c  →  v+c≤K  →  e=(19000015/57000048:ℝ)  →  v≤K",
+      "mode": "trained",
+      "selected": 89,
+      "qualified": "DualMillion.trained_holdout_0_19000014",
+      "line": 551,
+      "action": "intro K v c e he h1 h2; linarith",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "holdout_0_19000027",
+      "branch": "meeting",
+      "family": 0,
+      "n": 19000027,
+      "variant": 2,
+      "label": 89,
+      "statement": "∀ K v c e:ℝ,0≤c  →  c+v≤K  →  e=(19000028/57000087:ℝ)  →  v≤K",
+      "mode": "trained",
+      "selected": 89,
+      "qualified": "DualMillion.trained_holdout_0_19000027",
+      "line": 553,
+      "action": "intro K v c e he h1 h2; linarith",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "holdout_1_19010001",
+      "branch": "meeting",
+      "family": 1,
+      "n": 19010001,
+      "variant": 0,
+      "label": 90,
+      "statement": "∀ R K:ℝ,0≤R  →  0≤K  →  R+K+(19010002/57030009:ℝ)≤2  →  0<2-R-K ∧ 0<2-R ∧ K/(2-R)<1",
+      "mode": "trained",
+      "selected": 90,
+      "qualified": "DualMillion.trained_holdout_1_19010001",
+      "line": 555,
+      "action": "intro R K hR hK h; have hpos := (show 0<2-R by linarith); refine ⟨by linarith,hpos,?_⟩; apply (div_lt_iff₀ hpos).2; linarith",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "holdout_1_19010014",
+      "branch": "meeting",
+      "family": 1,
+      "n": 19010014,
+      "variant": 1,
+      "label": 90,
+      "statement": "∀ R K:ℝ,0≤R  →  0≤K  →  R+K+(19010015/57030048:ℝ)≤2  →  0<2-R-K ∧ 0<2-R ∧ K/(2-R)<1",
+      "mode": "trained",
+      "selected": 90,
+      "qualified": "DualMillion.trained_holdout_1_19010014",
+      "line": 557,
+      "action": "intro R K hR hK h; have hpos := (show 0<2-R by linarith); refine ⟨by linarith,hpos,?_⟩; apply (div_lt_iff₀ hpos).2; linarith",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "holdout_1_19010027",
+      "branch": "meeting",
+      "family": 1,
+      "n": 19010027,
+      "variant": 2,
+      "label": 90,
+      "statement": "∀ R K:ℝ,0≤R  →  0≤K  →  R+K+(19010028/57030087:ℝ)≤2  →  0<2-R-K ∧ 0<2-R ∧ K/(2-R)<1",
+      "mode": "trained",
+      "selected": 90,
+      "qualified": "DualMillion.trained_holdout_1_19010027",
+      "line": 559,
+      "action": "intro R K hR hK h; have hpos := (show 0<2-R by linarith); refine ⟨by linarith,hpos,?_⟩; apply (div_lt_iff₀ hpos).2; linarith",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "holdout_2_19020001",
+      "branch": "meeting",
+      "family": 2,
+      "n": 19020001,
+      "variant": 0,
+      "label": 91,
+      "statement": "∀ g s v K:ℝ,0≤s  →  0≤v  →  (g+(19020002/57060009:ℝ))^2≤s*v  →  s≤K  →  (g+(19020002/57060009:ℝ))^2≤K*v",
+      "mode": "trained",
+      "selected": 91,
+      "qualified": "DualMillion.trained_holdout_2_19020001",
+      "line": 561,
+      "action": "intro g s v K hs hv h1 h2; exact h1.trans (mul_le_mul_of_nonneg_right h2 hv)",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "holdout_2_19020014",
+      "branch": "meeting",
+      "family": 2,
+      "n": 19020014,
+      "variant": 1,
+      "label": 91,
+      "statement": "∀ g s v K:ℝ,0≤s  →  0≤v  →  ((19020015/57060048:ℝ)+g)^2≤s*v  →  s≤K  →  ((19020015/57060048:ℝ)+g)^2≤K*v",
+      "mode": "trained",
+      "selected": 91,
+      "qualified": "DualMillion.trained_holdout_2_19020014",
+      "line": 563,
+      "action": "intro g s v K hs hv h1 h2; exact h1.trans (mul_le_mul_of_nonneg_right h2 hv)",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "holdout_2_19020027",
+      "branch": "meeting",
+      "family": 2,
+      "n": 19020027,
+      "variant": 2,
+      "label": 91,
+      "statement": "∀ g s v K:ℝ,0≤s  →  0≤v  →  (g+(19020028/57060087:ℝ))*(g+(19020028/57060087:ℝ))≤s*v  →  s≤K  →  (g+(19020028/57060087:ℝ))*(g+(19020028/57060087:ℝ))≤K*v",
+      "mode": "trained",
+      "selected": 91,
+      "qualified": "DualMillion.trained_holdout_2_19020027",
+      "line": 565,
+      "action": "intro g s v K hs hv h1 h2; exact h1.trans (mul_le_mul_of_nonneg_right h2 hv)",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "holdout_3_19030001",
+      "branch": "meeting",
+      "family": 3,
+      "n": 19030001,
+      "variant": 0,
+      "label": 92,
+      "statement": "∀ c k T U V:ℝ,0≤c  →  0≤k  →  T≤(c*k)*U  →  V=T+U  →  T≤((c*k)*V)/(1+c*k)+(19030002/57090009:ℝ)",
+      "mode": "trained",
+      "selected": 92,
+      "qualified": "DualMillion.trained_holdout_3_19030001",
+      "line": 567,
+      "action": "intro c k T U V hc hk h hv; have hp := add_pos_of_pos_of_nonneg (show (0:ℝ)<1 by norm_num) (mul_nonneg hc hk); have hh := (le_div_iff₀ hp).2 (show T*(1+c*k)≤(c*k)*V by nlinarith); exact hh.trans (by linarith)",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "holdout_3_19030014",
+      "branch": "meeting",
+      "family": 3,
+      "n": 19030014,
+      "variant": 1,
+      "label": 92,
+      "statement": "∀ c k T U V:ℝ,0≤c  →  0≤k  →  T≤(c*k)*U  →  V=U+T  →  T≤((c*k)*V)/(1+c*k)+(19030015/57090048:ℝ)",
+      "mode": "trained",
+      "selected": 92,
+      "qualified": "DualMillion.trained_holdout_3_19030014",
+      "line": 569,
+      "action": "intro c k T U V hc hk h hv; have hp := add_pos_of_pos_of_nonneg (show (0:ℝ)<1 by norm_num) (mul_nonneg hc hk); have hh := (le_div_iff₀ hp).2 (show T*(1+c*k)≤(c*k)*V by nlinarith); exact hh.trans (by linarith)",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "holdout_3_19030027",
+      "branch": "meeting",
+      "family": 3,
+      "n": 19030027,
+      "variant": 2,
+      "label": 92,
+      "statement": "∀ c k T U V:ℝ,0≤c  →  0≤k  →  T≤(c*k)*U  →  T+U=V  →  T≤((c*k)*V)/(1+c*k)+(19030028/57090087:ℝ)",
+      "mode": "trained",
+      "selected": 92,
+      "qualified": "DualMillion.trained_holdout_3_19030027",
+      "line": 571,
+      "action": "intro c k T U V hc hk h hv; have hp := add_pos_of_pos_of_nonneg (show (0:ℝ)<1 by norm_num) (mul_nonneg hc hk); have hh := (le_div_iff₀ hp).2 (show T*(1+c*k)≤(c*k)*V by nlinarith); exact hh.trans (by linarith)",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "holdout_4_19040001",
+      "branch": "meeting",
+      "family": 4,
+      "n": 19040001,
+      "variant": 0,
+      "label": 93,
+      "statement": "∀ R K T U V:ℝ,0≤K  →  R+K<2  →  T≤(K/(2-R-K))*U  →  V=T+U  →  T≤(K*V)/(2-R)+(19040002/57120009:ℝ)",
+      "mode": "trained",
+      "selected": 93,
+      "qualified": "DualMillion.trained_holdout_4_19040001",
+      "line": 573,
+      "action": "intro R K T U V hK hp h hv; have hh := (show 0<2-R-K by linarith); have hpos := (show 0<2-R by linarith); have ht := (le_div_iff₀ hh).1 (show T≤K*U/(2-R-K) by simpa only [div_mul_eq_mul_div] using h); have hh2 := (le_div_iff₀ hpos).2 (show T*(2-R)≤K*V by nlinarith); exact hh2.trans (by linarith)",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "holdout_4_19040014",
+      "branch": "meeting",
+      "family": 4,
+      "n": 19040014,
+      "variant": 1,
+      "label": 93,
+      "statement": "∀ R K T U V:ℝ,0≤K  →  R+K<2  →  T≤(K/(2-R-K))*U  →  V=U+T  →  T≤(K*V)/(2-R)+(19040015/57120048:ℝ)",
+      "mode": "trained",
+      "selected": 93,
+      "qualified": "DualMillion.trained_holdout_4_19040014",
+      "line": 575,
+      "action": "intro R K T U V hK hp h hv; have hh := (show 0<2-R-K by linarith); have hpos := (show 0<2-R by linarith); have ht := (le_div_iff₀ hh).1 (show T≤K*U/(2-R-K) by simpa only [div_mul_eq_mul_div] using h); have hh2 := (le_div_iff₀ hpos).2 (show T*(2-R)≤K*V by nlinarith); exact hh2.trans (by linarith)",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "holdout_4_19040027",
+      "branch": "meeting",
+      "family": 4,
+      "n": 19040027,
+      "variant": 2,
+      "label": 93,
+      "statement": "∀ R K T U V:ℝ,0≤K  →  R+K<2  →  T≤(K/(2-R-K))*U  →  T+U=V  →  T≤(K*V)/(2-R)+(19040028/57120087:ℝ)",
+      "mode": "trained",
+      "selected": 93,
+      "qualified": "DualMillion.trained_holdout_4_19040027",
+      "line": 577,
+      "action": "intro R K T U V hK hp h hv; have hh := (show 0<2-R-K by linarith); have hpos := (show 0<2-R by linarith); have ht := (le_div_iff₀ hh).1 (show T≤K*U/(2-R-K) by simpa only [div_mul_eq_mul_div] using h); have hh2 := (le_div_iff₀ hpos).2 (show T*(2-R)≤K*V by nlinarith); exact hh2.trans (by linarith)",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "holdout_5_19050001",
+      "branch": "meeting",
+      "family": 5,
+      "n": 19050001,
+      "variant": 0,
+      "label": 94,
+      "statement": "∀ β L K:ℝ,0≤β  →  0<L  →  K≤(19050002/57150009:ℝ)  →  24*β/L+(19050002/57150009:ℝ)<2  →  0≤24*β/L ∧ 24*β/L+K<2",
+      "mode": "trained",
+      "selected": 94,
+      "qualified": "DualMillion.trained_holdout_5_19050001",
+      "line": 579,
+      "action": "intro β L K hβ hL hK h; exact ⟨div_nonneg (by positivity) hL.le,by linarith⟩",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "holdout_5_19050014",
+      "branch": "meeting",
+      "family": 5,
+      "n": 19050014,
+      "variant": 1,
+      "label": 94,
+      "statement": "∀ β L K:ℝ,0≤β  →  0<L  →  K≤(19050015/57150048:ℝ)  →  (24*β)/L+(19050015/57150048:ℝ)<2  →  0≤(24*β)/L ∧ (24*β)/L+K<2",
+      "mode": "trained",
+      "selected": 94,
+      "qualified": "DualMillion.trained_holdout_5_19050014",
+      "line": 581,
+      "action": "intro β L K hβ hL hK h; exact ⟨div_nonneg (by positivity) hL.le,by linarith⟩",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "holdout_5_19050027",
+      "branch": "meeting",
+      "family": 5,
+      "n": 19050027,
+      "variant": 2,
+      "label": 94,
+      "statement": "∀ β L K:ℝ,0≤β  →  0<L  →  K≤(19050028/57150087:ℝ)  →  24*β/L+(19050028/57150087:ℝ)<2  →  0≤24*β/L ∧ 24*β/L+K<2",
+      "mode": "trained",
+      "selected": 94,
+      "qualified": "DualMillion.trained_holdout_5_19050027",
+      "line": 583,
+      "action": "intro β L K hβ hL hK h; exact ⟨div_nonneg (by positivity) hL.le,by linarith⟩",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "holdout_6_19060001",
+      "branch": "meeting",
+      "family": 6,
+      "n": 19060001,
+      "variant": 0,
+      "label": 95,
+      "statement": "∀ R m a b V:ℝ,0≤R  →  0≤m  →  m*R≤a  →  a+(19060002/57180009:ℝ)≤1  →  (1-a)*V≤b  →  V≤b/(1-a)",
+      "mode": "trained",
+      "selected": 95,
+      "qualified": "DualMillion.trained_holdout_6_19060001",
+      "line": 585,
+      "action": "intro R m a b V hR hm h1 h2 h3; exact (le_div_iff₀ (show 0<1-a by linarith)).2 (by nlinarith)",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "holdout_6_19060014",
+      "branch": "meeting",
+      "family": 6,
+      "n": 19060014,
+      "variant": 1,
+      "label": 95,
+      "statement": "∀ R m a b V:ℝ,0≤R  →  0≤m  →  m*R≤a  →  a+(19060015/57180048:ℝ)≤1  →  (1-a)*V≤b  →  V≤b/(1-a)",
+      "mode": "trained",
+      "selected": 95,
+      "qualified": "DualMillion.trained_holdout_6_19060014",
+      "line": 587,
+      "action": "intro R m a b V hR hm h1 h2 h3; exact (le_div_iff₀ (show 0<1-a by linarith)).2 (by nlinarith)",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "holdout_6_19060027",
+      "branch": "meeting",
+      "family": 6,
+      "n": 19060027,
+      "variant": 2,
+      "label": 95,
+      "statement": "∀ R m a b V:ℝ,0≤R  →  0≤m  →  m*R≤a  →  a+(19060028/57180087:ℝ)≤1  →  (1-a)*V≤b  →  V≤b/(1-a)",
+      "mode": "trained",
+      "selected": 95,
+      "qualified": "DualMillion.trained_holdout_6_19060027",
+      "line": 589,
+      "action": "intro R m a b V hR hm h1 h2 h3; exact (le_div_iff₀ (show 0<1-a by linarith)).2 (by nlinarith)",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "holdout_7_19070001",
+      "branch": "meeting",
+      "family": 7,
+      "n": 19070001,
+      "variant": 0,
+      "label": 96,
+      "statement": "∀ a b c x y:ℝ,0≤a  →  0≤b  →  0≤c  →  c^2≤a*b  →  0≤a*x^2+b*y^2-2*c*x*y+(19070002/57210009:ℝ)",
+      "mode": "trained",
+      "selected": 96,
+      "qualified": "DualMillion.trained_holdout_7_19070001",
+      "line": 591,
+      "action": "\n  intro a b c x y ha hb hc hdet\n  by_cases haz : a = 0\n  · have hz : c=0 := by nlinarith\n    rw [haz,hz]\n    nlinarith [mul_nonneg hb (sq_nonneg y)]\n  · have hp := lt_of_le_of_ne ha (Ne.symm haz)\n    have hn := sq_nonneg (a*x-c*y)\n    have hm := mul_nonneg (sub_nonneg.mpr hdet) (sq_nonneg y)\n    have hq : 0≤a*(a*x^2+b*y^2-2*c*x*y) := by nlinarith\n    have hh := nonneg_of_mul_nonneg_right hq hp\n    linarith",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "holdout_7_19070014",
+      "branch": "meeting",
+      "family": 7,
+      "n": 19070014,
+      "variant": 1,
+      "label": 96,
+      "statement": "∀ a b c x y:ℝ,0≤a  →  0≤b  →  0≤c  →  c^2≤a*b  →  0≤a*x^2+b*y^2-2*c*x*y+(19070015/57210048:ℝ)",
+      "mode": "trained",
+      "selected": 96,
+      "qualified": "DualMillion.trained_holdout_7_19070014",
+      "line": 604,
+      "action": "\n  intro a b c x y ha hb hc hdet\n  by_cases haz : a = 0\n  · have hz : c=0 := by nlinarith\n    rw [haz,hz]\n    nlinarith [mul_nonneg hb (sq_nonneg y)]\n  · have hp := lt_of_le_of_ne ha (Ne.symm haz)\n    have hn := sq_nonneg (a*x-c*y)\n    have hm := mul_nonneg (sub_nonneg.mpr hdet) (sq_nonneg y)\n    have hq : 0≤a*(a*x^2+b*y^2-2*c*x*y) := by nlinarith\n    have hh := nonneg_of_mul_nonneg_right hq hp\n    linarith",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "holdout_7_19070027",
+      "branch": "meeting",
+      "family": 7,
+      "n": 19070027,
+      "variant": 2,
+      "label": 96,
+      "statement": "∀ a b c x y:ℝ,0≤a  →  0≤b  →  0≤c  →  c^2≤a*b  →  0≤b*y^2+a*x^2-2*c*x*y+(19070028/57210087:ℝ)",
+      "mode": "trained",
+      "selected": 96,
+      "qualified": "DualMillion.trained_holdout_7_19070027",
+      "line": 617,
+      "action": "\n  intro a b c x y ha hb hc hdet\n  by_cases haz : a = 0\n  · have hz : c=0 := by nlinarith\n    rw [haz,hz]\n    nlinarith [mul_nonneg hb (sq_nonneg y)]\n  · have hp := lt_of_le_of_ne ha (Ne.symm haz)\n    have hn := sq_nonneg (a*x-c*y)\n    have hm := mul_nonneg (sub_nonneg.mpr hdet) (sq_nonneg y)\n    have hq : 0≤a*(a*x^2+b*y^2-2*c*x*y) := by nlinarith\n    have hh := nonneg_of_mul_nonneg_right hq hp\n    linarith",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "holdout_8_19080001",
+      "branch": "meeting",
+      "family": 8,
+      "n": 19080001,
+      "variant": 0,
+      "label": 97,
+      "statement": "∀ N e s C:ℝ,1≤N  →  0≤e  →  0≤s  →  N*s+N*(N-1)*e^2*s^2≤C*N  →  s+(N-1)*e^2*s^2≤C+(19080002/57240009:ℝ)",
+      "mode": "trained",
+      "selected": 97,
+      "qualified": "DualMillion.trained_holdout_8_19080001",
+      "line": 630,
+      "action": "intro N e s C hN he hs h; have hpos := (show 0<N by linarith); have hh := le_of_mul_le_mul_right (show (s+(N-1)*e^2*s^2)*N≤C*N by nlinarith) hpos; linarith",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "holdout_8_19080014",
+      "branch": "meeting",
+      "family": 8,
+      "n": 19080014,
+      "variant": 1,
+      "label": 97,
+      "statement": "∀ N e s C:ℝ,1≤N  →  0≤e  →  0≤s  →  N*(N-1)*e^2*s^2+N*s≤C*N  →  s+(N-1)*e^2*s^2≤C+(19080015/57240048:ℝ)",
+      "mode": "trained",
+      "selected": 97,
+      "qualified": "DualMillion.trained_holdout_8_19080014",
+      "line": 632,
+      "action": "intro N e s C hN he hs h; have hpos := (show 0<N by linarith); have hh := le_of_mul_le_mul_right (show (s+(N-1)*e^2*s^2)*N≤C*N by nlinarith) hpos; linarith",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "holdout_8_19080027",
+      "branch": "meeting",
+      "family": 8,
+      "n": 19080027,
+      "variant": 2,
+      "label": 97,
+      "statement": "∀ N e s C:ℝ,1≤N  →  0≤e  →  0≤s  →  N*(s+(N-1)*e^2*s^2)≤C*N  →  s+(N-1)*e^2*s^2≤C+(19080028/57240087:ℝ)",
+      "mode": "trained",
+      "selected": 97,
+      "qualified": "DualMillion.trained_holdout_8_19080027",
+      "line": 634,
+      "action": "intro N e s C hN he hs h; have hpos := (show 0<N by linarith); have hh := le_of_mul_le_mul_right (show (s+(N-1)*e^2*s^2)*N≤C*N by nlinarith) hpos; linarith",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "holdout_9_19090001",
+      "branch": "meeting",
+      "family": 9,
+      "n": 19090001,
+      "variant": 0,
+      "label": 98,
+      "statement": "∀ a:ℝ,0≤a  →  a≤1-(19090002/57270009:ℝ)  →  max a 1=1",
+      "mode": "trained",
+      "selected": 98,
+      "qualified": "DualMillion.trained_holdout_9_19090001",
+      "line": 636,
+      "action": "intro a ha h; exact max_eq_right (by linarith)",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "holdout_9_19090014",
+      "branch": "meeting",
+      "family": 9,
+      "n": 19090014,
+      "variant": 1,
+      "label": 98,
+      "statement": "∀ a:ℝ,0≤a  →  a≤1-(19090015/57270048:ℝ)  →  max a 1=1",
+      "mode": "trained",
+      "selected": 98,
+      "qualified": "DualMillion.trained_holdout_9_19090014",
+      "line": 638,
+      "action": "intro a ha h; exact max_eq_right (by linarith)",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "holdout_9_19090027",
+      "branch": "meeting",
+      "family": 9,
+      "n": 19090027,
+      "variant": 2,
+      "label": 98,
+      "statement": "∀ a:ℝ,0≤a  →  a≤1-(19090028/57270087:ℝ)  →  max a 1=1",
+      "mode": "trained",
+      "selected": 98,
+      "qualified": "DualMillion.trained_holdout_9_19090027",
+      "line": 640,
+      "action": "intro a ha h; exact max_eq_right (by linarith)",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    }
+  ],
+  "original_records": [
+    {
+      "name": "weaken_conductance",
+      "statement": "∀ c d : ℝ, d ≤ c → C.ProjectedConductance K c → C.ProjectedConductance K d",
+      "n": 2001000,
+      "rank": 1,
+      "qualified": "DualMillion.try0_weaken_conductance",
+      "line": 556,
+      "selected": 23,
+      "action": "intro c d hd hc i hm hh; exact (mul_le_mul_of_nonneg_right hd hm.le).trans (hc i hm hh)",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "weaken_conductance",
+      "statement": "∀ c d : ℝ, d ≤ c → C.ProjectedConductance K c → C.ProjectedConductance K d",
+      "n": 2001000,
+      "rank": 2,
+      "qualified": "DualMillion.try1_weaken_conductance",
+      "line": 558,
+      "selected": 6,
+      "action": "intro c d hd hc i hm hh; exact (mul_le_mul_of_nonneg_right hd hm.le).trans (hc i hm hh)",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "minorization_to_half_rate",
+      "statement": "∀ ε : ℝ, 0 < ε → (∀ A : Set I, 0 < cutMass C A → cutMass C A ≤ 1/2 → ε * cutMass C A * (1 - cutMass C A) ≤ cutFlow C K A) → C.ProjectedConductance K (ε / 2)",
+      "n": 2001000,
+      "rank": 1,
+      "qualified": "DualMillion.try0_minorization_to_half_rate",
+      "line": 560,
+      "selected": 23,
+      "action": "intro c d hd hc i hm hh; exact (mul_le_mul_of_nonneg_right hd hm.le).trans (hc i hm hh)",
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": false
+    },
+    {
+      "name": "minorization_to_half_rate",
+      "statement": "∀ ε : ℝ, 0 < ε → (∀ A : Set I, 0 < cutMass C A → cutMass C A ≤ 1/2 → ε * cutMass C A * (1 - cutMass C A) ≤ cutFlow C K A) → C.ProjectedConductance K (ε / 2)",
+      "n": 2001000,
+      "rank": 2,
+      "qualified": "DualMillion.try1_minorization_to_half_rate",
+      "line": 562,
+      "selected": 18,
+      "action": "intro e he h i hm hh; have hp := mul_nonneg (mul_nonneg he.le hm.le) (sub_nonneg.mpr hh); have hf := h i hm hh; simp only [cutMass, cutFlow] at *; nlinarith",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "relative_flow_transfer",
+      "statement": "∀ c δ : ℝ, δ < c → C.ProjectedConductance K0 c → (∀ A : Set I, 0 < cutMass C A → cutMass C A ≤ 1/2 → cutFlow C K0 A - δ * cutMass C A ≤ cutFlow C K A) → 0 < c - δ ∧ C.ProjectedConductance K (c - δ)",
+      "n": 2001000,
+      "rank": 1,
+      "qualified": "DualMillion.try0_relative_flow_transfer",
+      "line": 564,
+      "selected": 19,
+      "action": "intro c d hd hr h; refine ⟨by linarith, ?_⟩; intro i hm hh; have hx := hr i hm hh; have hy := h i hm hh; simp only [cutMass, cutFlow] at *; nlinarith",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "relative_flow_transfer",
+      "statement": "∀ c δ : ℝ, δ < c → C.ProjectedConductance K0 c → (∀ A : Set I, 0 < cutMass C A → cutMass C A ≤ 1/2 → cutFlow C K0 A - δ * cutMass C A ≤ cutFlow C K A) → 0 < c - δ ∧ C.ProjectedConductance K (c - δ)",
+      "n": 2001000,
+      "rank": 2,
+      "qualified": "DualMillion.try1_relative_flow_transfer",
+      "line": 566,
+      "selected": 23,
+      "action": "intro c d hd hc i hm hh; exact (mul_le_mul_of_nonneg_right hd hm.le).trans (hc i hm hh)",
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": false
+    },
+    {
+      "name": "obstructed_cut",
+      "statement": "∀ (c : ℝ) (A : Set I), 0 < cutMass C A → cutMass C A ≤ 1/2 → cutFlow C K A < c * cutMass C A → ¬ C.ProjectedConductance K c",
+      "n": 2001000,
+      "rank": 1,
+      "qualified": "DualMillion.try0_obstructed_cut",
+      "line": 568,
+      "selected": 20,
+      "action": "intro c i hm hh hf hc; have hx := hc i hm hh; simp only [cutMass, cutFlow] at *; exact (not_lt_of_ge hx) hf",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "obstructed_cut",
+      "statement": "∀ (c : ℝ) (A : Set I), 0 < cutMass C A → cutMass C A ≤ 1/2 → cutFlow C K A < c * cutMass C A → ¬ C.ProjectedConductance K c",
+      "n": 2001000,
+      "rank": 2,
+      "qualified": "DualMillion.try1_obstructed_cut",
+      "line": 570,
+      "selected": 22,
+      "action": "intro c i hc hm hh hf h; have hx := h i hm hh; have hp := mul_pos hc hm; simp only [cutMass, cutFlow] at *; nlinarith",
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": false
+    },
+    {
+      "name": "normalized_cut_rate",
+      "statement": "∀ (c : ℝ) (A : Set I), 0 < cutMass C A → cutMass C A ≤ 1/2 → C.ProjectedConductance K c → c ≤ cutFlow C K A / cutMass C A",
+      "n": 2001000,
+      "rank": 1,
+      "qualified": "DualMillion.try0_normalized_cut_rate",
+      "line": 572,
+      "selected": 24,
+      "action": "intro c i hm hh hc; exact (le_div_iff₀ hm).2 (hc i hm hh)",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "normalized_cut_rate",
+      "statement": "∀ (c : ℝ) (A : Set I), 0 < cutMass C A → cutMass C A ≤ 1/2 → C.ProjectedConductance K c → c ≤ cutFlow C K A / cutMass C A",
+      "n": 2001000,
+      "rank": 2,
+      "qualified": "DualMillion.try1_normalized_cut_rate",
+      "line": 574,
+      "selected": 21,
+      "action": "intro c i hm hh hf hc; have hx := (le_div_iff₀ hm).2 (hc i hm hh); simp only [cutMass, cutFlow] at *; exact (not_lt_of_ge hx) hf",
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": false
+    },
+    {
+      "name": "within_coarse_absorption",
+      "statement": "∀ (V W Q c δ E : ℝ), V = W + Q → 0 ≤ Q → 0 ≤ δ → δ < c → c * V ≤ E + δ * W → 0 < c - δ ∧ (c - δ) * V ≤ E",
+      "n": 2001000,
+      "rank": 1,
+      "qualified": "DualMillion.try0_within_coarse_absorption",
+      "line": 576,
+      "selected": 25,
+      "action": "intro V W Q c d E hV hQ hd hm hE; constructor; linarith; have hmul := mul_nonneg hd hQ; nlinarith",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "within_coarse_absorption",
+      "statement": "∀ (V W Q c δ E : ℝ), V = W + Q → 0 ≤ Q → 0 ≤ δ → δ < c → c * V ≤ E + δ * W → 0 < c - δ ∧ (c - δ) * V ≤ E",
+      "n": 2001000,
+      "rank": 2,
+      "qualified": "DualMillion.try1_within_coarse_absorption",
+      "line": 578,
+      "selected": 5,
+      "action": "intro V W Q c d E hV hQ hd hm hE; constructor; linarith; have hmul := mul_nonneg hd hQ; nlinarith",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    }
+  ],
+  "scope": "conditional source-meeting scalar implications not actual M or physical mass gap"
+}

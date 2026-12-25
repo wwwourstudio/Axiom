@@ -1,0 +1,5 @@
+# Forward/backward meeting proof-routing specialist
+
+Author: Uncle Ted.
+
+10 exact known conditional scalar meeting families; 100 new parameterized lessons per family, three structural variants where germane. Representative prereg 30/30; **1,000/1,000 individually native Lean verified** with only standard axioms; all ten batch logs attached. 400 actual SGD updates; preserved entire previous 23,852 scalar specialist, new 26,532-scalar checkpoint SHA-256 6f989173c596d18376e796e94a043d6f517b1da7ccafdc73218fa789baee2933. Mean training loss 9.34036 to 0.275891. Same 30 frozen fresh conditional structural variants ABC frozen 0/30, trained meeting specialist 30/30 at top1. Previously frozen exact six preserved by original metadata router top2 6/6. Only conditional deductions with explicit premises were taught; no empirical pilot label or actual uniform Wilson covariance/score recovery premise was treated as proven. The actual physical M/K/Q_obs, matching J33 hidden complement and continuum remain open. Reproduce using pinned local Lean 4.37.0-rc2 Mathlib objects and prior scripts/checkpoints; no new training scheduled after this bounded run.

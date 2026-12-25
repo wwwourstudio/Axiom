@@ -1,0 +1,2221 @@
+{
+  "note_count": 1000000,
+  "unique_ids_verified": 1000000,
+  "formula_shapes": [
+    "weaken",
+    "minorization",
+    "relative",
+    "obstruction",
+    "normalization",
+    "absorption",
+    "quantified_weaken",
+    "quantified_minorization",
+    "quantified_relative",
+    "quantified_obstruction",
+    "quantified_normalization",
+    "twohop",
+    "finite_sum",
+    "mediator_ratio",
+    "spectral_power",
+    "spectral_eigenweight_sum",
+    "multiscale_relative",
+    "dirichlet_covariance_transfer"
+  ],
+  "family_counts": {
+    "weaken": 55556,
+    "minorization": 55556,
+    "relative": 55556,
+    "obstruction": 55556,
+    "normalization": 55556,
+    "absorption": 55556,
+    "quantified_weaken": 55556,
+    "quantified_minorization": 55556,
+    "quantified_relative": 55556,
+    "quantified_obstruction": 55556,
+    "quantified_normalization": 55555,
+    "twohop": 55555,
+    "finite_sum": 55555,
+    "mediator_ratio": 55555,
+    "spectral_power": 55555,
+    "spectral_eigenweight_sum": 55555,
+    "multiscale_relative": 55555,
+    "dirichlet_covariance_transfer": 55555
+  },
+  "shard_counts": {
+    "0": 125000,
+    "1": 125000,
+    "2": 125000,
+    "3": 125000,
+    "4": 125000,
+    "5": 125000,
+    "6": 125000,
+    "7": 125000
+  },
+  "notes_uncompressed_sha256": "35cb8945ad48b61d63a67e111d651f25af829fcc8a5192eeafd0e58f128c1a98",
+  "compressed_bytes": 50771895,
+  "compressed_sha256": "f98abf72cd17d3a88acda7ecacc5b975ac7a4d6e9a680cde6ea5aba368cf6692",
+  "actual_updates": 977,
+  "batch_size": 1024,
+  "model_parameters": 4680,
+  "model_sha256": "aae83dab00a3525d58d9f335a72d91790cd33e5ebdf206472ed0b0569f95ffc4",
+  "prequential_initial_loss": 2.8930536293520053,
+  "prequential_training_loss": 0.6213982940469963,
+  "prequential_initial_accuracy": 0.111112,
+  "prequential_training_accuracy": 0.995904,
+  "seconds": 17.887569957994856,
+  "schema_native_checks": [
+    {
+      "name": "schema_0_0",
+      "family": 0,
+      "n": 10001,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "schema_0_1",
+      "family": 0,
+      "n": 456789,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "schema_0_2",
+      "family": 0,
+      "n": 1010000,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "schema_1_0",
+      "family": 1,
+      "n": 10001,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "schema_1_1",
+      "family": 1,
+      "n": 456789,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "schema_1_2",
+      "family": 1,
+      "n": 1010000,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "schema_2_0",
+      "family": 2,
+      "n": 10001,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "schema_2_1",
+      "family": 2,
+      "n": 456789,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "schema_2_2",
+      "family": 2,
+      "n": 1010000,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "schema_3_0",
+      "family": 3,
+      "n": 10001,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "schema_3_1",
+      "family": 3,
+      "n": 456789,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "schema_3_2",
+      "family": 3,
+      "n": 1010000,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "schema_4_0",
+      "family": 4,
+      "n": 10001,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "schema_4_1",
+      "family": 4,
+      "n": 456789,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "schema_4_2",
+      "family": 4,
+      "n": 1010000,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "schema_5_0",
+      "family": 5,
+      "n": 10001,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "schema_5_1",
+      "family": 5,
+      "n": 456789,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "schema_5_2",
+      "family": 5,
+      "n": 1010000,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "schema_6_0",
+      "family": 6,
+      "n": 10001,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "schema_6_1",
+      "family": 6,
+      "n": 456789,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "schema_6_2",
+      "family": 6,
+      "n": 1010000,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "schema_7_0",
+      "family": 7,
+      "n": 10001,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "schema_7_1",
+      "family": 7,
+      "n": 456789,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "schema_7_2",
+      "family": 7,
+      "n": 1010000,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "schema_8_0",
+      "family": 8,
+      "n": 10001,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "schema_8_1",
+      "family": 8,
+      "n": 456789,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "schema_8_2",
+      "family": 8,
+      "n": 1010000,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "schema_9_0",
+      "family": 9,
+      "n": 10001,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "schema_9_1",
+      "family": 9,
+      "n": 456789,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "schema_9_2",
+      "family": 9,
+      "n": 1010000,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "schema_10_0",
+      "family": 10,
+      "n": 10001,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "schema_10_1",
+      "family": 10,
+      "n": 456789,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "schema_10_2",
+      "family": 10,
+      "n": 1010000,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "schema_11_0",
+      "family": 11,
+      "n": 10001,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "schema_11_1",
+      "family": 11,
+      "n": 456789,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "schema_11_2",
+      "family": 11,
+      "n": 1010000,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "schema_12_0",
+      "family": 12,
+      "n": 10001,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "schema_12_1",
+      "family": 12,
+      "n": 456789,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "schema_12_2",
+      "family": 12,
+      "n": 1010000,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "schema_13_0",
+      "family": 13,
+      "n": 10001,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "schema_13_1",
+      "family": 13,
+      "n": 456789,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "schema_13_2",
+      "family": 13,
+      "n": 1010000,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "schema_14_0",
+      "family": 14,
+      "n": 10001,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "schema_14_1",
+      "family": 14,
+      "n": 456789,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "schema_14_2",
+      "family": 14,
+      "n": 1010000,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "schema_15_0",
+      "family": 15,
+      "n": 10001,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "schema_15_1",
+      "family": 15,
+      "n": 456789,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "schema_15_2",
+      "family": 15,
+      "n": 1010000,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "schema_16_0",
+      "family": 16,
+      "n": 10001,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "schema_16_1",
+      "family": 16,
+      "n": 456789,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "schema_16_2",
+      "family": 16,
+      "n": 1010000,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "schema_17_0",
+      "family": 17,
+      "n": 10001,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "schema_17_1",
+      "family": 17,
+      "n": 456789,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "schema_17_2",
+      "family": 17,
+      "n": 1010000,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    }
+  ],
+  "scope": "1M parameterized unique indexed records from 18 distinct generic proof shapes, exact concrete premise witnesses and native representative checks. Not native proof of each note, not independent agents, not physical Wilson bound.",
+  "fresh_structural_counts": {
+    "prior1200": 12,
+    "untrained": 4,
+    "million": 36
+  },
+  "fresh_structural_records": [
+    {
+      "name": "prior1200_fresh_shape_0_0",
+      "family": 0,
+      "n": 2000001,
+      "mode": "prior1200",
+      "selected": 0,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "prior1200_fresh_shape_0_1",
+      "family": 0,
+      "n": 2000014,
+      "mode": "prior1200",
+      "selected": 0,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "prior1200_fresh_shape_1_0",
+      "family": 1,
+      "n": 2000038,
+      "mode": "prior1200",
+      "selected": 1,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "prior1200_fresh_shape_1_1",
+      "family": 1,
+      "n": 2000051,
+      "mode": "prior1200",
+      "selected": 1,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "prior1200_fresh_shape_2_0",
+      "family": 2,
+      "n": 2000075,
+      "mode": "prior1200",
+      "selected": 2,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "prior1200_fresh_shape_2_1",
+      "family": 2,
+      "n": 2000088,
+      "mode": "prior1200",
+      "selected": 2,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "prior1200_fresh_shape_3_0",
+      "family": 3,
+      "n": 2000112,
+      "mode": "prior1200",
+      "selected": 3,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "prior1200_fresh_shape_3_1",
+      "family": 3,
+      "n": 2000125,
+      "mode": "prior1200",
+      "selected": 3,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "prior1200_fresh_shape_4_0",
+      "family": 4,
+      "n": 2000149,
+      "mode": "prior1200",
+      "selected": 4,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "prior1200_fresh_shape_4_1",
+      "family": 4,
+      "n": 2000162,
+      "mode": "prior1200",
+      "selected": 4,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "prior1200_fresh_shape_5_0",
+      "family": 5,
+      "n": 2000186,
+      "mode": "prior1200",
+      "selected": 5,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "prior1200_fresh_shape_5_1",
+      "family": 5,
+      "n": 2000199,
+      "mode": "prior1200",
+      "selected": 5,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "prior1200_fresh_shape_6_0",
+      "family": 6,
+      "n": 2000223,
+      "mode": "prior1200",
+      "selected": 2,
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": false
+    },
+    {
+      "name": "prior1200_fresh_shape_6_1",
+      "family": 6,
+      "n": 2000236,
+      "mode": "prior1200",
+      "selected": 2,
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": false
+    },
+    {
+      "name": "prior1200_fresh_shape_7_0",
+      "family": 7,
+      "n": 2000260,
+      "mode": "prior1200",
+      "selected": 2,
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": false
+    },
+    {
+      "name": "prior1200_fresh_shape_7_1",
+      "family": 7,
+      "n": 2000273,
+      "mode": "prior1200",
+      "selected": 2,
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": false
+    },
+    {
+      "name": "prior1200_fresh_shape_8_0",
+      "family": 8,
+      "n": 2000297,
+      "mode": "prior1200",
+      "selected": 2,
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": false
+    },
+    {
+      "name": "prior1200_fresh_shape_8_1",
+      "family": 8,
+      "n": 2000310,
+      "mode": "prior1200",
+      "selected": 2,
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": false
+    },
+    {
+      "name": "prior1200_fresh_shape_9_0",
+      "family": 9,
+      "n": 2000334,
+      "mode": "prior1200",
+      "selected": 2,
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": false
+    },
+    {
+      "name": "prior1200_fresh_shape_9_1",
+      "family": 9,
+      "n": 2000347,
+      "mode": "prior1200",
+      "selected": 2,
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": false
+    },
+    {
+      "name": "prior1200_fresh_shape_10_0",
+      "family": 10,
+      "n": 2000371,
+      "mode": "prior1200",
+      "selected": 2,
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": false
+    },
+    {
+      "name": "prior1200_fresh_shape_10_1",
+      "family": 10,
+      "n": 2000384,
+      "mode": "prior1200",
+      "selected": 2,
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": false
+    },
+    {
+      "name": "prior1200_fresh_shape_11_0",
+      "family": 11,
+      "n": 2000408,
+      "mode": "prior1200",
+      "selected": 5,
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": false
+    },
+    {
+      "name": "prior1200_fresh_shape_11_1",
+      "family": 11,
+      "n": 2000421,
+      "mode": "prior1200",
+      "selected": 5,
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": false
+    },
+    {
+      "name": "prior1200_fresh_shape_12_0",
+      "family": 12,
+      "n": 2000445,
+      "mode": "prior1200",
+      "selected": 5,
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": false
+    },
+    {
+      "name": "prior1200_fresh_shape_12_1",
+      "family": 12,
+      "n": 2000458,
+      "mode": "prior1200",
+      "selected": 5,
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": false
+    },
+    {
+      "name": "prior1200_fresh_shape_13_0",
+      "family": 13,
+      "n": 2000482,
+      "mode": "prior1200",
+      "selected": 0,
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": false
+    },
+    {
+      "name": "prior1200_fresh_shape_13_1",
+      "family": 13,
+      "n": 2000495,
+      "mode": "prior1200",
+      "selected": 0,
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": false
+    },
+    {
+      "name": "prior1200_fresh_shape_14_0",
+      "family": 14,
+      "n": 2000519,
+      "mode": "prior1200",
+      "selected": 0,
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": false
+    },
+    {
+      "name": "prior1200_fresh_shape_14_1",
+      "family": 14,
+      "n": 2000532,
+      "mode": "prior1200",
+      "selected": 0,
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": false
+    },
+    {
+      "name": "prior1200_fresh_shape_15_0",
+      "family": 15,
+      "n": 2000556,
+      "mode": "prior1200",
+      "selected": 5,
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": false
+    },
+    {
+      "name": "prior1200_fresh_shape_15_1",
+      "family": 15,
+      "n": 2000569,
+      "mode": "prior1200",
+      "selected": 5,
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": false
+    },
+    {
+      "name": "prior1200_fresh_shape_16_0",
+      "family": 16,
+      "n": 2000593,
+      "mode": "prior1200",
+      "selected": 2,
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": false
+    },
+    {
+      "name": "prior1200_fresh_shape_16_1",
+      "family": 16,
+      "n": 2000606,
+      "mode": "prior1200",
+      "selected": 2,
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": false
+    },
+    {
+      "name": "prior1200_fresh_shape_17_0",
+      "family": 17,
+      "n": 2000630,
+      "mode": "prior1200",
+      "selected": 5,
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": false
+    },
+    {
+      "name": "prior1200_fresh_shape_17_1",
+      "family": 17,
+      "n": 2000643,
+      "mode": "prior1200",
+      "selected": 5,
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": false
+    },
+    {
+      "name": "untrained_fresh_shape_0_0",
+      "family": 0,
+      "n": 2000001,
+      "mode": "untrained",
+      "selected": 0,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "untrained_fresh_shape_0_1",
+      "family": 0,
+      "n": 2000014,
+      "mode": "untrained",
+      "selected": 0,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "untrained_fresh_shape_1_0",
+      "family": 1,
+      "n": 2000038,
+      "mode": "untrained",
+      "selected": 12,
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": false
+    },
+    {
+      "name": "untrained_fresh_shape_1_1",
+      "family": 1,
+      "n": 2000051,
+      "mode": "untrained",
+      "selected": 12,
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": false
+    },
+    {
+      "name": "untrained_fresh_shape_2_0",
+      "family": 2,
+      "n": 2000075,
+      "mode": "untrained",
+      "selected": 0,
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": false
+    },
+    {
+      "name": "untrained_fresh_shape_2_1",
+      "family": 2,
+      "n": 2000088,
+      "mode": "untrained",
+      "selected": 0,
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": false
+    },
+    {
+      "name": "untrained_fresh_shape_3_0",
+      "family": 3,
+      "n": 2000112,
+      "mode": "untrained",
+      "selected": 0,
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": false
+    },
+    {
+      "name": "untrained_fresh_shape_3_1",
+      "family": 3,
+      "n": 2000125,
+      "mode": "untrained",
+      "selected": 0,
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": false
+    },
+    {
+      "name": "untrained_fresh_shape_4_0",
+      "family": 4,
+      "n": 2000149,
+      "mode": "untrained",
+      "selected": 0,
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": false
+    },
+    {
+      "name": "untrained_fresh_shape_4_1",
+      "family": 4,
+      "n": 2000162,
+      "mode": "untrained",
+      "selected": 0,
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": false
+    },
+    {
+      "name": "untrained_fresh_shape_5_0",
+      "family": 5,
+      "n": 2000186,
+      "mode": "untrained",
+      "selected": 5,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "untrained_fresh_shape_5_1",
+      "family": 5,
+      "n": 2000199,
+      "mode": "untrained",
+      "selected": 5,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "untrained_fresh_shape_6_0",
+      "family": 6,
+      "n": 2000223,
+      "mode": "untrained",
+      "selected": 5,
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": false
+    },
+    {
+      "name": "untrained_fresh_shape_6_1",
+      "family": 6,
+      "n": 2000236,
+      "mode": "untrained",
+      "selected": 5,
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": false
+    },
+    {
+      "name": "untrained_fresh_shape_7_0",
+      "family": 7,
+      "n": 2000260,
+      "mode": "untrained",
+      "selected": 16,
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": false
+    },
+    {
+      "name": "untrained_fresh_shape_7_1",
+      "family": 7,
+      "n": 2000273,
+      "mode": "untrained",
+      "selected": 16,
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": false
+    },
+    {
+      "name": "untrained_fresh_shape_8_0",
+      "family": 8,
+      "n": 2000297,
+      "mode": "untrained",
+      "selected": 5,
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": false
+    },
+    {
+      "name": "untrained_fresh_shape_8_1",
+      "family": 8,
+      "n": 2000310,
+      "mode": "untrained",
+      "selected": 5,
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": false
+    },
+    {
+      "name": "untrained_fresh_shape_9_0",
+      "family": 9,
+      "n": 2000334,
+      "mode": "untrained",
+      "selected": 5,
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": false
+    },
+    {
+      "name": "untrained_fresh_shape_9_1",
+      "family": 9,
+      "n": 2000347,
+      "mode": "untrained",
+      "selected": 5,
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": false
+    },
+    {
+      "name": "untrained_fresh_shape_10_0",
+      "family": 10,
+      "n": 2000371,
+      "mode": "untrained",
+      "selected": 5,
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": false
+    },
+    {
+      "name": "untrained_fresh_shape_10_1",
+      "family": 10,
+      "n": 2000384,
+      "mode": "untrained",
+      "selected": 5,
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": false
+    },
+    {
+      "name": "untrained_fresh_shape_11_0",
+      "family": 11,
+      "n": 2000408,
+      "mode": "untrained",
+      "selected": 0,
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": false
+    },
+    {
+      "name": "untrained_fresh_shape_11_1",
+      "family": 11,
+      "n": 2000421,
+      "mode": "untrained",
+      "selected": 0,
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": false
+    },
+    {
+      "name": "untrained_fresh_shape_12_0",
+      "family": 12,
+      "n": 2000445,
+      "mode": "untrained",
+      "selected": 3,
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": false
+    },
+    {
+      "name": "untrained_fresh_shape_12_1",
+      "family": 12,
+      "n": 2000458,
+      "mode": "untrained",
+      "selected": 3,
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": false
+    },
+    {
+      "name": "untrained_fresh_shape_13_0",
+      "family": 13,
+      "n": 2000482,
+      "mode": "untrained",
+      "selected": 0,
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": false
+    },
+    {
+      "name": "untrained_fresh_shape_13_1",
+      "family": 13,
+      "n": 2000495,
+      "mode": "untrained",
+      "selected": 0,
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": false
+    },
+    {
+      "name": "untrained_fresh_shape_14_0",
+      "family": 14,
+      "n": 2000519,
+      "mode": "untrained",
+      "selected": 0,
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": false
+    },
+    {
+      "name": "untrained_fresh_shape_14_1",
+      "family": 14,
+      "n": 2000532,
+      "mode": "untrained",
+      "selected": 0,
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": false
+    },
+    {
+      "name": "untrained_fresh_shape_15_0",
+      "family": 15,
+      "n": 2000556,
+      "mode": "untrained",
+      "selected": 5,
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": false
+    },
+    {
+      "name": "untrained_fresh_shape_15_1",
+      "family": 15,
+      "n": 2000569,
+      "mode": "untrained",
+      "selected": 5,
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": false
+    },
+    {
+      "name": "untrained_fresh_shape_16_0",
+      "family": 16,
+      "n": 2000593,
+      "mode": "untrained",
+      "selected": 0,
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": false
+    },
+    {
+      "name": "untrained_fresh_shape_16_1",
+      "family": 16,
+      "n": 2000606,
+      "mode": "untrained",
+      "selected": 0,
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": false
+    },
+    {
+      "name": "untrained_fresh_shape_17_0",
+      "family": 17,
+      "n": 2000630,
+      "mode": "untrained",
+      "selected": 5,
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": false
+    },
+    {
+      "name": "untrained_fresh_shape_17_1",
+      "family": 17,
+      "n": 2000643,
+      "mode": "untrained",
+      "selected": 5,
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": false
+    },
+    {
+      "name": "million_fresh_shape_0_0",
+      "family": 0,
+      "n": 2000001,
+      "mode": "million",
+      "selected": 0,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "million_fresh_shape_0_1",
+      "family": 0,
+      "n": 2000014,
+      "mode": "million",
+      "selected": 0,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "million_fresh_shape_1_0",
+      "family": 1,
+      "n": 2000038,
+      "mode": "million",
+      "selected": 1,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "million_fresh_shape_1_1",
+      "family": 1,
+      "n": 2000051,
+      "mode": "million",
+      "selected": 1,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "million_fresh_shape_2_0",
+      "family": 2,
+      "n": 2000075,
+      "mode": "million",
+      "selected": 2,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "million_fresh_shape_2_1",
+      "family": 2,
+      "n": 2000088,
+      "mode": "million",
+      "selected": 2,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "million_fresh_shape_3_0",
+      "family": 3,
+      "n": 2000112,
+      "mode": "million",
+      "selected": 3,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "million_fresh_shape_3_1",
+      "family": 3,
+      "n": 2000125,
+      "mode": "million",
+      "selected": 3,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "million_fresh_shape_4_0",
+      "family": 4,
+      "n": 2000149,
+      "mode": "million",
+      "selected": 4,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "million_fresh_shape_4_1",
+      "family": 4,
+      "n": 2000162,
+      "mode": "million",
+      "selected": 4,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "million_fresh_shape_5_0",
+      "family": 5,
+      "n": 2000186,
+      "mode": "million",
+      "selected": 5,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "million_fresh_shape_5_1",
+      "family": 5,
+      "n": 2000199,
+      "mode": "million",
+      "selected": 5,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "million_fresh_shape_6_0",
+      "family": 6,
+      "n": 2000223,
+      "mode": "million",
+      "selected": 6,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "million_fresh_shape_6_1",
+      "family": 6,
+      "n": 2000236,
+      "mode": "million",
+      "selected": 6,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "million_fresh_shape_7_0",
+      "family": 7,
+      "n": 2000260,
+      "mode": "million",
+      "selected": 7,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "million_fresh_shape_7_1",
+      "family": 7,
+      "n": 2000273,
+      "mode": "million",
+      "selected": 7,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "million_fresh_shape_8_0",
+      "family": 8,
+      "n": 2000297,
+      "mode": "million",
+      "selected": 8,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "million_fresh_shape_8_1",
+      "family": 8,
+      "n": 2000310,
+      "mode": "million",
+      "selected": 8,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "million_fresh_shape_9_0",
+      "family": 9,
+      "n": 2000334,
+      "mode": "million",
+      "selected": 9,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "million_fresh_shape_9_1",
+      "family": 9,
+      "n": 2000347,
+      "mode": "million",
+      "selected": 9,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "million_fresh_shape_10_0",
+      "family": 10,
+      "n": 2000371,
+      "mode": "million",
+      "selected": 10,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "million_fresh_shape_10_1",
+      "family": 10,
+      "n": 2000384,
+      "mode": "million",
+      "selected": 10,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "million_fresh_shape_11_0",
+      "family": 11,
+      "n": 2000408,
+      "mode": "million",
+      "selected": 11,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "million_fresh_shape_11_1",
+      "family": 11,
+      "n": 2000421,
+      "mode": "million",
+      "selected": 11,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "million_fresh_shape_12_0",
+      "family": 12,
+      "n": 2000445,
+      "mode": "million",
+      "selected": 12,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "million_fresh_shape_12_1",
+      "family": 12,
+      "n": 2000458,
+      "mode": "million",
+      "selected": 12,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "million_fresh_shape_13_0",
+      "family": 13,
+      "n": 2000482,
+      "mode": "million",
+      "selected": 13,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "million_fresh_shape_13_1",
+      "family": 13,
+      "n": 2000495,
+      "mode": "million",
+      "selected": 13,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "million_fresh_shape_14_0",
+      "family": 14,
+      "n": 2000519,
+      "mode": "million",
+      "selected": 14,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "million_fresh_shape_14_1",
+      "family": 14,
+      "n": 2000532,
+      "mode": "million",
+      "selected": 14,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "million_fresh_shape_15_0",
+      "family": 15,
+      "n": 2000556,
+      "mode": "million",
+      "selected": 15,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "million_fresh_shape_15_1",
+      "family": 15,
+      "n": 2000569,
+      "mode": "million",
+      "selected": 15,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "million_fresh_shape_16_0",
+      "family": 16,
+      "n": 2000593,
+      "mode": "million",
+      "selected": 16,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "million_fresh_shape_16_1",
+      "family": 16,
+      "n": 2000606,
+      "mode": "million",
+      "selected": 16,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "million_fresh_shape_17_0",
+      "family": 17,
+      "n": 2000630,
+      "mode": "million",
+      "selected": 17,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "million_fresh_shape_17_1",
+      "family": 17,
+      "n": 2000643,
+      "mode": "million",
+      "selected": 17,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    }
+  ],
+  "original_source_pass": 3,
+  "original_source_records": [
+    {
+      "name": "weaken_conductance",
+      "statement": "∀ c d : ℝ, d ≤ c → C.ProjectedConductance K c → C.ProjectedConductance K d",
+      "qualified": "NeoHeldoutWilson.weaken_conductance",
+      "line": 14,
+      "selected": 6,
+      "action": "intro c d hd hc i hm hh; exact (mul_le_mul_of_nonneg_right hd hm.le).trans (hc i hm hh)",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "minorization_to_half_rate",
+      "statement": "∀ ε : ℝ, 0 < ε → (∀ A : Set I, 0 < cutMass C A → cutMass C A ≤ 1/2 → ε * cutMass C A * (1 - cutMass C A) ≤ cutFlow C K A) → C.ProjectedConductance K (ε / 2)",
+      "qualified": "NeoHeldoutWilson.minorization_to_half_rate",
+      "line": 17,
+      "selected": 7,
+      "action": "intro e he h i hm hh; have hp := mul_nonneg (mul_nonneg he.le hm.le) (sub_nonneg.mpr hh); have hf := h i hm hh; nlinarith",
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": false
+    },
+    {
+      "name": "relative_flow_transfer",
+      "statement": "∀ c δ : ℝ, δ < c → C.ProjectedConductance K0 c → (∀ A : Set I, 0 < cutMass C A → cutMass C A ≤ 1/2 → cutFlow C K0 A - δ * cutMass C A ≤ cutFlow C K A) → 0 < c - δ ∧ C.ProjectedConductance K (c - δ)",
+      "qualified": "NeoHeldoutWilson.relative_flow_transfer",
+      "line": 20,
+      "selected": 8,
+      "action": "intro c d hd hr h; refine ⟨by linarith, ?_⟩; intro i hm hh; have hx := hr i hm hh; have hy := h i hm hh; nlinarith",
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": false
+    },
+    {
+      "name": "obstructed_cut",
+      "statement": "∀ (c : ℝ) (A : Set I), 0 < cutMass C A → cutMass C A ≤ 1/2 → cutFlow C K A < c * cutMass C A → ¬ C.ProjectedConductance K c",
+      "qualified": "NeoHeldoutWilson.obstructed_cut",
+      "line": 23,
+      "selected": 10,
+      "action": "intro c i hm hh hc; exact (le_div_iff₀ hm).2 (hc i hm hh)",
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": false
+    },
+    {
+      "name": "normalized_cut_rate",
+      "statement": "∀ (c : ℝ) (A : Set I), 0 < cutMass C A → cutMass C A ≤ 1/2 → C.ProjectedConductance K c → c ≤ cutFlow C K A / cutMass C A",
+      "qualified": "NeoHeldoutWilson.normalized_cut_rate",
+      "line": 26,
+      "selected": 10,
+      "action": "intro c i hm hh hc; exact (le_div_iff₀ hm).2 (hc i hm hh)",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "within_coarse_absorption",
+      "statement": "∀ (V W Q c δ E : ℝ), V = W + Q → 0 ≤ Q → 0 ≤ δ → δ < c → c * V ≤ E + δ * W → 0 < c - δ ∧ (c - δ) * V ≤ E",
+      "qualified": "NeoHeldoutWilson.within_coarse_absorption",
+      "line": 29,
+      "selected": 5,
+      "action": "intro V W Q c d E hV hQ hd hm hE; constructor; linarith; have hmul := mul_nonneg hd hQ; nlinarith",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    }
+  ],
+  "prior_source_pass": 1
+}

@@ -1,0 +1,11 @@
+fresh placed=50000 seed_proposals=801684 current_partial_TOF=0
+fresh placed=100000 seed_proposals=1768728 current_partial_TOF=0
+fresh placed=150000 seed_proposals=2821884 current_partial_TOF=0
+fresh placed=200000 seed_proposals=4079972 current_partial_TOF=1556
+fresh_seed_evaluations=4594616 seed_total_overflow=853318 seed_max_overflow=58 seed_wirelength=6350050 seed_disconnected=0
+reflow_evaluations=400000 reflow_accepted=11111 post_reflow_TOF=827122
+fresh_seed_evaluations=4594616 reflow_evaluations=400000 reflow_accepted=11111 refinement_evaluations=500000 pair_evaluations=117841 pair_accepted=44651 refinement_accepted=46335 deterministic_edges_pruned=159168 total_overflow=346624 max_overflow=52 wirelength=6612972 disconnected_nets=0 overflowed_nets=65364 overloaded_edges=63624 zero_capacity_edges_used=100
+
+real	1m9.645s
+user	1m10.832s
+sys	0m0.357s

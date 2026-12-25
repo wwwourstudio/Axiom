@@ -1,0 +1,10 @@
+snapshot_offers_generated=2120592 unique_per_net_offers=1517200 reservation_evaluations=1560278 initial_total_overflow=1051442 initial_max_overflow=56 initial_wirelength=6807456
+epoch=1 snapshot_proposals=160000 proposed_changes=11678 accepted_reservations=5608 total_overflow=841686 max_overflow=40
+epoch=2 snapshot_proposals=160000 proposed_changes=11134 accepted_reservations=4493 total_overflow=745168 max_overflow=44
+epoch=3 snapshot_proposals=160000 proposed_changes=10608 accepted_reservations=3816 total_overflow=680690 max_overflow=32
+epoch=4 snapshot_proposals=160000 proposed_changes=10086 accepted_reservations=3335 total_overflow=628178 max_overflow=30
+snapshot_offers_generated=2120592 unique_per_net_offers=1517200 reservation_evaluations=1560278 synchronous_route_evaluations=640000 conflict_rechecks=43506 accepted_reservations=17252 pruned=33515 total_overflow=628178 max_overflow=30 wirelength=6677995 disconnected_nets=0 overflowed_nets=115045 overloaded_edges=121543 zero_capacity_edges_used=176
+
+real	0m53.144s
+user	0m53.620s
+sys	0m1.000s

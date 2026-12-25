@@ -1,0 +1,21 @@
+# Standalone Axiom G14: visible keyboard ring at viewport edges
+
+Author: Uncle Ted.
+
+Owner-authorized delayed 10:10 UTC standalone checkpoint, no production deployment. Exact G13 baseline commit ba11c007143a71c8d0f782ac3ceab0d90c1ceb9f, champion SHA256 0650669c451ea64bbc8320d6143159348e8ba3336a9b6abf4521cea60883fc1b. Exact G14 SHA256 **5b659b8d812962698b37f27583d04905a6d05dce4f0a13a6a477d3b777163576**. Add only `html{scroll-padding-block:5px}` before the style end; all non-CSS bytes (artwork, script, copy, layout, product scope) preserved. Default 16px screenshots byte-identical at 320/390/768/1440 × Home/Research/Quote. No model inference, paid resource, product action, or live site change.
+
+All six modules inspected. A new 162-route larger-font diagnostic (320–1024 widths, 32/40/48px font, two spacing settings) found zero horizontal overflow/clipping. A 144-route 768-focus short-height diagnostic found zero horizontal clipping or control collision but vertical auto-scroll could leave the visible focus ring clipped at the viewport edge. A preliminary exploratory four-arm comparison (baseline, control scroll margins 5/8px, root scroll padding 5px) found three arms tied; it included body-focus observations and is **not** the decision evidence. Re-ran a clean actual keyboard sequence with only known focused controls, 5px root padding selected as the one least-intrusive candidate. Actual same-browser screenshots show the 320×480 Home CTA bottom ring clipped in G13; G14 scrolls 5px further and displays the whole ring (outer bottom 485→480). These are geometric outline checks, not a universal accessibility certification.
+
+## Selection and heldout
+
+Cached Chromium 158.0.8127.0, offline zero network. Exact source test short-viewport-focus.cjs starts from Home nav and uses real Tab sequences, checks actual expected focused ids and visible focus style, no body samples.
+
+- Development: 54 route states /234 actual focus controls per arm, widths 320/390/760, height480, fonts 16/32/48, both spacing settings. G13 14 clipped focus outlines, worst 5.375px; G14 **0**.
+- Independent holdout: 72 routes /312 actual focus controls per arm, widths 341/501/705, heights 360/568, fonts 22/40 and both spacing settings. G13 24 clipped outlines, worst 5.390625px; G14 **0**.
+- Combined: 126 route states / 546 actual Tab focuses per arm; 38→0 clipped outlines, zero horizontal clipping, zero network. Source JSON and exact screenshots archived. Spacing override 1.5 line height, .12em letter spacing, .16em word spacing, 2em paragraph margins. Screenshots directly inspected; G14 whole ring visible.
+
+## Frozen regression
+
+616/616 per arm (168 original +84 original heldout +168 tablet +196 mobile), font preference 166/166 (83 per arm), spacing108/108 (54 per arm), G10 regression36, geometry112, interaction30, open state40, default screenshots12/12 exact, all passed. G13 focus regressions 450 narrow +216 broad +330 independent +48 light +48 dark forced-colors =1092 exact candidate route states, zero focus/clipping/collision failures. All browser gates zero network. No script or claims changed.
+
+Reproduce using original G1 file (SHA f59af7e258b9d3f2f86bff4f58f249ee7bd6e27b6106b75d2834a87ead244ea6), pinned G13 HTML as g13-pinned-exact.html, Chromium above. Set CHROMIUM_PATH, G1_SOURCE, G13_CHAMPION, then run original-frozen.cjs, heldout.cjs, tablet-holdout.cjs, mobile-holdout.cjs, font-regression.cjs, spacing-holdout.cjs, g10-regression.cjs, layout-audit.cjs, interaction-audit.cjs, open-state.cjs, default-screenshot-identity.cjs. Original gate functions preserved; changed prior file/hash/labels. Run short-viewport-focus.cjs with and without HOLDOUT=1; short-focus-screenshots.cjs yields two exact screenshot hashes. For fast-focus.cjs use CANDIDATE=champion.html, OUT=appropriate JSON, widths 320–340 then 344,350,355,360 (narrow); 320,360,390,430,600,759,760,768,899,900,1024,1440 (broad); 341,357,368,379,501,575,601,705,761,880,1060 and FONTS=18,22,26,28,30 (holdout); forced colors active, COLOR_SCHEME=light or dark, widths 320,600,768,1440 FONTS=16,32. Default fonts 16,24,32. Archived raw JSON gzip lossless; report manifest records exact artifact hashes and size. G13 is rollback. This is a deterministic CSS change, not a learned model improvement.

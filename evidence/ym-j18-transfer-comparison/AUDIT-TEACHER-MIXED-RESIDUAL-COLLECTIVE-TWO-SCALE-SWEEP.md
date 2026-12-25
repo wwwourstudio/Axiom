@@ -1,0 +1,43 @@
+# Independent v22 review: collective two-scale mixed sweep
+
+Author: Uncle Ted.
+
+**Verdict: ACCEPT, scoped.** Reviewed immutable logical-worker source [627cc92a11e88501a02f70304f712f507babaa04](https://github.com/wwwourstudio/Axiom/blob/627cc92a11e88501a02f70304f712f507babaa04/evidence/ym-j18-transfer-comparison/TEACHER-MIXED-RESIDUAL-COLLECTIVE-TWO-SCALE-SWEEP.md), exact machine directive 7689e8c, actual v21 temporal invariant ea3dde27. This is independent analytic review; no native Lean, training or numerical physical simulation. Full proof is an exact actual finite time-slab recursion, not physical-scale Yang–Mills coercivity. Common finite conditional product / finite-reference-Haar comparison / ordered-loss mechanism overlaps CHIP and my v22 51762f0. Count shared mechanism once, not sequential gains.
+
+## 1. Actual conditional time-layer factorization and tensor contraction (PASS)
+
+For the allowed **time-directed** source on a fixed finite nondegenerate dyadic spatial torus, each time-oriented plaquette pairs two temporal raw links inside the same time-layer and spatial connectors on its two adjacent sheets. Thus in every finite collection of complete temporal layers, the finite DLR conditional given all other raw links factors exactly into the normalized layer Gibbs factors. These factors depend only on adjacent spatial sheets, so tower gives that same conditional product given 𝒢=all spatial raw links, including stationary original-time limit. This proves G_r=P_𝒢 r depends only on the spatial sheets bounding the finite support of r, possibly all spatial sites, not arbitrary intrinsic spatial locality.
+
+At fixed spatial exterior a temporal layer has V sites and 3V pair bonds. Each genuine one-link normalized Haar density ≥e^(−12β), because at most six defects in [0,2], normalizer ≤1 for nonnegative action; full sweep through V sites has transition density ≥e^(−12βV) product Haar using sequential conditional densities, not independent spins. Conditional stationary density relative Haar ≤e^(6βV), since total defect ≤6V and normalizer≥e^(−6βV). Thus actual normalization K_T≥α π_T, α=e^(−18βV). K_T preserves π_T, subtract αΠ_T and divide by 1−α to get stationary Markov remainder, L² contraction by Jensen; mean-zero norm ≤1−α. Correct nonreversible order allowed. At β>0 α<1, as in weak-coupling setting.
+
+Conditioned on all spatial links, finite product of actual temporal layers has orthogonal tensor decomposition into constant factors and centered factors. Each layer kernel preserves constants and centered subspace, so finite product acts separately on these components, norm on every nonempty subset ≤(1−α)^{|subset|}≤1−α. Hence full conditional-centered contraction **independent of active temporal layer count** follows by density of finite simple tensors and integration over the genuine spatial marginal. No unproved unconditional independence used. With r=G_r+H_r, after temporal sweep r'=G_r+H', ||H'||≤(1−α)||H_r||, temporal energy loss ≥a_T||H_r||² with a_T=2α−α². Valid exact functions, no leading transported approximation.
+
+## 2. Sharp stated finite-region density comparison for collective G_r (PASS)
+
+For arbitrary finite J raw links |J|=k, union incident plaquettes ≤6k, each nonnegative Wilson defect≤2, unnormalized conditional weight in [e^(−12βk),1]. Normalizer same range, hence normalized density relative product Haar in [e^(−12βk),e^(12βk)]. For actual marginal integrate exact conditional against outside measure, preserving both crude bounds. Good in stationary finite-volume DLR.
+
+For G_r a spatial function on M links B of all designated sheets, Q_ℓ=I−E_ℓ actual raw conditional includes temporal staples. Conditional variance as inf_c E[(G_r−c)²] yields Var^μ_ℓ G_r≥e^(−12β) Var_Haar,ℓ G_r at every true exterior. Haar reference variance depends only on B excluding ℓ; actual marginal lower density on these M−1 variables is e^(−12β(M−1)). Multiplying gives e^(−12βM) lower integrated factor. Sum and product-Haar ANOVA/Efron–Stein gives ≥e^(−12βM) Var_Haar,B G_r. Actual marginal upper density on all M gives Var_μ G_r≤e^(12βM) Var_Haar,B G_r by using Haar mean as comparison scalar in the actual variance infimum. Since G_r centered, collective exact inequality
+ Σ_{ℓ∈B}||Q_ℓ G_r||² ≥ δ_B ||G_r||², δ_B=e^(−24βM)
+is correct. Source's M−1 marginal argument gives this slightly sharper constant than my earlier M_B-wide lower comparison e^(−12β(2M_B+1)); not a distinct mechanism. It compares true energy to reference Haar tensorization, not replacing actual updates or claiming uniform Gibbs tensorization.
+
+## 3. Exact ordered spatial sweep and cross control (PASS)
+
+Direct-sum triangle and each actual Q_ℓ orthogonal projection imply (∑||Q_ℓ r'||²)^(1/2)≥(√δ_B ||G_r||−√M ||H'||)_+. Valid even when temporal-centered component interferes with collective G_r; lower sum for G_r alone not incorrectly transferred.
+
+For true spatial composition in fixed order, v₀=r', v_j=E_{ℓ_j}v_(j−1), let d_j=||v_j−v_(j−1)||. Projection identity gives L_S=||v₀||²−||v_M||²=∑d_j² exactly, commutativity unnecessary. For each original initial-sweep innovation,
+ ||Q_{ℓ_j}v₀||≤d_j+||v₀−v_(j−1)||≤∑_{i≤j}d_i≤√(j L_S).
+Summing squares yields L_S≥2∑||Q_ℓ r'||²/[M(M+1)], exactly the stated ordered-loss comparison, not assuming initial measured losses remain unchanged after earlier updates.
+
+## 4. Two-case genuine full-residual fractional loss (PASS)
+
+Write G=||G_r||, H=||H_r||, ||r||²=G²+H². If H²≥δ_B G²/(4M), then H²≥δ_B/(4M+δ_B)||r||²; since δ_B≤1 and M≥1, temporal loss ≥a_T δ_B/(5M)||r||². If H²<δ_B G²/(4M), then ||H'||≤H<√δ_B G/(2√M); direct-sum triangle and ordered spatial loss give ≥δ_B G²/[2M(M+1)]. Also G²≥(4/5)||r||², so second-case loss ≥2δ_B||r||²/[5M(M+1)]. The advertised
+ η=a_T δ_B/[5M(M+1)]
+is no larger than either, given 0<a_T≤1. Includes G=0, H=0 and zero r. This is actual full-residual mixed-cycle inequality, not a leading path coefficient or noise-only bound. No need for pre-temporal repetitions. Our earlier 51762f0 uses an equivalent aggregated defect-seminorm/completing-square route; common result should not be double-counted. CHIP's repeated pre-temporal centering is another cross-control alternative, not a serial cumulative gain.
+
+## 5. Correct support and actual limitation (PASS)
+
+Canonical r₅ for time-directed choice starts with one temporal layer and two bounding spatial sheets. Temporal sweep across specified layers cannot enlarge time halo beyond its two sheets per layer. Spatial sweep updates only specified raw spatial links on sheets a,…,b, single-link conditional uses plaquettes within their time-adjacent halo, yielding full support within spatial sheets a−1,…,b+1 and temporal layers between. Even sequential change of the residual creates no further halo because all updated coordinates predetermined in original B, not any newly touched outside coordinate. Thus 2+2j sheets after j cycles is sufficient, M_j=3V(2+2j) valid upper count. Each cycle exactly reuses actual changed residual, not old G_r; G_r used in proof only, no unknown shell integral required as an algorithm step. Telescoping local differences annihilated by exterior conditioning when all visited raw links interior of allowed shell and their supports fit; whole finite spatial torus already included, not unsaturated spatial-local procedure.
+
+The cumulative product with η_j>0 is rigorously valid, and guaranteed η_j summable as j increases at fixed V,β>0, so upper bound product need not converge to zero. It cannot deliver physical q>3 or uniform cutoff rate. Qualification of phrase “remove fixed-time-only collective obstruction as an exact invariant”: theorem strictly decreases a nonzero spatially-supported centered G_r when used as input itself and handles true changing G_r through mixed sweeps; it does NOT prove monotone decrease of the particular projected component Πr for arbitrary r across each cycle, nor that actual original invariant norm floor vanishes asymptotically. Source otherwise states precisely that guaranteed cumulative loss is insufficient. Distinguish this from v21 private-link/full residual gain and from my v22 seam-telescope G-specific one-link loss, neither of which is needed for this finite-sheet comparison.
+
+**Remaining physical red:** genuine spatial-sector energy inequality with scale/cutoff constants avoiding full M-link density degradation, localized temporal centering and unsaturated support, or different actual corrector. Spatial-directed source with infinite-time transverse axis not covered. No positive uniform mass gap, all-order CT, continuum construction, or physical decay proof.

@@ -1,0 +1,57 @@
+{
+  "version": 8,
+  "scope": "Checked v6 results narrow FORCE to actual weak-coupling unpinned Wilson tree-cumulant estimate (or exact checked anchored/direct alternative). Fixed existing teacher proxy course family cannot distinguish CT vs other physical techniques; no invented additional labels or mapping, all six course IDs and three other problems unchanged. Measured learner state 2/6 unchanged; no new native feedback or training.",
+  "prior_registry_commit": "4f3b22b0709e5d35d8f6260a5d2f0a53d1e81907",
+  "original_red_target_registry_commit": "30abe2f318a81ff5d610c79ac3de74abaf3125cb",
+  "teacher_checkpoint_sha256": "6283fb56115887e94f116c4ee466210d65c328b6c4e03137c5150f39cfa2bc18",
+  "learner_checkpoint_sha256": "f44abf5f5316212319b29ec4b4dd5a94c5402cb421235d035180d81ddb1373e9",
+  "learner_state_source_commit": "2cd361dcab8f9048ff0757e708a8ef9351de2509",
+  "state_rule": "Latest observed after-course6 actual learner state (2/6 confirmed), exact saved clone checkpoint and state record. No additional learner updates or manual score adjustment.",
+  "decision": "Evaluate existing teacher all 18 course scores on exact updated measured state, group the six frozen eligible course IDs by their mapped problem. Problem score = max mean predicted native calibration acceptance of its eligible courses. Select highest-scored open problem; ties lexicographic packet ID. No positive-improvement gate per owner's correction. These scores are conditional learner proxy scores, not chances of solving physical problems. Issue exact actual_red problem statement ONLY, no technique or proof body.",
+  "problems": [
+    {
+      "id": "R-THICK-RECOVERY",
+      "statement": "Reduced gauge-invariant thick observation must detect actual full low states uniformly in cutoff/volume, retaining winding sectors; finite full mesh already huge.",
+      "eligible_course_ids": [
+        13
+      ]
+    },
+    {
+      "id": "R-FORCE-AT",
+      "statement": "For the actual unpinned weak-coupling Wilson exterior ν, prove CT(K_L): for every n≥2, bounded real gauge-invariant marks F_j on coarse path-star networks U_j (including repeated and overlapping marks), |κ_ν(F_1,...,F_n)| ≤ K_L^n ∏_j ||F_j||∞ Σ_{T spanning tree on [n]} ∏_{ij∈T} ω(U_i,U_j), where ω(U,W)=Σ_{x∈U,y∈W}(1+d_coarse(x,y))^(−s), fixed s>3, K_L≥1 independent of volume, and C K_L δ≤1/2, K_L² B² ε^(g0−2)=o(1). Or establish a genuinely sufficient direct actual covariance estimate, including the separately audited anchored cumulant alternative.",
+      "eligible_course_ids": [
+        12,
+        17
+      ],
+      "remaining_target_scope": "Pure actual unconditioned Wilson exterior ν (full raw Wilson marginal before pin), intended β=O(log L) weak scaling with β→∞, regular nondegenerate retained source geometry. δ=sup_x Σ_{α:x∈Sα} ||hα||∞ exp(2a|Sα|)≤C_a ε^(g0/2), hα actual orientation log terms; fixed a>0, ε endpoint near-Haar, B derivative envelope. CT uses all orders without unbudgeted factorial loss. Audited anchored alternative: K_L^(n−1)∏_j[(1+|U_j|)^p||F_j||∞] times tree product (1+d_coarse(e_i,e_j))^(−s) for specified support anchors including tilt marks, fixed p≥0 and s>3, e K_s K_L μ'_L<1/2 with explicit μ'_L=C_p ε^(g0/2), and K_L B² ε^(g0−2)=o(1) follows under actual g0≥4,B→0. These are sufficient alternatives, not equivalent. Separate accepted 7f83446 local actual fixed-pin auxiliary heatbath spectral mass ≤M_L(1+|U|)^(2p0)||a||² λ^s, s>3 and M_L B² ε^(g0−2)=o(1) is another valid alternative; not implied by or equivalent to CT. Actual finite propagation and centered network covariance solved only in scoped forms; strong-coupling β<1/18 cannot prove weak physical target; curvature estimate restricted total-energy classes. No technique chosen or prescribed by teacher; no physical all-time decay/hidden complement/continuum claim."
+    },
+    {
+      "id": "R-MARKED-TRANSPORT",
+      "statement": "Actual weak-coupling matching-scale normalized marked source transport and double-source localization, including generated interactions and large fields. No unmarked RG inference.",
+      "eligible_course_ids": [
+        14,
+        16
+      ]
+    },
+    {
+      "id": "R-HIDDEN-CENTER",
+      "statement": "Actual full periodic center/winding hidden sectors need independent low-mode detection or positive physical threshold. Twist trace identity alone insufficient.",
+      "eligible_course_ids": [
+        15
+      ]
+    }
+  ],
+  "prior_problem_registry_commit": "d396b5c7fe341d46e953fb64e8a56aeba4cac732",
+  "accepted_partial_proof_refs": [
+    "3cfbbbdd3c8116979f0673562700f3156d2adba3",
+    "9b2d5527aa19e49352c96b7c705add6e3014ff8d",
+    "de9be4c4ff4b646c1b62376e62966bd46a7a4cae",
+    "9ffb32b1336047d6aaa92aa27658728be2d7a698",
+    "7f83446e2b4c5354ee002ce76b869cabc3a84667",
+    "27404ef7e8b25930d64fb99b17dd57e62e38bcdc",
+    "56291e185ab9d47de4c4b007ce3fbbb5cf5ffdd1",
+    "ef55d550bd5b37bc6a8312a48b2ea48ae2dfda74"
+  ],
+  "problem_statement_provenance": "Exact conditional stability hypothesis CT(K_L) and required budget in 3cfbbbdd §2,4,5, audited 9b2d552. Alternative anchored all-order bound de9be4c §3 audited 9ffb32b, different form. Unpinned ν is actual exterior marginal of true pure Wilson full unconditioned raw fine law, not a new toy or fixed-pin posterior. No new technique assigned.",
+  "diagnostic_only": "b479f4eab21702a9279c01ead01aa636da2a182c: 1M indexed finite arithmetic diagnostics, 260664 bounds hold/739336 designed counterexamples, 100 holdouts, zero model updates and zero native Lean proof labels; not measured learner feedback."
+}

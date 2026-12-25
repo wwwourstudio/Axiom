@@ -1,0 +1,8 @@
+# Separate predictive-teacher problem-only dispatch receipt
+Author: Uncle Ted.
+
+After the arithmetic specialist queue was paused, the actual learned predictive teacher initially abstained from eligible physical routing at measured native calibration 1/6; then selected legitimate in-domain course6 and measured latest worker calibration 2/6. On the owner's revised **problem-only** rule, the frozen problem registry allowed the learned teacher to choose the next physical problem, not the proof technique.
+
+Decision record: [exact teacher-next-problem-decision.json](https://github.com/wwwourstudio/Axiom/blob/52084c2d5c8b33ae815c527a72ead6c641b282ab/evidence/neo-research-frontiers/physical-ym/teacher-next-problem-routing-v1/teacher-next-problem-decision.json). Teacher SHA 6283fb56115887e94f116c4ee466210d65c328b6c4e03137c5150f39cfa2bc18. Latest measured worker SHA f44abf5f5316212319b29ec4b4dd5a94c5402cb421235d035180d81ddb1373e9. Frozen registry SHA 231597b076ab5cdbafd32f83721c12055679faefd1a6018147f9da160517ff7f, exact scores R-FORCE-AT .281174492, marked .191799496, thick .094384095, center .036901264. These are predicted conditional native-acceptance proxy values; not probability of solving physical Yang–Mills.
+
+Selected **R-FORCE-AT**, problem only, dispatched by the predictive teacher adapter to independent compute research worker. No fixed technique ID, proof body, or prewritten tactic issued; worker independently chooses its approach within actual physical red problem. Paused original selector attempt FORCE-D1-S1 remains paused, not reused or counted as this receipt. Other selector siblings remain queued; no new scalar-selector start. Worker result and mathematical review separate, actual open physical claim remains unproved.

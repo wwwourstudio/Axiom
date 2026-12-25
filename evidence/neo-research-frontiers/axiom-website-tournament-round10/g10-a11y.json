@@ -1,0 +1,2862 @@
+{
+  "engine": "158.0.8127.0",
+  "priorSha": "201f2d58cab14e4c94f27efcfce4a7ceb7fadd61f76f329fc1fca4bdfef26c4a",
+  "championSha": "d15b9bb4d966a157ec2fb30febd2fdbe36f3822e955e5cd6226c3b1030926dc1",
+  "summary": [
+    {
+      "id": "G9",
+      "css": "",
+      "passed": 0,
+      "total": 18,
+      "all": false,
+      "geometryUnchanged": true,
+      "minPlaceholder": 3.3864421649441976,
+      "minBrandClearance": -1.671875
+    },
+    {
+      "id": "placeholder",
+      "css": "#search::placeholder{color:#bccee7;opacity:1}",
+      "passed": 16,
+      "total": 18,
+      "all": false,
+      "geometryUnchanged": true,
+      "minPlaceholder": 9.74873872848062,
+      "minBrandClearance": -1.671875
+    },
+    {
+      "id": "focus",
+      "css": "@media(max-width:322px){#nav-home:focus-visible{outline-offset:0}}",
+      "passed": 0,
+      "total": 18,
+      "all": false,
+      "geometryUnchanged": true,
+      "minPlaceholder": 3.3864421649441976,
+      "minBrandClearance": 0.328125
+    },
+    {
+      "id": "combined",
+      "css": "#search::placeholder{color:#bccee7;opacity:1}\n@media(max-width:322px){#nav-home:focus-visible{outline-offset:0}}",
+      "passed": 18,
+      "total": 18,
+      "all": true,
+      "geometryUnchanged": true,
+      "minPlaceholder": 9.74873872848062,
+      "minBrandClearance": 0.328125
+    }
+  ],
+  "rows": [
+    {
+      "id": "G9",
+      "width": 320,
+      "home": {
+        "brandGap": 3.328125,
+        "verticalOverlap": 24,
+        "focusOuter": 5,
+        "outlineWidth": 3,
+        "outlineColor": "rgb(240, 131, 53)",
+        "backdrop": "rgb(23, 36, 56)",
+        "focus": "nav-home",
+        "height": 631.15625
+      },
+      "search": {
+        "color": "rgb(117, 117, 117)",
+        "opacity": "1",
+        "background": "rgb(23, 36, 56)",
+        "typed": "rgb(238, 246, 255)",
+        "placeholder": "Try boundary",
+        "height": 496.703125,
+        "overflow": false
+      },
+      "quote": {
+        "height": 457.59375,
+        "disabled": true
+      },
+      "placeholderContrast": 3.3864421649441976,
+      "typedContrastDifference": 4.226133074556623,
+      "focusContrast": 5.946250640910905,
+      "brandClearance": -1.671875,
+      "pass": false
+    },
+    {
+      "id": "G9",
+      "width": 321,
+      "home": {
+        "brandGap": 4.328125,
+        "verticalOverlap": 24,
+        "focusOuter": 5,
+        "outlineWidth": 3,
+        "outlineColor": "rgb(240, 131, 53)",
+        "backdrop": "rgb(23, 36, 56)",
+        "focus": "nav-home",
+        "height": 631.15625
+      },
+      "search": {
+        "color": "rgb(117, 117, 117)",
+        "opacity": "1",
+        "background": "rgb(23, 36, 56)",
+        "typed": "rgb(238, 246, 255)",
+        "placeholder": "Try boundary",
+        "height": 496.703125,
+        "overflow": false
+      },
+      "quote": {
+        "height": 457.59375,
+        "disabled": true
+      },
+      "placeholderContrast": 3.3864421649441976,
+      "typedContrastDifference": 4.226133074556623,
+      "focusContrast": 5.946250640910905,
+      "brandClearance": -0.671875,
+      "pass": false
+    },
+    {
+      "id": "G9",
+      "width": 322,
+      "home": {
+        "brandGap": 5.328125,
+        "verticalOverlap": 24,
+        "focusOuter": 5,
+        "outlineWidth": 3,
+        "outlineColor": "rgb(240, 131, 53)",
+        "backdrop": "rgb(23, 36, 56)",
+        "focus": "nav-home",
+        "height": 631.15625
+      },
+      "search": {
+        "color": "rgb(117, 117, 117)",
+        "opacity": "1",
+        "background": "rgb(23, 36, 56)",
+        "typed": "rgb(238, 246, 255)",
+        "placeholder": "Try boundary",
+        "height": 496.703125,
+        "overflow": false
+      },
+      "quote": {
+        "height": 457.59375,
+        "disabled": true
+      },
+      "placeholderContrast": 3.3864421649441976,
+      "typedContrastDifference": 4.226133074556623,
+      "focusContrast": 5.946250640910905,
+      "brandClearance": 0.328125,
+      "pass": false
+    },
+    {
+      "id": "G9",
+      "width": 323,
+      "home": {
+        "brandGap": 6.328125,
+        "verticalOverlap": 24,
+        "focusOuter": 5,
+        "outlineWidth": 3,
+        "outlineColor": "rgb(240, 131, 53)",
+        "backdrop": "rgb(23, 36, 56)",
+        "focus": "nav-home",
+        "height": 631.15625
+      },
+      "search": {
+        "color": "rgb(117, 117, 117)",
+        "opacity": "1",
+        "background": "rgb(23, 36, 56)",
+        "typed": "rgb(238, 246, 255)",
+        "placeholder": "Try boundary",
+        "height": 496.703125,
+        "overflow": false
+      },
+      "quote": {
+        "height": 457.59375,
+        "disabled": true
+      },
+      "placeholderContrast": 3.3864421649441976,
+      "typedContrastDifference": 4.226133074556623,
+      "focusContrast": 5.946250640910905,
+      "brandClearance": 1.328125,
+      "pass": false
+    },
+    {
+      "id": "G9",
+      "width": 324,
+      "home": {
+        "brandGap": 7.328125,
+        "verticalOverlap": 24,
+        "focusOuter": 5,
+        "outlineWidth": 3,
+        "outlineColor": "rgb(240, 131, 53)",
+        "backdrop": "rgb(23, 36, 56)",
+        "focus": "nav-home",
+        "height": 631.15625
+      },
+      "search": {
+        "color": "rgb(117, 117, 117)",
+        "opacity": "1",
+        "background": "rgb(23, 36, 56)",
+        "typed": "rgb(238, 246, 255)",
+        "placeholder": "Try boundary",
+        "height": 496.703125,
+        "overflow": false
+      },
+      "quote": {
+        "height": 433.59375,
+        "disabled": true
+      },
+      "placeholderContrast": 3.3864421649441976,
+      "typedContrastDifference": 4.226133074556623,
+      "focusContrast": 5.946250640910905,
+      "brandClearance": 2.328125,
+      "pass": false
+    },
+    {
+      "id": "G9",
+      "width": 360,
+      "home": {
+        "brandGap": 43.328125,
+        "verticalOverlap": 24,
+        "focusOuter": 5,
+        "outlineWidth": 3,
+        "outlineColor": "rgb(240, 131, 53)",
+        "backdrop": "rgb(23, 36, 56)",
+        "focus": "nav-home",
+        "height": 558.0625
+      },
+      "search": {
+        "color": "rgb(117, 117, 117)",
+        "opacity": "1",
+        "background": "rgb(23, 36, 56)",
+        "typed": "rgb(238, 246, 255)",
+        "placeholder": "Try boundary",
+        "height": 496.703125,
+        "overflow": false
+      },
+      "quote": {
+        "height": 433.59375,
+        "disabled": true
+      },
+      "placeholderContrast": 3.3864421649441976,
+      "typedContrastDifference": 4.226133074556623,
+      "focusContrast": 5.946250640910905,
+      "brandClearance": 38.328125,
+      "pass": false
+    },
+    {
+      "id": "G9",
+      "width": 390,
+      "home": {
+        "brandGap": 73.328125,
+        "verticalOverlap": 24,
+        "focusOuter": 5,
+        "outlineWidth": 3,
+        "outlineColor": "rgb(240, 131, 53)",
+        "backdrop": "rgb(23, 36, 56)",
+        "focus": "nav-home",
+        "height": 507.359375
+      },
+      "search": {
+        "color": "rgb(117, 117, 117)",
+        "opacity": "1",
+        "background": "rgb(23, 36, 56)",
+        "typed": "rgb(238, 246, 255)",
+        "placeholder": "Try boundary",
+        "height": 472.703125,
+        "overflow": false
+      },
+      "quote": {
+        "height": 380.796875,
+        "disabled": true
+      },
+      "placeholderContrast": 3.3864421649441976,
+      "typedContrastDifference": 4.226133074556623,
+      "focusContrast": 5.946250640910905,
+      "brandClearance": 68.328125,
+      "pass": false
+    },
+    {
+      "id": "G9",
+      "width": 430,
+      "home": {
+        "brandGap": 113.328125,
+        "verticalOverlap": 24,
+        "focusOuter": 5,
+        "outlineWidth": 3,
+        "outlineColor": "rgb(240, 131, 53)",
+        "backdrop": "rgb(23, 36, 56)",
+        "focus": "nav-home",
+        "height": 507.359375
+      },
+      "search": {
+        "color": "rgb(117, 117, 117)",
+        "opacity": "1",
+        "background": "rgb(23, 36, 56)",
+        "typed": "rgb(238, 246, 255)",
+        "placeholder": "Try boundary",
+        "height": 448.703125,
+        "overflow": false
+      },
+      "quote": {
+        "height": 380.796875,
+        "disabled": true
+      },
+      "placeholderContrast": 3.3864421649441976,
+      "typedContrastDifference": 4.226133074556623,
+      "focusContrast": 5.946250640910905,
+      "brandClearance": 108.328125,
+      "pass": false
+    },
+    {
+      "id": "G9",
+      "width": 600,
+      "home": {
+        "brandGap": 283.328125,
+        "verticalOverlap": 24,
+        "focusOuter": 5,
+        "outlineWidth": 3,
+        "outlineColor": "rgb(240, 131, 53)",
+        "backdrop": "rgb(23, 36, 56)",
+        "focus": "nav-home",
+        "height": 462.578125
+      },
+      "search": {
+        "color": "rgb(117, 117, 117)",
+        "opacity": "1",
+        "background": "rgb(23, 36, 56)",
+        "typed": "rgb(238, 246, 255)",
+        "placeholder": "Try boundary",
+        "height": 424.703125,
+        "overflow": false
+      },
+      "quote": {
+        "height": 356.796875,
+        "disabled": true
+      },
+      "placeholderContrast": 3.3864421649441976,
+      "typedContrastDifference": 4.226133074556623,
+      "focusContrast": 5.946250640910905,
+      "brandClearance": 278.328125,
+      "pass": false
+    },
+    {
+      "id": "G9",
+      "width": 759,
+      "home": {
+        "brandGap": 442.328125,
+        "verticalOverlap": 24,
+        "focusOuter": 5,
+        "outlineWidth": 3,
+        "outlineColor": "rgb(240, 131, 53)",
+        "backdrop": "rgb(23, 36, 56)",
+        "focus": "nav-home",
+        "height": 411.875
+      },
+      "search": {
+        "color": "rgb(117, 117, 117)",
+        "opacity": "1",
+        "background": "rgb(23, 36, 56)",
+        "typed": "rgb(238, 246, 255)",
+        "placeholder": "Try boundary",
+        "height": 424.703125,
+        "overflow": false
+      },
+      "quote": {
+        "height": 356.796875,
+        "disabled": true
+      },
+      "placeholderContrast": 3.3864421649441976,
+      "typedContrastDifference": 4.226133074556623,
+      "focusContrast": 5.946250640910905,
+      "brandClearance": 437.328125,
+      "pass": false
+    },
+    {
+      "id": "G9",
+      "width": 760,
+      "home": {
+        "brandGap": 393.328125,
+        "verticalOverlap": 24,
+        "focusOuter": 5,
+        "outlineWidth": 3,
+        "outlineColor": "rgb(240, 131, 53)",
+        "backdrop": "rgb(23, 36, 56)",
+        "focus": "nav-home",
+        "height": 418.84375
+      },
+      "search": {
+        "color": "rgb(117, 117, 117)",
+        "opacity": "1",
+        "background": "rgb(23, 36, 56)",
+        "typed": "rgb(238, 246, 255)",
+        "placeholder": "Try boundary",
+        "height": 424.703125,
+        "overflow": false
+      },
+      "quote": {
+        "height": 326.796875,
+        "disabled": true
+      },
+      "placeholderContrast": 3.3864421649441976,
+      "typedContrastDifference": 4.226133074556623,
+      "focusContrast": 5.946250640910905,
+      "brandClearance": 388.328125,
+      "pass": false
+    },
+    {
+      "id": "G9",
+      "width": 768,
+      "home": {
+        "brandGap": 401.328125,
+        "verticalOverlap": 24,
+        "focusOuter": 5,
+        "outlineWidth": 3,
+        "outlineColor": "rgb(240, 131, 53)",
+        "backdrop": "rgb(23, 36, 56)",
+        "focus": "nav-home",
+        "height": 418.84375
+      },
+      "search": {
+        "color": "rgb(117, 117, 117)",
+        "opacity": "1",
+        "background": "rgb(23, 36, 56)",
+        "typed": "rgb(238, 246, 255)",
+        "placeholder": "Try boundary",
+        "height": 424.703125,
+        "overflow": false
+      },
+      "quote": {
+        "height": 326.796875,
+        "disabled": true
+      },
+      "placeholderContrast": 3.3864421649441976,
+      "typedContrastDifference": 4.226133074556623,
+      "focusContrast": 5.946250640910905,
+      "brandClearance": 396.328125,
+      "pass": false
+    },
+    {
+      "id": "G9",
+      "width": 899,
+      "home": {
+        "brandGap": 532.328125,
+        "verticalOverlap": 24,
+        "focusOuter": 5,
+        "outlineWidth": 3,
+        "outlineColor": "rgb(240, 131, 53)",
+        "backdrop": "rgb(23, 36, 56)",
+        "focus": "nav-home",
+        "height": 396.453125
+      },
+      "search": {
+        "color": "rgb(117, 117, 117)",
+        "opacity": "1",
+        "background": "rgb(23, 36, 56)",
+        "typed": "rgb(238, 246, 255)",
+        "placeholder": "Try boundary",
+        "height": 424.703125,
+        "overflow": false
+      },
+      "quote": {
+        "height": 326.796875,
+        "disabled": true
+      },
+      "placeholderContrast": 3.3864421649441976,
+      "typedContrastDifference": 4.226133074556623,
+      "focusContrast": 5.946250640910905,
+      "brandClearance": 527.328125,
+      "pass": false
+    },
+    {
+      "id": "G9",
+      "width": 900,
+      "home": {
+        "brandGap": 533.328125,
+        "verticalOverlap": 24,
+        "focusOuter": 5,
+        "outlineWidth": 3,
+        "outlineColor": "rgb(240, 131, 53)",
+        "backdrop": "rgb(23, 36, 56)",
+        "focus": "nav-home",
+        "height": 349.828125
+      },
+      "search": {
+        "color": "rgb(117, 117, 117)",
+        "opacity": "1",
+        "background": "rgb(23, 36, 56)",
+        "typed": "rgb(238, 246, 255)",
+        "placeholder": "Try boundary",
+        "height": 321.75,
+        "overflow": false
+      },
+      "quote": {
+        "height": 314.796875,
+        "disabled": true
+      },
+      "placeholderContrast": 3.3864421649441976,
+      "typedContrastDifference": 4.226133074556623,
+      "focusContrast": 5.946250640910905,
+      "brandClearance": 528.328125,
+      "pass": false
+    },
+    {
+      "id": "G9",
+      "width": 1024,
+      "home": {
+        "brandGap": 657.328125,
+        "verticalOverlap": 24,
+        "focusOuter": 5,
+        "outlineWidth": 3,
+        "outlineColor": "rgb(240, 131, 53)",
+        "backdrop": "rgb(23, 36, 56)",
+        "focus": "nav-home",
+        "height": 327.4375
+      },
+      "search": {
+        "color": "rgb(117, 117, 117)",
+        "opacity": "1",
+        "background": "rgb(23, 36, 56)",
+        "typed": "rgb(238, 246, 255)",
+        "placeholder": "Try boundary",
+        "height": 321.75,
+        "overflow": false
+      },
+      "quote": {
+        "height": 290.796875,
+        "disabled": true
+      },
+      "placeholderContrast": 3.3864421649441976,
+      "typedContrastDifference": 4.226133074556623,
+      "focusContrast": 5.946250640910905,
+      "brandClearance": 652.328125,
+      "pass": false
+    },
+    {
+      "id": "G9",
+      "width": 1280,
+      "home": {
+        "brandGap": 673.328125,
+        "verticalOverlap": 24,
+        "focusOuter": 5,
+        "outlineWidth": 3,
+        "outlineColor": "rgb(240, 131, 53)",
+        "backdrop": "rgb(23, 36, 56)",
+        "focus": "nav-home",
+        "height": 290.390625
+      },
+      "search": {
+        "color": "rgb(117, 117, 117)",
+        "opacity": "1",
+        "background": "rgb(23, 36, 56)",
+        "typed": "rgb(238, 246, 255)",
+        "placeholder": "Try boundary",
+        "height": 321.75,
+        "overflow": false
+      },
+      "quote": {
+        "height": 290.796875,
+        "disabled": true
+      },
+      "placeholderContrast": 3.3864421649441976,
+      "typedContrastDifference": 4.226133074556623,
+      "focusContrast": 5.946250640910905,
+      "brandClearance": 668.328125,
+      "pass": false
+    },
+    {
+      "id": "G9",
+      "width": 1440,
+      "home": {
+        "brandGap": 673.328125,
+        "verticalOverlap": 24,
+        "focusOuter": 5,
+        "outlineWidth": 3,
+        "outlineColor": "rgb(240, 131, 53)",
+        "backdrop": "rgb(23, 36, 56)",
+        "focus": "nav-home",
+        "height": 290.390625
+      },
+      "search": {
+        "color": "rgb(117, 117, 117)",
+        "opacity": "1",
+        "background": "rgb(23, 36, 56)",
+        "typed": "rgb(238, 246, 255)",
+        "placeholder": "Try boundary",
+        "height": 321.75,
+        "overflow": false
+      },
+      "quote": {
+        "height": 290.796875,
+        "disabled": true
+      },
+      "placeholderContrast": 3.3864421649441976,
+      "typedContrastDifference": 4.226133074556623,
+      "focusContrast": 5.946250640910905,
+      "brandClearance": 668.328125,
+      "pass": false
+    },
+    {
+      "id": "G9",
+      "width": 1920,
+      "home": {
+        "brandGap": 673.328125,
+        "verticalOverlap": 24,
+        "focusOuter": 5,
+        "outlineWidth": 3,
+        "outlineColor": "rgb(240, 131, 53)",
+        "backdrop": "rgb(23, 36, 56)",
+        "focus": "nav-home",
+        "height": 290.390625
+      },
+      "search": {
+        "color": "rgb(117, 117, 117)",
+        "opacity": "1",
+        "background": "rgb(23, 36, 56)",
+        "typed": "rgb(238, 246, 255)",
+        "placeholder": "Try boundary",
+        "height": 321.75,
+        "overflow": false
+      },
+      "quote": {
+        "height": 290.796875,
+        "disabled": true
+      },
+      "placeholderContrast": 3.3864421649441976,
+      "typedContrastDifference": 4.226133074556623,
+      "focusContrast": 5.946250640910905,
+      "brandClearance": 668.328125,
+      "pass": false
+    },
+    {
+      "id": "placeholder",
+      "width": 320,
+      "home": {
+        "brandGap": 3.328125,
+        "verticalOverlap": 24,
+        "focusOuter": 5,
+        "outlineWidth": 3,
+        "outlineColor": "rgb(240, 131, 53)",
+        "backdrop": "rgb(23, 36, 56)",
+        "focus": "nav-home",
+        "height": 631.15625
+      },
+      "search": {
+        "color": "rgb(188, 206, 231)",
+        "opacity": "1",
+        "background": "rgb(23, 36, 56)",
+        "typed": "rgb(238, 246, 255)",
+        "placeholder": "Try boundary",
+        "height": 496.703125,
+        "overflow": false
+      },
+      "quote": {
+        "height": 457.59375,
+        "disabled": true
+      },
+      "placeholderContrast": 9.74873872848062,
+      "typedContrastDifference": 1.468041726929564,
+      "focusContrast": 5.946250640910905,
+      "brandClearance": -1.671875,
+      "pass": false
+    },
+    {
+      "id": "placeholder",
+      "width": 321,
+      "home": {
+        "brandGap": 4.328125,
+        "verticalOverlap": 24,
+        "focusOuter": 5,
+        "outlineWidth": 3,
+        "outlineColor": "rgb(240, 131, 53)",
+        "backdrop": "rgb(23, 36, 56)",
+        "focus": "nav-home",
+        "height": 631.15625
+      },
+      "search": {
+        "color": "rgb(188, 206, 231)",
+        "opacity": "1",
+        "background": "rgb(23, 36, 56)",
+        "typed": "rgb(238, 246, 255)",
+        "placeholder": "Try boundary",
+        "height": 496.703125,
+        "overflow": false
+      },
+      "quote": {
+        "height": 457.59375,
+        "disabled": true
+      },
+      "placeholderContrast": 9.74873872848062,
+      "typedContrastDifference": 1.468041726929564,
+      "focusContrast": 5.946250640910905,
+      "brandClearance": -0.671875,
+      "pass": false
+    },
+    {
+      "id": "placeholder",
+      "width": 322,
+      "home": {
+        "brandGap": 5.328125,
+        "verticalOverlap": 24,
+        "focusOuter": 5,
+        "outlineWidth": 3,
+        "outlineColor": "rgb(240, 131, 53)",
+        "backdrop": "rgb(23, 36, 56)",
+        "focus": "nav-home",
+        "height": 631.15625
+      },
+      "search": {
+        "color": "rgb(188, 206, 231)",
+        "opacity": "1",
+        "background": "rgb(23, 36, 56)",
+        "typed": "rgb(238, 246, 255)",
+        "placeholder": "Try boundary",
+        "height": 496.703125,
+        "overflow": false
+      },
+      "quote": {
+        "height": 457.59375,
+        "disabled": true
+      },
+      "placeholderContrast": 9.74873872848062,
+      "typedContrastDifference": 1.468041726929564,
+      "focusContrast": 5.946250640910905,
+      "brandClearance": 0.328125,
+      "pass": true
+    },
+    {
+      "id": "placeholder",
+      "width": 323,
+      "home": {
+        "brandGap": 6.328125,
+        "verticalOverlap": 24,
+        "focusOuter": 5,
+        "outlineWidth": 3,
+        "outlineColor": "rgb(240, 131, 53)",
+        "backdrop": "rgb(23, 36, 56)",
+        "focus": "nav-home",
+        "height": 631.15625
+      },
+      "search": {
+        "color": "rgb(188, 206, 231)",
+        "opacity": "1",
+        "background": "rgb(23, 36, 56)",
+        "typed": "rgb(238, 246, 255)",
+        "placeholder": "Try boundary",
+        "height": 496.703125,
+        "overflow": false
+      },
+      "quote": {
+        "height": 457.59375,
+        "disabled": true
+      },
+      "placeholderContrast": 9.74873872848062,
+      "typedContrastDifference": 1.468041726929564,
+      "focusContrast": 5.946250640910905,
+      "brandClearance": 1.328125,
+      "pass": true
+    },
+    {
+      "id": "placeholder",
+      "width": 324,
+      "home": {
+        "brandGap": 7.328125,
+        "verticalOverlap": 24,
+        "focusOuter": 5,
+        "outlineWidth": 3,
+        "outlineColor": "rgb(240, 131, 53)",
+        "backdrop": "rgb(23, 36, 56)",
+        "focus": "nav-home",
+        "height": 631.15625
+      },
+      "search": {
+        "color": "rgb(188, 206, 231)",
+        "opacity": "1",
+        "background": "rgb(23, 36, 56)",
+        "typed": "rgb(238, 246, 255)",
+        "placeholder": "Try boundary",
+        "height": 496.703125,
+        "overflow": false
+      },
+      "quote": {
+        "height": 433.59375,
+        "disabled": true
+      },
+      "placeholderContrast": 9.74873872848062,
+      "typedContrastDifference": 1.468041726929564,
+      "focusContrast": 5.946250640910905,
+      "brandClearance": 2.328125,
+      "pass": true
+    },
+    {
+      "id": "placeholder",
+      "width": 360,
+      "home": {
+        "brandGap": 43.328125,
+        "verticalOverlap": 24,
+        "focusOuter": 5,
+        "outlineWidth": 3,
+        "outlineColor": "rgb(240, 131, 53)",
+        "backdrop": "rgb(23, 36, 56)",
+        "focus": "nav-home",
+        "height": 558.0625
+      },
+      "search": {
+        "color": "rgb(188, 206, 231)",
+        "opacity": "1",
+        "background": "rgb(23, 36, 56)",
+        "typed": "rgb(238, 246, 255)",
+        "placeholder": "Try boundary",
+        "height": 496.703125,
+        "overflow": false
+      },
+      "quote": {
+        "height": 433.59375,
+        "disabled": true
+      },
+      "placeholderContrast": 9.74873872848062,
+      "typedContrastDifference": 1.468041726929564,
+      "focusContrast": 5.946250640910905,
+      "brandClearance": 38.328125,
+      "pass": true
+    },
+    {
+      "id": "placeholder",
+      "width": 390,
+      "home": {
+        "brandGap": 73.328125,
+        "verticalOverlap": 24,
+        "focusOuter": 5,
+        "outlineWidth": 3,
+        "outlineColor": "rgb(240, 131, 53)",
+        "backdrop": "rgb(23, 36, 56)",
+        "focus": "nav-home",
+        "height": 507.359375
+      },
+      "search": {
+        "color": "rgb(188, 206, 231)",
+        "opacity": "1",
+        "background": "rgb(23, 36, 56)",
+        "typed": "rgb(238, 246, 255)",
+        "placeholder": "Try boundary",
+        "height": 472.703125,
+        "overflow": false
+      },
+      "quote": {
+        "height": 380.796875,
+        "disabled": true
+      },
+      "placeholderContrast": 9.74873872848062,
+      "typedContrastDifference": 1.468041726929564,
+      "focusContrast": 5.946250640910905,
+      "brandClearance": 68.328125,
+      "pass": true
+    },
+    {
+      "id": "placeholder",
+      "width": 430,
+      "home": {
+        "brandGap": 113.328125,
+        "verticalOverlap": 24,
+        "focusOuter": 5,
+        "outlineWidth": 3,
+        "outlineColor": "rgb(240, 131, 53)",
+        "backdrop": "rgb(23, 36, 56)",
+        "focus": "nav-home",
+        "height": 507.359375
+      },
+      "search": {
+        "color": "rgb(188, 206, 231)",
+        "opacity": "1",
+        "background": "rgb(23, 36, 56)",
+        "typed": "rgb(238, 246, 255)",
+        "placeholder": "Try boundary",
+        "height": 448.703125,
+        "overflow": false
+      },
+      "quote": {
+        "height": 380.796875,
+        "disabled": true
+      },
+      "placeholderContrast": 9.74873872848062,
+      "typedContrastDifference": 1.468041726929564,
+      "focusContrast": 5.946250640910905,
+      "brandClearance": 108.328125,
+      "pass": true
+    },
+    {
+      "id": "placeholder",
+      "width": 600,
+      "home": {
+        "brandGap": 283.328125,
+        "verticalOverlap": 24,
+        "focusOuter": 5,
+        "outlineWidth": 3,
+        "outlineColor": "rgb(240, 131, 53)",
+        "backdrop": "rgb(23, 36, 56)",
+        "focus": "nav-home",
+        "height": 462.578125
+      },
+      "search": {
+        "color": "rgb(188, 206, 231)",
+        "opacity": "1",
+        "background": "rgb(23, 36, 56)",
+        "typed": "rgb(238, 246, 255)",
+        "placeholder": "Try boundary",
+        "height": 424.703125,
+        "overflow": false
+      },
+      "quote": {
+        "height": 356.796875,
+        "disabled": true
+      },
+      "placeholderContrast": 9.74873872848062,
+      "typedContrastDifference": 1.468041726929564,
+      "focusContrast": 5.946250640910905,
+      "brandClearance": 278.328125,
+      "pass": true
+    },
+    {
+      "id": "placeholder",
+      "width": 759,
+      "home": {
+        "brandGap": 442.328125,
+        "verticalOverlap": 24,
+        "focusOuter": 5,
+        "outlineWidth": 3,
+        "outlineColor": "rgb(240, 131, 53)",
+        "backdrop": "rgb(23, 36, 56)",
+        "focus": "nav-home",
+        "height": 411.875
+      },
+      "search": {
+        "color": "rgb(188, 206, 231)",
+        "opacity": "1",
+        "background": "rgb(23, 36, 56)",
+        "typed": "rgb(238, 246, 255)",
+        "placeholder": "Try boundary",
+        "height": 424.703125,
+        "overflow": false
+      },
+      "quote": {
+        "height": 356.796875,
+        "disabled": true
+      },
+      "placeholderContrast": 9.74873872848062,
+      "typedContrastDifference": 1.468041726929564,
+      "focusContrast": 5.946250640910905,
+      "brandClearance": 437.328125,
+      "pass": true
+    },
+    {
+      "id": "placeholder",
+      "width": 760,
+      "home": {
+        "brandGap": 393.328125,
+        "verticalOverlap": 24,
+        "focusOuter": 5,
+        "outlineWidth": 3,
+        "outlineColor": "rgb(240, 131, 53)",
+        "backdrop": "rgb(23, 36, 56)",
+        "focus": "nav-home",
+        "height": 418.84375
+      },
+      "search": {
+        "color": "rgb(188, 206, 231)",
+        "opacity": "1",
+        "background": "rgb(23, 36, 56)",
+        "typed": "rgb(238, 246, 255)",
+        "placeholder": "Try boundary",
+        "height": 424.703125,
+        "overflow": false
+      },
+      "quote": {
+        "height": 326.796875,
+        "disabled": true
+      },
+      "placeholderContrast": 9.74873872848062,
+      "typedContrastDifference": 1.468041726929564,
+      "focusContrast": 5.946250640910905,
+      "brandClearance": 388.328125,
+      "pass": true
+    },
+    {
+      "id": "placeholder",
+      "width": 768,
+      "home": {
+        "brandGap": 401.328125,
+        "verticalOverlap": 24,
+        "focusOuter": 5,
+        "outlineWidth": 3,
+        "outlineColor": "rgb(240, 131, 53)",
+        "backdrop": "rgb(23, 36, 56)",
+        "focus": "nav-home",
+        "height": 418.84375
+      },
+      "search": {
+        "color": "rgb(188, 206, 231)",
+        "opacity": "1",
+        "background": "rgb(23, 36, 56)",
+        "typed": "rgb(238, 246, 255)",
+        "placeholder": "Try boundary",
+        "height": 424.703125,
+        "overflow": false
+      },
+      "quote": {
+        "height": 326.796875,
+        "disabled": true
+      },
+      "placeholderContrast": 9.74873872848062,
+      "typedContrastDifference": 1.468041726929564,
+      "focusContrast": 5.946250640910905,
+      "brandClearance": 396.328125,
+      "pass": true
+    },
+    {
+      "id": "placeholder",
+      "width": 899,
+      "home": {
+        "brandGap": 532.328125,
+        "verticalOverlap": 24,
+        "focusOuter": 5,
+        "outlineWidth": 3,
+        "outlineColor": "rgb(240, 131, 53)",
+        "backdrop": "rgb(23, 36, 56)",
+        "focus": "nav-home",
+        "height": 396.453125
+      },
+      "search": {
+        "color": "rgb(188, 206, 231)",
+        "opacity": "1",
+        "background": "rgb(23, 36, 56)",
+        "typed": "rgb(238, 246, 255)",
+        "placeholder": "Try boundary",
+        "height": 424.703125,
+        "overflow": false
+      },
+      "quote": {
+        "height": 326.796875,
+        "disabled": true
+      },
+      "placeholderContrast": 9.74873872848062,
+      "typedContrastDifference": 1.468041726929564,
+      "focusContrast": 5.946250640910905,
+      "brandClearance": 527.328125,
+      "pass": true
+    },
+    {
+      "id": "placeholder",
+      "width": 900,
+      "home": {
+        "brandGap": 533.328125,
+        "verticalOverlap": 24,
+        "focusOuter": 5,
+        "outlineWidth": 3,
+        "outlineColor": "rgb(240, 131, 53)",
+        "backdrop": "rgb(23, 36, 56)",
+        "focus": "nav-home",
+        "height": 349.828125
+      },
+      "search": {
+        "color": "rgb(188, 206, 231)",
+        "opacity": "1",
+        "background": "rgb(23, 36, 56)",
+        "typed": "rgb(238, 246, 255)",
+        "placeholder": "Try boundary",
+        "height": 321.75,
+        "overflow": false
+      },
+      "quote": {
+        "height": 314.796875,
+        "disabled": true
+      },
+      "placeholderContrast": 9.74873872848062,
+      "typedContrastDifference": 1.468041726929564,
+      "focusContrast": 5.946250640910905,
+      "brandClearance": 528.328125,
+      "pass": true
+    },
+    {
+      "id": "placeholder",
+      "width": 1024,
+      "home": {
+        "brandGap": 657.328125,
+        "verticalOverlap": 24,
+        "focusOuter": 5,
+        "outlineWidth": 3,
+        "outlineColor": "rgb(240, 131, 53)",
+        "backdrop": "rgb(23, 36, 56)",
+        "focus": "nav-home",
+        "height": 327.4375
+      },
+      "search": {
+        "color": "rgb(188, 206, 231)",
+        "opacity": "1",
+        "background": "rgb(23, 36, 56)",
+        "typed": "rgb(238, 246, 255)",
+        "placeholder": "Try boundary",
+        "height": 321.75,
+        "overflow": false
+      },
+      "quote": {
+        "height": 290.796875,
+        "disabled": true
+      },
+      "placeholderContrast": 9.74873872848062,
+      "typedContrastDifference": 1.468041726929564,
+      "focusContrast": 5.946250640910905,
+      "brandClearance": 652.328125,
+      "pass": true
+    },
+    {
+      "id": "placeholder",
+      "width": 1280,
+      "home": {
+        "brandGap": 673.328125,
+        "verticalOverlap": 24,
+        "focusOuter": 5,
+        "outlineWidth": 3,
+        "outlineColor": "rgb(240, 131, 53)",
+        "backdrop": "rgb(23, 36, 56)",
+        "focus": "nav-home",
+        "height": 290.390625
+      },
+      "search": {
+        "color": "rgb(188, 206, 231)",
+        "opacity": "1",
+        "background": "rgb(23, 36, 56)",
+        "typed": "rgb(238, 246, 255)",
+        "placeholder": "Try boundary",
+        "height": 321.75,
+        "overflow": false
+      },
+      "quote": {
+        "height": 290.796875,
+        "disabled": true
+      },
+      "placeholderContrast": 9.74873872848062,
+      "typedContrastDifference": 1.468041726929564,
+      "focusContrast": 5.946250640910905,
+      "brandClearance": 668.328125,
+      "pass": true
+    },
+    {
+      "id": "placeholder",
+      "width": 1440,
+      "home": {
+        "brandGap": 673.328125,
+        "verticalOverlap": 24,
+        "focusOuter": 5,
+        "outlineWidth": 3,
+        "outlineColor": "rgb(240, 131, 53)",
+        "backdrop": "rgb(23, 36, 56)",
+        "focus": "nav-home",
+        "height": 290.390625
+      },
+      "search": {
+        "color": "rgb(188, 206, 231)",
+        "opacity": "1",
+        "background": "rgb(23, 36, 56)",
+        "typed": "rgb(238, 246, 255)",
+        "placeholder": "Try boundary",
+        "height": 321.75,
+        "overflow": false
+      },
+      "quote": {
+        "height": 290.796875,
+        "disabled": true
+      },
+      "placeholderContrast": 9.74873872848062,
+      "typedContrastDifference": 1.468041726929564,
+      "focusContrast": 5.946250640910905,
+      "brandClearance": 668.328125,
+      "pass": true
+    },
+    {
+      "id": "placeholder",
+      "width": 1920,
+      "home": {
+        "brandGap": 673.328125,
+        "verticalOverlap": 24,
+        "focusOuter": 5,
+        "outlineWidth": 3,
+        "outlineColor": "rgb(240, 131, 53)",
+        "backdrop": "rgb(23, 36, 56)",
+        "focus": "nav-home",
+        "height": 290.390625
+      },
+      "search": {
+        "color": "rgb(188, 206, 231)",
+        "opacity": "1",
+        "background": "rgb(23, 36, 56)",
+        "typed": "rgb(238, 246, 255)",
+        "placeholder": "Try boundary",
+        "height": 321.75,
+        "overflow": false
+      },
+      "quote": {
+        "height": 290.796875,
+        "disabled": true
+      },
+      "placeholderContrast": 9.74873872848062,
+      "typedContrastDifference": 1.468041726929564,
+      "focusContrast": 5.946250640910905,
+      "brandClearance": 668.328125,
+      "pass": true
+    },
+    {
+      "id": "focus",
+      "width": 320,
+      "home": {
+        "brandGap": 3.328125,
+        "verticalOverlap": 24,
+        "focusOuter": 3,
+        "outlineWidth": 3,
+        "outlineColor": "rgb(240, 131, 53)",
+        "backdrop": "rgb(23, 36, 56)",
+        "focus": "nav-home",
+        "height": 631.15625
+      },
+      "search": {
+        "color": "rgb(117, 117, 117)",
+        "opacity": "1",
+        "background": "rgb(23, 36, 56)",
+        "typed": "rgb(238, 246, 255)",
+        "placeholder": "Try boundary",
+        "height": 496.703125,
+        "overflow": false
+      },
+      "quote": {
+        "height": 457.59375,
+        "disabled": true
+      },
+      "placeholderContrast": 3.3864421649441976,
+      "typedContrastDifference": 4.226133074556623,
+      "focusContrast": 5.946250640910905,
+      "brandClearance": 0.328125,
+      "pass": false
+    },
+    {
+      "id": "focus",
+      "width": 321,
+      "home": {
+        "brandGap": 4.328125,
+        "verticalOverlap": 24,
+        "focusOuter": 3,
+        "outlineWidth": 3,
+        "outlineColor": "rgb(240, 131, 53)",
+        "backdrop": "rgb(23, 36, 56)",
+        "focus": "nav-home",
+        "height": 631.15625
+      },
+      "search": {
+        "color": "rgb(117, 117, 117)",
+        "opacity": "1",
+        "background": "rgb(23, 36, 56)",
+        "typed": "rgb(238, 246, 255)",
+        "placeholder": "Try boundary",
+        "height": 496.703125,
+        "overflow": false
+      },
+      "quote": {
+        "height": 457.59375,
+        "disabled": true
+      },
+      "placeholderContrast": 3.3864421649441976,
+      "typedContrastDifference": 4.226133074556623,
+      "focusContrast": 5.946250640910905,
+      "brandClearance": 1.328125,
+      "pass": false
+    },
+    {
+      "id": "focus",
+      "width": 322,
+      "home": {
+        "brandGap": 5.328125,
+        "verticalOverlap": 24,
+        "focusOuter": 3,
+        "outlineWidth": 3,
+        "outlineColor": "rgb(240, 131, 53)",
+        "backdrop": "rgb(23, 36, 56)",
+        "focus": "nav-home",
+        "height": 631.15625
+      },
+      "search": {
+        "color": "rgb(117, 117, 117)",
+        "opacity": "1",
+        "background": "rgb(23, 36, 56)",
+        "typed": "rgb(238, 246, 255)",
+        "placeholder": "Try boundary",
+        "height": 496.703125,
+        "overflow": false
+      },
+      "quote": {
+        "height": 457.59375,
+        "disabled": true
+      },
+      "placeholderContrast": 3.3864421649441976,
+      "typedContrastDifference": 4.226133074556623,
+      "focusContrast": 5.946250640910905,
+      "brandClearance": 2.328125,
+      "pass": false
+    },
+    {
+      "id": "focus",
+      "width": 323,
+      "home": {
+        "brandGap": 6.328125,
+        "verticalOverlap": 24,
+        "focusOuter": 5,
+        "outlineWidth": 3,
+        "outlineColor": "rgb(240, 131, 53)",
+        "backdrop": "rgb(23, 36, 56)",
+        "focus": "nav-home",
+        "height": 631.15625
+      },
+      "search": {
+        "color": "rgb(117, 117, 117)",
+        "opacity": "1",
+        "background": "rgb(23, 36, 56)",
+        "typed": "rgb(238, 246, 255)",
+        "placeholder": "Try boundary",
+        "height": 496.703125,
+        "overflow": false
+      },
+      "quote": {
+        "height": 457.59375,
+        "disabled": true
+      },
+      "placeholderContrast": 3.3864421649441976,
+      "typedContrastDifference": 4.226133074556623,
+      "focusContrast": 5.946250640910905,
+      "brandClearance": 1.328125,
+      "pass": false
+    },
+    {
+      "id": "focus",
+      "width": 324,
+      "home": {
+        "brandGap": 7.328125,
+        "verticalOverlap": 24,
+        "focusOuter": 5,
+        "outlineWidth": 3,
+        "outlineColor": "rgb(240, 131, 53)",
+        "backdrop": "rgb(23, 36, 56)",
+        "focus": "nav-home",
+        "height": 631.15625
+      },
+      "search": {
+        "color": "rgb(117, 117, 117)",
+        "opacity": "1",
+        "background": "rgb(23, 36, 56)",
+        "typed": "rgb(238, 246, 255)",
+        "placeholder": "Try boundary",
+        "height": 496.703125,
+        "overflow": false
+      },
+      "quote": {
+        "height": 433.59375,
+        "disabled": true
+      },
+      "placeholderContrast": 3.3864421649441976,
+      "typedContrastDifference": 4.226133074556623,
+      "focusContrast": 5.946250640910905,
+      "brandClearance": 2.328125,
+      "pass": false
+    },
+    {
+      "id": "focus",
+      "width": 360,
+      "home": {
+        "brandGap": 43.328125,
+        "verticalOverlap": 24,
+        "focusOuter": 5,
+        "outlineWidth": 3,
+        "outlineColor": "rgb(240, 131, 53)",
+        "backdrop": "rgb(23, 36, 56)",
+        "focus": "nav-home",
+        "height": 558.0625
+      },
+      "search": {
+        "color": "rgb(117, 117, 117)",
+        "opacity": "1",
+        "background": "rgb(23, 36, 56)",
+        "typed": "rgb(238, 246, 255)",
+        "placeholder": "Try boundary",
+        "height": 496.703125,
+        "overflow": false
+      },
+      "quote": {
+        "height": 433.59375,
+        "disabled": true
+      },
+      "placeholderContrast": 3.3864421649441976,
+      "typedContrastDifference": 4.226133074556623,
+      "focusContrast": 5.946250640910905,
+      "brandClearance": 38.328125,
+      "pass": false
+    },
+    {
+      "id": "focus",
+      "width": 390,
+      "home": {
+        "brandGap": 73.328125,
+        "verticalOverlap": 24,
+        "focusOuter": 5,
+        "outlineWidth": 3,
+        "outlineColor": "rgb(240, 131, 53)",
+        "backdrop": "rgb(23, 36, 56)",
+        "focus": "nav-home",
+        "height": 507.359375
+      },
+      "search": {
+        "color": "rgb(117, 117, 117)",
+        "opacity": "1",
+        "background": "rgb(23, 36, 56)",
+        "typed": "rgb(238, 246, 255)",
+        "placeholder": "Try boundary",
+        "height": 472.703125,
+        "overflow": false
+      },
+      "quote": {
+        "height": 380.796875,
+        "disabled": true
+      },
+      "placeholderContrast": 3.3864421649441976,
+      "typedContrastDifference": 4.226133074556623,
+      "focusContrast": 5.946250640910905,
+      "brandClearance": 68.328125,
+      "pass": false
+    },
+    {
+      "id": "focus",
+      "width": 430,
+      "home": {
+        "brandGap": 113.328125,
+        "verticalOverlap": 24,
+        "focusOuter": 5,
+        "outlineWidth": 3,
+        "outlineColor": "rgb(240, 131, 53)",
+        "backdrop": "rgb(23, 36, 56)",
+        "focus": "nav-home",
+        "height": 507.359375
+      },
+      "search": {
+        "color": "rgb(117, 117, 117)",
+        "opacity": "1",
+        "background": "rgb(23, 36, 56)",
+        "typed": "rgb(238, 246, 255)",
+        "placeholder": "Try boundary",
+        "height": 448.703125,
+        "overflow": false
+      },
+      "quote": {
+        "height": 380.796875,
+        "disabled": true
+      },
+      "placeholderContrast": 3.3864421649441976,
+      "typedContrastDifference": 4.226133074556623,
+      "focusContrast": 5.946250640910905,
+      "brandClearance": 108.328125,
+      "pass": false
+    },
+    {
+      "id": "focus",
+      "width": 600,
+      "home": {
+        "brandGap": 283.328125,
+        "verticalOverlap": 24,
+        "focusOuter": 5,
+        "outlineWidth": 3,
+        "outlineColor": "rgb(240, 131, 53)",
+        "backdrop": "rgb(23, 36, 56)",
+        "focus": "nav-home",
+        "height": 462.578125
+      },
+      "search": {
+        "color": "rgb(117, 117, 117)",
+        "opacity": "1",
+        "background": "rgb(23, 36, 56)",
+        "typed": "rgb(238, 246, 255)",
+        "placeholder": "Try boundary",
+        "height": 424.703125,
+        "overflow": false
+      },
+      "quote": {
+        "height": 356.796875,
+        "disabled": true
+      },
+      "placeholderContrast": 3.3864421649441976,
+      "typedContrastDifference": 4.226133074556623,
+      "focusContrast": 5.946250640910905,
+      "brandClearance": 278.328125,
+      "pass": false
+    },
+    {
+      "id": "focus",
+      "width": 759,
+      "home": {
+        "brandGap": 442.328125,
+        "verticalOverlap": 24,
+        "focusOuter": 5,
+        "outlineWidth": 3,
+        "outlineColor": "rgb(240, 131, 53)",
+        "backdrop": "rgb(23, 36, 56)",
+        "focus": "nav-home",
+        "height": 411.875
+      },
+      "search": {
+        "color": "rgb(117, 117, 117)",
+        "opacity": "1",
+        "background": "rgb(23, 36, 56)",
+        "typed": "rgb(238, 246, 255)",
+        "placeholder": "Try boundary",
+        "height": 424.703125,
+        "overflow": false
+      },
+      "quote": {
+        "height": 356.796875,
+        "disabled": true
+      },
+      "placeholderContrast": 3.3864421649441976,
+      "typedContrastDifference": 4.226133074556623,
+      "focusContrast": 5.946250640910905,
+      "brandClearance": 437.328125,
+      "pass": false
+    },
+    {
+      "id": "focus",
+      "width": 760,
+      "home": {
+        "brandGap": 393.328125,
+        "verticalOverlap": 24,
+        "focusOuter": 5,
+        "outlineWidth": 3,
+        "outlineColor": "rgb(240, 131, 53)",
+        "backdrop": "rgb(23, 36, 56)",
+        "focus": "nav-home",
+        "height": 418.84375
+      },
+      "search": {
+        "color": "rgb(117, 117, 117)",
+        "opacity": "1",
+        "background": "rgb(23, 36, 56)",
+        "typed": "rgb(238, 246, 255)",
+        "placeholder": "Try boundary",
+        "height": 424.703125,
+        "overflow": false
+      },
+      "quote": {
+        "height": 326.796875,
+        "disabled": true
+      },
+      "placeholderContrast": 3.3864421649441976,
+      "typedContrastDifference": 4.226133074556623,
+      "focusContrast": 5.946250640910905,
+      "brandClearance": 388.328125,
+      "pass": false
+    },
+    {
+      "id": "focus",
+      "width": 768,
+      "home": {
+        "brandGap": 401.328125,
+        "verticalOverlap": 24,
+        "focusOuter": 5,
+        "outlineWidth": 3,
+        "outlineColor": "rgb(240, 131, 53)",
+        "backdrop": "rgb(23, 36, 56)",
+        "focus": "nav-home",
+        "height": 418.84375
+      },
+      "search": {
+        "color": "rgb(117, 117, 117)",
+        "opacity": "1",
+        "background": "rgb(23, 36, 56)",
+        "typed": "rgb(238, 246, 255)",
+        "placeholder": "Try boundary",
+        "height": 424.703125,
+        "overflow": false
+      },
+      "quote": {
+        "height": 326.796875,
+        "disabled": true
+      },
+      "placeholderContrast": 3.3864421649441976,
+      "typedContrastDifference": 4.226133074556623,
+      "focusContrast": 5.946250640910905,
+      "brandClearance": 396.328125,
+      "pass": false
+    },
+    {
+      "id": "focus",
+      "width": 899,
+      "home": {
+        "brandGap": 532.328125,
+        "verticalOverlap": 24,
+        "focusOuter": 5,
+        "outlineWidth": 3,
+        "outlineColor": "rgb(240, 131, 53)",
+        "backdrop": "rgb(23, 36, 56)",
+        "focus": "nav-home",
+        "height": 396.453125
+      },
+      "search": {
+        "color": "rgb(117, 117, 117)",
+        "opacity": "1",
+        "background": "rgb(23, 36, 56)",
+        "typed": "rgb(238, 246, 255)",
+        "placeholder": "Try boundary",
+        "height": 424.703125,
+        "overflow": false
+      },
+      "quote": {
+        "height": 326.796875,
+        "disabled": true
+      },
+      "placeholderContrast": 3.3864421649441976,
+      "typedContrastDifference": 4.226133074556623,
+      "focusContrast": 5.946250640910905,
+      "brandClearance": 527.328125,
+      "pass": false
+    },
+    {
+      "id": "focus",
+      "width": 900,
+      "home": {
+        "brandGap": 533.328125,
+        "verticalOverlap": 24,
+        "focusOuter": 5,
+        "outlineWidth": 3,
+        "outlineColor": "rgb(240, 131, 53)",
+        "backdrop": "rgb(23, 36, 56)",
+        "focus": "nav-home",
+        "height": 349.828125
+      },
+      "search": {
+        "color": "rgb(117, 117, 117)",
+        "opacity": "1",
+        "background": "rgb(23, 36, 56)",
+        "typed": "rgb(238, 246, 255)",
+        "placeholder": "Try boundary",
+        "height": 321.75,
+        "overflow": false
+      },
+      "quote": {
+        "height": 314.796875,
+        "disabled": true
+      },
+      "placeholderContrast": 3.3864421649441976,
+      "typedContrastDifference": 4.226133074556623,
+      "focusContrast": 5.946250640910905,
+      "brandClearance": 528.328125,
+      "pass": false
+    },
+    {
+      "id": "focus",
+      "width": 1024,
+      "home": {
+        "brandGap": 657.328125,
+        "verticalOverlap": 24,
+        "focusOuter": 5,
+        "outlineWidth": 3,
+        "outlineColor": "rgb(240, 131, 53)",
+        "backdrop": "rgb(23, 36, 56)",
+        "focus": "nav-home",
+        "height": 327.4375
+      },
+      "search": {
+        "color": "rgb(117, 117, 117)",
+        "opacity": "1",
+        "background": "rgb(23, 36, 56)",
+        "typed": "rgb(238, 246, 255)",
+        "placeholder": "Try boundary",
+        "height": 321.75,
+        "overflow": false
+      },
+      "quote": {
+        "height": 290.796875,
+        "disabled": true
+      },
+      "placeholderContrast": 3.3864421649441976,
+      "typedContrastDifference": 4.226133074556623,
+      "focusContrast": 5.946250640910905,
+      "brandClearance": 652.328125,
+      "pass": false
+    },
+    {
+      "id": "focus",
+      "width": 1280,
+      "home": {
+        "brandGap": 673.328125,
+        "verticalOverlap": 24,
+        "focusOuter": 5,
+        "outlineWidth": 3,
+        "outlineColor": "rgb(240, 131, 53)",
+        "backdrop": "rgb(23, 36, 56)",
+        "focus": "nav-home",
+        "height": 290.390625
+      },
+      "search": {
+        "color": "rgb(117, 117, 117)",
+        "opacity": "1",
+        "background": "rgb(23, 36, 56)",
+        "typed": "rgb(238, 246, 255)",
+        "placeholder": "Try boundary",
+        "height": 321.75,
+        "overflow": false
+      },
+      "quote": {
+        "height": 290.796875,
+        "disabled": true
+      },
+      "placeholderContrast": 3.3864421649441976,
+      "typedContrastDifference": 4.226133074556623,
+      "focusContrast": 5.946250640910905,
+      "brandClearance": 668.328125,
+      "pass": false
+    },
+    {
+      "id": "focus",
+      "width": 1440,
+      "home": {
+        "brandGap": 673.328125,
+        "verticalOverlap": 24,
+        "focusOuter": 5,
+        "outlineWidth": 3,
+        "outlineColor": "rgb(240, 131, 53)",
+        "backdrop": "rgb(23, 36, 56)",
+        "focus": "nav-home",
+        "height": 290.390625
+      },
+      "search": {
+        "color": "rgb(117, 117, 117)",
+        "opacity": "1",
+        "background": "rgb(23, 36, 56)",
+        "typed": "rgb(238, 246, 255)",
+        "placeholder": "Try boundary",
+        "height": 321.75,
+        "overflow": false
+      },
+      "quote": {
+        "height": 290.796875,
+        "disabled": true
+      },
+      "placeholderContrast": 3.3864421649441976,
+      "typedContrastDifference": 4.226133074556623,
+      "focusContrast": 5.946250640910905,
+      "brandClearance": 668.328125,
+      "pass": false
+    },
+    {
+      "id": "focus",
+      "width": 1920,
+      "home": {
+        "brandGap": 673.328125,
+        "verticalOverlap": 24,
+        "focusOuter": 5,
+        "outlineWidth": 3,
+        "outlineColor": "rgb(240, 131, 53)",
+        "backdrop": "rgb(23, 36, 56)",
+        "focus": "nav-home",
+        "height": 290.390625
+      },
+      "search": {
+        "color": "rgb(117, 117, 117)",
+        "opacity": "1",
+        "background": "rgb(23, 36, 56)",
+        "typed": "rgb(238, 246, 255)",
+        "placeholder": "Try boundary",
+        "height": 321.75,
+        "overflow": false
+      },
+      "quote": {
+        "height": 290.796875,
+        "disabled": true
+      },
+      "placeholderContrast": 3.3864421649441976,
+      "typedContrastDifference": 4.226133074556623,
+      "focusContrast": 5.946250640910905,
+      "brandClearance": 668.328125,
+      "pass": false
+    },
+    {
+      "id": "combined",
+      "width": 320,
+      "home": {
+        "brandGap": 3.328125,
+        "verticalOverlap": 24,
+        "focusOuter": 3,
+        "outlineWidth": 3,
+        "outlineColor": "rgb(240, 131, 53)",
+        "backdrop": "rgb(23, 36, 56)",
+        "focus": "nav-home",
+        "height": 631.15625
+      },
+      "search": {
+        "color": "rgb(188, 206, 231)",
+        "opacity": "1",
+        "background": "rgb(23, 36, 56)",
+        "typed": "rgb(238, 246, 255)",
+        "placeholder": "Try boundary",
+        "height": 496.703125,
+        "overflow": false
+      },
+      "quote": {
+        "height": 457.59375,
+        "disabled": true
+      },
+      "placeholderContrast": 9.74873872848062,
+      "typedContrastDifference": 1.468041726929564,
+      "focusContrast": 5.946250640910905,
+      "brandClearance": 0.328125,
+      "pass": true
+    },
+    {
+      "id": "combined",
+      "width": 321,
+      "home": {
+        "brandGap": 4.328125,
+        "verticalOverlap": 24,
+        "focusOuter": 3,
+        "outlineWidth": 3,
+        "outlineColor": "rgb(240, 131, 53)",
+        "backdrop": "rgb(23, 36, 56)",
+        "focus": "nav-home",
+        "height": 631.15625
+      },
+      "search": {
+        "color": "rgb(188, 206, 231)",
+        "opacity": "1",
+        "background": "rgb(23, 36, 56)",
+        "typed": "rgb(238, 246, 255)",
+        "placeholder": "Try boundary",
+        "height": 496.703125,
+        "overflow": false
+      },
+      "quote": {
+        "height": 457.59375,
+        "disabled": true
+      },
+      "placeholderContrast": 9.74873872848062,
+      "typedContrastDifference": 1.468041726929564,
+      "focusContrast": 5.946250640910905,
+      "brandClearance": 1.328125,
+      "pass": true
+    },
+    {
+      "id": "combined",
+      "width": 322,
+      "home": {
+        "brandGap": 5.328125,
+        "verticalOverlap": 24,
+        "focusOuter": 3,
+        "outlineWidth": 3,
+        "outlineColor": "rgb(240, 131, 53)",
+        "backdrop": "rgb(23, 36, 56)",
+        "focus": "nav-home",
+        "height": 631.15625
+      },
+      "search": {
+        "color": "rgb(188, 206, 231)",
+        "opacity": "1",
+        "background": "rgb(23, 36, 56)",
+        "typed": "rgb(238, 246, 255)",
+        "placeholder": "Try boundary",
+        "height": 496.703125,
+        "overflow": false
+      },
+      "quote": {
+        "height": 457.59375,
+        "disabled": true
+      },
+      "placeholderContrast": 9.74873872848062,
+      "typedContrastDifference": 1.468041726929564,
+      "focusContrast": 5.946250640910905,
+      "brandClearance": 2.328125,
+      "pass": true
+    },
+    {
+      "id": "combined",
+      "width": 323,
+      "home": {
+        "brandGap": 6.328125,
+        "verticalOverlap": 24,
+        "focusOuter": 5,
+        "outlineWidth": 3,
+        "outlineColor": "rgb(240, 131, 53)",
+        "backdrop": "rgb(23, 36, 56)",
+        "focus": "nav-home",
+        "height": 631.15625
+      },
+      "search": {
+        "color": "rgb(188, 206, 231)",
+        "opacity": "1",
+        "background": "rgb(23, 36, 56)",
+        "typed": "rgb(238, 246, 255)",
+        "placeholder": "Try boundary",
+        "height": 496.703125,
+        "overflow": false
+      },
+      "quote": {
+        "height": 457.59375,
+        "disabled": true
+      },
+      "placeholderContrast": 9.74873872848062,
+      "typedContrastDifference": 1.468041726929564,
+      "focusContrast": 5.946250640910905,
+      "brandClearance": 1.328125,
+      "pass": true
+    },
+    {
+      "id": "combined",
+      "width": 324,
+      "home": {
+        "brandGap": 7.328125,
+        "verticalOverlap": 24,
+        "focusOuter": 5,
+        "outlineWidth": 3,
+        "outlineColor": "rgb(240, 131, 53)",
+        "backdrop": "rgb(23, 36, 56)",
+        "focus": "nav-home",
+        "height": 631.15625
+      },
+      "search": {
+        "color": "rgb(188, 206, 231)",
+        "opacity": "1",
+        "background": "rgb(23, 36, 56)",
+        "typed": "rgb(238, 246, 255)",
+        "placeholder": "Try boundary",
+        "height": 496.703125,
+        "overflow": false
+      },
+      "quote": {
+        "height": 433.59375,
+        "disabled": true
+      },
+      "placeholderContrast": 9.74873872848062,
+      "typedContrastDifference": 1.468041726929564,
+      "focusContrast": 5.946250640910905,
+      "brandClearance": 2.328125,
+      "pass": true
+    },
+    {
+      "id": "combined",
+      "width": 360,
+      "home": {
+        "brandGap": 43.328125,
+        "verticalOverlap": 24,
+        "focusOuter": 5,
+        "outlineWidth": 3,
+        "outlineColor": "rgb(240, 131, 53)",
+        "backdrop": "rgb(23, 36, 56)",
+        "focus": "nav-home",
+        "height": 558.0625
+      },
+      "search": {
+        "color": "rgb(188, 206, 231)",
+        "opacity": "1",
+        "background": "rgb(23, 36, 56)",
+        "typed": "rgb(238, 246, 255)",
+        "placeholder": "Try boundary",
+        "height": 496.703125,
+        "overflow": false
+      },
+      "quote": {
+        "height": 433.59375,
+        "disabled": true
+      },
+      "placeholderContrast": 9.74873872848062,
+      "typedContrastDifference": 1.468041726929564,
+      "focusContrast": 5.946250640910905,
+      "brandClearance": 38.328125,
+      "pass": true
+    },
+    {
+      "id": "combined",
+      "width": 390,
+      "home": {
+        "brandGap": 73.328125,
+        "verticalOverlap": 24,
+        "focusOuter": 5,
+        "outlineWidth": 3,
+        "outlineColor": "rgb(240, 131, 53)",
+        "backdrop": "rgb(23, 36, 56)",
+        "focus": "nav-home",
+        "height": 507.359375
+      },
+      "search": {
+        "color": "rgb(188, 206, 231)",
+        "opacity": "1",
+        "background": "rgb(23, 36, 56)",
+        "typed": "rgb(238, 246, 255)",
+        "placeholder": "Try boundary",
+        "height": 472.703125,
+        "overflow": false
+      },
+      "quote": {
+        "height": 380.796875,
+        "disabled": true
+      },
+      "placeholderContrast": 9.74873872848062,
+      "typedContrastDifference": 1.468041726929564,
+      "focusContrast": 5.946250640910905,
+      "brandClearance": 68.328125,
+      "pass": true
+    },
+    {
+      "id": "combined",
+      "width": 430,
+      "home": {
+        "brandGap": 113.328125,
+        "verticalOverlap": 24,
+        "focusOuter": 5,
+        "outlineWidth": 3,
+        "outlineColor": "rgb(240, 131, 53)",
+        "backdrop": "rgb(23, 36, 56)",
+        "focus": "nav-home",
+        "height": 507.359375
+      },
+      "search": {
+        "color": "rgb(188, 206, 231)",
+        "opacity": "1",
+        "background": "rgb(23, 36, 56)",
+        "typed": "rgb(238, 246, 255)",
+        "placeholder": "Try boundary",
+        "height": 448.703125,
+        "overflow": false
+      },
+      "quote": {
+        "height": 380.796875,
+        "disabled": true
+      },
+      "placeholderContrast": 9.74873872848062,
+      "typedContrastDifference": 1.468041726929564,
+      "focusContrast": 5.946250640910905,
+      "brandClearance": 108.328125,
+      "pass": true
+    },
+    {
+      "id": "combined",
+      "width": 600,
+      "home": {
+        "brandGap": 283.328125,
+        "verticalOverlap": 24,
+        "focusOuter": 5,
+        "outlineWidth": 3,
+        "outlineColor": "rgb(240, 131, 53)",
+        "backdrop": "rgb(23, 36, 56)",
+        "focus": "nav-home",
+        "height": 462.578125
+      },
+      "search": {
+        "color": "rgb(188, 206, 231)",
+        "opacity": "1",
+        "background": "rgb(23, 36, 56)",
+        "typed": "rgb(238, 246, 255)",
+        "placeholder": "Try boundary",
+        "height": 424.703125,
+        "overflow": false
+      },
+      "quote": {
+        "height": 356.796875,
+        "disabled": true
+      },
+      "placeholderContrast": 9.74873872848062,
+      "typedContrastDifference": 1.468041726929564,
+      "focusContrast": 5.946250640910905,
+      "brandClearance": 278.328125,
+      "pass": true
+    },
+    {
+      "id": "combined",
+      "width": 759,
+      "home": {
+        "brandGap": 442.328125,
+        "verticalOverlap": 24,
+        "focusOuter": 5,
+        "outlineWidth": 3,
+        "outlineColor": "rgb(240, 131, 53)",
+        "backdrop": "rgb(23, 36, 56)",
+        "focus": "nav-home",
+        "height": 411.875
+      },
+      "search": {
+        "color": "rgb(188, 206, 231)",
+        "opacity": "1",
+        "background": "rgb(23, 36, 56)",
+        "typed": "rgb(238, 246, 255)",
+        "placeholder": "Try boundary",
+        "height": 424.703125,
+        "overflow": false
+      },
+      "quote": {
+        "height": 356.796875,
+        "disabled": true
+      },
+      "placeholderContrast": 9.74873872848062,
+      "typedContrastDifference": 1.468041726929564,
+      "focusContrast": 5.946250640910905,
+      "brandClearance": 437.328125,
+      "pass": true
+    },
+    {
+      "id": "combined",
+      "width": 760,
+      "home": {
+        "brandGap": 393.328125,
+        "verticalOverlap": 24,
+        "focusOuter": 5,
+        "outlineWidth": 3,
+        "outlineColor": "rgb(240, 131, 53)",
+        "backdrop": "rgb(23, 36, 56)",
+        "focus": "nav-home",
+        "height": 418.84375
+      },
+      "search": {
+        "color": "rgb(188, 206, 231)",
+        "opacity": "1",
+        "background": "rgb(23, 36, 56)",
+        "typed": "rgb(238, 246, 255)",
+        "placeholder": "Try boundary",
+        "height": 424.703125,
+        "overflow": false
+      },
+      "quote": {
+        "height": 326.796875,
+        "disabled": true
+      },
+      "placeholderContrast": 9.74873872848062,
+      "typedContrastDifference": 1.468041726929564,
+      "focusContrast": 5.946250640910905,
+      "brandClearance": 388.328125,
+      "pass": true
+    },
+    {
+      "id": "combined",
+      "width": 768,
+      "home": {
+        "brandGap": 401.328125,
+        "verticalOverlap": 24,
+        "focusOuter": 5,
+        "outlineWidth": 3,
+        "outlineColor": "rgb(240, 131, 53)",
+        "backdrop": "rgb(23, 36, 56)",
+        "focus": "nav-home",
+        "height": 418.84375
+      },
+      "search": {
+        "color": "rgb(188, 206, 231)",
+        "opacity": "1",
+        "background": "rgb(23, 36, 56)",
+        "typed": "rgb(238, 246, 255)",
+        "placeholder": "Try boundary",
+        "height": 424.703125,
+        "overflow": false
+      },
+      "quote": {
+        "height": 326.796875,
+        "disabled": true
+      },
+      "placeholderContrast": 9.74873872848062,
+      "typedContrastDifference": 1.468041726929564,
+      "focusContrast": 5.946250640910905,
+      "brandClearance": 396.328125,
+      "pass": true
+    },
+    {
+      "id": "combined",
+      "width": 899,
+      "home": {
+        "brandGap": 532.328125,
+        "verticalOverlap": 24,
+        "focusOuter": 5,
+        "outlineWidth": 3,
+        "outlineColor": "rgb(240, 131, 53)",
+        "backdrop": "rgb(23, 36, 56)",
+        "focus": "nav-home",
+        "height": 396.453125
+      },
+      "search": {
+        "color": "rgb(188, 206, 231)",
+        "opacity": "1",
+        "background": "rgb(23, 36, 56)",
+        "typed": "rgb(238, 246, 255)",
+        "placeholder": "Try boundary",
+        "height": 424.703125,
+        "overflow": false
+      },
+      "quote": {
+        "height": 326.796875,
+        "disabled": true
+      },
+      "placeholderContrast": 9.74873872848062,
+      "typedContrastDifference": 1.468041726929564,
+      "focusContrast": 5.946250640910905,
+      "brandClearance": 527.328125,
+      "pass": true
+    },
+    {
+      "id": "combined",
+      "width": 900,
+      "home": {
+        "brandGap": 533.328125,
+        "verticalOverlap": 24,
+        "focusOuter": 5,
+        "outlineWidth": 3,
+        "outlineColor": "rgb(240, 131, 53)",
+        "backdrop": "rgb(23, 36, 56)",
+        "focus": "nav-home",
+        "height": 349.828125
+      },
+      "search": {
+        "color": "rgb(188, 206, 231)",
+        "opacity": "1",
+        "background": "rgb(23, 36, 56)",
+        "typed": "rgb(238, 246, 255)",
+        "placeholder": "Try boundary",
+        "height": 321.75,
+        "overflow": false
+      },
+      "quote": {
+        "height": 314.796875,
+        "disabled": true
+      },
+      "placeholderContrast": 9.74873872848062,
+      "typedContrastDifference": 1.468041726929564,
+      "focusContrast": 5.946250640910905,
+      "brandClearance": 528.328125,
+      "pass": true
+    },
+    {
+      "id": "combined",
+      "width": 1024,
+      "home": {
+        "brandGap": 657.328125,
+        "verticalOverlap": 24,
+        "focusOuter": 5,
+        "outlineWidth": 3,
+        "outlineColor": "rgb(240, 131, 53)",
+        "backdrop": "rgb(23, 36, 56)",
+        "focus": "nav-home",
+        "height": 327.4375
+      },
+      "search": {
+        "color": "rgb(188, 206, 231)",
+        "opacity": "1",
+        "background": "rgb(23, 36, 56)",
+        "typed": "rgb(238, 246, 255)",
+        "placeholder": "Try boundary",
+        "height": 321.75,
+        "overflow": false
+      },
+      "quote": {
+        "height": 290.796875,
+        "disabled": true
+      },
+      "placeholderContrast": 9.74873872848062,
+      "typedContrastDifference": 1.468041726929564,
+      "focusContrast": 5.946250640910905,
+      "brandClearance": 652.328125,
+      "pass": true
+    },
+    {
+      "id": "combined",
+      "width": 1280,
+      "home": {
+        "brandGap": 673.328125,
+        "verticalOverlap": 24,
+        "focusOuter": 5,
+        "outlineWidth": 3,
+        "outlineColor": "rgb(240, 131, 53)",
+        "backdrop": "rgb(23, 36, 56)",
+        "focus": "nav-home",
+        "height": 290.390625
+      },
+      "search": {
+        "color": "rgb(188, 206, 231)",
+        "opacity": "1",
+        "background": "rgb(23, 36, 56)",
+        "typed": "rgb(238, 246, 255)",
+        "placeholder": "Try boundary",
+        "height": 321.75,
+        "overflow": false
+      },
+      "quote": {
+        "height": 290.796875,
+        "disabled": true
+      },
+      "placeholderContrast": 9.74873872848062,
+      "typedContrastDifference": 1.468041726929564,
+      "focusContrast": 5.946250640910905,
+      "brandClearance": 668.328125,
+      "pass": true
+    },
+    {
+      "id": "combined",
+      "width": 1440,
+      "home": {
+        "brandGap": 673.328125,
+        "verticalOverlap": 24,
+        "focusOuter": 5,
+        "outlineWidth": 3,
+        "outlineColor": "rgb(240, 131, 53)",
+        "backdrop": "rgb(23, 36, 56)",
+        "focus": "nav-home",
+        "height": 290.390625
+      },
+      "search": {
+        "color": "rgb(188, 206, 231)",
+        "opacity": "1",
+        "background": "rgb(23, 36, 56)",
+        "typed": "rgb(238, 246, 255)",
+        "placeholder": "Try boundary",
+        "height": 321.75,
+        "overflow": false
+      },
+      "quote": {
+        "height": 290.796875,
+        "disabled": true
+      },
+      "placeholderContrast": 9.74873872848062,
+      "typedContrastDifference": 1.468041726929564,
+      "focusContrast": 5.946250640910905,
+      "brandClearance": 668.328125,
+      "pass": true
+    },
+    {
+      "id": "combined",
+      "width": 1920,
+      "home": {
+        "brandGap": 673.328125,
+        "verticalOverlap": 24,
+        "focusOuter": 5,
+        "outlineWidth": 3,
+        "outlineColor": "rgb(240, 131, 53)",
+        "backdrop": "rgb(23, 36, 56)",
+        "focus": "nav-home",
+        "height": 290.390625
+      },
+      "search": {
+        "color": "rgb(188, 206, 231)",
+        "opacity": "1",
+        "background": "rgb(23, 36, 56)",
+        "typed": "rgb(238, 246, 255)",
+        "placeholder": "Try boundary",
+        "height": 321.75,
+        "overflow": false
+      },
+      "quote": {
+        "height": 290.796875,
+        "disabled": true
+      },
+      "placeholderContrast": 9.74873872848062,
+      "typedContrastDifference": 1.468041726929564,
+      "focusContrast": 5.946250640910905,
+      "brandClearance": 668.328125,
+      "pass": true
+    }
+  ],
+  "fresh": [
+    {
+      "id": "fresh",
+      "width": 320,
+      "home": {
+        "brandGap": 3.328125,
+        "verticalOverlap": 24,
+        "focusOuter": 3,
+        "outlineWidth": 3,
+        "outlineColor": "rgb(240, 131, 53)",
+        "backdrop": "rgb(23, 36, 56)",
+        "focus": "nav-home",
+        "height": 631.15625
+      },
+      "search": {
+        "color": "rgb(188, 206, 231)",
+        "opacity": "1",
+        "background": "rgb(23, 36, 56)",
+        "typed": "rgb(238, 246, 255)",
+        "placeholder": "Try boundary",
+        "height": 496.703125,
+        "overflow": false
+      },
+      "quote": {
+        "height": 457.59375,
+        "disabled": true
+      },
+      "placeholderContrast": 9.74873872848062,
+      "typedContrastDifference": 1.468041726929564,
+      "focusContrast": 5.946250640910905,
+      "brandClearance": 0.328125,
+      "pass": true
+    },
+    {
+      "id": "fresh",
+      "width": 322,
+      "home": {
+        "brandGap": 5.328125,
+        "verticalOverlap": 24,
+        "focusOuter": 3,
+        "outlineWidth": 3,
+        "outlineColor": "rgb(240, 131, 53)",
+        "backdrop": "rgb(23, 36, 56)",
+        "focus": "nav-home",
+        "height": 631.15625
+      },
+      "search": {
+        "color": "rgb(188, 206, 231)",
+        "opacity": "1",
+        "background": "rgb(23, 36, 56)",
+        "typed": "rgb(238, 246, 255)",
+        "placeholder": "Try boundary",
+        "height": 496.703125,
+        "overflow": false
+      },
+      "quote": {
+        "height": 457.59375,
+        "disabled": true
+      },
+      "placeholderContrast": 9.74873872848062,
+      "typedContrastDifference": 1.468041726929564,
+      "focusContrast": 5.946250640910905,
+      "brandClearance": 2.328125,
+      "pass": true
+    },
+    {
+      "id": "fresh",
+      "width": 390,
+      "home": {
+        "brandGap": 73.328125,
+        "verticalOverlap": 24,
+        "focusOuter": 5,
+        "outlineWidth": 3,
+        "outlineColor": "rgb(240, 131, 53)",
+        "backdrop": "rgb(23, 36, 56)",
+        "focus": "nav-home",
+        "height": 507.359375
+      },
+      "search": {
+        "color": "rgb(188, 206, 231)",
+        "opacity": "1",
+        "background": "rgb(23, 36, 56)",
+        "typed": "rgb(238, 246, 255)",
+        "placeholder": "Try boundary",
+        "height": 472.703125,
+        "overflow": false
+      },
+      "quote": {
+        "height": 380.796875,
+        "disabled": true
+      },
+      "placeholderContrast": 9.74873872848062,
+      "typedContrastDifference": 1.468041726929564,
+      "focusContrast": 5.946250640910905,
+      "brandClearance": 68.328125,
+      "pass": true
+    },
+    {
+      "id": "fresh",
+      "width": 759,
+      "home": {
+        "brandGap": 442.328125,
+        "verticalOverlap": 24,
+        "focusOuter": 5,
+        "outlineWidth": 3,
+        "outlineColor": "rgb(240, 131, 53)",
+        "backdrop": "rgb(23, 36, 56)",
+        "focus": "nav-home",
+        "height": 411.875
+      },
+      "search": {
+        "color": "rgb(188, 206, 231)",
+        "opacity": "1",
+        "background": "rgb(23, 36, 56)",
+        "typed": "rgb(238, 246, 255)",
+        "placeholder": "Try boundary",
+        "height": 424.703125,
+        "overflow": false
+      },
+      "quote": {
+        "height": 356.796875,
+        "disabled": true
+      },
+      "placeholderContrast": 9.74873872848062,
+      "typedContrastDifference": 1.468041726929564,
+      "focusContrast": 5.946250640910905,
+      "brandClearance": 437.328125,
+      "pass": true
+    },
+    {
+      "id": "fresh",
+      "width": 760,
+      "home": {
+        "brandGap": 393.328125,
+        "verticalOverlap": 24,
+        "focusOuter": 5,
+        "outlineWidth": 3,
+        "outlineColor": "rgb(240, 131, 53)",
+        "backdrop": "rgb(23, 36, 56)",
+        "focus": "nav-home",
+        "height": 418.84375
+      },
+      "search": {
+        "color": "rgb(188, 206, 231)",
+        "opacity": "1",
+        "background": "rgb(23, 36, 56)",
+        "typed": "rgb(238, 246, 255)",
+        "placeholder": "Try boundary",
+        "height": 424.703125,
+        "overflow": false
+      },
+      "quote": {
+        "height": 326.796875,
+        "disabled": true
+      },
+      "placeholderContrast": 9.74873872848062,
+      "typedContrastDifference": 1.468041726929564,
+      "focusContrast": 5.946250640910905,
+      "brandClearance": 388.328125,
+      "pass": true
+    },
+    {
+      "id": "fresh",
+      "width": 768,
+      "home": {
+        "brandGap": 401.328125,
+        "verticalOverlap": 24,
+        "focusOuter": 5,
+        "outlineWidth": 3,
+        "outlineColor": "rgb(240, 131, 53)",
+        "backdrop": "rgb(23, 36, 56)",
+        "focus": "nav-home",
+        "height": 418.84375
+      },
+      "search": {
+        "color": "rgb(188, 206, 231)",
+        "opacity": "1",
+        "background": "rgb(23, 36, 56)",
+        "typed": "rgb(238, 246, 255)",
+        "placeholder": "Try boundary",
+        "height": 424.703125,
+        "overflow": false
+      },
+      "quote": {
+        "height": 326.796875,
+        "disabled": true
+      },
+      "placeholderContrast": 9.74873872848062,
+      "typedContrastDifference": 1.468041726929564,
+      "focusContrast": 5.946250640910905,
+      "brandClearance": 396.328125,
+      "pass": true
+    },
+    {
+      "id": "fresh",
+      "width": 1440,
+      "home": {
+        "brandGap": 673.328125,
+        "verticalOverlap": 24,
+        "focusOuter": 5,
+        "outlineWidth": 3,
+        "outlineColor": "rgb(240, 131, 53)",
+        "backdrop": "rgb(23, 36, 56)",
+        "focus": "nav-home",
+        "height": 290.390625
+      },
+      "search": {
+        "color": "rgb(188, 206, 231)",
+        "opacity": "1",
+        "background": "rgb(23, 36, 56)",
+        "typed": "rgb(238, 246, 255)",
+        "placeholder": "Try boundary",
+        "height": 321.75,
+        "overflow": false
+      },
+      "quote": {
+        "height": 290.796875,
+        "disabled": true
+      },
+      "placeholderContrast": 9.74873872848062,
+      "typedContrastDifference": 1.468041726929564,
+      "focusContrast": 5.946250640910905,
+      "brandClearance": 668.328125,
+      "pass": true
+    }
+  ],
+  "screenshots": [
+    {
+      "id": "before",
+      "w": 320,
+      "state": "focus",
+      "path": "g10-before-focus-320.png",
+      "sha256": "1ac664a4202846880a05c015359c8593b1dc29add6546c6a7276a6b748375a5b"
+    },
+    {
+      "id": "before",
+      "w": 320,
+      "state": "research-empty",
+      "path": "g10-before-research-empty-320.png",
+      "sha256": "673f6a7c0e766d7504f72a35fcc14c15b3a1c281dbb55e73f1bc05517b59b732"
+    },
+    {
+      "id": "before",
+      "w": 320,
+      "state": "research-filter",
+      "path": "g10-before-research-filter-320.png",
+      "sha256": "41dd364c0def900254891aaa5a5cf378e838fd2651bd537b6a4b6a76513c1a07"
+    },
+    {
+      "id": "before",
+      "w": 320,
+      "state": "home",
+      "path": "g10-before-home-320.png",
+      "sha256": "d00e5750b6d2f4cc660a3114d252cd812a724375213c56ee783d78e15d244388"
+    },
+    {
+      "id": "before",
+      "w": 320,
+      "state": "quote",
+      "path": "g10-before-quote-320.png",
+      "sha256": "90a8a64da984ed7ef7e6c470778982f0533023b8ba9ebe7685f3a37cc1fea891"
+    },
+    {
+      "id": "before",
+      "w": 390,
+      "state": "focus",
+      "path": "g10-before-focus-390.png",
+      "sha256": "50a721b2ce1ed6f231f8e98a03350692d531e5313cf5ab3e1a84809139d55b60"
+    },
+    {
+      "id": "before",
+      "w": 390,
+      "state": "research-empty",
+      "path": "g10-before-research-empty-390.png",
+      "sha256": "3c426b4da28e55049ed0947ca555b1cb8841839e4ecef645510333faa8c0a777"
+    },
+    {
+      "id": "before",
+      "w": 390,
+      "state": "research-filter",
+      "path": "g10-before-research-filter-390.png",
+      "sha256": "93bdf560ecaac22354fb7272c3692b03066c89ac2d302a5c46dc4805260d2d8f"
+    },
+    {
+      "id": "before",
+      "w": 390,
+      "state": "home",
+      "path": "g10-before-home-390.png",
+      "sha256": "32a38b1267a5eaadedea8e85548a3025ba314dfcdf63a3bafa95ff54379d9c0f"
+    },
+    {
+      "id": "before",
+      "w": 390,
+      "state": "quote",
+      "path": "g10-before-quote-390.png",
+      "sha256": "a50d46250e7f58aa321e8152c3cfa38e797bc2aff75c9d1656f7e1cdff27d937"
+    },
+    {
+      "id": "before",
+      "w": 768,
+      "state": "focus",
+      "path": "g10-before-focus-768.png",
+      "sha256": "95e6c190c8ea618d6c1efcb855b29f82de099d532d23fd93305695f1718069f8"
+    },
+    {
+      "id": "before",
+      "w": 768,
+      "state": "research-empty",
+      "path": "g10-before-research-empty-768.png",
+      "sha256": "a30a0e5baf638c69268dc8634517413135433d36c7dad314ffa81c61159fe856"
+    },
+    {
+      "id": "before",
+      "w": 768,
+      "state": "research-filter",
+      "path": "g10-before-research-filter-768.png",
+      "sha256": "0f7d8c04ca98315ea537eb56741620521fbcf8b68927672dd2c6296721074776"
+    },
+    {
+      "id": "before",
+      "w": 768,
+      "state": "home",
+      "path": "g10-before-home-768.png",
+      "sha256": "3c46da66d019ac644a6a047f949143bb380c9def46f8ccb4e1c554ff0ce2189a"
+    },
+    {
+      "id": "before",
+      "w": 768,
+      "state": "quote",
+      "path": "g10-before-quote-768.png",
+      "sha256": "115824ef712e21e2e05d4957a3d622502ae66232003fcadc095a6e2e77525071"
+    },
+    {
+      "id": "before",
+      "w": 1440,
+      "state": "focus",
+      "path": "g10-before-focus-1440.png",
+      "sha256": "bbe07bada08b710950c025dafa3fa47553713d65e3b0cd3cd141bba68cab2536"
+    },
+    {
+      "id": "before",
+      "w": 1440,
+      "state": "research-empty",
+      "path": "g10-before-research-empty-1440.png",
+      "sha256": "5914914eb5dad847e7bbe878b1918ee6a0d5dbbd79cda86a09a97b9d82ebc043"
+    },
+    {
+      "id": "before",
+      "w": 1440,
+      "state": "research-filter",
+      "path": "g10-before-research-filter-1440.png",
+      "sha256": "6246f864f097eb052f4f4af961bd513c9aa0b507e7c22aeb2bf83b9f1aaccbec"
+    },
+    {
+      "id": "before",
+      "w": 1440,
+      "state": "home",
+      "path": "g10-before-home-1440.png",
+      "sha256": "159f56e21ad0024e5ab375d3c30e6fcc1a444f65366a44a92626575418c9f487"
+    },
+    {
+      "id": "before",
+      "w": 1440,
+      "state": "quote",
+      "path": "g10-before-quote-1440.png",
+      "sha256": "656f5560a9956ca0cb4e0e5032b0747773d68bc22f46fddac633b9e469aa53d5"
+    },
+    {
+      "id": "after",
+      "w": 320,
+      "state": "focus",
+      "path": "g10-after-focus-320.png",
+      "sha256": "e81115e4e74307da9978081030b2eaaaf83b83ca1b30efef46313615e92ff5b3"
+    },
+    {
+      "id": "after",
+      "w": 320,
+      "state": "research-empty",
+      "path": "g10-after-research-empty-320.png",
+      "sha256": "01bd8e41d6346559e53a4009391a3ac5c2b1501da8405c73301d4a5e0042f78a"
+    },
+    {
+      "id": "after",
+      "w": 320,
+      "state": "research-filter",
+      "path": "g10-after-research-filter-320.png",
+      "sha256": "41dd364c0def900254891aaa5a5cf378e838fd2651bd537b6a4b6a76513c1a07"
+    },
+    {
+      "id": "after",
+      "w": 320,
+      "state": "home",
+      "path": "g10-after-home-320.png",
+      "sha256": "d00e5750b6d2f4cc660a3114d252cd812a724375213c56ee783d78e15d244388"
+    },
+    {
+      "id": "after",
+      "w": 320,
+      "state": "quote",
+      "path": "g10-after-quote-320.png",
+      "sha256": "90a8a64da984ed7ef7e6c470778982f0533023b8ba9ebe7685f3a37cc1fea891"
+    },
+    {
+      "id": "after",
+      "w": 390,
+      "state": "focus",
+      "path": "g10-after-focus-390.png",
+      "sha256": "50a721b2ce1ed6f231f8e98a03350692d531e5313cf5ab3e1a84809139d55b60"
+    },
+    {
+      "id": "after",
+      "w": 390,
+      "state": "research-empty",
+      "path": "g10-after-research-empty-390.png",
+      "sha256": "b651a249e9fbc74212256bca022bc29251ce89700cc23fe29c81666dfd43795d"
+    },
+    {
+      "id": "after",
+      "w": 390,
+      "state": "research-filter",
+      "path": "g10-after-research-filter-390.png",
+      "sha256": "93bdf560ecaac22354fb7272c3692b03066c89ac2d302a5c46dc4805260d2d8f"
+    },
+    {
+      "id": "after",
+      "w": 390,
+      "state": "home",
+      "path": "g10-after-home-390.png",
+      "sha256": "32a38b1267a5eaadedea8e85548a3025ba314dfcdf63a3bafa95ff54379d9c0f"
+    },
+    {
+      "id": "after",
+      "w": 390,
+      "state": "quote",
+      "path": "g10-after-quote-390.png",
+      "sha256": "a50d46250e7f58aa321e8152c3cfa38e797bc2aff75c9d1656f7e1cdff27d937"
+    },
+    {
+      "id": "after",
+      "w": 768,
+      "state": "focus",
+      "path": "g10-after-focus-768.png",
+      "sha256": "95e6c190c8ea618d6c1efcb855b29f82de099d532d23fd93305695f1718069f8"
+    },
+    {
+      "id": "after",
+      "w": 768,
+      "state": "research-empty",
+      "path": "g10-after-research-empty-768.png",
+      "sha256": "288f57c9c33ddbd74248c27157dfe9d0538a233ef8b7bc0cfe88a9593bf96cb2"
+    },
+    {
+      "id": "after",
+      "w": 768,
+      "state": "research-filter",
+      "path": "g10-after-research-filter-768.png",
+      "sha256": "0f7d8c04ca98315ea537eb56741620521fbcf8b68927672dd2c6296721074776"
+    },
+    {
+      "id": "after",
+      "w": 768,
+      "state": "home",
+      "path": "g10-after-home-768.png",
+      "sha256": "3c46da66d019ac644a6a047f949143bb380c9def46f8ccb4e1c554ff0ce2189a"
+    },
+    {
+      "id": "after",
+      "w": 768,
+      "state": "quote",
+      "path": "g10-after-quote-768.png",
+      "sha256": "115824ef712e21e2e05d4957a3d622502ae66232003fcadc095a6e2e77525071"
+    },
+    {
+      "id": "after",
+      "w": 1440,
+      "state": "focus",
+      "path": "g10-after-focus-1440.png",
+      "sha256": "bbe07bada08b710950c025dafa3fa47553713d65e3b0cd3cd141bba68cab2536"
+    },
+    {
+      "id": "after",
+      "w": 1440,
+      "state": "research-empty",
+      "path": "g10-after-research-empty-1440.png",
+      "sha256": "1756fedd1e763943ce952d0e71d718fd4838fa9f7759f442dece89e792fdabee"
+    },
+    {
+      "id": "after",
+      "w": 1440,
+      "state": "research-filter",
+      "path": "g10-after-research-filter-1440.png",
+      "sha256": "6246f864f097eb052f4f4af961bd513c9aa0b507e7c22aeb2bf83b9f1aaccbec"
+    },
+    {
+      "id": "after",
+      "w": 1440,
+      "state": "home",
+      "path": "g10-after-home-1440.png",
+      "sha256": "159f56e21ad0024e5ab375d3c30e6fcc1a444f65366a44a92626575418c9f487"
+    },
+    {
+      "id": "after",
+      "w": 1440,
+      "state": "quote",
+      "path": "g10-after-quote-1440.png",
+      "sha256": "656f5560a9956ca0cb4e0e5032b0747773d68bc22f46fddac633b9e469aa53d5"
+    }
+  ],
+  "networkRequests": 0
+}

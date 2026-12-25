@@ -1,0 +1,4355 @@
+{
+  "engine": "158.0.8127.0",
+  "rows": [
+    {
+      "tag": "before",
+      "width": 320,
+      "state": "home",
+      "overlaps": [],
+      "clipping": [],
+      "rawOverflow": [
+        {
+          "id": "Axiom: research agents with verifiable b",
+          "dy": 2,
+          "dx": 0,
+          "overflowX": "visible",
+          "overflowY": "visible"
+        }
+      ],
+      "routeHeight": 631.15625,
+      "controls": [
+        {
+          "id": "home-open",
+          "l": 31,
+          "r": 210.375,
+          "t": 340.59375,
+          "b": 384.59375,
+          "w": 179.375,
+          "h": 44
+        }
+      ],
+      "cards": []
+    },
+    {
+      "tag": "before",
+      "width": 320,
+      "state": "research-open",
+      "overlaps": [],
+      "clipping": [],
+      "rawOverflow": [],
+      "routeHeight": 497.484375,
+      "controls": [
+        {
+          "id": "search",
+          "l": 124.59375,
+          "r": 300,
+          "t": 104.796875,
+          "b": 148.796875,
+          "w": 175.40625,
+          "h": 44
+        },
+        {
+          "id": "details",
+          "l": 31,
+          "r": 145.546875,
+          "t": 334.75,
+          "b": 378.75,
+          "w": 114.546875,
+          "h": 44
+        }
+      ],
+      "cards": [
+        {
+          "key": "boundary",
+          "l": 20,
+          "r": 300,
+          "t": 184.796875,
+          "b": 460.53125,
+          "w": 280,
+          "h": 275.734375
+        },
+        {
+          "key": "geometry",
+          "l": 20,
+          "r": 300,
+          "t": 466.53125,
+          "b": 567.484375,
+          "w": 280,
+          "h": 100.953125
+        }
+      ]
+    },
+    {
+      "tag": "before",
+      "width": 320,
+      "state": "research-filter",
+      "overlaps": [],
+      "clipping": [],
+      "rawOverflow": [],
+      "routeHeight": 215.75,
+      "controls": [
+        {
+          "id": "search",
+          "l": 124.59375,
+          "r": 300,
+          "t": 104.796875,
+          "b": 148.796875,
+          "w": 175.40625,
+          "h": 44
+        }
+      ],
+      "cards": [
+        {
+          "key": "geometry",
+          "l": 20,
+          "r": 300,
+          "t": 184.796875,
+          "b": 285.75,
+          "w": 280,
+          "h": 100.953125
+        }
+      ]
+    },
+    {
+      "tag": "before",
+      "width": 320,
+      "state": "quote-open",
+      "overlaps": [],
+      "clipping": [],
+      "rawOverflow": [],
+      "routeHeight": 457.59375,
+      "controls": [
+        {
+          "id": "units",
+          "l": 186.65625,
+          "r": 282.65625,
+          "t": 254.59375,
+          "b": 298.59375,
+          "w": 96,
+          "h": 44
+        },
+        {
+          "id": "consent",
+          "l": 33,
+          "r": 287,
+          "t": 358.59375,
+          "b": 402.59375,
+          "w": 254,
+          "h": 44
+        },
+        {
+          "id": "prepare",
+          "l": 33,
+          "r": 180.65625,
+          "t": 408.59375,
+          "b": 452.59375,
+          "w": 147.65625,
+          "h": 44
+        },
+        {
+          "id": "reset",
+          "l": 192.65625,
+          "r": 260.109375,
+          "t": 408.59375,
+          "b": 452.59375,
+          "w": 67.453125,
+          "h": 44
+        }
+      ],
+      "cards": []
+    },
+    {
+      "tag": "before",
+      "width": 360,
+      "state": "home",
+      "overlaps": [],
+      "clipping": [],
+      "rawOverflow": [
+        {
+          "id": "Axiom: research agents with verifiable b",
+          "dy": 2,
+          "dx": 0,
+          "overflowX": "visible",
+          "overflowY": "visible"
+        }
+      ],
+      "routeHeight": 558.0625,
+      "controls": [
+        {
+          "id": "home-open",
+          "l": 31,
+          "r": 210.375,
+          "t": 289.890625,
+          "b": 333.890625,
+          "w": 179.375,
+          "h": 44
+        }
+      ],
+      "cards": []
+    },
+    {
+      "tag": "before",
+      "width": 360,
+      "state": "research-open",
+      "overlaps": [],
+      "clipping": [],
+      "rawOverflow": [],
+      "routeHeight": 497.484375,
+      "controls": [
+        {
+          "id": "search",
+          "l": 124.59375,
+          "r": 340,
+          "t": 104.796875,
+          "b": 148.796875,
+          "w": 215.40625,
+          "h": 44
+        },
+        {
+          "id": "details",
+          "l": 31,
+          "r": 145.546875,
+          "t": 334.75,
+          "b": 378.75,
+          "w": 114.546875,
+          "h": 44
+        }
+      ],
+      "cards": [
+        {
+          "key": "boundary",
+          "l": 20,
+          "r": 340,
+          "t": 184.796875,
+          "b": 460.53125,
+          "w": 320,
+          "h": 275.734375
+        },
+        {
+          "key": "geometry",
+          "l": 20,
+          "r": 340,
+          "t": 466.53125,
+          "b": 567.484375,
+          "w": 320,
+          "h": 100.953125
+        }
+      ]
+    },
+    {
+      "tag": "before",
+      "width": 360,
+      "state": "research-filter",
+      "overlaps": [],
+      "clipping": [],
+      "rawOverflow": [],
+      "routeHeight": 215.75,
+      "controls": [
+        {
+          "id": "search",
+          "l": 124.59375,
+          "r": 340,
+          "t": 104.796875,
+          "b": 148.796875,
+          "w": 215.40625,
+          "h": 44
+        }
+      ],
+      "cards": [
+        {
+          "key": "geometry",
+          "l": 20,
+          "r": 340,
+          "t": 184.796875,
+          "b": 285.75,
+          "w": 320,
+          "h": 100.953125
+        }
+      ]
+    },
+    {
+      "tag": "before",
+      "width": 360,
+      "state": "quote-open",
+      "overlaps": [],
+      "clipping": [],
+      "rawOverflow": [],
+      "routeHeight": 433.59375,
+      "controls": [
+        {
+          "id": "units",
+          "l": 186.65625,
+          "r": 282.65625,
+          "t": 254.59375,
+          "b": 298.59375,
+          "w": 96,
+          "h": 44
+        },
+        {
+          "id": "consent",
+          "l": 33,
+          "r": 327,
+          "t": 334.59375,
+          "b": 378.59375,
+          "w": 294,
+          "h": 44
+        },
+        {
+          "id": "prepare",
+          "l": 33,
+          "r": 180.65625,
+          "t": 384.59375,
+          "b": 428.59375,
+          "w": 147.65625,
+          "h": 44
+        },
+        {
+          "id": "reset",
+          "l": 192.65625,
+          "r": 260.109375,
+          "t": 384.59375,
+          "b": 428.59375,
+          "w": 67.453125,
+          "h": 44
+        }
+      ],
+      "cards": []
+    },
+    {
+      "tag": "before",
+      "width": 390,
+      "state": "home",
+      "overlaps": [],
+      "clipping": [],
+      "rawOverflow": [],
+      "routeHeight": 507.359375,
+      "controls": [
+        {
+          "id": "home-open",
+          "l": 31,
+          "r": 210.375,
+          "t": 239.1875,
+          "b": 283.1875,
+          "w": 179.375,
+          "h": 44
+        }
+      ],
+      "cards": []
+    },
+    {
+      "tag": "before",
+      "width": 390,
+      "state": "research-open",
+      "overlaps": [],
+      "clipping": [],
+      "rawOverflow": [],
+      "routeHeight": 472.703125,
+      "controls": [
+        {
+          "id": "search",
+          "l": 124.59375,
+          "r": 370,
+          "t": 104.796875,
+          "b": 148.796875,
+          "w": 245.40625,
+          "h": 44
+        },
+        {
+          "id": "details",
+          "l": 31,
+          "r": 145.546875,
+          "t": 334.75,
+          "b": 378.75,
+          "w": 114.546875,
+          "h": 44
+        }
+      ],
+      "cards": [
+        {
+          "key": "boundary",
+          "l": 20,
+          "r": 370,
+          "t": 184.796875,
+          "b": 459.75,
+          "w": 350,
+          "h": 274.953125
+        },
+        {
+          "key": "geometry",
+          "l": 20,
+          "r": 370,
+          "t": 465.75,
+          "b": 542.703125,
+          "w": 350,
+          "h": 76.953125
+        }
+      ]
+    },
+    {
+      "tag": "before",
+      "width": 390,
+      "state": "research-filter",
+      "overlaps": [],
+      "clipping": [],
+      "rawOverflow": [],
+      "routeHeight": 191.75,
+      "controls": [
+        {
+          "id": "search",
+          "l": 124.59375,
+          "r": 370,
+          "t": 104.796875,
+          "b": 148.796875,
+          "w": 245.40625,
+          "h": 44
+        }
+      ],
+      "cards": [
+        {
+          "key": "geometry",
+          "l": 20,
+          "r": 370,
+          "t": 184.796875,
+          "b": 261.75,
+          "w": 350,
+          "h": 76.953125
+        }
+      ]
+    },
+    {
+      "tag": "before",
+      "width": 390,
+      "state": "quote-open",
+      "overlaps": [],
+      "clipping": [],
+      "rawOverflow": [],
+      "routeHeight": 380.796875,
+      "controls": [
+        {
+          "id": "units",
+          "l": 186.65625,
+          "r": 282.65625,
+          "t": 201.796875,
+          "b": 245.796875,
+          "w": 96,
+          "h": 44
+        },
+        {
+          "id": "consent",
+          "l": 33,
+          "r": 357,
+          "t": 281.796875,
+          "b": 325.796875,
+          "w": 324,
+          "h": 44
+        },
+        {
+          "id": "prepare",
+          "l": 33,
+          "r": 180.65625,
+          "t": 331.796875,
+          "b": 375.796875,
+          "w": 147.65625,
+          "h": 44
+        },
+        {
+          "id": "reset",
+          "l": 192.65625,
+          "r": 260.109375,
+          "t": 331.796875,
+          "b": 375.796875,
+          "w": 67.453125,
+          "h": 44
+        }
+      ],
+      "cards": []
+    },
+    {
+      "tag": "before",
+      "width": 430,
+      "state": "home",
+      "overlaps": [],
+      "clipping": [],
+      "rawOverflow": [],
+      "routeHeight": 507.359375,
+      "controls": [
+        {
+          "id": "home-open",
+          "l": 31,
+          "r": 210.375,
+          "t": 239.1875,
+          "b": 283.1875,
+          "w": 179.375,
+          "h": 44
+        }
+      ],
+      "cards": []
+    },
+    {
+      "tag": "before",
+      "width": 430,
+      "state": "research-open",
+      "overlaps": [],
+      "clipping": [],
+      "rawOverflow": [],
+      "routeHeight": 448.703125,
+      "controls": [
+        {
+          "id": "search",
+          "l": 124.59375,
+          "r": 410,
+          "t": 104.796875,
+          "b": 148.796875,
+          "w": 285.40625,
+          "h": 44
+        },
+        {
+          "id": "details",
+          "l": 31,
+          "r": 145.546875,
+          "t": 310.75,
+          "b": 354.75,
+          "w": 114.546875,
+          "h": 44
+        }
+      ],
+      "cards": [
+        {
+          "key": "boundary",
+          "l": 20,
+          "r": 410,
+          "t": 184.796875,
+          "b": 435.75,
+          "w": 390,
+          "h": 250.953125
+        },
+        {
+          "key": "geometry",
+          "l": 20,
+          "r": 410,
+          "t": 441.75,
+          "b": 518.703125,
+          "w": 390,
+          "h": 76.953125
+        }
+      ]
+    },
+    {
+      "tag": "before",
+      "width": 430,
+      "state": "research-filter",
+      "overlaps": [],
+      "clipping": [],
+      "rawOverflow": [],
+      "routeHeight": 191.75,
+      "controls": [
+        {
+          "id": "search",
+          "l": 124.59375,
+          "r": 410,
+          "t": 104.796875,
+          "b": 148.796875,
+          "w": 285.40625,
+          "h": 44
+        }
+      ],
+      "cards": [
+        {
+          "key": "geometry",
+          "l": 20,
+          "r": 410,
+          "t": 184.796875,
+          "b": 261.75,
+          "w": 390,
+          "h": 76.953125
+        }
+      ]
+    },
+    {
+      "tag": "before",
+      "width": 430,
+      "state": "quote-open",
+      "overlaps": [],
+      "clipping": [],
+      "rawOverflow": [],
+      "routeHeight": 380.796875,
+      "controls": [
+        {
+          "id": "units",
+          "l": 186.65625,
+          "r": 282.65625,
+          "t": 201.796875,
+          "b": 245.796875,
+          "w": 96,
+          "h": 44
+        },
+        {
+          "id": "consent",
+          "l": 33,
+          "r": 397,
+          "t": 281.796875,
+          "b": 325.796875,
+          "w": 364,
+          "h": 44
+        },
+        {
+          "id": "prepare",
+          "l": 33,
+          "r": 180.65625,
+          "t": 331.796875,
+          "b": 375.796875,
+          "w": 147.65625,
+          "h": 44
+        },
+        {
+          "id": "reset",
+          "l": 192.65625,
+          "r": 260.109375,
+          "t": 331.796875,
+          "b": 375.796875,
+          "w": 67.453125,
+          "h": 44
+        }
+      ],
+      "cards": []
+    },
+    {
+      "tag": "before",
+      "width": 600,
+      "state": "home",
+      "overlaps": [],
+      "clipping": [],
+      "rawOverflow": [],
+      "routeHeight": 462.578125,
+      "controls": [
+        {
+          "id": "home-open",
+          "l": 31,
+          "r": 210.375,
+          "t": 216.796875,
+          "b": 260.796875,
+          "w": 179.375,
+          "h": 44
+        }
+      ],
+      "cards": []
+    },
+    {
+      "tag": "before",
+      "width": 600,
+      "state": "research-open",
+      "overlaps": [],
+      "clipping": [],
+      "rawOverflow": [],
+      "routeHeight": 424.703125,
+      "controls": [
+        {
+          "id": "search",
+          "l": 124.59375,
+          "r": 580,
+          "t": 104.796875,
+          "b": 148.796875,
+          "w": 455.40625,
+          "h": 44
+        },
+        {
+          "id": "details",
+          "l": 31,
+          "r": 145.546875,
+          "t": 286.75,
+          "b": 330.75,
+          "w": 114.546875,
+          "h": 44
+        }
+      ],
+      "cards": [
+        {
+          "key": "boundary",
+          "l": 20,
+          "r": 580,
+          "t": 184.796875,
+          "b": 411.75,
+          "w": 560,
+          "h": 226.953125
+        },
+        {
+          "key": "geometry",
+          "l": 20,
+          "r": 580,
+          "t": 417.75,
+          "b": 494.703125,
+          "w": 560,
+          "h": 76.953125
+        }
+      ]
+    },
+    {
+      "tag": "before",
+      "width": 600,
+      "state": "research-filter",
+      "overlaps": [],
+      "clipping": [],
+      "rawOverflow": [],
+      "routeHeight": 191.75,
+      "controls": [
+        {
+          "id": "search",
+          "l": 124.59375,
+          "r": 580,
+          "t": 104.796875,
+          "b": 148.796875,
+          "w": 455.40625,
+          "h": 44
+        }
+      ],
+      "cards": [
+        {
+          "key": "geometry",
+          "l": 20,
+          "r": 580,
+          "t": 184.796875,
+          "b": 261.75,
+          "w": 560,
+          "h": 76.953125
+        }
+      ]
+    },
+    {
+      "tag": "before",
+      "width": 600,
+      "state": "quote-open",
+      "overlaps": [],
+      "clipping": [],
+      "rawOverflow": [],
+      "routeHeight": 356.796875,
+      "controls": [
+        {
+          "id": "units",
+          "l": 186.65625,
+          "r": 282.65625,
+          "t": 177.796875,
+          "b": 221.796875,
+          "w": 96,
+          "h": 44
+        },
+        {
+          "id": "consent",
+          "l": 33,
+          "r": 567,
+          "t": 257.796875,
+          "b": 301.796875,
+          "w": 534,
+          "h": 44
+        },
+        {
+          "id": "prepare",
+          "l": 33,
+          "r": 180.65625,
+          "t": 307.796875,
+          "b": 351.796875,
+          "w": 147.65625,
+          "h": 44
+        },
+        {
+          "id": "reset",
+          "l": 192.65625,
+          "r": 260.109375,
+          "t": 307.796875,
+          "b": 351.796875,
+          "w": 67.453125,
+          "h": 44
+        }
+      ],
+      "cards": []
+    },
+    {
+      "tag": "before",
+      "width": 759,
+      "state": "home",
+      "overlaps": [],
+      "clipping": [],
+      "rawOverflow": [
+        {
+          "id": "Axiom: research agents with verifiable b",
+          "dy": 2,
+          "dx": 0,
+          "overflowX": "visible",
+          "overflowY": "visible"
+        }
+      ],
+      "routeHeight": 411.875,
+      "controls": [
+        {
+          "id": "home-open",
+          "l": 31,
+          "r": 210.375,
+          "t": 166.09375,
+          "b": 210.09375,
+          "w": 179.375,
+          "h": 44
+        }
+      ],
+      "cards": []
+    },
+    {
+      "tag": "before",
+      "width": 759,
+      "state": "research-open",
+      "overlaps": [],
+      "clipping": [],
+      "rawOverflow": [],
+      "routeHeight": 424.703125,
+      "controls": [
+        {
+          "id": "search",
+          "l": 124.59375,
+          "r": 739,
+          "t": 104.796875,
+          "b": 148.796875,
+          "w": 614.40625,
+          "h": 44
+        },
+        {
+          "id": "details",
+          "l": 31,
+          "r": 145.546875,
+          "t": 286.75,
+          "b": 330.75,
+          "w": 114.546875,
+          "h": 44
+        }
+      ],
+      "cards": [
+        {
+          "key": "boundary",
+          "l": 20,
+          "r": 739,
+          "t": 184.796875,
+          "b": 411.75,
+          "w": 719,
+          "h": 226.953125
+        },
+        {
+          "key": "geometry",
+          "l": 20,
+          "r": 739,
+          "t": 417.75,
+          "b": 494.703125,
+          "w": 719,
+          "h": 76.953125
+        }
+      ]
+    },
+    {
+      "tag": "before",
+      "width": 759,
+      "state": "research-filter",
+      "overlaps": [],
+      "clipping": [],
+      "rawOverflow": [],
+      "routeHeight": 191.75,
+      "controls": [
+        {
+          "id": "search",
+          "l": 124.59375,
+          "r": 739,
+          "t": 104.796875,
+          "b": 148.796875,
+          "w": 614.40625,
+          "h": 44
+        }
+      ],
+      "cards": [
+        {
+          "key": "geometry",
+          "l": 20,
+          "r": 739,
+          "t": 184.796875,
+          "b": 261.75,
+          "w": 719,
+          "h": 76.953125
+        }
+      ]
+    },
+    {
+      "tag": "before",
+      "width": 759,
+      "state": "quote-open",
+      "overlaps": [],
+      "clipping": [],
+      "rawOverflow": [],
+      "routeHeight": 356.796875,
+      "controls": [
+        {
+          "id": "units",
+          "l": 186.65625,
+          "r": 282.65625,
+          "t": 177.796875,
+          "b": 221.796875,
+          "w": 96,
+          "h": 44
+        },
+        {
+          "id": "consent",
+          "l": 33,
+          "r": 726,
+          "t": 257.796875,
+          "b": 301.796875,
+          "w": 693,
+          "h": 44
+        },
+        {
+          "id": "prepare",
+          "l": 33,
+          "r": 180.65625,
+          "t": 307.796875,
+          "b": 351.796875,
+          "w": 147.65625,
+          "h": 44
+        },
+        {
+          "id": "reset",
+          "l": 192.65625,
+          "r": 260.109375,
+          "t": 307.796875,
+          "b": 351.796875,
+          "w": 67.453125,
+          "h": 44
+        }
+      ],
+      "cards": []
+    },
+    {
+      "tag": "before",
+      "width": 760,
+      "state": "home",
+      "overlaps": [],
+      "clipping": [],
+      "rawOverflow": [
+        {
+          "id": "Axiom: research agents with verifiable b",
+          "dy": 6,
+          "dx": 0,
+          "overflowX": "visible",
+          "overflowY": "visible"
+        }
+      ],
+      "routeHeight": 418.84375,
+      "controls": [
+        {
+          "id": "home-open",
+          "l": 37,
+          "r": 216.375,
+          "t": 381.0625,
+          "b": 425.0625,
+          "w": 179.375,
+          "h": 44
+        }
+      ],
+      "cards": []
+    },
+    {
+      "tag": "before",
+      "width": 760,
+      "state": "research-open",
+      "overlaps": [],
+      "clipping": [],
+      "rawOverflow": [],
+      "routeHeight": 424.703125,
+      "controls": [
+        {
+          "id": "search",
+          "l": 128.59375,
+          "r": 736,
+          "t": 110.796875,
+          "b": 154.796875,
+          "w": 607.40625,
+          "h": 44
+        },
+        {
+          "id": "details",
+          "l": 35,
+          "r": 149.546875,
+          "t": 292.75,
+          "b": 336.75,
+          "w": 114.546875,
+          "h": 44
+        }
+      ],
+      "cards": [
+        {
+          "key": "boundary",
+          "l": 24,
+          "r": 736,
+          "t": 190.796875,
+          "b": 417.75,
+          "w": 712,
+          "h": 226.953125
+        },
+        {
+          "key": "geometry",
+          "l": 24,
+          "r": 736,
+          "t": 423.75,
+          "b": 500.703125,
+          "w": 712,
+          "h": 76.953125
+        }
+      ]
+    },
+    {
+      "tag": "before",
+      "width": 760,
+      "state": "research-filter",
+      "overlaps": [],
+      "clipping": [],
+      "rawOverflow": [],
+      "routeHeight": 191.75,
+      "controls": [
+        {
+          "id": "search",
+          "l": 128.59375,
+          "r": 736,
+          "t": 110.796875,
+          "b": 154.796875,
+          "w": 607.40625,
+          "h": 44
+        }
+      ],
+      "cards": [
+        {
+          "key": "geometry",
+          "l": 24,
+          "r": 736,
+          "t": 190.796875,
+          "b": 267.75,
+          "w": 712,
+          "h": 76.953125
+        }
+      ]
+    },
+    {
+      "tag": "before",
+      "width": 760,
+      "state": "quote-open",
+      "overlaps": [],
+      "clipping": [],
+      "rawOverflow": [],
+      "routeHeight": 326.796875,
+      "controls": [
+        {
+          "id": "units",
+          "l": 191.265625,
+          "r": 303.265625,
+          "t": 183.796875,
+          "b": 227.796875,
+          "w": 112,
+          "h": 44
+        },
+        {
+          "id": "consent",
+          "l": 309.875,
+          "r": 544.65625,
+          "t": 233.796875,
+          "b": 277.796875,
+          "w": 234.78125,
+          "h": 44
+        },
+        {
+          "id": "prepare",
+          "l": 37,
+          "r": 184.65625,
+          "t": 283.796875,
+          "b": 327.796875,
+          "w": 147.65625,
+          "h": 44
+        },
+        {
+          "id": "reset",
+          "l": 197.265625,
+          "r": 264.71875,
+          "t": 283.796875,
+          "b": 327.796875,
+          "w": 67.453125,
+          "h": 44
+        }
+      ],
+      "cards": []
+    },
+    {
+      "tag": "before",
+      "width": 768,
+      "state": "home",
+      "overlaps": [],
+      "clipping": [],
+      "rawOverflow": [
+        {
+          "id": "Axiom: research agents with verifiable b",
+          "dy": 6,
+          "dx": 0,
+          "overflowX": "visible",
+          "overflowY": "visible"
+        }
+      ],
+      "routeHeight": 418.84375,
+      "controls": [
+        {
+          "id": "home-open",
+          "l": 37,
+          "r": 216.375,
+          "t": 381.0625,
+          "b": 425.0625,
+          "w": 179.375,
+          "h": 44
+        }
+      ],
+      "cards": []
+    },
+    {
+      "tag": "before",
+      "width": 768,
+      "state": "research-open",
+      "overlaps": [],
+      "clipping": [],
+      "rawOverflow": [],
+      "routeHeight": 424.703125,
+      "controls": [
+        {
+          "id": "search",
+          "l": 128.59375,
+          "r": 744,
+          "t": 110.796875,
+          "b": 154.796875,
+          "w": 615.40625,
+          "h": 44
+        },
+        {
+          "id": "details",
+          "l": 35,
+          "r": 149.546875,
+          "t": 292.75,
+          "b": 336.75,
+          "w": 114.546875,
+          "h": 44
+        }
+      ],
+      "cards": [
+        {
+          "key": "boundary",
+          "l": 24,
+          "r": 744,
+          "t": 190.796875,
+          "b": 417.75,
+          "w": 720,
+          "h": 226.953125
+        },
+        {
+          "key": "geometry",
+          "l": 24,
+          "r": 744,
+          "t": 423.75,
+          "b": 500.703125,
+          "w": 720,
+          "h": 76.953125
+        }
+      ]
+    },
+    {
+      "tag": "before",
+      "width": 768,
+      "state": "research-filter",
+      "overlaps": [],
+      "clipping": [],
+      "rawOverflow": [],
+      "routeHeight": 191.75,
+      "controls": [
+        {
+          "id": "search",
+          "l": 128.59375,
+          "r": 744,
+          "t": 110.796875,
+          "b": 154.796875,
+          "w": 615.40625,
+          "h": 44
+        }
+      ],
+      "cards": [
+        {
+          "key": "geometry",
+          "l": 24,
+          "r": 744,
+          "t": 190.796875,
+          "b": 267.75,
+          "w": 720,
+          "h": 76.953125
+        }
+      ]
+    },
+    {
+      "tag": "before",
+      "width": 768,
+      "state": "quote-open",
+      "overlaps": [],
+      "clipping": [],
+      "rawOverflow": [],
+      "routeHeight": 326.796875,
+      "controls": [
+        {
+          "id": "units",
+          "l": 191.265625,
+          "r": 303.265625,
+          "t": 183.796875,
+          "b": 227.796875,
+          "w": 112,
+          "h": 44
+        },
+        {
+          "id": "consent",
+          "l": 309.875,
+          "r": 544.65625,
+          "t": 233.796875,
+          "b": 277.796875,
+          "w": 234.78125,
+          "h": 44
+        },
+        {
+          "id": "prepare",
+          "l": 37,
+          "r": 184.65625,
+          "t": 283.796875,
+          "b": 327.796875,
+          "w": 147.65625,
+          "h": 44
+        },
+        {
+          "id": "reset",
+          "l": 197.265625,
+          "r": 264.71875,
+          "t": 283.796875,
+          "b": 327.796875,
+          "w": 67.453125,
+          "h": 44
+        }
+      ],
+      "cards": []
+    },
+    {
+      "tag": "before",
+      "width": 820,
+      "state": "home",
+      "overlaps": [],
+      "clipping": [],
+      "rawOverflow": [
+        {
+          "id": "Axiom: research agents with verifiable b",
+          "dy": 6,
+          "dx": 0,
+          "overflowX": "visible",
+          "overflowY": "visible"
+        }
+      ],
+      "routeHeight": 418.84375,
+      "controls": [
+        {
+          "id": "home-open",
+          "l": 37,
+          "r": 216.375,
+          "t": 381.0625,
+          "b": 425.0625,
+          "w": 179.375,
+          "h": 44
+        }
+      ],
+      "cards": []
+    },
+    {
+      "tag": "before",
+      "width": 820,
+      "state": "research-open",
+      "overlaps": [],
+      "clipping": [],
+      "rawOverflow": [],
+      "routeHeight": 424.703125,
+      "controls": [
+        {
+          "id": "search",
+          "l": 128.59375,
+          "r": 796,
+          "t": 110.796875,
+          "b": 154.796875,
+          "w": 667.40625,
+          "h": 44
+        },
+        {
+          "id": "details",
+          "l": 35,
+          "r": 149.546875,
+          "t": 292.75,
+          "b": 336.75,
+          "w": 114.546875,
+          "h": 44
+        }
+      ],
+      "cards": [
+        {
+          "key": "boundary",
+          "l": 24,
+          "r": 796,
+          "t": 190.796875,
+          "b": 417.75,
+          "w": 772,
+          "h": 226.953125
+        },
+        {
+          "key": "geometry",
+          "l": 24,
+          "r": 796,
+          "t": 423.75,
+          "b": 500.703125,
+          "w": 772,
+          "h": 76.953125
+        }
+      ]
+    },
+    {
+      "tag": "before",
+      "width": 820,
+      "state": "research-filter",
+      "overlaps": [],
+      "clipping": [],
+      "rawOverflow": [],
+      "routeHeight": 191.75,
+      "controls": [
+        {
+          "id": "search",
+          "l": 128.59375,
+          "r": 796,
+          "t": 110.796875,
+          "b": 154.796875,
+          "w": 667.40625,
+          "h": 44
+        }
+      ],
+      "cards": [
+        {
+          "key": "geometry",
+          "l": 24,
+          "r": 796,
+          "t": 190.796875,
+          "b": 267.75,
+          "w": 772,
+          "h": 76.953125
+        }
+      ]
+    },
+    {
+      "tag": "before",
+      "width": 820,
+      "state": "quote-open",
+      "overlaps": [],
+      "clipping": [],
+      "rawOverflow": [],
+      "routeHeight": 326.796875,
+      "controls": [
+        {
+          "id": "units",
+          "l": 191.265625,
+          "r": 303.265625,
+          "t": 183.796875,
+          "b": 227.796875,
+          "w": 112,
+          "h": 44
+        },
+        {
+          "id": "consent",
+          "l": 309.875,
+          "r": 544.65625,
+          "t": 233.796875,
+          "b": 277.796875,
+          "w": 234.78125,
+          "h": 44
+        },
+        {
+          "id": "prepare",
+          "l": 37,
+          "r": 184.65625,
+          "t": 283.796875,
+          "b": 327.796875,
+          "w": 147.65625,
+          "h": 44
+        },
+        {
+          "id": "reset",
+          "l": 197.265625,
+          "r": 264.71875,
+          "t": 283.796875,
+          "b": 327.796875,
+          "w": 67.453125,
+          "h": 44
+        }
+      ],
+      "cards": []
+    },
+    {
+      "tag": "before",
+      "width": 899,
+      "state": "home",
+      "overlaps": [],
+      "clipping": [],
+      "rawOverflow": [
+        {
+          "id": "Axiom: research agents with verifiable b",
+          "dy": 6,
+          "dx": 0,
+          "overflowX": "visible",
+          "overflowY": "visible"
+        }
+      ],
+      "routeHeight": 396.453125,
+      "controls": [
+        {
+          "id": "home-open",
+          "l": 37,
+          "r": 216.375,
+          "t": 358.671875,
+          "b": 402.671875,
+          "w": 179.375,
+          "h": 44
+        }
+      ],
+      "cards": []
+    },
+    {
+      "tag": "before",
+      "width": 899,
+      "state": "research-open",
+      "overlaps": [],
+      "clipping": [],
+      "rawOverflow": [],
+      "routeHeight": 424.703125,
+      "controls": [
+        {
+          "id": "search",
+          "l": 128.59375,
+          "r": 875,
+          "t": 110.796875,
+          "b": 154.796875,
+          "w": 746.40625,
+          "h": 44
+        },
+        {
+          "id": "details",
+          "l": 35,
+          "r": 149.546875,
+          "t": 292.75,
+          "b": 336.75,
+          "w": 114.546875,
+          "h": 44
+        }
+      ],
+      "cards": [
+        {
+          "key": "boundary",
+          "l": 24,
+          "r": 875,
+          "t": 190.796875,
+          "b": 417.75,
+          "w": 851,
+          "h": 226.953125
+        },
+        {
+          "key": "geometry",
+          "l": 24,
+          "r": 875,
+          "t": 423.75,
+          "b": 500.703125,
+          "w": 851,
+          "h": 76.953125
+        }
+      ]
+    },
+    {
+      "tag": "before",
+      "width": 899,
+      "state": "research-filter",
+      "overlaps": [],
+      "clipping": [],
+      "rawOverflow": [],
+      "routeHeight": 191.75,
+      "controls": [
+        {
+          "id": "search",
+          "l": 128.59375,
+          "r": 875,
+          "t": 110.796875,
+          "b": 154.796875,
+          "w": 746.40625,
+          "h": 44
+        }
+      ],
+      "cards": [
+        {
+          "key": "geometry",
+          "l": 24,
+          "r": 875,
+          "t": 190.796875,
+          "b": 267.75,
+          "w": 851,
+          "h": 76.953125
+        }
+      ]
+    },
+    {
+      "tag": "before",
+      "width": 899,
+      "state": "quote-open",
+      "overlaps": [],
+      "clipping": [],
+      "rawOverflow": [],
+      "routeHeight": 326.796875,
+      "controls": [
+        {
+          "id": "units",
+          "l": 191.265625,
+          "r": 303.265625,
+          "t": 183.796875,
+          "b": 227.796875,
+          "w": 112,
+          "h": 44
+        },
+        {
+          "id": "consent",
+          "l": 309.875,
+          "r": 544.65625,
+          "t": 233.796875,
+          "b": 277.796875,
+          "w": 234.78125,
+          "h": 44
+        },
+        {
+          "id": "prepare",
+          "l": 37,
+          "r": 184.65625,
+          "t": 283.796875,
+          "b": 327.796875,
+          "w": 147.65625,
+          "h": 44
+        },
+        {
+          "id": "reset",
+          "l": 197.265625,
+          "r": 264.71875,
+          "t": 283.796875,
+          "b": 327.796875,
+          "w": 67.453125,
+          "h": 44
+        }
+      ],
+      "cards": []
+    },
+    {
+      "tag": "before",
+      "width": 900,
+      "state": "home",
+      "overlaps": [],
+      "clipping": [],
+      "rawOverflow": [
+        {
+          "id": "Axiom: research agents with verifiable b",
+          "dy": 6,
+          "dx": 0,
+          "overflowX": "visible",
+          "overflowY": "visible"
+        }
+      ],
+      "routeHeight": 349.828125,
+      "controls": [
+        {
+          "id": "home-open",
+          "l": 37,
+          "r": 216.375,
+          "t": 312.046875,
+          "b": 356.046875,
+          "w": 179.375,
+          "h": 44
+        }
+      ],
+      "cards": []
+    },
+    {
+      "tag": "before",
+      "width": 900,
+      "state": "research-open",
+      "overlaps": [],
+      "clipping": [],
+      "rawOverflow": [],
+      "routeHeight": 321.75,
+      "controls": [
+        {
+          "id": "search",
+          "l": 136.59375,
+          "r": 876,
+          "t": 110.796875,
+          "b": 154.796875,
+          "w": 739.40625,
+          "h": 44
+        },
+        {
+          "id": "details",
+          "l": 35,
+          "r": 149.546875,
+          "t": 292.75,
+          "b": 336.75,
+          "w": 114.546875,
+          "h": 44
+        }
+      ],
+      "cards": [
+        {
+          "key": "boundary",
+          "l": 24,
+          "r": 539.59375,
+          "t": 190.796875,
+          "b": 397.75,
+          "w": 515.59375,
+          "h": 206.953125
+        },
+        {
+          "key": "geometry",
+          "l": 553.59375,
+          "r": 876,
+          "t": 190.796875,
+          "b": 291.75,
+          "w": 322.40625,
+          "h": 100.953125
+        }
+      ]
+    },
+    {
+      "tag": "before",
+      "width": 900,
+      "state": "research-filter",
+      "overlaps": [],
+      "clipping": [],
+      "rawOverflow": [],
+      "routeHeight": 191.75,
+      "controls": [
+        {
+          "id": "search",
+          "l": 136.59375,
+          "r": 876,
+          "t": 110.796875,
+          "b": 154.796875,
+          "w": 739.40625,
+          "h": 44
+        }
+      ],
+      "cards": [
+        {
+          "key": "geometry",
+          "l": 24,
+          "r": 876,
+          "t": 190.796875,
+          "b": 267.75,
+          "w": 852,
+          "h": 76.953125
+        }
+      ]
+    },
+    {
+      "tag": "before",
+      "width": 900,
+      "state": "quote-open",
+      "overlaps": [],
+      "clipping": [],
+      "rawOverflow": [],
+      "routeHeight": 314.796875,
+      "controls": [
+        {
+          "id": "units",
+          "l": 196.65625,
+          "r": 308.65625,
+          "t": 183.796875,
+          "b": 227.796875,
+          "w": 112,
+          "h": 44
+        },
+        {
+          "id": "consent",
+          "l": 320.65625,
+          "r": 555.4375,
+          "t": 233.796875,
+          "b": 277.796875,
+          "w": 234.78125,
+          "h": 44
+        },
+        {
+          "id": "prepare",
+          "l": 37,
+          "r": 184.65625,
+          "t": 283.796875,
+          "b": 327.796875,
+          "w": 147.65625,
+          "h": 44
+        },
+        {
+          "id": "reset",
+          "l": 196.65625,
+          "r": 264.109375,
+          "t": 283.796875,
+          "b": 327.796875,
+          "w": 67.453125,
+          "h": 44
+        }
+      ],
+      "cards": []
+    },
+    {
+      "tag": "before",
+      "width": 1024,
+      "state": "home",
+      "overlaps": [],
+      "clipping": [],
+      "rawOverflow": [
+        {
+          "id": "Axiom: research agents with verifiable b",
+          "dy": 6,
+          "dx": 0,
+          "overflowX": "visible",
+          "overflowY": "visible"
+        }
+      ],
+      "routeHeight": 327.4375,
+      "controls": [
+        {
+          "id": "home-open",
+          "l": 37,
+          "r": 216.375,
+          "t": 312.046875,
+          "b": 356.046875,
+          "w": 179.375,
+          "h": 44
+        }
+      ],
+      "cards": []
+    },
+    {
+      "tag": "before",
+      "width": 1024,
+      "state": "research-open",
+      "overlaps": [],
+      "clipping": [],
+      "rawOverflow": [],
+      "routeHeight": 321.75,
+      "controls": [
+        {
+          "id": "search",
+          "l": 136.59375,
+          "r": 1000,
+          "t": 110.796875,
+          "b": 154.796875,
+          "w": 863.40625,
+          "h": 44
+        },
+        {
+          "id": "details",
+          "l": 35,
+          "r": 149.546875,
+          "t": 292.75,
+          "b": 336.75,
+          "w": 114.546875,
+          "h": 44
+        }
+      ],
+      "cards": [
+        {
+          "key": "boundary",
+          "l": 24,
+          "r": 608.484375,
+          "t": 190.796875,
+          "b": 397.75,
+          "w": 584.484375,
+          "h": 206.953125
+        },
+        {
+          "key": "geometry",
+          "l": 622.484375,
+          "r": 1000,
+          "t": 190.796875,
+          "b": 267.75,
+          "w": 377.515625,
+          "h": 76.953125
+        }
+      ]
+    },
+    {
+      "tag": "before",
+      "width": 1024,
+      "state": "research-filter",
+      "overlaps": [],
+      "clipping": [],
+      "rawOverflow": [],
+      "routeHeight": 191.75,
+      "controls": [
+        {
+          "id": "search",
+          "l": 136.59375,
+          "r": 1000,
+          "t": 110.796875,
+          "b": 154.796875,
+          "w": 863.40625,
+          "h": 44
+        }
+      ],
+      "cards": [
+        {
+          "key": "geometry",
+          "l": 24,
+          "r": 1000,
+          "t": 190.796875,
+          "b": 267.75,
+          "w": 976,
+          "h": 76.953125
+        }
+      ]
+    },
+    {
+      "tag": "before",
+      "width": 1024,
+      "state": "quote-open",
+      "overlaps": [],
+      "clipping": [],
+      "rawOverflow": [],
+      "routeHeight": 290.796875,
+      "controls": [
+        {
+          "id": "units",
+          "l": 196.65625,
+          "r": 308.65625,
+          "t": 159.796875,
+          "b": 203.796875,
+          "w": 112,
+          "h": 44
+        },
+        {
+          "id": "consent",
+          "l": 320.65625,
+          "r": 555.4375,
+          "t": 209.796875,
+          "b": 253.796875,
+          "w": 234.78125,
+          "h": 44
+        },
+        {
+          "id": "prepare",
+          "l": 37,
+          "r": 184.65625,
+          "t": 259.796875,
+          "b": 303.796875,
+          "w": 147.65625,
+          "h": 44
+        },
+        {
+          "id": "reset",
+          "l": 196.65625,
+          "r": 264.109375,
+          "t": 259.796875,
+          "b": 303.796875,
+          "w": 67.453125,
+          "h": 44
+        }
+      ],
+      "cards": []
+    },
+    {
+      "tag": "before",
+      "width": 1440,
+      "state": "home",
+      "overlaps": [],
+      "clipping": [],
+      "rawOverflow": [
+        {
+          "id": "Axiom: research agents with verifiable b",
+          "dy": 7,
+          "dx": 0,
+          "overflowX": "visible",
+          "overflowY": "visible"
+        }
+      ],
+      "routeHeight": 290.390625,
+      "controls": [
+        {
+          "id": "home-open",
+          "l": 237,
+          "r": 416.375,
+          "t": 270.203125,
+          "b": 314.203125,
+          "w": 179.375,
+          "h": 44
+        }
+      ],
+      "cards": []
+    },
+    {
+      "tag": "before",
+      "width": 1440,
+      "state": "research-open",
+      "overlaps": [],
+      "clipping": [],
+      "rawOverflow": [],
+      "routeHeight": 321.75,
+      "controls": [
+        {
+          "id": "search",
+          "l": 336.59375,
+          "r": 1216,
+          "t": 110.796875,
+          "b": 154.796875,
+          "w": 879.40625,
+          "h": 44
+        },
+        {
+          "id": "details",
+          "l": 235,
+          "r": 349.546875,
+          "t": 292.75,
+          "b": 336.75,
+          "w": 114.546875,
+          "h": 44
+        }
+      ],
+      "cards": [
+        {
+          "key": "boundary",
+          "l": 224,
+          "r": 817.375,
+          "t": 190.796875,
+          "b": 397.75,
+          "w": 593.375,
+          "h": 206.953125
+        },
+        {
+          "key": "geometry",
+          "l": 831.375,
+          "r": 1216,
+          "t": 190.796875,
+          "b": 267.75,
+          "w": 384.625,
+          "h": 76.953125
+        }
+      ]
+    },
+    {
+      "tag": "before",
+      "width": 1440,
+      "state": "research-filter",
+      "overlaps": [],
+      "clipping": [],
+      "rawOverflow": [],
+      "routeHeight": 191.75,
+      "controls": [
+        {
+          "id": "search",
+          "l": 336.59375,
+          "r": 1216,
+          "t": 110.796875,
+          "b": 154.796875,
+          "w": 879.40625,
+          "h": 44
+        }
+      ],
+      "cards": [
+        {
+          "key": "geometry",
+          "l": 224,
+          "r": 1216,
+          "t": 190.796875,
+          "b": 267.75,
+          "w": 992,
+          "h": 76.953125
+        }
+      ]
+    },
+    {
+      "tag": "before",
+      "width": 1440,
+      "state": "quote-open",
+      "overlaps": [],
+      "clipping": [],
+      "rawOverflow": [],
+      "routeHeight": 290.796875,
+      "controls": [
+        {
+          "id": "units",
+          "l": 396.65625,
+          "r": 508.65625,
+          "t": 159.796875,
+          "b": 203.796875,
+          "w": 112,
+          "h": 44
+        },
+        {
+          "id": "consent",
+          "l": 520.65625,
+          "r": 755.4375,
+          "t": 209.796875,
+          "b": 253.796875,
+          "w": 234.78125,
+          "h": 44
+        },
+        {
+          "id": "prepare",
+          "l": 237,
+          "r": 384.65625,
+          "t": 259.796875,
+          "b": 303.796875,
+          "w": 147.65625,
+          "h": 44
+        },
+        {
+          "id": "reset",
+          "l": 396.65625,
+          "r": 464.109375,
+          "t": 259.796875,
+          "b": 303.796875,
+          "w": 67.453125,
+          "h": 44
+        }
+      ],
+      "cards": []
+    },
+    {
+      "tag": "before",
+      "width": 1920,
+      "state": "home",
+      "overlaps": [],
+      "clipping": [],
+      "rawOverflow": [
+        {
+          "id": "Axiom: research agents with verifiable b",
+          "dy": 7,
+          "dx": 0,
+          "overflowX": "visible",
+          "overflowY": "visible"
+        }
+      ],
+      "routeHeight": 290.390625,
+      "controls": [
+        {
+          "id": "home-open",
+          "l": 477,
+          "r": 656.375,
+          "t": 270.203125,
+          "b": 314.203125,
+          "w": 179.375,
+          "h": 44
+        }
+      ],
+      "cards": []
+    },
+    {
+      "tag": "before",
+      "width": 1920,
+      "state": "research-open",
+      "overlaps": [],
+      "clipping": [],
+      "rawOverflow": [],
+      "routeHeight": 321.75,
+      "controls": [
+        {
+          "id": "search",
+          "l": 576.59375,
+          "r": 1456,
+          "t": 110.796875,
+          "b": 154.796875,
+          "w": 879.40625,
+          "h": 44
+        },
+        {
+          "id": "details",
+          "l": 475,
+          "r": 589.546875,
+          "t": 292.75,
+          "b": 336.75,
+          "w": 114.546875,
+          "h": 44
+        }
+      ],
+      "cards": [
+        {
+          "key": "boundary",
+          "l": 464,
+          "r": 1057.375,
+          "t": 190.796875,
+          "b": 397.75,
+          "w": 593.375,
+          "h": 206.953125
+        },
+        {
+          "key": "geometry",
+          "l": 1071.375,
+          "r": 1456,
+          "t": 190.796875,
+          "b": 267.75,
+          "w": 384.625,
+          "h": 76.953125
+        }
+      ]
+    },
+    {
+      "tag": "before",
+      "width": 1920,
+      "state": "research-filter",
+      "overlaps": [],
+      "clipping": [],
+      "rawOverflow": [],
+      "routeHeight": 191.75,
+      "controls": [
+        {
+          "id": "search",
+          "l": 576.59375,
+          "r": 1456,
+          "t": 110.796875,
+          "b": 154.796875,
+          "w": 879.40625,
+          "h": 44
+        }
+      ],
+      "cards": [
+        {
+          "key": "geometry",
+          "l": 464,
+          "r": 1456,
+          "t": 190.796875,
+          "b": 267.75,
+          "w": 992,
+          "h": 76.953125
+        }
+      ]
+    },
+    {
+      "tag": "before",
+      "width": 1920,
+      "state": "quote-open",
+      "overlaps": [],
+      "clipping": [],
+      "rawOverflow": [],
+      "routeHeight": 290.796875,
+      "controls": [
+        {
+          "id": "units",
+          "l": 636.65625,
+          "r": 748.65625,
+          "t": 159.796875,
+          "b": 203.796875,
+          "w": 112,
+          "h": 44
+        },
+        {
+          "id": "consent",
+          "l": 760.65625,
+          "r": 995.4375,
+          "t": 209.796875,
+          "b": 253.796875,
+          "w": 234.78125,
+          "h": 44
+        },
+        {
+          "id": "prepare",
+          "l": 477,
+          "r": 624.65625,
+          "t": 259.796875,
+          "b": 303.796875,
+          "w": 147.65625,
+          "h": 44
+        },
+        {
+          "id": "reset",
+          "l": 636.65625,
+          "r": 704.109375,
+          "t": 259.796875,
+          "b": 303.796875,
+          "w": 67.453125,
+          "h": 44
+        }
+      ],
+      "cards": []
+    },
+    {
+      "tag": "after",
+      "width": 320,
+      "state": "home",
+      "overlaps": [],
+      "clipping": [],
+      "rawOverflow": [
+        {
+          "id": "Axiom: research agents with verifiable b",
+          "dy": 2,
+          "dx": 0,
+          "overflowX": "visible",
+          "overflowY": "visible"
+        }
+      ],
+      "routeHeight": 631.15625,
+      "controls": [
+        {
+          "id": "home-open",
+          "l": 31,
+          "r": 210.375,
+          "t": 340.59375,
+          "b": 384.59375,
+          "w": 179.375,
+          "h": 44
+        }
+      ],
+      "cards": []
+    },
+    {
+      "tag": "after",
+      "width": 320,
+      "state": "research-open",
+      "overlaps": [],
+      "clipping": [],
+      "rawOverflow": [],
+      "routeHeight": 497.484375,
+      "controls": [
+        {
+          "id": "search",
+          "l": 124.59375,
+          "r": 300,
+          "t": 104.796875,
+          "b": 148.796875,
+          "w": 175.40625,
+          "h": 44
+        },
+        {
+          "id": "details",
+          "l": 31,
+          "r": 145.546875,
+          "t": 334.75,
+          "b": 378.75,
+          "w": 114.546875,
+          "h": 44
+        }
+      ],
+      "cards": [
+        {
+          "key": "boundary",
+          "l": 20,
+          "r": 300,
+          "t": 184.796875,
+          "b": 460.53125,
+          "w": 280,
+          "h": 275.734375
+        },
+        {
+          "key": "geometry",
+          "l": 20,
+          "r": 300,
+          "t": 466.53125,
+          "b": 567.484375,
+          "w": 280,
+          "h": 100.953125
+        }
+      ]
+    },
+    {
+      "tag": "after",
+      "width": 320,
+      "state": "research-filter",
+      "overlaps": [],
+      "clipping": [],
+      "rawOverflow": [],
+      "routeHeight": 215.75,
+      "controls": [
+        {
+          "id": "search",
+          "l": 124.59375,
+          "r": 300,
+          "t": 104.796875,
+          "b": 148.796875,
+          "w": 175.40625,
+          "h": 44
+        }
+      ],
+      "cards": [
+        {
+          "key": "geometry",
+          "l": 20,
+          "r": 300,
+          "t": 184.796875,
+          "b": 285.75,
+          "w": 280,
+          "h": 100.953125
+        }
+      ]
+    },
+    {
+      "tag": "after",
+      "width": 320,
+      "state": "quote-open",
+      "overlaps": [],
+      "clipping": [],
+      "rawOverflow": [],
+      "routeHeight": 457.59375,
+      "controls": [
+        {
+          "id": "units",
+          "l": 186.65625,
+          "r": 282.65625,
+          "t": 254.59375,
+          "b": 298.59375,
+          "w": 96,
+          "h": 44
+        },
+        {
+          "id": "consent",
+          "l": 33,
+          "r": 287,
+          "t": 358.59375,
+          "b": 402.59375,
+          "w": 254,
+          "h": 44
+        },
+        {
+          "id": "prepare",
+          "l": 33,
+          "r": 180.65625,
+          "t": 408.59375,
+          "b": 452.59375,
+          "w": 147.65625,
+          "h": 44
+        },
+        {
+          "id": "reset",
+          "l": 192.65625,
+          "r": 260.109375,
+          "t": 408.59375,
+          "b": 452.59375,
+          "w": 67.453125,
+          "h": 44
+        }
+      ],
+      "cards": []
+    },
+    {
+      "tag": "after",
+      "width": 360,
+      "state": "home",
+      "overlaps": [],
+      "clipping": [],
+      "rawOverflow": [
+        {
+          "id": "Axiom: research agents with verifiable b",
+          "dy": 2,
+          "dx": 0,
+          "overflowX": "visible",
+          "overflowY": "visible"
+        }
+      ],
+      "routeHeight": 558.0625,
+      "controls": [
+        {
+          "id": "home-open",
+          "l": 31,
+          "r": 210.375,
+          "t": 289.890625,
+          "b": 333.890625,
+          "w": 179.375,
+          "h": 44
+        }
+      ],
+      "cards": []
+    },
+    {
+      "tag": "after",
+      "width": 360,
+      "state": "research-open",
+      "overlaps": [],
+      "clipping": [],
+      "rawOverflow": [],
+      "routeHeight": 497.484375,
+      "controls": [
+        {
+          "id": "search",
+          "l": 124.59375,
+          "r": 340,
+          "t": 104.796875,
+          "b": 148.796875,
+          "w": 215.40625,
+          "h": 44
+        },
+        {
+          "id": "details",
+          "l": 31,
+          "r": 145.546875,
+          "t": 334.75,
+          "b": 378.75,
+          "w": 114.546875,
+          "h": 44
+        }
+      ],
+      "cards": [
+        {
+          "key": "boundary",
+          "l": 20,
+          "r": 340,
+          "t": 184.796875,
+          "b": 460.53125,
+          "w": 320,
+          "h": 275.734375
+        },
+        {
+          "key": "geometry",
+          "l": 20,
+          "r": 340,
+          "t": 466.53125,
+          "b": 567.484375,
+          "w": 320,
+          "h": 100.953125
+        }
+      ]
+    },
+    {
+      "tag": "after",
+      "width": 360,
+      "state": "research-filter",
+      "overlaps": [],
+      "clipping": [],
+      "rawOverflow": [],
+      "routeHeight": 215.75,
+      "controls": [
+        {
+          "id": "search",
+          "l": 124.59375,
+          "r": 340,
+          "t": 104.796875,
+          "b": 148.796875,
+          "w": 215.40625,
+          "h": 44
+        }
+      ],
+      "cards": [
+        {
+          "key": "geometry",
+          "l": 20,
+          "r": 340,
+          "t": 184.796875,
+          "b": 285.75,
+          "w": 320,
+          "h": 100.953125
+        }
+      ]
+    },
+    {
+      "tag": "after",
+      "width": 360,
+      "state": "quote-open",
+      "overlaps": [],
+      "clipping": [],
+      "rawOverflow": [],
+      "routeHeight": 433.59375,
+      "controls": [
+        {
+          "id": "units",
+          "l": 186.65625,
+          "r": 282.65625,
+          "t": 254.59375,
+          "b": 298.59375,
+          "w": 96,
+          "h": 44
+        },
+        {
+          "id": "consent",
+          "l": 33,
+          "r": 327,
+          "t": 334.59375,
+          "b": 378.59375,
+          "w": 294,
+          "h": 44
+        },
+        {
+          "id": "prepare",
+          "l": 33,
+          "r": 180.65625,
+          "t": 384.59375,
+          "b": 428.59375,
+          "w": 147.65625,
+          "h": 44
+        },
+        {
+          "id": "reset",
+          "l": 192.65625,
+          "r": 260.109375,
+          "t": 384.59375,
+          "b": 428.59375,
+          "w": 67.453125,
+          "h": 44
+        }
+      ],
+      "cards": []
+    },
+    {
+      "tag": "after",
+      "width": 390,
+      "state": "home",
+      "overlaps": [],
+      "clipping": [],
+      "rawOverflow": [],
+      "routeHeight": 507.359375,
+      "controls": [
+        {
+          "id": "home-open",
+          "l": 31,
+          "r": 210.375,
+          "t": 239.1875,
+          "b": 283.1875,
+          "w": 179.375,
+          "h": 44
+        }
+      ],
+      "cards": []
+    },
+    {
+      "tag": "after",
+      "width": 390,
+      "state": "research-open",
+      "overlaps": [],
+      "clipping": [],
+      "rawOverflow": [],
+      "routeHeight": 472.703125,
+      "controls": [
+        {
+          "id": "search",
+          "l": 124.59375,
+          "r": 370,
+          "t": 104.796875,
+          "b": 148.796875,
+          "w": 245.40625,
+          "h": 44
+        },
+        {
+          "id": "details",
+          "l": 31,
+          "r": 145.546875,
+          "t": 334.75,
+          "b": 378.75,
+          "w": 114.546875,
+          "h": 44
+        }
+      ],
+      "cards": [
+        {
+          "key": "boundary",
+          "l": 20,
+          "r": 370,
+          "t": 184.796875,
+          "b": 459.75,
+          "w": 350,
+          "h": 274.953125
+        },
+        {
+          "key": "geometry",
+          "l": 20,
+          "r": 370,
+          "t": 465.75,
+          "b": 542.703125,
+          "w": 350,
+          "h": 76.953125
+        }
+      ]
+    },
+    {
+      "tag": "after",
+      "width": 390,
+      "state": "research-filter",
+      "overlaps": [],
+      "clipping": [],
+      "rawOverflow": [],
+      "routeHeight": 191.75,
+      "controls": [
+        {
+          "id": "search",
+          "l": 124.59375,
+          "r": 370,
+          "t": 104.796875,
+          "b": 148.796875,
+          "w": 245.40625,
+          "h": 44
+        }
+      ],
+      "cards": [
+        {
+          "key": "geometry",
+          "l": 20,
+          "r": 370,
+          "t": 184.796875,
+          "b": 261.75,
+          "w": 350,
+          "h": 76.953125
+        }
+      ]
+    },
+    {
+      "tag": "after",
+      "width": 390,
+      "state": "quote-open",
+      "overlaps": [],
+      "clipping": [],
+      "rawOverflow": [],
+      "routeHeight": 380.796875,
+      "controls": [
+        {
+          "id": "units",
+          "l": 186.65625,
+          "r": 282.65625,
+          "t": 201.796875,
+          "b": 245.796875,
+          "w": 96,
+          "h": 44
+        },
+        {
+          "id": "consent",
+          "l": 33,
+          "r": 357,
+          "t": 281.796875,
+          "b": 325.796875,
+          "w": 324,
+          "h": 44
+        },
+        {
+          "id": "prepare",
+          "l": 33,
+          "r": 180.65625,
+          "t": 331.796875,
+          "b": 375.796875,
+          "w": 147.65625,
+          "h": 44
+        },
+        {
+          "id": "reset",
+          "l": 192.65625,
+          "r": 260.109375,
+          "t": 331.796875,
+          "b": 375.796875,
+          "w": 67.453125,
+          "h": 44
+        }
+      ],
+      "cards": []
+    },
+    {
+      "tag": "after",
+      "width": 430,
+      "state": "home",
+      "overlaps": [],
+      "clipping": [],
+      "rawOverflow": [],
+      "routeHeight": 507.359375,
+      "controls": [
+        {
+          "id": "home-open",
+          "l": 31,
+          "r": 210.375,
+          "t": 239.1875,
+          "b": 283.1875,
+          "w": 179.375,
+          "h": 44
+        }
+      ],
+      "cards": []
+    },
+    {
+      "tag": "after",
+      "width": 430,
+      "state": "research-open",
+      "overlaps": [],
+      "clipping": [],
+      "rawOverflow": [],
+      "routeHeight": 448.703125,
+      "controls": [
+        {
+          "id": "search",
+          "l": 124.59375,
+          "r": 410,
+          "t": 104.796875,
+          "b": 148.796875,
+          "w": 285.40625,
+          "h": 44
+        },
+        {
+          "id": "details",
+          "l": 31,
+          "r": 145.546875,
+          "t": 310.75,
+          "b": 354.75,
+          "w": 114.546875,
+          "h": 44
+        }
+      ],
+      "cards": [
+        {
+          "key": "boundary",
+          "l": 20,
+          "r": 410,
+          "t": 184.796875,
+          "b": 435.75,
+          "w": 390,
+          "h": 250.953125
+        },
+        {
+          "key": "geometry",
+          "l": 20,
+          "r": 410,
+          "t": 441.75,
+          "b": 518.703125,
+          "w": 390,
+          "h": 76.953125
+        }
+      ]
+    },
+    {
+      "tag": "after",
+      "width": 430,
+      "state": "research-filter",
+      "overlaps": [],
+      "clipping": [],
+      "rawOverflow": [],
+      "routeHeight": 191.75,
+      "controls": [
+        {
+          "id": "search",
+          "l": 124.59375,
+          "r": 410,
+          "t": 104.796875,
+          "b": 148.796875,
+          "w": 285.40625,
+          "h": 44
+        }
+      ],
+      "cards": [
+        {
+          "key": "geometry",
+          "l": 20,
+          "r": 410,
+          "t": 184.796875,
+          "b": 261.75,
+          "w": 390,
+          "h": 76.953125
+        }
+      ]
+    },
+    {
+      "tag": "after",
+      "width": 430,
+      "state": "quote-open",
+      "overlaps": [],
+      "clipping": [],
+      "rawOverflow": [],
+      "routeHeight": 380.796875,
+      "controls": [
+        {
+          "id": "units",
+          "l": 186.65625,
+          "r": 282.65625,
+          "t": 201.796875,
+          "b": 245.796875,
+          "w": 96,
+          "h": 44
+        },
+        {
+          "id": "consent",
+          "l": 33,
+          "r": 397,
+          "t": 281.796875,
+          "b": 325.796875,
+          "w": 364,
+          "h": 44
+        },
+        {
+          "id": "prepare",
+          "l": 33,
+          "r": 180.65625,
+          "t": 331.796875,
+          "b": 375.796875,
+          "w": 147.65625,
+          "h": 44
+        },
+        {
+          "id": "reset",
+          "l": 192.65625,
+          "r": 260.109375,
+          "t": 331.796875,
+          "b": 375.796875,
+          "w": 67.453125,
+          "h": 44
+        }
+      ],
+      "cards": []
+    },
+    {
+      "tag": "after",
+      "width": 600,
+      "state": "home",
+      "overlaps": [],
+      "clipping": [],
+      "rawOverflow": [],
+      "routeHeight": 462.578125,
+      "controls": [
+        {
+          "id": "home-open",
+          "l": 31,
+          "r": 210.375,
+          "t": 216.796875,
+          "b": 260.796875,
+          "w": 179.375,
+          "h": 44
+        }
+      ],
+      "cards": []
+    },
+    {
+      "tag": "after",
+      "width": 600,
+      "state": "research-open",
+      "overlaps": [],
+      "clipping": [],
+      "rawOverflow": [],
+      "routeHeight": 424.703125,
+      "controls": [
+        {
+          "id": "search",
+          "l": 124.59375,
+          "r": 580,
+          "t": 104.796875,
+          "b": 148.796875,
+          "w": 455.40625,
+          "h": 44
+        },
+        {
+          "id": "details",
+          "l": 31,
+          "r": 145.546875,
+          "t": 286.75,
+          "b": 330.75,
+          "w": 114.546875,
+          "h": 44
+        }
+      ],
+      "cards": [
+        {
+          "key": "boundary",
+          "l": 20,
+          "r": 580,
+          "t": 184.796875,
+          "b": 411.75,
+          "w": 560,
+          "h": 226.953125
+        },
+        {
+          "key": "geometry",
+          "l": 20,
+          "r": 580,
+          "t": 417.75,
+          "b": 494.703125,
+          "w": 560,
+          "h": 76.953125
+        }
+      ]
+    },
+    {
+      "tag": "after",
+      "width": 600,
+      "state": "research-filter",
+      "overlaps": [],
+      "clipping": [],
+      "rawOverflow": [],
+      "routeHeight": 191.75,
+      "controls": [
+        {
+          "id": "search",
+          "l": 124.59375,
+          "r": 580,
+          "t": 104.796875,
+          "b": 148.796875,
+          "w": 455.40625,
+          "h": 44
+        }
+      ],
+      "cards": [
+        {
+          "key": "geometry",
+          "l": 20,
+          "r": 580,
+          "t": 184.796875,
+          "b": 261.75,
+          "w": 560,
+          "h": 76.953125
+        }
+      ]
+    },
+    {
+      "tag": "after",
+      "width": 600,
+      "state": "quote-open",
+      "overlaps": [],
+      "clipping": [],
+      "rawOverflow": [],
+      "routeHeight": 356.796875,
+      "controls": [
+        {
+          "id": "units",
+          "l": 186.65625,
+          "r": 282.65625,
+          "t": 177.796875,
+          "b": 221.796875,
+          "w": 96,
+          "h": 44
+        },
+        {
+          "id": "consent",
+          "l": 33,
+          "r": 567,
+          "t": 257.796875,
+          "b": 301.796875,
+          "w": 534,
+          "h": 44
+        },
+        {
+          "id": "prepare",
+          "l": 33,
+          "r": 180.65625,
+          "t": 307.796875,
+          "b": 351.796875,
+          "w": 147.65625,
+          "h": 44
+        },
+        {
+          "id": "reset",
+          "l": 192.65625,
+          "r": 260.109375,
+          "t": 307.796875,
+          "b": 351.796875,
+          "w": 67.453125,
+          "h": 44
+        }
+      ],
+      "cards": []
+    },
+    {
+      "tag": "after",
+      "width": 759,
+      "state": "home",
+      "overlaps": [],
+      "clipping": [],
+      "rawOverflow": [
+        {
+          "id": "Axiom: research agents with verifiable b",
+          "dy": 2,
+          "dx": 0,
+          "overflowX": "visible",
+          "overflowY": "visible"
+        }
+      ],
+      "routeHeight": 411.875,
+      "controls": [
+        {
+          "id": "home-open",
+          "l": 31,
+          "r": 210.375,
+          "t": 166.09375,
+          "b": 210.09375,
+          "w": 179.375,
+          "h": 44
+        }
+      ],
+      "cards": []
+    },
+    {
+      "tag": "after",
+      "width": 759,
+      "state": "research-open",
+      "overlaps": [],
+      "clipping": [],
+      "rawOverflow": [],
+      "routeHeight": 424.703125,
+      "controls": [
+        {
+          "id": "search",
+          "l": 124.59375,
+          "r": 739,
+          "t": 104.796875,
+          "b": 148.796875,
+          "w": 614.40625,
+          "h": 44
+        },
+        {
+          "id": "details",
+          "l": 31,
+          "r": 145.546875,
+          "t": 286.75,
+          "b": 330.75,
+          "w": 114.546875,
+          "h": 44
+        }
+      ],
+      "cards": [
+        {
+          "key": "boundary",
+          "l": 20,
+          "r": 739,
+          "t": 184.796875,
+          "b": 411.75,
+          "w": 719,
+          "h": 226.953125
+        },
+        {
+          "key": "geometry",
+          "l": 20,
+          "r": 739,
+          "t": 417.75,
+          "b": 494.703125,
+          "w": 719,
+          "h": 76.953125
+        }
+      ]
+    },
+    {
+      "tag": "after",
+      "width": 759,
+      "state": "research-filter",
+      "overlaps": [],
+      "clipping": [],
+      "rawOverflow": [],
+      "routeHeight": 191.75,
+      "controls": [
+        {
+          "id": "search",
+          "l": 124.59375,
+          "r": 739,
+          "t": 104.796875,
+          "b": 148.796875,
+          "w": 614.40625,
+          "h": 44
+        }
+      ],
+      "cards": [
+        {
+          "key": "geometry",
+          "l": 20,
+          "r": 739,
+          "t": 184.796875,
+          "b": 261.75,
+          "w": 719,
+          "h": 76.953125
+        }
+      ]
+    },
+    {
+      "tag": "after",
+      "width": 759,
+      "state": "quote-open",
+      "overlaps": [],
+      "clipping": [],
+      "rawOverflow": [],
+      "routeHeight": 356.796875,
+      "controls": [
+        {
+          "id": "units",
+          "l": 186.65625,
+          "r": 282.65625,
+          "t": 177.796875,
+          "b": 221.796875,
+          "w": 96,
+          "h": 44
+        },
+        {
+          "id": "consent",
+          "l": 33,
+          "r": 726,
+          "t": 257.796875,
+          "b": 301.796875,
+          "w": 693,
+          "h": 44
+        },
+        {
+          "id": "prepare",
+          "l": 33,
+          "r": 180.65625,
+          "t": 307.796875,
+          "b": 351.796875,
+          "w": 147.65625,
+          "h": 44
+        },
+        {
+          "id": "reset",
+          "l": 192.65625,
+          "r": 260.109375,
+          "t": 307.796875,
+          "b": 351.796875,
+          "w": 67.453125,
+          "h": 44
+        }
+      ],
+      "cards": []
+    },
+    {
+      "tag": "after",
+      "width": 760,
+      "state": "home",
+      "overlaps": [],
+      "clipping": [],
+      "rawOverflow": [
+        {
+          "id": "Axiom: research agents with verifiable b",
+          "dy": 6,
+          "dx": 0,
+          "overflowX": "visible",
+          "overflowY": "visible"
+        }
+      ],
+      "routeHeight": 418.84375,
+      "controls": [
+        {
+          "id": "home-open",
+          "l": 37,
+          "r": 216.375,
+          "t": 381.0625,
+          "b": 425.0625,
+          "w": 179.375,
+          "h": 44
+        }
+      ],
+      "cards": []
+    },
+    {
+      "tag": "after",
+      "width": 760,
+      "state": "research-open",
+      "overlaps": [],
+      "clipping": [],
+      "rawOverflow": [],
+      "routeHeight": 424.703125,
+      "controls": [
+        {
+          "id": "search",
+          "l": 128.59375,
+          "r": 736,
+          "t": 110.796875,
+          "b": 154.796875,
+          "w": 607.40625,
+          "h": 44
+        },
+        {
+          "id": "details",
+          "l": 35,
+          "r": 149.546875,
+          "t": 292.75,
+          "b": 336.75,
+          "w": 114.546875,
+          "h": 44
+        }
+      ],
+      "cards": [
+        {
+          "key": "boundary",
+          "l": 24,
+          "r": 736,
+          "t": 190.796875,
+          "b": 417.75,
+          "w": 712,
+          "h": 226.953125
+        },
+        {
+          "key": "geometry",
+          "l": 24,
+          "r": 736,
+          "t": 423.75,
+          "b": 500.703125,
+          "w": 712,
+          "h": 76.953125
+        }
+      ]
+    },
+    {
+      "tag": "after",
+      "width": 760,
+      "state": "research-filter",
+      "overlaps": [],
+      "clipping": [],
+      "rawOverflow": [],
+      "routeHeight": 191.75,
+      "controls": [
+        {
+          "id": "search",
+          "l": 128.59375,
+          "r": 736,
+          "t": 110.796875,
+          "b": 154.796875,
+          "w": 607.40625,
+          "h": 44
+        }
+      ],
+      "cards": [
+        {
+          "key": "geometry",
+          "l": 24,
+          "r": 736,
+          "t": 190.796875,
+          "b": 267.75,
+          "w": 712,
+          "h": 76.953125
+        }
+      ]
+    },
+    {
+      "tag": "after",
+      "width": 760,
+      "state": "quote-open",
+      "overlaps": [],
+      "clipping": [],
+      "rawOverflow": [],
+      "routeHeight": 326.796875,
+      "controls": [
+        {
+          "id": "units",
+          "l": 191.265625,
+          "r": 303.265625,
+          "t": 183.796875,
+          "b": 227.796875,
+          "w": 112,
+          "h": 44
+        },
+        {
+          "id": "consent",
+          "l": 309.875,
+          "r": 544.65625,
+          "t": 233.796875,
+          "b": 277.796875,
+          "w": 234.78125,
+          "h": 44
+        },
+        {
+          "id": "prepare",
+          "l": 37,
+          "r": 184.65625,
+          "t": 283.796875,
+          "b": 327.796875,
+          "w": 147.65625,
+          "h": 44
+        },
+        {
+          "id": "reset",
+          "l": 197.265625,
+          "r": 264.71875,
+          "t": 283.796875,
+          "b": 327.796875,
+          "w": 67.453125,
+          "h": 44
+        }
+      ],
+      "cards": []
+    },
+    {
+      "tag": "after",
+      "width": 768,
+      "state": "home",
+      "overlaps": [],
+      "clipping": [],
+      "rawOverflow": [
+        {
+          "id": "Axiom: research agents with verifiable b",
+          "dy": 6,
+          "dx": 0,
+          "overflowX": "visible",
+          "overflowY": "visible"
+        }
+      ],
+      "routeHeight": 418.84375,
+      "controls": [
+        {
+          "id": "home-open",
+          "l": 37,
+          "r": 216.375,
+          "t": 381.0625,
+          "b": 425.0625,
+          "w": 179.375,
+          "h": 44
+        }
+      ],
+      "cards": []
+    },
+    {
+      "tag": "after",
+      "width": 768,
+      "state": "research-open",
+      "overlaps": [],
+      "clipping": [],
+      "rawOverflow": [],
+      "routeHeight": 424.703125,
+      "controls": [
+        {
+          "id": "search",
+          "l": 128.59375,
+          "r": 744,
+          "t": 110.796875,
+          "b": 154.796875,
+          "w": 615.40625,
+          "h": 44
+        },
+        {
+          "id": "details",
+          "l": 35,
+          "r": 149.546875,
+          "t": 292.75,
+          "b": 336.75,
+          "w": 114.546875,
+          "h": 44
+        }
+      ],
+      "cards": [
+        {
+          "key": "boundary",
+          "l": 24,
+          "r": 744,
+          "t": 190.796875,
+          "b": 417.75,
+          "w": 720,
+          "h": 226.953125
+        },
+        {
+          "key": "geometry",
+          "l": 24,
+          "r": 744,
+          "t": 423.75,
+          "b": 500.703125,
+          "w": 720,
+          "h": 76.953125
+        }
+      ]
+    },
+    {
+      "tag": "after",
+      "width": 768,
+      "state": "research-filter",
+      "overlaps": [],
+      "clipping": [],
+      "rawOverflow": [],
+      "routeHeight": 191.75,
+      "controls": [
+        {
+          "id": "search",
+          "l": 128.59375,
+          "r": 744,
+          "t": 110.796875,
+          "b": 154.796875,
+          "w": 615.40625,
+          "h": 44
+        }
+      ],
+      "cards": [
+        {
+          "key": "geometry",
+          "l": 24,
+          "r": 744,
+          "t": 190.796875,
+          "b": 267.75,
+          "w": 720,
+          "h": 76.953125
+        }
+      ]
+    },
+    {
+      "tag": "after",
+      "width": 768,
+      "state": "quote-open",
+      "overlaps": [],
+      "clipping": [],
+      "rawOverflow": [],
+      "routeHeight": 326.796875,
+      "controls": [
+        {
+          "id": "units",
+          "l": 191.265625,
+          "r": 303.265625,
+          "t": 183.796875,
+          "b": 227.796875,
+          "w": 112,
+          "h": 44
+        },
+        {
+          "id": "consent",
+          "l": 309.875,
+          "r": 544.65625,
+          "t": 233.796875,
+          "b": 277.796875,
+          "w": 234.78125,
+          "h": 44
+        },
+        {
+          "id": "prepare",
+          "l": 37,
+          "r": 184.65625,
+          "t": 283.796875,
+          "b": 327.796875,
+          "w": 147.65625,
+          "h": 44
+        },
+        {
+          "id": "reset",
+          "l": 197.265625,
+          "r": 264.71875,
+          "t": 283.796875,
+          "b": 327.796875,
+          "w": 67.453125,
+          "h": 44
+        }
+      ],
+      "cards": []
+    },
+    {
+      "tag": "after",
+      "width": 820,
+      "state": "home",
+      "overlaps": [],
+      "clipping": [],
+      "rawOverflow": [
+        {
+          "id": "Axiom: research agents with verifiable b",
+          "dy": 6,
+          "dx": 0,
+          "overflowX": "visible",
+          "overflowY": "visible"
+        }
+      ],
+      "routeHeight": 418.84375,
+      "controls": [
+        {
+          "id": "home-open",
+          "l": 37,
+          "r": 216.375,
+          "t": 381.0625,
+          "b": 425.0625,
+          "w": 179.375,
+          "h": 44
+        }
+      ],
+      "cards": []
+    },
+    {
+      "tag": "after",
+      "width": 820,
+      "state": "research-open",
+      "overlaps": [],
+      "clipping": [],
+      "rawOverflow": [],
+      "routeHeight": 424.703125,
+      "controls": [
+        {
+          "id": "search",
+          "l": 128.59375,
+          "r": 796,
+          "t": 110.796875,
+          "b": 154.796875,
+          "w": 667.40625,
+          "h": 44
+        },
+        {
+          "id": "details",
+          "l": 35,
+          "r": 149.546875,
+          "t": 292.75,
+          "b": 336.75,
+          "w": 114.546875,
+          "h": 44
+        }
+      ],
+      "cards": [
+        {
+          "key": "boundary",
+          "l": 24,
+          "r": 796,
+          "t": 190.796875,
+          "b": 417.75,
+          "w": 772,
+          "h": 226.953125
+        },
+        {
+          "key": "geometry",
+          "l": 24,
+          "r": 796,
+          "t": 423.75,
+          "b": 500.703125,
+          "w": 772,
+          "h": 76.953125
+        }
+      ]
+    },
+    {
+      "tag": "after",
+      "width": 820,
+      "state": "research-filter",
+      "overlaps": [],
+      "clipping": [],
+      "rawOverflow": [],
+      "routeHeight": 191.75,
+      "controls": [
+        {
+          "id": "search",
+          "l": 128.59375,
+          "r": 796,
+          "t": 110.796875,
+          "b": 154.796875,
+          "w": 667.40625,
+          "h": 44
+        }
+      ],
+      "cards": [
+        {
+          "key": "geometry",
+          "l": 24,
+          "r": 796,
+          "t": 190.796875,
+          "b": 267.75,
+          "w": 772,
+          "h": 76.953125
+        }
+      ]
+    },
+    {
+      "tag": "after",
+      "width": 820,
+      "state": "quote-open",
+      "overlaps": [],
+      "clipping": [],
+      "rawOverflow": [],
+      "routeHeight": 326.796875,
+      "controls": [
+        {
+          "id": "units",
+          "l": 191.265625,
+          "r": 303.265625,
+          "t": 183.796875,
+          "b": 227.796875,
+          "w": 112,
+          "h": 44
+        },
+        {
+          "id": "consent",
+          "l": 309.875,
+          "r": 544.65625,
+          "t": 233.796875,
+          "b": 277.796875,
+          "w": 234.78125,
+          "h": 44
+        },
+        {
+          "id": "prepare",
+          "l": 37,
+          "r": 184.65625,
+          "t": 283.796875,
+          "b": 327.796875,
+          "w": 147.65625,
+          "h": 44
+        },
+        {
+          "id": "reset",
+          "l": 197.265625,
+          "r": 264.71875,
+          "t": 283.796875,
+          "b": 327.796875,
+          "w": 67.453125,
+          "h": 44
+        }
+      ],
+      "cards": []
+    },
+    {
+      "tag": "after",
+      "width": 899,
+      "state": "home",
+      "overlaps": [],
+      "clipping": [],
+      "rawOverflow": [
+        {
+          "id": "Axiom: research agents with verifiable b",
+          "dy": 6,
+          "dx": 0,
+          "overflowX": "visible",
+          "overflowY": "visible"
+        }
+      ],
+      "routeHeight": 396.453125,
+      "controls": [
+        {
+          "id": "home-open",
+          "l": 37,
+          "r": 216.375,
+          "t": 358.671875,
+          "b": 402.671875,
+          "w": 179.375,
+          "h": 44
+        }
+      ],
+      "cards": []
+    },
+    {
+      "tag": "after",
+      "width": 899,
+      "state": "research-open",
+      "overlaps": [],
+      "clipping": [],
+      "rawOverflow": [],
+      "routeHeight": 424.703125,
+      "controls": [
+        {
+          "id": "search",
+          "l": 128.59375,
+          "r": 875,
+          "t": 110.796875,
+          "b": 154.796875,
+          "w": 746.40625,
+          "h": 44
+        },
+        {
+          "id": "details",
+          "l": 35,
+          "r": 149.546875,
+          "t": 292.75,
+          "b": 336.75,
+          "w": 114.546875,
+          "h": 44
+        }
+      ],
+      "cards": [
+        {
+          "key": "boundary",
+          "l": 24,
+          "r": 875,
+          "t": 190.796875,
+          "b": 417.75,
+          "w": 851,
+          "h": 226.953125
+        },
+        {
+          "key": "geometry",
+          "l": 24,
+          "r": 875,
+          "t": 423.75,
+          "b": 500.703125,
+          "w": 851,
+          "h": 76.953125
+        }
+      ]
+    },
+    {
+      "tag": "after",
+      "width": 899,
+      "state": "research-filter",
+      "overlaps": [],
+      "clipping": [],
+      "rawOverflow": [],
+      "routeHeight": 191.75,
+      "controls": [
+        {
+          "id": "search",
+          "l": 128.59375,
+          "r": 875,
+          "t": 110.796875,
+          "b": 154.796875,
+          "w": 746.40625,
+          "h": 44
+        }
+      ],
+      "cards": [
+        {
+          "key": "geometry",
+          "l": 24,
+          "r": 875,
+          "t": 190.796875,
+          "b": 267.75,
+          "w": 851,
+          "h": 76.953125
+        }
+      ]
+    },
+    {
+      "tag": "after",
+      "width": 899,
+      "state": "quote-open",
+      "overlaps": [],
+      "clipping": [],
+      "rawOverflow": [],
+      "routeHeight": 326.796875,
+      "controls": [
+        {
+          "id": "units",
+          "l": 191.265625,
+          "r": 303.265625,
+          "t": 183.796875,
+          "b": 227.796875,
+          "w": 112,
+          "h": 44
+        },
+        {
+          "id": "consent",
+          "l": 309.875,
+          "r": 544.65625,
+          "t": 233.796875,
+          "b": 277.796875,
+          "w": 234.78125,
+          "h": 44
+        },
+        {
+          "id": "prepare",
+          "l": 37,
+          "r": 184.65625,
+          "t": 283.796875,
+          "b": 327.796875,
+          "w": 147.65625,
+          "h": 44
+        },
+        {
+          "id": "reset",
+          "l": 197.265625,
+          "r": 264.71875,
+          "t": 283.796875,
+          "b": 327.796875,
+          "w": 67.453125,
+          "h": 44
+        }
+      ],
+      "cards": []
+    },
+    {
+      "tag": "after",
+      "width": 900,
+      "state": "home",
+      "overlaps": [],
+      "clipping": [],
+      "rawOverflow": [
+        {
+          "id": "Axiom: research agents with verifiable b",
+          "dy": 6,
+          "dx": 0,
+          "overflowX": "visible",
+          "overflowY": "visible"
+        }
+      ],
+      "routeHeight": 349.828125,
+      "controls": [
+        {
+          "id": "home-open",
+          "l": 37,
+          "r": 216.375,
+          "t": 312.046875,
+          "b": 356.046875,
+          "w": 179.375,
+          "h": 44
+        }
+      ],
+      "cards": []
+    },
+    {
+      "tag": "after",
+      "width": 900,
+      "state": "research-open",
+      "overlaps": [],
+      "clipping": [],
+      "rawOverflow": [],
+      "routeHeight": 321.75,
+      "controls": [
+        {
+          "id": "search",
+          "l": 136.59375,
+          "r": 876,
+          "t": 110.796875,
+          "b": 154.796875,
+          "w": 739.40625,
+          "h": 44
+        },
+        {
+          "id": "details",
+          "l": 35,
+          "r": 149.546875,
+          "t": 292.75,
+          "b": 336.75,
+          "w": 114.546875,
+          "h": 44
+        }
+      ],
+      "cards": [
+        {
+          "key": "boundary",
+          "l": 24,
+          "r": 539.59375,
+          "t": 190.796875,
+          "b": 397.75,
+          "w": 515.59375,
+          "h": 206.953125
+        },
+        {
+          "key": "geometry",
+          "l": 553.59375,
+          "r": 876,
+          "t": 190.796875,
+          "b": 291.75,
+          "w": 322.40625,
+          "h": 100.953125
+        }
+      ]
+    },
+    {
+      "tag": "after",
+      "width": 900,
+      "state": "research-filter",
+      "overlaps": [],
+      "clipping": [],
+      "rawOverflow": [],
+      "routeHeight": 191.75,
+      "controls": [
+        {
+          "id": "search",
+          "l": 136.59375,
+          "r": 876,
+          "t": 110.796875,
+          "b": 154.796875,
+          "w": 739.40625,
+          "h": 44
+        }
+      ],
+      "cards": [
+        {
+          "key": "geometry",
+          "l": 24,
+          "r": 876,
+          "t": 190.796875,
+          "b": 267.75,
+          "w": 852,
+          "h": 76.953125
+        }
+      ]
+    },
+    {
+      "tag": "after",
+      "width": 900,
+      "state": "quote-open",
+      "overlaps": [],
+      "clipping": [],
+      "rawOverflow": [],
+      "routeHeight": 314.796875,
+      "controls": [
+        {
+          "id": "units",
+          "l": 196.65625,
+          "r": 308.65625,
+          "t": 183.796875,
+          "b": 227.796875,
+          "w": 112,
+          "h": 44
+        },
+        {
+          "id": "consent",
+          "l": 320.65625,
+          "r": 555.4375,
+          "t": 233.796875,
+          "b": 277.796875,
+          "w": 234.78125,
+          "h": 44
+        },
+        {
+          "id": "prepare",
+          "l": 37,
+          "r": 184.65625,
+          "t": 283.796875,
+          "b": 327.796875,
+          "w": 147.65625,
+          "h": 44
+        },
+        {
+          "id": "reset",
+          "l": 196.65625,
+          "r": 264.109375,
+          "t": 283.796875,
+          "b": 327.796875,
+          "w": 67.453125,
+          "h": 44
+        }
+      ],
+      "cards": []
+    },
+    {
+      "tag": "after",
+      "width": 1024,
+      "state": "home",
+      "overlaps": [],
+      "clipping": [],
+      "rawOverflow": [
+        {
+          "id": "Axiom: research agents with verifiable b",
+          "dy": 6,
+          "dx": 0,
+          "overflowX": "visible",
+          "overflowY": "visible"
+        }
+      ],
+      "routeHeight": 327.4375,
+      "controls": [
+        {
+          "id": "home-open",
+          "l": 37,
+          "r": 216.375,
+          "t": 312.046875,
+          "b": 356.046875,
+          "w": 179.375,
+          "h": 44
+        }
+      ],
+      "cards": []
+    },
+    {
+      "tag": "after",
+      "width": 1024,
+      "state": "research-open",
+      "overlaps": [],
+      "clipping": [],
+      "rawOverflow": [],
+      "routeHeight": 321.75,
+      "controls": [
+        {
+          "id": "search",
+          "l": 136.59375,
+          "r": 1000,
+          "t": 110.796875,
+          "b": 154.796875,
+          "w": 863.40625,
+          "h": 44
+        },
+        {
+          "id": "details",
+          "l": 35,
+          "r": 149.546875,
+          "t": 292.75,
+          "b": 336.75,
+          "w": 114.546875,
+          "h": 44
+        }
+      ],
+      "cards": [
+        {
+          "key": "boundary",
+          "l": 24,
+          "r": 608.484375,
+          "t": 190.796875,
+          "b": 397.75,
+          "w": 584.484375,
+          "h": 206.953125
+        },
+        {
+          "key": "geometry",
+          "l": 622.484375,
+          "r": 1000,
+          "t": 190.796875,
+          "b": 267.75,
+          "w": 377.515625,
+          "h": 76.953125
+        }
+      ]
+    },
+    {
+      "tag": "after",
+      "width": 1024,
+      "state": "research-filter",
+      "overlaps": [],
+      "clipping": [],
+      "rawOverflow": [],
+      "routeHeight": 191.75,
+      "controls": [
+        {
+          "id": "search",
+          "l": 136.59375,
+          "r": 1000,
+          "t": 110.796875,
+          "b": 154.796875,
+          "w": 863.40625,
+          "h": 44
+        }
+      ],
+      "cards": [
+        {
+          "key": "geometry",
+          "l": 24,
+          "r": 1000,
+          "t": 190.796875,
+          "b": 267.75,
+          "w": 976,
+          "h": 76.953125
+        }
+      ]
+    },
+    {
+      "tag": "after",
+      "width": 1024,
+      "state": "quote-open",
+      "overlaps": [],
+      "clipping": [],
+      "rawOverflow": [],
+      "routeHeight": 290.796875,
+      "controls": [
+        {
+          "id": "units",
+          "l": 196.65625,
+          "r": 308.65625,
+          "t": 159.796875,
+          "b": 203.796875,
+          "w": 112,
+          "h": 44
+        },
+        {
+          "id": "consent",
+          "l": 320.65625,
+          "r": 555.4375,
+          "t": 209.796875,
+          "b": 253.796875,
+          "w": 234.78125,
+          "h": 44
+        },
+        {
+          "id": "prepare",
+          "l": 37,
+          "r": 184.65625,
+          "t": 259.796875,
+          "b": 303.796875,
+          "w": 147.65625,
+          "h": 44
+        },
+        {
+          "id": "reset",
+          "l": 196.65625,
+          "r": 264.109375,
+          "t": 259.796875,
+          "b": 303.796875,
+          "w": 67.453125,
+          "h": 44
+        }
+      ],
+      "cards": []
+    },
+    {
+      "tag": "after",
+      "width": 1440,
+      "state": "home",
+      "overlaps": [],
+      "clipping": [],
+      "rawOverflow": [
+        {
+          "id": "Axiom: research agents with verifiable b",
+          "dy": 7,
+          "dx": 0,
+          "overflowX": "visible",
+          "overflowY": "visible"
+        }
+      ],
+      "routeHeight": 290.390625,
+      "controls": [
+        {
+          "id": "home-open",
+          "l": 237,
+          "r": 416.375,
+          "t": 270.203125,
+          "b": 314.203125,
+          "w": 179.375,
+          "h": 44
+        }
+      ],
+      "cards": []
+    },
+    {
+      "tag": "after",
+      "width": 1440,
+      "state": "research-open",
+      "overlaps": [],
+      "clipping": [],
+      "rawOverflow": [],
+      "routeHeight": 321.75,
+      "controls": [
+        {
+          "id": "search",
+          "l": 336.59375,
+          "r": 1216,
+          "t": 110.796875,
+          "b": 154.796875,
+          "w": 879.40625,
+          "h": 44
+        },
+        {
+          "id": "details",
+          "l": 235,
+          "r": 349.546875,
+          "t": 292.75,
+          "b": 336.75,
+          "w": 114.546875,
+          "h": 44
+        }
+      ],
+      "cards": [
+        {
+          "key": "boundary",
+          "l": 224,
+          "r": 817.375,
+          "t": 190.796875,
+          "b": 397.75,
+          "w": 593.375,
+          "h": 206.953125
+        },
+        {
+          "key": "geometry",
+          "l": 831.375,
+          "r": 1216,
+          "t": 190.796875,
+          "b": 267.75,
+          "w": 384.625,
+          "h": 76.953125
+        }
+      ]
+    },
+    {
+      "tag": "after",
+      "width": 1440,
+      "state": "research-filter",
+      "overlaps": [],
+      "clipping": [],
+      "rawOverflow": [],
+      "routeHeight": 191.75,
+      "controls": [
+        {
+          "id": "search",
+          "l": 336.59375,
+          "r": 1216,
+          "t": 110.796875,
+          "b": 154.796875,
+          "w": 879.40625,
+          "h": 44
+        }
+      ],
+      "cards": [
+        {
+          "key": "geometry",
+          "l": 224,
+          "r": 1216,
+          "t": 190.796875,
+          "b": 267.75,
+          "w": 992,
+          "h": 76.953125
+        }
+      ]
+    },
+    {
+      "tag": "after",
+      "width": 1440,
+      "state": "quote-open",
+      "overlaps": [],
+      "clipping": [],
+      "rawOverflow": [],
+      "routeHeight": 290.796875,
+      "controls": [
+        {
+          "id": "units",
+          "l": 396.65625,
+          "r": 508.65625,
+          "t": 159.796875,
+          "b": 203.796875,
+          "w": 112,
+          "h": 44
+        },
+        {
+          "id": "consent",
+          "l": 520.65625,
+          "r": 755.4375,
+          "t": 209.796875,
+          "b": 253.796875,
+          "w": 234.78125,
+          "h": 44
+        },
+        {
+          "id": "prepare",
+          "l": 237,
+          "r": 384.65625,
+          "t": 259.796875,
+          "b": 303.796875,
+          "w": 147.65625,
+          "h": 44
+        },
+        {
+          "id": "reset",
+          "l": 396.65625,
+          "r": 464.109375,
+          "t": 259.796875,
+          "b": 303.796875,
+          "w": 67.453125,
+          "h": 44
+        }
+      ],
+      "cards": []
+    },
+    {
+      "tag": "after",
+      "width": 1920,
+      "state": "home",
+      "overlaps": [],
+      "clipping": [],
+      "rawOverflow": [
+        {
+          "id": "Axiom: research agents with verifiable b",
+          "dy": 7,
+          "dx": 0,
+          "overflowX": "visible",
+          "overflowY": "visible"
+        }
+      ],
+      "routeHeight": 290.390625,
+      "controls": [
+        {
+          "id": "home-open",
+          "l": 477,
+          "r": 656.375,
+          "t": 270.203125,
+          "b": 314.203125,
+          "w": 179.375,
+          "h": 44
+        }
+      ],
+      "cards": []
+    },
+    {
+      "tag": "after",
+      "width": 1920,
+      "state": "research-open",
+      "overlaps": [],
+      "clipping": [],
+      "rawOverflow": [],
+      "routeHeight": 321.75,
+      "controls": [
+        {
+          "id": "search",
+          "l": 576.59375,
+          "r": 1456,
+          "t": 110.796875,
+          "b": 154.796875,
+          "w": 879.40625,
+          "h": 44
+        },
+        {
+          "id": "details",
+          "l": 475,
+          "r": 589.546875,
+          "t": 292.75,
+          "b": 336.75,
+          "w": 114.546875,
+          "h": 44
+        }
+      ],
+      "cards": [
+        {
+          "key": "boundary",
+          "l": 464,
+          "r": 1057.375,
+          "t": 190.796875,
+          "b": 397.75,
+          "w": 593.375,
+          "h": 206.953125
+        },
+        {
+          "key": "geometry",
+          "l": 1071.375,
+          "r": 1456,
+          "t": 190.796875,
+          "b": 267.75,
+          "w": 384.625,
+          "h": 76.953125
+        }
+      ]
+    },
+    {
+      "tag": "after",
+      "width": 1920,
+      "state": "research-filter",
+      "overlaps": [],
+      "clipping": [],
+      "rawOverflow": [],
+      "routeHeight": 191.75,
+      "controls": [
+        {
+          "id": "search",
+          "l": 576.59375,
+          "r": 1456,
+          "t": 110.796875,
+          "b": 154.796875,
+          "w": 879.40625,
+          "h": 44
+        }
+      ],
+      "cards": [
+        {
+          "key": "geometry",
+          "l": 464,
+          "r": 1456,
+          "t": 190.796875,
+          "b": 267.75,
+          "w": 992,
+          "h": 76.953125
+        }
+      ]
+    },
+    {
+      "tag": "after",
+      "width": 1920,
+      "state": "quote-open",
+      "overlaps": [],
+      "clipping": [],
+      "rawOverflow": [],
+      "routeHeight": 290.796875,
+      "controls": [
+        {
+          "id": "units",
+          "l": 636.65625,
+          "r": 748.65625,
+          "t": 159.796875,
+          "b": 203.796875,
+          "w": 112,
+          "h": 44
+        },
+        {
+          "id": "consent",
+          "l": 760.65625,
+          "r": 995.4375,
+          "t": 209.796875,
+          "b": 253.796875,
+          "w": 234.78125,
+          "h": 44
+        },
+        {
+          "id": "prepare",
+          "l": 477,
+          "r": 624.65625,
+          "t": 259.796875,
+          "b": 303.796875,
+          "w": 147.65625,
+          "h": 44
+        },
+        {
+          "id": "reset",
+          "l": 636.65625,
+          "r": 704.109375,
+          "t": 259.796875,
+          "b": 303.796875,
+          "w": 67.453125,
+          "h": 44
+        }
+      ],
+      "cards": []
+    }
+  ],
+  "networkRequests": 0,
+  "pass": true
+}

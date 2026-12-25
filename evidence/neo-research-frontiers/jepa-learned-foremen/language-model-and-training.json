@@ -1,0 +1,2996 @@
+{
+  "training": [
+    {
+      "s": "20 tables seat 2 guests each. Can 50 people sit?",
+      "label": "capacity"
+    },
+    {
+      "s": "21 tables seat 3 guests each. Can 53 people sit?",
+      "label": "capacity"
+    },
+    {
+      "s": "22 tables seat 4 guests each. Can 56 people sit?",
+      "label": "capacity"
+    },
+    {
+      "s": "23 tables seat 5 guests each. Can 59 people sit?",
+      "label": "capacity"
+    },
+    {
+      "s": "24 tables seat 6 guests each. Can 62 people sit?",
+      "label": "capacity"
+    },
+    {
+      "s": "25 tables seat 7 guests each. Can 65 people sit?",
+      "label": "capacity"
+    },
+    {
+      "s": "26 tables seat 8 guests each. Can 68 people sit?",
+      "label": "capacity"
+    },
+    {
+      "s": "27 tables seat 9 guests each. Can 71 people sit?",
+      "label": "capacity"
+    },
+    {
+      "s": "28 tables seat 10 guests each. Can 74 people sit?",
+      "label": "capacity"
+    },
+    {
+      "s": "29 tables seat 11 guests each. Can 77 people sit?",
+      "label": "capacity"
+    },
+    {
+      "s": "A hall has 20 rows with 2 chairs apiece. Is there room for 50 guests?",
+      "label": "capacity"
+    },
+    {
+      "s": "A hall has 21 rows with 3 chairs apiece. Is there room for 53 guests?",
+      "label": "capacity"
+    },
+    {
+      "s": "A hall has 22 rows with 4 chairs apiece. Is there room for 56 guests?",
+      "label": "capacity"
+    },
+    {
+      "s": "A hall has 23 rows with 5 chairs apiece. Is there room for 59 guests?",
+      "label": "capacity"
+    },
+    {
+      "s": "A hall has 24 rows with 6 chairs apiece. Is there room for 62 guests?",
+      "label": "capacity"
+    },
+    {
+      "s": "A hall has 25 rows with 7 chairs apiece. Is there room for 65 guests?",
+      "label": "capacity"
+    },
+    {
+      "s": "A hall has 26 rows with 8 chairs apiece. Is there room for 68 guests?",
+      "label": "capacity"
+    },
+    {
+      "s": "A hall has 27 rows with 9 chairs apiece. Is there room for 71 guests?",
+      "label": "capacity"
+    },
+    {
+      "s": "A hall has 28 rows with 10 chairs apiece. Is there room for 74 guests?",
+      "label": "capacity"
+    },
+    {
+      "s": "A hall has 29 rows with 11 chairs apiece. Is there room for 77 guests?",
+      "label": "capacity"
+    },
+    {
+      "s": "There are 20 buses each holding 2 passengers. Can we transport 50 people?",
+      "label": "capacity"
+    },
+    {
+      "s": "There are 21 buses each holding 3 passengers. Can we transport 53 people?",
+      "label": "capacity"
+    },
+    {
+      "s": "There are 22 buses each holding 4 passengers. Can we transport 56 people?",
+      "label": "capacity"
+    },
+    {
+      "s": "There are 23 buses each holding 5 passengers. Can we transport 59 people?",
+      "label": "capacity"
+    },
+    {
+      "s": "There are 24 buses each holding 6 passengers. Can we transport 62 people?",
+      "label": "capacity"
+    },
+    {
+      "s": "There are 25 buses each holding 7 passengers. Can we transport 65 people?",
+      "label": "capacity"
+    },
+    {
+      "s": "There are 26 buses each holding 8 passengers. Can we transport 68 people?",
+      "label": "capacity"
+    },
+    {
+      "s": "There are 27 buses each holding 9 passengers. Can we transport 71 people?",
+      "label": "capacity"
+    },
+    {
+      "s": "There are 28 buses each holding 10 passengers. Can we transport 74 people?",
+      "label": "capacity"
+    },
+    {
+      "s": "There are 29 buses each holding 11 passengers. Can we transport 77 people?",
+      "label": "capacity"
+    },
+    {
+      "s": "With 20 groups of 2 spaces, will 50 people fit?",
+      "label": "capacity"
+    },
+    {
+      "s": "With 21 groups of 3 spaces, will 53 people fit?",
+      "label": "capacity"
+    },
+    {
+      "s": "With 22 groups of 4 spaces, will 56 people fit?",
+      "label": "capacity"
+    },
+    {
+      "s": "With 23 groups of 5 spaces, will 59 people fit?",
+      "label": "capacity"
+    },
+    {
+      "s": "With 24 groups of 6 spaces, will 62 people fit?",
+      "label": "capacity"
+    },
+    {
+      "s": "With 25 groups of 7 spaces, will 65 people fit?",
+      "label": "capacity"
+    },
+    {
+      "s": "With 26 groups of 8 spaces, will 68 people fit?",
+      "label": "capacity"
+    },
+    {
+      "s": "With 27 groups of 9 spaces, will 71 people fit?",
+      "label": "capacity"
+    },
+    {
+      "s": "With 28 groups of 10 spaces, will 74 people fit?",
+      "label": "capacity"
+    },
+    {
+      "s": "With 29 groups of 11 spaces, will 77 people fit?",
+      "label": "capacity"
+    },
+    {
+      "s": "We have 20 rooms, capacity 2 per room. Is that enough for 50 occupants?",
+      "label": "capacity"
+    },
+    {
+      "s": "We have 21 rooms, capacity 3 per room. Is that enough for 53 occupants?",
+      "label": "capacity"
+    },
+    {
+      "s": "We have 22 rooms, capacity 4 per room. Is that enough for 56 occupants?",
+      "label": "capacity"
+    },
+    {
+      "s": "We have 23 rooms, capacity 5 per room. Is that enough for 59 occupants?",
+      "label": "capacity"
+    },
+    {
+      "s": "We have 24 rooms, capacity 6 per room. Is that enough for 62 occupants?",
+      "label": "capacity"
+    },
+    {
+      "s": "We have 25 rooms, capacity 7 per room. Is that enough for 65 occupants?",
+      "label": "capacity"
+    },
+    {
+      "s": "We have 26 rooms, capacity 8 per room. Is that enough for 68 occupants?",
+      "label": "capacity"
+    },
+    {
+      "s": "We have 27 rooms, capacity 9 per room. Is that enough for 71 occupants?",
+      "label": "capacity"
+    },
+    {
+      "s": "We have 28 rooms, capacity 10 per room. Is that enough for 74 occupants?",
+      "label": "capacity"
+    },
+    {
+      "s": "We have 29 rooms, capacity 11 per room. Is that enough for 77 occupants?",
+      "label": "capacity"
+    },
+    {
+      "s": "Can 50 guests sit at 20 tables seating 2 each?",
+      "label": "capacity_reverse"
+    },
+    {
+      "s": "Can 53 guests sit at 21 tables seating 3 each?",
+      "label": "capacity_reverse"
+    },
+    {
+      "s": "Can 56 guests sit at 22 tables seating 4 each?",
+      "label": "capacity_reverse"
+    },
+    {
+      "s": "Can 59 guests sit at 23 tables seating 5 each?",
+      "label": "capacity_reverse"
+    },
+    {
+      "s": "Can 62 guests sit at 24 tables seating 6 each?",
+      "label": "capacity_reverse"
+    },
+    {
+      "s": "Can 65 guests sit at 25 tables seating 7 each?",
+      "label": "capacity_reverse"
+    },
+    {
+      "s": "Can 68 guests sit at 26 tables seating 8 each?",
+      "label": "capacity_reverse"
+    },
+    {
+      "s": "Can 71 guests sit at 27 tables seating 9 each?",
+      "label": "capacity_reverse"
+    },
+    {
+      "s": "Can 74 guests sit at 28 tables seating 10 each?",
+      "label": "capacity_reverse"
+    },
+    {
+      "s": "Can 77 guests sit at 29 tables seating 11 each?",
+      "label": "capacity_reverse"
+    },
+    {
+      "s": "Will 50 riders fit on 20 buses holding 2 apiece?",
+      "label": "capacity_reverse"
+    },
+    {
+      "s": "Will 53 riders fit on 21 buses holding 3 apiece?",
+      "label": "capacity_reverse"
+    },
+    {
+      "s": "Will 56 riders fit on 22 buses holding 4 apiece?",
+      "label": "capacity_reverse"
+    },
+    {
+      "s": "Will 59 riders fit on 23 buses holding 5 apiece?",
+      "label": "capacity_reverse"
+    },
+    {
+      "s": "Will 62 riders fit on 24 buses holding 6 apiece?",
+      "label": "capacity_reverse"
+    },
+    {
+      "s": "Will 65 riders fit on 25 buses holding 7 apiece?",
+      "label": "capacity_reverse"
+    },
+    {
+      "s": "Will 68 riders fit on 26 buses holding 8 apiece?",
+      "label": "capacity_reverse"
+    },
+    {
+      "s": "Will 71 riders fit on 27 buses holding 9 apiece?",
+      "label": "capacity_reverse"
+    },
+    {
+      "s": "Will 74 riders fit on 28 buses holding 10 apiece?",
+      "label": "capacity_reverse"
+    },
+    {
+      "s": "Will 77 riders fit on 29 buses holding 11 apiece?",
+      "label": "capacity_reverse"
+    },
+    {
+      "s": "Could 50 people be accommodated in 20 rows of 2 chairs?",
+      "label": "capacity_reverse"
+    },
+    {
+      "s": "Could 53 people be accommodated in 21 rows of 3 chairs?",
+      "label": "capacity_reverse"
+    },
+    {
+      "s": "Could 56 people be accommodated in 22 rows of 4 chairs?",
+      "label": "capacity_reverse"
+    },
+    {
+      "s": "Could 59 people be accommodated in 23 rows of 5 chairs?",
+      "label": "capacity_reverse"
+    },
+    {
+      "s": "Could 62 people be accommodated in 24 rows of 6 chairs?",
+      "label": "capacity_reverse"
+    },
+    {
+      "s": "Could 65 people be accommodated in 25 rows of 7 chairs?",
+      "label": "capacity_reverse"
+    },
+    {
+      "s": "Could 68 people be accommodated in 26 rows of 8 chairs?",
+      "label": "capacity_reverse"
+    },
+    {
+      "s": "Could 71 people be accommodated in 27 rows of 9 chairs?",
+      "label": "capacity_reverse"
+    },
+    {
+      "s": "Could 74 people be accommodated in 28 rows of 10 chairs?",
+      "label": "capacity_reverse"
+    },
+    {
+      "s": "Could 77 people be accommodated in 29 rows of 11 chairs?",
+      "label": "capacity_reverse"
+    },
+    {
+      "s": "For 50 passengers, are 20 vans with 2 seats enough?",
+      "label": "capacity_reverse"
+    },
+    {
+      "s": "For 53 passengers, are 21 vans with 3 seats enough?",
+      "label": "capacity_reverse"
+    },
+    {
+      "s": "For 56 passengers, are 22 vans with 4 seats enough?",
+      "label": "capacity_reverse"
+    },
+    {
+      "s": "For 59 passengers, are 23 vans with 5 seats enough?",
+      "label": "capacity_reverse"
+    },
+    {
+      "s": "For 62 passengers, are 24 vans with 6 seats enough?",
+      "label": "capacity_reverse"
+    },
+    {
+      "s": "For 65 passengers, are 25 vans with 7 seats enough?",
+      "label": "capacity_reverse"
+    },
+    {
+      "s": "For 68 passengers, are 26 vans with 8 seats enough?",
+      "label": "capacity_reverse"
+    },
+    {
+      "s": "For 71 passengers, are 27 vans with 9 seats enough?",
+      "label": "capacity_reverse"
+    },
+    {
+      "s": "For 74 passengers, are 28 vans with 10 seats enough?",
+      "label": "capacity_reverse"
+    },
+    {
+      "s": "For 77 passengers, are 29 vans with 11 seats enough?",
+      "label": "capacity_reverse"
+    },
+    {
+      "s": "Need seats for 50 people. Available: 20 benches of 2 each.",
+      "label": "capacity_reverse"
+    },
+    {
+      "s": "Need seats for 53 people. Available: 21 benches of 3 each.",
+      "label": "capacity_reverse"
+    },
+    {
+      "s": "Need seats for 56 people. Available: 22 benches of 4 each.",
+      "label": "capacity_reverse"
+    },
+    {
+      "s": "Need seats for 59 people. Available: 23 benches of 5 each.",
+      "label": "capacity_reverse"
+    },
+    {
+      "s": "Need seats for 62 people. Available: 24 benches of 6 each.",
+      "label": "capacity_reverse"
+    },
+    {
+      "s": "Need seats for 65 people. Available: 25 benches of 7 each.",
+      "label": "capacity_reverse"
+    },
+    {
+      "s": "Need seats for 68 people. Available: 26 benches of 8 each.",
+      "label": "capacity_reverse"
+    },
+    {
+      "s": "Need seats for 71 people. Available: 27 benches of 9 each.",
+      "label": "capacity_reverse"
+    },
+    {
+      "s": "Need seats for 74 people. Available: 28 benches of 10 each.",
+      "label": "capacity_reverse"
+    },
+    {
+      "s": "Need seats for 77 people. Available: 29 benches of 11 each.",
+      "label": "capacity_reverse"
+    },
+    {
+      "s": "20 boxes hold 2 items each. How many items total?",
+      "label": "total"
+    },
+    {
+      "s": "21 boxes hold 3 items each. How many items total?",
+      "label": "total"
+    },
+    {
+      "s": "22 boxes hold 4 items each. How many items total?",
+      "label": "total"
+    },
+    {
+      "s": "23 boxes hold 5 items each. How many items total?",
+      "label": "total"
+    },
+    {
+      "s": "24 boxes hold 6 items each. How many items total?",
+      "label": "total"
+    },
+    {
+      "s": "25 boxes hold 7 items each. How many items total?",
+      "label": "total"
+    },
+    {
+      "s": "26 boxes hold 8 items each. How many items total?",
+      "label": "total"
+    },
+    {
+      "s": "27 boxes hold 9 items each. How many items total?",
+      "label": "total"
+    },
+    {
+      "s": "28 boxes hold 10 items each. How many items total?",
+      "label": "total"
+    },
+    {
+      "s": "29 boxes hold 11 items each. How many items total?",
+      "label": "total"
+    },
+    {
+      "s": "A crate contains 20 packets of 2 pieces. What is the total count?",
+      "label": "total"
+    },
+    {
+      "s": "A crate contains 21 packets of 3 pieces. What is the total count?",
+      "label": "total"
+    },
+    {
+      "s": "A crate contains 22 packets of 4 pieces. What is the total count?",
+      "label": "total"
+    },
+    {
+      "s": "A crate contains 23 packets of 5 pieces. What is the total count?",
+      "label": "total"
+    },
+    {
+      "s": "A crate contains 24 packets of 6 pieces. What is the total count?",
+      "label": "total"
+    },
+    {
+      "s": "A crate contains 25 packets of 7 pieces. What is the total count?",
+      "label": "total"
+    },
+    {
+      "s": "A crate contains 26 packets of 8 pieces. What is the total count?",
+      "label": "total"
+    },
+    {
+      "s": "A crate contains 27 packets of 9 pieces. What is the total count?",
+      "label": "total"
+    },
+    {
+      "s": "A crate contains 28 packets of 10 pieces. What is the total count?",
+      "label": "total"
+    },
+    {
+      "s": "A crate contains 29 packets of 11 pieces. What is the total count?",
+      "label": "total"
+    },
+    {
+      "s": "Multiply 20 by 2.",
+      "label": "total"
+    },
+    {
+      "s": "Multiply 21 by 3.",
+      "label": "total"
+    },
+    {
+      "s": "Multiply 22 by 4.",
+      "label": "total"
+    },
+    {
+      "s": "Multiply 23 by 5.",
+      "label": "total"
+    },
+    {
+      "s": "Multiply 24 by 6.",
+      "label": "total"
+    },
+    {
+      "s": "Multiply 25 by 7.",
+      "label": "total"
+    },
+    {
+      "s": "Multiply 26 by 8.",
+      "label": "total"
+    },
+    {
+      "s": "Multiply 27 by 9.",
+      "label": "total"
+    },
+    {
+      "s": "Multiply 28 by 10.",
+      "label": "total"
+    },
+    {
+      "s": "Multiply 29 by 11.",
+      "label": "total"
+    },
+    {
+      "s": "There are 20 groups with 2 objects apiece. How many objects?",
+      "label": "total"
+    },
+    {
+      "s": "There are 21 groups with 3 objects apiece. How many objects?",
+      "label": "total"
+    },
+    {
+      "s": "There are 22 groups with 4 objects apiece. How many objects?",
+      "label": "total"
+    },
+    {
+      "s": "There are 23 groups with 5 objects apiece. How many objects?",
+      "label": "total"
+    },
+    {
+      "s": "There are 24 groups with 6 objects apiece. How many objects?",
+      "label": "total"
+    },
+    {
+      "s": "There are 25 groups with 7 objects apiece. How many objects?",
+      "label": "total"
+    },
+    {
+      "s": "There are 26 groups with 8 objects apiece. How many objects?",
+      "label": "total"
+    },
+    {
+      "s": "There are 27 groups with 9 objects apiece. How many objects?",
+      "label": "total"
+    },
+    {
+      "s": "There are 28 groups with 10 objects apiece. How many objects?",
+      "label": "total"
+    },
+    {
+      "s": "There are 29 groups with 11 objects apiece. How many objects?",
+      "label": "total"
+    },
+    {
+      "s": "How many in all if 20 shelves each have 2 books?",
+      "label": "total"
+    },
+    {
+      "s": "How many in all if 21 shelves each have 3 books?",
+      "label": "total"
+    },
+    {
+      "s": "How many in all if 22 shelves each have 4 books?",
+      "label": "total"
+    },
+    {
+      "s": "How many in all if 23 shelves each have 5 books?",
+      "label": "total"
+    },
+    {
+      "s": "How many in all if 24 shelves each have 6 books?",
+      "label": "total"
+    },
+    {
+      "s": "How many in all if 25 shelves each have 7 books?",
+      "label": "total"
+    },
+    {
+      "s": "How many in all if 26 shelves each have 8 books?",
+      "label": "total"
+    },
+    {
+      "s": "How many in all if 27 shelves each have 9 books?",
+      "label": "total"
+    },
+    {
+      "s": "How many in all if 28 shelves each have 10 books?",
+      "label": "total"
+    },
+    {
+      "s": "How many in all if 29 shelves each have 11 books?",
+      "label": "total"
+    },
+    {
+      "s": "There are 20 tickets, 2 were sold. How many remain?",
+      "label": "remaining"
+    },
+    {
+      "s": "There are 21 tickets, 3 were sold. How many remain?",
+      "label": "remaining"
+    },
+    {
+      "s": "There are 22 tickets, 4 were sold. How many remain?",
+      "label": "remaining"
+    },
+    {
+      "s": "There are 23 tickets, 5 were sold. How many remain?",
+      "label": "remaining"
+    },
+    {
+      "s": "There are 24 tickets, 6 were sold. How many remain?",
+      "label": "remaining"
+    },
+    {
+      "s": "There are 25 tickets, 7 were sold. How many remain?",
+      "label": "remaining"
+    },
+    {
+      "s": "There are 26 tickets, 8 were sold. How many remain?",
+      "label": "remaining"
+    },
+    {
+      "s": "There are 27 tickets, 9 were sold. How many remain?",
+      "label": "remaining"
+    },
+    {
+      "s": "There are 28 tickets, 10 were sold. How many remain?",
+      "label": "remaining"
+    },
+    {
+      "s": "There are 29 tickets, 11 were sold. How many remain?",
+      "label": "remaining"
+    },
+    {
+      "s": "Start with 20 apples and remove 2. How many are left?",
+      "label": "remaining"
+    },
+    {
+      "s": "Start with 21 apples and remove 3. How many are left?",
+      "label": "remaining"
+    },
+    {
+      "s": "Start with 22 apples and remove 4. How many are left?",
+      "label": "remaining"
+    },
+    {
+      "s": "Start with 23 apples and remove 5. How many are left?",
+      "label": "remaining"
+    },
+    {
+      "s": "Start with 24 apples and remove 6. How many are left?",
+      "label": "remaining"
+    },
+    {
+      "s": "Start with 25 apples and remove 7. How many are left?",
+      "label": "remaining"
+    },
+    {
+      "s": "Start with 26 apples and remove 8. How many are left?",
+      "label": "remaining"
+    },
+    {
+      "s": "Start with 27 apples and remove 9. How many are left?",
+      "label": "remaining"
+    },
+    {
+      "s": "Start with 28 apples and remove 10. How many are left?",
+      "label": "remaining"
+    },
+    {
+      "s": "Start with 29 apples and remove 11. How many are left?",
+      "label": "remaining"
+    },
+    {
+      "s": "A shop has 20 dollars and spends 2. What remains?",
+      "label": "remaining"
+    },
+    {
+      "s": "A shop has 21 dollars and spends 3. What remains?",
+      "label": "remaining"
+    },
+    {
+      "s": "A shop has 22 dollars and spends 4. What remains?",
+      "label": "remaining"
+    },
+    {
+      "s": "A shop has 23 dollars and spends 5. What remains?",
+      "label": "remaining"
+    },
+    {
+      "s": "A shop has 24 dollars and spends 6. What remains?",
+      "label": "remaining"
+    },
+    {
+      "s": "A shop has 25 dollars and spends 7. What remains?",
+      "label": "remaining"
+    },
+    {
+      "s": "A shop has 26 dollars and spends 8. What remains?",
+      "label": "remaining"
+    },
+    {
+      "s": "A shop has 27 dollars and spends 9. What remains?",
+      "label": "remaining"
+    },
+    {
+      "s": "A shop has 28 dollars and spends 10. What remains?",
+      "label": "remaining"
+    },
+    {
+      "s": "A shop has 29 dollars and spends 11. What remains?",
+      "label": "remaining"
+    },
+    {
+      "s": "Out of 20 units, 2 are used. How many left?",
+      "label": "remaining"
+    },
+    {
+      "s": "Out of 21 units, 3 are used. How many left?",
+      "label": "remaining"
+    },
+    {
+      "s": "Out of 22 units, 4 are used. How many left?",
+      "label": "remaining"
+    },
+    {
+      "s": "Out of 23 units, 5 are used. How many left?",
+      "label": "remaining"
+    },
+    {
+      "s": "Out of 24 units, 6 are used. How many left?",
+      "label": "remaining"
+    },
+    {
+      "s": "Out of 25 units, 7 are used. How many left?",
+      "label": "remaining"
+    },
+    {
+      "s": "Out of 26 units, 8 are used. How many left?",
+      "label": "remaining"
+    },
+    {
+      "s": "Out of 27 units, 9 are used. How many left?",
+      "label": "remaining"
+    },
+    {
+      "s": "Out of 28 units, 10 are used. How many left?",
+      "label": "remaining"
+    },
+    {
+      "s": "Out of 29 units, 11 are used. How many left?",
+      "label": "remaining"
+    },
+    {
+      "s": "Remove 2 tickets from an initial 20. How many remain?",
+      "label": "remaining_reverse"
+    },
+    {
+      "s": "Remove 3 tickets from an initial 21. How many remain?",
+      "label": "remaining_reverse"
+    },
+    {
+      "s": "Remove 4 tickets from an initial 22. How many remain?",
+      "label": "remaining_reverse"
+    },
+    {
+      "s": "Remove 5 tickets from an initial 23. How many remain?",
+      "label": "remaining_reverse"
+    },
+    {
+      "s": "Remove 6 tickets from an initial 24. How many remain?",
+      "label": "remaining_reverse"
+    },
+    {
+      "s": "Remove 7 tickets from an initial 25. How many remain?",
+      "label": "remaining_reverse"
+    },
+    {
+      "s": "Remove 8 tickets from an initial 26. How many remain?",
+      "label": "remaining_reverse"
+    },
+    {
+      "s": "Remove 9 tickets from an initial 27. How many remain?",
+      "label": "remaining_reverse"
+    },
+    {
+      "s": "Remove 10 tickets from an initial 28. How many remain?",
+      "label": "remaining_reverse"
+    },
+    {
+      "s": "Remove 11 tickets from an initial 29. How many remain?",
+      "label": "remaining_reverse"
+    },
+    {
+      "s": "After spending 2 of 20 dollars, what is left?",
+      "label": "remaining_reverse"
+    },
+    {
+      "s": "After spending 3 of 21 dollars, what is left?",
+      "label": "remaining_reverse"
+    },
+    {
+      "s": "After spending 4 of 22 dollars, what is left?",
+      "label": "remaining_reverse"
+    },
+    {
+      "s": "After spending 5 of 23 dollars, what is left?",
+      "label": "remaining_reverse"
+    },
+    {
+      "s": "After spending 6 of 24 dollars, what is left?",
+      "label": "remaining_reverse"
+    },
+    {
+      "s": "After spending 7 of 25 dollars, what is left?",
+      "label": "remaining_reverse"
+    },
+    {
+      "s": "After spending 8 of 26 dollars, what is left?",
+      "label": "remaining_reverse"
+    },
+    {
+      "s": "After spending 9 of 27 dollars, what is left?",
+      "label": "remaining_reverse"
+    },
+    {
+      "s": "After spending 10 of 28 dollars, what is left?",
+      "label": "remaining_reverse"
+    },
+    {
+      "s": "After spending 11 of 29 dollars, what is left?",
+      "label": "remaining_reverse"
+    },
+    {
+      "s": "Sold 2 from a stock of 20; what remains?",
+      "label": "remaining_reverse"
+    },
+    {
+      "s": "Sold 3 from a stock of 21; what remains?",
+      "label": "remaining_reverse"
+    },
+    {
+      "s": "Sold 4 from a stock of 22; what remains?",
+      "label": "remaining_reverse"
+    },
+    {
+      "s": "Sold 5 from a stock of 23; what remains?",
+      "label": "remaining_reverse"
+    },
+    {
+      "s": "Sold 6 from a stock of 24; what remains?",
+      "label": "remaining_reverse"
+    },
+    {
+      "s": "Sold 7 from a stock of 25; what remains?",
+      "label": "remaining_reverse"
+    },
+    {
+      "s": "Sold 8 from a stock of 26; what remains?",
+      "label": "remaining_reverse"
+    },
+    {
+      "s": "Sold 9 from a stock of 27; what remains?",
+      "label": "remaining_reverse"
+    },
+    {
+      "s": "Sold 10 from a stock of 28; what remains?",
+      "label": "remaining_reverse"
+    },
+    {
+      "s": "Sold 11 from a stock of 29; what remains?",
+      "label": "remaining_reverse"
+    },
+    {
+      "s": "Take away 2 pieces from 20. What is the balance?",
+      "label": "remaining_reverse"
+    },
+    {
+      "s": "Take away 3 pieces from 21. What is the balance?",
+      "label": "remaining_reverse"
+    },
+    {
+      "s": "Take away 4 pieces from 22. What is the balance?",
+      "label": "remaining_reverse"
+    },
+    {
+      "s": "Take away 5 pieces from 23. What is the balance?",
+      "label": "remaining_reverse"
+    },
+    {
+      "s": "Take away 6 pieces from 24. What is the balance?",
+      "label": "remaining_reverse"
+    },
+    {
+      "s": "Take away 7 pieces from 25. What is the balance?",
+      "label": "remaining_reverse"
+    },
+    {
+      "s": "Take away 8 pieces from 26. What is the balance?",
+      "label": "remaining_reverse"
+    },
+    {
+      "s": "Take away 9 pieces from 27. What is the balance?",
+      "label": "remaining_reverse"
+    },
+    {
+      "s": "Take away 10 pieces from 28. What is the balance?",
+      "label": "remaining_reverse"
+    },
+    {
+      "s": "Take away 11 pieces from 29. What is the balance?",
+      "label": "remaining_reverse"
+    },
+    {
+      "s": "If 2 are removed from 20, how many left?",
+      "label": "remaining_reverse"
+    },
+    {
+      "s": "If 3 are removed from 21, how many left?",
+      "label": "remaining_reverse"
+    },
+    {
+      "s": "If 4 are removed from 22, how many left?",
+      "label": "remaining_reverse"
+    },
+    {
+      "s": "If 5 are removed from 23, how many left?",
+      "label": "remaining_reverse"
+    },
+    {
+      "s": "If 6 are removed from 24, how many left?",
+      "label": "remaining_reverse"
+    },
+    {
+      "s": "If 7 are removed from 25, how many left?",
+      "label": "remaining_reverse"
+    },
+    {
+      "s": "If 8 are removed from 26, how many left?",
+      "label": "remaining_reverse"
+    },
+    {
+      "s": "If 9 are removed from 27, how many left?",
+      "label": "remaining_reverse"
+    },
+    {
+      "s": "If 10 are removed from 28, how many left?",
+      "label": "remaining_reverse"
+    },
+    {
+      "s": "If 11 are removed from 29, how many left?",
+      "label": "remaining_reverse"
+    },
+    {
+      "s": "What goes in a hot dog bun?",
+      "label": "unsupported"
+    },
+    {
+      "s": "What goes in a hot dog bun?",
+      "label": "unsupported"
+    },
+    {
+      "s": "What goes in a hot dog bun?",
+      "label": "unsupported"
+    },
+    {
+      "s": "What goes in a hot dog bun?",
+      "label": "unsupported"
+    },
+    {
+      "s": "What goes in a hot dog bun?",
+      "label": "unsupported"
+    },
+    {
+      "s": "What goes in a hot dog bun?",
+      "label": "unsupported"
+    },
+    {
+      "s": "What goes in a hot dog bun?",
+      "label": "unsupported"
+    },
+    {
+      "s": "What goes in a hot dog bun?",
+      "label": "unsupported"
+    },
+    {
+      "s": "What goes in a hot dog bun?",
+      "label": "unsupported"
+    },
+    {
+      "s": "What goes in a hot dog bun?",
+      "label": "unsupported"
+    },
+    {
+      "s": "Draw a garden with flowers.",
+      "label": "unsupported"
+    },
+    {
+      "s": "Draw a garden with flowers.",
+      "label": "unsupported"
+    },
+    {
+      "s": "Draw a garden with flowers.",
+      "label": "unsupported"
+    },
+    {
+      "s": "Draw a garden with flowers.",
+      "label": "unsupported"
+    },
+    {
+      "s": "Draw a garden with flowers.",
+      "label": "unsupported"
+    },
+    {
+      "s": "Draw a garden with flowers.",
+      "label": "unsupported"
+    },
+    {
+      "s": "Draw a garden with flowers.",
+      "label": "unsupported"
+    },
+    {
+      "s": "Draw a garden with flowers.",
+      "label": "unsupported"
+    },
+    {
+      "s": "Draw a garden with flowers.",
+      "label": "unsupported"
+    },
+    {
+      "s": "Draw a garden with flowers.",
+      "label": "unsupported"
+    },
+    {
+      "s": "Tell me about the moon.",
+      "label": "unsupported"
+    },
+    {
+      "s": "Tell me about the moon.",
+      "label": "unsupported"
+    },
+    {
+      "s": "Tell me about the moon.",
+      "label": "unsupported"
+    },
+    {
+      "s": "Tell me about the moon.",
+      "label": "unsupported"
+    },
+    {
+      "s": "Tell me about the moon.",
+      "label": "unsupported"
+    },
+    {
+      "s": "Tell me about the moon.",
+      "label": "unsupported"
+    },
+    {
+      "s": "Tell me about the moon.",
+      "label": "unsupported"
+    },
+    {
+      "s": "Tell me about the moon.",
+      "label": "unsupported"
+    },
+    {
+      "s": "Tell me about the moon.",
+      "label": "unsupported"
+    },
+    {
+      "s": "Tell me about the moon.",
+      "label": "unsupported"
+    },
+    {
+      "s": "What's the weather this weekend?",
+      "label": "unsupported"
+    },
+    {
+      "s": "What's the weather this weekend?",
+      "label": "unsupported"
+    },
+    {
+      "s": "What's the weather this weekend?",
+      "label": "unsupported"
+    },
+    {
+      "s": "What's the weather this weekend?",
+      "label": "unsupported"
+    },
+    {
+      "s": "What's the weather this weekend?",
+      "label": "unsupported"
+    },
+    {
+      "s": "What's the weather this weekend?",
+      "label": "unsupported"
+    },
+    {
+      "s": "What's the weather this weekend?",
+      "label": "unsupported"
+    },
+    {
+      "s": "What's the weather this weekend?",
+      "label": "unsupported"
+    },
+    {
+      "s": "What's the weather this weekend?",
+      "label": "unsupported"
+    },
+    {
+      "s": "What's the weather this weekend?",
+      "label": "unsupported"
+    },
+    {
+      "s": "What color is a cat?",
+      "label": "unsupported"
+    },
+    {
+      "s": "What color is a cat?",
+      "label": "unsupported"
+    },
+    {
+      "s": "What color is a cat?",
+      "label": "unsupported"
+    },
+    {
+      "s": "What color is a cat?",
+      "label": "unsupported"
+    },
+    {
+      "s": "What color is a cat?",
+      "label": "unsupported"
+    },
+    {
+      "s": "What color is a cat?",
+      "label": "unsupported"
+    },
+    {
+      "s": "What color is a cat?",
+      "label": "unsupported"
+    },
+    {
+      "s": "What color is a cat?",
+      "label": "unsupported"
+    },
+    {
+      "s": "What color is a cat?",
+      "label": "unsupported"
+    },
+    {
+      "s": "What color is a cat?",
+      "label": "unsupported"
+    },
+    {
+      "s": "Make a movie about a dog.",
+      "label": "unsupported"
+    },
+    {
+      "s": "Make a movie about a dog.",
+      "label": "unsupported"
+    },
+    {
+      "s": "Make a movie about a dog.",
+      "label": "unsupported"
+    },
+    {
+      "s": "Make a movie about a dog.",
+      "label": "unsupported"
+    },
+    {
+      "s": "Make a movie about a dog.",
+      "label": "unsupported"
+    },
+    {
+      "s": "Make a movie about a dog.",
+      "label": "unsupported"
+    },
+    {
+      "s": "Make a movie about a dog.",
+      "label": "unsupported"
+    },
+    {
+      "s": "Make a movie about a dog.",
+      "label": "unsupported"
+    },
+    {
+      "s": "Make a movie about a dog.",
+      "label": "unsupported"
+    },
+    {
+      "s": "Make a movie about a dog.",
+      "label": "unsupported"
+    },
+    {
+      "s": "Summarize a book.",
+      "label": "unsupported"
+    },
+    {
+      "s": "Summarize a book.",
+      "label": "unsupported"
+    },
+    {
+      "s": "Summarize a book.",
+      "label": "unsupported"
+    },
+    {
+      "s": "Summarize a book.",
+      "label": "unsupported"
+    },
+    {
+      "s": "Summarize a book.",
+      "label": "unsupported"
+    },
+    {
+      "s": "Summarize a book.",
+      "label": "unsupported"
+    },
+    {
+      "s": "Summarize a book.",
+      "label": "unsupported"
+    },
+    {
+      "s": "Summarize a book.",
+      "label": "unsupported"
+    },
+    {
+      "s": "Summarize a book.",
+      "label": "unsupported"
+    },
+    {
+      "s": "Summarize a book.",
+      "label": "unsupported"
+    },
+    {
+      "s": "Who invented the telephone?",
+      "label": "unsupported"
+    },
+    {
+      "s": "Who invented the telephone?",
+      "label": "unsupported"
+    },
+    {
+      "s": "Who invented the telephone?",
+      "label": "unsupported"
+    },
+    {
+      "s": "Who invented the telephone?",
+      "label": "unsupported"
+    },
+    {
+      "s": "Who invented the telephone?",
+      "label": "unsupported"
+    },
+    {
+      "s": "Who invented the telephone?",
+      "label": "unsupported"
+    },
+    {
+      "s": "Who invented the telephone?",
+      "label": "unsupported"
+    },
+    {
+      "s": "Who invented the telephone?",
+      "label": "unsupported"
+    },
+    {
+      "s": "Who invented the telephone?",
+      "label": "unsupported"
+    },
+    {
+      "s": "Who invented the telephone?",
+      "label": "unsupported"
+    },
+    {
+      "s": "Why am I tired?",
+      "label": "unsupported"
+    },
+    {
+      "s": "Why am I tired?",
+      "label": "unsupported"
+    },
+    {
+      "s": "Why am I tired?",
+      "label": "unsupported"
+    },
+    {
+      "s": "Why am I tired?",
+      "label": "unsupported"
+    },
+    {
+      "s": "Why am I tired?",
+      "label": "unsupported"
+    },
+    {
+      "s": "Why am I tired?",
+      "label": "unsupported"
+    },
+    {
+      "s": "Why am I tired?",
+      "label": "unsupported"
+    },
+    {
+      "s": "Why am I tired?",
+      "label": "unsupported"
+    },
+    {
+      "s": "Why am I tired?",
+      "label": "unsupported"
+    },
+    {
+      "s": "Why am I tired?",
+      "label": "unsupported"
+    },
+    {
+      "s": "Explain quantum gravity.",
+      "label": "unsupported"
+    },
+    {
+      "s": "Explain quantum gravity.",
+      "label": "unsupported"
+    },
+    {
+      "s": "Explain quantum gravity.",
+      "label": "unsupported"
+    },
+    {
+      "s": "Explain quantum gravity.",
+      "label": "unsupported"
+    },
+    {
+      "s": "Explain quantum gravity.",
+      "label": "unsupported"
+    },
+    {
+      "s": "Explain quantum gravity.",
+      "label": "unsupported"
+    },
+    {
+      "s": "Explain quantum gravity.",
+      "label": "unsupported"
+    },
+    {
+      "s": "Explain quantum gravity.",
+      "label": "unsupported"
+    },
+    {
+      "s": "Explain quantum gravity.",
+      "label": "unsupported"
+    },
+    {
+      "s": "Explain quantum gravity.",
+      "label": "unsupported"
+    },
+    {
+      "s": "Do 20 pushups with 2 friends.",
+      "label": "unsupported"
+    },
+    {
+      "s": "Do 21 pushups with 3 friends.",
+      "label": "unsupported"
+    },
+    {
+      "s": "Do 22 pushups with 4 friends.",
+      "label": "unsupported"
+    },
+    {
+      "s": "Do 23 pushups with 5 friends.",
+      "label": "unsupported"
+    },
+    {
+      "s": "Do 24 pushups with 6 friends.",
+      "label": "unsupported"
+    },
+    {
+      "s": "Do 25 pushups with 7 friends.",
+      "label": "unsupported"
+    },
+    {
+      "s": "Do 26 pushups with 8 friends.",
+      "label": "unsupported"
+    },
+    {
+      "s": "Do 27 pushups with 9 friends.",
+      "label": "unsupported"
+    },
+    {
+      "s": "Do 28 pushups with 10 friends.",
+      "label": "unsupported"
+    },
+    {
+      "s": "Do 29 pushups with 11 friends.",
+      "label": "unsupported"
+    },
+    {
+      "s": "Compare 20 colors and 2 songs.",
+      "label": "unsupported"
+    },
+    {
+      "s": "Compare 21 colors and 3 songs.",
+      "label": "unsupported"
+    },
+    {
+      "s": "Compare 22 colors and 4 songs.",
+      "label": "unsupported"
+    },
+    {
+      "s": "Compare 23 colors and 5 songs.",
+      "label": "unsupported"
+    },
+    {
+      "s": "Compare 24 colors and 6 songs.",
+      "label": "unsupported"
+    },
+    {
+      "s": "Compare 25 colors and 7 songs.",
+      "label": "unsupported"
+    },
+    {
+      "s": "Compare 26 colors and 8 songs.",
+      "label": "unsupported"
+    },
+    {
+      "s": "Compare 27 colors and 9 songs.",
+      "label": "unsupported"
+    },
+    {
+      "s": "Compare 28 colors and 10 songs.",
+      "label": "unsupported"
+    },
+    {
+      "s": "Compare 29 colors and 11 songs.",
+      "label": "unsupported"
+    }
+  ],
+  "counts": {
+    "capacity": {
+      "tables": 10,
+      "seat": 10,
+      "guests": 20,
+      "each": 20,
+      "can": 20,
+      "people": 30,
+      "sit": 10,
+      "tables seat": 10,
+      "seat guests": 10,
+      "guests each": 10,
+      "each can": 10,
+      "can people": 10,
+      "people sit": 10,
+      "#tab": 10,
+      "#abl": 10,
+      "#ble": 10,
+      "#les": 10,
+      "#sea": 10,
+      "#eat": 10,
+      "#gue": 20,
+      "#ues": 20,
+      "#est": 20,
+      "#sts": 20,
+      "#eac": 20,
+      "#ach": 20,
+      "#can": 20,
+      "#peo": 30,
+      "#eop": 30,
+      "#opl": 30,
+      "#ple": 30,
+      "#sit": 10,
+      "a": 10,
+      "hall": 10,
+      "has": 10,
+      "rows": 10,
+      "with": 20,
+      "chairs": 10,
+      "apiece": 10,
+      "is": 20,
+      "there": 20,
+      "room": 20,
+      "for": 20,
+      "a hall": 10,
+      "hall has": 10,
+      "has rows": 10,
+      "rows with": 10,
+      "with chairs": 10,
+      "chairs apiece": 10,
+      "apiece is": 10,
+      "is there": 10,
+      "there room": 10,
+      "room for": 10,
+      "for guests": 10,
+      "#hal": 10,
+      "#all": 10,
+      "#has": 10,
+      "#row": 10,
+      "#ows": 10,
+      "#wit": 20,
+      "#ith": 20,
+      "#cha": 10,
+      "#hai": 10,
+      "#air": 10,
+      "#irs": 10,
+      "#api": 10,
+      "#pie": 10,
+      "#iec": 10,
+      "#ece": 10,
+      "#the": 20,
+      "#her": 20,
+      "#ere": 20,
+      "#roo": 30,
+      "#oom": 30,
+      "#for": 20,
+      "are": 10,
+      "buses": 10,
+      "holding": 10,
+      "passengers": 10,
+      "we": 20,
+      "transport": 10,
+      "there are": 10,
+      "are buses": 10,
+      "buses each": 10,
+      "each holding": 10,
+      "holding passengers": 10,
+      "passengers can": 10,
+      "can we": 10,
+      "we transport": 10,
+      "transport people": 10,
+      "#are": 10,
+      "#bus": 10,
+      "#use": 10,
+      "#ses": 10,
+      "#hol": 10,
+      "#old": 10,
+      "#ldi": 10,
+      "#din": 10,
+      "#ing": 10,
+      "#pas": 10,
+      "#ass": 10,
+      "#sse": 10,
+      "#sen": 10,
+      "#eng": 10,
+      "#nge": 10,
+      "#ger": 10,
+      "#ers": 10,
+      "#tra": 10,
+      "#ran": 10,
+      "#ans": 10,
+      "#nsp": 10,
+      "#spo": 10,
+      "#por": 10,
+      "#ort": 10,
+      "groups": 10,
+      "of": 10,
+      "spaces": 10,
+      "will": 10,
+      "fit": 10,
+      "with groups": 10,
+      "groups of": 10,
+      "of spaces": 10,
+      "spaces will": 10,
+      "will people": 10,
+      "people fit": 10,
+      "#gro": 10,
+      "#rou": 10,
+      "#oup": 10,
+      "#ups": 10,
+      "#spa": 10,
+      "#pac": 20,
+      "#ace": 10,
+      "#ces": 10,
+      "#wil": 10,
+      "#ill": 10,
+      "#fit": 10,
+      "have": 10,
+      "rooms": 10,
+      "capacity": 10,
+      "per": 10,
+      "that": 10,
+      "enough": 10,
+      "occupants": 10,
+      "we have": 10,
+      "have rooms": 10,
+      "rooms capacity": 10,
+      "capacity per": 10,
+      "per room": 10,
+      "room is": 10,
+      "is that": 10,
+      "that enough": 10,
+      "enough for": 10,
+      "for occupants": 10,
+      "#hav": 10,
+      "#ave": 10,
+      "#oms": 10,
+      "#cap": 10,
+      "#apa": 10,
+      "#aci": 10,
+      "#cit": 10,
+      "#ity": 10,
+      "#per": 10,
+      "#tha": 10,
+      "#hat": 10,
+      "#eno": 10,
+      "#nou": 10,
+      "#oug": 10,
+      "#ugh": 10,
+      "#occ": 10,
+      "#ccu": 10,
+      "#cup": 10,
+      "#upa": 10,
+      "#pan": 10,
+      "#ant": 10,
+      "#nts": 10
+    },
+    "capacity_reverse": {
+      "can": 10,
+      "guests": 10,
+      "sit": 10,
+      "at": 10,
+      "tables": 10,
+      "seating": 10,
+      "each": 20,
+      "can guests": 10,
+      "guests sit": 10,
+      "sit at": 10,
+      "at tables": 10,
+      "tables seating": 10,
+      "seating each": 10,
+      "#can": 10,
+      "#gue": 10,
+      "#ues": 10,
+      "#est": 10,
+      "#sts": 10,
+      "#sit": 10,
+      "#tab": 10,
+      "#abl": 20,
+      "#ble": 20,
+      "#les": 10,
+      "#sea": 30,
+      "#eat": 30,
+      "#ati": 10,
+      "#tin": 10,
+      "#ing": 20,
+      "#eac": 20,
+      "#ach": 20,
+      "will": 10,
+      "riders": 10,
+      "fit": 10,
+      "on": 10,
+      "buses": 10,
+      "holding": 10,
+      "apiece": 10,
+      "will riders": 10,
+      "riders fit": 10,
+      "fit on": 10,
+      "on buses": 10,
+      "buses holding": 10,
+      "holding apiece": 10,
+      "#wil": 10,
+      "#ill": 10,
+      "#rid": 10,
+      "#ide": 10,
+      "#der": 10,
+      "#ers": 20,
+      "#fit": 10,
+      "#bus": 10,
+      "#use": 10,
+      "#ses": 10,
+      "#hol": 10,
+      "#old": 10,
+      "#ldi": 10,
+      "#din": 10,
+      "#api": 10,
+      "#pie": 10,
+      "#iec": 10,
+      "#ece": 10,
+      "could": 10,
+      "people": 20,
+      "be": 10,
+      "accommodated": 10,
+      "in": 10,
+      "rows": 10,
+      "of": 20,
+      "chairs": 10,
+      "could people": 10,
+      "people be": 10,
+      "be accommodated": 10,
+      "accommodated in": 10,
+      "in rows": 10,
+      "rows of": 10,
+      "of chairs": 10,
+      "#cou": 10,
+      "#oul": 10,
+      "#uld": 10,
+      "#peo": 20,
+      "#eop": 20,
+      "#opl": 20,
+      "#ple": 20,
+      "#acc": 10,
+      "#cco": 10,
+      "#com": 10,
+      "#omm": 10,
+      "#mmo": 10,
+      "#mod": 10,
+      "#oda": 10,
+      "#dat": 10,
+      "#ate": 10,
+      "#ted": 10,
+      "#row": 10,
+      "#ows": 10,
+      "#cha": 10,
+      "#hai": 10,
+      "#air": 10,
+      "#irs": 10,
+      "for": 20,
+      "passengers": 10,
+      "are": 10,
+      "vans": 10,
+      "with": 10,
+      "seats": 20,
+      "enough": 10,
+      "for passengers": 10,
+      "passengers are": 10,
+      "are vans": 10,
+      "vans with": 10,
+      "with seats": 10,
+      "seats enough": 10,
+      "#for": 20,
+      "#pas": 10,
+      "#ass": 10,
+      "#sse": 10,
+      "#sen": 10,
+      "#eng": 10,
+      "#nge": 10,
+      "#ger": 10,
+      "#are": 10,
+      "#van": 10,
+      "#ans": 10,
+      "#wit": 10,
+      "#ith": 10,
+      "#ats": 20,
+      "#eno": 10,
+      "#nou": 10,
+      "#oug": 10,
+      "#ugh": 10,
+      "need": 10,
+      "available": 10,
+      "benches": 10,
+      "need seats": 10,
+      "seats for": 10,
+      "for people": 10,
+      "people available": 10,
+      "available benches": 10,
+      "benches of": 10,
+      "of each": 10,
+      "#nee": 10,
+      "#eed": 10,
+      "#ava": 10,
+      "#vai": 10,
+      "#ail": 10,
+      "#ila": 10,
+      "#lab": 10,
+      "#ben": 10,
+      "#enc": 10,
+      "#nch": 10,
+      "#che": 10,
+      "#hes": 10
+    },
+    "total": {
+      "boxes": 10,
+      "hold": 10,
+      "items": 20,
+      "each": 20,
+      "how": 30,
+      "many": 30,
+      "total": 20,
+      "boxes hold": 10,
+      "hold items": 10,
+      "items each": 10,
+      "each how": 10,
+      "how many": 30,
+      "many items": 10,
+      "items total": 10,
+      "#box": 10,
+      "#oxe": 10,
+      "#xes": 10,
+      "#hol": 10,
+      "#old": 10,
+      "#ite": 20,
+      "#tem": 20,
+      "#ems": 20,
+      "#eac": 20,
+      "#ach": 20,
+      "#how": 30,
+      "#man": 30,
+      "#any": 30,
+      "#tot": 20,
+      "#ota": 20,
+      "#tal": 20,
+      "a": 10,
+      "crate": 10,
+      "contains": 10,
+      "packets": 10,
+      "of": 10,
+      "pieces": 10,
+      "what": 10,
+      "is": 10,
+      "the": 10,
+      "count": 10,
+      "a crate": 10,
+      "crate contains": 10,
+      "contains packets": 10,
+      "packets of": 10,
+      "of pieces": 10,
+      "pieces what": 10,
+      "what is": 10,
+      "is the": 10,
+      "the total": 10,
+      "total count": 10,
+      "#cra": 10,
+      "#rat": 10,
+      "#ate": 10,
+      "#con": 10,
+      "#ont": 10,
+      "#nta": 10,
+      "#tai": 10,
+      "#ain": 10,
+      "#ins": 10,
+      "#pac": 10,
+      "#ack": 10,
+      "#cke": 10,
+      "#ket": 10,
+      "#ets": 10,
+      "#pie": 20,
+      "#iec": 20,
+      "#ece": 20,
+      "#ces": 10,
+      "#wha": 10,
+      "#hat": 10,
+      "#the": 20,
+      "#cou": 10,
+      "#oun": 10,
+      "#unt": 10,
+      "multiply": 10,
+      "by": 10,
+      "multiply by": 10,
+      "#mul": 10,
+      "#ult": 10,
+      "#lti": 10,
+      "#tip": 10,
+      "#ipl": 10,
+      "#ply": 10,
+      "there": 10,
+      "are": 10,
+      "groups": 10,
+      "with": 10,
+      "objects": 20,
+      "apiece": 10,
+      "there are": 10,
+      "are groups": 10,
+      "groups with": 10,
+      "with objects": 10,
+      "objects apiece": 10,
+      "apiece how": 10,
+      "many objects": 10,
+      "#her": 10,
+      "#ere": 10,
+      "#are": 10,
+      "#gro": 10,
+      "#rou": 10,
+      "#oup": 10,
+      "#ups": 10,
+      "#wit": 10,
+      "#ith": 10,
+      "#obj": 20,
+      "#bje": 20,
+      "#jec": 20,
+      "#ect": 20,
+      "#cts": 20,
+      "#api": 10,
+      "in": 10,
+      "all": 10,
+      "if": 10,
+      "shelves": 10,
+      "have": 10,
+      "books": 10,
+      "many in": 10,
+      "in all": 10,
+      "all if": 10,
+      "if shelves": 10,
+      "shelves each": 10,
+      "each have": 10,
+      "have books": 10,
+      "#all": 10,
+      "#she": 10,
+      "#hel": 10,
+      "#elv": 10,
+      "#lve": 10,
+      "#ves": 10,
+      "#hav": 10,
+      "#ave": 10,
+      "#boo": 10,
+      "#ook": 10,
+      "#oks": 10
+    },
+    "remaining": {
+      "there": 10,
+      "are": 30,
+      "tickets": 10,
+      "were": 10,
+      "sold": 10,
+      "how": 30,
+      "many": 30,
+      "remain": 10,
+      "there are": 10,
+      "are tickets": 10,
+      "tickets were": 10,
+      "were sold": 10,
+      "sold how": 10,
+      "how many": 30,
+      "many remain": 10,
+      "#the": 10,
+      "#her": 10,
+      "#ere": 20,
+      "#are": 30,
+      "#tic": 10,
+      "#ick": 10,
+      "#cke": 10,
+      "#ket": 10,
+      "#ets": 10,
+      "#wer": 10,
+      "#sol": 10,
+      "#old": 10,
+      "#how": 30,
+      "#man": 30,
+      "#any": 30,
+      "#rem": 30,
+      "#ema": 20,
+      "#mai": 20,
+      "#ain": 20,
+      "start": 10,
+      "with": 10,
+      "apples": 10,
+      "and": 20,
+      "remove": 10,
+      "left": 20,
+      "start with": 10,
+      "with apples": 10,
+      "apples and": 10,
+      "and remove": 10,
+      "remove how": 10,
+      "many are": 10,
+      "are left": 10,
+      "#sta": 10,
+      "#tar": 10,
+      "#art": 10,
+      "#wit": 10,
+      "#ith": 10,
+      "#app": 10,
+      "#ppl": 10,
+      "#ple": 10,
+      "#les": 10,
+      "#and": 20,
+      "#emo": 10,
+      "#mov": 10,
+      "#ove": 10,
+      "#lef": 20,
+      "#eft": 20,
+      "a": 10,
+      "shop": 10,
+      "has": 10,
+      "dollars": 10,
+      "spends": 10,
+      "what": 10,
+      "remains": 10,
+      "a shop": 10,
+      "shop has": 10,
+      "has dollars": 10,
+      "dollars and": 10,
+      "and spends": 10,
+      "spends what": 10,
+      "what remains": 10,
+      "#sho": 10,
+      "#hop": 10,
+      "#has": 10,
+      "#dol": 10,
+      "#oll": 10,
+      "#lla": 10,
+      "#lar": 10,
+      "#ars": 10,
+      "#spe": 10,
+      "#pen": 10,
+      "#end": 10,
+      "#nds": 10,
+      "#wha": 10,
+      "#hat": 10,
+      "#ins": 10,
+      "out": 10,
+      "of": 10,
+      "units": 10,
+      "used": 10,
+      "out of": 10,
+      "of units": 10,
+      "units are": 10,
+      "are used": 10,
+      "used how": 10,
+      "many left": 10,
+      "#out": 10,
+      "#uni": 10,
+      "#nit": 10,
+      "#its": 10,
+      "#use": 10,
+      "#sed": 10
+    },
+    "remaining_reverse": {
+      "remove": 10,
+      "tickets": 10,
+      "from": 40,
+      "an": 10,
+      "initial": 10,
+      "how": 20,
+      "many": 20,
+      "remain": 10,
+      "remove tickets": 10,
+      "tickets from": 10,
+      "from an": 10,
+      "an initial": 10,
+      "initial how": 10,
+      "how many": 20,
+      "many remain": 10,
+      "#rem": 40,
+      "#emo": 20,
+      "#mov": 20,
+      "#ove": 20,
+      "#tic": 10,
+      "#ick": 10,
+      "#cke": 10,
+      "#ket": 10,
+      "#ets": 10,
+      "#fro": 40,
+      "#rom": 40,
+      "#ini": 10,
+      "#nit": 10,
+      "#iti": 10,
+      "#tia": 10,
+      "#ial": 10,
+      "#how": 20,
+      "#man": 20,
+      "#any": 20,
+      "#ema": 20,
+      "#mai": 20,
+      "#ain": 20,
+      "after": 10,
+      "spending": 10,
+      "of": 20,
+      "dollars": 10,
+      "what": 30,
+      "is": 20,
+      "left": 20,
+      "after spending": 10,
+      "spending of": 10,
+      "of dollars": 10,
+      "dollars what": 10,
+      "what is": 20,
+      "is left": 10,
+      "#aft": 10,
+      "#fte": 10,
+      "#ter": 10,
+      "#spe": 10,
+      "#pen": 10,
+      "#end": 10,
+      "#ndi": 10,
+      "#din": 10,
+      "#ing": 10,
+      "#dol": 10,
+      "#oll": 10,
+      "#lla": 10,
+      "#lar": 10,
+      "#ars": 10,
+      "#wha": 30,
+      "#hat": 30,
+      "#lef": 20,
+      "#eft": 20,
+      "sold": 10,
+      "a": 10,
+      "stock": 10,
+      "remains": 10,
+      "sold from": 10,
+      "from a": 10,
+      "a stock": 10,
+      "stock of": 10,
+      "of what": 10,
+      "what remains": 10,
+      "#sol": 10,
+      "#old": 10,
+      "#sto": 10,
+      "#toc": 10,
+      "#ock": 10,
+      "#ins": 10,
+      "take": 10,
+      "away": 10,
+      "pieces": 10,
+      "the": 10,
+      "balance": 10,
+      "take away": 10,
+      "away pieces": 10,
+      "pieces from": 10,
+      "from what": 10,
+      "is the": 10,
+      "the balance": 10,
+      "#tak": 10,
+      "#ake": 10,
+      "#awa": 10,
+      "#way": 10,
+      "#pie": 10,
+      "#iec": 10,
+      "#ece": 10,
+      "#ces": 10,
+      "#the": 10,
+      "#bal": 10,
+      "#ala": 10,
+      "#lan": 10,
+      "#anc": 10,
+      "#nce": 10,
+      "if": 10,
+      "are": 10,
+      "removed": 10,
+      "if are": 10,
+      "are removed": 10,
+      "removed from": 10,
+      "from how": 10,
+      "many left": 10,
+      "#are": 10,
+      "#ved": 10
+    },
+    "unsupported": {
+      "what": 30,
+      "goes": 10,
+      "in": 10,
+      "a": 60,
+      "hot": 10,
+      "dog": 20,
+      "bun": 10,
+      "what goes": 10,
+      "goes in": 10,
+      "in a": 10,
+      "a hot": 10,
+      "hot dog": 10,
+      "dog bun": 10,
+      "#wha": 30,
+      "#hat": 30,
+      "#goe": 10,
+      "#oes": 10,
+      "#hot": 10,
+      "#dog": 20,
+      "#bun": 10,
+      "draw": 10,
+      "garden": 10,
+      "with": 20,
+      "flowers": 10,
+      "draw a": 10,
+      "a garden": 10,
+      "garden with": 10,
+      "with flowers": 10,
+      "#dra": 10,
+      "#raw": 10,
+      "#gar": 10,
+      "#ard": 10,
+      "#rde": 10,
+      "#den": 10,
+      "#wit": 20,
+      "#ith": 20,
+      "#flo": 10,
+      "#low": 10,
+      "#owe": 10,
+      "#wer": 10,
+      "#ers": 10,
+      "tell": 10,
+      "me": 10,
+      "about": 20,
+      "the": 30,
+      "moon": 10,
+      "tell me": 10,
+      "me about": 10,
+      "about the": 10,
+      "the moon": 10,
+      "#tel": 20,
+      "#ell": 10,
+      "#abo": 20,
+      "#bou": 20,
+      "#out": 20,
+      "#the": 40,
+      "#moo": 10,
+      "#oon": 10,
+      "s": 10,
+      "weather": 10,
+      "this": 10,
+      "weekend": 10,
+      "what s": 10,
+      "s the": 10,
+      "the weather": 10,
+      "weather this": 10,
+      "this weekend": 10,
+      "#wea": 10,
+      "#eat": 10,
+      "#ath": 10,
+      "#her": 10,
+      "#thi": 10,
+      "#his": 10,
+      "#wee": 10,
+      "#eek": 10,
+      "#eke": 10,
+      "#ken": 10,
+      "#end": 20,
+      "color": 10,
+      "is": 10,
+      "cat": 10,
+      "what color": 10,
+      "color is": 10,
+      "is a": 10,
+      "a cat": 10,
+      "#col": 20,
+      "#olo": 20,
+      "#lor": 20,
+      "#cat": 10,
+      "make": 10,
+      "movie": 10,
+      "make a": 10,
+      "a movie": 10,
+      "movie about": 10,
+      "about a": 10,
+      "a dog": 10,
+      "#mak": 10,
+      "#ake": 10,
+      "#mov": 10,
+      "#ovi": 10,
+      "#vie": 10,
+      "summarize": 10,
+      "book": 10,
+      "summarize a": 10,
+      "a book": 10,
+      "#sum": 10,
+      "#umm": 10,
+      "#mma": 10,
+      "#mar": 10,
+      "#ari": 10,
+      "#riz": 10,
+      "#ize": 10,
+      "#boo": 10,
+      "#ook": 10,
+      "who": 10,
+      "invented": 10,
+      "telephone": 10,
+      "who invented": 10,
+      "invented the": 10,
+      "the telephone": 10,
+      "#who": 10,
+      "#inv": 10,
+      "#nve": 10,
+      "#ven": 10,
+      "#ent": 10,
+      "#nte": 10,
+      "#ted": 10,
+      "#ele": 10,
+      "#lep": 10,
+      "#eph": 10,
+      "#pho": 10,
+      "#hon": 10,
+      "#one": 10,
+      "why": 10,
+      "am": 10,
+      "i": 10,
+      "tired": 10,
+      "why am": 10,
+      "am i": 10,
+      "i tired": 10,
+      "#why": 10,
+      "#tir": 10,
+      "#ire": 10,
+      "#red": 10,
+      "explain": 10,
+      "quantum": 10,
+      "gravity": 10,
+      "explain quantum": 10,
+      "quantum gravity": 10,
+      "#exp": 10,
+      "#xpl": 10,
+      "#pla": 10,
+      "#lai": 10,
+      "#ain": 10,
+      "#qua": 10,
+      "#uan": 10,
+      "#ant": 10,
+      "#ntu": 10,
+      "#tum": 10,
+      "#gra": 10,
+      "#rav": 10,
+      "#avi": 10,
+      "#vit": 10,
+      "#ity": 10,
+      "do": 10,
+      "pushups": 10,
+      "friends": 10,
+      "do pushups": 10,
+      "pushups with": 10,
+      "with friends": 10,
+      "#pus": 10,
+      "#ush": 10,
+      "#shu": 10,
+      "#hup": 10,
+      "#ups": 10,
+      "#fri": 10,
+      "#rie": 10,
+      "#ien": 10,
+      "#nds": 10,
+      "compare": 10,
+      "colors": 10,
+      "and": 10,
+      "songs": 10,
+      "compare colors": 10,
+      "colors and": 10,
+      "and songs": 10,
+      "#com": 10,
+      "#omp": 10,
+      "#mpa": 10,
+      "#par": 10,
+      "#are": 10,
+      "#ors": 10,
+      "#and": 10,
+      "#son": 10,
+      "#ong": 10,
+      "#ngs": 10
+    }
+  },
+  "total": {
+    "capacity": 2110,
+    "capacity_reverse": 1730,
+    "total": 1680,
+    "remaining": 1340,
+    "remaining_reverse": 1550,
+    "unsupported": 2260
+  },
+  "vocab": [
+    "tables",
+    "seat",
+    "guests",
+    "each",
+    "can",
+    "people",
+    "sit",
+    "tables seat",
+    "seat guests",
+    "guests each",
+    "each can",
+    "can people",
+    "people sit",
+    "#tab",
+    "#abl",
+    "#ble",
+    "#les",
+    "#sea",
+    "#eat",
+    "#gue",
+    "#ues",
+    "#est",
+    "#sts",
+    "#eac",
+    "#ach",
+    "#can",
+    "#peo",
+    "#eop",
+    "#opl",
+    "#ple",
+    "#sit",
+    "a",
+    "hall",
+    "has",
+    "rows",
+    "with",
+    "chairs",
+    "apiece",
+    "is",
+    "there",
+    "room",
+    "for",
+    "a hall",
+    "hall has",
+    "has rows",
+    "rows with",
+    "with chairs",
+    "chairs apiece",
+    "apiece is",
+    "is there",
+    "there room",
+    "room for",
+    "for guests",
+    "#hal",
+    "#all",
+    "#has",
+    "#row",
+    "#ows",
+    "#wit",
+    "#ith",
+    "#cha",
+    "#hai",
+    "#air",
+    "#irs",
+    "#api",
+    "#pie",
+    "#iec",
+    "#ece",
+    "#the",
+    "#her",
+    "#ere",
+    "#roo",
+    "#oom",
+    "#for",
+    "are",
+    "buses",
+    "holding",
+    "passengers",
+    "we",
+    "transport",
+    "there are",
+    "are buses",
+    "buses each",
+    "each holding",
+    "holding passengers",
+    "passengers can",
+    "can we",
+    "we transport",
+    "transport people",
+    "#are",
+    "#bus",
+    "#use",
+    "#ses",
+    "#hol",
+    "#old",
+    "#ldi",
+    "#din",
+    "#ing",
+    "#pas",
+    "#ass",
+    "#sse",
+    "#sen",
+    "#eng",
+    "#nge",
+    "#ger",
+    "#ers",
+    "#tra",
+    "#ran",
+    "#ans",
+    "#nsp",
+    "#spo",
+    "#por",
+    "#ort",
+    "groups",
+    "of",
+    "spaces",
+    "will",
+    "fit",
+    "with groups",
+    "groups of",
+    "of spaces",
+    "spaces will",
+    "will people",
+    "people fit",
+    "#gro",
+    "#rou",
+    "#oup",
+    "#ups",
+    "#spa",
+    "#pac",
+    "#ace",
+    "#ces",
+    "#wil",
+    "#ill",
+    "#fit",
+    "have",
+    "rooms",
+    "capacity",
+    "per",
+    "that",
+    "enough",
+    "occupants",
+    "we have",
+    "have rooms",
+    "rooms capacity",
+    "capacity per",
+    "per room",
+    "room is",
+    "is that",
+    "that enough",
+    "enough for",
+    "for occupants",
+    "#hav",
+    "#ave",
+    "#oms",
+    "#cap",
+    "#apa",
+    "#aci",
+    "#cit",
+    "#ity",
+    "#per",
+    "#tha",
+    "#hat",
+    "#eno",
+    "#nou",
+    "#oug",
+    "#ugh",
+    "#occ",
+    "#ccu",
+    "#cup",
+    "#upa",
+    "#pan",
+    "#ant",
+    "#nts",
+    "at",
+    "seating",
+    "can guests",
+    "guests sit",
+    "sit at",
+    "at tables",
+    "tables seating",
+    "seating each",
+    "#ati",
+    "#tin",
+    "riders",
+    "on",
+    "will riders",
+    "riders fit",
+    "fit on",
+    "on buses",
+    "buses holding",
+    "holding apiece",
+    "#rid",
+    "#ide",
+    "#der",
+    "could",
+    "be",
+    "accommodated",
+    "in",
+    "could people",
+    "people be",
+    "be accommodated",
+    "accommodated in",
+    "in rows",
+    "rows of",
+    "of chairs",
+    "#cou",
+    "#oul",
+    "#uld",
+    "#acc",
+    "#cco",
+    "#com",
+    "#omm",
+    "#mmo",
+    "#mod",
+    "#oda",
+    "#dat",
+    "#ate",
+    "#ted",
+    "vans",
+    "seats",
+    "for passengers",
+    "passengers are",
+    "are vans",
+    "vans with",
+    "with seats",
+    "seats enough",
+    "#van",
+    "#ats",
+    "need",
+    "available",
+    "benches",
+    "need seats",
+    "seats for",
+    "for people",
+    "people available",
+    "available benches",
+    "benches of",
+    "of each",
+    "#nee",
+    "#eed",
+    "#ava",
+    "#vai",
+    "#ail",
+    "#ila",
+    "#lab",
+    "#ben",
+    "#enc",
+    "#nch",
+    "#che",
+    "#hes",
+    "boxes",
+    "hold",
+    "items",
+    "how",
+    "many",
+    "total",
+    "boxes hold",
+    "hold items",
+    "items each",
+    "each how",
+    "how many",
+    "many items",
+    "items total",
+    "#box",
+    "#oxe",
+    "#xes",
+    "#ite",
+    "#tem",
+    "#ems",
+    "#how",
+    "#man",
+    "#any",
+    "#tot",
+    "#ota",
+    "#tal",
+    "crate",
+    "contains",
+    "packets",
+    "pieces",
+    "what",
+    "the",
+    "count",
+    "a crate",
+    "crate contains",
+    "contains packets",
+    "packets of",
+    "of pieces",
+    "pieces what",
+    "what is",
+    "is the",
+    "the total",
+    "total count",
+    "#cra",
+    "#rat",
+    "#con",
+    "#ont",
+    "#nta",
+    "#tai",
+    "#ain",
+    "#ins",
+    "#ack",
+    "#cke",
+    "#ket",
+    "#ets",
+    "#wha",
+    "#oun",
+    "#unt",
+    "multiply",
+    "by",
+    "multiply by",
+    "#mul",
+    "#ult",
+    "#lti",
+    "#tip",
+    "#ipl",
+    "#ply",
+    "objects",
+    "are groups",
+    "groups with",
+    "with objects",
+    "objects apiece",
+    "apiece how",
+    "many objects",
+    "#obj",
+    "#bje",
+    "#jec",
+    "#ect",
+    "#cts",
+    "all",
+    "if",
+    "shelves",
+    "books",
+    "many in",
+    "in all",
+    "all if",
+    "if shelves",
+    "shelves each",
+    "each have",
+    "have books",
+    "#she",
+    "#hel",
+    "#elv",
+    "#lve",
+    "#ves",
+    "#boo",
+    "#ook",
+    "#oks",
+    "tickets",
+    "were",
+    "sold",
+    "remain",
+    "are tickets",
+    "tickets were",
+    "were sold",
+    "sold how",
+    "many remain",
+    "#tic",
+    "#ick",
+    "#wer",
+    "#sol",
+    "#rem",
+    "#ema",
+    "#mai",
+    "start",
+    "apples",
+    "and",
+    "remove",
+    "left",
+    "start with",
+    "with apples",
+    "apples and",
+    "and remove",
+    "remove how",
+    "many are",
+    "are left",
+    "#sta",
+    "#tar",
+    "#art",
+    "#app",
+    "#ppl",
+    "#and",
+    "#emo",
+    "#mov",
+    "#ove",
+    "#lef",
+    "#eft",
+    "shop",
+    "dollars",
+    "spends",
+    "remains",
+    "a shop",
+    "shop has",
+    "has dollars",
+    "dollars and",
+    "and spends",
+    "spends what",
+    "what remains",
+    "#sho",
+    "#hop",
+    "#dol",
+    "#oll",
+    "#lla",
+    "#lar",
+    "#ars",
+    "#spe",
+    "#pen",
+    "#end",
+    "#nds",
+    "out",
+    "units",
+    "used",
+    "out of",
+    "of units",
+    "units are",
+    "are used",
+    "used how",
+    "many left",
+    "#out",
+    "#uni",
+    "#nit",
+    "#its",
+    "#sed",
+    "from",
+    "an",
+    "initial",
+    "remove tickets",
+    "tickets from",
+    "from an",
+    "an initial",
+    "initial how",
+    "#fro",
+    "#rom",
+    "#ini",
+    "#iti",
+    "#tia",
+    "#ial",
+    "after",
+    "spending",
+    "after spending",
+    "spending of",
+    "of dollars",
+    "dollars what",
+    "is left",
+    "#aft",
+    "#fte",
+    "#ter",
+    "#ndi",
+    "stock",
+    "sold from",
+    "from a",
+    "a stock",
+    "stock of",
+    "of what",
+    "#sto",
+    "#toc",
+    "#ock",
+    "take",
+    "away",
+    "balance",
+    "take away",
+    "away pieces",
+    "pieces from",
+    "from what",
+    "the balance",
+    "#tak",
+    "#ake",
+    "#awa",
+    "#way",
+    "#bal",
+    "#ala",
+    "#lan",
+    "#anc",
+    "#nce",
+    "removed",
+    "if are",
+    "are removed",
+    "removed from",
+    "from how",
+    "#ved",
+    "goes",
+    "hot",
+    "dog",
+    "bun",
+    "what goes",
+    "goes in",
+    "in a",
+    "a hot",
+    "hot dog",
+    "dog bun",
+    "#goe",
+    "#oes",
+    "#hot",
+    "#dog",
+    "#bun",
+    "draw",
+    "garden",
+    "flowers",
+    "draw a",
+    "a garden",
+    "garden with",
+    "with flowers",
+    "#dra",
+    "#raw",
+    "#gar",
+    "#ard",
+    "#rde",
+    "#den",
+    "#flo",
+    "#low",
+    "#owe",
+    "tell",
+    "me",
+    "about",
+    "moon",
+    "tell me",
+    "me about",
+    "about the",
+    "the moon",
+    "#tel",
+    "#ell",
+    "#abo",
+    "#bou",
+    "#moo",
+    "#oon",
+    "s",
+    "weather",
+    "this",
+    "weekend",
+    "what s",
+    "s the",
+    "the weather",
+    "weather this",
+    "this weekend",
+    "#wea",
+    "#ath",
+    "#thi",
+    "#his",
+    "#wee",
+    "#eek",
+    "#eke",
+    "#ken",
+    "color",
+    "cat",
+    "what color",
+    "color is",
+    "is a",
+    "a cat",
+    "#col",
+    "#olo",
+    "#lor",
+    "#cat",
+    "make",
+    "movie",
+    "make a",
+    "a movie",
+    "movie about",
+    "about a",
+    "a dog",
+    "#mak",
+    "#ovi",
+    "#vie",
+    "summarize",
+    "book",
+    "summarize a",
+    "a book",
+    "#sum",
+    "#umm",
+    "#mma",
+    "#mar",
+    "#ari",
+    "#riz",
+    "#ize",
+    "who",
+    "invented",
+    "telephone",
+    "who invented",
+    "invented the",
+    "the telephone",
+    "#who",
+    "#inv",
+    "#nve",
+    "#ven",
+    "#ent",
+    "#nte",
+    "#ele",
+    "#lep",
+    "#eph",
+    "#pho",
+    "#hon",
+    "#one",
+    "why",
+    "am",
+    "i",
+    "tired",
+    "why am",
+    "am i",
+    "i tired",
+    "#why",
+    "#tir",
+    "#ire",
+    "#red",
+    "explain",
+    "quantum",
+    "gravity",
+    "explain quantum",
+    "quantum gravity",
+    "#exp",
+    "#xpl",
+    "#pla",
+    "#lai",
+    "#qua",
+    "#uan",
+    "#ntu",
+    "#tum",
+    "#gra",
+    "#rav",
+    "#avi",
+    "#vit",
+    "do",
+    "pushups",
+    "friends",
+    "do pushups",
+    "pushups with",
+    "with friends",
+    "#pus",
+    "#ush",
+    "#shu",
+    "#hup",
+    "#fri",
+    "#rie",
+    "#ien",
+    "compare",
+    "colors",
+    "songs",
+    "compare colors",
+    "colors and",
+    "and songs",
+    "#omp",
+    "#mpa",
+    "#par",
+    "#ors",
+    "#son",
+    "#ong",
+    "#ngs"
+  ]
+}

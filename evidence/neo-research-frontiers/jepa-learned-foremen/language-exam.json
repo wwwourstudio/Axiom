@@ -1,0 +1,271 @@
+[
+  {
+    "q": "A theater offers 9 sections with 12 seats per section. Are 100 visitors accommodated?",
+    "label": "capacity",
+    "expected": true,
+    "route": "capacity_reverse",
+    "margin": 33.74,
+    "ns": [
+      9,
+      12,
+      100
+    ],
+    "response": true,
+    "goal": "(9 : Nat) ≤ 12 * 100",
+    "correct": true,
+    "id": 0,
+    "tactic": "grind",
+    "semanticCorrect": false
+  },
+  {
+    "q": "For 80 children, will 5 coaches holding 14 each suffice?",
+    "label": "capacity_reverse",
+    "expected": false,
+    "route": "capacity_reverse",
+    "margin": 7.97,
+    "ns": [
+      80,
+      5,
+      14
+    ],
+    "response": false,
+    "goal": "¬ ((80 : Nat) ≤ 5 * 14)",
+    "correct": true,
+    "id": 1,
+    "tactic": "grind",
+    "semanticCorrect": true
+  },
+  {
+    "q": "At 6 stations, 7 slots per station, is space adequate for 42 participants?",
+    "label": "capacity",
+    "expected": true,
+    "route": "capacity",
+    "margin": 10.17,
+    "ns": [
+      6,
+      7,
+      42
+    ],
+    "response": true,
+    "goal": "(42 : Nat) ≤ 6 * 7",
+    "correct": true,
+    "id": 2,
+    "tactic": "grind",
+    "semanticCorrect": true
+  },
+  {
+    "q": "There are 19 cartons containing 8 cans per carton; compute the aggregate number of cans.",
+    "label": "total",
+    "expected": 152,
+    "route": "total",
+    "margin": 1.52,
+    "ns": [
+      19,
+      8
+    ],
+    "response": 152,
+    "goal": "(19 : Nat)*8=152",
+    "correct": true,
+    "id": 3,
+    "tactic": "grind",
+    "semanticCorrect": true
+  },
+  {
+    "q": "Seven bundles with 11 pages per bundle; how many pages altogether?",
+    "label": "total",
+    "expected": 77,
+    "route": "remaining",
+    "margin": 4.44,
+    "ns": [
+      7,
+      11
+    ],
+    "response": null,
+    "goal": null,
+    "correct": false,
+    "id": 4,
+    "tactic": null,
+    "semanticCorrect": false
+  },
+  {
+    "q": "Of 95 vouchers available, 31 were claimed. How many are unclaimed?",
+    "label": "remaining",
+    "expected": 64,
+    "route": "remaining",
+    "margin": 13.41,
+    "ns": [
+      95,
+      31
+    ],
+    "response": 64,
+    "goal": "(95 : Nat)-31=64",
+    "correct": true,
+    "id": 5,
+    "tactic": "grind",
+    "semanticCorrect": true
+  },
+  {
+    "q": "Used 27 out of 80 units; what's the remainder?",
+    "label": "remaining_reverse",
+    "expected": 53,
+    "route": "remaining",
+    "margin": 20.06,
+    "ns": [
+      27,
+      80
+    ],
+    "response": null,
+    "goal": null,
+    "correct": false,
+    "id": 6,
+    "tactic": null,
+    "semanticCorrect": false
+  },
+  {
+    "q": "A bakery stocked 54 rolls and sold 17. How many unsold?",
+    "label": "remaining",
+    "expected": 37,
+    "route": "remaining",
+    "margin": 3.34,
+    "ns": [
+      54,
+      17
+    ],
+    "response": 37,
+    "goal": "(54 : Nat)-17=37",
+    "correct": true,
+    "id": 7,
+    "tactic": "grind",
+    "semanticCorrect": true
+  },
+  {
+    "q": "Can 46 visitors be seated using 8 rows of 6 chairs each?",
+    "label": "capacity_reverse",
+    "expected": true,
+    "route": "capacity_reverse",
+    "margin": 17.62,
+    "ns": [
+      46,
+      8,
+      6
+    ],
+    "response": true,
+    "goal": "(46 : Nat) ≤ 8 * 6",
+    "correct": true,
+    "id": 8,
+    "tactic": "grind",
+    "semanticCorrect": true
+  },
+  {
+    "q": "What is the aggregate quantity of 11 packs containing 4 pieces apiece?",
+    "label": "total",
+    "expected": 44,
+    "route": "total",
+    "margin": 13.72,
+    "ns": [
+      11,
+      4
+    ],
+    "response": 44,
+    "goal": "(11 : Nat)*4=44",
+    "correct": true,
+    "id": 9,
+    "tactic": "grind",
+    "semanticCorrect": true
+  },
+  {
+    "q": "Tell me why the sky looks blue.",
+    "label": "unsupported",
+    "expected": null,
+    "route": "unsupported",
+    "margin": 14.29,
+    "ns": [],
+    "response": null,
+    "goal": null,
+    "correct": true,
+    "id": 10,
+    "tactic": null,
+    "semanticCorrect": true
+  },
+  {
+    "q": "Generate a picture of a lighthouse.",
+    "label": "unsupported",
+    "expected": null,
+    "route": "total",
+    "margin": 1.45,
+    "ns": [],
+    "response": null,
+    "goal": null,
+    "correct": true,
+    "id": 11,
+    "tactic": null,
+    "semanticCorrect": true
+  },
+  {
+    "q": "If you sell 30 tickets from 12 available, how many remain?",
+    "label": "unsupported",
+    "expected": null,
+    "route": "remaining_reverse",
+    "margin": 10.66,
+    "ns": [
+      30,
+      12
+    ],
+    "response": null,
+    "goal": null,
+    "correct": true,
+    "id": 12,
+    "tactic": null,
+    "semanticCorrect": true
+  },
+  {
+    "q": "Two buses take 50 people. Is it sunny tomorrow?",
+    "label": "unsupported",
+    "expected": null,
+    "route": "capacity",
+    "margin": 2.91,
+    "ns": [
+      2,
+      50
+    ],
+    "response": null,
+    "goal": null,
+    "correct": true,
+    "id": 13,
+    "tactic": null,
+    "semanticCorrect": true
+  },
+  {
+    "q": "What did Shakespeare write in 1601?",
+    "label": "unsupported",
+    "expected": null,
+    "route": "remaining_reverse",
+    "margin": 2.24,
+    "ns": [
+      1601
+    ],
+    "response": null,
+    "goal": null,
+    "correct": true,
+    "id": 14,
+    "tactic": null,
+    "semanticCorrect": true
+  },
+  {
+    "q": "Can I get 4 tables for 6 people?",
+    "label": "unsupported",
+    "expected": null,
+    "route": "capacity_reverse",
+    "margin": 2.83,
+    "ns": [
+      4,
+      6
+    ],
+    "response": null,
+    "goal": null,
+    "correct": true,
+    "id": 15,
+    "tactic": null,
+    "semanticCorrect": true
+  }
+]

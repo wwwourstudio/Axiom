@@ -1,0 +1,30 @@
+{
+  "author": "Uncle Ted.",
+  "complete_blank_layouts": 1,
+  "passes_capacity": false,
+  "native_checker_exit": 0,
+  "route_sha256": "9eae236e62f199dc90c878b7ddbb800a2d93c48e05d7c7c57ae3f5d1dd3a794b",
+  "generator_seconds": 9.515,
+  "interior_overflow": 973996,
+  "results": {
+    "tiles": 100,
+    "boundaries": 180,
+    "spanning_nets": 47448,
+    "coarse_shortest_path_searches": 64435,
+    "coarse_overflow": 1300,
+    "coarse_max_overflow": 176,
+    "overloaded_coarse_boundaries": 14,
+    "boundary_fine_overflow": 1300,
+    "explicit_gateway_reservations": 98906,
+    "physical_gateway_options_scanned": 9615342,
+    "fine_subtrees": 318700,
+    "fine_proposals_scored": 7011400,
+    "total_overflow": 975296,
+    "max_overflow": 106,
+    "wirelength": 6963357,
+    "disconnected_nets": 0,
+    "overflowed_nets": 98823,
+    "overloaded_edges": 117884,
+    "zero_capacity_edges_used": 61
+  }
+}

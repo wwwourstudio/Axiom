@@ -1,0 +1,6 @@
+tiles=100 boundaries=180 positive_gateway_edges=17496 total_boundary_capacity=364704
+tiles=100 boundaries=180 spanning_nets=47448 coarse_shortest_path_searches=64435 coarse_overflow=1300 coarse_max_overflow=176 overloaded_coarse_boundaries=14 boundary_fine_overflow=1300 explicit_gateway_reservations=98906 physical_gateway_options_scanned=9615342 fine_subtrees=318700 fine_proposals_scored=7011400 total_overflow=975296 max_overflow=106 wirelength=6963357 disconnected_nets=0 overflowed_nets=98823 overloaded_edges=117884 zero_capacity_edges_used=61
+
+real	0m9.515s
+user	0m10.503s
+sys	0m0.609s

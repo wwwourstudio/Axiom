@@ -1,0 +1,540 @@
+{
+  "terms": [
+    {
+      "term": "360",
+      "kind": "Interaction",
+      "definition": "An orbit or panorama the visitor can explore from multiple angles.",
+      "test": "Make orientation and reset obvious.",
+      "source": "https://www.awwwards.com/websites/sites_of_the_day/"
+    },
+    {
+      "term": "3D",
+      "kind": "Interaction",
+      "definition": "A scene or object rendered with depth and camera perspective.",
+      "test": "Provide a lightweight fallback.",
+      "source": "https://www.awwwards.com/websites/sites_of_the_day/"
+    },
+    {
+      "term": "404 pages",
+      "kind": "Navigation",
+      "definition": "A useful recovery page for a missing route.",
+      "test": "Offer search and a safe home link.",
+      "source": "https://www.awwwards.com/websites/sites_of_the_day/"
+    },
+    {
+      "term": "About Page",
+      "kind": "Content",
+      "definition": "A dedicated explanation of the people, purpose and credibility.",
+      "test": "Make contact and essential facts discoverable.",
+      "source": "https://www.awwwards.com/websites/sites_of_the_day/"
+    },
+    {
+      "term": "Animation",
+      "kind": "Motion",
+      "definition": "A change in visual state over time.",
+      "test": "Avoid blocking interaction; respect reduced motion.",
+      "source": "https://www.awwwards.com/websites/sites_of_the_day/"
+    },
+    {
+      "term": "App Style",
+      "kind": "Layout",
+      "definition": "A web interface borrowing application-like panels and controls.",
+      "test": "Keep task state and navigation predictable.",
+      "source": "https://www.awwwards.com/websites/sites_of_the_day/"
+    },
+    {
+      "term": "Big Background Images",
+      "kind": "Visual",
+      "definition": "A large photographic or illustrative layer behind content.",
+      "test": "Check foreground legibility and loading.",
+      "source": "https://www.awwwards.com/websites/sites_of_the_day/"
+    },
+    {
+      "term": "Clean",
+      "kind": "Visual",
+      "definition": "Restrained visual detail and uncluttered layout.",
+      "test": "Ensure action priority is immediately clear.",
+      "source": "https://www.awwwards.com/websites/sites_of_the_day/"
+    },
+    {
+      "term": "Colorful",
+      "kind": "Visual",
+      "definition": "A deliberately broad or vivid palette.",
+      "test": "Avoid using color alone to communicate state.",
+      "source": "https://www.awwwards.com/websites/sites_of_the_day/"
+    },
+    {
+      "term": "Contact Page",
+      "kind": "Content",
+      "definition": "A specific place for contacting the organization.",
+      "test": "Verify form labels, error handling and alternate contact.",
+      "source": "https://www.awwwards.com/websites/sites_of_the_day/"
+    },
+    {
+      "term": "Content architecture",
+      "kind": "Content",
+      "definition": "The arrangement, grouping and priority of information.",
+      "test": "Ask users to locate a key fact without hints.",
+      "source": "https://www.awwwards.com/websites/sites_of_the_day/"
+    },
+    {
+      "term": "Copy design",
+      "kind": "Content",
+      "definition": "Wording as part of the interface and its hierarchy.",
+      "test": "Test whether instructions and CTAs are understood.",
+      "source": "https://www.awwwards.com/websites/sites_of_the_day/"
+    },
+    {
+      "term": "Data Visualization",
+      "kind": "Content",
+      "definition": "Encoding information into charts, maps or other visual forms.",
+      "test": "Include units, accessible labels and comparisons.",
+      "source": "https://www.awwwards.com/websites/sites_of_the_day/"
+    },
+    {
+      "term": "Filters and Effects",
+      "kind": "Visual",
+      "definition": "Visual treatments or selectable content constraints depending on context.",
+      "test": "Distinguish decoration from functional filtering.",
+      "source": "https://www.awwwards.com/websites/sites_of_the_day/"
+    },
+    {
+      "term": "Flat Design",
+      "kind": "Visual",
+      "definition": "Low depth cues, restrained dimensional effects.",
+      "test": "Maintain clear affordances.",
+      "source": "https://www.awwwards.com/websites/sites_of_the_day/"
+    },
+    {
+      "term": "Footer Design",
+      "kind": "Navigation",
+      "definition": "The final grouping of useful links and secondary information.",
+      "test": "Verify keyboard reachability and essential links.",
+      "source": "https://www.awwwards.com/websites/sites_of_the_day/"
+    },
+    {
+      "term": "Forms and Input",
+      "kind": "Interaction",
+      "definition": "Controls for entering and validating user information.",
+      "test": "Use explicit labels and actionable errors.",
+      "source": "https://www.awwwards.com/websites/sites_of_the_day/"
+    },
+    {
+      "term": "Fullscreen",
+      "kind": "Layout",
+      "definition": "A viewport-filling section or scene.",
+      "test": "Provide exit, controls and mobile behavior.",
+      "source": "https://www.awwwards.com/websites/sites_of_the_day/"
+    },
+    {
+      "term": "Gallery",
+      "kind": "Content",
+      "definition": "An organized set of visual items.",
+      "test": "Enable sequential and direct navigation.",
+      "source": "https://www.awwwards.com/websites/sites_of_the_day/"
+    },
+    {
+      "term": "Gestures / Interaction",
+      "kind": "Interaction",
+      "definition": "Actions such as swipes, drags, taps or pointer gestures.",
+      "test": "Supply keyboard and conventional controls.",
+      "source": "https://www.awwwards.com/websites/sites_of_the_day/"
+    },
+    {
+      "term": "Graphic design",
+      "kind": "Visual",
+      "definition": "Composition, image, type and identity working together.",
+      "test": "Assess consistency and readability.",
+      "source": "https://www.awwwards.com/websites/sites_of_the_day/"
+    },
+    {
+      "term": "Header Design",
+      "kind": "Navigation",
+      "definition": "The opening or persistent top-level interface region.",
+      "test": "Keep identity, route and action clear.",
+      "source": "https://www.awwwards.com/websites/sites_of_the_day/"
+    },
+    {
+      "term": "Horizontal Layout",
+      "kind": "Layout",
+      "definition": "Content arranged or browsed horizontally.",
+      "test": "Avoid trapping keyboard, scrolling or touch users.",
+      "source": "https://www.awwwards.com/websites/sites_of_the_day/"
+    },
+    {
+      "term": "Icons",
+      "kind": "Visual",
+      "definition": "Small visual symbols conveying actions or concepts.",
+      "test": "Label ambiguous icons.",
+      "source": "https://www.awwwards.com/websites/sites_of_the_day/"
+    },
+    {
+      "term": "Illustration",
+      "kind": "Visual",
+      "definition": "Original drawn or constructed imagery supporting meaning.",
+      "test": "Check informative vs decorative role.",
+      "source": "https://www.awwwards.com/websites/sites_of_the_day/"
+    },
+    {
+      "term": "Infinite Scroll",
+      "kind": "Navigation",
+      "definition": "Incremental content loading as the user advances.",
+      "test": "Preserve position and access to the footer.",
+      "source": "https://www.awwwards.com/websites/sites_of_the_day/"
+    },
+    {
+      "term": "Interaction Design",
+      "kind": "Interaction",
+      "definition": "The behavior of controls, feedback and states.",
+      "test": "Test success, error, undo and keyboard paths.",
+      "source": "https://www.awwwards.com/websites/sites_of_the_day/"
+    },
+    {
+      "term": "Menu - Horizontal",
+      "kind": "Navigation",
+      "definition": "Primary links arranged along a horizontal axis.",
+      "test": "Check wrapping and small screens.",
+      "source": "https://www.awwwards.com/websites/sites_of_the_day/"
+    },
+    {
+      "term": "Menu - Vertical",
+      "kind": "Navigation",
+      "definition": "Primary links arranged along a vertical axis.",
+      "test": "Keep labels clear and current location visible.",
+      "source": "https://www.awwwards.com/websites/sites_of_the_day/"
+    },
+    {
+      "term": "Microinteractions",
+      "kind": "Motion",
+      "definition": "Short feedback for a specific action or state.",
+      "test": "Confirm feedback is informative, not distracting.",
+      "source": "https://www.awwwards.com/websites/sites_of_the_day/"
+    },
+    {
+      "term": "Minimal",
+      "kind": "Visual",
+      "definition": "Reduced decoration and tightly prioritized elements.",
+      "test": "Avoid hiding necessary affordances.",
+      "source": "https://www.awwwards.com/websites/sites_of_the_day/"
+    },
+    {
+      "term": "Navigation Menu",
+      "kind": "Navigation",
+      "definition": "The controls and links users use to move around.",
+      "test": "Test discoverability without a tutorial.",
+      "source": "https://www.awwwards.com/websites/sites_of_the_day/"
+    },
+    {
+      "term": "Parallax",
+      "kind": "Motion",
+      "definition": "Different layers move at different speeds to imply depth.",
+      "test": "Offer reduced motion and avoid jank.",
+      "source": "https://www.awwwards.com/websites/sites_of_the_day/"
+    },
+    {
+      "term": "Photo & Video",
+      "kind": "Media",
+      "definition": "Photographic or moving imagery in service of communication.",
+      "test": "Compress, caption and control playback.",
+      "source": "https://www.awwwards.com/websites/sites_of_the_day/"
+    },
+    {
+      "term": "Photographic",
+      "kind": "Media",
+      "definition": "An interface led by photography.",
+      "test": "Verify contrast and image permissions.",
+      "source": "https://www.awwwards.com/websites/sites_of_the_day/"
+    },
+    {
+      "term": "Portfolio",
+      "kind": "Content",
+      "definition": "A selected presentation of work and outcomes.",
+      "test": "Show context, role and case summaries.",
+      "source": "https://www.awwwards.com/websites/sites_of_the_day/"
+    },
+    {
+      "term": "Project Page",
+      "kind": "Content",
+      "definition": "A focused explanation of one piece of work.",
+      "test": "Separate brief, process, outcome and evidence.",
+      "source": "https://www.awwwards.com/websites/sites_of_the_day/"
+    },
+    {
+      "term": "Responsive",
+      "kind": "Layout",
+      "definition": "A layout that adapts to available display space.",
+      "test": "Test phone, tablet and desktop.",
+      "source": "https://www.awwwards.com/websites/sites_of_the_day/"
+    },
+    {
+      "term": "Responsive Design",
+      "kind": "Layout",
+      "definition": "An approach that changes layout and presentation across viewports.",
+      "test": "Check reflow, touch, type and image sizing.",
+      "source": "https://www.awwwards.com/websites/sites_of_the_day/"
+    },
+    {
+      "term": "Retro",
+      "kind": "Visual",
+      "definition": "Styling that references a historical visual era.",
+      "test": "Distinguish period character from unusable controls.",
+      "source": "https://www.awwwards.com/websites/sites_of_the_day/"
+    },
+    {
+      "term": "SEO",
+      "kind": "Discovery",
+      "definition": "Structuring content so it is findable by search engines.",
+      "test": "Verify meaningful titles and semantic content.",
+      "source": "https://www.awwwards.com/websites/sites_of_the_day/"
+    },
+    {
+      "term": "Scrolling",
+      "kind": "Navigation",
+      "definition": "Moving through content along the page or a component.",
+      "test": "Preserve control and location.",
+      "source": "https://www.awwwards.com/websites/sites_of_the_day/"
+    },
+    {
+      "term": "Single page",
+      "kind": "Layout",
+      "definition": "A site experience concentrated in one main page.",
+      "test": "Link sections and preserve back/anchor behavior.",
+      "source": "https://www.awwwards.com/websites/sites_of_the_day/"
+    },
+    {
+      "term": "Social Integration",
+      "kind": "Content",
+      "definition": "Connections to social channels or embedded features.",
+      "test": "Respect consent and avoid breaking the core journey.",
+      "source": "https://www.awwwards.com/websites/sites_of_the_day/"
+    },
+    {
+      "term": "Sound-Audio",
+      "kind": "Media",
+      "definition": "Optional sonic information or atmosphere.",
+      "test": "Mute by default where appropriate; provide accessible alternatives.",
+      "source": "https://www.awwwards.com/websites/sites_of_the_day/"
+    },
+    {
+      "term": "Storytelling",
+      "kind": "Content",
+      "definition": "Using a paced sequence to communicate a narrative.",
+      "test": "Ensure the core action is not hidden by the sequence.",
+      "source": "https://www.awwwards.com/websites/sites_of_the_day/"
+    },
+    {
+      "term": "Transitions",
+      "kind": "Motion",
+      "definition": "Changes between interface states, routes or views.",
+      "test": "Keep navigation fast and understandable.",
+      "source": "https://www.awwwards.com/websites/sites_of_the_day/"
+    },
+    {
+      "term": "Typography",
+      "kind": "Visual",
+      "definition": "The hierarchy, scale, spacing and selection of type.",
+      "test": "Check readability, contrast and font fallback.",
+      "source": "https://www.awwwards.com/websites/sites_of_the_day/"
+    },
+    {
+      "term": "UI design",
+      "kind": "Interaction",
+      "definition": "The visual and behavioral design of interface elements.",
+      "test": "Test default, hover, focus, active and error states.",
+      "source": "https://www.awwwards.com/websites/sites_of_the_day/"
+    },
+    {
+      "term": "Unusual Navigation",
+      "kind": "Navigation",
+      "definition": "A nonstandard way to traverse content.",
+      "test": "Provide equivalent predictable access.",
+      "source": "https://www.awwwards.com/websites/sites_of_the_day/"
+    },
+    {
+      "term": "Vector",
+      "kind": "Visual",
+      "definition": "Shape-based graphics independent of raster resolution.",
+      "test": "Check scaling and complexity.",
+      "source": "https://www.awwwards.com/websites/sites_of_the_day/"
+    },
+    {
+      "term": "Video",
+      "kind": "Media",
+      "definition": "Moving visual content used to communicate.",
+      "test": "Provide controls, captions and lightweight poster.",
+      "source": "https://www.awwwards.com/websites/sites_of_the_day/"
+    },
+    {
+      "term": "Web Fonts",
+      "kind": "Visual",
+      "definition": "Fonts loaded by a website rather than relying on local defaults.",
+      "test": "Verify licenses, fallback and load behavior.",
+      "source": "https://www.awwwards.com/websites/sites_of_the_day/"
+    }
+  ],
+  "categories": [
+    "Architecture",
+    "Art & Illustration",
+    "Business & Corporate",
+    "Culture & Education",
+    "Design Agencies",
+    "E-Commerce",
+    "Events",
+    "Experimental",
+    "Fashion",
+    "Film & TV",
+    "Food & Drink",
+    "Games & Entertainment",
+    "Hotel / Restaurant",
+    "Institutions",
+    "Luxury",
+    "Magazine / Newspaper / Blog",
+    "Mobile & Apps",
+    "Music & Sound",
+    "Other",
+    "Photography",
+    "Promotional",
+    "Real Estate",
+    "Social responsibility",
+    "Sports",
+    "Startups",
+    "Technology",
+    "Web & Interactive"
+  ],
+  "tools": [
+    {
+      "term": "Astro",
+      "type": "Web framework",
+      "definition": "Content-first site architecture with selective interactive islands."
+    },
+    {
+      "term": "GSAP",
+      "type": "Animation library",
+      "definition": "Coordinate time-based transitions and scroll interactions."
+    },
+    {
+      "term": "WebGL",
+      "type": "Graphics API",
+      "definition": "Use browser hardware acceleration for shader-driven 2D/3D."
+    },
+    {
+      "term": "Three.js",
+      "type": "Graphics library",
+      "definition": "Scene, camera and material abstractions over browser graphics."
+    },
+    {
+      "term": "Figma",
+      "type": "Design tool",
+      "definition": "Collaborative interface specifications and prototyping."
+    },
+    {
+      "term": "Lottie",
+      "type": "Animation format/runtime",
+      "definition": "Play authored vector motion in an interface."
+    },
+    {
+      "term": "Vite",
+      "type": "Build tool",
+      "definition": "Develop and bundle modern web projects."
+    },
+    {
+      "term": "Webflow",
+      "type": "Visual development platform",
+      "definition": "Build and manage responsive website layouts."
+    },
+    {
+      "term": "Typescript",
+      "type": "Language",
+      "definition": "Type annotations and compile checks for JavaScript."
+    },
+    {
+      "term": "Wordpress",
+      "type": "Content management system",
+      "definition": "Editor and content management for publishing."
+    },
+    {
+      "term": "After Effects",
+      "type": "Motion authoring tool",
+      "definition": "Design motion assets for use in an interface."
+    },
+    {
+      "term": "Adobe Photoshop",
+      "type": "Image authoring tool",
+      "definition": "Prepare and edit bitmap assets."
+    },
+    {
+      "term": "Framer",
+      "type": "Visual website builder",
+      "definition": "Create responsive layouts and motion with visual tooling."
+    },
+    {
+      "term": "Blender",
+      "type": "3D authoring tool",
+      "definition": "Build scenes, models and animation assets."
+    },
+    {
+      "term": "Vercel",
+      "type": "Hosting platform",
+      "definition": "Deploy web applications and static content."
+    },
+    {
+      "term": "React Websites",
+      "type": "Technology filter",
+      "definition": "Component-based interfaces using React."
+    },
+    {
+      "term": "CSS animations",
+      "type": "Technology filter",
+      "definition": "Use browser CSS state and motion rules."
+    },
+    {
+      "term": "Canvas API",
+      "type": "Graphics API",
+      "definition": "Draw and manipulate raster graphics in a browser canvas."
+    },
+    {
+      "term": "SVG",
+      "type": "Graphics format",
+      "definition": "Resolution-independent vector elements."
+    },
+    {
+      "term": "Shopify",
+      "type": "Commerce platform",
+      "definition": "Storefront and commerce tooling."
+    },
+    {
+      "term": "Next.js",
+      "type": "Web framework",
+      "definition": "Route, server and client rendering capabilities."
+    },
+    {
+      "term": "Tailwind",
+      "type": "CSS tooling",
+      "definition": "Composable utility classes for design systems."
+    },
+    {
+      "term": "GLSL",
+      "type": "Shader language",
+      "definition": "Program GPU graphics operations."
+    },
+    {
+      "term": "PWA",
+      "type": "Web capability",
+      "definition": "Installable web application with appropriate resilient behavior."
+    }
+  ],
+  "awards": [
+    "Sites of the Day",
+    "Sites of the Month",
+    "Sites of the Year",
+    "Developer",
+    "Honorable Mention",
+    "Nominees",
+    "Typography Honors",
+    "No-code Honors",
+    "E-commerce Honors",
+    "Product Honors",
+    "Portfolio Honors",
+    "Business & Services Honors"
+  ]
+}

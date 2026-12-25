@@ -1,0 +1,394 @@
+{
+  "baselineQuality": {
+    "header": 6,
+    "hero": -65.828125,
+    "gap": 6,
+    "artWidth": 321.828125,
+    "artHeight": 256,
+    "artFit": "contain",
+    "artRadius": 18,
+    "research": 100,
+    "filteredWidth": 720,
+    "sectionWidth": 720,
+    "filteredLeft": 0,
+    "quote": -466.890625,
+    "labelGap": 6,
+    "actionGap": 478.890625,
+    "width": 768
+  },
+  "author": "Uncle Ted.",
+  "engine": "158.0.8127.0",
+  "sourceSha": "f59af7e258b9d3f2f86bff4f58f249ee7bd6e27b6106b75d2834a87ead244ea6",
+  "priorSha": "de490a8ef491217a7ce0004123d5d12ef7e3bdb37258bb5ca7d030a923bdf098",
+  "baseline": {
+    "pass": true,
+    "failed": [],
+    "worstMobile": 766.89,
+    "minContrast": 9.749,
+    "maxOverflow": 0,
+    "minTarget": 44
+  },
+  "baselineExtra": {
+    "pass": true,
+    "failed": [],
+    "worstMobile": 668.2,
+    "minContrast": 9.749,
+    "maxOverflow": 0,
+    "minTarget": 44
+  },
+  "families": [
+    {
+      "id": "header",
+      "selected": "header-05"
+    },
+    {
+      "id": "hero",
+      "selected": "hero-01"
+    },
+    {
+      "id": "quote",
+      "selected": "quote-07"
+    }
+  ],
+  "candidateCount": 30,
+  "eligibleCandidates": 29,
+  "gatePassingCandidates": 30,
+  "compositions": [
+    {
+      "id": "all",
+      "parts": [
+        "header-05",
+        "hero-01",
+        "quote-07"
+      ],
+      "eligible": true,
+      "result": {
+        "pass": true,
+        "failed": [],
+        "worstMobile": 766.89,
+        "minContrast": 9.749,
+        "maxOverflow": 0,
+        "minTarget": 44
+      },
+      "extra": {
+        "pass": true,
+        "failed": [],
+        "worstMobile": 668.2,
+        "minContrast": 9.749,
+        "maxOverflow": 0,
+        "minTarget": 44
+      },
+      "quality": {
+        "header": 12,
+        "hero": 0,
+        "gap": 12,
+        "artWidth": 256,
+        "artHeight": 256,
+        "artFit": "contain",
+        "artRadius": 0,
+        "research": 100,
+        "filteredWidth": 720,
+        "sectionWidth": 720,
+        "filteredLeft": 0,
+        "quote": 0,
+        "labelGap": 6,
+        "actionGap": 12,
+        "width": 768
+      },
+      "score": 538.71875
+    },
+    {
+      "id": "single-header-05",
+      "parts": [
+        "header-05"
+      ],
+      "eligible": true,
+      "result": {
+        "pass": true,
+        "failed": [],
+        "worstMobile": 766.89,
+        "minContrast": 9.749,
+        "maxOverflow": 0,
+        "minTarget": 44
+      },
+      "extra": {
+        "pass": true,
+        "failed": [],
+        "worstMobile": 668.2,
+        "minContrast": 9.749,
+        "maxOverflow": 0,
+        "minTarget": 44
+      },
+      "quality": {
+        "header": 12,
+        "hero": -65.828125,
+        "gap": 12,
+        "artWidth": 321.828125,
+        "artHeight": 256,
+        "artFit": "contain",
+        "artRadius": 18,
+        "research": 100,
+        "filteredWidth": 720,
+        "sectionWidth": 720,
+        "filteredLeft": 0,
+        "quote": -466.890625,
+        "labelGap": 6,
+        "actionGap": 478.890625,
+        "width": 768
+      },
+      "score": 6
+    },
+    {
+      "id": "single-hero-01",
+      "parts": [
+        "hero-01"
+      ],
+      "eligible": true,
+      "result": {
+        "pass": true,
+        "failed": [],
+        "worstMobile": 766.89,
+        "minContrast": 9.749,
+        "maxOverflow": 0,
+        "minTarget": 44
+      },
+      "extra": {
+        "pass": true,
+        "failed": [],
+        "worstMobile": 668.2,
+        "minContrast": 9.749,
+        "maxOverflow": 0,
+        "minTarget": 44
+      },
+      "quality": {
+        "header": 6,
+        "hero": 0,
+        "gap": 6,
+        "artWidth": 256,
+        "artHeight": 256,
+        "artFit": "contain",
+        "artRadius": 0,
+        "research": 100,
+        "filteredWidth": 720,
+        "sectionWidth": 720,
+        "filteredLeft": 0,
+        "quote": -466.890625,
+        "labelGap": 6,
+        "actionGap": 478.890625,
+        "width": 768
+      },
+      "score": 65.828125
+    },
+    {
+      "id": "single-quote-07",
+      "parts": [
+        "quote-07"
+      ],
+      "eligible": true,
+      "result": {
+        "pass": true,
+        "failed": [],
+        "worstMobile": 766.89,
+        "minContrast": 9.749,
+        "maxOverflow": 0,
+        "minTarget": 44
+      },
+      "extra": {
+        "pass": true,
+        "failed": [],
+        "worstMobile": 668.2,
+        "minContrast": 9.749,
+        "maxOverflow": 0,
+        "minTarget": 44
+      },
+      "quality": {
+        "header": 6,
+        "hero": -65.828125,
+        "gap": 6,
+        "artWidth": 321.828125,
+        "artHeight": 256,
+        "artFit": "contain",
+        "artRadius": 18,
+        "research": 100,
+        "filteredWidth": 720,
+        "sectionWidth": 720,
+        "filteredLeft": 0,
+        "quote": 0,
+        "labelGap": 6,
+        "actionGap": 12,
+        "width": 768
+      },
+      "score": 466.890625
+    },
+    {
+      "id": "header-quote",
+      "parts": [
+        "header-05",
+        "quote-07"
+      ],
+      "eligible": true,
+      "result": {
+        "pass": true,
+        "failed": [],
+        "worstMobile": 766.89,
+        "minContrast": 9.749,
+        "maxOverflow": 0,
+        "minTarget": 44
+      },
+      "extra": {
+        "pass": true,
+        "failed": [],
+        "worstMobile": 668.2,
+        "minContrast": 9.749,
+        "maxOverflow": 0,
+        "minTarget": 44
+      },
+      "quality": {
+        "header": 12,
+        "hero": -65.828125,
+        "gap": 12,
+        "artWidth": 321.828125,
+        "artHeight": 256,
+        "artFit": "contain",
+        "artRadius": 18,
+        "research": 100,
+        "filteredWidth": 720,
+        "sectionWidth": 720,
+        "filteredLeft": 0,
+        "quote": 0,
+        "labelGap": 6,
+        "actionGap": 12,
+        "width": 768
+      },
+      "score": 472.890625
+    }
+  ],
+  "winner": "all",
+  "networkRequests": 0,
+  "finalQuality": {
+    "header": 12,
+    "hero": 0,
+    "gap": 12,
+    "artWidth": 256,
+    "artHeight": 256,
+    "artFit": "contain",
+    "artRadius": 0,
+    "research": 100,
+    "filteredWidth": 720,
+    "sectionWidth": 720,
+    "filteredLeft": 0,
+    "quote": 0,
+    "labelGap": 6,
+    "actionGap": 12,
+    "width": 768
+  },
+  "final": {
+    "pass": true,
+    "failed": [],
+    "worstMobile": 766.89,
+    "minContrast": 9.749,
+    "maxOverflow": 0,
+    "minTarget": 44
+  },
+  "extra": {
+    "pass": true,
+    "failed": [],
+    "worstMobile": 668.2,
+    "minContrast": 9.749,
+    "maxOverflow": 0,
+    "minTarget": 44
+  },
+  "championSha": "ba2bfffdc18e05d748266983f1667087c29ca3f0859db8e6251f9ec2243c6bbd",
+  "screenshots": [
+    {
+      "path": "before-home-390.png",
+      "sha256": "04c05aefbeb543bea5b41f6d8a1fda4aa74ff12dfd3563ea4f6d142c22566bef",
+      "bytes": 58450
+    },
+    {
+      "path": "after-home-390.png",
+      "sha256": "04c05aefbeb543bea5b41f6d8a1fda4aa74ff12dfd3563ea4f6d142c22566bef",
+      "bytes": 58450
+    },
+    {
+      "path": "before-home-768.png",
+      "sha256": "f87a70560cacd92420e6aa97b89017c311a0035a6363660017189972a9edbeb5",
+      "bytes": 73691
+    },
+    {
+      "path": "after-home-768.png",
+      "sha256": "3c46da66d019ac644a6a047f949143bb380c9def46f8ccb4e1c554ff0ce2189a",
+      "bytes": 73036
+    },
+    {
+      "path": "before-home-1440.png",
+      "sha256": "159f56e21ad0024e5ab375d3c30e6fcc1a444f65366a44a92626575418c9f487",
+      "bytes": 71232
+    },
+    {
+      "path": "after-home-1440.png",
+      "sha256": "159f56e21ad0024e5ab375d3c30e6fcc1a444f65366a44a92626575418c9f487",
+      "bytes": 71232
+    },
+    {
+      "path": "before-research-390.png",
+      "sha256": "6fd97afbe11076ba540d37ad7b33dcaaa20ae6913c44250310735f73e9eb588d",
+      "bytes": 48155
+    },
+    {
+      "path": "after-research-390.png",
+      "sha256": "6fd97afbe11076ba540d37ad7b33dcaaa20ae6913c44250310735f73e9eb588d",
+      "bytes": 48155
+    },
+    {
+      "path": "before-research-768.png",
+      "sha256": "cde2b19697bc8ed42d08932533ee16160244c40c6f76e7c88ede55fea7de50cf",
+      "bytes": 49726
+    },
+    {
+      "path": "after-research-768.png",
+      "sha256": "a30a0e5baf638c69268dc8634517413135433d36c7dad314ffa81c61159fe856",
+      "bytes": 49714
+    },
+    {
+      "path": "before-research-1440.png",
+      "sha256": "5914914eb5dad847e7bbe878b1918ee6a0d5dbbd79cda86a09a97b9d82ebc043",
+      "bytes": 50829
+    },
+    {
+      "path": "after-research-1440.png",
+      "sha256": "5914914eb5dad847e7bbe878b1918ee6a0d5dbbd79cda86a09a97b9d82ebc043",
+      "bytes": 50829
+    },
+    {
+      "path": "before-quote-390.png",
+      "sha256": "d4dbe3ef679319136b364fde000b1e1f3e6bc110a73b2ca6e41dcaf2bd3f0801",
+      "bytes": 42300
+    },
+    {
+      "path": "after-quote-390.png",
+      "sha256": "d4dbe3ef679319136b364fde000b1e1f3e6bc110a73b2ca6e41dcaf2bd3f0801",
+      "bytes": 42300
+    },
+    {
+      "path": "before-quote-768.png",
+      "sha256": "d5b619d5be215ffc11b7cf896bd879e9430c846fae71b5d869cca1846e343c48",
+      "bytes": 45342
+    },
+    {
+      "path": "after-quote-768.png",
+      "sha256": "115824ef712e21e2e05d4957a3d622502ae66232003fcadc095a6e2e77525071",
+      "bytes": 44851
+    },
+    {
+      "path": "before-quote-1440.png",
+      "sha256": "656f5560a9956ca0cb4e0e5032b0747773d68bc22f46fddac633b9e469aa53d5",
+      "bytes": 45815
+    },
+    {
+      "path": "after-quote-1440.png",
+      "sha256": "656f5560a9956ca0cb4e0e5032b0747773d68bc22f46fddac633b9e469aa53d5",
+      "bytes": 45815
+    }
+  ]
+}

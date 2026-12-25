@@ -1,0 +1,355 @@
+{
+  "teacher_checkpoint_sha256": "6283fb56115887e94f116c4ee466210d65c328b6c4e03137c5150f39cfa2bc18",
+  "learner_checkpoint_sha256": "f44abf5f5316212319b29ec4b4dd5a94c5402cb421235d035180d81ddb1373e9",
+  "learner_raw_weights_sha256": "1b75fbd6af020e0920b67a360ea20ded03379dba42b2d648851a69c746fcabd9",
+  "registry_sha256": "f35d7e2bec33932458294112e9831489d51705fa9934e4658c2dfd557b267f8f",
+  "registry_frozen_commit": "d396b5c7fe341d46e953fb64e8a56aeba4cac732",
+  "measured_state": [
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    1.0,
+    0.8921721638745791,
+    0.7407141562692253,
+    0.994068336906977,
+    0.9549301267972987,
+    0.05976017068664867,
+    0.13937974136007708,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.125,
+    0.125,
+    0.0,
+    0.0,
+    0.0,
+    0.125,
+    0.0,
+    0.125,
+    0.125,
+    0.0,
+    0.125,
+    0.25,
+    1.0,
+    1.0
+  ],
+  "actual_native_acceptance_flags": [
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    1.0
+  ],
+  "actual_native_fraction": 0.3333333333333333,
+  "all_course_scores": [
+    {
+      "course_id": 0,
+      "family": "weaken",
+      "predicted_mean_native_acceptance": 0.3341406036776718,
+      "predicted_per_calibration_acceptance": [
+        0.9050122437268093,
+        0.04398380795856855,
+        0.08819642274347693,
+        0.8362150769516995,
+        0.09710816660593487,
+        0.034327904079541685
+      ]
+    },
+    {
+      "course_id": 6,
+      "family": "quantified_weaken",
+      "predicted_mean_native_acceptance": 0.31150440729715373,
+      "predicted_per_calibration_acceptance": [
+        0.08124315216015868,
+        0.06432567468640892,
+        0.9782003066206655,
+        0.02343159698134578,
+        0.5318287643788271,
+        0.18999694895551672
+      ]
+    },
+    {
+      "course_id": 17,
+      "family": "dirichlet_covariance_transfer",
+      "predicted_mean_native_acceptance": 0.2811744920025052,
+      "predicted_per_calibration_acceptance": [
+        0.03334743548398056,
+        0.11251378265753711,
+        0.23620699950801127,
+        0.4942096876068058,
+        0.22370489033656776,
+        0.587064156422129
+      ]
+    },
+    {
+      "course_id": 2,
+      "family": "relative",
+      "predicted_mean_native_acceptance": 0.24627604003223189,
+      "predicted_per_calibration_acceptance": [
+        0.017656432709054436,
+        0.9602223450965948,
+        0.03197766976866265,
+        0.32335335706702345,
+        0.07862173972332241,
+        0.0658246958287333
+      ]
+    },
+    {
+      "course_id": 8,
+      "family": "quantified_relative",
+      "predicted_mean_native_acceptance": 0.19370212606706896,
+      "predicted_per_calibration_acceptance": [
+        0.056730678855002784,
+        0.032426152432811266,
+        0.003980476065768955,
+        0.9833857938964932,
+        0.06078101606924633,
+        0.024908639083091207
+      ]
+    },
+    {
+      "course_id": 14,
+      "family": "spectral_power",
+      "predicted_mean_native_acceptance": 0.19179949586774944,
+      "predicted_per_calibration_acceptance": [
+        0.006210291956929329,
+        0.01604952120442117,
+        0.07294887435079812,
+        0.07886891873953296,
+        0.9574549530060855,
+        0.01926441594872941
+      ]
+    },
+    {
+      "course_id": 3,
+      "family": "obstruction",
+      "predicted_mean_native_acceptance": 0.09854414999178958,
+      "predicted_per_calibration_acceptance": [
+        0.01973700460617169,
+        0.02544859787665887,
+        0.09762019558151709,
+        0.06641297054209071,
+        0.36646479253836833,
+        0.015581338805930827
+      ]
+    },
+    {
+      "course_id": 9,
+      "family": "quantified_obstruction",
+      "predicted_mean_native_acceptance": 0.0951991753844788,
+      "predicted_per_calibration_acceptance": [
+        0.01298120392694756,
+        0.019441647585594326,
+        0.05722871070440563,
+        0.07702418649708483,
+        0.3945242362899503,
+        0.00999506730289023
+      ]
+    },
+    {
+      "course_id": 13,
+      "family": "mediator_ratio",
+      "predicted_mean_native_acceptance": 0.09438409469081072,
+      "predicted_per_calibration_acceptance": [
+        0.012179998985066026,
+        0.017816644445664755,
+        0.0101736497778539,
+        0.45345419256485425,
+        0.06432396131374879,
+        0.008356121057676542
+      ]
+    },
+    {
+      "course_id": 4,
+      "family": "normalization",
+      "predicted_mean_native_acceptance": 0.0640424706677602,
+      "predicted_per_calibration_acceptance": [
+        0.022477303025876347,
+        0.018363597620977862,
+        0.055742283570478904,
+        0.09626988104211227,
+        0.18000229594802442,
+        0.011399462799091384
+      ]
+    },
+    {
+      "course_id": 1,
+      "family": "minorization",
+      "predicted_mean_native_acceptance": 0.05382478816519312,
+      "predicted_per_calibration_acceptance": [
+        0.01709961679836451,
+        0.020715974695633833,
+        0.08180776543090709,
+        0.08501262136236501,
+        0.10634626427563555,
+        0.011966486428252732
+      ]
+    },
+    {
+      "course_id": 11,
+      "family": "twohop",
+      "predicted_mean_native_acceptance": 0.04622872891131107,
+      "predicted_per_calibration_acceptance": [
+        0.009592826444860359,
+        0.016895682321574006,
+        0.01311592235990514,
+        0.11357932507467798,
+        0.11968323713287861,
+        0.004505380133970317
+      ]
+    },
+    {
+      "course_id": 15,
+      "family": "spectral_eigenweight_sum",
+      "predicted_mean_native_acceptance": 0.036901263781222285,
+      "predicted_per_calibration_acceptance": [
+        0.008491329953499032,
+        0.014517096082552325,
+        0.01983238012374055,
+        0.08629342897942592,
+        0.08482568558498582,
+        0.00744766196313007
+      ]
+    },
+    {
+      "course_id": 12,
+      "family": "finite_sum",
+      "predicted_mean_native_acceptance": 0.034205399204405164,
+      "predicted_per_calibration_acceptance": [
+        0.012676607678107717,
+        0.018241561347002933,
+        0.031475848199919325,
+        0.050574210571413834,
+        0.08661575080245523,
+        0.005648416627531943
+      ]
+    },
+    {
+      "course_id": 7,
+      "family": "quantified_minorization",
+      "predicted_mean_native_acceptance": 0.032067760419607794,
+      "predicted_per_calibration_acceptance": [
+        0.009271936232258755,
+        0.017086953574488025,
+        0.032465346346955345,
+        0.056317541371557686,
+        0.06894124278464457,
+        0.008323542207742398
+      ]
+    },
+    {
+      "course_id": 5,
+      "family": "absorption",
+      "predicted_mean_native_acceptance": 0.030238802645964253,
+      "predicted_per_calibration_acceptance": [
+        0.010651885313353641,
+        0.0104274410848527,
+        0.03594444339009255,
+        0.03870001946837543,
+        0.07952908267996707,
+        0.006179943939144115
+      ]
+    },
+    {
+      "course_id": 16,
+      "family": "multiscale_relative",
+      "predicted_mean_native_acceptance": 0.024398029859336267,
+      "predicted_per_calibration_acceptance": [
+        0.008221456007189702,
+        0.010389553485114396,
+        0.034127812514876385,
+        0.03875002946593968,
+        0.04912189591738067,
+        0.005777431765516772
+      ]
+    },
+    {
+      "course_id": 10,
+      "family": "quantified_normalization",
+      "predicted_mean_native_acceptance": 0.015278183443440202,
+      "predicted_per_calibration_acceptance": [
+        0.010633349189146536,
+        0.010476613741566864,
+        0.010455024209458678,
+        0.04729991408447076,
+        0.010257564731762673,
+        0.0025466347042356926
+      ]
+    }
+  ],
+  "ranked_open_problems": [
+    {
+      "problem_id": "R-FORCE-AT",
+      "problem_statement": "For actual fixed-pin gauge-averaged Wilson exterior \u03c1\u0304_V, prove |Cov_{\u03c1\u0304_V}(a_U,b_W)| \u2264 C_L (1+|U|)^p (1+|W|)^p (1+d_coarse(U,W))^(\u2212s) ||a_U||\u221e ||b_W||\u221e for bounded gauge-invariant marks on local coarse path-star tube networks U,W, fixed p and s>3, C_L independent of volume and retained V, with C_L B\u00b2 \u03b5^(g0\u22122)=o(1). Or give an exact direct covariance bound of comparable strength on the actual collective gauge-mean score.",
+      "score": 0.2811744920025052,
+      "proxy_course_scores": [
+        {
+          "id": 12,
+          "family": "finite_sum",
+          "predicted_mean_native_acceptance": 0.034205399204405164
+        },
+        {
+          "id": 17,
+          "family": "dirichlet_covariance_transfer",
+          "predicted_mean_native_acceptance": 0.2811744920025052
+        }
+      ]
+    },
+    {
+      "problem_id": "R-MARKED-TRANSPORT",
+      "problem_statement": "Actual weak-coupling matching-scale normalized marked source transport and double-source localization, including generated interactions and large fields. No unmarked RG inference.",
+      "score": 0.19179949586774944,
+      "proxy_course_scores": [
+        {
+          "id": 14,
+          "family": "spectral_power",
+          "predicted_mean_native_acceptance": 0.19179949586774944
+        },
+        {
+          "id": 16,
+          "family": "multiscale_relative",
+          "predicted_mean_native_acceptance": 0.024398029859336267
+        }
+      ]
+    },
+    {
+      "problem_id": "R-THICK-RECOVERY",
+      "problem_statement": "Reduced gauge-invariant thick observation must detect actual full low states uniformly in cutoff/volume, retaining winding sectors; finite full mesh already huge.",
+      "score": 0.09438409469081072,
+      "proxy_course_scores": [
+        {
+          "id": 13,
+          "family": "mediator_ratio",
+          "predicted_mean_native_acceptance": 0.09438409469081072
+        }
+      ]
+    },
+    {
+      "problem_id": "R-HIDDEN-CENTER",
+      "problem_statement": "Actual full periodic center/winding hidden sectors need independent low-mode detection or positive physical threshold. Twist trace identity alone insufficient.",
+      "score": 0.036901263781222285,
+      "proxy_course_scores": [
+        {
+          "id": 15,
+          "family": "spectral_eigenweight_sum",
+          "predicted_mean_native_acceptance": 0.036901263781222285
+        }
+      ]
+    }
+  ],
+  "machine_directive": {
+    "problem_id": "R-FORCE-AT",
+    "problem_statement": "For actual fixed-pin gauge-averaged Wilson exterior \u03c1\u0304_V, prove |Cov_{\u03c1\u0304_V}(a_U,b_W)| \u2264 C_L (1+|U|)^p (1+|W|)^p (1+d_coarse(U,W))^(\u2212s) ||a_U||\u221e ||b_W||\u221e for bounded gauge-invariant marks on local coarse path-star tube networks U,W, fixed p and s>3, C_L independent of volume and retained V, with C_L B\u00b2 \u03b5^(g0\u22122)=o(1). Or give an exact direct covariance bound of comparable strength on the actual collective gauge-mean score.",
+    "scope": "Independently choose and test any rigorous method for this exact open problem. Return proof, exact obstruction, or explicitly unresolved result; preserve true physical Wilson law, physical time, gauge quotient, normalization, and assumptions. No proof tactic, intermediate lemma or answer prescribed. No mass-gap claim without independent verification."
+  },
+  "max_abs_prediction_change_vs_previous": 0.0,
+  "learner_state_changed": false,
+  "negative_predicted_proxy_gain": -0.0521588413308281,
+  "score_scope": "Exact fixed conditional curriculum native-acceptance proxy; not probability of physical proof. Owner permits highest compatible problem despite negative expected native gain; no post-inference technique assignment."
+}

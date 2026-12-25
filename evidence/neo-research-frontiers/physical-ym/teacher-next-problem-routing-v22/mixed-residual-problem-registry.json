@@ -1,0 +1,53 @@
+{
+  "version": 23,
+  "scope": "All four v21 scoped independent audits passed. New FORCE is actual mixed parallel/transverse Wilson residual dissipation with collective transverse-invariant and retained matrix-noise control; actual finite private transverse gain is not a proof for G itself or repeated closure. No new native feedback or training.",
+  "prior_registry_commit": "4f3b22b0709e5d35d8f6260a5d2f0a53d1e81907",
+  "original_red_target_registry_commit": "30abe2f318a81ff5d610c79ac3de74abaf3125cb",
+  "teacher_checkpoint_sha256": "6283fb56115887e94f116c4ee466210d65c328b6c4e03137c5150f39cfa2bc18",
+  "learner_checkpoint_sha256": "f44abf5f5316212319b29ec4b4dd5a94c5402cb421235d035180d81ddb1373e9",
+  "learner_state_source_commit": "2cd361dcab8f9048ff0757e708a8ef9351de2509",
+  "state_rule": "Latest observed after-course6 actual learner state (2/6 confirmed), exact saved clone checkpoint and state record. No additional learner updates or manual score adjustment.",
+  "decision": "Evaluate existing teacher all 18 course scores on exact updated measured state, group the six frozen eligible course IDs by their mapped problem. Problem score = max mean predicted native calibration acceptance of its eligible courses. Select highest-scored open problem; ties lexicographic packet ID. No positive-improvement gate per owner's correction. These scores are conditional learner proxy scores, not chances of solving physical problems. Issue exact actual_red problem statement ONLY, no technique or proof body.",
+  "problems": [
+    {
+      "id": "R-THICK-RECOVERY",
+      "statement": "Reduced gauge-invariant thick observation must detect actual full low states uniformly in cutoff/volume, retaining winding sectors; finite full mesh already huge.",
+      "eligible_course_ids": [
+        13
+      ]
+    },
+    {
+      "id": "R-FORCE-AT",
+      "statement": "For actual unpinned stationary weak-coupling SU(2) Wilson raw μ_β, fixed finite even dyadic spatial periods ≥4 and original Euclidean-time stationary limit, sufficiently large β, real 0<|h|≤r (h=0 trivial), use the exact canonical r₅=E_{f₀}E_gE_fE_iE_e F_i, F_i=M_i(h)−E_μ M_i(h), e=x+ν, f=x+ν+ρ, g=x+ν+ρ+σ, f₀=x−ν of the parallel raw i-direction links. Do not serialize separate alternative sixth/clean eighth branches. Prove a noncircular quantitative **averaged dissipation and cumulative correction stability of the actual evolving mixed parallel/transverse residual**, including the genuinely collective transverse contribution missed by parallel-only refreshes. For the allowed time-directed source specialization, let 𝒢=σ(all spatial-direction raw links) and G=E_μ[F_i|𝒢], computed under the exact finite time-layer conditional π_T given actual two spatial sheets, not a flat or independent exterior. All temporal-only conditional projections preserve G; a genuine nonconstant G is already proved on each fixed finite spatial torus for sufficiently large β depending on geometry, with a very small volume/cutoff-dependent floor and conditional-centered sweep contraction only. More generally the verified scaled parallel transported representation r_k/γ=tilde Φ_k+Z_k+ε_k, γ=25h²/(108β), Φ_k=||Σ c_πR_π q_end||²/2 (sum c_π=0), retains actual centered transverse-only matrix field Z_k=Σ_b Σ_{y∈b}(||A_y||_F²−E_μ||A_y||_F²)/(12β) from prior genuine parity updates and cumulative true O_r(β^-2(1+k)^3) error. Those actual path matrices, conditional means/covariances and retained fields change under transverse raw updates. The accepted finite preparatory update y=x+ρ on exact r₅ then a private transverse raw link proves a true additional full-residual fractional gain and separate noise-only innovation at a different link, but does not establish loss for G itself or a closed repeated mixed residual family. Starting with exact r₅ or its own verified preparatory/private-link successor, construct quantitative genuine local or controlled finite-block conditional projections with growing support and actual averaged norm decreases, treating the collective G (in the time-directed finite-layer specialization, without supposing that a global layer mean is local) and/or exact retained transverse contribution Z and interactions with conditional-centered residual. Derive an explicit sufficient lower bound or quantitative aggregate for the evolving total true L² energy loss and compatible cumulative error/support/cutoff/volume/winding control at expanding scales toward ||r_R||₂²≤A_L(1+R/L)^(−q), q>3; a genuine bound for transverse component itself may be used only with its coupling/cross terms to the full residual controlled. If a mixed-direction closed family is proposed, account for actual transformed path matrices, changed transverse noise, and exact true conditional dependence; do not assume prior private link remains private or reapply a fixed-axis invariant as a new independent gain. No assumed independence of exterior, flat transports, unknown whole-shell conditional mean/inverse or global auxiliary gap. A finite positive full residual or noise-only gain, finite-volume Doeblin constant, summable parallel fractions or scalar path diffusion alone do not imply a physical-scale norm rate. The time-directed finite-layer obstruction is not a general Wilson nondecay theorem or proof for spatial-directed infinite-time transverse geometry.",
+      "eligible_course_ids": [
+        12,
+        17
+      ],
+      "remaining_target_scope": "v21 signed dipole actual parity loss c_r |h|⁴β^-4 (1+k)^-5 and relative bound on canonical r5 plus parity cleanup, same-endpoint actual Gram rank-three trace lower or common-root moment alternative, no scalar pointwise floor. Count shared result once; full centered perturbative error through k≤β^(1/6−δ) (6caf8c56), retained transverse-only noise exact under parallel updates gives cubic error through k≤β^(2/11−δ), nonwrapping periods N_min>2(D0+k+O(1)) (e9eb35e); loss fractions summable and error not physical scale. Actual time-directed finite time-layer conditional given spatial links has invariant G, nonconstant (center seam vs flat conditional means) with ||G||²≥exp(−24βM)(c₂d³)^(2M)g*²h⁴/(16β²), M=6V, d=c_rg*/(β²V), g*=sin²(π/Nν)/(4+2cos(π/Nν)), sufficiently large β depending fixed volume/eigenvalue separation. Full temporal sweep α=e^(−18βV) contracts only ||r−G||², not G (c3afd742), no uniform rate or infinite-time transverse-axis conclusion. True finite transverse update after E_{x+ρ}r₅: private bond between νρσ and νρ2σ on one sheet occurs once in νρσσ path c*=1/216; actual conditional affine loss ||Q_l r^+||₂≥c_r|h|²β^-2 by exact unique occurrence, true vMF variance and L² alignment/error; separate retained noise N_y=(2ad/(3β))centered(P_+P_−), a=−31/180,d=1/36, has noise-only innovation at distinct square edge, not full residual there or G-only loss (21177c4). Mixed transverse updates alter matrix paths and noise; no repeated closure/collective quantitative bound. Exact immutable canonical r5, its own demonstrated y/private successor if desired, not serial branch mixing. Inherent true v9 cutoff budget remains ||r_R||²≤A_L(1+R/L)^(-q), q>3, integer m>6/(q−3), C_m β^(−8/(m+2))(C A_L)^(m/(m+2))≤4K_L⁴, C_0K_Lδ≤1/2, K_L²B²ε^(g0−2)=o(1). Separate actual finite-time localized Poisson/source-specific auxiliary low-weight alternative d23c0094 is not independently ranked. No new physical q>3, CT, hidden recovery, continuum or mass gap. Native feedback2/6 unchanged."
+    },
+    {
+      "id": "R-MARKED-TRANSPORT",
+      "statement": "Actual weak-coupling matching-scale normalized marked source transport and double-source localization, including generated interactions and large fields. No unmarked RG inference.",
+      "eligible_course_ids": [
+        14,
+        16
+      ]
+    },
+    {
+      "id": "R-HIDDEN-CENTER",
+      "statement": "Actual full periodic center/winding hidden sectors need independent low-mode detection or positive physical threshold. Twist trace identity alone insufficient.",
+      "eligible_course_ids": [
+        15
+      ]
+    }
+  ],
+  "prior_problem_registry_commit": "c08486977730dae71d98ffd5ae4d0a15b64a230e",
+  "accepted_partial_proof_refs": [
+    "6caf8c56eb71e3a3fe934ba738cb2a3b906f07c6",
+    "e9eb35e50b60df6941d080af903b80011e20115a",
+    "c3afd74276b03298751a7a52144c7b866d0426c7",
+    "21177c4892baa91574ae5400f5d1158f36eebe6b"
+  ],
+  "problem_statement_provenance": "Signed dipole averaged true parity loss review 6caf8c56; same loss with retained transverse noise and cubic depth e9eb35e; nonconstant exact actual finite time-layer conditional invariant and finite-volume contraction c3afd742; actual finite private transverse raw link full residual innovation, separately noise-only innovation and no proof on G itself 21177c4.",
+  "diagnostic_only": "b479f4eab21702a9279c01ead01aa636da2a182c: 1M indexed finite arithmetic diagnostics, 260664 bounds hold/739336 designed counterexamples, 100 holdouts, zero model updates and zero native Lean proof labels; not measured learner feedback."
+}

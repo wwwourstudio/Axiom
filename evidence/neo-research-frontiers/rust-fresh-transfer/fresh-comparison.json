@@ -1,0 +1,563 @@
+{
+  "rows": [
+    {
+      "group": "before",
+      "id": 0,
+      "expected": "unique",
+      "q": "Canonicalize an unsorted collection into ascending distinct values.",
+      "cases": [
+        [
+          "14 2 14 -5 2 0",
+          "-5 0 2 14"
+        ]
+      ],
+      "chosen": "unique",
+      "code": "fn solve(input: &str) -> String { use std::collections::BTreeSet; let xs: BTreeSet<i64> = input.split_whitespace().map(|x| x.parse().unwrap()).collect(); xs.iter().map(|x|x.to_string()).collect::<Vec<_>>().join(\" \") }"
+    },
+    {
+      "group": "before",
+      "id": 1,
+      "expected": "count",
+      "q": "Report a histogram keyed by each observed integer, with repetition counts.",
+      "cases": [
+        [
+          "7 -2 7 4 -2 -2",
+          "-2:3 4:1 7:2"
+        ]
+      ],
+      "chosen": "count",
+      "code": "fn solve(input: &str) -> String { use std::collections::BTreeMap; let mut m = BTreeMap::<i64,usize>::new(); for x in input.split_whitespace().map(|x|x.parse::<i64>().unwrap()) { *m.entry(x).or_default() += 1; } m.iter().map(|(k,v)|format!(\"{k}:{v}\")).collect::<Vec<_>>().join(\" \") }"
+    },
+    {
+      "group": "before",
+      "id": 2,
+      "expected": "second",
+      "q": "Find the runner-up maximum, disregarding repeated copies of the maximum.",
+      "cases": [
+        [
+          "100 100 -4 32 32",
+          "32"
+        ]
+      ],
+      "chosen": "second",
+      "code": "fn solve(input: &str) -> String { use std::collections::BTreeSet; let xs: BTreeSet<i64> = input.split_whitespace().map(|x|x.parse().unwrap()).collect(); xs.iter().rev().nth(1).map(|x|x.to_string()).unwrap_or_else(||\"none\".into()) }"
+    },
+    {
+      "group": "before",
+      "id": 3,
+      "expected": "even",
+      "q": "Add together all elements divisible by two and ignore the others.",
+      "cases": [
+        [
+          "-8 -3 12 5 6",
+          "10"
+        ]
+      ],
+      "chosen": "even",
+      "code": "fn solve(input: &str) -> String { input.split_whitespace().map(|x|x.parse::<i64>().unwrap()).filter(|x|x%2==0).sum::<i64>().to_string() }"
+    },
+    {
+      "group": "before",
+      "id": 4,
+      "expected": "median",
+      "q": "Compute the middle order statistic of a numeric sample; average the middle pair if needed.",
+      "cases": [
+        [
+          "20 -6 3 7",
+          "5"
+        ],
+        [
+          "-4 -1",
+          "-2.5"
+        ]
+      ],
+      "chosen": "median",
+      "code": "fn solve(input: &str) -> String { let mut v:Vec<i64>=input.split_whitespace().map(|x|x.parse().unwrap()).collect(); v.sort_unstable(); let n=v.len(); if n==0{return \"none\".into()} if n%2==1 {v[n/2].to_string()} else {let z=(v[n/2-1] as i128+v[n/2] as i128); if z%2==0 {(z/2).to_string()} else {format!(\"{:.1}\",z as f64/2.0)}} }"
+    },
+    {
+      "group": "before",
+      "id": 5,
+      "expected": "reverse",
+      "q": "Produce a new Unicode string with characters in the opposite order.",
+      "cases": [
+        [
+          "🌱éRust",
+          "tsuRé🌱"
+        ]
+      ],
+      "chosen": "reverse",
+      "code": "fn solve(input: &str) -> String { input.chars().rev().collect() }"
+    },
+    {
+      "group": "before",
+      "id": 6,
+      "expected": "palindrome",
+      "q": "Does a text read identically in both directions? Give a Boolean answer.",
+      "cases": [
+        [
+          "été",
+          "true"
+        ],
+        [
+          "rustacean",
+          "false"
+        ]
+      ],
+      "chosen": "palindrome",
+      "code": "fn solve(input: &str) -> String { (input.chars().eq(input.chars().rev())).to_string() }"
+    },
+    {
+      "group": "before",
+      "id": 7,
+      "expected": "graph",
+      "q": "Determine the least total edge weight along a route between two graph vertices.",
+      "cases": [
+        [
+          "X,Z|X-Y=2 Y-Z=8 X-W=3 W-Z=1 X-Z=12",
+          "X-W-Z:4"
+        ]
+      ],
+      "chosen": "second",
+      "code": "fn solve(input: &str) -> String { use std::collections::BTreeSet; let xs: BTreeSet<i64> = input.split_whitespace().map(|x|x.parse().unwrap()).collect(); xs.iter().rev().nth(1).map(|x|x.to_string()).unwrap_or_else(||\"none\".into()) }"
+    },
+    {
+      "group": "before",
+      "id": 8,
+      "expected": "fib",
+      "q": "List the first n terms of the recurrence starting 0, 1 and adding the preceding pair.",
+      "cases": [
+        [
+          "8",
+          "0 1 1 2 3 5 8 13"
+        ]
+      ],
+      "chosen": "second",
+      "code": "fn solve(input: &str) -> String { use std::collections::BTreeSet; let xs: BTreeSet<i64> = input.split_whitespace().map(|x|x.parse().unwrap()).collect(); xs.iter().rev().nth(1).map(|x|x.to_string()).unwrap_or_else(||\"none\".into()) }"
+    },
+    {
+      "group": "before",
+      "id": 9,
+      "expected": "merge",
+      "q": "Combine two increasing sequences without losing repeated occurrences.",
+      "cases": [
+        [
+          "-10 3 9|3 4 9 11",
+          "-10 3 3 4 9 9 11"
+        ]
+      ],
+      "chosen": "count",
+      "code": "fn solve(input: &str) -> String { use std::collections::BTreeMap; let mut m = BTreeMap::<i64,usize>::new(); for x in input.split_whitespace().map(|x|x.parse::<i64>().unwrap()) { *m.entry(x).or_default() += 1; } m.iter().map(|(k,v)|format!(\"{k}:{v}\")).collect::<Vec<_>>().join(\" \") }"
+    },
+    {
+      "group": "before",
+      "id": 10,
+      "expected": "topological",
+      "q": "Order jobs so every prerequisite comes before its dependents; signal a directed cycle.",
+      "cases": [
+        [
+          "W>X W>Y Y>Z X>Z",
+          "W X Y Z"
+        ],
+        [
+          "Q>R R>S S>Q",
+          "cycle"
+        ]
+      ],
+      "chosen": "second",
+      "code": "fn solve(input: &str) -> String { use std::collections::BTreeSet; let xs: BTreeSet<i64> = input.split_whitespace().map(|x|x.parse().unwrap()).collect(); xs.iter().rev().nth(1).map(|x|x.to_string()).unwrap_or_else(||\"none\".into()) }"
+    },
+    {
+      "group": "before",
+      "id": 11,
+      "expected": "balanced",
+      "q": "Verify that all closing delimiters correspond to the most recent unmatched opening delimiter.",
+      "cases": [
+        [
+          "{[()()]()}",
+          "true"
+        ],
+        [
+          "{[(])}",
+          "false"
+        ]
+      ],
+      "chosen": "palindrome",
+      "code": "fn solve(input: &str) -> String { (input.chars().eq(input.chars().rev())).to_string() }"
+    },
+    {
+      "group": "before",
+      "id": 12,
+      "expected": "lru",
+      "q": "Simulate a bounded key-value store that evicts the least recently accessed entry.",
+      "cases": [
+        [
+          "cap=2;put x 7;put y 8;get x;put z 9;get y;get x;get z",
+          "7 none 7 9"
+        ]
+      ],
+      "chosen": "median",
+      "code": "fn solve(input: &str) -> String { let mut v:Vec<i64>=input.split_whitespace().map(|x|x.parse().unwrap()).collect(); v.sort_unstable(); let n=v.len(); if n==0{return \"none\".into()} if n%2==1 {v[n/2].to_string()} else {let z=(v[n/2-1] as i128+v[n/2] as i128); if z%2==0 {(z/2).to_string()} else {format!(\"{:.1}\",z as f64/2.0)}} }"
+    },
+    {
+      "group": "before",
+      "id": 13,
+      "expected": "longest",
+      "q": "Determine the maximum length of a contiguous segment containing distinct Unicode symbols.",
+      "cases": [
+        [
+          "aé東aé",
+          "3"
+        ],
+        [
+          "abcaef",
+          "5"
+        ]
+      ],
+      "chosen": "second",
+      "code": "fn solve(input: &str) -> String { use std::collections::BTreeSet; let xs: BTreeSet<i64> = input.split_whitespace().map(|x|x.parse().unwrap()).collect(); xs.iter().rev().nth(1).map(|x|x.to_string()).unwrap_or_else(||\"none\".into()) }"
+    },
+    {
+      "group": "before",
+      "id": 14,
+      "expected": "two_sum",
+      "q": "Find positions of a pair of distinct array elements totaling a specified target.",
+      "cases": [
+        [
+          "-1|8 -6 5 -9",
+          "0 3"
+        ]
+      ],
+      "chosen": "second",
+      "code": "fn solve(input: &str) -> String { use std::collections::BTreeSet; let xs: BTreeSet<i64> = input.split_whitespace().map(|x|x.parse().unwrap()).collect(); xs.iter().rev().nth(1).map(|x|x.to_string()).unwrap_or_else(||\"none\".into()) }"
+    },
+    {
+      "group": "before",
+      "id": 15,
+      "expected": "rle",
+      "q": "Encode each consecutive run of equal characters by its symbol followed by its multiplicity.",
+      "cases": [
+        [
+          "éééxxé",
+          "é3x2é1"
+        ]
+      ],
+      "chosen": "palindrome",
+      "code": "fn solve(input: &str) -> String { (input.chars().eq(input.chars().rev())).to_string() }"
+    },
+    {
+      "group": "before",
+      "id": 16,
+      "expected": "intervals",
+      "q": "Consolidate intersecting closed numerical ranges into nonoverlapping intervals.",
+      "cases": [
+        [
+          "4-9 1-5 13-15 15-18",
+          "1-9 13-18"
+        ]
+      ],
+      "chosen": "palindrome",
+      "code": "fn solve(input: &str) -> String { (input.chars().eq(input.chars().rev())).to_string() }"
+    },
+    {
+      "group": "before",
+      "id": 17,
+      "expected": "edit_distance",
+      "q": "Find the minimum number of single-character insertions, removals and replacements to transform one text into another.",
+      "cases": [
+        [
+          "flaw|lawn",
+          "2"
+        ],
+        [
+          "é|e",
+          "1"
+        ]
+      ],
+      "chosen": "palindrome",
+      "code": "fn solve(input: &str) -> String { (input.chars().eq(input.chars().rev())).to_string() }"
+    },
+    {
+      "group": "after",
+      "id": 0,
+      "expected": "unique",
+      "q": "Canonicalize an unsorted collection into ascending distinct values.",
+      "cases": [
+        [
+          "14 2 14 -5 2 0",
+          "-5 0 2 14"
+        ]
+      ],
+      "chosen": "unique",
+      "code": "fn solve(input: &str) -> String { use std::collections::BTreeSet; let xs: BTreeSet<i64> = input.split_whitespace().map(|x| x.parse().unwrap()).collect(); xs.iter().map(|x|x.to_string()).collect::<Vec<_>>().join(\" \") }"
+    },
+    {
+      "group": "after",
+      "id": 1,
+      "expected": "count",
+      "q": "Report a histogram keyed by each observed integer, with repetition counts.",
+      "cases": [
+        [
+          "7 -2 7 4 -2 -2",
+          "-2:3 4:1 7:2"
+        ]
+      ],
+      "chosen": "rle",
+      "code": "fn solve(s:&str)->String{let mut it=s.chars().peekable();let mut out=String::new();while let Some(c)=it.next(){let mut n=1;while it.peek()==Some(&c){it.next();n+=1;}out.push(c);out.push_str(&n.to_string());}out}"
+    },
+    {
+      "group": "after",
+      "id": 2,
+      "expected": "second",
+      "q": "Find the runner-up maximum, disregarding repeated copies of the maximum.",
+      "cases": [
+        [
+          "100 100 -4 32 32",
+          "32"
+        ]
+      ],
+      "chosen": "second",
+      "code": "fn solve(input: &str) -> String { use std::collections::BTreeSet; let xs: BTreeSet<i64> = input.split_whitespace().map(|x|x.parse().unwrap()).collect(); xs.iter().rev().nth(1).map(|x|x.to_string()).unwrap_or_else(||\"none\".into()) }"
+    },
+    {
+      "group": "after",
+      "id": 3,
+      "expected": "even",
+      "q": "Add together all elements divisible by two and ignore the others.",
+      "cases": [
+        [
+          "-8 -3 12 5 6",
+          "10"
+        ]
+      ],
+      "chosen": "reverse",
+      "code": "fn solve(input: &str) -> String { input.chars().rev().collect() }"
+    },
+    {
+      "group": "after",
+      "id": 4,
+      "expected": "median",
+      "q": "Compute the middle order statistic of a numeric sample; average the middle pair if needed.",
+      "cases": [
+        [
+          "20 -6 3 7",
+          "5"
+        ],
+        [
+          "-4 -1",
+          "-2.5"
+        ]
+      ],
+      "chosen": "median",
+      "code": "fn solve(input: &str) -> String { let mut v:Vec<i64>=input.split_whitespace().map(|x|x.parse().unwrap()).collect(); v.sort_unstable(); let n=v.len(); if n==0{return \"none\".into()} if n%2==1 {v[n/2].to_string()} else {let z=v[n/2-1] as i128+v[n/2] as i128; if z%2==0 {(z/2).to_string()} else {format!(\"{}{}.5\",if z<0{\"-\"}else{\"\"},z.abs()/2)}} }"
+    },
+    {
+      "group": "after",
+      "id": 5,
+      "expected": "reverse",
+      "q": "Produce a new Unicode string with characters in the opposite order.",
+      "cases": [
+        [
+          "🌱éRust",
+          "tsuRé🌱"
+        ]
+      ],
+      "chosen": "reverse",
+      "code": "fn solve(input: &str) -> String { input.chars().rev().collect() }"
+    },
+    {
+      "group": "after",
+      "id": 6,
+      "expected": "palindrome",
+      "q": "Does a text read identically in both directions? Give a Boolean answer.",
+      "cases": [
+        [
+          "été",
+          "true"
+        ],
+        [
+          "rustacean",
+          "false"
+        ]
+      ],
+      "chosen": "palindrome",
+      "code": "fn solve(input: &str) -> String { (input.chars().eq(input.chars().rev())).to_string() }"
+    },
+    {
+      "group": "after",
+      "id": 7,
+      "expected": "graph",
+      "q": "Determine the least total edge weight along a route between two graph vertices.",
+      "cases": [
+        [
+          "X,Z|X-Y=2 Y-Z=8 X-W=3 W-Z=1 X-Z=12",
+          "X-W-Z:4"
+        ]
+      ],
+      "chosen": "graph",
+      "code": "fn solve(input:&str)->String { use std::cmp::Reverse; use std::collections::{BTreeMap,BTreeSet,BinaryHeap}; let (endpoints,edges)=input.split_once('|').unwrap_or((\"A,C\",input)); let Some((start,end))=endpoints.split_once(',') else{return \"invalid\".into()}; let mut adj=BTreeMap::<String,Vec<(String,u64)>>::new(); for e in edges.split_whitespace(){let Some((uv,w))=e.split_once('=') else{return \"invalid\".into()};let Some((u,v))=uv.split_once('-') else{return \"invalid\".into()};let Ok(w)=w.parse::<u64>() else{return \"invalid\".into()};adj.entry(u.into()).or_default().push((v.into(),w));adj.entry(v.into()).or_default().push((u.into(),w));} let mut heap=BinaryHeap::new();heap.push(Reverse((0u64,vec![start.to_string()])));let mut seen=BTreeSet::new();while let Some(Reverse((cost,path)))=heap.pop(){let u=path.last().unwrap();if !seen.insert(u.clone()){continue}if u==end{return format!(\"{}:{cost}\",path.join(\"-\"))}for(v,w)in adj.get(u).into_iter().flatten(){if !seen.contains(v){if let Some(next)=cost.checked_add(*w){let mut p=path.clone();p.push(v.clone());heap.push(Reverse((next,p)));}}}} \"none\".into() }"
+    },
+    {
+      "group": "after",
+      "id": 8,
+      "expected": "fib",
+      "q": "List the first n terms of the recurrence starting 0, 1 and adding the preceding pair.",
+      "cases": [
+        [
+          "8",
+          "0 1 1 2 3 5 8 13"
+        ]
+      ],
+      "chosen": "fib",
+      "code": "fn solve(input:&str)->String{let Ok(n)=input.trim().parse::<usize>()else{return \"invalid\".into()};if n>100{return \"invalid\".into()}let(mut a,mut b)=(0u128,1u128);let mut out=Vec::new();for _ in 0..n{out.push(a.to_string());let Some(c)=a.checked_add(b)else{return \"invalid\".into()};a=b;b=c;}out.join(\" \")}"
+    },
+    {
+      "group": "after",
+      "id": 9,
+      "expected": "merge",
+      "q": "Combine two increasing sequences without losing repeated occurrences.",
+      "cases": [
+        [
+          "-10 3 9|3 4 9 11",
+          "-10 3 3 4 9 9 11"
+        ]
+      ],
+      "chosen": "merge",
+      "code": "fn solve(input:&str)->String {let (left,right)=input.split_once('|').unwrap_or((input,\"\"));let parse=|s:&str|s.split_whitespace().map(str::parse::<i64>).collect::<Result<Vec<_>,_>>(); let (Ok(a),Ok(b))=(parse(left),parse(right))else{return \"invalid\".into()};if !a.windows(2).all(|w|w[0]<=w[1])||!b.windows(2).all(|w|w[0]<=w[1]){return \"invalid\".into()}let(mut i,mut j)=(0,0);let mut out=Vec::new();while i<a.len()&&j<b.len(){if a[i]<=b[j]{out.push(a[i]);i+=1}else{out.push(b[j]);j+=1}}out.extend_from_slice(&a[i..]);out.extend_from_slice(&b[j..]);out.iter().map(i64::to_string).collect::<Vec<_>>().join(\" \")}"
+    },
+    {
+      "group": "after",
+      "id": 10,
+      "expected": "topological",
+      "q": "Order jobs so every prerequisite comes before its dependents; signal a directed cycle.",
+      "cases": [
+        [
+          "W>X W>Y Y>Z X>Z",
+          "W X Y Z"
+        ],
+        [
+          "Q>R R>S S>Q",
+          "cycle"
+        ]
+      ],
+      "chosen": "topological",
+      "code": "fn solve(input:&str)->String{use std::collections::{BTreeMap,BTreeSet};let mut adj=BTreeMap::<String,BTreeSet<String>>::new();let mut indeg=BTreeMap::<String,usize>::new();for edge in input.split_whitespace(){let Some((u,v))=edge.split_once('>')else{return \"invalid\".into()};indeg.entry(u.into()).or_insert(0);indeg.entry(v.into()).or_insert(0);if adj.entry(u.into()).or_default().insert(v.into()){*indeg.get_mut(v).unwrap()+=1;}}let mut ready:BTreeSet<String>=indeg.iter().filter(|(_,d)|**d==0).map(|(k,_)|k.clone()).collect();let mut order=Vec::new();while let Some(u)=ready.pop_first(){for v in adj.get(&u).into_iter().flatten(){let d=indeg.get_mut(v).unwrap();*d-=1;if *d==0{ready.insert(v.clone());}}order.push(u);}if order.len()!=indeg.len(){\"cycle\".into()}else{order.join(\" \")}}"
+    },
+    {
+      "group": "after",
+      "id": 11,
+      "expected": "balanced",
+      "q": "Verify that all closing delimiters correspond to the most recent unmatched opening delimiter.",
+      "cases": [
+        [
+          "{[()()]()}",
+          "true"
+        ],
+        [
+          "{[(])}",
+          "false"
+        ]
+      ],
+      "chosen": "balanced",
+      "code": "fn solve(s:&str)->String{let mut stack=Vec::new();for c in s.chars(){match c{'('| '['|'{' => stack.push(c),')' => if stack.pop()!=Some('('){return \"false\".into()},']'=>if stack.pop()!=Some('['){return \"false\".into()},'}'=>if stack.pop()!=Some('{'){return \"false\".into()},_=>return \"false\".into()}}stack.is_empty().to_string()}"
+    },
+    {
+      "group": "after",
+      "id": 12,
+      "expected": "lru",
+      "q": "Simulate a bounded key-value store that evicts the least recently accessed entry.",
+      "cases": [
+        [
+          "cap=2;put x 7;put y 8;get x;put z 9;get y;get x;get z",
+          "7 none 7 9"
+        ]
+      ],
+      "chosen": "lru",
+      "code": "fn solve(s:&str)->String{use std::collections::{BTreeMap,VecDeque};let (cap,cmds)=if let Some(rest)=s.strip_prefix(\"cap=\"){let Some((n,c))=rest.split_once(';')else{return \"invalid\".into()};let Ok(n)=n.parse::<usize>()else{return \"invalid\".into()};(n,c)}else{(2,s)};let mut m=BTreeMap::<String,String>::new();let mut q=VecDeque::<String>::new();let mut out=Vec::new();for cmd in cmds.split(';'){let v=cmd.split_whitespace().collect::<Vec<_>>();match v.as_slice(){[\"put\",k,x]=>{if cap==0{continue}q.retain(|p|p!=k);m.insert(k.to_string(),x.to_string());q.push_back(k.to_string());if q.len()>cap{m.remove(&q.pop_front().unwrap());}},[\"get\",k]=>{if let Some(x)=m.get(*k){out.push(x.clone());q.retain(|p|p!=k);q.push_back(k.to_string());}else{out.push(\"none\".into())}},_=>return \"invalid\".into()}}out.join(\" \")}"
+    },
+    {
+      "group": "after",
+      "id": 13,
+      "expected": "longest",
+      "q": "Determine the maximum length of a contiguous segment containing distinct Unicode symbols.",
+      "cases": [
+        [
+          "aé東aé",
+          "3"
+        ],
+        [
+          "abcaef",
+          "5"
+        ]
+      ],
+      "chosen": "graph",
+      "code": "fn solve(input:&str)->String { use std::cmp::Reverse; use std::collections::{BTreeMap,BTreeSet,BinaryHeap}; let (endpoints,edges)=input.split_once('|').unwrap_or((\"A,C\",input)); let Some((start,end))=endpoints.split_once(',') else{return \"invalid\".into()}; let mut adj=BTreeMap::<String,Vec<(String,u64)>>::new(); for e in edges.split_whitespace(){let Some((uv,w))=e.split_once('=') else{return \"invalid\".into()};let Some((u,v))=uv.split_once('-') else{return \"invalid\".into()};let Ok(w)=w.parse::<u64>() else{return \"invalid\".into()};adj.entry(u.into()).or_default().push((v.into(),w));adj.entry(v.into()).or_default().push((u.into(),w));} let mut heap=BinaryHeap::new();heap.push(Reverse((0u64,vec![start.to_string()])));let mut seen=BTreeSet::new();while let Some(Reverse((cost,path)))=heap.pop(){let u=path.last().unwrap();if !seen.insert(u.clone()){continue}if u==end{return format!(\"{}:{cost}\",path.join(\"-\"))}for(v,w)in adj.get(u).into_iter().flatten(){if !seen.contains(v){if let Some(next)=cost.checked_add(*w){let mut p=path.clone();p.push(v.clone());heap.push(Reverse((next,p)));}}}} \"none\".into() }"
+    },
+    {
+      "group": "after",
+      "id": 14,
+      "expected": "two_sum",
+      "q": "Find positions of a pair of distinct array elements totaling a specified target.",
+      "cases": [
+        [
+          "-1|8 -6 5 -9",
+          "0 3"
+        ]
+      ],
+      "chosen": "second",
+      "code": "fn solve(input: &str) -> String { use std::collections::BTreeSet; let xs: BTreeSet<i64> = input.split_whitespace().map(|x|x.parse().unwrap()).collect(); xs.iter().rev().nth(1).map(|x|x.to_string()).unwrap_or_else(||\"none\".into()) }"
+    },
+    {
+      "group": "after",
+      "id": 15,
+      "expected": "rle",
+      "q": "Encode each consecutive run of equal characters by its symbol followed by its multiplicity.",
+      "cases": [
+        [
+          "éééxxé",
+          "é3x2é1"
+        ]
+      ],
+      "chosen": "rle",
+      "code": "fn solve(s:&str)->String{let mut it=s.chars().peekable();let mut out=String::new();while let Some(c)=it.next(){let mut n=1;while it.peek()==Some(&c){it.next();n+=1;}out.push(c);out.push_str(&n.to_string());}out}"
+    },
+    {
+      "group": "after",
+      "id": 16,
+      "expected": "intervals",
+      "q": "Consolidate intersecting closed numerical ranges into nonoverlapping intervals.",
+      "cases": [
+        [
+          "4-9 1-5 13-15 15-18",
+          "1-9 13-18"
+        ]
+      ],
+      "chosen": "intervals",
+      "code": "fn solve(s:&str)->String{let mut v=Vec::<(i64,i64)>::new();for x in s.split_whitespace(){let Some((a,b))=x.split_once('-')else{return \"invalid\".into()};let (Ok(a),Ok(b))=(a.parse::<i64>(),b.parse::<i64>())else{return \"invalid\".into()};if a>b{return \"invalid\".into()}v.push((a,b));}v.sort_unstable();let mut out=Vec::<(i64,i64)>::new();for(a,b)in v{if let Some((_,end))=out.last_mut(){if a<=*end{*end=(*end).max(b);continue}}out.push((a,b));}out.iter().map(|(a,b)|format!(\"{a}-{b}\")).collect::<Vec<_>>().join(\" \")}"
+    },
+    {
+      "group": "after",
+      "id": 17,
+      "expected": "edit_distance",
+      "q": "Find the minimum number of single-character insertions, removals and replacements to transform one text into another.",
+      "cases": [
+        [
+          "flaw|lawn",
+          "2"
+        ],
+        [
+          "é|e",
+          "1"
+        ]
+      ],
+      "chosen": "palindrome",
+      "code": "fn solve(input: &str) -> String { (input.chars().eq(input.chars().rev())).to_string() }"
+    }
+  ],
+  "result": {
+    "chunk_id": "66222d",
+    "wall_time_seconds": 0.61782768,
+    "exit_code": 101,
+    "original_token_count": 1884,
+    "output": "warning: unnecessary parentheses around assigned value\n --> /workspace/shared/neo-rust-fresh/FreshComparison.rs:9:236\n  |\n9 | ...nto()} if n%2==1 {v[n/2].to_string()} else {let z=(v[n/2-1] as i128+v[n/2] as i128); if z%2==0 {(z/2).to_string()} else {format!(\"{:.1...\n  |                                                      ^                               ^\n  |\n  = note: `#[warn(unused_parens)]` on by default\nhelp: remove these parentheses\n  |\n9 - mod before4{fn solve(input: &str) -> String { let mut v:Vec<i64>=input.split_whitespace().map(|x|x.parse().unwrap()).collect(); v.sort_unstable(); let n=v.len(); if n==0{return \"none\".into()} if n%2==1 {v[n/2].to_string()} else {let z=(v[n/2-1] as i128+v[n/2] as i128); if z%2==0 {(z/2).to_string()} else {format!(\"{:.1}\",z as f64/2.0)}} }\n9 + mod before4{fn solve(input: &str) -> String { let mut v:Vec<i64>=input.split_whitespace().map(|x|x.parse().unwrap()).collect(); v.sort_unstable(); let n=v.len(); if n==0{return \"none\".into()} if n%2==1 {v[n/2].to_string()} else {let z=v[n/2-1] as i128+v[n/2] as i128; if z%2==0 {(z/2).to_string()} else {format!(\"{:.1}\",z as f64/2.0)}} }\n  |\n\nwarning: unnecessary parentheses around assigned value\n  --> /workspace/shared/neo-rust-fresh/FreshComparison.rs:29:237\n   |\n29 | ...nto()} if n%2==1 {v[n/2].to_string()} else {let z=(v[n/2-1] as i128+v[n/2] as i128); if z%2==0 {(z/2).to_string()} else {format!(\"{:.1...\n   |                                                      ^                               ^\n   |\nhelp: remove these parentheses\n   |\n29 - mod before12{fn solve(input: &str) -> String { let mut v:Vec<i64>=input.split_whitespace().map(|x|x.parse().unwrap()).collect(); v.sort_unstable(); let n=v.len(); if n==0{return \"none\".into()} if n%2==1 {v[n/2].to_string()} else {let z=(v[n/2-1] as i128+v[n/2] as i128); if z%2==0 {(z/2).to_string()} else {format!(\"{:.1}\",z as f64/2.0)}} }\n29 + mod before12{fn solve(input: &str) -> String { let mut v:Vec<i64>=input.split_whitespace().map(|x|x.parse().unwrap()).collect(); v.sort_unstable(); let n=v.len(); if n==0{return \"none\".into()} if n%2==1 {v[n/2].to_string()} else {let z=v[n/2-1] as i128+v[n/2] as i128; if z%2==0 {(z/2).to_string()} else {format!(\"{:.1}\",z as f64/2.0)}} }\n   |\n\nwarning: 2 warnings emitted\n\n\nrunning 36 tests\ntest after0::case_check ... ok\ntest after10::case_check ... ok\ntest after12::case_check ... ok\ntest after13::case_check ... FAILED\ntest after14::case_check ... FAILED\ntest after15::case_check ... ok\ntest after16::case_check ... ok\ntest after17::case_check ... FAILED\ntest after1::case_check ... FAILED\ntest after2::case_check ... ok\ntest after3::case_check ... FAILED\ntest after4::case_check ... ok\ntest after5::case_check ... ok\ntest after6::case_check ... ok\ntest after7::case_check ... ok\ntest after8::case_check ... ok\ntest after9::case_check ... ok\ntest after11::case_check ... ok\ntest before0::case_check ... ok\ntest before10::case_check ... FAILED\ntest before11::case_check ... FAILED\ntest before12::case_check ... FAILED\ntest before13::case_check ... FAILED\ntest before14::case_check ... FAILED\ntest before15::case_check ... FAILED\ntest before16::case_check ... FAILED\ntest before17::case_check ... FAILED\ntest before1::case_check ... ok\ntest before2::case_check ... ok\ntest before3::case_check ... ok\ntest before4::case_check ... ok\ntest before5::case_check ... ok\ntest before6::case_check ... ok\ntest before7::case_check ... FAILED\ntest before8::case_check ... FAILED\ntest before9::case_check ... FAILED\n\nfailures:\n\n---- after13::case_check stdout ----\n\nthread 'after13::case_check' panicked at /workspace/shared/neo-rust-fresh/FreshComparison.rs:74:25:\nassertion `left == right` failed\n  left: \"invalid\"\n right: \"3\"\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n\n---- after14::case_check stdout ----\n\nthread 'after14::case_check' panicked at /workspace/shared/neo-rust-fresh/FreshComparison.rs:76:145:\ncalled `Result::unwrap()` on an `Err` value: ParseIntError { kind: InvalidDigit }\n\n---- after17::case_check stdout ----\n\nthread 'after17::case_check' panicked at /workspace/shared/neo-rust-fresh/FreshComparison.rs:83:25:\nassertion `left == right` failed\n  left: \"false\"\n right: \"2\"\n\n---- after1::case_check stdout ----\n\nthread 'after1::case_check' panicked at /workspace/shared/neo-rust-fresh/FreshComparison.rs:46:25:\nassertion `left == right` failed\n  left: \"71 1-121 171 141 1-121 1-121\"\n right: \"-2:3 4:1 7:2\"\n\n---- after3::case_check stdout ----\n\nthread 'after3::case_check' panicked at /workspace/shared/neo-rust-fresh/FreshComparison.rs:50:25:\nassertion `left == right` failed\n  left: \"6 5 21 3- 8-\"\n right: \"10\"\n\n---- before10::case_check stdout ----\n\nthread 'before10::case_check' panicked at /workspace/shared/neo-rust-fresh/FreshComparison.rs:23:146:\ncalled `Result::unwrap()` on an `Err` value: ParseIntError { kind: InvalidDigit }\n\n---- before11::case_check stdout ----\n\nthread 'before11::case_check' panicked at /workspace/shared/neo-rust-fresh/FreshComparison.rs:27:25:\nassertion `left == right` failed\n  left: \"false\"\n right: \"true\"\n\n---- before12::case_check stdout ----\n\nthread 'before12::case_check' panicked at /workspace/shared/neo-rust-fresh/FreshComparison.rs:29:109:\ncalled `Result::unwrap()` on an `Err` value: ParseIntError { kind: InvalidDigit }\n\n---- before13::case_check stdout ----\n\nthread 'before13::case_check' panicked at /workspace/shared/neo-rust-fresh/FreshComparison.rs:31:146:\ncalled `Result::unwrap()` on an `Err` value: ParseIntError { kind: InvalidDigit }\n\n---- before14::case_check stdout ----\n\nthread 'before14::case_check' panicked at /workspace/shared/neo-rust-fresh/FreshComparison.rs:34:146:\ncalled `Result::unwrap()` on an `Err` value: ParseIntError { kind: InvalidDigit }\n\n---- before15::case_check stdout ----\n\nthread 'before15::case_check' panicked at /workspace/shared/neo-rust-fresh/FreshComparison.rs:37:25:\nassertion `left == right` failed\n  left: \"false\"\n right: \"é3x2é1\"\n\n---- before16::case_check stdout ----\n\nthread 'before16::case_check' panicked at /workspace/shared/neo-rust-fresh/FreshComparison.rs:39:25:\nassertion `left == right` failed\n  left: \"false\"\n right: \"1-9 13-18\"\n\n---- before17::case_check stdout ----\n\nthread 'before17::case_check' panicked at /workspace/shared/neo-rust-fresh/FreshComparison.rs:41:25:\nassertion `left == right` failed\n  left: \"false\"\n right: \"2\"\n\n---- before7::case_check stdout ----\n\nthread 'before7::case_check' panicked at /workspace/shared/neo-rust-fresh/FreshComparison.rs:17:145:\ncalled `Result::unwrap()` on an `Err` value: ParseIntError { kind: InvalidDigit }\n\n---- before8::case_check stdout ----\n\nthread 'before8::case_check' panicked at /workspace/shared/neo-rust-fresh/FreshComparison.rs:20:25:\nassertion `left == right` failed\n  left: \"none\"\n right: \"0 1 1 2 3 5 8 13\"\n\n---- before9::case_check stdout ----\n\nthread 'before9::case_check' panicked at /workspace/shared/neo-rust-fresh/FreshComparison.rs:21:179:\ncalled `Result::unwrap()` on an `Err` value: ParseIntError { kind: InvalidDigit }\n\n\nfailures:\n    after13::case_check\n    after14::case_check\n    after17::case_check\n    after1::case_check\n    after3::case_check\n    before10::case_check\n    before11::case_check\n    before12::case_check\n    before13::case_check\n    before14::case_check\n    before15::case_check\n    before16::case_check\n    before17::case_check\n    before7::case_check\n    before8::case_check\n    before9::case_check\n\ntest result: FAILED. 20 passed; 16 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s\n\n"
+  }
+}

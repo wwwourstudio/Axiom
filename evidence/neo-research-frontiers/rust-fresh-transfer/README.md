@@ -1,0 +1,2 @@
+Author: Uncle Ted.
+Fresh 18-family natural-language wording and new fixtures, frozen initial 7-action head versus final 18-action pooled coding selector. Same native rustc 1.85.1 test binary, 36 task groups. Baseline 7/18, trained 13/18 (gain +6, 33 percentage points); five misses remain frequency, even sum, longest substring, two-sum, edit distance. Two old supported skills missed in new wording despite retention pass. No training or repairs during evaluation; no free-form coding claim. Actual code is selected from teacher-authored routine grammar.

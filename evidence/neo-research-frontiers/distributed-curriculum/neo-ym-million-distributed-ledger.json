@@ -1,0 +1,86 @@
+{
+  "checkpoint": "711be30503480132536b5e0fcd8188a1430af025314537c36bd821fef31367ab",
+  "universalTeacherRules": [
+    {
+      "ruleId": 0,
+      "statement": "\u2200 t m k : \u211d, 0 \u2264 t \u2192 0 \u2264 m \u2192 0 < k \u2192 Real.exp (-(k*t*m)) \u2264 1",
+      "label": 0,
+      "declaration": "rule_0_0",
+      "verified": true
+    },
+    {
+      "ruleId": 1,
+      "statement": "\u2200 t m k : \u211d, 0 \u2264 t \u2192 0 \u2264 m \u2192 0 < k \u2192 Real.exp (-(k*t*m)) \u2264 Real.exp 0",
+      "label": 1,
+      "declaration": "rule_0_1",
+      "verified": true
+    },
+    {
+      "ruleId": 2,
+      "statement": "\u2200 t m k : \u211d, 0 \u2264 t \u2192 0 \u2264 m \u2192 0 < k \u2192 Real.exp (-(t*m*k)) \u2264 1",
+      "label": 0,
+      "declaration": "rule_1_0",
+      "verified": true
+    },
+    {
+      "ruleId": 3,
+      "statement": "\u2200 t m k : \u211d, 0 \u2264 t \u2192 0 \u2264 m \u2192 0 < k \u2192 Real.exp (-(t*m*k)) \u2264 Real.exp 0",
+      "label": 1,
+      "declaration": "rule_1_1",
+      "verified": true
+    },
+    {
+      "ruleId": 4,
+      "statement": "\u2200 t m k : \u211d, 0 \u2264 t \u2192 0 \u2264 m \u2192 0 < k \u2192 Real.exp (-(t*m/k)) \u2264 1",
+      "label": 0,
+      "declaration": "rule_2_0",
+      "verified": true
+    },
+    {
+      "ruleId": 5,
+      "statement": "\u2200 t m k : \u211d, 0 \u2264 t \u2192 0 \u2264 m \u2192 0 < k \u2192 Real.exp (-(t*m/k)) \u2264 Real.exp 0",
+      "label": 1,
+      "declaration": "rule_2_1",
+      "verified": true
+    },
+    {
+      "ruleId": 6,
+      "statement": "\u2200 t m k : \u211d, 0 \u2264 t \u2192 0 \u2264 m \u2192 0 < k \u2192 Real.exp (-((t+m)*k)) \u2264 1",
+      "label": 0,
+      "declaration": "rule_3_0",
+      "verified": true
+    },
+    {
+      "ruleId": 7,
+      "statement": "\u2200 t m k : \u211d, 0 \u2264 t \u2192 0 \u2264 m \u2192 0 < k \u2192 Real.exp (-((t+m)*k)) \u2264 Real.exp 0",
+      "label": 1,
+      "declaration": "rule_3_1",
+      "verified": true
+    }
+  ],
+  "logicalLessonInstances": 1000000,
+  "structuredNotes": 1000000,
+  "uniqueFeaturePatterns": 8,
+  "training": {
+    "parameters": 262,
+    "steps": 100,
+    "examplesProcessed": 1000000,
+    "lossBefore": 0.6931471824645996,
+    "lossAfter": 0.016048967838287354,
+    "patternAccuracy": 1.0,
+    "seconds": 0.13486733299214393,
+    "frozenBase": true
+  },
+  "noteArchiveSHA256": "1bdf51209a27a52d9750e65eebd7ccf79fd2eda5a62b9bd840651f6d1584df6e",
+  "scope": "Eight parameterized known-math lesson families; not one million independently novel theorems; physical gap remains open.",
+  "retake": {
+    "goal": "\u2200 t m : \u211d, 0 \u2264 t \u2192 0 \u2264 m \u2192 Real.exp (-t*m) \u2264 1",
+    "choice": 0,
+    "verified": true,
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  }
+}

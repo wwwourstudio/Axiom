@@ -1,0 +1,29 @@
+'NeoYMExamStrict.exam_cut_complement_invariance' depends on axioms: [propext, Classical.choice, Quot.sound]
+Try this:
+  [apply] (expose_names; exact Real.exp_pos (-t * m))
+'NeoYMExamStrict.exam_exp_positivity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NeoYMExamStrict.exam_scaled_gap_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NeoYMExamStrict.exam_variance_translation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NeoYMExamStrict.exam_exponential_contraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+/Users/nathandelle/NeoRuntime/NeoYMExamStrict.lean:35:39: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/Users/nathandelle/NeoRuntime/NeoYMExamStrict.lean:35:39: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'NeoYMExamStrict.exam_transfer_semigroup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NeoYMExamStrict.exam_generator_dominance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NeoYMExamStrict.exam_sector_norm_coercivity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NeoYMExamStrict.exam_perturbation_margin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NeoYMExamStrict.exam_two_step_loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+/Users/nathandelle/NeoRuntime/NeoYMExamStrict.lean:55:25: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+/Users/nathandelle/NeoRuntime/NeoYMExamStrict.lean:55:21: warning: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/Users/nathandelle/NeoRuntime/NeoYMExamStrict.lean:55:25: warning: Unused tactic linter: `ring` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'NeoYMExamStrict.exam_reversible_balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NeoYMExamStrict.exam_scaled_time_order' depends on axioms: [propext, Classical.choice, Quot.sound]

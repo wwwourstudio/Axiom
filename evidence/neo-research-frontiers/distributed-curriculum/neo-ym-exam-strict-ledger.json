@@ -1,0 +1,119 @@
+{
+  "strictVerified": true,
+  "nativeExitCode": 0,
+  "originalAcceptedGoals": [
+    "cut_complement_invariance",
+    "exp_positivity",
+    "scaled_gap_positive",
+    "variance_translation"
+  ],
+  "postLessonRetakes": [
+    "exponential_contraction",
+    "transfer_semigroup",
+    "generator_dominance",
+    "sector_norm_coercivity",
+    "perturbation_margin",
+    "two_step_loss",
+    "reversible_balance",
+    "scaled_time_order"
+  ],
+  "axiomAudits": [
+    {
+      "declaration": "NeoYMExamStrict.exam_cut_complement_invariance",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "NeoYMExamStrict.exam_exp_positivity",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "NeoYMExamStrict.exam_scaled_gap_positive",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "NeoYMExamStrict.exam_variance_translation",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "NeoYMExamStrict.exam_exponential_contraction",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "NeoYMExamStrict.exam_transfer_semigroup",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "NeoYMExamStrict.exam_generator_dominance",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "NeoYMExamStrict.exam_sector_norm_coercivity",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "NeoYMExamStrict.exam_perturbation_margin",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "NeoYMExamStrict.exam_two_step_loss",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "NeoYMExamStrict.exam_reversible_balance",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "NeoYMExamStrict.exam_scaled_time_order",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    }
+  ],
+  "scope": "Known-math skills, separate route adapters, original base frozen; not physical mass-gap proof."
+}

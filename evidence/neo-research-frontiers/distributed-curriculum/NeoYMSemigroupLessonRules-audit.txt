@@ -1,0 +1,8 @@
+/Users/nathandelle/NeoRuntime/NeoYMSemigroupLessonRules.lean:5:39: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/Users/nathandelle/NeoRuntime/NeoYMSemigroupLessonRules.lean:5:39: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'semigroup_rule_0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'semigroup_rule_1' depends on axioms: [propext, Classical.choice, Quot.sound]

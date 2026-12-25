@@ -1,0 +1,26 @@
+{
+  "checkpoint": "711be30503480132536b5e0fcd8188a1430af025314537c36bd821fef31367ab",
+  "teacherRules": 2,
+  "lessonInstances": 1000000,
+  "structuredNotes": 1000000,
+  "training": {
+    "parameters": 262,
+    "steps": 100,
+    "examplesProcessed": 1000000,
+    "lossBefore": 0.6931471824645996,
+    "lossAfter": 0.015837669372558594,
+    "seconds": 1.7973574170609936,
+    "frozenBase": true
+  },
+  "retake": {
+    "goal": "\u2200 x : \u211d, 0 \u2264 x \u2192 1 - Real.exp (-x) \u2264 x",
+    "choice": 0,
+    "verified": true,
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "scope": "Two checked parametric families; no physical mass-gap claim."
+}

@@ -1,0 +1,1174 @@
+{
+  "checkpoint": "711be30503480132536b5e0fcd8188a1430af025314537c36bd821fef31367ab",
+  "candidatePlans": 10000000,
+  "groups": 40,
+  "topTen": [
+    {
+      "group": 14,
+      "candidatePlans": 250000,
+      "planId": 3916,
+      "routeIds": [
+        13,
+        0,
+        1,
+        5,
+        6,
+        16
+      ],
+      "routeGrammar": [
+        "intros; aesop (add safe apply dep_witness) (add safe apply dep_threshold) (add safe apply dep_convergence)",
+        "intros; exact?",
+        "intros; apply?",
+        "intros; simp_all",
+        "intros; positivity",
+        "intros; first | simp_all | exact?"
+      ],
+      "score": 13.74020767211914,
+      "declaration": "neo_assembly_finalist_1",
+      "rank": 1,
+      "verified": true,
+      "axioms": []
+    },
+    {
+      "group": 8,
+      "candidatePlans": 250000,
+      "planId": 3924,
+      "routeIds": [
+        7,
+        0,
+        1,
+        5,
+        6,
+        24
+      ],
+      "routeGrammar": [
+        "intros; linarith",
+        "intros; exact?",
+        "intros; apply?",
+        "intros; simp_all",
+        "intros; positivity",
+        "intros; first | positivity | exact?"
+      ],
+      "score": 12.190794944763184,
+      "declaration": "neo_assembly_finalist_2",
+      "rank": 2,
+      "verified": false,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "neo_assembly_finalist_2",
+        "Quot.sound"
+      ]
+    },
+    {
+      "group": 40,
+      "candidatePlans": 250000,
+      "planId": 3924,
+      "routeIds": [
+        14,
+        0,
+        1,
+        5,
+        6,
+        24
+      ],
+      "routeGrammar": [
+        "intros; first | exact? | assumption",
+        "intros; exact?",
+        "intros; apply?",
+        "intros; simp_all",
+        "intros; positivity",
+        "intros; first | positivity | exact?"
+      ],
+      "score": 12.190794944763184,
+      "declaration": "neo_assembly_finalist_3",
+      "rank": 3,
+      "verified": false,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "neo_assembly_finalist_3",
+        "Quot.sound"
+      ]
+    },
+    {
+      "group": 3,
+      "candidatePlans": 250000,
+      "planId": 3914,
+      "routeIds": [
+        2,
+        0,
+        1,
+        5,
+        6,
+        14
+      ],
+      "routeGrammar": [
+        "intros; solve_by_elim",
+        "intros; exact?",
+        "intros; apply?",
+        "intros; simp_all",
+        "intros; positivity",
+        "intros; first | exact? | assumption"
+      ],
+      "score": 11.406440734863281,
+      "declaration": "neo_assembly_finalist_4",
+      "rank": 4,
+      "verified": false,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "neo_assembly_finalist_4",
+        "Quot.sound"
+      ]
+    },
+    {
+      "group": 18,
+      "candidatePlans": 250000,
+      "planId": 3919,
+      "routeIds": [
+        17,
+        0,
+        1,
+        5,
+        6,
+        19
+      ],
+      "routeGrammar": [
+        "intros; first | grind | exact?",
+        "intros; exact?",
+        "intros; apply?",
+        "intros; simp_all",
+        "intros; positivity",
+        "intros; apply dep_witness; apply dep_threshold <;> first | assumption | exact?"
+      ],
+      "score": 11.406440734863281,
+      "declaration": "neo_assembly_finalist_5",
+      "rank": 5,
+      "verified": false,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "neo_assembly_finalist_5",
+        "Quot.sound"
+      ]
+    },
+    {
+      "group": 24,
+      "candidatePlans": 250000,
+      "planId": 3911,
+      "routeIds": [
+        23,
+        0,
+        1,
+        5,
+        6,
+        11
+      ],
+      "routeGrammar": [
+        "intros; first | apply? | solve_by_elim",
+        "intros; exact?",
+        "intros; apply?",
+        "intros; simp_all",
+        "intros; positivity",
+        "intros; apply dep_witness; exact?"
+      ],
+      "score": 11.406440734863281,
+      "declaration": "neo_assembly_finalist_6",
+      "rank": 6,
+      "verified": false,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "neo_assembly_finalist_6",
+        "Quot.sound"
+      ]
+    },
+    {
+      "group": 31,
+      "candidatePlans": 250000,
+      "planId": 3911,
+      "routeIds": [
+        5,
+        0,
+        1,
+        6,
+        11
+      ],
+      "routeGrammar": [
+        "intros; simp_all",
+        "intros; exact?",
+        "intros; apply?",
+        "intros; positivity",
+        "intros; apply dep_witness; exact?"
+      ],
+      "score": 11.406440734863281,
+      "declaration": "neo_assembly_finalist_7",
+      "rank": 7,
+      "verified": false,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "neo_assembly_finalist_7",
+        "Quot.sound"
+      ]
+    },
+    {
+      "group": 35,
+      "candidatePlans": 250000,
+      "planId": 3914,
+      "routeIds": [
+        9,
+        0,
+        1,
+        5,
+        6,
+        14
+      ],
+      "routeGrammar": [
+        "intros; apply dep_witness; solve_by_elim [dep_threshold,dep_convergence]",
+        "intros; exact?",
+        "intros; apply?",
+        "intros; simp_all",
+        "intros; positivity",
+        "intros; first | exact? | assumption"
+      ],
+      "score": 11.406440734863281,
+      "declaration": "neo_assembly_finalist_8",
+      "rank": 8,
+      "verified": true,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "group": 1,
+      "candidatePlans": 250000,
+      "planId": 31400,
+      "routeIds": [
+        0,
+        1,
+        2,
+        5,
+        6
+      ],
+      "routeGrammar": [
+        "intros; exact?",
+        "intros; apply?",
+        "intros; solve_by_elim",
+        "intros; simp_all",
+        "intros; positivity"
+      ],
+      "score": 11.344958305358887,
+      "declaration": "neo_assembly_finalist_9",
+      "rank": 9,
+      "verified": false,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "neo_assembly_finalist_9",
+        "Quot.sound"
+      ]
+    },
+    {
+      "group": 4,
+      "candidatePlans": 250000,
+      "planId": 3921,
+      "routeIds": [
+        3,
+        0,
+        1,
+        5,
+        6,
+        21
+      ],
+      "routeGrammar": [
+        "intros; aesop",
+        "intros; exact?",
+        "intros; apply?",
+        "intros; simp_all",
+        "intros; positivity",
+        "intros; apply dep_witness; solve_by_elim [dep_threshold,dep_convergence] (maxDepth := 6)"
+      ],
+      "score": 11.344958305358887,
+      "declaration": "neo_assembly_finalist_10",
+      "rank": 10,
+      "verified": false,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "neo_assembly_finalist_10",
+        "Quot.sound"
+      ]
+    }
+  ],
+  "allGroupSubmissions": [
+    {
+      "group": 1,
+      "candidatePlans": 250000,
+      "planId": 31400,
+      "routeIds": [
+        0,
+        1,
+        2,
+        5,
+        6
+      ],
+      "routeGrammar": [
+        "intros; exact?",
+        "intros; apply?",
+        "intros; solve_by_elim",
+        "intros; simp_all",
+        "intros; positivity"
+      ],
+      "score": 11.344958305358887
+    },
+    {
+      "group": 2,
+      "candidatePlans": 250000,
+      "planId": 3907,
+      "routeIds": [
+        1,
+        0,
+        5,
+        6,
+        7
+      ],
+      "routeGrammar": [
+        "intros; apply?",
+        "intros; exact?",
+        "intros; simp_all",
+        "intros; positivity",
+        "intros; linarith"
+      ],
+      "score": 11.092145919799805
+    },
+    {
+      "group": 3,
+      "candidatePlans": 250000,
+      "planId": 3914,
+      "routeIds": [
+        2,
+        0,
+        1,
+        5,
+        6,
+        14
+      ],
+      "routeGrammar": [
+        "intros; solve_by_elim",
+        "intros; exact?",
+        "intros; apply?",
+        "intros; simp_all",
+        "intros; positivity",
+        "intros; first | exact? | assumption"
+      ],
+      "score": 11.406440734863281
+    },
+    {
+      "group": 4,
+      "candidatePlans": 250000,
+      "planId": 3921,
+      "routeIds": [
+        3,
+        0,
+        1,
+        5,
+        6,
+        21
+      ],
+      "routeGrammar": [
+        "intros; aesop",
+        "intros; exact?",
+        "intros; apply?",
+        "intros; simp_all",
+        "intros; positivity",
+        "intros; apply dep_witness; solve_by_elim [dep_threshold,dep_convergence] (maxDepth := 6)"
+      ],
+      "score": 11.344958305358887
+    },
+    {
+      "group": 5,
+      "candidatePlans": 250000,
+      "planId": 3903,
+      "routeIds": [
+        4,
+        0,
+        1,
+        5,
+        6,
+        3
+      ],
+      "routeGrammar": [
+        "intros; grind",
+        "intros; exact?",
+        "intros; apply?",
+        "intros; simp_all",
+        "intros; positivity",
+        "intros; aesop"
+      ],
+      "score": 11.344958305358887
+    },
+    {
+      "group": 6,
+      "candidatePlans": 250000,
+      "planId": 3910,
+      "routeIds": [
+        5,
+        0,
+        1,
+        6,
+        10
+      ],
+      "routeGrammar": [
+        "intros; simp_all",
+        "intros; exact?",
+        "intros; apply?",
+        "intros; positivity",
+        "intros; apply dep_witness; apply dep_threshold <;> first | exact dep_convergence | assumption"
+      ],
+      "score": 11.344958305358887
+    },
+    {
+      "group": 7,
+      "candidatePlans": 250000,
+      "planId": 3917,
+      "routeIds": [
+        6,
+        0,
+        1,
+        5,
+        17
+      ],
+      "routeGrammar": [
+        "intros; positivity",
+        "intros; exact?",
+        "intros; apply?",
+        "intros; simp_all",
+        "intros; first | grind | exact?"
+      ],
+      "score": 10.402856826782227
+    },
+    {
+      "group": 8,
+      "candidatePlans": 250000,
+      "planId": 3924,
+      "routeIds": [
+        7,
+        0,
+        1,
+        5,
+        6,
+        24
+      ],
+      "routeGrammar": [
+        "intros; linarith",
+        "intros; exact?",
+        "intros; apply?",
+        "intros; simp_all",
+        "intros; positivity",
+        "intros; first | positivity | exact?"
+      ],
+      "score": 12.190794944763184
+    },
+    {
+      "group": 9,
+      "candidatePlans": 250000,
+      "planId": 3131,
+      "routeIds": [
+        8,
+        0,
+        1,
+        2,
+        5,
+        6
+      ],
+      "routeGrammar": [
+        "intros; solve_by_elim [dep_witness,dep_threshold,dep_convergence]",
+        "intros; exact?",
+        "intros; apply?",
+        "intros; solve_by_elim",
+        "intros; simp_all",
+        "intros; positivity"
+      ],
+      "score": 11.344958305358887
+    },
+    {
+      "group": 10,
+      "candidatePlans": 250000,
+      "planId": 3913,
+      "routeIds": [
+        9,
+        0,
+        1,
+        5,
+        6,
+        13
+      ],
+      "routeGrammar": [
+        "intros; apply dep_witness; solve_by_elim [dep_threshold,dep_convergence]",
+        "intros; exact?",
+        "intros; apply?",
+        "intros; simp_all",
+        "intros; positivity",
+        "intros; aesop (add safe apply dep_witness) (add safe apply dep_threshold) (add safe apply dep_convergence)"
+      ],
+      "score": 11.344958305358887
+    },
+    {
+      "group": 11,
+      "candidatePlans": 250000,
+      "planId": 3920,
+      "routeIds": [
+        10,
+        0,
+        1,
+        5,
+        6,
+        20
+      ],
+      "routeGrammar": [
+        "intros; apply dep_witness; apply dep_threshold <;> first | exact dep_convergence | assumption",
+        "intros; exact?",
+        "intros; apply?",
+        "intros; simp_all",
+        "intros; positivity",
+        "intros; apply dep_witness; apply dep_threshold <;> aesop"
+      ],
+      "score": 11.344958305358887
+    },
+    {
+      "group": 12,
+      "candidatePlans": 250000,
+      "planId": 3902,
+      "routeIds": [
+        11,
+        0,
+        1,
+        5,
+        6,
+        2
+      ],
+      "routeGrammar": [
+        "intros; apply dep_witness; exact?",
+        "intros; exact?",
+        "intros; apply?",
+        "intros; simp_all",
+        "intros; positivity",
+        "intros; solve_by_elim"
+      ],
+      "score": 11.344958305358887
+    },
+    {
+      "group": 13,
+      "candidatePlans": 250000,
+      "planId": 3909,
+      "routeIds": [
+        12,
+        0,
+        1,
+        5,
+        6,
+        9
+      ],
+      "routeGrammar": [
+        "intros; apply dep_witness; aesop (add safe apply dep_threshold) (add safe apply dep_convergence)",
+        "intros; exact?",
+        "intros; apply?",
+        "intros; simp_all",
+        "intros; positivity",
+        "intros; apply dep_witness; solve_by_elim [dep_threshold,dep_convergence]"
+      ],
+      "score": 11.344958305358887
+    },
+    {
+      "group": 14,
+      "candidatePlans": 250000,
+      "planId": 3916,
+      "routeIds": [
+        13,
+        0,
+        1,
+        5,
+        6,
+        16
+      ],
+      "routeGrammar": [
+        "intros; aesop (add safe apply dep_witness) (add safe apply dep_threshold) (add safe apply dep_convergence)",
+        "intros; exact?",
+        "intros; apply?",
+        "intros; simp_all",
+        "intros; positivity",
+        "intros; first | simp_all | exact?"
+      ],
+      "score": 13.74020767211914
+    },
+    {
+      "group": 15,
+      "candidatePlans": 250000,
+      "planId": 3923,
+      "routeIds": [
+        14,
+        0,
+        1,
+        5,
+        6,
+        23
+      ],
+      "routeGrammar": [
+        "intros; first | exact? | assumption",
+        "intros; exact?",
+        "intros; apply?",
+        "intros; simp_all",
+        "intros; positivity",
+        "intros; first | apply? | solve_by_elim"
+      ],
+      "score": 11.406440734863281
+    },
+    {
+      "group": 16,
+      "candidatePlans": 250000,
+      "planId": 3155,
+      "routeIds": [
+        15,
+        0,
+        1,
+        2,
+        6,
+        5
+      ],
+      "routeGrammar": [
+        "intros; first | solve_by_elim | exact?",
+        "intros; exact?",
+        "intros; apply?",
+        "intros; solve_by_elim",
+        "intros; positivity",
+        "intros; simp_all"
+      ],
+      "score": 11.344958305358887
+    },
+    {
+      "group": 17,
+      "candidatePlans": 250000,
+      "planId": 3912,
+      "routeIds": [
+        16,
+        0,
+        1,
+        5,
+        6,
+        12
+      ],
+      "routeGrammar": [
+        "intros; first | simp_all | exact?",
+        "intros; exact?",
+        "intros; apply?",
+        "intros; simp_all",
+        "intros; positivity",
+        "intros; apply dep_witness; aesop (add safe apply dep_threshold) (add safe apply dep_convergence)"
+      ],
+      "score": 11.344958305358887
+    },
+    {
+      "group": 18,
+      "candidatePlans": 250000,
+      "planId": 3919,
+      "routeIds": [
+        17,
+        0,
+        1,
+        5,
+        6,
+        19
+      ],
+      "routeGrammar": [
+        "intros; first | grind | exact?",
+        "intros; exact?",
+        "intros; apply?",
+        "intros; simp_all",
+        "intros; positivity",
+        "intros; apply dep_witness; apply dep_threshold <;> first | assumption | exact?"
+      ],
+      "score": 11.406440734863281
+    },
+    {
+      "group": 19,
+      "candidatePlans": 250000,
+      "planId": 6401,
+      "routeIds": [
+        18,
+        0,
+        2,
+        5,
+        6,
+        1
+      ],
+      "routeGrammar": [
+        "intros; apply dep_witness; apply dep_threshold <;> solve_by_elim [dep_convergence]",
+        "intros; exact?",
+        "intros; solve_by_elim",
+        "intros; simp_all",
+        "intros; positivity",
+        "intros; apply?"
+      ],
+      "score": 11.344958305358887
+    },
+    {
+      "group": 20,
+      "candidatePlans": 250000,
+      "planId": 3908,
+      "routeIds": [
+        19,
+        0,
+        1,
+        5,
+        6,
+        8
+      ],
+      "routeGrammar": [
+        "intros; apply dep_witness; apply dep_threshold <;> first | assumption | exact?",
+        "intros; exact?",
+        "intros; apply?",
+        "intros; simp_all",
+        "intros; positivity",
+        "intros; solve_by_elim [dep_witness,dep_threshold,dep_convergence]"
+      ],
+      "score": 11.344958305358887
+    },
+    {
+      "group": 21,
+      "candidatePlans": 250000,
+      "planId": 3915,
+      "routeIds": [
+        20,
+        0,
+        1,
+        5,
+        6,
+        15
+      ],
+      "routeGrammar": [
+        "intros; apply dep_witness; apply dep_threshold <;> aesop",
+        "intros; exact?",
+        "intros; apply?",
+        "intros; simp_all",
+        "intros; positivity",
+        "intros; first | solve_by_elim | exact?"
+      ],
+      "score": 11.344958305358887
+    },
+    {
+      "group": 22,
+      "candidatePlans": 250000,
+      "planId": 3922,
+      "routeIds": [
+        21,
+        0,
+        1,
+        5,
+        6,
+        22
+      ],
+      "routeGrammar": [
+        "intros; apply dep_witness; solve_by_elim [dep_threshold,dep_convergence] (maxDepth := 6)",
+        "intros; exact?",
+        "intros; apply?",
+        "intros; simp_all",
+        "intros; positivity",
+        "intros; solve_by_elim [dep_threshold,dep_convergence,dep_witness] (maxDepth := 8)"
+      ],
+      "score": 11.344958305358887
+    },
+    {
+      "group": 23,
+      "candidatePlans": 250000,
+      "planId": 3904,
+      "routeIds": [
+        22,
+        0,
+        1,
+        5,
+        6,
+        4
+      ],
+      "routeGrammar": [
+        "intros; solve_by_elim [dep_threshold,dep_convergence,dep_witness] (maxDepth := 8)",
+        "intros; exact?",
+        "intros; apply?",
+        "intros; simp_all",
+        "intros; positivity",
+        "intros; grind"
+      ],
+      "score": 10.402856826782227
+    },
+    {
+      "group": 24,
+      "candidatePlans": 250000,
+      "planId": 3911,
+      "routeIds": [
+        23,
+        0,
+        1,
+        5,
+        6,
+        11
+      ],
+      "routeGrammar": [
+        "intros; first | apply? | solve_by_elim",
+        "intros; exact?",
+        "intros; apply?",
+        "intros; simp_all",
+        "intros; positivity",
+        "intros; apply dep_witness; exact?"
+      ],
+      "score": 11.406440734863281
+    },
+    {
+      "group": 25,
+      "candidatePlans": 250000,
+      "planId": 3918,
+      "routeIds": [
+        24,
+        0,
+        1,
+        5,
+        6,
+        18
+      ],
+      "routeGrammar": [
+        "intros; first | positivity | exact?",
+        "intros; exact?",
+        "intros; apply?",
+        "intros; simp_all",
+        "intros; positivity",
+        "intros; apply dep_witness; apply dep_threshold <;> solve_by_elim [dep_convergence]"
+      ],
+      "score": 11.344958305358887
+    },
+    {
+      "group": 26,
+      "candidatePlans": 250000,
+      "planId": 6401,
+      "routeIds": [
+        0,
+        2,
+        5,
+        6,
+        1
+      ],
+      "routeGrammar": [
+        "intros; exact?",
+        "intros; solve_by_elim",
+        "intros; simp_all",
+        "intros; positivity",
+        "intros; apply?"
+      ],
+      "score": 11.344958305358887
+    },
+    {
+      "group": 27,
+      "candidatePlans": 250000,
+      "planId": 3908,
+      "routeIds": [
+        1,
+        0,
+        5,
+        6,
+        8
+      ],
+      "routeGrammar": [
+        "intros; apply?",
+        "intros; exact?",
+        "intros; simp_all",
+        "intros; positivity",
+        "intros; solve_by_elim [dep_witness,dep_threshold,dep_convergence]"
+      ],
+      "score": 11.344958305358887
+    },
+    {
+      "group": 28,
+      "candidatePlans": 250000,
+      "planId": 3915,
+      "routeIds": [
+        2,
+        0,
+        1,
+        5,
+        6,
+        15
+      ],
+      "routeGrammar": [
+        "intros; solve_by_elim",
+        "intros; exact?",
+        "intros; apply?",
+        "intros; simp_all",
+        "intros; positivity",
+        "intros; first | solve_by_elim | exact?"
+      ],
+      "score": 11.344958305358887
+    },
+    {
+      "group": 29,
+      "candidatePlans": 250000,
+      "planId": 3922,
+      "routeIds": [
+        3,
+        0,
+        1,
+        5,
+        6,
+        22
+      ],
+      "routeGrammar": [
+        "intros; aesop",
+        "intros; exact?",
+        "intros; apply?",
+        "intros; simp_all",
+        "intros; positivity",
+        "intros; solve_by_elim [dep_threshold,dep_convergence,dep_witness] (maxDepth := 8)"
+      ],
+      "score": 11.344958305358887
+    },
+    {
+      "group": 30,
+      "candidatePlans": 250000,
+      "planId": 3904,
+      "routeIds": [
+        4,
+        0,
+        1,
+        5,
+        6
+      ],
+      "routeGrammar": [
+        "intros; grind",
+        "intros; exact?",
+        "intros; apply?",
+        "intros; simp_all",
+        "intros; positivity"
+      ],
+      "score": 10.402856826782227
+    },
+    {
+      "group": 31,
+      "candidatePlans": 250000,
+      "planId": 3911,
+      "routeIds": [
+        5,
+        0,
+        1,
+        6,
+        11
+      ],
+      "routeGrammar": [
+        "intros; simp_all",
+        "intros; exact?",
+        "intros; apply?",
+        "intros; positivity",
+        "intros; apply dep_witness; exact?"
+      ],
+      "score": 11.406440734863281
+    },
+    {
+      "group": 32,
+      "candidatePlans": 250000,
+      "planId": 3918,
+      "routeIds": [
+        6,
+        0,
+        1,
+        5,
+        18
+      ],
+      "routeGrammar": [
+        "intros; positivity",
+        "intros; exact?",
+        "intros; apply?",
+        "intros; simp_all",
+        "intros; apply dep_witness; apply dep_threshold <;> solve_by_elim [dep_convergence]"
+      ],
+      "score": 11.344958305358887
+    },
+    {
+      "group": 33,
+      "candidatePlans": 250000,
+      "planId": 31400,
+      "routeIds": [
+        7,
+        1,
+        2,
+        5,
+        6,
+        0
+      ],
+      "routeGrammar": [
+        "intros; linarith",
+        "intros; apply?",
+        "intros; solve_by_elim",
+        "intros; simp_all",
+        "intros; positivity",
+        "intros; exact?"
+      ],
+      "score": 11.344958305358887
+    },
+    {
+      "group": 34,
+      "candidatePlans": 250000,
+      "planId": 3907,
+      "routeIds": [
+        8,
+        0,
+        1,
+        5,
+        6,
+        7
+      ],
+      "routeGrammar": [
+        "intros; solve_by_elim [dep_witness,dep_threshold,dep_convergence]",
+        "intros; exact?",
+        "intros; apply?",
+        "intros; simp_all",
+        "intros; positivity",
+        "intros; linarith"
+      ],
+      "score": 11.092145919799805
+    },
+    {
+      "group": 35,
+      "candidatePlans": 250000,
+      "planId": 3914,
+      "routeIds": [
+        9,
+        0,
+        1,
+        5,
+        6,
+        14
+      ],
+      "routeGrammar": [
+        "intros; apply dep_witness; solve_by_elim [dep_threshold,dep_convergence]",
+        "intros; exact?",
+        "intros; apply?",
+        "intros; simp_all",
+        "intros; positivity",
+        "intros; first | exact? | assumption"
+      ],
+      "score": 11.406440734863281
+    },
+    {
+      "group": 36,
+      "candidatePlans": 250000,
+      "planId": 3921,
+      "routeIds": [
+        10,
+        0,
+        1,
+        5,
+        6,
+        21
+      ],
+      "routeGrammar": [
+        "intros; apply dep_witness; apply dep_threshold <;> first | exact dep_convergence | assumption",
+        "intros; exact?",
+        "intros; apply?",
+        "intros; simp_all",
+        "intros; positivity",
+        "intros; apply dep_witness; solve_by_elim [dep_threshold,dep_convergence] (maxDepth := 6)"
+      ],
+      "score": 11.344958305358887
+    },
+    {
+      "group": 37,
+      "candidatePlans": 250000,
+      "planId": 3903,
+      "routeIds": [
+        11,
+        0,
+        1,
+        5,
+        6,
+        3
+      ],
+      "routeGrammar": [
+        "intros; apply dep_witness; exact?",
+        "intros; exact?",
+        "intros; apply?",
+        "intros; simp_all",
+        "intros; positivity",
+        "intros; aesop"
+      ],
+      "score": 11.344958305358887
+    },
+    {
+      "group": 38,
+      "candidatePlans": 250000,
+      "planId": 3910,
+      "routeIds": [
+        12,
+        0,
+        1,
+        5,
+        6,
+        10
+      ],
+      "routeGrammar": [
+        "intros; apply dep_witness; aesop (add safe apply dep_threshold) (add safe apply dep_convergence)",
+        "intros; exact?",
+        "intros; apply?",
+        "intros; simp_all",
+        "intros; positivity",
+        "intros; apply dep_witness; apply dep_threshold <;> first | exact dep_convergence | assumption"
+      ],
+      "score": 11.344958305358887
+    },
+    {
+      "group": 39,
+      "candidatePlans": 250000,
+      "planId": 3917,
+      "routeIds": [
+        13,
+        0,
+        1,
+        5,
+        6,
+        17
+      ],
+      "routeGrammar": [
+        "intros; aesop (add safe apply dep_witness) (add safe apply dep_threshold) (add safe apply dep_convergence)",
+        "intros; exact?",
+        "intros; apply?",
+        "intros; simp_all",
+        "intros; positivity",
+        "intros; first | grind | exact?"
+      ],
+      "score": 10.402856826782227
+    },
+    {
+      "group": 40,
+      "candidatePlans": 250000,
+      "planId": 3924,
+      "routeIds": [
+        14,
+        0,
+        1,
+        5,
+        6,
+        24
+      ],
+      "routeGrammar": [
+        "intros; first | exact? | assumption",
+        "intros; exact?",
+        "intros; apply?",
+        "intros; simp_all",
+        "intros; positivity",
+        "intros; first | positivity | exact?"
+      ],
+      "score": 12.190794944763184
+    }
+  ],
+  "candidateSeconds": 0.13968725001905113,
+  "note": "Ordered generic tactic plans, one shared learned model; not ten million distinct reasoning agents. Diagnostic only.",
+  "verifiedFinalists": 2
+}

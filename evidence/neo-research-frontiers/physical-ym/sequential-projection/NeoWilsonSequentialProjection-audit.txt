@@ -1,0 +1,23 @@
+'NeoWilsonSequentialProjection.exp_loss_le_one_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NeoWilsonSequentialProjection.product_retention_of_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NeoWilsonSequentialProjection.factorized_minorization' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NeoWilsonSequentialProjection.projected_conductance_of_minorization' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NeoWilsonSequentialProjection.projected_sequential_conductance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NeoWilsonSequentialProjection.uniform_projected_sequential_conductance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NeoWilsonSequentialProjection.stationary_mass_lower_of_joint_minorization' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NeoWilsonSequentialProjection.projected_stay_lower_of_joint_minorization' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NeoWilsonSequentialProjection.stationary_mass_upper_of_joint_minorization' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NeoWilsonSequentialProjection.fixed_cell_projected_escape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NeoWilsonSequentialProjection.fixed_cell_conditional_cut' depends on axioms: [propext, Classical.choice, Quot.sound]

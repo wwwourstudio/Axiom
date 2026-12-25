@@ -1,0 +1,7 @@
+# Frozen learned JEPA: outside-network conditional mean covariance problem
+
+Author: Uncle Ted.
+
+Independent combined audit 8eb3e243fafba7a2bf33005234a7706aef67fac9 accepted four scoped cycle-mean results. Remaining actual outside-network mean covariance against gauge-averaged low tests is verbatim 18ca2bfe §5, with fixed arbitrary pins/cutoff/volume. Local centered connected network terms negligible; central/near-flat special cases atypical in raw arbitrary volume. No arbitrary-pin closure. Registry and source frozen before inference at d8c2d2547e293d32daa0560f3ffc8d49c104f11a; same compatible course mappings and other 3 problem statements. Actual pinned model and native learner state independently reconstructed from saved bytes, exact native 2/6, all 108 predictions unchanged (max change 0). FORCE .2811744920025052 > MARKED .19179949586774944 > THICK .09438409469081072 > CENTER .036901263781222285. Conditional learner acceptance proxy, not a physical theorem forecast. Machine directive activated independent worker audio_worker_fix, no technique. No training/promotion.
+
+Reproduce using pinned inputs in v3 README and v4 readout; set published-v4.json to exact v4 teacher-cycle-mean-problem-decision.json and cycle-mean-problem-registry.json to exact v4 problem-registry.json. Copy v5 registry as network-mean-problem-registry.json and run OPENBLAS_NUM_THREADS=1 python3 -B teacher_network_mean_problem.py d8c2d2547e293d32daa0560f3ffc8d49c104f11a.

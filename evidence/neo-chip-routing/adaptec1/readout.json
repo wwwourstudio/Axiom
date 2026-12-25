@@ -1,0 +1,43 @@
+{
+  "author": "Uncle Ted.",
+  "benchmark": "ISPD Adaptec1 3D",
+  "grid": [
+    324,
+    324,
+    6
+  ],
+  "nets": 219794,
+  "target": "All pins connected and zero total overflow; lexicographic TOF, MOF, WL",
+  "input_sha256": "30bd00714105a1694484d3c3c83bf936b2ff697cc9ec4d5b61ce5166e077b7cb",
+  "evaluator_sha256": "6fcb36a431163f40cffa9b7ed9a3355c8d0dd6ff4fbdcf2aabdd7591a5c4a8d3",
+  "baseline": {
+    "passed": false,
+    "total_overflow": 4741898,
+    "max_overflow": 400,
+    "wirelength": 6605226,
+    "overflowed_nets": 160867,
+    "disconnected_nets": 0,
+    "official_checker_exit": 0,
+    "route_sha256": "01eeb69da5e026e29feccf8ff504d05d27e681de66e4b6dbb0c8934330fd7396",
+    "seconds": 1.782
+  },
+  "overlay": {
+    "passed": false,
+    "total_overflow": 877748,
+    "max_overflow": 66,
+    "wirelength": 7400758,
+    "overflowed_nets": 102699,
+    "disconnected_nets": 0,
+    "official_checker_exit": 0,
+    "route_sha256": "03beedd7c8a0dca304569e8171eea2fdcbf233c0d517ec4f1f77c988b8769392",
+    "seconds": 6.482,
+    "candidate_evaluations": 1000000,
+    "unchanged_proposals": 69061,
+    "accepted_updates": 134211,
+    "cleared_nets": 58962,
+    "newly_overflowed_nets": 794,
+    "overloaded_edges": 125795,
+    "zero_capacity_edges_used": 188,
+    "seed": 20261225
+  }
+}

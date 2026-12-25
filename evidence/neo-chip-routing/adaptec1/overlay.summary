@@ -1,0 +1,8 @@
+baseline_overflowed_nets=160867 baseline_disconnected=0
+pass=1 evaluated=651015 accepted=104395 overflow=1231884 peak=74
+pass=2 evaluated=1000000 accepted=134211 overflow=877748 peak=66
+evaluated=1000000 unchanged_proposals=69061 accepted_updates=134211 total_overflow=877748 max_overflow=66 wirelength=7400758 disconnected_nets=0 overflowed_nets=102699 cleared_nets=58962 newly_overflowed_nets=794 overloaded_edges=125795 zero_capacity_edges_used=188
+
+real	0m6.482s
+user	0m4.847s
+sys	0m0.913s

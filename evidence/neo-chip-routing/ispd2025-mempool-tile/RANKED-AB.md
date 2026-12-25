@@ -20,7 +20,7 @@ The verified deterministic winner lowered congestion by 6.53% versus tournament 
 ## Reproduce
 
 1. Reproduce the [frozen route](README.md), [repair branches](REPAIR.md), and [candidate notes](TRAINING-NOTES.md).
-2. Obtain the [model checkpoint](jepa/) under `jepa/real/head.npz` and its summary under `jepa/real/summary.json` (the trainer can reproduce these from the notes).
+2. Reproduce the model using [the trainer](jepa/), or decode the checked-in checkpoint with `python3 -c 'import base64,pathlib as p; d=p.Path("jepa/real"); d.mkdir(exist_ok=True); (d/"head.npz").write_bytes(base64.b64decode(p.Path("jepa/head.npz.b64").read_bytes())); (d/"summary.json").write_bytes(p.Path("jepa/summary.json").read_bytes())'`.
 3. `python3 export_ranked.py` (NumPy), then `python3 make_ranked.py` and `c++ -O3 -std=c++17 neo_ranked_ab.cpp -o neo_ranked_ab`.
 4. For each arm 0 through 3: `./neo_ranked_ab official/mempool_tile_wrap.cap official/mempool_tile_wrap.net exact-p0.route ranked-aARM.route 256 ARM ranked-head.txt ranked-excluded-tiles.txt`. Grade each output with unchanged official evaluator. See raw [Mac evidence](ranked-ab-mac.log).
 

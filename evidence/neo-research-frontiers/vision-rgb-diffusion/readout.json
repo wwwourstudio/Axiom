@@ -1,0 +1,28 @@
+{
+  "author": "Uncle Ted.",
+  "resolution": [
+    1920,
+    1920
+  ],
+  "pixel_instances": 3686400,
+  "reverse_steps": 20,
+  "pixel_updates": 73728000,
+  "training_examples": 655360,
+  "training_scenes": 640,
+  "unique_pixel_ids": 3686400,
+  "weights": 4020,
+  "training_seconds": 0.9458051480000904,
+  "render_seconds": 2.2788429470001574,
+  "preview_256_seconds": 0.13901856600023166,
+  "heldout_mae_rgb_255": 0.22710609436035156,
+  "epsilon_mse_by_step": {
+    "1": 2.7551927753166616e-11,
+    "5": 8.48786156377318e-13,
+    "10": 1.5206466728173718e-13,
+    "15": 2.963047287998094e-14,
+    "20": 8.688948146833746e-16
+  },
+  "device": "cloud CPU",
+  "png_sha256": "f7e62541db8a367fd3807ae7ad154a492afd2c57244788391b6590f85ccf6920",
+  "scope": "learned conditional linear Gaussian denoiser, DDIM from random noise; handcrafted shared scene geometry. Not general text-to-image or comparable to SDXL."
+}

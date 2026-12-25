@@ -1,0 +1,4 @@
+# M1 diffusion attempt 2 — residual predictor
+Author: Uncle Ted.
+
+[Source, frozen comparisons, render and trained weights](../evidence/neo-research-frontiers/conditional-diffusion-m1-v2/README.md). Original v1 losing to raw guide on its first cohort is preserved. V2: 448 learned diffusion weights, 28 condition-only comparator weights, 64 shared original training seeds, 24 entirely fresh held-out scenes (12000–12023); 768 actual Metal steps, chain max CPU/GPU error 2.15e-6. Frozen v1 replay verified original weights byte-for-byte and shared test/noise IDs. V2 denoising MSE .020328 vs raw guide .027688 and original v1 .027407: 26.58%, 25.83% reductions. V2 guide-conditioned generation .020613 vs original v1 .028061. However independent learned condition-only .018991 remains better. Keep that as the stricter baseline. Do not claim general intelligence/photo-quality or proven advantage of diffusion itself. No proprietary training data or paid calls.

@@ -1,0 +1,717 @@
+{
+  "engine": "158.0.8127.0",
+  "priorSha": "2871d1300cc1a5b5b80287d864bbeba9ab29a49f25a26f3774e08f1bd3258dbc",
+  "candidateSha": "1b124ed2a2797ac4bbfeaf8c353b01ca8df42c86ae84fc8ce88f6b5d61f9133c",
+  "rows": [
+    {
+      "case": "independent-new-sentences",
+      "width": 320,
+      "baseline": {
+        "case": "independent-new-sentences",
+        "width": 320,
+        "metrics": {
+          "minContrast": 9.749,
+          "maxOverflow": 0,
+          "minTarget": 44,
+          "worstHeight": 1031.2,
+          "home": {
+            "height": 803.59,
+            "overflow": 0,
+            "contrast": 9.749,
+            "target": 44,
+            "font": 16,
+            "focus": false
+          },
+          "research": {
+            "height": 1031.2,
+            "overflow": 0,
+            "contrast": 9.749,
+            "target": 44,
+            "font": 16,
+            "focus": false
+          },
+          "quote": {
+            "height": 794.38,
+            "overflow": 0,
+            "contrast": 9.749,
+            "target": 44,
+            "font": 16,
+            "focus": false
+          },
+          "image": {
+            "width": 256,
+            "height": 256,
+            "alt": true
+          }
+        },
+        "gates": {
+          "overflow": true,
+          "contrast": true,
+          "target": true,
+          "reading": true,
+          "focus": true,
+          "keyboard": true,
+          "navigation": true,
+          "search": true,
+          "evidence": true,
+          "quote": true,
+          "stability": true,
+          "semantics": true,
+          "image": true,
+          "js": true
+        },
+        "failed": [],
+        "errors": []
+      },
+      "candidate": {
+        "case": "independent-new-sentences",
+        "width": 320,
+        "metrics": {
+          "minContrast": 9.749,
+          "maxOverflow": 0,
+          "minTarget": 44,
+          "worstHeight": 911.61,
+          "home": {
+            "height": 766.34,
+            "overflow": 0,
+            "contrast": 9.749,
+            "target": 44,
+            "font": 16,
+            "focus": false
+          },
+          "research": {
+            "height": 911.61,
+            "overflow": 0,
+            "contrast": 9.749,
+            "target": 44,
+            "font": 16,
+            "focus": false
+          },
+          "quote": {
+            "height": 680.78,
+            "overflow": 0,
+            "contrast": 9.749,
+            "target": 44,
+            "font": 16,
+            "focus": false
+          },
+          "image": {
+            "width": 256,
+            "height": 256,
+            "alt": true
+          }
+        },
+        "gates": {
+          "overflow": true,
+          "contrast": true,
+          "target": true,
+          "reading": true,
+          "focus": true,
+          "keyboard": true,
+          "navigation": true,
+          "search": true,
+          "evidence": true,
+          "quote": true,
+          "stability": true,
+          "semantics": true,
+          "image": true,
+          "js": true
+        },
+        "failed": [],
+        "errors": []
+      }
+    },
+    {
+      "case": "independent-new-sentences",
+      "width": 390,
+      "baseline": {
+        "case": "independent-new-sentences",
+        "width": 390,
+        "metrics": {
+          "minContrast": 9.749,
+          "maxOverflow": 0,
+          "minTarget": 44,
+          "worstHeight": 907.3,
+          "home": {
+            "height": 650.58,
+            "overflow": 0,
+            "contrast": 9.749,
+            "target": 44,
+            "font": 16,
+            "focus": false
+          },
+          "research": {
+            "height": 907.3,
+            "overflow": 0,
+            "contrast": 9.749,
+            "target": 44,
+            "font": 16,
+            "focus": false
+          },
+          "quote": {
+            "height": 691.58,
+            "overflow": 0,
+            "contrast": 9.749,
+            "target": 44,
+            "font": 16,
+            "focus": false
+          },
+          "image": {
+            "width": 256,
+            "height": 256,
+            "alt": true
+          }
+        },
+        "gates": {
+          "overflow": true,
+          "contrast": true,
+          "target": true,
+          "reading": true,
+          "focus": true,
+          "keyboard": true,
+          "navigation": true,
+          "search": true,
+          "evidence": true,
+          "quote": true,
+          "stability": true,
+          "semantics": true,
+          "image": true,
+          "js": true
+        },
+        "failed": [],
+        "errors": []
+      },
+      "candidate": {
+        "case": "independent-new-sentences",
+        "width": 390,
+        "metrics": {
+          "minContrast": 9.749,
+          "maxOverflow": 0,
+          "minTarget": 44,
+          "worstHeight": 813.7,
+          "home": {
+            "height": 642.55,
+            "overflow": 0,
+            "contrast": 9.749,
+            "target": 44,
+            "font": 16,
+            "focus": false
+          },
+          "research": {
+            "height": 813.7,
+            "overflow": 0,
+            "contrast": 9.749,
+            "target": 44,
+            "font": 16,
+            "focus": false
+          },
+          "quote": {
+            "height": 603.98,
+            "overflow": 0,
+            "contrast": 9.749,
+            "target": 44,
+            "font": 16,
+            "focus": false
+          },
+          "image": {
+            "width": 256,
+            "height": 256,
+            "alt": true
+          }
+        },
+        "gates": {
+          "overflow": true,
+          "contrast": true,
+          "target": true,
+          "reading": true,
+          "focus": true,
+          "keyboard": true,
+          "navigation": true,
+          "search": true,
+          "evidence": true,
+          "quote": true,
+          "stability": true,
+          "semantics": true,
+          "image": true,
+          "js": true
+        },
+        "failed": [],
+        "errors": []
+      }
+    },
+    {
+      "case": "independent-new-sentences",
+      "width": 1024,
+      "baseline": {
+        "case": "independent-new-sentences",
+        "width": 1024,
+        "metrics": {
+          "minContrast": 9.749,
+          "maxOverflow": 0,
+          "minTarget": 44,
+          "worstHeight": 754.05,
+          "home": {
+            "height": 454.66,
+            "overflow": 0,
+            "contrast": 9.749,
+            "target": 44,
+            "font": 16,
+            "focus": false
+          },
+          "research": {
+            "height": 754.05,
+            "overflow": 0,
+            "contrast": 9.749,
+            "target": 44,
+            "font": 16,
+            "focus": false
+          },
+          "quote": {
+            "height": 637.19,
+            "overflow": 0,
+            "contrast": 9.749,
+            "target": 44,
+            "font": 16,
+            "focus": false
+          },
+          "image": {
+            "width": 256,
+            "height": 256,
+            "alt": true
+          }
+        },
+        "gates": {
+          "overflow": true,
+          "contrast": true,
+          "target": true,
+          "reading": true,
+          "focus": true,
+          "keyboard": true,
+          "navigation": true,
+          "search": true,
+          "evidence": true,
+          "quote": true,
+          "stability": true,
+          "semantics": true,
+          "image": true,
+          "js": true
+        },
+        "failed": [],
+        "errors": []
+      },
+      "candidate": {
+        "case": "independent-new-sentences",
+        "width": 1024,
+        "metrics": {
+          "minContrast": 9.749,
+          "maxOverflow": 0,
+          "minTarget": 44,
+          "worstHeight": 661.25,
+          "home": {
+            "height": 449.03,
+            "overflow": 0,
+            "contrast": 9.749,
+            "target": 44,
+            "font": 16,
+            "focus": false
+          },
+          "research": {
+            "height": 661.25,
+            "overflow": 0,
+            "contrast": 9.749,
+            "target": 44,
+            "font": 16,
+            "focus": false
+          },
+          "quote": {
+            "height": 550.39,
+            "overflow": 0,
+            "contrast": 9.749,
+            "target": 44,
+            "font": 16,
+            "focus": false
+          },
+          "image": {
+            "width": 256,
+            "height": 256,
+            "alt": true
+          }
+        },
+        "gates": {
+          "overflow": true,
+          "contrast": true,
+          "target": true,
+          "reading": true,
+          "focus": true,
+          "keyboard": true,
+          "navigation": true,
+          "search": true,
+          "evidence": true,
+          "quote": true,
+          "stability": true,
+          "semantics": true,
+          "image": true,
+          "js": true
+        },
+        "failed": [],
+        "errors": []
+      }
+    },
+    {
+      "case": "adversarial-long-identifier",
+      "width": 320,
+      "baseline": {
+        "case": "adversarial-long-identifier",
+        "width": 320,
+        "metrics": {
+          "minContrast": 9.749,
+          "maxOverflow": 0,
+          "minTarget": 44,
+          "worstHeight": 1028.34,
+          "home": {
+            "height": 803.59,
+            "overflow": 0,
+            "contrast": 9.749,
+            "target": 44,
+            "font": 16,
+            "focus": false
+          },
+          "research": {
+            "height": 1028.34,
+            "overflow": 0,
+            "contrast": 9.749,
+            "target": 44,
+            "font": 16,
+            "focus": false
+          },
+          "quote": {
+            "height": 794.38,
+            "overflow": 0,
+            "contrast": 9.749,
+            "target": 44,
+            "font": 16,
+            "focus": false
+          },
+          "image": {
+            "width": 256,
+            "height": 256,
+            "alt": true
+          }
+        },
+        "gates": {
+          "overflow": true,
+          "contrast": true,
+          "target": true,
+          "reading": true,
+          "focus": true,
+          "keyboard": true,
+          "navigation": true,
+          "search": true,
+          "evidence": true,
+          "quote": true,
+          "stability": true,
+          "semantics": true,
+          "image": true,
+          "js": true
+        },
+        "failed": [],
+        "errors": []
+      },
+      "candidate": {
+        "case": "adversarial-long-identifier",
+        "width": 320,
+        "metrics": {
+          "minContrast": 9.749,
+          "maxOverflow": 0,
+          "minTarget": 44,
+          "worstHeight": 908.75,
+          "home": {
+            "height": 766.34,
+            "overflow": 0,
+            "contrast": 9.749,
+            "target": 44,
+            "font": 16,
+            "focus": false
+          },
+          "research": {
+            "height": 908.75,
+            "overflow": 0,
+            "contrast": 9.749,
+            "target": 44,
+            "font": 16,
+            "focus": false
+          },
+          "quote": {
+            "height": 680.78,
+            "overflow": 0,
+            "contrast": 9.749,
+            "target": 44,
+            "font": 16,
+            "focus": false
+          },
+          "image": {
+            "width": 256,
+            "height": 256,
+            "alt": true
+          }
+        },
+        "gates": {
+          "overflow": true,
+          "contrast": true,
+          "target": true,
+          "reading": true,
+          "focus": true,
+          "keyboard": true,
+          "navigation": true,
+          "search": true,
+          "evidence": true,
+          "quote": true,
+          "stability": true,
+          "semantics": true,
+          "image": true,
+          "js": true
+        },
+        "failed": [],
+        "errors": []
+      }
+    },
+    {
+      "case": "adversarial-long-identifier",
+      "width": 390,
+      "baseline": {
+        "case": "adversarial-long-identifier",
+        "width": 390,
+        "metrics": {
+          "minContrast": 9.749,
+          "maxOverflow": 0,
+          "minTarget": 44,
+          "worstHeight": 880.44,
+          "home": {
+            "height": 650.58,
+            "overflow": 0,
+            "contrast": 9.749,
+            "target": 44,
+            "font": 16,
+            "focus": false
+          },
+          "research": {
+            "height": 880.44,
+            "overflow": 0,
+            "contrast": 9.749,
+            "target": 44,
+            "font": 16,
+            "focus": false
+          },
+          "quote": {
+            "height": 691.58,
+            "overflow": 0,
+            "contrast": 9.749,
+            "target": 44,
+            "font": 16,
+            "focus": false
+          },
+          "image": {
+            "width": 256,
+            "height": 256,
+            "alt": true
+          }
+        },
+        "gates": {
+          "overflow": true,
+          "contrast": true,
+          "target": true,
+          "reading": true,
+          "focus": true,
+          "keyboard": true,
+          "navigation": true,
+          "search": true,
+          "evidence": true,
+          "quote": true,
+          "stability": true,
+          "semantics": true,
+          "image": true,
+          "js": true
+        },
+        "failed": [],
+        "errors": []
+      },
+      "candidate": {
+        "case": "adversarial-long-identifier",
+        "width": 390,
+        "metrics": {
+          "minContrast": 9.749,
+          "maxOverflow": 0,
+          "minTarget": 44,
+          "worstHeight": 786.84,
+          "home": {
+            "height": 642.55,
+            "overflow": 0,
+            "contrast": 9.749,
+            "target": 44,
+            "font": 16,
+            "focus": false
+          },
+          "research": {
+            "height": 786.84,
+            "overflow": 0,
+            "contrast": 9.749,
+            "target": 44,
+            "font": 16,
+            "focus": false
+          },
+          "quote": {
+            "height": 603.98,
+            "overflow": 0,
+            "contrast": 9.749,
+            "target": 44,
+            "font": 16,
+            "focus": false
+          },
+          "image": {
+            "width": 256,
+            "height": 256,
+            "alt": true
+          }
+        },
+        "gates": {
+          "overflow": true,
+          "contrast": true,
+          "target": true,
+          "reading": true,
+          "focus": true,
+          "keyboard": true,
+          "navigation": true,
+          "search": true,
+          "evidence": true,
+          "quote": true,
+          "stability": true,
+          "semantics": true,
+          "image": true,
+          "js": true
+        },
+        "failed": [],
+        "errors": []
+      }
+    },
+    {
+      "case": "adversarial-long-identifier",
+      "width": 1024,
+      "baseline": {
+        "case": "adversarial-long-identifier",
+        "width": 1024,
+        "metrics": {
+          "minContrast": 9.749,
+          "maxOverflow": 0,
+          "minTarget": 44,
+          "worstHeight": 753.09,
+          "home": {
+            "height": 454.66,
+            "overflow": 0,
+            "contrast": 9.749,
+            "target": 44,
+            "font": 16,
+            "focus": false
+          },
+          "research": {
+            "height": 753.09,
+            "overflow": 0,
+            "contrast": 9.749,
+            "target": 44,
+            "font": 16,
+            "focus": false
+          },
+          "quote": {
+            "height": 637.19,
+            "overflow": 0,
+            "contrast": 9.749,
+            "target": 44,
+            "font": 16,
+            "focus": false
+          },
+          "image": {
+            "width": 256,
+            "height": 256,
+            "alt": true
+          }
+        },
+        "gates": {
+          "overflow": true,
+          "contrast": true,
+          "target": true,
+          "reading": true,
+          "focus": true,
+          "keyboard": true,
+          "navigation": true,
+          "search": true,
+          "evidence": true,
+          "quote": true,
+          "stability": true,
+          "semantics": true,
+          "image": true,
+          "js": true
+        },
+        "failed": [],
+        "errors": []
+      },
+      "candidate": {
+        "case": "adversarial-long-identifier",
+        "width": 1024,
+        "metrics": {
+          "minContrast": 9.749,
+          "maxOverflow": 0,
+          "minTarget": 44,
+          "worstHeight": 660.3,
+          "home": {
+            "height": 449.03,
+            "overflow": 0,
+            "contrast": 9.749,
+            "target": 44,
+            "font": 16,
+            "focus": false
+          },
+          "research": {
+            "height": 660.3,
+            "overflow": 0,
+            "contrast": 9.749,
+            "target": 44,
+            "font": 16,
+            "focus": false
+          },
+          "quote": {
+            "height": 550.39,
+            "overflow": 0,
+            "contrast": 9.749,
+            "target": 44,
+            "font": 16,
+            "focus": false
+          },
+          "image": {
+            "width": 256,
+            "height": 256,
+            "alt": true
+          }
+        },
+        "gates": {
+          "overflow": true,
+          "contrast": true,
+          "target": true,
+          "reading": true,
+          "focus": true,
+          "keyboard": true,
+          "navigation": true,
+          "search": true,
+          "evidence": true,
+          "quote": true,
+          "stability": true,
+          "semantics": true,
+          "image": true,
+          "js": true
+        },
+        "failed": [],
+        "errors": []
+      }
+    }
+  ],
+  "pass": true,
+  "networkRequests": 0
+}

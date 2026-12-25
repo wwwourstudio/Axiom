@@ -1,0 +1,53 @@
+{
+  "version": 4,
+  "scope": "Accepted analytic partial proof refines only FORCE problem to exact remaining low exterior spectral projection. No new learner state, training or model-feedback labels. Same frozen course eligibility, grouping and owner-directed no-abstain ranking; this conditional native acceptance proxy is not physical success.",
+  "prior_registry_commit": "4f3b22b0709e5d35d8f6260a5d2f0a53d1e81907",
+  "original_red_target_registry_commit": "30abe2f318a81ff5d610c79ac3de74abaf3125cb",
+  "teacher_checkpoint_sha256": "6283fb56115887e94f116c4ee466210d65c328b6c4e03137c5150f39cfa2bc18",
+  "learner_checkpoint_sha256": "f44abf5f5316212319b29ec4b4dd5a94c5402cb421235d035180d81ddb1373e9",
+  "learner_state_source_commit": "2cd361dcab8f9048ff0757e708a8ef9351de2509",
+  "state_rule": "Latest observed after-course6 actual learner state (2/6 confirmed), exact saved clone checkpoint and state record. No additional learner updates or manual score adjustment.",
+  "decision": "Evaluate existing teacher all 18 course scores on exact updated measured state, group the six frozen eligible course IDs by their mapped problem. Problem score = max mean predicted native calibration acceptance of its eligible courses. Select highest-scored open problem; ties lexicographic packet ID. No positive-improvement gate per owner's correction. These scores are conditional learner proxy scores, not chances of solving physical problems. Issue exact actual_red problem statement ONLY, no technique or proof body.",
+  "problems": [
+    {
+      "id": "R-THICK-RECOVERY",
+      "statement": "Reduced gauge-invariant thick observation must detect actual full low states uniformly in cutoff/volume, retaining winding sectors; finite full mesh already huge.",
+      "eligible_course_ids": [
+        13
+      ]
+    },
+    {
+      "id": "R-FORCE-AT",
+      "statement": "The only unresolved term for this color class is projection of actual mean force onto extremely-low exterior diffusion modes. Could suffice to prove this projection ≤o(L/β²) D_full(F_X), or obtain volume-uniform direct small norm relative ||X||².",
+      "eligible_course_ids": [
+        12,
+        17
+      ],
+      "remaining_target_scope": "Verbatim open target from 26116f4791c40d5e715b0220130a021d19a59d4a §5: centered actual residual mean r_X of original pinned Wilson force on each bounded color class; P_low onto actual posterior exterior diffusion eigenvalues (0, ε_L], high projection and within-path estimates already analytically audited. Return proof, exact obstruction or unresolved; physical uniformity over full volume and retained values remains required."
+    },
+    {
+      "id": "R-MARKED-TRANSPORT",
+      "statement": "Actual weak-coupling matching-scale normalized marked source transport and double-source localization, including generated interactions and large fields. No unmarked RG inference.",
+      "eligible_course_ids": [
+        14,
+        16
+      ]
+    },
+    {
+      "id": "R-HIDDEN-CENTER",
+      "statement": "Actual full periodic center/winding hidden sectors need independent low-mode detection or positive physical threshold. Twist trace identity alone insufficient.",
+      "eligible_course_ids": [
+        15
+      ]
+    }
+  ],
+  "prior_problem_registry_commit": "1920e09c41f9a0425ae562609f8c500d43b65fb1",
+  "accepted_partial_proof_refs": [
+    "bef6238",
+    "1ce77077",
+    "26116f4791c40d5e715b0220130a021d19a59d4a",
+    "4a069c47aadbb207a5e26131290bc442fd6b71a1",
+    "adbc213611778cab64ffdbe2fdd459e2ff5083c8"
+  ],
+  "problem_statement_provenance": "FORCE revised statement is exact consecutive sentences from 26116f4 §5; all other three problem statements and all eligible course IDs unchanged from 1920e09c."
+}

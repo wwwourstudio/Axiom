@@ -1,0 +1,23 @@
+# Standalone Axiom G11: honor real browser text-size preference
+
+Author: Uncle Ted.
+
+Owner-authorized delayed 08:40 UTC standalone website bounded checkpoint, separate from WorkBenchQ and physical research. Exact G10 baseline commit 4fb2df5c80c8c88648d6e9b9cd983712a357dff3, HTML SHA-256 d15b9bb4d966a157ec2fb30febd2fdbe36f3822e955e5cd6226c3b1030926dc1; frozen G1 script SHA f59af7e258b9d3f2f86bff4f58f249ee7bd6e27b6106b75d2834a87ead244ea6. Same cached Chromium 158.0.8127.0/Playwright Core. All six modules reviewed; no content, original artwork/alt, script, product claims or default appearance changes.
+
+## Actual new accessibility defect and bounded selection
+
+Used the actual Chromium CDP Page.setFontSizes with fontSizes.standard/fixed (not a CSS-injected test simulation). Browser document default root really grows to 24px/32px; G10 body remains **16px**, desktop title remains 44px. That ignores the person's default font preference. Converting to relative body/title gives actual 24px/32px, but naive 32px at 320 viewport causes 6px document overflow in Quote, reset 26×254px (8px internal clipping) and a 76.81px search box. The accepted CSS-only 17em font-relative container stacks search and quote controls when needed and increases wrapped header clearance, while preserving default 16px exact layout. At 320px/32px quote overflow 6→0, reset **108.89×62px** with zero clipping and search width **280px**, actual 32px text. Native browser preference changes only, not full WCAG certification. Large-text heading wraps rather than clips. The original 16px default artwork, normal layout and content are unaltered.
+
+Six deterministic logical CSS candidate variants × 33 width/font cases =198 real browser tests. G10 11/33 (all larger preferences ignored); rem-only 26/33, 14em 32/33, 15em/16em/17em each 33/33 with default geometry identical. Initial smallest eligible 15em failed the first independent 360px/20px focus clearance (-3px). Preserve that failed result; choose the *already tested* 17em candidate by strongest original minimum focus clearance +0.328px instead of +0.031px. Replayed original 33/33, prior first held-out 22/22 and additional untouched 18/22/26/30px preference cases 28/28 (minimum focus clearance +1px). No gate relaxed. Two selected 320px/32px before/after route screenshot pairs visually checked, and all 12 default 16px before/after Home/Research/Quote screenshots at 320/390/768/1440 are byte-identical. Zero network across tests. No unsupported learned JEPA/model claim; these are deterministic CSS variants. Accepted HTML SHA-256 **044de88b657f3fb888fcd609a47690381b8985c2536690bc43ad90721d63c949**. G10 and earlier champion are rollback artifacts; no live deploy, spend, new repo or real quote/job.
+
+## Unchanged inherited gates
+
+G10/G11 each passed 616/616 frozen decisions (168 original +84 held-out +168 tablet +196 mobile), default 320 worst 766.89 and 390 worst 668.20 unchanged. 40 open-state checks, 112 geometry states, 30 keyboard/interaction cases and 36/36 exact G10 placeholder/focus regression (18 each) all pass; no baseline gate changed. Browser screenshot/hash/readout files preserve exact interaction and status controls. Network zero.
+
+## Reproduce
+
+Extract G10 champion as g10-pinned-exact.html and G1 site-tournament.cjs from evidence/neo-research-frontiers/axiom-website-tournament/site-tournament.cjs. Set CHROMIUM_PATH to the same cached Chromium, G1_SOURCE to G1 script, G10_CHAMPION to G10 HTML. Initial bounded run `node g11-initial-tournament.cjs` writes g11-font-preference.json, then intentionally fails at the original first held-out; rename this initial output g11-initial-tournament.json. The exact initial and final raw reports are stored losslessly gzip-compressed to keep evidence bounded:
+- g11-initial-tournament.json raw SHA-256 c47fbb09de4569489505c80431a061c952e7af338592de2847a094cc2bb54243; gzip SHA-256 351f5aa0e73a26e676ef6e7f2567a4cf230d9531fc7d8e1472af61a22d998d7a.
+- g11-font-preference.json raw SHA-256 714d2e5495d1f513990ebb3c59b2e444d5de38da845dfba4ab42a47c92a8a1df; gzip SHA-256 25beed06465148b1002a6467e2868b6a0c936d3a5ea4808733ae4bcd4f456f7f.
+
+Run `gzip -dk g11-initial-tournament.json.gz` if using committed result, then `node g11-font-preference.cjs` for the 83 replay/held-out browser cases and screenshot identity checks. Run unchanged pinned scripts original-frozen.cjs, heldout.cjs, tablet-holdout.cjs, mobile-holdout.cjs, open-state.cjs, layout-audit.cjs, interaction-audit.cjs, filtered-screenshots.cjs, g10-regression.cjs (only pinned inputs updated, original G10 test function retained). New default font user preference behavior fixes real accessibility without redesign churn. No further changes absent measurable remaining defect.

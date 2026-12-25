@@ -1,0 +1,1425 @@
+{
+  "engine": "158.0.8127.0",
+  "priorSha": "d15b9bb4d966a157ec2fb30febd2fdbe36f3822e955e5cd6226c3b1030926dc1",
+  "candidateSha": "044de88b657f3fb888fcd609a47690381b8985c2536690bc43ad90721d63c949",
+  "rows": [
+    {
+      "case": "g8-frozen-new-tablet-multilingual",
+      "width": 759,
+      "baseline": {
+        "case": "g8-frozen-new-tablet-multilingual",
+        "width": 759,
+        "metrics": {
+          "minContrast": 9.749,
+          "maxOverflow": 0,
+          "minTarget": 44,
+          "worstHeight": 646.45,
+          "home": {
+            "height": 512.67,
+            "overflow": 0,
+            "contrast": 9.749,
+            "target": 44,
+            "font": 16,
+            "focus": false
+          },
+          "research": {
+            "height": 646.45,
+            "overflow": 0,
+            "contrast": 9.749,
+            "target": 44,
+            "font": 16,
+            "focus": false
+          },
+          "quote": {
+            "height": 457.59,
+            "overflow": 0,
+            "contrast": 9.749,
+            "target": 44,
+            "font": 16,
+            "focus": false
+          },
+          "image": {
+            "width": 256,
+            "height": 256,
+            "alt": true
+          }
+        },
+        "gates": {
+          "overflow": true,
+          "contrast": true,
+          "target": true,
+          "reading": true,
+          "focus": true,
+          "keyboard": true,
+          "navigation": true,
+          "search": true,
+          "evidence": true,
+          "quote": true,
+          "stability": true,
+          "semantics": true,
+          "image": true,
+          "js": true
+        },
+        "failed": [],
+        "errors": []
+      },
+      "candidate": {
+        "case": "g8-frozen-new-tablet-multilingual",
+        "width": 759,
+        "metrics": {
+          "minContrast": 9.749,
+          "maxOverflow": 0,
+          "minTarget": 44,
+          "worstHeight": 646.45,
+          "home": {
+            "height": 512.67,
+            "overflow": 0,
+            "contrast": 9.749,
+            "target": 44,
+            "font": 16,
+            "focus": false
+          },
+          "research": {
+            "height": 646.45,
+            "overflow": 0,
+            "contrast": 9.749,
+            "target": 44,
+            "font": 16,
+            "focus": false
+          },
+          "quote": {
+            "height": 457.59,
+            "overflow": 0,
+            "contrast": 9.749,
+            "target": 44,
+            "font": 16,
+            "focus": false
+          },
+          "image": {
+            "width": 256,
+            "height": 256,
+            "alt": true
+          }
+        },
+        "gates": {
+          "overflow": true,
+          "contrast": true,
+          "target": true,
+          "reading": true,
+          "focus": true,
+          "keyboard": true,
+          "navigation": true,
+          "search": true,
+          "evidence": true,
+          "quote": true,
+          "stability": true,
+          "semantics": true,
+          "image": true,
+          "js": true
+        },
+        "failed": [],
+        "errors": []
+      }
+    },
+    {
+      "case": "g8-frozen-new-tablet-multilingual",
+      "width": 760,
+      "baseline": {
+        "case": "g8-frozen-new-tablet-multilingual",
+        "width": 760,
+        "metrics": {
+          "minContrast": 9.749,
+          "maxOverflow": 0,
+          "minTarget": 44,
+          "worstHeight": 659.25,
+          "home": {
+            "height": 532.44,
+            "overflow": 0,
+            "contrast": 9.749,
+            "target": 44,
+            "font": 16,
+            "focus": false
+          },
+          "research": {
+            "height": 659.25,
+            "overflow": 0,
+            "contrast": 9.749,
+            "target": 44,
+            "font": 16,
+            "focus": false
+          },
+          "quote": {
+            "height": 440.39,
+            "overflow": 0,
+            "contrast": 9.749,
+            "target": 44,
+            "font": 16,
+            "focus": false
+          },
+          "image": {
+            "width": 256,
+            "height": 256,
+            "alt": true
+          }
+        },
+        "gates": {
+          "overflow": true,
+          "contrast": true,
+          "target": true,
+          "reading": true,
+          "focus": true,
+          "keyboard": true,
+          "navigation": true,
+          "search": true,
+          "evidence": true,
+          "quote": true,
+          "stability": true,
+          "semantics": true,
+          "image": true,
+          "js": true
+        },
+        "failed": [],
+        "errors": []
+      },
+      "candidate": {
+        "case": "g8-frozen-new-tablet-multilingual",
+        "width": 760,
+        "metrics": {
+          "minContrast": 9.749,
+          "maxOverflow": 0,
+          "minTarget": 44,
+          "worstHeight": 659.25,
+          "home": {
+            "height": 532.44,
+            "overflow": 0,
+            "contrast": 9.749,
+            "target": 44,
+            "font": 16,
+            "focus": false
+          },
+          "research": {
+            "height": 659.25,
+            "overflow": 0,
+            "contrast": 9.749,
+            "target": 44,
+            "font": 16,
+            "focus": false
+          },
+          "quote": {
+            "height": 440.39,
+            "overflow": 0,
+            "contrast": 9.749,
+            "target": 44,
+            "font": 16,
+            "focus": false
+          },
+          "image": {
+            "width": 256,
+            "height": 256,
+            "alt": true
+          }
+        },
+        "gates": {
+          "overflow": true,
+          "contrast": true,
+          "target": true,
+          "reading": true,
+          "focus": true,
+          "keyboard": true,
+          "navigation": true,
+          "search": true,
+          "evidence": true,
+          "quote": true,
+          "stability": true,
+          "semantics": true,
+          "image": true,
+          "js": true
+        },
+        "failed": [],
+        "errors": []
+      }
+    },
+    {
+      "case": "g8-frozen-new-tablet-multilingual",
+      "width": 768,
+      "baseline": {
+        "case": "g8-frozen-new-tablet-multilingual",
+        "width": 768,
+        "metrics": {
+          "minContrast": 9.749,
+          "maxOverflow": 0,
+          "minTarget": 44,
+          "worstHeight": 659.25,
+          "home": {
+            "height": 532.44,
+            "overflow": 0,
+            "contrast": 9.749,
+            "target": 44,
+            "font": 16,
+            "focus": false
+          },
+          "research": {
+            "height": 659.25,
+            "overflow": 0,
+            "contrast": 9.749,
+            "target": 44,
+            "font": 16,
+            "focus": false
+          },
+          "quote": {
+            "height": 440.39,
+            "overflow": 0,
+            "contrast": 9.749,
+            "target": 44,
+            "font": 16,
+            "focus": false
+          },
+          "image": {
+            "width": 256,
+            "height": 256,
+            "alt": true
+          }
+        },
+        "gates": {
+          "overflow": true,
+          "contrast": true,
+          "target": true,
+          "reading": true,
+          "focus": true,
+          "keyboard": true,
+          "navigation": true,
+          "search": true,
+          "evidence": true,
+          "quote": true,
+          "stability": true,
+          "semantics": true,
+          "image": true,
+          "js": true
+        },
+        "failed": [],
+        "errors": []
+      },
+      "candidate": {
+        "case": "g8-frozen-new-tablet-multilingual",
+        "width": 768,
+        "metrics": {
+          "minContrast": 9.749,
+          "maxOverflow": 0,
+          "minTarget": 44,
+          "worstHeight": 659.25,
+          "home": {
+            "height": 532.44,
+            "overflow": 0,
+            "contrast": 9.749,
+            "target": 44,
+            "font": 16,
+            "focus": false
+          },
+          "research": {
+            "height": 659.25,
+            "overflow": 0,
+            "contrast": 9.749,
+            "target": 44,
+            "font": 16,
+            "focus": false
+          },
+          "quote": {
+            "height": 440.39,
+            "overflow": 0,
+            "contrast": 9.749,
+            "target": 44,
+            "font": 16,
+            "focus": false
+          },
+          "image": {
+            "width": 256,
+            "height": 256,
+            "alt": true
+          }
+        },
+        "gates": {
+          "overflow": true,
+          "contrast": true,
+          "target": true,
+          "reading": true,
+          "focus": true,
+          "keyboard": true,
+          "navigation": true,
+          "search": true,
+          "evidence": true,
+          "quote": true,
+          "stability": true,
+          "semantics": true,
+          "image": true,
+          "js": true
+        },
+        "failed": [],
+        "errors": []
+      }
+    },
+    {
+      "case": "g8-frozen-new-tablet-multilingual",
+      "width": 820,
+      "baseline": {
+        "case": "g8-frozen-new-tablet-multilingual",
+        "width": 820,
+        "metrics": {
+          "minContrast": 9.749,
+          "maxOverflow": 0,
+          "minTarget": 44,
+          "worstHeight": 635.25,
+          "home": {
+            "height": 532.44,
+            "overflow": 0,
+            "contrast": 9.749,
+            "target": 44,
+            "font": 16,
+            "focus": false
+          },
+          "research": {
+            "height": 635.25,
+            "overflow": 0,
+            "contrast": 9.749,
+            "target": 44,
+            "font": 16,
+            "focus": false
+          },
+          "quote": {
+            "height": 440.39,
+            "overflow": 0,
+            "contrast": 9.749,
+            "target": 44,
+            "font": 16,
+            "focus": false
+          },
+          "image": {
+            "width": 256,
+            "height": 256,
+            "alt": true
+          }
+        },
+        "gates": {
+          "overflow": true,
+          "contrast": true,
+          "target": true,
+          "reading": true,
+          "focus": true,
+          "keyboard": true,
+          "navigation": true,
+          "search": true,
+          "evidence": true,
+          "quote": true,
+          "stability": true,
+          "semantics": true,
+          "image": true,
+          "js": true
+        },
+        "failed": [],
+        "errors": []
+      },
+      "candidate": {
+        "case": "g8-frozen-new-tablet-multilingual",
+        "width": 820,
+        "metrics": {
+          "minContrast": 9.749,
+          "maxOverflow": 0,
+          "minTarget": 44,
+          "worstHeight": 635.25,
+          "home": {
+            "height": 532.44,
+            "overflow": 0,
+            "contrast": 9.749,
+            "target": 44,
+            "font": 16,
+            "focus": false
+          },
+          "research": {
+            "height": 635.25,
+            "overflow": 0,
+            "contrast": 9.749,
+            "target": 44,
+            "font": 16,
+            "focus": false
+          },
+          "quote": {
+            "height": 440.39,
+            "overflow": 0,
+            "contrast": 9.749,
+            "target": 44,
+            "font": 16,
+            "focus": false
+          },
+          "image": {
+            "width": 256,
+            "height": 256,
+            "alt": true
+          }
+        },
+        "gates": {
+          "overflow": true,
+          "contrast": true,
+          "target": true,
+          "reading": true,
+          "focus": true,
+          "keyboard": true,
+          "navigation": true,
+          "search": true,
+          "evidence": true,
+          "quote": true,
+          "stability": true,
+          "semantics": true,
+          "image": true,
+          "js": true
+        },
+        "failed": [],
+        "errors": []
+      }
+    },
+    {
+      "case": "g8-frozen-new-tablet-multilingual",
+      "width": 899,
+      "baseline": {
+        "case": "g8-frozen-new-tablet-multilingual",
+        "width": 899,
+        "metrics": {
+          "minContrast": 9.749,
+          "maxOverflow": 0,
+          "minTarget": 44,
+          "worstHeight": 635.25,
+          "home": {
+            "height": 510.05,
+            "overflow": 0,
+            "contrast": 9.749,
+            "target": 44,
+            "font": 16,
+            "focus": false
+          },
+          "research": {
+            "height": 635.25,
+            "overflow": 0,
+            "contrast": 9.749,
+            "target": 44,
+            "font": 16,
+            "focus": false
+          },
+          "quote": {
+            "height": 440.39,
+            "overflow": 0,
+            "contrast": 9.749,
+            "target": 44,
+            "font": 16,
+            "focus": false
+          },
+          "image": {
+            "width": 256,
+            "height": 256,
+            "alt": true
+          }
+        },
+        "gates": {
+          "overflow": true,
+          "contrast": true,
+          "target": true,
+          "reading": true,
+          "focus": true,
+          "keyboard": true,
+          "navigation": true,
+          "search": true,
+          "evidence": true,
+          "quote": true,
+          "stability": true,
+          "semantics": true,
+          "image": true,
+          "js": true
+        },
+        "failed": [],
+        "errors": []
+      },
+      "candidate": {
+        "case": "g8-frozen-new-tablet-multilingual",
+        "width": 899,
+        "metrics": {
+          "minContrast": 9.749,
+          "maxOverflow": 0,
+          "minTarget": 44,
+          "worstHeight": 635.25,
+          "home": {
+            "height": 510.05,
+            "overflow": 0,
+            "contrast": 9.749,
+            "target": 44,
+            "font": 16,
+            "focus": false
+          },
+          "research": {
+            "height": 635.25,
+            "overflow": 0,
+            "contrast": 9.749,
+            "target": 44,
+            "font": 16,
+            "focus": false
+          },
+          "quote": {
+            "height": 440.39,
+            "overflow": 0,
+            "contrast": 9.749,
+            "target": 44,
+            "font": 16,
+            "focus": false
+          },
+          "image": {
+            "width": 256,
+            "height": 256,
+            "alt": true
+          }
+        },
+        "gates": {
+          "overflow": true,
+          "contrast": true,
+          "target": true,
+          "reading": true,
+          "focus": true,
+          "keyboard": true,
+          "navigation": true,
+          "search": true,
+          "evidence": true,
+          "quote": true,
+          "stability": true,
+          "semantics": true,
+          "image": true,
+          "js": true
+        },
+        "failed": [],
+        "errors": []
+      }
+    },
+    {
+      "case": "g8-frozen-new-tablet-multilingual",
+      "width": 900,
+      "baseline": {
+        "case": "g8-frozen-new-tablet-multilingual",
+        "width": 900,
+        "metrics": {
+          "minContrast": 9.749,
+          "maxOverflow": 0,
+          "minTarget": 44,
+          "worstHeight": 629.25,
+          "home": {
+            "height": 463.42,
+            "overflow": 0,
+            "contrast": 9.749,
+            "target": 44,
+            "font": 16,
+            "focus": false
+          },
+          "research": {
+            "height": 629.25,
+            "overflow": 0,
+            "contrast": 9.749,
+            "target": 44,
+            "font": 16,
+            "focus": false
+          },
+          "quote": {
+            "height": 428.39,
+            "overflow": 0,
+            "contrast": 9.749,
+            "target": 44,
+            "font": 16,
+            "focus": false
+          },
+          "image": {
+            "width": 256,
+            "height": 256,
+            "alt": true
+          }
+        },
+        "gates": {
+          "overflow": true,
+          "contrast": true,
+          "target": true,
+          "reading": true,
+          "focus": true,
+          "keyboard": true,
+          "navigation": true,
+          "search": true,
+          "evidence": true,
+          "quote": true,
+          "stability": true,
+          "semantics": true,
+          "image": true,
+          "js": true
+        },
+        "failed": [],
+        "errors": []
+      },
+      "candidate": {
+        "case": "g8-frozen-new-tablet-multilingual",
+        "width": 900,
+        "metrics": {
+          "minContrast": 9.749,
+          "maxOverflow": 0,
+          "minTarget": 44,
+          "worstHeight": 629.25,
+          "home": {
+            "height": 463.42,
+            "overflow": 0,
+            "contrast": 9.749,
+            "target": 44,
+            "font": 16,
+            "focus": false
+          },
+          "research": {
+            "height": 629.25,
+            "overflow": 0,
+            "contrast": 9.749,
+            "target": 44,
+            "font": 16,
+            "focus": false
+          },
+          "quote": {
+            "height": 428.39,
+            "overflow": 0,
+            "contrast": 9.749,
+            "target": 44,
+            "font": 16,
+            "focus": false
+          },
+          "image": {
+            "width": 256,
+            "height": 256,
+            "alt": true
+          }
+        },
+        "gates": {
+          "overflow": true,
+          "contrast": true,
+          "target": true,
+          "reading": true,
+          "focus": true,
+          "keyboard": true,
+          "navigation": true,
+          "search": true,
+          "evidence": true,
+          "quote": true,
+          "stability": true,
+          "semantics": true,
+          "image": true,
+          "js": true
+        },
+        "failed": [],
+        "errors": []
+      }
+    },
+    {
+      "case": "g8-frozen-new-tablet-identifier",
+      "width": 759,
+      "baseline": {
+        "case": "g8-frozen-new-tablet-identifier",
+        "width": 759,
+        "metrics": {
+          "minContrast": 9.749,
+          "maxOverflow": 0,
+          "minTarget": 44,
+          "worstHeight": 597.5,
+          "home": {
+            "height": 512.67,
+            "overflow": 0,
+            "contrast": 9.749,
+            "target": 44,
+            "font": 16,
+            "focus": false
+          },
+          "research": {
+            "height": 597.5,
+            "overflow": 0,
+            "contrast": 9.749,
+            "target": 44,
+            "font": 16,
+            "focus": false
+          },
+          "quote": {
+            "height": 457.59,
+            "overflow": 0,
+            "contrast": 9.749,
+            "target": 44,
+            "font": 16,
+            "focus": false
+          },
+          "image": {
+            "width": 256,
+            "height": 256,
+            "alt": true
+          }
+        },
+        "gates": {
+          "overflow": true,
+          "contrast": true,
+          "target": true,
+          "reading": true,
+          "focus": true,
+          "keyboard": true,
+          "navigation": true,
+          "search": true,
+          "evidence": true,
+          "quote": true,
+          "stability": true,
+          "semantics": true,
+          "image": true,
+          "js": true
+        },
+        "failed": [],
+        "errors": []
+      },
+      "candidate": {
+        "case": "g8-frozen-new-tablet-identifier",
+        "width": 759,
+        "metrics": {
+          "minContrast": 9.749,
+          "maxOverflow": 0,
+          "minTarget": 44,
+          "worstHeight": 597.5,
+          "home": {
+            "height": 512.67,
+            "overflow": 0,
+            "contrast": 9.749,
+            "target": 44,
+            "font": 16,
+            "focus": false
+          },
+          "research": {
+            "height": 597.5,
+            "overflow": 0,
+            "contrast": 9.749,
+            "target": 44,
+            "font": 16,
+            "focus": false
+          },
+          "quote": {
+            "height": 457.59,
+            "overflow": 0,
+            "contrast": 9.749,
+            "target": 44,
+            "font": 16,
+            "focus": false
+          },
+          "image": {
+            "width": 256,
+            "height": 256,
+            "alt": true
+          }
+        },
+        "gates": {
+          "overflow": true,
+          "contrast": true,
+          "target": true,
+          "reading": true,
+          "focus": true,
+          "keyboard": true,
+          "navigation": true,
+          "search": true,
+          "evidence": true,
+          "quote": true,
+          "stability": true,
+          "semantics": true,
+          "image": true,
+          "js": true
+        },
+        "failed": [],
+        "errors": []
+      }
+    },
+    {
+      "case": "g8-frozen-new-tablet-identifier",
+      "width": 760,
+      "baseline": {
+        "case": "g8-frozen-new-tablet-identifier",
+        "width": 760,
+        "metrics": {
+          "minContrast": 9.749,
+          "maxOverflow": 0,
+          "minTarget": 44,
+          "worstHeight": 634.3,
+          "home": {
+            "height": 532.44,
+            "overflow": 0,
+            "contrast": 9.749,
+            "target": 44,
+            "font": 16,
+            "focus": false
+          },
+          "research": {
+            "height": 634.3,
+            "overflow": 0,
+            "contrast": 9.749,
+            "target": 44,
+            "font": 16,
+            "focus": false
+          },
+          "quote": {
+            "height": 440.39,
+            "overflow": 0,
+            "contrast": 9.749,
+            "target": 44,
+            "font": 16,
+            "focus": false
+          },
+          "image": {
+            "width": 256,
+            "height": 256,
+            "alt": true
+          }
+        },
+        "gates": {
+          "overflow": true,
+          "contrast": true,
+          "target": true,
+          "reading": true,
+          "focus": true,
+          "keyboard": true,
+          "navigation": true,
+          "search": true,
+          "evidence": true,
+          "quote": true,
+          "stability": true,
+          "semantics": true,
+          "image": true,
+          "js": true
+        },
+        "failed": [],
+        "errors": []
+      },
+      "candidate": {
+        "case": "g8-frozen-new-tablet-identifier",
+        "width": 760,
+        "metrics": {
+          "minContrast": 9.749,
+          "maxOverflow": 0,
+          "minTarget": 44,
+          "worstHeight": 634.3,
+          "home": {
+            "height": 532.44,
+            "overflow": 0,
+            "contrast": 9.749,
+            "target": 44,
+            "font": 16,
+            "focus": false
+          },
+          "research": {
+            "height": 634.3,
+            "overflow": 0,
+            "contrast": 9.749,
+            "target": 44,
+            "font": 16,
+            "focus": false
+          },
+          "quote": {
+            "height": 440.39,
+            "overflow": 0,
+            "contrast": 9.749,
+            "target": 44,
+            "font": 16,
+            "focus": false
+          },
+          "image": {
+            "width": 256,
+            "height": 256,
+            "alt": true
+          }
+        },
+        "gates": {
+          "overflow": true,
+          "contrast": true,
+          "target": true,
+          "reading": true,
+          "focus": true,
+          "keyboard": true,
+          "navigation": true,
+          "search": true,
+          "evidence": true,
+          "quote": true,
+          "stability": true,
+          "semantics": true,
+          "image": true,
+          "js": true
+        },
+        "failed": [],
+        "errors": []
+      }
+    },
+    {
+      "case": "g8-frozen-new-tablet-identifier",
+      "width": 768,
+      "baseline": {
+        "case": "g8-frozen-new-tablet-identifier",
+        "width": 768,
+        "metrics": {
+          "minContrast": 9.749,
+          "maxOverflow": 0,
+          "minTarget": 44,
+          "worstHeight": 610.3,
+          "home": {
+            "height": 532.44,
+            "overflow": 0,
+            "contrast": 9.749,
+            "target": 44,
+            "font": 16,
+            "focus": false
+          },
+          "research": {
+            "height": 610.3,
+            "overflow": 0,
+            "contrast": 9.749,
+            "target": 44,
+            "font": 16,
+            "focus": false
+          },
+          "quote": {
+            "height": 440.39,
+            "overflow": 0,
+            "contrast": 9.749,
+            "target": 44,
+            "font": 16,
+            "focus": false
+          },
+          "image": {
+            "width": 256,
+            "height": 256,
+            "alt": true
+          }
+        },
+        "gates": {
+          "overflow": true,
+          "contrast": true,
+          "target": true,
+          "reading": true,
+          "focus": true,
+          "keyboard": true,
+          "navigation": true,
+          "search": true,
+          "evidence": true,
+          "quote": true,
+          "stability": true,
+          "semantics": true,
+          "image": true,
+          "js": true
+        },
+        "failed": [],
+        "errors": []
+      },
+      "candidate": {
+        "case": "g8-frozen-new-tablet-identifier",
+        "width": 768,
+        "metrics": {
+          "minContrast": 9.749,
+          "maxOverflow": 0,
+          "minTarget": 44,
+          "worstHeight": 610.3,
+          "home": {
+            "height": 532.44,
+            "overflow": 0,
+            "contrast": 9.749,
+            "target": 44,
+            "font": 16,
+            "focus": false
+          },
+          "research": {
+            "height": 610.3,
+            "overflow": 0,
+            "contrast": 9.749,
+            "target": 44,
+            "font": 16,
+            "focus": false
+          },
+          "quote": {
+            "height": 440.39,
+            "overflow": 0,
+            "contrast": 9.749,
+            "target": 44,
+            "font": 16,
+            "focus": false
+          },
+          "image": {
+            "width": 256,
+            "height": 256,
+            "alt": true
+          }
+        },
+        "gates": {
+          "overflow": true,
+          "contrast": true,
+          "target": true,
+          "reading": true,
+          "focus": true,
+          "keyboard": true,
+          "navigation": true,
+          "search": true,
+          "evidence": true,
+          "quote": true,
+          "stability": true,
+          "semantics": true,
+          "image": true,
+          "js": true
+        },
+        "failed": [],
+        "errors": []
+      }
+    },
+    {
+      "case": "g8-frozen-new-tablet-identifier",
+      "width": 820,
+      "baseline": {
+        "case": "g8-frozen-new-tablet-identifier",
+        "width": 820,
+        "metrics": {
+          "minContrast": 9.749,
+          "maxOverflow": 0,
+          "minTarget": 44,
+          "worstHeight": 610.3,
+          "home": {
+            "height": 532.44,
+            "overflow": 0,
+            "contrast": 9.749,
+            "target": 44,
+            "font": 16,
+            "focus": false
+          },
+          "research": {
+            "height": 610.3,
+            "overflow": 0,
+            "contrast": 9.749,
+            "target": 44,
+            "font": 16,
+            "focus": false
+          },
+          "quote": {
+            "height": 440.39,
+            "overflow": 0,
+            "contrast": 9.749,
+            "target": 44,
+            "font": 16,
+            "focus": false
+          },
+          "image": {
+            "width": 256,
+            "height": 256,
+            "alt": true
+          }
+        },
+        "gates": {
+          "overflow": true,
+          "contrast": true,
+          "target": true,
+          "reading": true,
+          "focus": true,
+          "keyboard": true,
+          "navigation": true,
+          "search": true,
+          "evidence": true,
+          "quote": true,
+          "stability": true,
+          "semantics": true,
+          "image": true,
+          "js": true
+        },
+        "failed": [],
+        "errors": []
+      },
+      "candidate": {
+        "case": "g8-frozen-new-tablet-identifier",
+        "width": 820,
+        "metrics": {
+          "minContrast": 9.749,
+          "maxOverflow": 0,
+          "minTarget": 44,
+          "worstHeight": 610.3,
+          "home": {
+            "height": 532.44,
+            "overflow": 0,
+            "contrast": 9.749,
+            "target": 44,
+            "font": 16,
+            "focus": false
+          },
+          "research": {
+            "height": 610.3,
+            "overflow": 0,
+            "contrast": 9.749,
+            "target": 44,
+            "font": 16,
+            "focus": false
+          },
+          "quote": {
+            "height": 440.39,
+            "overflow": 0,
+            "contrast": 9.749,
+            "target": 44,
+            "font": 16,
+            "focus": false
+          },
+          "image": {
+            "width": 256,
+            "height": 256,
+            "alt": true
+          }
+        },
+        "gates": {
+          "overflow": true,
+          "contrast": true,
+          "target": true,
+          "reading": true,
+          "focus": true,
+          "keyboard": true,
+          "navigation": true,
+          "search": true,
+          "evidence": true,
+          "quote": true,
+          "stability": true,
+          "semantics": true,
+          "image": true,
+          "js": true
+        },
+        "failed": [],
+        "errors": []
+      }
+    },
+    {
+      "case": "g8-frozen-new-tablet-identifier",
+      "width": 899,
+      "baseline": {
+        "case": "g8-frozen-new-tablet-identifier",
+        "width": 899,
+        "metrics": {
+          "minContrast": 9.749,
+          "maxOverflow": 0,
+          "minTarget": 44,
+          "worstHeight": 610.3,
+          "home": {
+            "height": 510.05,
+            "overflow": 0,
+            "contrast": 9.749,
+            "target": 44,
+            "font": 16,
+            "focus": false
+          },
+          "research": {
+            "height": 610.3,
+            "overflow": 0,
+            "contrast": 9.749,
+            "target": 44,
+            "font": 16,
+            "focus": false
+          },
+          "quote": {
+            "height": 440.39,
+            "overflow": 0,
+            "contrast": 9.749,
+            "target": 44,
+            "font": 16,
+            "focus": false
+          },
+          "image": {
+            "width": 256,
+            "height": 256,
+            "alt": true
+          }
+        },
+        "gates": {
+          "overflow": true,
+          "contrast": true,
+          "target": true,
+          "reading": true,
+          "focus": true,
+          "keyboard": true,
+          "navigation": true,
+          "search": true,
+          "evidence": true,
+          "quote": true,
+          "stability": true,
+          "semantics": true,
+          "image": true,
+          "js": true
+        },
+        "failed": [],
+        "errors": []
+      },
+      "candidate": {
+        "case": "g8-frozen-new-tablet-identifier",
+        "width": 899,
+        "metrics": {
+          "minContrast": 9.749,
+          "maxOverflow": 0,
+          "minTarget": 44,
+          "worstHeight": 610.3,
+          "home": {
+            "height": 510.05,
+            "overflow": 0,
+            "contrast": 9.749,
+            "target": 44,
+            "font": 16,
+            "focus": false
+          },
+          "research": {
+            "height": 610.3,
+            "overflow": 0,
+            "contrast": 9.749,
+            "target": 44,
+            "font": 16,
+            "focus": false
+          },
+          "quote": {
+            "height": 440.39,
+            "overflow": 0,
+            "contrast": 9.749,
+            "target": 44,
+            "font": 16,
+            "focus": false
+          },
+          "image": {
+            "width": 256,
+            "height": 256,
+            "alt": true
+          }
+        },
+        "gates": {
+          "overflow": true,
+          "contrast": true,
+          "target": true,
+          "reading": true,
+          "focus": true,
+          "keyboard": true,
+          "navigation": true,
+          "search": true,
+          "evidence": true,
+          "quote": true,
+          "stability": true,
+          "semantics": true,
+          "image": true,
+          "js": true
+        },
+        "failed": [],
+        "errors": []
+      }
+    },
+    {
+      "case": "g8-frozen-new-tablet-identifier",
+      "width": 900,
+      "baseline": {
+        "case": "g8-frozen-new-tablet-identifier",
+        "width": 900,
+        "metrics": {
+          "minContrast": 9.749,
+          "maxOverflow": 0,
+          "minTarget": 44,
+          "worstHeight": 580.3,
+          "home": {
+            "height": 463.42,
+            "overflow": 0,
+            "contrast": 9.749,
+            "target": 44,
+            "font": 16,
+            "focus": false
+          },
+          "research": {
+            "height": 580.3,
+            "overflow": 0,
+            "contrast": 9.749,
+            "target": 44,
+            "font": 16,
+            "focus": false
+          },
+          "quote": {
+            "height": 428.39,
+            "overflow": 0,
+            "contrast": 9.749,
+            "target": 44,
+            "font": 16,
+            "focus": false
+          },
+          "image": {
+            "width": 256,
+            "height": 256,
+            "alt": true
+          }
+        },
+        "gates": {
+          "overflow": true,
+          "contrast": true,
+          "target": true,
+          "reading": true,
+          "focus": true,
+          "keyboard": true,
+          "navigation": true,
+          "search": true,
+          "evidence": true,
+          "quote": true,
+          "stability": true,
+          "semantics": true,
+          "image": true,
+          "js": true
+        },
+        "failed": [],
+        "errors": []
+      },
+      "candidate": {
+        "case": "g8-frozen-new-tablet-identifier",
+        "width": 900,
+        "metrics": {
+          "minContrast": 9.749,
+          "maxOverflow": 0,
+          "minTarget": 44,
+          "worstHeight": 580.3,
+          "home": {
+            "height": 463.42,
+            "overflow": 0,
+            "contrast": 9.749,
+            "target": 44,
+            "font": 16,
+            "focus": false
+          },
+          "research": {
+            "height": 580.3,
+            "overflow": 0,
+            "contrast": 9.749,
+            "target": 44,
+            "font": 16,
+            "focus": false
+          },
+          "quote": {
+            "height": 428.39,
+            "overflow": 0,
+            "contrast": 9.749,
+            "target": 44,
+            "font": 16,
+            "focus": false
+          },
+          "image": {
+            "width": 256,
+            "height": 256,
+            "alt": true
+          }
+        },
+        "gates": {
+          "overflow": true,
+          "contrast": true,
+          "target": true,
+          "reading": true,
+          "focus": true,
+          "keyboard": true,
+          "navigation": true,
+          "search": true,
+          "evidence": true,
+          "quote": true,
+          "stability": true,
+          "semantics": true,
+          "image": true,
+          "js": true
+        },
+        "failed": [],
+        "errors": []
+      }
+    }
+  ],
+  "pass": true,
+  "networkRequests": 0
+}

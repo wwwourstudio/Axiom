@@ -1,0 +1,1425 @@
+{
+  "engine": "158.0.8127.0",
+  "priorSha": "d15b9bb4d966a157ec2fb30febd2fdbe36f3822e955e5cd6226c3b1030926dc1",
+  "candidateSha": "044de88b657f3fb888fcd609a47690381b8985c2536690bc43ad90721d63c949",
+  "rows": [
+    {
+      "case": "normal",
+      "width": 320,
+      "baseline": {
+        "case": "normal",
+        "width": 320,
+        "metrics": {
+          "minContrast": 9.749,
+          "maxOverflow": 0,
+          "minTarget": 44,
+          "worstHeight": 752.75,
+          "home": {
+            "height": 752.75,
+            "overflow": 0,
+            "contrast": 9.749,
+            "target": 44,
+            "font": 16,
+            "focus": false
+          },
+          "research": {
+            "height": 618.3,
+            "overflow": 0,
+            "contrast": 9.749,
+            "target": 44,
+            "font": 16,
+            "focus": false
+          },
+          "quote": {
+            "height": 579.19,
+            "overflow": 0,
+            "contrast": 9.749,
+            "target": 44,
+            "font": 16,
+            "focus": false
+          },
+          "image": {
+            "width": 256,
+            "height": 256,
+            "alt": true
+          }
+        },
+        "gates": {
+          "overflow": true,
+          "contrast": true,
+          "target": true,
+          "reading": true,
+          "focus": true,
+          "keyboard": true,
+          "navigation": true,
+          "search": true,
+          "evidence": true,
+          "quote": true,
+          "stability": true,
+          "semantics": true,
+          "image": true,
+          "js": true
+        },
+        "failed": [],
+        "errors": []
+      },
+      "candidate": {
+        "case": "normal",
+        "width": 320,
+        "metrics": {
+          "minContrast": 9.749,
+          "maxOverflow": 0,
+          "minTarget": 44,
+          "worstHeight": 752.75,
+          "home": {
+            "height": 752.75,
+            "overflow": 0,
+            "contrast": 9.749,
+            "target": 44,
+            "font": 16,
+            "focus": false
+          },
+          "research": {
+            "height": 618.3,
+            "overflow": 0,
+            "contrast": 9.749,
+            "target": 44,
+            "font": 16,
+            "focus": false
+          },
+          "quote": {
+            "height": 579.19,
+            "overflow": 0,
+            "contrast": 9.749,
+            "target": 44,
+            "font": 16,
+            "focus": false
+          },
+          "image": {
+            "width": 256,
+            "height": 256,
+            "alt": true
+          }
+        },
+        "gates": {
+          "overflow": true,
+          "contrast": true,
+          "target": true,
+          "reading": true,
+          "focus": true,
+          "keyboard": true,
+          "navigation": true,
+          "search": true,
+          "evidence": true,
+          "quote": true,
+          "stability": true,
+          "semantics": true,
+          "image": true,
+          "js": true
+        },
+        "failed": [],
+        "errors": []
+      }
+    },
+    {
+      "case": "normal",
+      "width": 768,
+      "baseline": {
+        "case": "normal",
+        "width": 768,
+        "metrics": {
+          "minContrast": 9.749,
+          "maxOverflow": 0,
+          "minTarget": 44,
+          "worstHeight": 538.3,
+          "home": {
+            "height": 532.44,
+            "overflow": 0,
+            "contrast": 9.749,
+            "target": 44,
+            "font": 16,
+            "focus": false
+          },
+          "research": {
+            "height": 538.3,
+            "overflow": 0,
+            "contrast": 9.749,
+            "target": 44,
+            "font": 16,
+            "focus": false
+          },
+          "quote": {
+            "height": 440.39,
+            "overflow": 0,
+            "contrast": 9.749,
+            "target": 44,
+            "font": 16,
+            "focus": false
+          },
+          "image": {
+            "width": 256,
+            "height": 256,
+            "alt": true
+          }
+        },
+        "gates": {
+          "overflow": true,
+          "contrast": true,
+          "target": true,
+          "reading": true,
+          "focus": true,
+          "keyboard": true,
+          "navigation": true,
+          "search": true,
+          "evidence": true,
+          "quote": true,
+          "stability": true,
+          "semantics": true,
+          "image": true,
+          "js": true
+        },
+        "failed": [],
+        "errors": []
+      },
+      "candidate": {
+        "case": "normal",
+        "width": 768,
+        "metrics": {
+          "minContrast": 9.749,
+          "maxOverflow": 0,
+          "minTarget": 44,
+          "worstHeight": 538.3,
+          "home": {
+            "height": 532.44,
+            "overflow": 0,
+            "contrast": 9.749,
+            "target": 44,
+            "font": 16,
+            "focus": false
+          },
+          "research": {
+            "height": 538.3,
+            "overflow": 0,
+            "contrast": 9.749,
+            "target": 44,
+            "font": 16,
+            "focus": false
+          },
+          "quote": {
+            "height": 440.39,
+            "overflow": 0,
+            "contrast": 9.749,
+            "target": 44,
+            "font": 16,
+            "focus": false
+          },
+          "image": {
+            "width": 256,
+            "height": 256,
+            "alt": true
+          }
+        },
+        "gates": {
+          "overflow": true,
+          "contrast": true,
+          "target": true,
+          "reading": true,
+          "focus": true,
+          "keyboard": true,
+          "navigation": true,
+          "search": true,
+          "evidence": true,
+          "quote": true,
+          "stability": true,
+          "semantics": true,
+          "image": true,
+          "js": true
+        },
+        "failed": [],
+        "errors": []
+      }
+    },
+    {
+      "case": "normal",
+      "width": 1280,
+      "baseline": {
+        "case": "normal",
+        "width": 1280,
+        "metrics": {
+          "minContrast": 9.749,
+          "maxOverflow": 0,
+          "minTarget": 44,
+          "worstHeight": 435.34,
+          "home": {
+            "height": 403.98,
+            "overflow": 0,
+            "contrast": 9.749,
+            "target": 44,
+            "font": 16,
+            "focus": false
+          },
+          "research": {
+            "height": 435.34,
+            "overflow": 0,
+            "contrast": 9.749,
+            "target": 44,
+            "font": 16,
+            "focus": false
+          },
+          "quote": {
+            "height": 404.39,
+            "overflow": 0,
+            "contrast": 9.749,
+            "target": 44,
+            "font": 16,
+            "focus": false
+          },
+          "image": {
+            "width": 256,
+            "height": 256,
+            "alt": true
+          }
+        },
+        "gates": {
+          "overflow": true,
+          "contrast": true,
+          "target": true,
+          "reading": true,
+          "focus": true,
+          "keyboard": true,
+          "navigation": true,
+          "search": true,
+          "evidence": true,
+          "quote": true,
+          "stability": true,
+          "semantics": true,
+          "image": true,
+          "js": true
+        },
+        "failed": [],
+        "errors": []
+      },
+      "candidate": {
+        "case": "normal",
+        "width": 1280,
+        "metrics": {
+          "minContrast": 9.749,
+          "maxOverflow": 0,
+          "minTarget": 44,
+          "worstHeight": 435.34,
+          "home": {
+            "height": 403.98,
+            "overflow": 0,
+            "contrast": 9.749,
+            "target": 44,
+            "font": 16,
+            "focus": false
+          },
+          "research": {
+            "height": 435.34,
+            "overflow": 0,
+            "contrast": 9.749,
+            "target": 44,
+            "font": 16,
+            "focus": false
+          },
+          "quote": {
+            "height": 404.39,
+            "overflow": 0,
+            "contrast": 9.749,
+            "target": 44,
+            "font": 16,
+            "focus": false
+          },
+          "image": {
+            "width": 256,
+            "height": 256,
+            "alt": true
+          }
+        },
+        "gates": {
+          "overflow": true,
+          "contrast": true,
+          "target": true,
+          "reading": true,
+          "focus": true,
+          "keyboard": true,
+          "navigation": true,
+          "search": true,
+          "evidence": true,
+          "quote": true,
+          "stability": true,
+          "semantics": true,
+          "image": true,
+          "js": true
+        },
+        "failed": [],
+        "errors": []
+      }
+    },
+    {
+      "case": "normal",
+      "width": 390,
+      "baseline": {
+        "case": "normal",
+        "width": 390,
+        "metrics": {
+          "minContrast": 9.749,
+          "maxOverflow": 0,
+          "minTarget": 44,
+          "worstHeight": 628.95,
+          "home": {
+            "height": 628.95,
+            "overflow": 0,
+            "contrast": 9.749,
+            "target": 44,
+            "font": 16,
+            "focus": false
+          },
+          "research": {
+            "height": 594.3,
+            "overflow": 0,
+            "contrast": 9.749,
+            "target": 44,
+            "font": 16,
+            "focus": false
+          },
+          "quote": {
+            "height": 502.39,
+            "overflow": 0,
+            "contrast": 9.749,
+            "target": 44,
+            "font": 16,
+            "focus": false
+          },
+          "image": {
+            "width": 256,
+            "height": 256,
+            "alt": true
+          }
+        },
+        "gates": {
+          "overflow": true,
+          "contrast": true,
+          "target": true,
+          "reading": true,
+          "focus": true,
+          "keyboard": true,
+          "navigation": true,
+          "search": true,
+          "evidence": true,
+          "quote": true,
+          "stability": true,
+          "semantics": true,
+          "image": true,
+          "js": true
+        },
+        "failed": [],
+        "errors": []
+      },
+      "candidate": {
+        "case": "normal",
+        "width": 390,
+        "metrics": {
+          "minContrast": 9.749,
+          "maxOverflow": 0,
+          "minTarget": 44,
+          "worstHeight": 628.95,
+          "home": {
+            "height": 628.95,
+            "overflow": 0,
+            "contrast": 9.749,
+            "target": 44,
+            "font": 16,
+            "focus": false
+          },
+          "research": {
+            "height": 594.3,
+            "overflow": 0,
+            "contrast": 9.749,
+            "target": 44,
+            "font": 16,
+            "focus": false
+          },
+          "quote": {
+            "height": 502.39,
+            "overflow": 0,
+            "contrast": 9.749,
+            "target": 44,
+            "font": 16,
+            "focus": false
+          },
+          "image": {
+            "width": 256,
+            "height": 256,
+            "alt": true
+          }
+        },
+        "gates": {
+          "overflow": true,
+          "contrast": true,
+          "target": true,
+          "reading": true,
+          "focus": true,
+          "keyboard": true,
+          "navigation": true,
+          "search": true,
+          "evidence": true,
+          "quote": true,
+          "stability": true,
+          "semantics": true,
+          "image": true,
+          "js": true
+        },
+        "failed": [],
+        "errors": []
+      }
+    },
+    {
+      "case": "normal",
+      "width": 1024,
+      "baseline": {
+        "case": "normal",
+        "width": 1024,
+        "metrics": {
+          "minContrast": 9.749,
+          "maxOverflow": 0,
+          "minTarget": 44,
+          "worstHeight": 441.03,
+          "home": {
+            "height": 441.03,
+            "overflow": 0,
+            "contrast": 9.749,
+            "target": 44,
+            "font": 16,
+            "focus": false
+          },
+          "research": {
+            "height": 435.34,
+            "overflow": 0,
+            "contrast": 9.749,
+            "target": 44,
+            "font": 16,
+            "focus": false
+          },
+          "quote": {
+            "height": 404.39,
+            "overflow": 0,
+            "contrast": 9.749,
+            "target": 44,
+            "font": 16,
+            "focus": false
+          },
+          "image": {
+            "width": 256,
+            "height": 256,
+            "alt": true
+          }
+        },
+        "gates": {
+          "overflow": true,
+          "contrast": true,
+          "target": true,
+          "reading": true,
+          "focus": true,
+          "keyboard": true,
+          "navigation": true,
+          "search": true,
+          "evidence": true,
+          "quote": true,
+          "stability": true,
+          "semantics": true,
+          "image": true,
+          "js": true
+        },
+        "failed": [],
+        "errors": []
+      },
+      "candidate": {
+        "case": "normal",
+        "width": 1024,
+        "metrics": {
+          "minContrast": 9.749,
+          "maxOverflow": 0,
+          "minTarget": 44,
+          "worstHeight": 441.03,
+          "home": {
+            "height": 441.03,
+            "overflow": 0,
+            "contrast": 9.749,
+            "target": 44,
+            "font": 16,
+            "focus": false
+          },
+          "research": {
+            "height": 435.34,
+            "overflow": 0,
+            "contrast": 9.749,
+            "target": 44,
+            "font": 16,
+            "focus": false
+          },
+          "quote": {
+            "height": 404.39,
+            "overflow": 0,
+            "contrast": 9.749,
+            "target": 44,
+            "font": 16,
+            "focus": false
+          },
+          "image": {
+            "width": 256,
+            "height": 256,
+            "alt": true
+          }
+        },
+        "gates": {
+          "overflow": true,
+          "contrast": true,
+          "target": true,
+          "reading": true,
+          "focus": true,
+          "keyboard": true,
+          "navigation": true,
+          "search": true,
+          "evidence": true,
+          "quote": true,
+          "stability": true,
+          "semantics": true,
+          "image": true,
+          "js": true
+        },
+        "failed": [],
+        "errors": []
+      }
+    },
+    {
+      "case": "normal",
+      "width": 1920,
+      "baseline": {
+        "case": "normal",
+        "width": 1920,
+        "metrics": {
+          "minContrast": 9.749,
+          "maxOverflow": 0,
+          "minTarget": 44,
+          "worstHeight": 435.34,
+          "home": {
+            "height": 403.98,
+            "overflow": 0,
+            "contrast": 9.749,
+            "target": 44,
+            "font": 16,
+            "focus": false
+          },
+          "research": {
+            "height": 435.34,
+            "overflow": 0,
+            "contrast": 9.749,
+            "target": 44,
+            "font": 16,
+            "focus": false
+          },
+          "quote": {
+            "height": 404.39,
+            "overflow": 0,
+            "contrast": 9.749,
+            "target": 44,
+            "font": 16,
+            "focus": false
+          },
+          "image": {
+            "width": 256,
+            "height": 256,
+            "alt": true
+          }
+        },
+        "gates": {
+          "overflow": true,
+          "contrast": true,
+          "target": true,
+          "reading": true,
+          "focus": true,
+          "keyboard": true,
+          "navigation": true,
+          "search": true,
+          "evidence": true,
+          "quote": true,
+          "stability": true,
+          "semantics": true,
+          "image": true,
+          "js": true
+        },
+        "failed": [],
+        "errors": []
+      },
+      "candidate": {
+        "case": "normal",
+        "width": 1920,
+        "metrics": {
+          "minContrast": 9.749,
+          "maxOverflow": 0,
+          "minTarget": 44,
+          "worstHeight": 435.34,
+          "home": {
+            "height": 403.98,
+            "overflow": 0,
+            "contrast": 9.749,
+            "target": 44,
+            "font": 16,
+            "focus": false
+          },
+          "research": {
+            "height": 435.34,
+            "overflow": 0,
+            "contrast": 9.749,
+            "target": 44,
+            "font": 16,
+            "focus": false
+          },
+          "quote": {
+            "height": 404.39,
+            "overflow": 0,
+            "contrast": 9.749,
+            "target": 44,
+            "font": 16,
+            "focus": false
+          },
+          "image": {
+            "width": 256,
+            "height": 256,
+            "alt": true
+          }
+        },
+        "gates": {
+          "overflow": true,
+          "contrast": true,
+          "target": true,
+          "reading": true,
+          "focus": true,
+          "keyboard": true,
+          "navigation": true,
+          "search": true,
+          "evidence": true,
+          "quote": true,
+          "stability": true,
+          "semantics": true,
+          "image": true,
+          "js": true
+        },
+        "failed": [],
+        "errors": []
+      }
+    },
+    {
+      "case": "long",
+      "width": 320,
+      "baseline": {
+        "case": "long",
+        "width": 320,
+        "metrics": {
+          "minContrast": 9.749,
+          "maxOverflow": 0,
+          "minTarget": 44,
+          "worstHeight": 766.89,
+          "home": {
+            "height": 752.75,
+            "overflow": 0,
+            "contrast": 9.749,
+            "target": 44,
+            "font": 16,
+            "focus": false
+          },
+          "research": {
+            "height": 766.11,
+            "overflow": 0,
+            "contrast": 9.749,
+            "target": 44,
+            "font": 16,
+            "focus": false
+          },
+          "quote": {
+            "height": 579.19,
+            "overflow": 0,
+            "contrast": 9.749,
+            "target": 44,
+            "font": 16,
+            "focus": false
+          },
+          "image": {
+            "width": 256,
+            "height": 256,
+            "alt": true
+          }
+        },
+        "gates": {
+          "overflow": true,
+          "contrast": true,
+          "target": true,
+          "reading": true,
+          "focus": true,
+          "keyboard": true,
+          "navigation": true,
+          "search": true,
+          "evidence": true,
+          "quote": true,
+          "stability": true,
+          "semantics": true,
+          "image": true,
+          "js": true
+        },
+        "failed": [],
+        "errors": []
+      },
+      "candidate": {
+        "case": "long",
+        "width": 320,
+        "metrics": {
+          "minContrast": 9.749,
+          "maxOverflow": 0,
+          "minTarget": 44,
+          "worstHeight": 766.89,
+          "home": {
+            "height": 752.75,
+            "overflow": 0,
+            "contrast": 9.749,
+            "target": 44,
+            "font": 16,
+            "focus": false
+          },
+          "research": {
+            "height": 766.11,
+            "overflow": 0,
+            "contrast": 9.749,
+            "target": 44,
+            "font": 16,
+            "focus": false
+          },
+          "quote": {
+            "height": 579.19,
+            "overflow": 0,
+            "contrast": 9.749,
+            "target": 44,
+            "font": 16,
+            "focus": false
+          },
+          "image": {
+            "width": 256,
+            "height": 256,
+            "alt": true
+          }
+        },
+        "gates": {
+          "overflow": true,
+          "contrast": true,
+          "target": true,
+          "reading": true,
+          "focus": true,
+          "keyboard": true,
+          "navigation": true,
+          "search": true,
+          "evidence": true,
+          "quote": true,
+          "stability": true,
+          "semantics": true,
+          "image": true,
+          "js": true
+        },
+        "failed": [],
+        "errors": []
+      }
+    },
+    {
+      "case": "long",
+      "width": 768,
+      "baseline": {
+        "case": "long",
+        "width": 768,
+        "metrics": {
+          "minContrast": 9.749,
+          "maxOverflow": 0,
+          "minTarget": 44,
+          "worstHeight": 587.25,
+          "home": {
+            "height": 532.44,
+            "overflow": 0,
+            "contrast": 9.749,
+            "target": 44,
+            "font": 16,
+            "focus": false
+          },
+          "research": {
+            "height": 587.25,
+            "overflow": 0,
+            "contrast": 9.749,
+            "target": 44,
+            "font": 16,
+            "focus": false
+          },
+          "quote": {
+            "height": 440.39,
+            "overflow": 0,
+            "contrast": 9.749,
+            "target": 44,
+            "font": 16,
+            "focus": false
+          },
+          "image": {
+            "width": 256,
+            "height": 256,
+            "alt": true
+          }
+        },
+        "gates": {
+          "overflow": true,
+          "contrast": true,
+          "target": true,
+          "reading": true,
+          "focus": true,
+          "keyboard": true,
+          "navigation": true,
+          "search": true,
+          "evidence": true,
+          "quote": true,
+          "stability": true,
+          "semantics": true,
+          "image": true,
+          "js": true
+        },
+        "failed": [],
+        "errors": []
+      },
+      "candidate": {
+        "case": "long",
+        "width": 768,
+        "metrics": {
+          "minContrast": 9.749,
+          "maxOverflow": 0,
+          "minTarget": 44,
+          "worstHeight": 587.25,
+          "home": {
+            "height": 532.44,
+            "overflow": 0,
+            "contrast": 9.749,
+            "target": 44,
+            "font": 16,
+            "focus": false
+          },
+          "research": {
+            "height": 587.25,
+            "overflow": 0,
+            "contrast": 9.749,
+            "target": 44,
+            "font": 16,
+            "focus": false
+          },
+          "quote": {
+            "height": 440.39,
+            "overflow": 0,
+            "contrast": 9.749,
+            "target": 44,
+            "font": 16,
+            "focus": false
+          },
+          "image": {
+            "width": 256,
+            "height": 256,
+            "alt": true
+          }
+        },
+        "gates": {
+          "overflow": true,
+          "contrast": true,
+          "target": true,
+          "reading": true,
+          "focus": true,
+          "keyboard": true,
+          "navigation": true,
+          "search": true,
+          "evidence": true,
+          "quote": true,
+          "stability": true,
+          "semantics": true,
+          "image": true,
+          "js": true
+        },
+        "failed": [],
+        "errors": []
+      }
+    },
+    {
+      "case": "long",
+      "width": 1280,
+      "baseline": {
+        "case": "long",
+        "width": 1280,
+        "metrics": {
+          "minContrast": 9.749,
+          "maxOverflow": 0,
+          "minTarget": 44,
+          "worstHeight": 484.3,
+          "home": {
+            "height": 403.98,
+            "overflow": 0,
+            "contrast": 9.749,
+            "target": 44,
+            "font": 16,
+            "focus": false
+          },
+          "research": {
+            "height": 484.3,
+            "overflow": 0,
+            "contrast": 9.749,
+            "target": 44,
+            "font": 16,
+            "focus": false
+          },
+          "quote": {
+            "height": 404.39,
+            "overflow": 0,
+            "contrast": 9.749,
+            "target": 44,
+            "font": 16,
+            "focus": false
+          },
+          "image": {
+            "width": 256,
+            "height": 256,
+            "alt": true
+          }
+        },
+        "gates": {
+          "overflow": true,
+          "contrast": true,
+          "target": true,
+          "reading": true,
+          "focus": true,
+          "keyboard": true,
+          "navigation": true,
+          "search": true,
+          "evidence": true,
+          "quote": true,
+          "stability": true,
+          "semantics": true,
+          "image": true,
+          "js": true
+        },
+        "failed": [],
+        "errors": []
+      },
+      "candidate": {
+        "case": "long",
+        "width": 1280,
+        "metrics": {
+          "minContrast": 9.749,
+          "maxOverflow": 0,
+          "minTarget": 44,
+          "worstHeight": 484.3,
+          "home": {
+            "height": 403.98,
+            "overflow": 0,
+            "contrast": 9.749,
+            "target": 44,
+            "font": 16,
+            "focus": false
+          },
+          "research": {
+            "height": 484.3,
+            "overflow": 0,
+            "contrast": 9.749,
+            "target": 44,
+            "font": 16,
+            "focus": false
+          },
+          "quote": {
+            "height": 404.39,
+            "overflow": 0,
+            "contrast": 9.749,
+            "target": 44,
+            "font": 16,
+            "focus": false
+          },
+          "image": {
+            "width": 256,
+            "height": 256,
+            "alt": true
+          }
+        },
+        "gates": {
+          "overflow": true,
+          "contrast": true,
+          "target": true,
+          "reading": true,
+          "focus": true,
+          "keyboard": true,
+          "navigation": true,
+          "search": true,
+          "evidence": true,
+          "quote": true,
+          "stability": true,
+          "semantics": true,
+          "image": true,
+          "js": true
+        },
+        "failed": [],
+        "errors": []
+      }
+    },
+    {
+      "case": "long",
+      "width": 390,
+      "baseline": {
+        "case": "long",
+        "width": 390,
+        "metrics": {
+          "minContrast": 9.749,
+          "maxOverflow": 0,
+          "minTarget": 44,
+          "worstHeight": 668.2,
+          "home": {
+            "height": 628.95,
+            "overflow": 0,
+            "contrast": 9.749,
+            "target": 44,
+            "font": 16,
+            "focus": false
+          },
+          "research": {
+            "height": 668.2,
+            "overflow": 0,
+            "contrast": 9.749,
+            "target": 44,
+            "font": 16,
+            "focus": false
+          },
+          "quote": {
+            "height": 502.39,
+            "overflow": 0,
+            "contrast": 9.749,
+            "target": 44,
+            "font": 16,
+            "focus": false
+          },
+          "image": {
+            "width": 256,
+            "height": 256,
+            "alt": true
+          }
+        },
+        "gates": {
+          "overflow": true,
+          "contrast": true,
+          "target": true,
+          "reading": true,
+          "focus": true,
+          "keyboard": true,
+          "navigation": true,
+          "search": true,
+          "evidence": true,
+          "quote": true,
+          "stability": true,
+          "semantics": true,
+          "image": true,
+          "js": true
+        },
+        "failed": [],
+        "errors": []
+      },
+      "candidate": {
+        "case": "long",
+        "width": 390,
+        "metrics": {
+          "minContrast": 9.749,
+          "maxOverflow": 0,
+          "minTarget": 44,
+          "worstHeight": 668.2,
+          "home": {
+            "height": 628.95,
+            "overflow": 0,
+            "contrast": 9.749,
+            "target": 44,
+            "font": 16,
+            "focus": false
+          },
+          "research": {
+            "height": 668.2,
+            "overflow": 0,
+            "contrast": 9.749,
+            "target": 44,
+            "font": 16,
+            "focus": false
+          },
+          "quote": {
+            "height": 502.39,
+            "overflow": 0,
+            "contrast": 9.749,
+            "target": 44,
+            "font": 16,
+            "focus": false
+          },
+          "image": {
+            "width": 256,
+            "height": 256,
+            "alt": true
+          }
+        },
+        "gates": {
+          "overflow": true,
+          "contrast": true,
+          "target": true,
+          "reading": true,
+          "focus": true,
+          "keyboard": true,
+          "navigation": true,
+          "search": true,
+          "evidence": true,
+          "quote": true,
+          "stability": true,
+          "semantics": true,
+          "image": true,
+          "js": true
+        },
+        "failed": [],
+        "errors": []
+      }
+    },
+    {
+      "case": "long",
+      "width": 1024,
+      "baseline": {
+        "case": "long",
+        "width": 1024,
+        "metrics": {
+          "minContrast": 9.749,
+          "maxOverflow": 0,
+          "minTarget": 44,
+          "worstHeight": 508.3,
+          "home": {
+            "height": 441.03,
+            "overflow": 0,
+            "contrast": 9.749,
+            "target": 44,
+            "font": 16,
+            "focus": false
+          },
+          "research": {
+            "height": 508.3,
+            "overflow": 0,
+            "contrast": 9.749,
+            "target": 44,
+            "font": 16,
+            "focus": false
+          },
+          "quote": {
+            "height": 404.39,
+            "overflow": 0,
+            "contrast": 9.749,
+            "target": 44,
+            "font": 16,
+            "focus": false
+          },
+          "image": {
+            "width": 256,
+            "height": 256,
+            "alt": true
+          }
+        },
+        "gates": {
+          "overflow": true,
+          "contrast": true,
+          "target": true,
+          "reading": true,
+          "focus": true,
+          "keyboard": true,
+          "navigation": true,
+          "search": true,
+          "evidence": true,
+          "quote": true,
+          "stability": true,
+          "semantics": true,
+          "image": true,
+          "js": true
+        },
+        "failed": [],
+        "errors": []
+      },
+      "candidate": {
+        "case": "long",
+        "width": 1024,
+        "metrics": {
+          "minContrast": 9.749,
+          "maxOverflow": 0,
+          "minTarget": 44,
+          "worstHeight": 508.3,
+          "home": {
+            "height": 441.03,
+            "overflow": 0,
+            "contrast": 9.749,
+            "target": 44,
+            "font": 16,
+            "focus": false
+          },
+          "research": {
+            "height": 508.3,
+            "overflow": 0,
+            "contrast": 9.749,
+            "target": 44,
+            "font": 16,
+            "focus": false
+          },
+          "quote": {
+            "height": 404.39,
+            "overflow": 0,
+            "contrast": 9.749,
+            "target": 44,
+            "font": 16,
+            "focus": false
+          },
+          "image": {
+            "width": 256,
+            "height": 256,
+            "alt": true
+          }
+        },
+        "gates": {
+          "overflow": true,
+          "contrast": true,
+          "target": true,
+          "reading": true,
+          "focus": true,
+          "keyboard": true,
+          "navigation": true,
+          "search": true,
+          "evidence": true,
+          "quote": true,
+          "stability": true,
+          "semantics": true,
+          "image": true,
+          "js": true
+        },
+        "failed": [],
+        "errors": []
+      }
+    },
+    {
+      "case": "long",
+      "width": 1920,
+      "baseline": {
+        "case": "long",
+        "width": 1920,
+        "metrics": {
+          "minContrast": 9.749,
+          "maxOverflow": 0,
+          "minTarget": 44,
+          "worstHeight": 484.3,
+          "home": {
+            "height": 403.98,
+            "overflow": 0,
+            "contrast": 9.749,
+            "target": 44,
+            "font": 16,
+            "focus": false
+          },
+          "research": {
+            "height": 484.3,
+            "overflow": 0,
+            "contrast": 9.749,
+            "target": 44,
+            "font": 16,
+            "focus": false
+          },
+          "quote": {
+            "height": 404.39,
+            "overflow": 0,
+            "contrast": 9.749,
+            "target": 44,
+            "font": 16,
+            "focus": false
+          },
+          "image": {
+            "width": 256,
+            "height": 256,
+            "alt": true
+          }
+        },
+        "gates": {
+          "overflow": true,
+          "contrast": true,
+          "target": true,
+          "reading": true,
+          "focus": true,
+          "keyboard": true,
+          "navigation": true,
+          "search": true,
+          "evidence": true,
+          "quote": true,
+          "stability": true,
+          "semantics": true,
+          "image": true,
+          "js": true
+        },
+        "failed": [],
+        "errors": []
+      },
+      "candidate": {
+        "case": "long",
+        "width": 1920,
+        "metrics": {
+          "minContrast": 9.749,
+          "maxOverflow": 0,
+          "minTarget": 44,
+          "worstHeight": 484.3,
+          "home": {
+            "height": 403.98,
+            "overflow": 0,
+            "contrast": 9.749,
+            "target": 44,
+            "font": 16,
+            "focus": false
+          },
+          "research": {
+            "height": 484.3,
+            "overflow": 0,
+            "contrast": 9.749,
+            "target": 44,
+            "font": 16,
+            "focus": false
+          },
+          "quote": {
+            "height": 404.39,
+            "overflow": 0,
+            "contrast": 9.749,
+            "target": 44,
+            "font": 16,
+            "focus": false
+          },
+          "image": {
+            "width": 256,
+            "height": 256,
+            "alt": true
+          }
+        },
+        "gates": {
+          "overflow": true,
+          "contrast": true,
+          "target": true,
+          "reading": true,
+          "focus": true,
+          "keyboard": true,
+          "navigation": true,
+          "search": true,
+          "evidence": true,
+          "quote": true,
+          "stability": true,
+          "semantics": true,
+          "image": true,
+          "js": true
+        },
+        "failed": [],
+        "errors": []
+      }
+    }
+  ],
+  "pass": true,
+  "networkRequests": 0
+}

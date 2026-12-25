@@ -1,0 +1,55 @@
+{
+  "version": 16,
+  "scope": "Accepted v14 rare high-energy smooth cutoff corrections and deterministic curvature/rigidity obstructions motivate the distinct actual local neutral-source corrector sufficient route already checked in v10. No assertion that a corrector exists with needed residual. Same six fixed course compatibility and other problems unchanged; no measured feedback/training.",
+  "prior_registry_commit": "4f3b22b0709e5d35d8f6260a5d2f0a53d1e81907",
+  "original_red_target_registry_commit": "30abe2f318a81ff5d610c79ac3de74abaf3125cb",
+  "teacher_checkpoint_sha256": "6283fb56115887e94f116c4ee466210d65c328b6c4e03137c5150f39cfa2bc18",
+  "learner_checkpoint_sha256": "f44abf5f5316212319b29ec4b4dd5a94c5402cb421235d035180d81ddb1373e9",
+  "learner_state_source_commit": "2cd361dcab8f9048ff0757e708a8ef9351de2509",
+  "state_rule": "Latest observed after-course6 actual learner state (2/6 confirmed), exact saved clone checkpoint and state record. No additional learner updates or manual score adjustment.",
+  "decision": "Evaluate existing teacher all 18 course scores on exact updated measured state, group the six frozen eligible course IDs by their mapped problem. Problem score = max mean predicted native calibration acceptance of its eligible courses. Select highest-scored open problem; ties lexicographic packet ID. No positive-improvement gate per owner's correction. These scores are conditional learner proxy scores, not chances of solving physical problems. Issue exact actual_red problem statement ONLY, no technique or proof body.",
+  "problems": [
+    {
+      "id": "R-THICK-RECOVERY",
+      "statement": "Reduced gauge-invariant thick observation must detect actual full low states uniformly in cutoff/volume, retaining winding sectors; finite full mesh already huge.",
+      "eligible_course_ids": [
+        13
+      ]
+    },
+    {
+      "id": "R-FORCE-AT",
+      "statement": "For actual unpinned stationary weak-coupling SU(2) Wilson raw law μ_β and its genuine exterior marginal ν (nondegenerate dyadic spatial torus, original Euclidean-time stationary limit at each fixed finite spatial torus, β≥2), take actual pure free exterior link i with normalized preferred trace A_i=q_i·a_0, no incident generated normalizer, M_i(h)=Eν[e^{hA_i}|ξ_{≠i}] Eν[e^{−hA_i}|ξ_{≠i}] lifted unchanged to raw law, fixed small real |h|≤r independent of β and spatial volume, and smooth untruncated centered neutral source F_i(h)=M_i(h)−E_μ M_i(h). For actual v13 finite raw box Λ_R around whole source star (fine halfwidth R, fixed halo, short periodic spatial axes saturated, longer cyclic intervals and finite original-time interval), let E_e^μ=E_μ[·|all raw links except e] be genuine normalized single-link Wilson conditional projection, not independent Haar. Construct explicitly a finite sum of actual interior conditional differences, F_i(h)=Σ_{e∈I_R}(I−E_e^μ) U_{e,R}+r_R, I_R⊂Λ_R finite, U_{e,R}∈L²(μ) genuine local gauge-invariant functions supported within Λ_R (or rigorously controlled quasilocal functions truncated inside with all tail/conditional-halo errors accounted). Prove quantitative support and true L² residual ||r_R||²_{L²(μ)}≤A_L(1+R/L)^(-q), fixed q>3, A_L volume-independent with admissible cutoff dependence, L≥1 matching fine/coarse length, all genuine bounded source orientations and allowed saturated/mixed shells. Require a noncircular constructive identity/approximation and explicit estimates: do not define r_R as the unknown outside-shell predictor, simply invoke density of the range, or presume actual global auxiliary Gibbs heat-bath spectral gap. Since every e is inside, the exact tower E_μ[(I−E_e^μ)U_{e,R}|outside Λ_R]=0 makes full shell predictor variance ≤||r_R||². Thus require original direct v9 extrapolation after fixed shell/separation/log constants C, near-field amplitude included as needed, fixed integer m>6/(q−3), s=q m/(m+2)>3 and C_m β^(−8/(m+2)) (C A_L)^(m/(m+2))≤4K_L⁴ with volume-independent K_L satisfying inherited C_0 K_L δ≤1/2 and K_L² B² ε^(g0−2)=o(1), or comparably strong actual local corrector estimate meeting these tolerances.",
+      "eligible_course_ids": [
+        12,
+        17
+      ],
+      "remaining_target_scope": "Actual centered smooth source is M−E M (unlike v14 F=M−1 factor); centering cancels constants in predictors. Actual single-link conditional E_e positive normalized Wilson Gibbs conditional, gauge equivariant; at source integrated link i, E_i M=M, so (I−E_i)F=0 and direct one-source-link difference is not a solution. U_e local/gauge invariant so E_e preserves invariance and can enlarge support by fixed incident plaquette halo; outside projection annihilates regardless of this halo, but explicitly track support if demanding interior corrector locality. Quasilocal tails must be truncated and their norm/errors explicitly bounded to avoid nonlocal hidden inversion. This is sufficient direct full-shell variance bound, no separate e24/e12 score costs. Prior actual rare high-energy crossing P(A_R)≤Ce^-cR and unnormalized split/smooth approximation give negligible predictor and averaged fixed-order gradient corrections with polynomial β,R prefactors (no normalized good-law substitution). Can therefore work on full untruncated smooth neutral source without assuming deterministic rigidity/no crossing gives decorrelation. Deterministic transverse action soft modes, isolated defect negative action curvature and structural finite-pin tail local obstruction rule out naive deterministic coercivity/finite pin rigidity, not actual statistical conditional inequality. Separate genuine source-specific auxiliary heatbath spectral profile or pinned source/score relaxation remains unproved, not equivalent and not independently ranked by fixed course map; auxiliary time not physical time. No all-order CT, Ward/generated normalizer generalization, hidden recovery, physical gap or continuum construction. Measured learner state remains previous native conditional calibration only."
+    },
+    {
+      "id": "R-MARKED-TRANSPORT",
+      "statement": "Actual weak-coupling matching-scale normalized marked source transport and double-source localization, including generated interactions and large fields. No unmarked RG inference.",
+      "eligible_course_ids": [
+        14,
+        16
+      ]
+    },
+    {
+      "id": "R-HIDDEN-CENTER",
+      "statement": "Actual full periodic center/winding hidden sectors need independent low-mode detection or positive physical threshold. Twist trace identity alone insufficient.",
+      "eligible_course_ids": [
+        15
+      ]
+    }
+  ],
+  "prior_problem_registry_commit": "27be9706b549fb419c63d6e421e7623f8cd7c13d",
+  "accepted_partial_proof_refs": [
+    "5b59536904500a4dc6a2c11be82cd1f081415ca8",
+    "864c4ffd148d9869fdb5dc464abc3cd85b857cf5",
+    "046dbe88a4a254a90aca79618d67ceb64c93c19a",
+    "22a351f7566a50be75e9ec9b607d39731dffc6f9",
+    "f4214dfa2a383e79f564cf731d4696581a084b88",
+    "8b0d0ae7dc9b90f8fc6fd8977d3d2778bd563dcd"
+  ],
+  "problem_statement_provenance": "Actual single-link conditional projection and local corrector alternative f4214dfa, audit 8b0d0ae §6; same tower identity holds for outside Λ_R when updated edge e inside. v14 exact smooth cutoff rare predictor and fixed-order averaged derivative correction 22a351f; deterministic flat/isolated-defect action Hessian and finite-pin-tail structural obstructions 5b595369,864c4ffd,046dbe88. No proof technique prescribed. This is a sufficient distinct constructive route, not assumed equivalent to actual global auxiliary spectral gap.",
+  "diagnostic_only": "b479f4eab21702a9279c01ead01aa636da2a182c: 1M indexed finite arithmetic diagnostics, 260664 bounds hold/739336 designed counterexamples, 100 holdouts, zero model updates and zero native Lean proof labels; not measured learner feedback."
+}

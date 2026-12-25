@@ -1,0 +1,3 @@
+fn solve(s:&str)->String{let mut v=Vec::<(i64,i64)>::new();for x in s.split_whitespace(){let Some((a,b))=x.split_once('-')else{return "invalid".into()};let (Ok(a),Ok(b))=(a.parse::<i64>(),b.parse::<i64>())else{return "invalid".into()};if a>b{return "invalid".into()}v.push((a,b));}v.sort_unstable();let mut out=Vec::<(i64,i64)>::new();for(a,b)in v{if let Some((_,end))=out.last_mut(){if a<=*end{*end=(*end).max(b);continue}}out.push((a,b));}out.iter().map(|(a,b)|format!("{a}-{b}")).collect::<Vec<_>>().join(" ")}
+#[test] fn original(){assert_eq!(solve("1-3 2-6 8-10 9-12"),"1-6 8-12");
+assert_eq!(solve("1-2 4-5"),"1-2 4-5");}

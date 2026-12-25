@@ -11,7 +11,7 @@ Immutable source [56291e185ab9d47de4c4b007ce3fbbb5cf5ffdd1](https://github.com/w
 \|\ell\|_2\le C(H\varepsilon^3+B^2\varepsilon^2)\kappa_2(V).
 \]
 Actual conditional outside-network expectation is \(L^\infty\) contractive, so same termwise bounds apply to the actual outside mean. No independence of exterior means needed.
-- Long root remainder \(C(B/\varepsilon)\sqrt{N_e}\,t^{\max(4,\lceil n/4\rceil)}\), \(t=C_\Delta e\varepsilon<1/2\), valid without any restriction on winding. If and only if using the stated bounded-aspect estimate \(\sqrt{N_e}\le C_A n^{3/2}\), further bound by \(C_A B\varepsilon^3\) follows since polynomial times geometric tail uniformly bounded in integer \(n\ge4\). For arbitrary aspect preserve original explicit remainder.
+- Long root remainder \(C(B/\varepsilon)\sqrt{N_e}\,t^{\max(4,\lceil n/4\rceil)}\), \(t=C_\Delta e\varepsilon<1/2\), valid without any restriction on winding. Under the stated bounded-aspect estimate \(\sqrt{N_e}\le C_A n^{3/2}\), further bound by \(C_A B\varepsilon^3\) follows since polynomial times geometric tail uniformly bounded in integer \(n\ge4\). For arbitrary aspect preserve original explicit remainder.
 - Combining, the norm of either collective gauge-mean score or its outside-network means is bounded by
 \[
 C[(H\varepsilon^3+B^2\varepsilon^2)\kappa_2(V)+C_A B\varepsilon^3]\|X\|.

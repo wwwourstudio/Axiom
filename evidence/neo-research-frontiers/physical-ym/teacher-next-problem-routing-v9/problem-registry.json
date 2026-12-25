@@ -1,0 +1,55 @@
+{
+  "version": 10,
+  "scope": "Accepted v8 finite-volume moment and stationary neutral-source identities narrow FORCE to actual distant neutral response for pure free exterior trace links. No new native measured state; no method ranking. Other three problem statements and six mapping links unchanged.",
+  "prior_registry_commit": "4f3b22b0709e5d35d8f6260a5d2f0a53d1e81907",
+  "original_red_target_registry_commit": "30abe2f318a81ff5d610c79ac3de74abaf3125cb",
+  "teacher_checkpoint_sha256": "6283fb56115887e94f116c4ee466210d65c328b6c4e03137c5150f39cfa2bc18",
+  "learner_checkpoint_sha256": "f44abf5f5316212319b29ec4b4dd5a94c5402cb421235d035180d81ddb1373e9",
+  "learner_state_source_commit": "2cd361dcab8f9048ff0757e708a8ef9351de2509",
+  "state_rule": "Latest observed after-course6 actual learner state (2/6 confirmed), exact saved clone checkpoint and state record. No additional learner updates or manual score adjustment.",
+  "decision": "Evaluate existing teacher all 18 course scores on exact updated measured state, group the six frozen eligible course IDs by their mapped problem. Problem score = max mean predicted native calibration acceptance of its eligible courses. Select highest-scored open problem; ties lexicographic packet ID. No positive-improvement gate per owner's correction. These scores are conditional learner proxy scores, not chances of solving physical problems. Issue exact actual_red problem statement ONLY, no technique or proof body.",
+  "problems": [
+    {
+      "id": "R-THICK-RECOVERY",
+      "statement": "Reduced gauge-invariant thick observation must detect actual full low states uniformly in cutoff/volume, retaining winding sectors; finite full mesh already huge.",
+      "eligible_course_ids": [
+        13
+      ]
+    },
+    {
+      "id": "R-FORCE-AT",
+      "statement": "For actual unpinned stationary weak-coupling SU(2) Wilson exterior ν (spatial dyadic periodic geometry, temporal stationary limit, β≥2), take separated pure free exterior links i,j (no integrated selected-link normalizer incident), A_i=q_i·a_0 the actual chosen normalized plaquette trace, and M_i(h)=Eν[e^{hA_i}|ξ_{≠i}] Eν[e^{−hA_i}|ξ_{≠i}]. Prove uniform-in-volume distant neutral paired-source localization |R_{ij}(h,k)|≤F(D)≤A_L(1+D)^(−s0), R_{ij}(h,k)=log Eν[M_i(h)M_j(k)]−log Eν M_i(h)−log Eν M_j(k), D=d_coarse(U_i,U_j), fixed s0>3 and fixed small real |h|,|k|≤r independent of β, volume. Require a fixed integer m>6/(s0−3), s=s0 m/(m+2)>3, and prefactor C_m β^(−8/(m+2)) A_L^(m/(m+2)) ≤4 K_L^4 with volume-independent K_L satisfying inherited C_0 K_L δ≤1/2 and K_L² B² ε^(g0−2)=o(1), or a comparably strong actual far-field neutral response bound meeting these tolerances. For bounded nonempty enlarged labels U_i,U_j/multiplicity, the actual stationary no-log near-field |Covν(Q_i,Q_j)|≤C β^-4 and real source extrapolation then give the necessary pure trace moment-field pair inequality; no proof of higher CT or physical time is implied.",
+      "eligible_course_ids": [
+        12,
+        17
+      ],
+      "remaining_target_scope": "Actual normalized unpinned ν; free pure vMF exterior trace links only, Q_i=Eν[(A_i−E_i A_i)^2|ξ_{≠i}], not Ward/general integrated-normalizer patches. True finite even dyadic tori folding with stationary temporal limit at fixed spatial volume gives E defect^m≤C_* Γ(m+1)(8/β)^m and E Q_i^m≤C_m β^(−2m), actual near-field β^-4 (coarse spatial R=β^γ, γ<4/3 at bounded multiplicity); not arbitrary pin/finite-temporal-volume uniform. Exact neutral response R=h²k² H even analytic on fixed complex disk, sup |H|≤C β^-4, H(0,0)=Cov(Q_i,Q_j). Uniform real source estimate only, no assumed complex spatial bound; independent audit yields |Cov|≤C_m[F(D)t^-4+β^-4 t^(2m)] and optimized cutoff prefactor above (m positive, mt²≤r²/4), use direct amplitude near. Since self weights ≥1, ω(U_i,U_j)≥(1+D)^−s, ||r_i||∞≥1, stated prefactor suffices for v8 pure trace pair inequality. This is a sufficient route not equivalent to all-order CT or even local polynomial correlation route 2fc29e82 (latter works with genuine normalizer patches and support/degree weighted correlation hypothesis). Need true general Ward and normalizer pair, outer marginal CT, all-order connected bounds and time-integrable relaxation separately. No physical mass gap or continuum assertion. Existing no-log amplitude and finite folding overlap, not independent spatial advances. No arbitrary D_L assumed. Same measured state 2/6; fixed teacher compatibility cannot distinguish alternate proof methods."
+    },
+    {
+      "id": "R-MARKED-TRANSPORT",
+      "statement": "Actual weak-coupling matching-scale normalized marked source transport and double-source localization, including generated interactions and large fields. No unmarked RG inference.",
+      "eligible_course_ids": [
+        14,
+        16
+      ]
+    },
+    {
+      "id": "R-HIDDEN-CENTER",
+      "statement": "Actual full periodic center/winding hidden sectors need independent low-mode detection or positive physical threshold. Twist trace identity alone insufficient.",
+      "eligible_course_ids": [
+        15
+      ]
+    }
+  ],
+  "prior_problem_registry_commit": "6f65f0d0c606b497c9a4e0ee3cafc6415c96eb81",
+  "accepted_partial_proof_refs": [
+    "337619827a8d0a94dc789998d7a3f1edfc2f0bba",
+    "03518e25556175f6565e9aae2f8c733a1e95b55b",
+    "b5446535c0e8eaa2097729e5fbc97c75144bde78",
+    "5e296aa0de396db280f6c4a5b43dfc4c454ca3e2",
+    "f63aa051af1ded8abfe7b0431d18fed72c76d0e2",
+    "2fc29e8203ffcd6973adee885c3bafc7ad391066"
+  ],
+  "problem_statement_provenance": "Actual stationary pure Wilson local neutral-source response and sufficient real extrapolation f63aa05 §§1–5, scoped independently audited 03518e2. Exact scope dyadic spatial periods; even finite tori folding and stationary temporal limit. This is sufficient for pure-patch ordinary trace moment pair gate, not all Ward/normalizer fields or CT. No proof method prescribed.",
+  "diagnostic_only": "b479f4eab21702a9279c01ead01aa636da2a182c: 1M indexed finite arithmetic diagnostics, 260664 bounds hold/739336 designed counterexamples, 100 holdouts, zero model updates and zero native Lean proof labels; not measured learner feedback."
+}

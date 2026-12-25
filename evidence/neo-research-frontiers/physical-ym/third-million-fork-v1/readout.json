@@ -1,0 +1,565 @@
+{
+  "count": 1000000,
+  "first_id": 3000000,
+  "last_id": 3999999,
+  "updates": 489,
+  "parameters": 15812,
+  "base_unchanged": true,
+  "compressed_bytes": 25373191,
+  "compressed_sha256": "6f3f83bfa1a0bcc49ea4b87701ef366d03c0d4767fbc98ec3eabbd205e57c584",
+  "stream_sha256": "1c6afa1d2d78bb15516e12dbfc846dfa26e576dc76912f5aa2104ada9f0539b5",
+  "checkpoint_sha256": "d7a43bfaf1dee3ab6a74aee23e712c60103d4a5baee333f37f3ef43684301e7b",
+  "prequential_accuracy": 0.9556097232162506,
+  "prequential_loss": 0.7535495273612246,
+  "seconds": 8.241456832969561,
+  "fresh_score": 24,
+  "fresh_records": [
+    {
+      "name": "holdout_C_0_9300001",
+      "branch": "C",
+      "shape": 0,
+      "n": 9300001,
+      "label": 47,
+      "statement": "∀ (i:I)(G:Finset I), (9300002/18600006:ℝ)*(C.mass i*(∑ j ∈ G,C.projected K i j)) = (9300002/18600006:ℝ)*(π ⊗ₘ K).real (C.cell i ×ˢ NeoWilsonDoobEscape.cellUnion C G)",
+      "mode": "held",
+      "selected": 47,
+      "qualified": "DualMillion.held_holdout_C_0_9300001",
+      "line": 481,
+      "action": "intro i G; rw [NeoWilsonDoobEscape.projected_row_mass C K i G]",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "holdout_C_0_9300014",
+      "branch": "C",
+      "shape": 0,
+      "n": 9300014,
+      "label": 47,
+      "statement": "∀ (i:I)(G:Finset I), (9300015/18600032:ℝ)*(C.mass i*(∑ j ∈ G,C.projected K i j)) = (9300015/18600032:ℝ)*(π ⊗ₘ K).real (C.cell i ×ˢ NeoWilsonDoobEscape.cellUnion C G)",
+      "mode": "held",
+      "selected": 47,
+      "qualified": "DualMillion.held_holdout_C_0_9300014",
+      "line": 483,
+      "action": "intro i G; rw [NeoWilsonDoobEscape.projected_row_mass C K i G]",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "holdout_C_1_9300101",
+      "branch": "C",
+      "shape": 1,
+      "n": 9300101,
+      "label": 48,
+      "statement": "∀ (i:I)(G:Finset I), (9300102/18600206:ℝ)*(∑ j ∈ G,C.projected K i j) = (9300102/18600206:ℝ)*((∫⁻ x in C.cell i,K x (NeoWilsonDoobEscape.cellUnion C G) ∂π).toReal/C.mass i)",
+      "mode": "held",
+      "selected": 48,
+      "qualified": "DualMillion.held_holdout_C_1_9300101",
+      "line": 485,
+      "action": "intro i G; rw [NeoWilsonDoobEscape.projected_row_disintegration C K i G]",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "holdout_C_1_9300114",
+      "branch": "C",
+      "shape": 1,
+      "n": 9300114,
+      "label": 48,
+      "statement": "∀ (i:I)(G:Finset I), (9300115/18600232:ℝ)*(∑ j ∈ G,C.projected K i j) = (9300115/18600232:ℝ)*((∫⁻ x in C.cell i,K x (NeoWilsonDoobEscape.cellUnion C G) ∂π).toReal/C.mass i)",
+      "mode": "held",
+      "selected": 48,
+      "qualified": "DualMillion.held_holdout_C_1_9300114",
+      "line": 487,
+      "action": "intro i G; rw [NeoWilsonDoobEscape.projected_row_disintegration C K i G]",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "holdout_C_2_9300201",
+      "branch": "C",
+      "shape": 2,
+      "n": 9300201,
+      "label": 49,
+      "statement": "∀ (w e:Fin 9300202→ℝ), (∀ j,0≤w j) → (∑ j,w j)=1 → (∀ j,0≤e j) → 0<(9300202/18600406:ℝ) → (∑ j,w j*e j)≤(9300202/37200812:ℝ) → 1-(9300202/37200812:ℝ)/(9300202/18600406:ℝ)≤∑ j ∈ NeoWilsonDoobEscape.goodCells e (9300202/18600406:ℝ),w j",
+      "mode": "held",
+      "selected": 49,
+      "qualified": "DualMillion.held_holdout_C_2_9300201",
+      "line": 489,
+      "action": "intro w e hw hn he hs h; exact NeoWilsonDoobEscape.defect_threshold_mass w e _ _ hw hn he hs h",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "holdout_C_2_9300214",
+      "branch": "C",
+      "shape": 2,
+      "n": 9300214,
+      "label": 49,
+      "statement": "∀ (w e:Fin 9300215→ℝ), (∀ j,0≤w j) → (∑ j,w j)=1 → (∀ j,0≤e j) → 0<(9300215/18600432:ℝ) → (∑ j,w j*e j)≤(9300215/37200864:ℝ) → 1-(9300215/37200864:ℝ)/(9300215/18600432:ℝ)≤∑ j ∈ NeoWilsonDoobEscape.goodCells e (9300215/18600432:ℝ),w j",
+      "mode": "held",
+      "selected": 49,
+      "qualified": "DualMillion.held_holdout_C_2_9300214",
+      "line": 491,
+      "action": "intro w e hw hn he hs h; exact NeoWilsonDoobEscape.defect_threshold_mass w e _ _ hw hn he hs h",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "holdout_C_3_9300301",
+      "branch": "C",
+      "shape": 3,
+      "n": 9300301,
+      "label": 50,
+      "statement": "∀ (e:I→ℝ), (∀ j,0≤e j) → 0<(9300302/18600606:ℝ) → (∑ j,C.mass j*e j)≤(9300302/37201212:ℝ) → 1-(9300302/37201212:ℝ)/(9300302/18600606:ℝ)≤∑ j ∈ NeoWilsonDoobEscape.goodCells e (9300302/18600606:ℝ),C.mass j",
+      "mode": "held",
+      "selected": 50,
+      "qualified": "DualMillion.held_holdout_C_3_9300301",
+      "line": 493,
+      "action": "intro e he hs h; exact NeoWilsonDoobEscape.stationary_good_mass_of_defect C e _ _ he hs h",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "holdout_C_3_9300314",
+      "branch": "C",
+      "shape": 3,
+      "n": 9300314,
+      "label": 50,
+      "statement": "∀ (e:I→ℝ), (∀ j,0≤e j) → 0<(9300315/18600632:ℝ) → (∑ j,C.mass j*e j)≤(9300315/37201264:ℝ) → 1-(9300315/37201264:ℝ)/(9300315/18600632:ℝ)≤∑ j ∈ NeoWilsonDoobEscape.goodCells e (9300315/18600632:ℝ),C.mass j",
+      "mode": "held",
+      "selected": 50,
+      "qualified": "DualMillion.held_holdout_C_3_9300314",
+      "line": 495,
+      "action": "intro e he hs h; exact NeoWilsonDoobEscape.stationary_good_mass_of_defect C e _ _ he hs h",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "holdout_C_4_9300401",
+      "branch": "C",
+      "shape": 4,
+      "n": 9300401,
+      "label": 51,
+      "statement": "∀ (_sym:(π ⊗ₘ K).map Prod.swap=π ⊗ₘ K)(i:I)(e:I→ℝ), (∀ j,0≤e j) → 0<(9300402/18600806:ℝ) → (∑ j,C.projected K i j*e j)≤(9300402/37201612:ℝ) → 1-(9300402/37201612:ℝ)/(9300402/18600806:ℝ)≤∑ j ∈ NeoWilsonDoobEscape.goodCells e (9300402/18600806:ℝ),C.projected K i j",
+      "mode": "held",
+      "selected": 51,
+      "qualified": "DualMillion.held_holdout_C_4_9300401",
+      "line": 497,
+      "action": "intro sym i e he hs h; exact NeoWilsonDoobEscape.projected_escape_of_defect C K sym i e _ _ he hs h",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "holdout_C_4_9300414",
+      "branch": "C",
+      "shape": 4,
+      "n": 9300414,
+      "label": 51,
+      "statement": "∀ (_sym:(π ⊗ₘ K).map Prod.swap=π ⊗ₘ K)(i:I)(e:I→ℝ), (∀ j,0≤e j) → 0<(9300415/18600832:ℝ) → (∑ j,C.projected K i j*e j)≤(9300415/37201664:ℝ) → 1-(9300415/37201664:ℝ)/(9300415/18600832:ℝ)≤∑ j ∈ NeoWilsonDoobEscape.goodCells e (9300415/18600832:ℝ),C.projected K i j",
+      "mode": "held",
+      "selected": 51,
+      "qualified": "DualMillion.held_holdout_C_4_9300414",
+      "line": 499,
+      "action": "intro sym i e he hs h; exact NeoWilsonDoobEscape.projected_escape_of_defect C K sym i e _ _ he hs h",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "holdout_C_5_9300501",
+      "branch": "C",
+      "shape": 5,
+      "n": 9300501,
+      "label": 52,
+      "statement": "∀ a m E:ℝ, 0<a → Real.exp (-a*E)≤Real.exp (-a*(m+(9300502/18601006:ℝ))) → m+(9300502/18601006:ℝ)≤E",
+      "mode": "held",
+      "selected": 52,
+      "qualified": "DualMillion.held_holdout_C_5_9300501",
+      "line": 501,
+      "action": "intro a m E ha h; have hh := Real.exp_le_exp.mp h; nlinarith",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "holdout_C_5_9300514",
+      "branch": "C",
+      "shape": 5,
+      "n": 9300514,
+      "label": 52,
+      "statement": "∀ a m E:ℝ, 0<a → Real.exp (-a*E)≤Real.exp (-a*(m+(9300515/18601032:ℝ))) → m+(9300515/18601032:ℝ)≤E",
+      "mode": "held",
+      "selected": 52,
+      "qualified": "DualMillion.held_holdout_C_5_9300514",
+      "line": 503,
+      "action": "intro a m E ha h; have hh := Real.exp_le_exp.mp h; nlinarith",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "holdout_C_6_9300601",
+      "branch": "C",
+      "shape": 6,
+      "n": 9300601,
+      "label": 53,
+      "statement": "∀ a g m:ℝ, 0<a → a*(m+(9300602/18601206:ℝ))≤g → m+(9300602/18601206:ℝ)≤g/a",
+      "mode": "held",
+      "selected": 53,
+      "qualified": "DualMillion.held_holdout_C_6_9300601",
+      "line": 505,
+      "action": "intro a g m ha h; exact (le_div_iff₀ ha).2 (by nlinarith)",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "holdout_C_6_9300614",
+      "branch": "C",
+      "shape": 6,
+      "n": 9300614,
+      "label": 53,
+      "statement": "∀ a g m:ℝ, 0<a → a*(m+(9300615/18601232:ℝ))≤g → m+(9300615/18601232:ℝ)≤g/a",
+      "mode": "held",
+      "selected": 53,
+      "qualified": "DualMillion.held_holdout_C_6_9300614",
+      "line": 507,
+      "action": "intro a g m ha h; exact (le_div_iff₀ ha).2 (by nlinarith)",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "holdout_C_7_9300701",
+      "branch": "C",
+      "shape": 7,
+      "n": 9300701,
+      "label": 54,
+      "statement": "∀ a b m:ℝ, 0≤a → 0≤b → Real.exp (-a*(m+(9300702/18601406:ℝ)))*Real.exp (-b*(m+(9300702/18601406:ℝ)))=Real.exp (-(a+b)*(m+(9300702/18601406:ℝ)))",
+      "mode": "held",
+      "selected": 54,
+      "qualified": "DualMillion.held_holdout_C_7_9300701",
+      "line": 509,
+      "action": "intro a b m ha hb; rw [← Real.exp_add]; congr 1; ring",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "holdout_C_7_9300714",
+      "branch": "C",
+      "shape": 7,
+      "n": 9300714,
+      "label": 54,
+      "statement": "∀ a b m:ℝ, 0≤a → 0≤b → Real.exp (-a*(m+(9300715/18601432:ℝ)))*Real.exp (-b*(m+(9300715/18601432:ℝ)))=Real.exp (-(a+b)*(m+(9300715/18601432:ℝ)))",
+      "mode": "held",
+      "selected": 54,
+      "qualified": "DualMillion.held_holdout_C_7_9300714",
+      "line": 511,
+      "action": "intro a b m ha hb; rw [← Real.exp_add]; congr 1; ring",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "holdout_C_8_9300801",
+      "branch": "C",
+      "shape": 8,
+      "n": 9300801,
+      "label": 55,
+      "statement": "∀ u v w:ℝ,u≤v+(9300802/18601606:ℝ)→v≤w+(9300802/18601606:ℝ)→u≤w+2*(9300802/18601606:ℝ)",
+      "mode": "held",
+      "selected": 55,
+      "qualified": "DualMillion.held_holdout_C_8_9300801",
+      "line": 513,
+      "action": "intro u v w hu hv; nlinarith",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "holdout_C_8_9300814",
+      "branch": "C",
+      "shape": 8,
+      "n": 9300814,
+      "label": 55,
+      "statement": "∀ u v w:ℝ,u≤v+(9300815/18601632:ℝ)→v≤w+(9300815/18601632:ℝ)→u≤w+2*(9300815/18601632:ℝ)",
+      "mode": "held",
+      "selected": 55,
+      "qualified": "DualMillion.held_holdout_C_8_9300814",
+      "line": 515,
+      "action": "intro u v w hu hv; nlinarith",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "holdout_C_9_9300901",
+      "branch": "C",
+      "shape": 9,
+      "n": 9300901,
+      "label": 56,
+      "statement": "∀ x y t:ℝ,x≤(9300902/18601806:ℝ)→(9300902/18601806:ℝ)≤y→0≤t→x*t≤y*t",
+      "mode": "held",
+      "selected": 56,
+      "qualified": "DualMillion.held_holdout_C_9_9300901",
+      "line": 517,
+      "action": "intro x y t hx hy ht; exact mul_le_mul_of_nonneg_right (show x≤y from hx.trans hy) ht",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "holdout_C_9_9300914",
+      "branch": "C",
+      "shape": 9,
+      "n": 9300914,
+      "label": 56,
+      "statement": "∀ x y t:ℝ,x≤(9300915/18601832:ℝ)→(9300915/18601832:ℝ)≤y→0≤t→x*t≤y*t",
+      "mode": "held",
+      "selected": 56,
+      "qualified": "DualMillion.held_holdout_C_9_9300914",
+      "line": 519,
+      "action": "intro x y t hx hy ht; exact mul_le_mul_of_nonneg_right (show x≤y from hx.trans hy) ht",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "holdout_C_10_9301001",
+      "branch": "C",
+      "shape": 10,
+      "n": 9301001,
+      "label": 57,
+      "statement": "∀ a b c:ℝ,a≤(9301002/18602006:ℝ)→(9301002/18602006:ℝ)≤b→b≤c→a≤c",
+      "mode": "held",
+      "selected": 57,
+      "qualified": "DualMillion.held_holdout_C_10_9301001",
+      "line": 521,
+      "action": "intro a b c ha hb hc; exact le_trans ha (le_trans hb hc)",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "holdout_C_10_9301014",
+      "branch": "C",
+      "shape": 10,
+      "n": 9301014,
+      "label": 57,
+      "statement": "∀ a b c:ℝ,a≤(9301015/18602032:ℝ)→(9301015/18602032:ℝ)≤b→b≤c→a≤c",
+      "mode": "held",
+      "selected": 57,
+      "qualified": "DualMillion.held_holdout_C_10_9301014",
+      "line": 523,
+      "action": "intro a b c ha hb hc; exact le_trans ha (le_trans hb hc)",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "holdout_C_11_9301101",
+      "branch": "C",
+      "shape": 11,
+      "n": 9301101,
+      "label": 58,
+      "statement": "∀ a b c:ℝ,0≤a→b≤c→c≤(9301102/18602206:ℝ)→a*b≤a*(9301102/18602206:ℝ)",
+      "mode": "held",
+      "selected": 58,
+      "qualified": "DualMillion.held_holdout_C_11_9301101",
+      "line": 525,
+      "action": "intro a b c ha hb hc; have hh := mul_nonneg ha (sub_nonneg.mpr hb); nlinarith",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "holdout_C_11_9301114",
+      "branch": "C",
+      "shape": 11,
+      "n": 9301114,
+      "label": 58,
+      "statement": "∀ a b c:ℝ,0≤a→b≤c→c≤(9301115/18602232:ℝ)→a*b≤a*(9301115/18602232:ℝ)",
+      "mode": "held",
+      "selected": 58,
+      "qualified": "DualMillion.held_holdout_C_11_9301114",
+      "line": 527,
+      "action": "intro a b c ha hb hc; have hh := mul_nonneg ha (sub_nonneg.mpr hb); nlinarith",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    }
+  ],
+  "source_score": 2,
+  "source_records": [
+    {
+      "name": "c_weaken_conductance",
+      "statement": "∀ c d : ℝ, d ≤ c → C.ProjectedConductance K c → C.ProjectedConductance K d",
+      "selected": 6,
+      "qualified": "DualMillion.c_weaken_conductance",
+      "line": 488,
+      "action": "intro c d hd hc i hm hh; exact (mul_le_mul_of_nonneg_right hd hm.le).trans (hc i hm hh)",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    },
+    {
+      "name": "c_minorization_to_half_rate",
+      "statement": "∀ ε : ℝ, 0 < ε → (∀ A : Set I, 0 < cutMass C A → cutMass C A ≤ 1/2 → ε * cutMass C A * (1 - cutMass C A) ≤ cutFlow C K A) → C.ProjectedConductance K (ε / 2)",
+      "selected": 53,
+      "qualified": "DualMillion.c_minorization_to_half_rate",
+      "line": 490,
+      "action": "intro a g m ha h; exact (le_div_iff₀ ha).2 (by nlinarith)",
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": false
+    },
+    {
+      "name": "c_relative_flow_transfer",
+      "statement": "∀ c δ : ℝ, δ < c → C.ProjectedConductance K0 c → (∀ A : Set I, 0 < cutMass C A → cutMass C A ≤ 1/2 → cutFlow C K0 A - δ * cutMass C A ≤ cutFlow C K A) → 0 < c - δ ∧ C.ProjectedConductance K (c - δ)",
+      "selected": 53,
+      "qualified": "DualMillion.c_relative_flow_transfer",
+      "line": 492,
+      "action": "intro a g m ha h; exact (le_div_iff₀ ha).2 (by nlinarith)",
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": false
+    },
+    {
+      "name": "c_obstructed_cut",
+      "statement": "∀ (c : ℝ) (A : Set I), 0 < cutMass C A → cutMass C A ≤ 1/2 → cutFlow C K A < c * cutMass C A → ¬ C.ProjectedConductance K c",
+      "selected": 53,
+      "qualified": "DualMillion.c_obstructed_cut",
+      "line": 494,
+      "action": "intro a g m ha h; exact (le_div_iff₀ ha).2 (by nlinarith)",
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": false
+    },
+    {
+      "name": "c_normalized_cut_rate",
+      "statement": "∀ (c : ℝ) (A : Set I), 0 < cutMass C A → cutMass C A ≤ 1/2 → C.ProjectedConductance K c → c ≤ cutFlow C K A / cutMass C A",
+      "selected": 53,
+      "qualified": "DualMillion.c_normalized_cut_rate",
+      "line": 496,
+      "action": "intro a g m ha h; exact (le_div_iff₀ ha).2 (by nlinarith)",
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": false
+    },
+    {
+      "name": "c_within_coarse_absorption",
+      "statement": "∀ (V W Q c δ E : ℝ), V = W + Q → 0 ≤ Q → 0 ≤ δ → δ < c → c * V ≤ E + δ * W → 0 < c - δ ∧ (c - δ) * V ≤ E",
+      "selected": 5,
+      "qualified": "DualMillion.c_within_coarse_absorption",
+      "line": 498,
+      "action": "intro V W Q c d E hV hQ hd hm hE; constructor; linarith; have hmul := mul_nonneg hd hQ; nlinarith",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "pass": true
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+'DualMillion.c_weaken_conductance' depends on axioms: [propext, Classical.choice, Quot.sound]
+<stdin>:490:248: error: linarith failed to find a contradiction
+X : Type u_1
+I : Type u_2
+inst✝ : MeasurableSpace X
+μ : Measure X
+C : YM.Variance.Cells μ I
+K : Kernel X X
+a : ℝ
+g : 0 < a
+m : ∀ (A : Set I), 0 < cutMass C A → cutMass C A ≤ 1 / 2 → a * cutMass C A * (1 - cutMass C A) ≤ cutFlow C K A
+ha : Set I
+h : 0 < μ.real (C.label ⁻¹' ha)
+⊢ False
+failed
+<stdin>:490:238: error: Application type mismatch: The argument
+  ha
+has type
+  Set I
+of sort `Type u_2` but is expected to have type
+  0 < ?m.90
+of sort `Prop` in the application
+  le_div_iff₀ ha
+'DualMillion.c_minorization_to_half_rate' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:492:286: error: linarith failed to find a contradiction
+X : Type u_1
+I : Type u_2
+inst✝ : MeasurableSpace X
+μ : Measure X
+C : YM.Variance.Cells μ I
+K K0 : Kernel X X
+a g : ℝ
+m : g < a
+ha : C.ProjectedConductance K0 a
+h : ∀ (A : Set I), 0 < cutMass C A → cutMass C A ≤ 1 / 2 → cutFlow C K0 A - g * cutMass C A ≤ cutFlow C K A
+⊢ False
+failed
+<stdin>:492:276: error: Application type mismatch: The argument
+  ha
+has type
+  C.ProjectedConductance K0 a
+but is expected to have type
+  0 < ?m.91
+in the application
+  le_div_iff₀ ha
+'DualMillion.c_relative_flow_transfer' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:494:204: error: linarith failed to find a contradiction
+X : Type u_1
+I : Type u_2
+inst✝ : MeasurableSpace X
+μ : Measure X
+C : YM.Variance.Cells μ I
+K : Kernel X X
+a : ℝ
+g : Set I
+m : 0 < cutMass C g
+ha : cutMass C g ≤ 1 / 2
+h : cutFlow C K g < a * cutMass C g
+⊢ False
+failed
+<stdin>:494:194: error: Application type mismatch: The argument
+  ha
+has type
+  cutMass C g ≤ 1 / 2
+but is expected to have type
+  0 < ?m.65
+in the application
+  le_div_iff₀ ha
+'DualMillion.c_obstructed_cut' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:496:207: error: linarith failed to find a contradiction
+X : Type u_1
+I : Type u_2
+inst✝ : MeasurableSpace X
+μ : Measure X
+C : YM.Variance.Cells μ I
+K : Kernel X X
+a : ℝ
+g : Set I
+m : 0 < cutMass C g
+ha : cutMass C g ≤ 1 / 2
+h : C.ProjectedConductance K a
+a✝ : cutFlow C K g < a * cutMass C g
+⊢ False
+failed
+<stdin>:496:197: error: Application type mismatch: The argument
+  ha
+has type
+  cutMass C g ≤ 1 / 2
+but is expected to have type
+  0 < cutMass C g
+in the application
+  le_div_iff₀ ha
+'DualMillion.c_normalized_cut_rate' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'DualMillion.c_within_coarse_absorption' depends on axioms: [propext, Classical.choice, Quot.sound]
+<stdin>:500:0: error: Unexpected name `DualMillion` after `end`: The current section is unnamed
+
+Hint: Delete the name `DualMillion` to end the current unnamed scope; outer named scopes can then be closed using additional `end` command(s):
+  end ̵D̵u̵a̵l̵M̵i̵l̵l̵i̵o̵n̵
+

@@ -1,0 +1,458 @@
+{
+  "actions": [
+    "intro c d m f hm hd hf; have hmul := mul_nonneg (sub_nonneg.mpr hd) (le_of_lt hm); nlinarith",
+    "intro m c f q hm hc hq hf; have hmul := mul_nonneg (mul_nonneg (le_of_lt hc) (le_of_lt hm)) (sub_nonneg.mpr hq); nlinarith",
+    "intro m ref flow c delta hm hd hc h1 h2; constructor; linarith; nlinarith",
+    "intro m c f hm hf hc; linarith",
+    "intro m f c hm hf; exact (le_div_iff₀ hm).2 hf",
+    "intro V W Q c d E hV hQ hd hm hE; constructor; linarith; have hmul := mul_nonneg hd hQ; nlinarith",
+    "intro c d hd hc i hm hh; exact (mul_le_mul_of_nonneg_right hd hm.le).trans (hc i hm hh)",
+    "intro e he h i hm hh; have hp := mul_nonneg (mul_nonneg he.le hm.le) (sub_nonneg.mpr hh); have hf := h i hm hh; nlinarith",
+    "intro c d hd hr h; refine ⟨by linarith, ?_⟩; intro i hm hh; have hx := hr i hm hh; have hy := h i hm hh; nlinarith",
+    "intro c i hm hh hf hc; exact (not_lt_of_ge (hc i hm hh)) hf",
+    "intro c i hm hh hc; exact (le_div_iff₀ hm).2 (hc i hm hh)",
+    "intro x y; nlinarith [sq_nonneg (x-y)]",
+    "intro x y h; exact Finset.sum_le_sum fun i _ => h i",
+    "intro payload α overlap hp ha ho; have h := div_le_div_of_nonneg_left hp ha ho; linarith",
+    "intro M ell r n hM hell hl; have h := mul_le_mul_of_nonneg_left (pow_le_pow_left₀ hell hl n) hM; linarith",
+    "intro w ell r n hw hl hcap; exact Finset.sum_le_sum fun i _ => mul_le_mul_of_nonneg_left (pow_le_pow_left₀ (hl i) (hcap i) n) (hw i)",
+    "intro m ref mid f c d1 d2 hm h1 h2 hmargin hR hS hT; constructor; linarith; nlinarith",
+    "intro V W Q b d R A E hV hQ hd hmargin h1 h2; have hp := mul_nonneg hd hQ; nlinarith",
+    "intro e he h i hm hh; have hp := mul_nonneg (mul_nonneg he.le hm.le) (sub_nonneg.mpr hh); have hf := h i hm hh; simp only [AM, AF] at *; nlinarith",
+    "intro c d hd hr h; refine ⟨by linarith, ?_⟩; intro i hm hh; have hx := hr i hm hh; have hy := h i hm hh; simp only [AM, AF] at *; nlinarith",
+    "intro c i hm hh hf hc; have hx := hc i hm hh; simp only [AM, AF] at *; exact (not_lt_of_ge hx) hf",
+    "intro c i hm hh hf hc; have hx := (le_div_iff₀ hm).2 (hc i hm hh); simp only [AM, AF] at *; exact (not_lt_of_ge hx) hf",
+    "intro c i hc hm hh hf h; have hx := h i hm hh; have hp := mul_pos hc hm; simp only [AM, AF] at *; nlinarith",
+    "intro c d hd hc i hm hh; exact (mul_le_mul_of_nonneg_right hd hm.le).trans (hc i hm hh)",
+    "intro c i hm hh hc; exact (le_div_iff₀ hm).2 (hc i hm hh)",
+    "intro V W Q c d E hV hQ hd hm hE; constructor; linarith; have hmul := mul_nonneg hd hQ; nlinarith",
+    "intro v u h1 h2; exact YMTransfer.Training.reciprocal_floor v u _ h1 h2",
+    "intro s v u hs1 hs2 hv1 hv2; exact YMTransfer.Training.restricted_mass_floor _ s v u hs1 hs2 hv1 hv2",
+    "intro z m hs hm; exact YMTransfer.Training.zero_loading z m hs hm",
+    "intro cap mass total payload hm hc ha ht hp; exact YMTransfer.Training.ratio_payload_bound cap mass _ total payload hm hc ha ht hp",
+    "intro load weight budget hw hcap; exact YMTransfer.Training.edge_weight_budget load weight budget _ hw hcap",
+    "intro r m l w hw; exact YMTransfer.Training.weighted_midpoint_budget r m l w hw",
+    "intro i G hε h; exact NeoWilsonDoobEscape.projected_escape_of_integrated_bound C K i G hε h",
+    "intro i G hε h; exact NeoWilsonDoobEscape.projected_escape_of_ae_bound C K i G hε h",
+    "intro f e l hb hl hlocal; exact C.within_bound _ e l hb hl hlocal",
+    "intro w eig r C hw hr h; exact NeoYMSpectralCurriculum.one_mode_rate hw hr h",
+    "intro w eig r C hw hr h; exact NeoYMSpectralCurriculum.one_mode_eventual_rate hw hr h",
+    "intro w eig r C hw heig hr h; exact NeoYMSpectralCurriculum.finite_power_mixture_rate w eig r C hw heig hr h",
+    "intro w eig r hw heig hr h n; exact NeoYMSpectralCurriculum.finite_power_mixture_envelope w eig r hw heig hr h n",
+    "intro w eig r hw heig hr; exact NeoYMSpectralCurriculum.finite_power_mixture_iff w eig r hw heig hr",
+    "intro w E a m ha hw; exact NeoYMSpectralCurriculum.finite_energy_covariance_iff w E a m ha hw",
+    "intro a b C ha ha1 hb h; exact (le_div_iff₀ (by linarith : 0<1-a)).2 (by nlinarith)",
+    "intro a b ha hb h1 h2; have hp := mul_nonneg ha (sub_nonneg.mpr (le_of_lt h2)); nlinarith",
+    "intro a m h ha hm; apply Real.exp_le_exp.mpr; have hp := mul_nonneg (le_of_lt ha) (sub_nonneg.mpr hm); nlinarith",
+    "intro l e hl he h; have hx := (lt_div_iff₀ (by positivity)).1 h; nlinarith",
+    "intro p α s k hp ha hk; linarith",
+    "intro x y C D r n hx hy; nlinarith",
+    "intro i G; rw [NeoWilsonDoobEscape.projected_row_mass C K i G]",
+    "intro i G; rw [NeoWilsonDoobEscape.projected_row_disintegration C K i G]",
+    "intro w e hw hn he hs h; exact NeoWilsonDoobEscape.defect_threshold_mass w e _ _ hw hn he hs h",
+    "intro e he hs h; exact NeoWilsonDoobEscape.stationary_good_mass_of_defect C e _ _ he hs h",
+    "intro sym i e he hs h; exact NeoWilsonDoobEscape.projected_escape_of_defect C K sym i e _ _ he hs h",
+    "intro a m E ha h; have hh := Real.exp_le_exp.mp h; nlinarith",
+    "intro a g m ha h; exact (le_div_iff₀ ha).2 (by nlinarith)",
+    "intro a b m ha hb; rw [← Real.exp_add]; congr 1; ring",
+    "intro u v w hu hv; nlinarith",
+    "intro x y t hx hy ht; exact mul_le_mul_of_nonneg_right (show x≤y from hx.trans hy) ht",
+    "intro a b c ha hb hc; exact le_trans ha (le_trans hb hc)",
+    "intro a b c ha hb hc; have hh := mul_nonneg ha (sub_nonneg.mpr hb); nlinarith"
+  ],
+  "samples": [
+    {
+      "name": "sample_C_0_8000001",
+      "branch": "C",
+      "shape": 0,
+      "n": 8000001,
+      "label": 47,
+      "statement": "∀ (i:I)(G:Finset I), (8000002/16000006:ℝ)*(C.mass i*(∑ j ∈ G,C.projected K i j)) = (8000002/16000006:ℝ)*(π ⊗ₘ K).real (C.cell i ×ˢ NeoWilsonDoobEscape.cellUnion C G)"
+    },
+    {
+      "name": "sample_C_0_9000000",
+      "branch": "C",
+      "shape": 0,
+      "n": 9000000,
+      "label": 47,
+      "statement": "∀ (i:I)(G:Finset I), (9000001/18000004:ℝ)*(C.mass i*(∑ j ∈ G,C.projected K i j)) = (9000001/18000004:ℝ)*(π ⊗ₘ K).real (C.cell i ×ˢ NeoWilsonDoobEscape.cellUnion C G)"
+    },
+    {
+      "name": "sample_C_1_8000002",
+      "branch": "C",
+      "shape": 1,
+      "n": 8000002,
+      "label": 48,
+      "statement": "∀ (i:I)(G:Finset I), (8000003/16000008:ℝ)*(∑ j ∈ G,C.projected K i j) = (8000003/16000008:ℝ)*((∫⁻ x in C.cell i,K x (NeoWilsonDoobEscape.cellUnion C G) ∂π).toReal/C.mass i)"
+    },
+    {
+      "name": "sample_C_1_8999999",
+      "branch": "C",
+      "shape": 1,
+      "n": 8999999,
+      "label": 48,
+      "statement": "∀ (i:I)(G:Finset I), (9000000/18000002:ℝ)*(∑ j ∈ G,C.projected K i j) = (9000000/18000002:ℝ)*((∫⁻ x in C.cell i,K x (NeoWilsonDoobEscape.cellUnion C G) ∂π).toReal/C.mass i)"
+    },
+    {
+      "name": "sample_C_2_8000003",
+      "branch": "C",
+      "shape": 2,
+      "n": 8000003,
+      "label": 49,
+      "statement": "∀ (w e:Fin 8000004→ℝ), (∀ j,0≤w j) → (∑ j,w j)=1 → (∀ j,0≤e j) → 0<(8000004/16000010:ℝ) → (∑ j,w j*e j)≤(8000004/32000020:ℝ) → 1-(8000004/32000020:ℝ)/(8000004/16000010:ℝ)≤∑ j ∈ NeoWilsonDoobEscape.goodCells e (8000004/16000010:ℝ),w j"
+    },
+    {
+      "name": "sample_C_2_8999998",
+      "branch": "C",
+      "shape": 2,
+      "n": 8999998,
+      "label": 49,
+      "statement": "∀ (w e:Fin 8999999→ℝ), (∀ j,0≤w j) → (∑ j,w j)=1 → (∀ j,0≤e j) → 0<(8999999/18000000:ℝ) → (∑ j,w j*e j)≤(8999999/36000000:ℝ) → 1-(8999999/36000000:ℝ)/(8999999/18000000:ℝ)≤∑ j ∈ NeoWilsonDoobEscape.goodCells e (8999999/18000000:ℝ),w j"
+    },
+    {
+      "name": "sample_C_3_8000004",
+      "branch": "C",
+      "shape": 3,
+      "n": 8000004,
+      "label": 50,
+      "statement": "∀ (e:I→ℝ), (∀ j,0≤e j) → 0<(8000005/16000012:ℝ) → (∑ j,C.mass j*e j)≤(8000005/32000024:ℝ) → 1-(8000005/32000024:ℝ)/(8000005/16000012:ℝ)≤∑ j ∈ NeoWilsonDoobEscape.goodCells e (8000005/16000012:ℝ),C.mass j"
+    },
+    {
+      "name": "sample_C_3_8999997",
+      "branch": "C",
+      "shape": 3,
+      "n": 8999997,
+      "label": 50,
+      "statement": "∀ (e:I→ℝ), (∀ j,0≤e j) → 0<(8999998/17999998:ℝ) → (∑ j,C.mass j*e j)≤(8999998/35999996:ℝ) → 1-(8999998/35999996:ℝ)/(8999998/17999998:ℝ)≤∑ j ∈ NeoWilsonDoobEscape.goodCells e (8999998/17999998:ℝ),C.mass j"
+    },
+    {
+      "name": "sample_C_4_8000005",
+      "branch": "C",
+      "shape": 4,
+      "n": 8000005,
+      "label": 51,
+      "statement": "∀ (_sym:(π ⊗ₘ K).map Prod.swap=π ⊗ₘ K)(i:I)(e:I→ℝ), (∀ j,0≤e j) → 0<(8000006/16000014:ℝ) → (∑ j,C.projected K i j*e j)≤(8000006/32000028:ℝ) → 1-(8000006/32000028:ℝ)/(8000006/16000014:ℝ)≤∑ j ∈ NeoWilsonDoobEscape.goodCells e (8000006/16000014:ℝ),C.projected K i j"
+    },
+    {
+      "name": "sample_C_4_8999996",
+      "branch": "C",
+      "shape": 4,
+      "n": 8999996,
+      "label": 51,
+      "statement": "∀ (_sym:(π ⊗ₘ K).map Prod.swap=π ⊗ₘ K)(i:I)(e:I→ℝ), (∀ j,0≤e j) → 0<(8999997/17999996:ℝ) → (∑ j,C.projected K i j*e j)≤(8999997/35999992:ℝ) → 1-(8999997/35999992:ℝ)/(8999997/17999996:ℝ)≤∑ j ∈ NeoWilsonDoobEscape.goodCells e (8999997/17999996:ℝ),C.projected K i j"
+    },
+    {
+      "name": "sample_C_5_8000006",
+      "branch": "C",
+      "shape": 5,
+      "n": 8000006,
+      "label": 52,
+      "statement": "∀ a m E:ℝ, 0<a → Real.exp (-a*E)≤Real.exp (-a*(m+(8000007/16000016:ℝ))) → m+(8000007/16000016:ℝ)≤E"
+    },
+    {
+      "name": "sample_C_5_8999995",
+      "branch": "C",
+      "shape": 5,
+      "n": 8999995,
+      "label": 52,
+      "statement": "∀ a m E:ℝ, 0<a → Real.exp (-a*E)≤Real.exp (-a*(m+(8999996/17999994:ℝ))) → m+(8999996/17999994:ℝ)≤E"
+    },
+    {
+      "name": "sample_C_6_8000007",
+      "branch": "C",
+      "shape": 6,
+      "n": 8000007,
+      "label": 53,
+      "statement": "∀ a g m:ℝ, 0<a → a*(m+(8000008/16000018:ℝ))≤g → m+(8000008/16000018:ℝ)≤g/a"
+    },
+    {
+      "name": "sample_C_6_8999994",
+      "branch": "C",
+      "shape": 6,
+      "n": 8999994,
+      "label": 53,
+      "statement": "∀ a g m:ℝ, 0<a → a*(m+(8999995/17999992:ℝ))≤g → m+(8999995/17999992:ℝ)≤g/a"
+    },
+    {
+      "name": "sample_C_7_8000008",
+      "branch": "C",
+      "shape": 7,
+      "n": 8000008,
+      "label": 54,
+      "statement": "∀ a b m:ℝ, 0≤a → 0≤b → Real.exp (-a*(m+(8000009/16000020:ℝ)))*Real.exp (-b*(m+(8000009/16000020:ℝ)))=Real.exp (-(a+b)*(m+(8000009/16000020:ℝ)))"
+    },
+    {
+      "name": "sample_C_7_8999993",
+      "branch": "C",
+      "shape": 7,
+      "n": 8999993,
+      "label": 54,
+      "statement": "∀ a b m:ℝ, 0≤a → 0≤b → Real.exp (-a*(m+(8999994/17999990:ℝ)))*Real.exp (-b*(m+(8999994/17999990:ℝ)))=Real.exp (-(a+b)*(m+(8999994/17999990:ℝ)))"
+    },
+    {
+      "name": "sample_C_8_8000009",
+      "branch": "C",
+      "shape": 8,
+      "n": 8000009,
+      "label": 55,
+      "statement": "∀ u v w:ℝ,u≤v+(8000010/16000022:ℝ)→v≤w+(8000010/16000022:ℝ)→u≤w+2*(8000010/16000022:ℝ)"
+    },
+    {
+      "name": "sample_C_8_8999992",
+      "branch": "C",
+      "shape": 8,
+      "n": 8999992,
+      "label": 55,
+      "statement": "∀ u v w:ℝ,u≤v+(8999993/17999988:ℝ)→v≤w+(8999993/17999988:ℝ)→u≤w+2*(8999993/17999988:ℝ)"
+    },
+    {
+      "name": "sample_C_9_8000010",
+      "branch": "C",
+      "shape": 9,
+      "n": 8000010,
+      "label": 56,
+      "statement": "∀ x y t:ℝ,x≤(8000011/16000024:ℝ)→(8000011/16000024:ℝ)≤y→0≤t→x*t≤y*t"
+    },
+    {
+      "name": "sample_C_9_8999991",
+      "branch": "C",
+      "shape": 9,
+      "n": 8999991,
+      "label": 56,
+      "statement": "∀ x y t:ℝ,x≤(8999992/17999986:ℝ)→(8999992/17999986:ℝ)≤y→0≤t→x*t≤y*t"
+    },
+    {
+      "name": "sample_C_10_8000011",
+      "branch": "C",
+      "shape": 10,
+      "n": 8000011,
+      "label": 57,
+      "statement": "∀ a b c:ℝ,a≤(8000012/16000026:ℝ)→(8000012/16000026:ℝ)≤b→b≤c→a≤c"
+    },
+    {
+      "name": "sample_C_10_8999990",
+      "branch": "C",
+      "shape": 10,
+      "n": 8999990,
+      "label": 57,
+      "statement": "∀ a b c:ℝ,a≤(8999991/17999984:ℝ)→(8999991/17999984:ℝ)≤b→b≤c→a≤c"
+    },
+    {
+      "name": "sample_C_11_8000012",
+      "branch": "C",
+      "shape": 11,
+      "n": 8000012,
+      "label": 58,
+      "statement": "∀ a b c:ℝ,0≤a→b≤c→c≤(8000013/16000028:ℝ)→a*b≤a*(8000013/16000028:ℝ)"
+    },
+    {
+      "name": "sample_C_11_8999989",
+      "branch": "C",
+      "shape": 11,
+      "n": 8999989,
+      "label": 58,
+      "statement": "∀ a b c:ℝ,0≤a→b≤c→c≤(8999990/17999982:ℝ)→a*b≤a*(8999990/17999982:ℝ)"
+    }
+  ],
+  "heldout": [
+    {
+      "name": "holdout_C_0_9300001",
+      "branch": "C",
+      "shape": 0,
+      "n": 9300001,
+      "label": 47,
+      "statement": "∀ (i:I)(G:Finset I), (9300002/18600006:ℝ)*(C.mass i*(∑ j ∈ G,C.projected K i j)) = (9300002/18600006:ℝ)*(π ⊗ₘ K).real (C.cell i ×ˢ NeoWilsonDoobEscape.cellUnion C G)"
+    },
+    {
+      "name": "holdout_C_0_9300014",
+      "branch": "C",
+      "shape": 0,
+      "n": 9300014,
+      "label": 47,
+      "statement": "∀ (i:I)(G:Finset I), (9300015/18600032:ℝ)*(C.mass i*(∑ j ∈ G,C.projected K i j)) = (9300015/18600032:ℝ)*(π ⊗ₘ K).real (C.cell i ×ˢ NeoWilsonDoobEscape.cellUnion C G)"
+    },
+    {
+      "name": "holdout_C_1_9300101",
+      "branch": "C",
+      "shape": 1,
+      "n": 9300101,
+      "label": 48,
+      "statement": "∀ (i:I)(G:Finset I), (9300102/18600206:ℝ)*(∑ j ∈ G,C.projected K i j) = (9300102/18600206:ℝ)*((∫⁻ x in C.cell i,K x (NeoWilsonDoobEscape.cellUnion C G) ∂π).toReal/C.mass i)"
+    },
+    {
+      "name": "holdout_C_1_9300114",
+      "branch": "C",
+      "shape": 1,
+      "n": 9300114,
+      "label": 48,
+      "statement": "∀ (i:I)(G:Finset I), (9300115/18600232:ℝ)*(∑ j ∈ G,C.projected K i j) = (9300115/18600232:ℝ)*((∫⁻ x in C.cell i,K x (NeoWilsonDoobEscape.cellUnion C G) ∂π).toReal/C.mass i)"
+    },
+    {
+      "name": "holdout_C_2_9300201",
+      "branch": "C",
+      "shape": 2,
+      "n": 9300201,
+      "label": 49,
+      "statement": "∀ (w e:Fin 9300202→ℝ), (∀ j,0≤w j) → (∑ j,w j)=1 → (∀ j,0≤e j) → 0<(9300202/18600406:ℝ) → (∑ j,w j*e j)≤(9300202/37200812:ℝ) → 1-(9300202/37200812:ℝ)/(9300202/18600406:ℝ)≤∑ j ∈ NeoWilsonDoobEscape.goodCells e (9300202/18600406:ℝ),w j"
+    },
+    {
+      "name": "holdout_C_2_9300214",
+      "branch": "C",
+      "shape": 2,
+      "n": 9300214,
+      "label": 49,
+      "statement": "∀ (w e:Fin 9300215→ℝ), (∀ j,0≤w j) → (∑ j,w j)=1 → (∀ j,0≤e j) → 0<(9300215/18600432:ℝ) → (∑ j,w j*e j)≤(9300215/37200864:ℝ) → 1-(9300215/37200864:ℝ)/(9300215/18600432:ℝ)≤∑ j ∈ NeoWilsonDoobEscape.goodCells e (9300215/18600432:ℝ),w j"
+    },
+    {
+      "name": "holdout_C_3_9300301",
+      "branch": "C",
+      "shape": 3,
+      "n": 9300301,
+      "label": 50,
+      "statement": "∀ (e:I→ℝ), (∀ j,0≤e j) → 0<(9300302/18600606:ℝ) → (∑ j,C.mass j*e j)≤(9300302/37201212:ℝ) → 1-(9300302/37201212:ℝ)/(9300302/18600606:ℝ)≤∑ j ∈ NeoWilsonDoobEscape.goodCells e (9300302/18600606:ℝ),C.mass j"
+    },
+    {
+      "name": "holdout_C_3_9300314",
+      "branch": "C",
+      "shape": 3,
+      "n": 9300314,
+      "label": 50,
+      "statement": "∀ (e:I→ℝ), (∀ j,0≤e j) → 0<(9300315/18600632:ℝ) → (∑ j,C.mass j*e j)≤(9300315/37201264:ℝ) → 1-(9300315/37201264:ℝ)/(9300315/18600632:ℝ)≤∑ j ∈ NeoWilsonDoobEscape.goodCells e (9300315/18600632:ℝ),C.mass j"
+    },
+    {
+      "name": "holdout_C_4_9300401",
+      "branch": "C",
+      "shape": 4,
+      "n": 9300401,
+      "label": 51,
+      "statement": "∀ (_sym:(π ⊗ₘ K).map Prod.swap=π ⊗ₘ K)(i:I)(e:I→ℝ), (∀ j,0≤e j) → 0<(9300402/18600806:ℝ) → (∑ j,C.projected K i j*e j)≤(9300402/37201612:ℝ) → 1-(9300402/37201612:ℝ)/(9300402/18600806:ℝ)≤∑ j ∈ NeoWilsonDoobEscape.goodCells e (9300402/18600806:ℝ),C.projected K i j"
+    },
+    {
+      "name": "holdout_C_4_9300414",
+      "branch": "C",
+      "shape": 4,
+      "n": 9300414,
+      "label": 51,
+      "statement": "∀ (_sym:(π ⊗ₘ K).map Prod.swap=π ⊗ₘ K)(i:I)(e:I→ℝ), (∀ j,0≤e j) → 0<(9300415/18600832:ℝ) → (∑ j,C.projected K i j*e j)≤(9300415/37201664:ℝ) → 1-(9300415/37201664:ℝ)/(9300415/18600832:ℝ)≤∑ j ∈ NeoWilsonDoobEscape.goodCells e (9300415/18600832:ℝ),C.projected K i j"
+    },
+    {
+      "name": "holdout_C_5_9300501",
+      "branch": "C",
+      "shape": 5,
+      "n": 9300501,
+      "label": 52,
+      "statement": "∀ a m E:ℝ, 0<a → Real.exp (-a*E)≤Real.exp (-a*(m+(9300502/18601006:ℝ))) → m+(9300502/18601006:ℝ)≤E"
+    },
+    {
+      "name": "holdout_C_5_9300514",
+      "branch": "C",
+      "shape": 5,
+      "n": 9300514,
+      "label": 52,
+      "statement": "∀ a m E:ℝ, 0<a → Real.exp (-a*E)≤Real.exp (-a*(m+(9300515/18601032:ℝ))) → m+(9300515/18601032:ℝ)≤E"
+    },
+    {
+      "name": "holdout_C_6_9300601",
+      "branch": "C",
+      "shape": 6,
+      "n": 9300601,
+      "label": 53,
+      "statement": "∀ a g m:ℝ, 0<a → a*(m+(9300602/18601206:ℝ))≤g → m+(9300602/18601206:ℝ)≤g/a"
+    },
+    {
+      "name": "holdout_C_6_9300614",
+      "branch": "C",
+      "shape": 6,
+      "n": 9300614,
+      "label": 53,
+      "statement": "∀ a g m:ℝ, 0<a → a*(m+(9300615/18601232:ℝ))≤g → m+(9300615/18601232:ℝ)≤g/a"
+    },
+    {
+      "name": "holdout_C_7_9300701",
+      "branch": "C",
+      "shape": 7,
+      "n": 9300701,
+      "label": 54,
+      "statement": "∀ a b m:ℝ, 0≤a → 0≤b → Real.exp (-a*(m+(9300702/18601406:ℝ)))*Real.exp (-b*(m+(9300702/18601406:ℝ)))=Real.exp (-(a+b)*(m+(9300702/18601406:ℝ)))"
+    },
+    {
+      "name": "holdout_C_7_9300714",
+      "branch": "C",
+      "shape": 7,
+      "n": 9300714,
+      "label": 54,
+      "statement": "∀ a b m:ℝ, 0≤a → 0≤b → Real.exp (-a*(m+(9300715/18601432:ℝ)))*Real.exp (-b*(m+(9300715/18601432:ℝ)))=Real.exp (-(a+b)*(m+(9300715/18601432:ℝ)))"
+    },
+    {
+      "name": "holdout_C_8_9300801",
+      "branch": "C",
+      "shape": 8,
+      "n": 9300801,
+      "label": 55,
+      "statement": "∀ u v w:ℝ,u≤v+(9300802/18601606:ℝ)→v≤w+(9300802/18601606:ℝ)→u≤w+2*(9300802/18601606:ℝ)"
+    },
+    {
+      "name": "holdout_C_8_9300814",
+      "branch": "C",
+      "shape": 8,
+      "n": 9300814,
+      "label": 55,
+      "statement": "∀ u v w:ℝ,u≤v+(9300815/18601632:ℝ)→v≤w+(9300815/18601632:ℝ)→u≤w+2*(9300815/18601632:ℝ)"
+    },
+    {
+      "name": "holdout_C_9_9300901",
+      "branch": "C",
+      "shape": 9,
+      "n": 9300901,
+      "label": 56,
+      "statement": "∀ x y t:ℝ,x≤(9300902/18601806:ℝ)→(9300902/18601806:ℝ)≤y→0≤t→x*t≤y*t"
+    },
+    {
+      "name": "holdout_C_9_9300914",
+      "branch": "C",
+      "shape": 9,
+      "n": 9300914,
+      "label": 56,
+      "statement": "∀ x y t:ℝ,x≤(9300915/18601832:ℝ)→(9300915/18601832:ℝ)≤y→0≤t→x*t≤y*t"
+    },
+    {
+      "name": "holdout_C_10_9301001",
+      "branch": "C",
+      "shape": 10,
+      "n": 9301001,
+      "label": 57,
+      "statement": "∀ a b c:ℝ,a≤(9301002/18602006:ℝ)→(9301002/18602006:ℝ)≤b→b≤c→a≤c"
+    },
+    {
+      "name": "holdout_C_10_9301014",
+      "branch": "C",
+      "shape": 10,
+      "n": 9301014,
+      "label": 57,
+      "statement": "∀ a b c:ℝ,a≤(9301015/18602032:ℝ)→(9301015/18602032:ℝ)≤b→b≤c→a≤c"
+    },
+    {
+      "name": "holdout_C_11_9301101",
+      "branch": "C",
+      "shape": 11,
+      "n": 9301101,
+      "label": 58,
+      "statement": "∀ a b c:ℝ,0≤a→b≤c→c≤(9301102/18602206:ℝ)→a*b≤a*(9301102/18602206:ℝ)"
+    },
+    {
+      "name": "holdout_C_11_9301114",
+      "branch": "C",
+      "shape": 11,
+      "n": 9301114,
+      "label": 58,
+      "statement": "∀ a b c:ℝ,0≤a→b≤c→c≤(9301115/18602232:ℝ)→a*b≤a*(9301115/18602232:ℝ)"
+    }
+  ],
+  "source_checkpoint": "aae83dab00a3525d58d9f335a72d91790cd33e5ebdf206472ed0b0569f95ffc4",
+  "initial_weight_sha256": "26495ab74d7aac6efa9ece67764e7bc5de69c80c1a400eb67b21b90d0e906539",
+  "range": [
+    8000001,
+    9000000
+  ],
+  "scope": "one independent indexed parameterized conditional training branch; exact original base protected"
+}

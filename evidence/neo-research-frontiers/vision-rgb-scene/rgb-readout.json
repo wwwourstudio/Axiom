@@ -1,0 +1,17 @@
+{
+  "image": "new sunset scene",
+  "resolution": [
+    64,
+    64
+  ],
+  "pixel_specialists": 4096,
+  "channels_per_specialist": 3,
+  "teacher_scenes": 640,
+  "pixel_lesson_targets": 2621440,
+  "shared_feature_count": 233,
+  "retained_packet_bytes": 12288,
+  "holdout_mae_rgb_0_255": 3.48858642578125,
+  "holdout_rmse_rgb_0_255": 9.077750205993652,
+  "seconds": 1.43447104400002,
+  "note": "Conditional geometric-scene RGB model, not photoreal image generator. Output uses learned per-pixel RGB estimates, not teacher output."
+}

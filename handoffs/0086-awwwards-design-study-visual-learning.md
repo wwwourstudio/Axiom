@@ -1,0 +1,11 @@
+# 0086 — Web-design vocabulary and visual learning
+
+Author: Uncle Ted.
+
+User's direction: READ Awwwards designs and text, not scrape or clone them. Study layout, colors, fonts, tools/techniques, and the reasons behind design decisions. Learn from whole visual interfaces through JEPA, not just isolated pixels. User wants a million-site goal, starting with the actual ten reviewed designs; do not confuse lightweight local preference evaluations with unique website reviews.
+
+[Ten favorite design reviews, technology/hex metadata, limits and aggregation](../evidence/neo-research-frontiers/design-study/awwwards-v1/README.md). [116-term vocabulary](../evidence/neo-research-frontiers/design-study/awwwards-v1/VOCABULARY.md). First-page catalog ledger: 31 visible dated titles, ten reviewed; official individual metadata six, first-party/presentation evidence for remaining four, three rendered desktop inspections. Exact site font family and measured viewport color proportions still unknown. Two million local logical preference records created in two GPU runs; no autonomous model inference or million-site scrape. General weighting concentrated on two sites; context-aware weighting exposed sensitivity to chosen role. Both complete, recorded, CPU sample parity exact. Local raw note archives retained, manifest and source in repo.
+
+Actual trained [visual context predictor](../evidence/neo-research-frontiers/original-interface-vision/) on M1 CPU: 1,760 original synthetic UI rasters; held-out disjoint families 320; 21,028 learned parameters. 95% error improvement from initialization, but .012781 worse than strong interpolation .011037. Retain experimental checkpoint, do not promote. Original math teacher and Neo unaffected. No Awwwards screenshots/assets copied or used for training. For commercial third-party interface-image training obtain appropriate dataset permission rather than assume public viewing grants it.
+
+Next: expand the ordinary read-only site research at a responsible pace as directed; avoid automated catalog scraping, keep reports and original vocabulary provenance, get actual viewport-specific measurements and code/tool attribution where accessible. Use authorized image inputs, original interface fixtures, held-out families and objective task/accessibility tests. No deployment or paid resource use. No Awwwards design copy.

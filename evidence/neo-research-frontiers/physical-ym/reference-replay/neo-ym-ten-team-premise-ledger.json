@@ -1,0 +1,302 @@
+{
+  "checkpoint": "711be30503480132536b5e0fcd8188a1430af025314537c36bd821fef31367ab",
+  "target": "J.18",
+  "sourceDeclarationsIndexed": 233,
+  "candidatePlans": 1000000,
+  "teams": 10,
+  "candidateSeconds": 0.18206570809707046,
+  "finalists": [
+    {
+      "team": 1,
+      "candidatePlans": 100000,
+      "score": 8.274456024169922,
+      "premises": [
+        {
+          "file": "CoarseProjection.lean",
+          "name": "projected",
+          "line": 38,
+          "coverage": 11,
+          "lexical": 3.5654445127240777
+        },
+        {
+          "file": "WilsonHaar.lean",
+          "name": "splitLast",
+          "line": 212,
+          "coverage": 10,
+          "lexical": 2.7741336960297374
+        },
+        {
+          "file": "FiniteGluing.lean",
+          "name": "finite_gluing",
+          "line": 209,
+          "coverage": 5,
+          "lexical": 1.85486745748198
+        }
+      ],
+      "status": "candidate_premises_waiting_compatibility"
+    },
+    {
+      "team": 2,
+      "candidatePlans": 100000,
+      "score": 8.193975448608398,
+      "premises": [
+        {
+          "file": "Blocking.lean",
+          "name": "compression_injective_of_strict_positive",
+          "line": 490,
+          "coverage": 3,
+          "lexical": 1.5182278044148794
+        },
+        {
+          "file": "CoarseProjection.lean",
+          "name": "projected",
+          "line": 38,
+          "coverage": 11,
+          "lexical": 3.5654445127240777
+        },
+        {
+          "file": "WilsonHaar.lean",
+          "name": "splitLast",
+          "line": 212,
+          "coverage": 10,
+          "lexical": 2.7741336960297374
+        }
+      ],
+      "status": "candidate_premises_waiting_compatibility"
+    },
+    {
+      "team": 3,
+      "candidatePlans": 100000,
+      "score": 7.8435797691345215,
+      "premises": [
+        {
+          "file": "CoarseProjection.lean",
+          "name": "projected_reversible",
+          "line": 104,
+          "coverage": 3,
+          "lexical": 1.3400507764528895
+        },
+        {
+          "file": "CoarseProjection.lean",
+          "name": "projected",
+          "line": 38,
+          "coverage": 11,
+          "lexical": 3.5654445127240777
+        },
+        {
+          "file": "WilsonHaar.lean",
+          "name": "splitLast",
+          "line": 212,
+          "coverage": 10,
+          "lexical": 2.7741336960297374
+        }
+      ],
+      "status": "candidate_premises_waiting_compatibility"
+    },
+    {
+      "team": 4,
+      "candidatePlans": 100000,
+      "score": 7.898983955383301,
+      "premises": [
+        {
+          "file": "GroundUnitary.lean",
+          "name": "groundConjugate_properties",
+          "line": 117,
+          "coverage": 3,
+          "lexical": 1.2572099763000426
+        },
+        {
+          "file": "CoarseProjection.lean",
+          "name": "projected",
+          "line": 38,
+          "coverage": 11,
+          "lexical": 3.5654445127240777
+        },
+        {
+          "file": "WilsonHaar.lean",
+          "name": "splitLast",
+          "line": 212,
+          "coverage": 10,
+          "lexical": 2.7741336960297374
+        }
+      ],
+      "status": "candidate_premises_waiting_compatibility"
+    },
+    {
+      "team": 5,
+      "candidatePlans": 100000,
+      "score": 7.6653594970703125,
+      "premises": [
+        {
+          "file": "Blocking.lean",
+          "name": "gauge",
+          "line": 37,
+          "coverage": 2,
+          "lexical": 1.0682602240433445
+        },
+        {
+          "file": "CoarseProjection.lean",
+          "name": "projected",
+          "line": 38,
+          "coverage": 11,
+          "lexical": 3.5654445127240777
+        },
+        {
+          "file": "WilsonHaar.lean",
+          "name": "splitLast",
+          "line": 212,
+          "coverage": 10,
+          "lexical": 2.7741336960297374
+        }
+      ],
+      "status": "candidate_premises_waiting_compatibility"
+    },
+    {
+      "team": 6,
+      "candidatePlans": 100000,
+      "score": 7.671547889709473,
+      "premises": [
+        {
+          "file": "DoobKernel.lean",
+          "name": "transition_edge",
+          "line": 71,
+          "coverage": 2,
+          "lexical": 0.9269261135439395
+        },
+        {
+          "file": "CoarseProjection.lean",
+          "name": "projected",
+          "line": 38,
+          "coverage": 11,
+          "lexical": 3.5654445127240777
+        },
+        {
+          "file": "WilsonHaar.lean",
+          "name": "splitLast",
+          "line": 212,
+          "coverage": 10,
+          "lexical": 2.7741336960297374
+        }
+      ],
+      "status": "candidate_premises_waiting_compatibility"
+    },
+    {
+      "team": 7,
+      "candidatePlans": 100000,
+      "score": 7.470714569091797,
+      "premises": [
+        {
+          "file": "Blocking.lean",
+          "name": "block_continuous",
+          "line": 228,
+          "coverage": 2,
+          "lexical": 0.8149853881505777
+        },
+        {
+          "file": "CoarseProjection.lean",
+          "name": "projected",
+          "line": 38,
+          "coverage": 11,
+          "lexical": 3.5654445127240777
+        },
+        {
+          "file": "WilsonHaar.lean",
+          "name": "splitLast",
+          "line": 212,
+          "coverage": 10,
+          "lexical": 2.7741336960297374
+        }
+      ],
+      "status": "candidate_premises_waiting_compatibility"
+    },
+    {
+      "team": 8,
+      "candidatePlans": 100000,
+      "score": 7.226952075958252,
+      "premises": [
+        {
+          "file": "DoobUnitary.lean",
+          "name": "law_integral",
+          "line": 64,
+          "coverage": 1,
+          "lexical": 0.5693253194251531
+        },
+        {
+          "file": "CoarseProjection.lean",
+          "name": "projected",
+          "line": 38,
+          "coverage": 11,
+          "lexical": 3.5654445127240777
+        },
+        {
+          "file": "WilsonHaar.lean",
+          "name": "splitLast",
+          "line": 212,
+          "coverage": 10,
+          "lexical": 2.7741336960297374
+        }
+      ],
+      "status": "candidate_premises_waiting_compatibility"
+    },
+    {
+      "team": 9,
+      "candidatePlans": 100000,
+      "score": 7.2410664558410645,
+      "premises": [
+        {
+          "file": "Blocking.lean",
+          "name": "exact_transfer_compression",
+          "line": 420,
+          "coverage": 1,
+          "lexical": 0.5341301120216723
+        },
+        {
+          "file": "CoarseProjection.lean",
+          "name": "projected",
+          "line": 38,
+          "coverage": 11,
+          "lexical": 3.5654445127240777
+        },
+        {
+          "file": "WilsonHaar.lean",
+          "name": "splitLast",
+          "line": 212,
+          "coverage": 10,
+          "lexical": 2.7741336960297374
+        }
+      ],
+      "status": "candidate_premises_waiting_compatibility"
+    },
+    {
+      "team": 10,
+      "candidatePlans": 100000,
+      "score": 7.210995674133301,
+      "premises": [
+        {
+          "file": "DoobKernel.lean",
+          "name": "transition_ae",
+          "line": 57,
+          "coverage": 1,
+          "lexical": 0.5060759348049598
+        },
+        {
+          "file": "CoarseProjection.lean",
+          "name": "projected",
+          "line": 38,
+          "coverage": 11,
+          "lexical": 3.5654445127240777
+        },
+        {
+          "file": "WilsonHaar.lean",
+          "name": "splitLast",
+          "line": 212,
+          "coverage": 10,
+          "lexical": 2.7741336960297374
+        }
+      ],
+      "status": "candidate_premises_waiting_compatibility"
+    }
+  ],
+  "physicalObligationsVerified": 0,
+  "note": "Premise combinations, not actual independent proof agents or completed proofs. Reference import compatibility is being checked separately."
+}

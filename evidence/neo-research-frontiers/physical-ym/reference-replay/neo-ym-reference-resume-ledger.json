@@ -1,0 +1,98 @@
+{
+  "records": [
+    {
+      "module": "Blocking",
+      "compiled": true,
+      "seconds": 15.792160416953266,
+      "diagnostics": ""
+    },
+    {
+      "module": "TotalVariance",
+      "compiled": true,
+      "seconds": 9.821030499995686,
+      "diagnostics": ""
+    },
+    {
+      "module": "WilsonHaar",
+      "compiled": true,
+      "seconds": 8.474472041008994,
+      "diagnostics": ""
+    },
+    {
+      "module": "FiniteGluing",
+      "compiled": true,
+      "seconds": 3.667072167037986,
+      "diagnostics": ""
+    },
+    {
+      "module": "LinkOrientation",
+      "compiled": true,
+      "seconds": 3.467346666031517,
+      "diagnostics": ""
+    },
+    {
+      "module": "CoarseProjection",
+      "compiled": true,
+      "seconds": 2.505991750047542,
+      "diagnostics": ""
+    },
+    {
+      "module": "PositiveType",
+      "compiled": true,
+      "seconds": 4.338059666915797,
+      "diagnostics": ""
+    },
+    {
+      "module": "UnitaryCharacter",
+      "compiled": true,
+      "seconds": 2.4715341250412166,
+      "diagnostics": ""
+    },
+    {
+      "module": "PlaquetteAction",
+      "compiled": true,
+      "seconds": 2.6379393340321258,
+      "diagnostics": ""
+    },
+    {
+      "module": "GaugeProjection",
+      "compiled": true,
+      "seconds": 3.2842080410337076,
+      "diagnostics": ""
+    },
+    {
+      "module": "KernelCompact",
+      "compiled": true,
+      "seconds": 3.1305142079945654,
+      "diagnostics": ""
+    },
+    {
+      "module": "GroundTransform",
+      "compiled": true,
+      "seconds": 3.0442972079617903,
+      "diagnostics": ""
+    },
+    {
+      "module": "GroundUnitary",
+      "compiled": true,
+      "seconds": 3.6867680420400575,
+      "diagnostics": ""
+    },
+    {
+      "module": "DoobUnitary",
+      "compiled": true,
+      "seconds": 3.2653223749948665,
+      "diagnostics": ""
+    },
+    {
+      "module": "DoobKernel",
+      "compiled": true,
+      "seconds": 2.5480336250038818,
+      "diagnostics": ""
+    }
+  ],
+  "compiledModules": 15,
+  "failedModules": 0,
+  "pending": [],
+  "scope": "compatibility replay only"
+}

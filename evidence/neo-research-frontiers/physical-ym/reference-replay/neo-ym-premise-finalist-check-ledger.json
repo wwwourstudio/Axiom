@@ -1,0 +1,120 @@
+{
+  "teams": 10,
+  "candidatePlans": 1000000,
+  "checkedTeams": 10,
+  "records": [
+    {
+      "team": 1,
+      "status": "source_premises_elaborated",
+      "names": [
+        "YM.Variance.Cells.projected",
+        "YM.Wilson.splitLast",
+        "YM.Variance.Cells.finite_gluing"
+      ],
+      "seconds": 5.003203833010048,
+      "diagnostic": ""
+    },
+    {
+      "team": 2,
+      "status": "source_premises_elaborated",
+      "names": [
+        "YM.Blocking.compression_injective_of_strict_positive",
+        "YM.Variance.Cells.projected",
+        "YM.Wilson.splitLast"
+      ],
+      "seconds": 5.013734583044425,
+      "diagnostic": ""
+    },
+    {
+      "team": 3,
+      "status": "source_premises_elaborated",
+      "names": [
+        "YM.Variance.Cells.projected_reversible",
+        "YM.Variance.Cells.projected",
+        "YM.Wilson.splitLast"
+      ],
+      "seconds": 2.65055429097265,
+      "diagnostic": ""
+    },
+    {
+      "team": 5,
+      "status": "source_premises_elaborated",
+      "names": [
+        "YM.Blocking.gauge",
+        "YM.Variance.Cells.projected",
+        "YM.Wilson.splitLast"
+      ],
+      "seconds": 3.378834499977529,
+      "diagnostic": ""
+    },
+    {
+      "team": 7,
+      "status": "source_premises_elaborated",
+      "names": [
+        "YM.Blocking.block_continuous",
+        "YM.Variance.Cells.projected",
+        "YM.Wilson.splitLast"
+      ],
+      "seconds": 3.4130871249362826,
+      "diagnostic": ""
+    },
+    {
+      "team": 9,
+      "status": "source_premises_elaborated",
+      "names": [
+        "YM.Blocking.exact_transfer_compression",
+        "YM.Variance.Cells.projected",
+        "YM.Wilson.splitLast"
+      ],
+      "seconds": 2.949415333918296,
+      "diagnostic": ""
+    },
+    {
+      "team": 4,
+      "status": "source_premises_elaborated",
+      "names": [
+        "YM.Wilson.groundConjugate_properties",
+        "YM.Variance.Cells.projected",
+        "YM.Wilson.splitLast"
+      ],
+      "seconds": 2.914449792006053,
+      "diagnostic": ""
+    },
+    {
+      "team": 6,
+      "status": "source_premises_elaborated",
+      "names": [
+        "YM.Doob.transition_edge",
+        "YM.Variance.Cells.projected",
+        "YM.Wilson.splitLast"
+      ],
+      "seconds": 3.1269362079910934,
+      "diagnostic": ""
+    },
+    {
+      "team": 8,
+      "status": "source_premises_elaborated",
+      "names": [
+        "YM.Doob.law_integral",
+        "YM.Variance.Cells.projected",
+        "YM.Wilson.splitLast"
+      ],
+      "seconds": 3.3802405409514904,
+      "diagnostic": ""
+    },
+    {
+      "team": 10,
+      "status": "source_premises_elaborated",
+      "names": [
+        "YM.Doob.transition_ae",
+        "YM.Variance.Cells.projected",
+        "YM.Wilson.splitLast"
+      ],
+      "seconds": 2.9298802909906954,
+      "diagnostic": ""
+    }
+  ],
+  "sourcePremiseTeamsAccepted": 10,
+  "physicalObligationsVerified": 0,
+  "scope": "Checks availability of source references only; no new lower-bound theorem."
+}

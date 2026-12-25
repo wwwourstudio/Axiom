@@ -1,0 +1,75 @@
+{
+  "checkpoint": "711be30503480132536b5e0fcd8188a1430af025314537c36bd821fef31367ab",
+  "teamSize": 10,
+  "members": [
+    {
+      "member": 0,
+      "candidate": "recommended_name",
+      "score": 3.1958112716674805
+    },
+    {
+      "member": 1,
+      "candidate": "remove_unmatched_rewrite",
+      "score": 3.097437858581543
+    },
+    {
+      "member": 2,
+      "candidate": "normalize_then_optional",
+      "score": 3.221876621246338
+    },
+    {
+      "member": 3,
+      "candidate": "recommended_name",
+      "score": 3.1958112716674805
+    },
+    {
+      "member": 4,
+      "candidate": "remove_unmatched_rewrite",
+      "score": 3.097437858581543
+    },
+    {
+      "member": 5,
+      "candidate": "normalize_then_optional",
+      "score": 3.221876621246338
+    },
+    {
+      "member": 6,
+      "candidate": "recommended_name",
+      "score": 3.1958112716674805
+    },
+    {
+      "member": 7,
+      "candidate": "remove_unmatched_rewrite",
+      "score": 3.097437858581543
+    },
+    {
+      "member": 8,
+      "candidate": "normalize_then_optional",
+      "score": 3.221876621246338
+    },
+    {
+      "member": 9,
+      "candidate": "recommended_name",
+      "score": 3.1958112716674805
+    }
+  ],
+  "compilerDiagnostic": "/Users/nathandelle/NeoRuntime/ym-reference/minimal-src/PositiveType.lean:84:68: warning: `Matrix.toLin'_apply` has been deprecated: Use `Matrix.mulVecLin_apply` instead\n\nNote: The updated constant has a different type:\n  \u2200 {R : Type u_1} [inst : CommSemiring R] {m : Type u_4} {n : Type u_5} [inst_1 : Fintype n] (M : Matrix m n R)\n    (v : n \u2192 R), M.mulVecLin v = M.mulVec v\ninstead of\n  \u2200 {R : Type u_1} [inst : CommSemiring R] {m : Type u_4} {n : Type u_5} [inst_1 : DecidableEq n] [inst_2 : Fintype n]\n    (M : Matrix m n R) (v : n \u2192 R), (Matrix.toLin' M) v = M.mulVec v\n/Users/nathandelle/NeoRuntime/ym-reference/minimal-src/PositiveType.lean:84:68: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern\n  (Matrix.toLin' ?M) ?v\nin the target expression\n  0 \u2264 A.mulVec x.ofLp \u2b1d\u1d65 star x.ofLp\n\nG : Type u_1\ninst\u271d\u00b9 : Group G\ninst\u271d : TopologicalSpace G\nf : G \u2192 \u2102\nhf : PositiveType f\nr : \u2115\ng : Fin r \u2192 G\nA : Matrix (Fin r) (Fin r) \u2102 := Matrix.of fun i j => f ((g i)\u207b\u00b9 * g j)\nquad : \u2200 (c : Fin r \u2192 \u2102), 0 \u2264 star c \u2b1d\u1d65 A.mulVec c\nx : EuclideanSpace \u2102 (Fin r)\n\u22a2 0 \u2264 A.mulVec x.ofLp \u2b1d\u1d65 star x.ofLp\n",
+  "finalists": [
+    {
+      "candidate": "normalize_then_optional",
+      "verified": true,
+      "diagnostic": ""
+    },
+    {
+      "candidate": "recommended_name",
+      "verified": false,
+      "diagnostic": "/Users/nathandelle/NeoRuntime/ym-reference/compat-candidates/recommended_name/PositiveType.lean:84:68: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern\n  (Matrix.mulVecLin ?M) ?v\nin the target expression\n  0 \u2264 A.mulVec x.ofLp \u2b1d\u1d65 star x.ofLp\n\nG : Type u_1\ninst\u271d\u00b9 : Group G\ninst\u271d : TopologicalSpace G\nf : G \u2192 \u2102\nhf : PositiveType f\nr : \u2115\ng : Fin r \u2192 G\nA : Matrix (Fin r) (Fin r) \u2102 := Matrix.of fun i j => f ((g i)\u207b\u00b9 * g j)\nquad : \u2200 (c : Fin r \u2192 \u2102), 0 \u2264 star c \u2b1d\u1d65 A.mulVec c\nx : EuclideanSpace \u2102 (Fin r)\n\u22a2 0 \u2264 A.mulVec x.ofLp \u2b1d\u1d65 star x.ofLp\n"
+    },
+    {
+      "candidate": "remove_unmatched_rewrite",
+      "verified": true,
+      "diagnostic": ""
+    }
+  ],
+  "scope": "reference version compatibility only, no physical theorem"
+}

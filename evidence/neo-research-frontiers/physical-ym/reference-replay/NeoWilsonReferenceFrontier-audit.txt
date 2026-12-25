@@ -1,0 +1,17 @@
+NeoWilsonReferenceFrontier.UniformWilsonProjectedConductance.{u_1, u_2, u_3} {A : Type u_1} {X : A → Type u_2}
+  {Cell : A → Type u_3} [(a : A) → MeasurableSpace (X a)] (μ : (a : A) → Measure (X a))
+  (C : (a : A) → YM.Variance.Cells (μ a) (Cell a)) (K : (a : A) → Kernel (X a) (X a)) : Prop
+YM.Variance.Cells.projectedConductance_iff.{u_1, u_2} {X : Type u_1} {I : Type u_2} [MeasurableSpace X] {μ : Measure X}
+  (C : YM.Variance.Cells μ I) (K : Kernel X X) [IsProbabilityMeasure μ] [IsMarkovKernel K] [Fintype I] [DecidableEq I]
+  (c : ℝ) :
+  C.ProjectedConductance K c ↔
+    ∀ (S : Finset I),
+      0 < ∑ i ∈ S, C.mass i →
+        ∑ i ∈ S, C.mass i ≤ 1 / 2 → c * ∑ i ∈ S, C.mass i ≤ ∑ i ∈ S, ∑ j ∈ Sᶜ, C.mass i * C.projected K i j
+YM.Doob.transition_edge.{u_1} {X : Type u_1} [MeasurableSpace X] (μ : Measure X) [IsProbabilityMeasure μ] (Ω : X → ℝ)
+  (k : X × X → ℝ) (hΩ : Measurable Ω) (hk : Measurable k)
+  (rows : ∀ᵐ (x : X) ∂μ, ∫⁻ (y : X), YM.Doob.transitionDensity Ω k x y ∂μ = 1) [IsProbabilityMeasure (YM.Doob.law μ Ω)]
+  (pos : ∀ᵐ (x : X) ∂μ, 0 < Ω x) :
+  YM.Doob.law μ Ω ⊗ₘ YM.Doob.transition μ Ω k hΩ hk = (μ.prod μ).withDensity (YM.Doob.edgeDensity Ω k)
+'YM.Variance.Cells.projectedConductance_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'YM.Doob.transition_edge' depends on axioms: [propext, Classical.choice, Quot.sound]

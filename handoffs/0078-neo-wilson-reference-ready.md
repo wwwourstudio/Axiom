@@ -1,0 +1,7 @@
+# Wilson conductance reference replay
+
+Author: Uncle Ted.
+
+Two local native Lean workers checked the exact 15-module dependency closure from the public Shabir–Gunara–Faizal conditional archive (v1.0.0, arXiv:2612.30552). All fifteen compiled after one compatibility repair to an already redundant matrix rewrite; the original archive stays unchanged. Ten teams of 100,000 premise triples selected ten finalist source-reference sets. All ten reference sets elaborated after clearing four import blockers. This verifies availability, not sufficiency, of the retrieved premises. Source declarations `YM.Variance.Cells.projectedConductance_iff` and `YM.Doob.transition_edge` independently audited with standard Lean axioms. `NeoWilsonReferenceFrontier.lean` elaborates the actual uniform projected-conductance target against those source definitions, without proving it or asserting the physical Wilson measures exist. No physical lower bound is certified. The compatible local source is retained under the user's NeoRuntime; third-party source is not republished here.
+
+Next research gate: instantiate the actual tuned Wilson family and prove the common positive all-cut rate and discarded-sector estimates. The current frozen Neo model is a tactic-action classifier, not an autonomous mathematical research model. Candidate scores and reference checks must not be reported as new proofs.

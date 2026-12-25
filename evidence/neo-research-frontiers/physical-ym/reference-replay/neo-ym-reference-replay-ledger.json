@@ -1,0 +1,75 @@
+{
+  "targetModules": [
+    "CoarseProjection",
+    "DoobKernel"
+  ],
+  "records": [
+    {
+      "module": "Blocking",
+      "compiled": true,
+      "seconds": 15.792160416953266,
+      "diagnostics": ""
+    },
+    {
+      "module": "PositiveType",
+      "compiled": false,
+      "seconds": 14.390273125027306,
+      "diagnostics": "/Users/nathandelle/NeoRuntime/ym-reference/minimal-src/PositiveType.lean:84:68: warning: `Matrix.toLin'_apply` has been deprecated: Use `Matrix.mulVecLin_apply` instead\n\nNote: The updated constant has a different type:\n  \u2200 {R : Type u_1} [inst : CommSemiring R] {m : Type u_4} {n : Type u_5} [inst_1 : Fintype n] (M : Matrix m n R)\n    (v : n \u2192 R), M.mulVecLin v = M.mulVec v\ninstead of\n  \u2200 {R : Type u_1} [inst : CommSemiring R] {m : Type u_4} {n : Type u_5} [inst_1 : DecidableEq n] [inst_2 : Fintype n]\n    (M : Matrix m n R) (v : n \u2192 R), (Matrix.toLin' M) v = M.mulVec v\n/Users/nathandelle/NeoRuntime/ym-reference/minimal-src/PositiveType.lean:84:68: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern\n  (Matrix.toLin' ?M) ?v\nin the target expression\n  0 \u2264 A.mulVec x.ofLp \u2b1d\u1d65 star x.ofLp\n\nG : Type u_1\ninst\u271d\u00b9 : Group G\ninst\u271d : TopologicalSpace G\nf : G \u2192 \u2102\nhf : PositiveType f\nr : \u2115\ng : Fin r \u2192 G\nA : Matrix (Fin r) (Fin r) \u2102 := Matrix.of fun i j => f ((g i)\u207b\u00b9 * g j)\nquad : \u2200 (c : Fin r \u2192 \u2102), 0 \u2264 star c \u2b1d\u1d65 A.mulVec c\nx : EuclideanSpace \u2102 (Fin r)\n\u22a2 0 \u2264 A.mulVec x.ofLp \u2b1d\u1d65 star x.ofLp\n"
+    },
+    {
+      "module": "TotalVariance",
+      "compiled": true,
+      "seconds": 9.821030499995686,
+      "diagnostics": ""
+    },
+    {
+      "module": "WilsonHaar",
+      "compiled": true,
+      "seconds": 8.474472041008994,
+      "diagnostics": ""
+    },
+    {
+      "module": "UnitaryCharacter",
+      "compiled": false,
+      "blockedBy": [
+        "PositiveType"
+      ]
+    },
+    {
+      "module": "FiniteGluing",
+      "compiled": true,
+      "seconds": 3.667072167037986,
+      "diagnostics": ""
+    },
+    {
+      "module": "LinkOrientation",
+      "compiled": true,
+      "seconds": 3.467346666031517,
+      "diagnostics": ""
+    },
+    {
+      "module": "PlaquetteAction",
+      "compiled": false,
+      "blockedBy": [
+        "UnitaryCharacter"
+      ]
+    },
+    {
+      "module": "CoarseProjection",
+      "compiled": true,
+      "seconds": 2.505991750047542,
+      "diagnostics": ""
+    }
+  ],
+  "compiledModules": 6,
+  "failedModules": 3,
+  "pending": [
+    "DoobKernel",
+    "DoobUnitary",
+    "GaugeProjection",
+    "GroundTransform",
+    "GroundUnitary",
+    "KernelCompact"
+  ],
+  "scope": "compatibility replay, not a new physical proof"
+}

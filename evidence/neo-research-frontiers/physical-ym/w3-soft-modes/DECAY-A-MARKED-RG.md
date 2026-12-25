@@ -1,0 +1,64 @@
+# DECAY-A: actual strong-coupling control and exact obstruction to unmarked RG source inference
+Author: Uncle Ted.
+
+Scope: one bounded attempt at D4–D6 from DECAY-TEN-ATOMS. The genuine asymptotically-free 4D physical-time decay remains open. This note derives an explicit control result on the true finite pinned Wilson law at small β, and identifies an exact missing source-transport bound in the ultraviolet renormalization approach.
+
+## 1. Actual conditional Wilson decay in stringent strong coupling
+
+Use the exact pinned fine Gibbs law (partial-tree path gauge from PINNED-SCORE-LOCALITY), or the unpinned original Wilson measure. SU(2) normalized trace action S=β Σ_p(1−Re tr U_p), periodic nondegenerate four-dimensional finite graph. Each free link i is in 6 plaquettes, and each such plaquette has 3 other links. Let m_{ij} count shared plaquettes with distinct free link j; Σ_{j≠i}m_{ij}<=18 (pins only decrease this count). Fix arbitrary values of other links including all pins. Changing a single exterior free link j modifies the logarithm of the unnormalized conditional density of i only through these m_{ij} plaquettes. Each normalized real trace lies in [-1,1]. The range (oscillation in i) of the log likelihood ratio is <=4βm_{ij}. The same bound holds after normalization (which adds a constant independent of i).
+
+For completeness, two probability densities with log ratio oscillation D have TV distance <=tanh(D/4). If normalized likelihood ratio r lies in [a,b] with a<=1<=b and mean 1, convexity of |r−1| bounds TV by (b−1)(1−a)/(b−a). Maximizing this under b/a<=e^D gives (e^{D/2}−1)/(e^{D/2}+1)=tanh(D/4). Consequently conditional maximal coupling mismatch influence
+c_{ij}<=tanh(βm_{ij})<=βm_{ij}.
+This is an all-exterior, genuine pinned Wilson bound, independent volume and pin values. Its row sum α<=18β<1 if β<1/18. β here multiplies normalized real plaquette trace, not another paper's matrix trace scaling.
+
+Here is the elementary boundary comparison. For observables supported on disjoint link sets A,B fix two arbitrary boundary assignments x_A,y_A. Couple random-scan single-site Gibbs updates of the free links outside A, choosing same update site and maximal conditional coupling. Changing multiple outside coordinates is bounded by telescoping single-link TV influences. Let p_i^k be mismatch probabilities for free links, M their count, C=(c_{ij}) restricted to them, b_i=Σ_{j∈A}c_{ij}1{x_j≠y_j}. Then componentwise
+p^{k+1}<=(I−(I−C)/M)p^k+b/M.
+The nonnegative update matrix has row sums <=1−(1−α)/M<1. Iterate and take limsup to get p<=Σ_{n>=0} C^n b. Finite-volume conditional marginals converge to their Gibbs laws (positive continuous compact-site densities give finite-volume minorization over full updates). Thus for bounded h supported B with single-link oscillations δ_i(h), difference of expectation under the two boundaries <=Σ_{i∈B}δ_i(h) Σ_n (C^n b)_i. Every contributing path of the link influence graph from i to A has length at least d(i,A), and total weight of length ℓ paths <=α^ℓ. Hence
+|E[h|x_A]−E[h|y_A]| <= (1−α)^−1 Σ_{i∈B}δ_i(h) α^{d(i,A)}.
+For g supported A and any such h,
+|Cov(g,h)|<=||g||∞ (1−α)^−1 Σ_{i∈B}δ_i(h) α^{d(i,A)}.
+This follows by conditioning on A and subtracting mean of the conditional expectation (its range bounded by the comparison above). Shared-plaquette adjacency has bounded fine spacetime distance, so for separate time slices a n apart, d(i,A)>=n−O(1) in usual fine time units. This gives genuine exponential physical-time observable and local-score decay in the stringent strong-coupling region, uniform volume, arbitrary pin locations/values and any bounded finite supports, with rate proportional to −log(18β)/a. For the positive stationary transfer, the all-time spectral detection argument applies to the unpinned physical stationary law if the standard finite-volume time limit is taken. This is an actual control theorem, not novel resolution of the weak-coupling limit.
+
+This route FAILS to give the desired asymptotically free trajectory β(a)→∞: row sum no longer <1, bare free-link interactions remain local but strongly coupled. Bare straight-path averaging does not change every free-link conditional influence to β/L. Local single-link PI or bounded path score derivatives cannot by themselves remove the collective dependency. Published stronger strong-coupling analyses exist, e.g. Shen–Zhu–Zhu, *A stochastic analysis approach to lattice Yang–Mills at strong coupling* (CMP 400, 2023), https://doi.org/10.1007/s00220-022-04609-1, also https://arxiv.org/abs/2204.12737. Their stochastic generator estimates and spatial correlation consequences are regime-specific; do not identify stochastic time with physical transfer time. Cao, https://arxiv.org/abs/2202.10375, concerns finite gauge groups, not compact Lie SU2. These are useful comparison/control references, not the continuum answer.
+
+## 2. Primary-source scope for ultraviolet renormalization
+
+Balaban, *Renormalization group approach ... I*, CMP 109 (1987), 249–301, https://doi.org/10.1007/BF01215223: localized effective actions in small fields, one-step cluster expansions and coupling recursion. Balaban, *Convergent renormalization expansions for lattice gauge theories*, CMP 119 (1988), 243–285, https://doi.org/10.1007/BF01217741: inductive complete effective densities including large-field domains. Balaban, *Large field renormalization I*, CMP 122 (1989), 175–202, https://doi.org/10.1007/BF01257412, and II, 355–392, https://doi.org/10.1007/BF01238433: construction/localization/exponentiation/bounds of R operation and ultraviolet stability. Available author-institution abstracts and primary bibliographic records confirm these scopes; full article access from the present search tool was incomplete, so no unverified detailed theorem imported. The known UV theorem controls effective densities under its coupling hypotheses, not directly arbitrary marked correlation or common physical-time gap.
+
+An unusually relevant current preprint record, *Gauge-invariant observables and Bałaban's large field renormalization in four dimensions*, https://zenodo.org/records/24059241, reports (abstract only accessible in search; full record could not be opened) that R preserves density integrals, not automatically observable insertions; sourced RT and conditional telescoping errors are needed. Its abstract also discusses growth of coarse-source linearized ℓ¹-gradient versus slow suppression of renormalized regions, and conditional first-order summability under a truncated correlation condition α>3 plus a large-field frequency condition and local norms. This is a research lead consistent with our missing marked source control, NOT a verified imported physical theorem or established SU2 weak-coupling decay. It must not be cited as closing our red leaf.
+
+## 3. Independently derived exact R-source error telescope
+
+Abstract the exact coarse pushforward at scale j by the linear positive mass-preserving map T_j on finite signed measures (dual observable pullback along Q_j for deterministic blocking). Let unmodified physical coarse laws ρ_{j+1}=T_j ρ_j, while modified representation uses tildeρ_{j+1}=R_j T_j tildeρ_j, with shared initial law. R_j may be nonlinear; assume only that it preserves total mass of the densities to which it is applied. Then
+tildeρ_{j+1}−ρ_{j+1}=T_j(tildeρ_j−ρ_j)+(R_j−I)T_j tildeρ_j,
+and recursively
+tildeρ_k−ρ_k = Σ_{j=0}^{k−1} T_{k−1}...T_{j+1} (R_j−I)T_j tildeρ_j.
+Every signed local error η_j=(R_j−I)T_j tildeρ_j has total mass zero. For any final bounded observable F,
+tildeρ_k(F)−ρ_k(F)=Σ_{j<k} η_j(T_{j+1}^*...T_{k−1}^* F).
+This identity is exact, independently of nonlinearity of R. For normalized positive measures, each η_j integrates mean-zero and absolute error can be bounded by osc(pulled-back F)*TV(η_j) (total variation as sup event difference). A finer coupling/local oscillation estimate might exploit spatial supports. However pulled-back thick/coarse observables can have large fine-coordinate gradients; unmarked integral preservation merely means the formula vanishes for constant F. It places no decay constraint on connected time sources.
+
+For actual two-source F=e^{u g+v h}, controlling total observable errors on the analytic source polydisc would permit Cauchy differentiation; but separate single-source errors or constant unmarked normalization bounds are not enough for connected covariance decay. If δ(F)=tildeμ(F)−μ(F), exact connected error is
+Cov_{tildeμ}(g,h)−Cov_μ(g,h)=δ(gh)−μ(g)δ(h)−μ(h)δ(g)−δ(g)δ(h).
+To infer physical-time decay one must bound this connected expression (or the mixed derivative of log of sourced partition ratios) with spatial/time decay, not merely each error by a finite cutoff quantity.
+
+Simple exact countermodel to any inference from mass preservation alone: joint signs x,y with physical law (1+rxy)/4, 0<r<1. Replace by independent uniform law through a mass-preserving representation change R. Partition mass equals 1 on both, individual means zero, but connected covariance changes by r at arbitrarily assigned separation. This is NOT a model of Balaban R (whose structural locality is much richer); it isolates why only the published unmarked normalization statement does not settle the marked question. One must actually prove the source-local R-error condition, not drop it.
+
+## 4. Next noncircular red estimate
+
+For actual physical source F supported in time-0 matching blocks, G translated to time-n, construct at each scale an exact sourced T and R-error decomposition with localized, gauge-respecting mixed source coefficients. Need uniform weighted connected mixed-source root sum:
+Σ_{j<k} Σ_{Γ connects both supports} exp(θ diam_b Γ) |mixed coefficient of propagated R-error / effective activity|
+bounded with θ>m_* b; source analytic balls and exact marked covariance derivative already established in DECAY-TEN-ATOMS. A bound on actual physical conditional local-mark correlation or an alternative genuine source perturbation estimate may supply it, but UV density estimates alone and strong-coupling Dobrushin are not enough along β(a)→∞. No actual such weak-coupling weighted marked estimate proved here.
+
+## 5. Backward work packages D1–D5 outcome
+
+Work packages are mathematical subtasks, not claims of twenty independently trained agents.
+
+| Package | Desired consequence backwards | Minimal predecessor and verified outcome |
+|---|---|---|
+| D1 | Weighted positive physical covariance detects forbidden low spectrum | Exact normalized positive transfer/stationary physical time and centered observable representation. Spectral inequality and stationary covariance identity are structural; actual continuum identification remains separate. |
+| D2 | Connected time source support must be genuine gauge observable support | Actual finite spin-network polynomial evaluated on original supported link set after partial-tree gauge. Gauge invariance exactly eliminates hidden prefix data. Complete SU2 finite trace algebra established; actual thick smeared approximants and quantitative coverage are separate. |
+| D3 | Mixed source coefficient equals genuine covariance, no formal nonanalytic interpolation | Bounded normalized two-source partition analytic and zero-free on fixed source ball, mixed log derivative exactly covariance. Proved finite law without any decay assumption. |
+| D4 | Marked source law at matching scale equals the original source-dependent measurement | Exact T transport and R telescope proved here. Earliest red: sourced R extension and propagated local derivative/error bounds. Unmarked density preservation cannot be substituted. |
+| D5 | Two-time connected decay from matching clusters | Require exact mixed coefficients supported on clusters spanning both source supports and weighted norm estimate. Strong-coupling actual control proved in section 1, but no weak-coupling connected marked expansion proved; D4 inputs unresolved. |
+
+There are two legitimate ways to close D4. (i) Show R_j is defined on the actual sourced density T_j tildeρ_j(u,v) for an open real/complex source neighborhood and preserves its integrals there, with analytic localized activities. Iterated sourced RT then preserves the full generating function, so differentiating exact identity is legitimate. If R_j works on positive sourced real densities uniformly and both full source generating functions have analytic continuation, equality on real source neighborhoods extends to analytic coefficients; this still requires source-admissible RG controls, not assumed. (ii) Retain unmarked R but propagate exact source observables by the telescope above and control connected mixed errors. Merely observing that unmarked R preserves the integral at u=v=0 cannot establish either option. The mathematical gap is a source-dependent local norm estimate on the actual RG law, not a missing normalization or Lean tactic.

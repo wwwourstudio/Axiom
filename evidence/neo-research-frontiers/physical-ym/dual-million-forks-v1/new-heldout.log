@@ -1,0 +1,841 @@
+'DualMillion.A_holdout_A_0_7000001' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualMillion.A_holdout_A_0_7000014' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualMillion.A_holdout_A_1_7000101' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualMillion.A_holdout_A_1_7000114' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualMillion.A_holdout_A_2_7000201' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualMillion.A_holdout_A_2_7000214' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualMillion.A_holdout_A_3_7000301' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualMillion.A_holdout_A_3_7000314' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualMillion.A_holdout_A_4_7000401' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualMillion.A_holdout_A_4_7000414' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualMillion.A_holdout_A_5_7000501' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualMillion.A_holdout_A_5_7000514' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualMillion.A_holdout_A_6_7000601' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualMillion.A_holdout_A_6_7000614' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualMillion.A_holdout_A_7_7000701' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualMillion.A_holdout_A_7_7000714' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualMillion.A_holdout_A_8_7000801' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualMillion.A_holdout_A_8_7000814' depends on axioms: [propext, Classical.choice, Quot.sound]
+<stdin>:517:193: error: Function expected at
+  hc
+but this term has type
+  AF flow i = 0
+
+Note: Expected a function because this term is being applied to the argument
+  i
+<stdin>:517:156: error: unsolved goals
+I : Type u_2
+inst✝¹ : Fintype I
+inst✝ : DecidableEq I
+mass flow : I → ℝ
+c : ℝ
+i : I
+hm : 0 < c
+hh : 0 < AM mass i
+hf : AM mass i ≤ 7000902 / 14001806
+hc : AF flow i = 0
+⊢ ¬Rate mass flow (7000902 / 14001806) c
+'DualMillion.A_holdout_A_9_7000901' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:519:193: error: Function expected at
+  hc
+but this term has type
+  AF flow i = 0
+
+Note: Expected a function because this term is being applied to the argument
+  i
+<stdin>:519:156: error: unsolved goals
+I : Type u_2
+inst✝¹ : Fintype I
+inst✝ : DecidableEq I
+mass flow : I → ℝ
+c : ℝ
+i : I
+hm : 0 < c
+hh : 0 < AM mass i
+hf : AM mass i ≤ 7000915 / 14001832
+hc : AF flow i = 0
+⊢ ¬Rate mass flow (7000915 / 14001832) c
+'DualMillion.A_holdout_A_9_7000914' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'DualMillion.A_holdout_A_10_7001001' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualMillion.A_holdout_A_10_7001014' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualMillion.A_holdout_A_11_7001101' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualMillion.A_holdout_A_11_7001114' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualMillion.A_holdout_A_12_7001201' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualMillion.A_holdout_A_12_7001214' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualMillion.A_holdout_A_13_7001301' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualMillion.A_holdout_A_13_7001314' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualMillion.A_holdout_A_14_7001401' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualMillion.A_holdout_A_14_7001414' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualMillion.A_holdout_A_15_7001501' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualMillion.A_holdout_A_15_7001514' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualMillion.A_holdout_A_16_7001601' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualMillion.A_holdout_A_16_7001614' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualMillion.A_holdout_A_17_7001701' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualMillion.A_holdout_A_17_7001714' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualMillion.A_holdout_A_18_7001801' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualMillion.A_holdout_A_18_7001814' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualMillion.A_holdout_A_19_7001901' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualMillion.A_holdout_A_19_7001914' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualMillion.A_holdout_A_20_7002001' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualMillion.A_holdout_A_20_7002014' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualMillion.A_holdout_A_21_7002101' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualMillion.A_holdout_A_21_7002114' depends on axioms: [propext, Classical.choice, Quot.sound]
+<stdin>:569:205: error: Application type mismatch: The argument
+  h1
+has type
+  ℝ
+of sort `Type` but is expected to have type
+  v ≤ ?m.73 * u
+of sort `Prop` in the application
+  YMTransfer.Training.reciprocal_floor v u ?m.73 h1
+'DualMillion.A_holdout_B_0_7100001' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:571:205: error: Application type mismatch: The argument
+  h1
+has type
+  ℝ
+of sort `Type` but is expected to have type
+  v ≤ ?m.73 * u
+of sort `Prop` in the application
+  YMTransfer.Training.reciprocal_floor v u ?m.73 h1
+'DualMillion.A_holdout_B_0_7100014' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:573:215: error: Application type mismatch: The argument
+  h1
+has type
+  ℝ
+of sort `Type` but is expected to have type
+  v ≤ ?m.76 * u
+of sort `Prop` in the application
+  YMTransfer.Training.reciprocal_floor v u ?m.76 h1
+'DualMillion.A_holdout_B_1_7100101' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:575:215: error: Application type mismatch: The argument
+  h1
+has type
+  ℝ
+of sort `Type` but is expected to have type
+  v ≤ ?m.76 * u
+of sort `Prop` in the application
+  YMTransfer.Training.reciprocal_floor v u ?m.76 h1
+'DualMillion.A_holdout_B_1_7100114' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:577:192: error(lean.unknownIdentifier): Unknown identifier `C.within_bound`
+'DualMillion.A_holdout_B_2_7100201' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:579:192: error(lean.unknownIdentifier): Unknown identifier `C.within_bound`
+'DualMillion.A_holdout_B_2_7100214' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:581:198: error(lean.unknownIdentifier): Unknown identifier `C.within_bound`
+'DualMillion.A_holdout_B_3_7100301' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:583:198: error(lean.unknownIdentifier): Unknown identifier `C.within_bound`
+'DualMillion.A_holdout_B_3_7100314' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:585:200: error(lean.unknownIdentifier): Unknown identifier `C.within_bound`
+'DualMillion.A_holdout_B_4_7100401' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:587:200: error(lean.unknownIdentifier): Unknown identifier `C.within_bound`
+'DualMillion.A_holdout_B_4_7100414' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:589:226: error(lean.unknownIdentifier): Unknown identifier `C.within_bound`
+'DualMillion.A_holdout_B_5_7100501' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:591:226: error(lean.unknownIdentifier): Unknown identifier `C.within_bound`
+'DualMillion.A_holdout_B_5_7100514' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:593:199: error: Application type mismatch: The argument
+  h1
+has type
+  ℝ
+of sort `Type` but is expected to have type
+  v ≤ ?m.81 * u
+of sort `Prop` in the application
+  YMTransfer.Training.reciprocal_floor v u ?m.81 h1
+'DualMillion.A_holdout_B_6_7100601' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:595:199: error: Application type mismatch: The argument
+  h1
+has type
+  ℝ
+of sort `Type` but is expected to have type
+  v ≤ ?m.81 * u
+of sort `Prop` in the application
+  YMTransfer.Training.reciprocal_floor v u ?m.81 h1
+'DualMillion.A_holdout_B_6_7100614' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:597:131: error: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce
+
+cap mass : ℝ
+total : 0 ≤ cap
+payload : 0 ≤ mass
+hm : cap ≤ 7100702 / 14201406
+hc : mass < 1
+⊢ cap * mass < 1
+'DualMillion.A_holdout_B_7_7100701' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:599:131: error: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce
+
+cap mass : ℝ
+total : 0 ≤ cap
+payload : 0 ≤ mass
+hm : cap ≤ 7100715 / 14201432
+hc : mass < 1
+⊢ cap * mass < 1
+'DualMillion.A_holdout_B_7_7100714' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:601:211: error: Application type mismatch: The argument
+  h1
+has type
+  ℝ
+of sort `Type` but is expected to have type
+  v ≤ ?m.77 * u
+of sort `Prop` in the application
+  YMTransfer.Training.reciprocal_floor v u ?m.77 h1
+'DualMillion.A_holdout_B_8_7100801' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:603:211: error: Application type mismatch: The argument
+  h1
+has type
+  ℝ
+of sort `Type` but is expected to have type
+  v ≤ ?m.77 * u
+of sort `Prop` in the application
+  YMTransfer.Training.reciprocal_floor v u ?m.77 h1
+'DualMillion.A_holdout_B_8_7100814' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:605:200: error: Application type mismatch: The argument
+  h2
+has type
+  0 ≤ u
+but is expected to have type
+  u ≤ ?m.89 * v
+in the application
+  YMTransfer.Training.reciprocal_floor v u ?m.89 ?m.90 h2
+'DualMillion.A_holdout_B_9_7100901' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:607:200: error: Application type mismatch: The argument
+  h2
+has type
+  0 ≤ u
+but is expected to have type
+  u ≤ ?m.89 * v
+in the application
+  YMTransfer.Training.reciprocal_floor v u ?m.89 ?m.90 h2
+'DualMillion.A_holdout_B_9_7100914' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:609:166: error: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce
+
+cap mass total payload : ℝ
+hm : cap ≤ mass * total + (1 - mass)
+hc : mass * total ≤ payload
+ha : 0 ≤ 7101002 / 14202006
+⊢ cap - 1 + mass ≤ payload + 7101002 / 14202006
+'DualMillion.A_holdout_B_10_7101001' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:611:166: error: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce
+
+cap mass total payload : ℝ
+hm : cap ≤ mass * total + (1 - mass)
+hc : mass * total ≤ payload
+ha : 0 ≤ 7101015 / 14202032
+⊢ cap - 1 + mass ≤ payload + 7101015 / 14202032
+'DualMillion.A_holdout_B_10_7101014' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:613:182: error: Application type mismatch: The argument
+  h1
+has type
+  ℝ
+of sort `Type` but is expected to have type
+  v ≤ ?m.71 * u
+of sort `Prop` in the application
+  YMTransfer.Training.reciprocal_floor v u ?m.71 h1
+'DualMillion.A_holdout_B_11_7101101' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:615:182: error: Application type mismatch: The argument
+  h1
+has type
+  ℝ
+of sort `Type` but is expected to have type
+  v ≤ ?m.71 * u
+of sort `Prop` in the application
+  YMTransfer.Training.reciprocal_floor v u ?m.71 h1
+'DualMillion.A_holdout_B_11_7101114' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:617:236: error: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce
+
+I : Type u_2
+inst✝¹ : Fintype I
+inst✝ : DecidableEq I
+mass flow : I → ℝ
+a : ℝ
+b : 0 < a
+C : ∀ (i : I), 0 < AM mass i → AM mass i ≤ 7000002 / 14000006 → a * AM mass i * (1 - AM mass i) ≤ AF flow i
+ha : I
+ha1 : 0 < mass ha
+hb : mass ha ≤ 7000002 / 14000006
+⊢ a * (1 - 7000002 / 14000006) * mass ha ≤ flow ha
+'DualMillion.B_holdout_A_0_7000001' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:619:236: error: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce
+
+I : Type u_2
+inst✝¹ : Fintype I
+inst✝ : DecidableEq I
+mass flow : I → ℝ
+a : ℝ
+b : 0 < a
+C : ∀ (i : I), 0 < AM mass i → AM mass i ≤ 7000015 / 14000032 → a * AM mass i * (1 - AM mass i) ≤ AF flow i
+ha : I
+ha1 : 0 < mass ha
+hb : mass ha ≤ 7000015 / 14000032
+⊢ a * (1 - 7000015 / 14000032) * mass ha ≤ flow ha
+'DualMillion.B_holdout_A_0_7000014' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:621:232: error: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce
+
+I : Type u_2
+inst✝¹ : Fintype I
+inst✝ : DecidableEq I
+mass flow : I → ℝ
+a : ℝ
+b : 0 < a
+C : ∀ (i : I), 0 < AM mass i → AM mass i ≤ 7000102 / 14000206 → (1 - AM mass i) * a * AM mass i ≤ AF flow i
+ha : I
+ha1 : 0 < mass ha
+hb : mass ha ≤ 7000102 / 14000206
+⊢ a * (1 - 7000102 / 14000206) * mass ha ≤ flow ha
+'DualMillion.B_holdout_A_1_7000101' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:623:232: error: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce
+
+I : Type u_2
+inst✝¹ : Fintype I
+inst✝ : DecidableEq I
+mass flow : I → ℝ
+a : ℝ
+b : 0 < a
+C : ∀ (i : I), 0 < AM mass i → AM mass i ≤ 7000115 / 14000232 → (1 - AM mass i) * a * AM mass i ≤ AF flow i
+ha : I
+ha1 : 0 < mass ha
+hb : mass ha ≤ 7000115 / 14000232
+⊢ a * (1 - 7000115 / 14000232) * mass ha ≤ flow ha
+'DualMillion.B_holdout_A_1_7000114' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:625:234: error: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce
+
+I : Type u_2
+inst✝¹ : Fintype I
+inst✝ : DecidableEq I
+mass flow : I → ℝ
+a : ℝ
+b : 0 < a
+C : ∀ (i : I), 0 < AM mass i → AM mass i ≤ 7000202 / 14000406 → a * (AM mass i - AM mass i ^ 2) ≤ AF flow i
+ha : I
+ha1 : 0 < mass ha
+hb : mass ha ≤ 7000202 / 14000406
+⊢ a * (1 - 7000202 / 14000406) * mass ha ≤ flow ha
+'DualMillion.B_holdout_A_2_7000201' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:627:234: error: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce
+
+I : Type u_2
+inst✝¹ : Fintype I
+inst✝ : DecidableEq I
+mass flow : I → ℝ
+a : ℝ
+b : 0 < a
+C : ∀ (i : I), 0 < AM mass i → AM mass i ≤ 7000215 / 14000432 → a * (AM mass i - AM mass i ^ 2) ≤ AF flow i
+ha : I
+ha1 : 0 < mass ha
+hb : mass ha ≤ 7000215 / 14000432
+⊢ a * (1 - 7000215 / 14000432) * mass ha ≤ flow ha
+'DualMillion.B_holdout_A_2_7000214' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:629:254: error: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce
+
+I : Type u_2
+inst✝¹ : Fintype I
+inst✝ : DecidableEq I
+mass flow ref : I → ℝ
+w eig : ℝ
+r : eig < w
+C : Rate mass ref (7000302 / 14000606) w
+hw : ∀ (i : I), 0 < AM mass i → AM mass i ≤ 7000302 / 14000606 → AF ref i - eig * AM mass i ≤ AF flow i
+⊢ 0 < w - eig ∧ Rate mass flow (7000302 / 14000606) (w - eig)
+'DualMillion.B_holdout_A_3_7000301' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:631:254: error: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce
+
+I : Type u_2
+inst✝¹ : Fintype I
+inst✝ : DecidableEq I
+mass flow ref : I → ℝ
+w eig : ℝ
+r : eig < w
+C : Rate mass ref (7000315 / 14000632) w
+hw : ∀ (i : I), 0 < AM mass i → AM mass i ≤ 7000315 / 14000632 → AF ref i - eig * AM mass i ≤ AF flow i
+⊢ 0 < w - eig ∧ Rate mass flow (7000315 / 14000632) (w - eig)
+'DualMillion.B_holdout_A_3_7000314' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:633:254: error: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce
+
+I : Type u_2
+inst✝¹ : Fintype I
+inst✝ : DecidableEq I
+mass flow ref : I → ℝ
+w eig : ℝ
+r : eig < w
+C : Rate mass ref (7000402 / 14000806) w
+hw : ∀ (i : I), 0 < AM mass i → AM mass i ≤ 7000402 / 14000806 → AF ref i ≤ AF flow i + eig * AM mass i
+⊢ 0 < w - eig ∧ Rate mass flow (7000402 / 14000806) (w - eig)
+'DualMillion.B_holdout_A_4_7000401' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:635:254: error: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce
+
+I : Type u_2
+inst✝¹ : Fintype I
+inst✝ : DecidableEq I
+mass flow ref : I → ℝ
+w eig : ℝ
+r : eig < w
+C : Rate mass ref (7000415 / 14000832) w
+hw : ∀ (i : I), 0 < AM mass i → AM mass i ≤ 7000415 / 14000832 → AF ref i ≤ AF flow i + eig * AM mass i
+⊢ 0 < w - eig ∧ Rate mass flow (7000415 / 14000832) (w - eig)
+'DualMillion.B_holdout_A_4_7000414' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:637:254: error: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce
+
+I : Type u_2
+inst✝¹ : Fintype I
+inst✝ : DecidableEq I
+mass flow ref : I → ℝ
+w eig : ℝ
+r : eig < w
+C : Rate mass ref (7000502 / 14001006) w
+hw : ∀ (i : I), 0 < AM mass i → AM mass i ≤ 7000502 / 14001006 → AF flow i + eig * AM mass i ≥ AF ref i
+⊢ 0 < w - eig ∧ Rate mass flow (7000502 / 14001006) (w - eig)
+'DualMillion.B_holdout_A_5_7000501' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:639:254: error: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce
+
+I : Type u_2
+inst✝¹ : Fintype I
+inst✝ : DecidableEq I
+mass flow ref : I → ℝ
+w eig : ℝ
+r : eig < w
+C : Rate mass ref (7000515 / 14001032) w
+hw : ∀ (i : I), 0 < AM mass i → AM mass i ≤ 7000515 / 14001032 → AF flow i + eig * AM mass i ≥ AF ref i
+⊢ 0 < w - eig ∧ Rate mass flow (7000515 / 14001032) (w - eig)
+'DualMillion.B_holdout_A_5_7000514' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:641:211: error: Application type mismatch: The argument
+  sub_nonneg.mpr (le_of_lt ?m.80)
+has type
+  @OfNat.ofNat ?m.76 0 (@Zero.toOfNat0 ?m.76 SubtractionMonoid.toSubNegZeroMonoid.toNegZeroClass.toZero) ≤ ?m.79 - ?m.78
+but is expected to have type
+  @OfNat.ofNat ?m.61 0 (@Zero.toOfNat0 ?m.61 MulZeroClass.toZero) ≤ ?m.64
+in the application
+  mul_nonneg ?m.67 (sub_nonneg.mpr (le_of_lt ?m.80))
+'DualMillion.B_holdout_A_6_7000601' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:643:211: error: Application type mismatch: The argument
+  sub_nonneg.mpr (le_of_lt ?m.80)
+has type
+  @OfNat.ofNat ?m.76 0 (@Zero.toOfNat0 ?m.76 SubtractionMonoid.toSubNegZeroMonoid.toNegZeroClass.toZero) ≤ ?m.79 - ?m.78
+but is expected to have type
+  @OfNat.ofNat ?m.61 0 (@Zero.toOfNat0 ?m.61 MulZeroClass.toZero) ≤ ?m.64
+in the application
+  mul_nonneg ?m.67 (sub_nonneg.mpr (le_of_lt ?m.80))
+'DualMillion.B_holdout_A_6_7000614' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:645:183: error: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce
+
+I : Type u_2
+inst✝¹ : Fintype I
+inst✝ : DecidableEq I
+mass flow : I → ℝ
+p : ℝ
+α : I
+s : 0 < AM mass α
+k : AM mass α ≤ 7000702 / 14001406
+hp : p * AM mass α > AF flow α
+ha : Rate mass flow (7000702 / 14001406) p
+⊢ False
+'DualMillion.B_holdout_A_7_7000701' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:647:183: error: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce
+
+I : Type u_2
+inst✝¹ : Fintype I
+inst✝ : DecidableEq I
+mass flow : I → ℝ
+p : ℝ
+α : I
+s : 0 < AM mass α
+k : AM mass α ≤ 7000715 / 14001432
+hp : p * AM mass α > AF flow α
+ha : Rate mass flow (7000715 / 14001432) p
+⊢ False
+'DualMillion.B_holdout_A_7_7000714' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:649:213: error: Application type mismatch: The argument
+  sub_nonneg.mpr (le_of_lt ?m.80)
+has type
+  @OfNat.ofNat ?m.76 0 (@Zero.toOfNat0 ?m.76 SubtractionMonoid.toSubNegZeroMonoid.toNegZeroClass.toZero) ≤ ?m.79 - ?m.78
+but is expected to have type
+  @OfNat.ofNat ?m.61 0 (@Zero.toOfNat0 ?m.61 MulZeroClass.toZero) ≤ ?m.64
+in the application
+  mul_nonneg ?m.67 (sub_nonneg.mpr (le_of_lt ?m.80))
+'DualMillion.B_holdout_A_8_7000801' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:651:213: error: Application type mismatch: The argument
+  sub_nonneg.mpr (le_of_lt ?m.80)
+has type
+  @OfNat.ofNat ?m.76 0 (@Zero.toOfNat0 ?m.76 SubtractionMonoid.toSubNegZeroMonoid.toNegZeroClass.toZero) ≤ ?m.79 - ?m.78
+but is expected to have type
+  @OfNat.ofNat ?m.61 0 (@Zero.toOfNat0 ?m.61 MulZeroClass.toZero) ≤ ?m.64
+in the application
+  mul_nonneg ?m.67 (sub_nonneg.mpr (le_of_lt ?m.80))
+'DualMillion.B_holdout_A_8_7000814' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:653:207: error: Application type mismatch: The argument
+  sub_nonneg.mpr (le_of_lt ?m.80)
+has type
+  @OfNat.ofNat ?m.76 0 (@Zero.toOfNat0 ?m.76 SubtractionMonoid.toSubNegZeroMonoid.toNegZeroClass.toZero) ≤ ?m.79 - ?m.78
+but is expected to have type
+  @OfNat.ofNat ?m.61 0 (@Zero.toOfNat0 ?m.61 MulZeroClass.toZero) ≤ ?m.64
+in the application
+  mul_nonneg ?m.67 (sub_nonneg.mpr (le_of_lt ?m.80))
+'DualMillion.B_holdout_A_9_7000901' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:655:207: error: Application type mismatch: The argument
+  sub_nonneg.mpr (le_of_lt ?m.80)
+has type
+  @OfNat.ofNat ?m.76 0 (@Zero.toOfNat0 ?m.76 SubtractionMonoid.toSubNegZeroMonoid.toNegZeroClass.toZero) ≤ ?m.79 - ?m.78
+but is expected to have type
+  @OfNat.ofNat ?m.61 0 (@Zero.toOfNat0 ?m.61 MulZeroClass.toZero) ≤ ?m.64
+in the application
+  mul_nonneg ?m.67 (sub_nonneg.mpr (le_of_lt ?m.80))
+'DualMillion.B_holdout_A_9_7000914' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'DualMillion.B_holdout_A_10_7001001' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualMillion.B_holdout_A_10_7001014' depends on axioms: [propext, Classical.choice, Quot.sound]
+<stdin>:661:183: error: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce
+
+I : Type u_2
+inst✝¹ : Fintype I
+inst✝ : DecidableEq I
+mass flow : I → ℝ
+a : ℝ
+b : I
+ha : 0 < AM mass b
+hb : AM mass b ≤ 7001102 / 14002206
+h1 : Rate mass flow (7001102 / 14002206) a
+⊢ a ≤ AF flow b / AM mass b
+'DualMillion.B_holdout_A_11_7001101' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:663:183: error: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce
+
+I : Type u_2
+inst✝¹ : Fintype I
+inst✝ : DecidableEq I
+mass flow : I → ℝ
+a : ℝ
+b : I
+ha : 0 < AM mass b
+hb : AM mass b ≤ 7001115 / 14002232
+h1 : Rate mass flow (7001115 / 14002232) a
+⊢ a ≤ AF flow b / AM mass b
+'DualMillion.B_holdout_A_11_7001114' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:665:186: error: linarith failed to find a contradiction
+p α s k hp ha : ℝ
+hk : p = α + s
+⊢ False
+failed
+'DualMillion.B_holdout_A_12_7001201' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:667:186: error: linarith failed to find a contradiction
+p α s k hp ha : ℝ
+hk : p = α + s
+⊢ False
+failed
+'DualMillion.B_holdout_A_12_7001214' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:669:167: error: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce
+
+l e : ℝ
+hl : l ≤ (1 + 7001302 / 14002606) * e
+he : e ≤ (1 + 7001302 / 14002606) * l
+⊢ e + l ≤ (1 + (1 + 7001302 / 14002606)) * min e l
+'DualMillion.B_holdout_A_13_7001301' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:671:167: error: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce
+
+l e : ℝ
+hl : l ≤ (1 + 7001315 / 14002632) * e
+he : e ≤ (1 + 7001315 / 14002632) * l
+⊢ e + l ≤ (1 + (1 + 7001315 / 14002632)) * min e l
+'DualMillion.B_holdout_A_13_7001314' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:673:275: error: failed to synthesize
+  Zero ?m.125
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+'DualMillion.B_holdout_A_14_7001401' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:675:275: error: failed to synthesize
+  Zero ?m.125
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+'DualMillion.B_holdout_A_14_7001414' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:677:123: error: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce
+
+w : Fin 7001502
+E : Fin 7001502 → ℝ
+a : ∑ j, E j = 0
+m : ∀ (j : Fin 7001502), 0 ≤ E j
+⊢ E w = 0
+'DualMillion.B_holdout_A_15_7001501' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:679:123: error: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce
+
+w : Fin 7001515
+E : Fin 7001515 → ℝ
+a : ∑ j, E j = 0
+m : ∀ (j : Fin 7001515), 0 ≤ E j
+⊢ E w = 0
+'DualMillion.B_holdout_A_15_7001514' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:681:229: error: linarith failed to find a contradiction
+p α s k : ℝ
+hp : 0 ≤ α
+ha : 0 ≤ p
+hk : 0 < 7001602 / 14003206
+⊢ False
+failed
+'DualMillion.B_holdout_A_16_7001601' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:683:229: error: linarith failed to find a contradiction
+p α s k : ℝ
+hp : 0 ≤ α
+ha : 0 ≤ p
+hk : 0 < 7001615 / 14003232
+⊢ False
+failed
+'DualMillion.B_holdout_A_16_7001614' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:685:238: error: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce
+
+w eig r : Fin 7001702 → ℝ
+hw : ∀ (e : Fin 7001702), 0 ≤ eig e
+heig : ∀ (e : Fin 7001702), w e ≤ (1 + 7001702 / 14003406) * r e
+⊢ ∑ e, eig e * w e ≤ (1 + 7001702 / 14003406) * ∑ e, eig e * r e
+'DualMillion.B_holdout_A_17_7001701' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:687:238: error: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce
+
+w eig r : Fin 7001715 → ℝ
+hw : ∀ (e : Fin 7001715), 0 ≤ eig e
+heig : ∀ (e : Fin 7001715), w e ≤ (1 + 7001715 / 14003432) * r e
+⊢ ∑ e, eig e * w e ≤ (1 + 7001715 / 14003432) * ∑ e, eig e * r e
+'DualMillion.B_holdout_A_17_7001714' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:689:157: error: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce
+
+w E a m : Fin 7001802 → ℝ
+ha : ∀ (z : Fin 7001802), 0 ≤ m z
+⊢ ∑ z, m z * (a z - w z) ^ 2 ≤ 2 * ∑ z, m z * ((a z - E z) ^ 2 + (E z - w z) ^ 2)
+'DualMillion.B_holdout_A_18_7001801' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:691:157: error: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce
+
+w E a m : Fin 7001815 → ℝ
+ha : ∀ (z : Fin 7001815), 0 ≤ m z
+⊢ ∑ z, m z * (a z - w z) ^ 2 ≤ 2 * ∑ z, m z * ((a z - E z) ^ 2 + (E z - w z) ^ 2)
+'DualMillion.B_holdout_A_18_7001814' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:693:264: error: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce
+
+X : Type u_1
+I : Type u_2
+inst✝⁴ : MeasurableSpace X
+inst✝³ : Fintype I
+inst✝² : DecidableEq I
+π : Measure X
+inst✝¹ : IsProbabilityMeasure π
+C✝ : YM.Variance.Cells π I
+K : Kernel X X
+inst✝ : IsMarkovKernel K
+w : I
+eig : Finset I
+r : 0 ≤ 7001902 / 14003806
+C :
+  ENNReal.ofReal (7001902 / 14003806) * π (C✝.cell w) ≤
+    ∫⁻ (x : X) in C✝.cell w, (K x) (NeoWilsonDoobEscape.cellUnion C✝ eig) ∂π
+⊢ 7001902 / 14003806 ≤ ∑ j ∈ eig, C✝.projected K w j
+'DualMillion.B_holdout_A_19_7001901' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:695:264: error: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce
+
+X : Type u_1
+I : Type u_2
+inst✝⁴ : MeasurableSpace X
+inst✝³ : Fintype I
+inst✝² : DecidableEq I
+π : Measure X
+inst✝¹ : IsProbabilityMeasure π
+C✝ : YM.Variance.Cells π I
+K : Kernel X X
+inst✝ : IsMarkovKernel K
+w : I
+eig : Finset I
+r : 0 ≤ 7001915 / 14003832
+C :
+  ENNReal.ofReal (7001915 / 14003832) * π (C✝.cell w) ≤
+    ∫⁻ (x : X) in C✝.cell w, (K x) (NeoWilsonDoobEscape.cellUnion C✝ eig) ∂π
+⊢ 7001915 / 14003832 ≤ ∑ j ∈ eig, C✝.projected K w j
+'DualMillion.B_holdout_A_19_7001914' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:697:257: error: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce
+
+X : Type u_1
+I : Type u_2
+inst✝⁴ : MeasurableSpace X
+inst✝³ : Fintype I
+inst✝² : DecidableEq I
+π : Measure X
+inst✝¹ : IsProbabilityMeasure π
+C : YM.Variance.Cells π I
+K : Kernel X X
+inst✝ : IsMarkovKernel K
+w : I
+E : Finset I
+a : 0 ≤ 7002002 / 14004006
+m : ∀ᵐ (x : X) ∂π.restrict (C.cell w), ENNReal.ofReal (7002002 / 14004006) ≤ (K x) (NeoWilsonDoobEscape.cellUnion C E)
+⊢ 7002002 / 14004006 ≤ ∑ j ∈ E, C.projected K w j
+'DualMillion.B_holdout_A_20_7002001' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:699:257: error: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce
+
+X : Type u_1
+I : Type u_2
+inst✝⁴ : MeasurableSpace X
+inst✝³ : Fintype I
+inst✝² : DecidableEq I
+π : Measure X
+inst✝¹ : IsProbabilityMeasure π
+C : YM.Variance.Cells π I
+K : Kernel X X
+inst✝ : IsMarkovKernel K
+w : I
+E : Finset I
+a : 0 ≤ 7002015 / 14004032
+m : ∀ᵐ (x : X) ∂π.restrict (C.cell w), ENNReal.ofReal (7002015 / 14004032) ≤ (K x) (NeoWilsonDoobEscape.cellUnion C E)
+⊢ 7002015 / 14004032 ≤ ∑ j ∈ E, C.projected K w j
+'DualMillion.B_holdout_A_20_7002014' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:701:246: error: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce
+
+X : Type u_1
+I : Type u_2
+inst✝³ : MeasurableSpace X
+inst✝² : Fintype I
+inst✝¹ : DecidableEq I
+π : Measure X
+inst✝ : IsProbabilityMeasure π
+C : YM.Variance.Cells π I
+w : X → ℝ
+eig r : I → ℝ
+hw : 0 < 7002102 / 14004206
+heig : ∀ (i : I), 7002102 / 14004206 ≤ r i
+hr : ∀ (i : I), YM.Variance.variance (C.law i) w ≤ (r i)⁻¹ * eig i
+⊢ 7002102 / 14004206 * C.within w ≤ ∑ i, C.mass i * eig i
+'DualMillion.B_holdout_A_21_7002101' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:703:246: error: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce
+
+X : Type u_1
+I : Type u_2
+inst✝³ : MeasurableSpace X
+inst✝² : Fintype I
+inst✝¹ : DecidableEq I
+π : Measure X
+inst✝ : IsProbabilityMeasure π
+C : YM.Variance.Cells π I
+w : X → ℝ
+eig r : I → ℝ
+hw : 0 < 7002115 / 14004232
+heig : ∀ (i : I), 7002115 / 14004232 ≤ r i
+hr : ∀ (i : I), YM.Variance.variance (C.law i) w ≤ (r i)⁻¹ * eig i
+⊢ 7002115 / 14004232 * C.within w ≤ ∑ i, C.mass i * eig i
+'DualMillion.B_holdout_A_21_7002114' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'DualMillion.B_holdout_B_0_7100001' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualMillion.B_holdout_B_0_7100014' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualMillion.B_holdout_B_1_7100101' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualMillion.B_holdout_B_1_7100114' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualMillion.B_holdout_B_2_7100201' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualMillion.B_holdout_B_2_7100214' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualMillion.B_holdout_B_3_7100301' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualMillion.B_holdout_B_3_7100314' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualMillion.B_holdout_B_4_7100401' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualMillion.B_holdout_B_4_7100414' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualMillion.B_holdout_B_5_7100501' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualMillion.B_holdout_B_5_7100514' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualMillion.B_holdout_B_6_7100601' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualMillion.B_holdout_B_6_7100614' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualMillion.B_holdout_B_7_7100701' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualMillion.B_holdout_B_7_7100714' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualMillion.B_holdout_B_8_7100801' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualMillion.B_holdout_B_8_7100814' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualMillion.B_holdout_B_9_7100901' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualMillion.B_holdout_B_9_7100914' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualMillion.B_holdout_B_10_7101001' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualMillion.B_holdout_B_10_7101014' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualMillion.B_holdout_B_11_7101101' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualMillion.B_holdout_B_11_7101114' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualMillion.pooled_holdout_A_0_7000001' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualMillion.pooled_holdout_A_0_7000014' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualMillion.pooled_holdout_A_1_7000101' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualMillion.pooled_holdout_A_1_7000114' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualMillion.pooled_holdout_A_2_7000201' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualMillion.pooled_holdout_A_2_7000214' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualMillion.pooled_holdout_A_3_7000301' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualMillion.pooled_holdout_A_3_7000314' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualMillion.pooled_holdout_A_4_7000401' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualMillion.pooled_holdout_A_4_7000414' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualMillion.pooled_holdout_A_5_7000501' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualMillion.pooled_holdout_A_5_7000514' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualMillion.pooled_holdout_A_6_7000601' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualMillion.pooled_holdout_A_6_7000614' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualMillion.pooled_holdout_A_7_7000701' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualMillion.pooled_holdout_A_7_7000714' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualMillion.pooled_holdout_A_8_7000801' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualMillion.pooled_holdout_A_8_7000814' depends on axioms: [propext, Classical.choice, Quot.sound]
+<stdin>:789:198: error: Function expected at
+  hc
+but this term has type
+  AF flow i = 0
+
+Note: Expected a function because this term is being applied to the argument
+  i
+<stdin>:789:161: error: unsolved goals
+I : Type u_2
+inst✝¹ : Fintype I
+inst✝ : DecidableEq I
+mass flow : I → ℝ
+c : ℝ
+i : I
+hm : 0 < c
+hh : 0 < AM mass i
+hf : AM mass i ≤ 7000902 / 14001806
+hc : AF flow i = 0
+⊢ ¬Rate mass flow (7000902 / 14001806) c
+'DualMillion.pooled_holdout_A_9_7000901' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:791:198: error: Function expected at
+  hc
+but this term has type
+  AF flow i = 0
+
+Note: Expected a function because this term is being applied to the argument
+  i
+<stdin>:791:161: error: unsolved goals
+I : Type u_2
+inst✝¹ : Fintype I
+inst✝ : DecidableEq I
+mass flow : I → ℝ
+c : ℝ
+i : I
+hm : 0 < c
+hh : 0 < AM mass i
+hf : AM mass i ≤ 7000915 / 14001832
+hc : AF flow i = 0
+⊢ ¬Rate mass flow (7000915 / 14001832) c
+'DualMillion.pooled_holdout_A_9_7000914' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'DualMillion.pooled_holdout_A_10_7001001' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualMillion.pooled_holdout_A_10_7001014' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualMillion.pooled_holdout_A_11_7001101' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualMillion.pooled_holdout_A_11_7001114' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualMillion.pooled_holdout_A_12_7001201' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualMillion.pooled_holdout_A_12_7001214' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualMillion.pooled_holdout_A_13_7001301' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualMillion.pooled_holdout_A_13_7001314' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualMillion.pooled_holdout_A_14_7001401' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualMillion.pooled_holdout_A_14_7001414' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualMillion.pooled_holdout_A_15_7001501' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualMillion.pooled_holdout_A_15_7001514' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualMillion.pooled_holdout_A_16_7001601' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualMillion.pooled_holdout_A_16_7001614' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualMillion.pooled_holdout_A_17_7001701' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualMillion.pooled_holdout_A_17_7001714' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualMillion.pooled_holdout_A_18_7001801' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualMillion.pooled_holdout_A_18_7001814' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualMillion.pooled_holdout_A_19_7001901' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualMillion.pooled_holdout_A_19_7001914' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualMillion.pooled_holdout_A_20_7002001' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualMillion.pooled_holdout_A_20_7002014' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualMillion.pooled_holdout_A_21_7002101' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualMillion.pooled_holdout_A_21_7002114' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualMillion.pooled_holdout_B_0_7100001' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualMillion.pooled_holdout_B_0_7100014' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualMillion.pooled_holdout_B_1_7100101' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualMillion.pooled_holdout_B_1_7100114' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualMillion.pooled_holdout_B_2_7100201' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualMillion.pooled_holdout_B_2_7100214' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualMillion.pooled_holdout_B_3_7100301' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualMillion.pooled_holdout_B_3_7100314' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualMillion.pooled_holdout_B_4_7100401' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualMillion.pooled_holdout_B_4_7100414' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualMillion.pooled_holdout_B_5_7100501' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualMillion.pooled_holdout_B_5_7100514' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualMillion.pooled_holdout_B_6_7100601' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualMillion.pooled_holdout_B_6_7100614' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualMillion.pooled_holdout_B_7_7100701' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualMillion.pooled_holdout_B_7_7100714' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualMillion.pooled_holdout_B_8_7100801' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualMillion.pooled_holdout_B_8_7100814' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualMillion.pooled_holdout_B_9_7100901' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualMillion.pooled_holdout_B_9_7100914' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualMillion.pooled_holdout_B_10_7101001' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualMillion.pooled_holdout_B_10_7101014' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualMillion.pooled_holdout_B_11_7101101' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualMillion.pooled_holdout_B_11_7101114' depends on axioms: [propext, Classical.choice, Quot.sound]
+

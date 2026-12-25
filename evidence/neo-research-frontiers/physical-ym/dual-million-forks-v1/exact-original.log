@@ -1,0 +1,105 @@
+'DualMillion.A_weaken_conductance' depends on axioms: [propext, Classical.choice, Quot.sound]
+<stdin>:490:222: error: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce
+
+X : Type u_1
+I : Type u_2
+inst✝ : MeasurableSpace X
+μ : Measure X
+C : YM.Variance.Cells μ I
+K : Kernel X X
+c : ℝ
+d : 0 < c
+hd : ∀ (A : Set I), 0 < cutMass C A → cutMass C A ≤ 1 / 2 → c * cutMass C A * (1 - cutMass C A) ≤ cutFlow C K A
+hc : Set I
+i : 0 < μ.real (C.label ⁻¹' hc)
+hm : μ.real (C.label ⁻¹' hc) ≤ 1 / 2
+⊢ c / 2 * μ.real (C.label ⁻¹' hc) ≤ (μ ⊗ₘ K).real ((C.label ⁻¹' hc) ×ˢ (C.label ⁻¹' hc)ᶜ)
+'DualMillion.A_minorization_to_half_rate' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'DualMillion.A_relative_flow_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualMillion.A_obstructed_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualMillion.A_normalized_cut_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualMillion.A_within_coarse_absorption' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualMillion.B_weaken_conductance' depends on axioms: [propext, Classical.choice, Quot.sound]
+<stdin>:502:249: error: Application type mismatch: The argument
+  sub_nonneg.mpr (le_of_lt ?m.106)
+has type
+  @OfNat.ofNat ?m.102 0 (@Zero.toOfNat0 ?m.102 SubtractionMonoid.toSubNegZeroMonoid.toNegZeroClass.toZero) ≤
+    ?m.105 - ?m.104
+but is expected to have type
+  @OfNat.ofNat ?m.87 0 (@Zero.toOfNat0 ?m.87 MulZeroClass.toZero) ≤ ?m.90
+in the application
+  mul_nonneg ?m.93 (sub_nonneg.mpr (le_of_lt ?m.106))
+'DualMillion.B_minorization_to_half_rate' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:504:258: error: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce
+
+X : Type u_1
+I : Type u_2
+inst✝ : MeasurableSpace X
+μ : Measure X
+C : YM.Variance.Cells μ I
+K K0 : Kernel X X
+a b : ℝ
+ha : b < a
+hb : C.ProjectedConductance K0 a
+h1 : ∀ (A : Set I), 0 < cutMass C A → cutMass C A ≤ 1 / 2 → cutFlow C K0 A - b * cutMass C A ≤ cutFlow C K A
+⊢ 0 < a - b ∧ C.ProjectedConductance K (a - b)
+'DualMillion.B_relative_flow_transfer' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:506:205: error: Application type mismatch: The argument
+  sub_nonneg.mpr (le_of_lt ?m.81)
+has type
+  @OfNat.ofNat ?m.77 0 (@Zero.toOfNat0 ?m.77 SubtractionMonoid.toSubNegZeroMonoid.toNegZeroClass.toZero) ≤ ?m.80 - ?m.79
+but is expected to have type
+  @OfNat.ofNat ?m.62 0 (@Zero.toOfNat0 ?m.62 MulZeroClass.toZero) ≤ ?m.65
+in the application
+  mul_nonneg ?m.68 (sub_nonneg.mpr (le_of_lt ?m.81))
+'DualMillion.B_obstructed_cut' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:508:179: error: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce
+
+X : Type u_1
+I : Type u_2
+inst✝ : MeasurableSpace X
+μ : Measure X
+C : YM.Variance.Cells μ I
+K : Kernel X X
+a : ℝ
+b : Set I
+ha : 0 < cutMass C b
+hb : cutMass C b ≤ 1 / 2
+h1 : C.ProjectedConductance K a
+⊢ a ≤ cutFlow C K b / cutMass C b
+'DualMillion.B_normalized_cut_rate' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+<stdin>:510:196: error: Application type mismatch: The argument
+  sub_nonneg.mpr (le_of_lt ?m.88)
+has type
+  @OfNat.ofNat ?m.84 0 (@Zero.toOfNat0 ?m.84 SubtractionMonoid.toSubNegZeroMonoid.toNegZeroClass.toZero) ≤ ?m.87 - ?m.86
+but is expected to have type
+  @OfNat.ofNat ?m.69 0 (@Zero.toOfNat0 ?m.69 MulZeroClass.toZero) ≤ ?m.72
+in the application
+  mul_nonneg ?m.75 (sub_nonneg.mpr (le_of_lt ?m.88))
+'DualMillion.B_within_coarse_absorption' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'DualMillion.pooled_weaken_conductance' depends on axioms: [propext, Classical.choice, Quot.sound]
+<stdin>:514:227: error: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce
+
+X : Type u_1
+I : Type u_2
+inst✝ : MeasurableSpace X
+μ : Measure X
+C : YM.Variance.Cells μ I
+K : Kernel X X
+c : ℝ
+d : 0 < c
+hd : ∀ (A : Set I), 0 < cutMass C A → cutMass C A ≤ 1 / 2 → c * cutMass C A * (1 - cutMass C A) ≤ cutFlow C K A
+hc : Set I
+i : 0 < μ.real (C.label ⁻¹' hc)
+hm : μ.real (C.label ⁻¹' hc) ≤ 1 / 2
+⊢ c / 2 * μ.real (C.label ⁻¹' hc) ≤ (μ ⊗ₘ K).real ((C.label ⁻¹' hc) ×ˢ (C.label ⁻¹' hc)ᶜ)
+'DualMillion.pooled_minorization_to_half_rate' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'DualMillion.pooled_relative_flow_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualMillion.pooled_obstructed_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualMillion.pooled_normalized_cut_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DualMillion.pooled_within_coarse_absorption' depends on axioms: [propext, Classical.choice, Quot.sound]
+<stdin>:524:0: error: Unexpected name `DualMillion` after `end`: The current section is unnamed
+
+Hint: Delete the name `DualMillion` to end the current unnamed scope; outer named scopes can then be closed using additional `end` command(s):
+  end ̵D̵u̵a̵l̵M̵i̵l̵l̵i̵o̵n̵
+

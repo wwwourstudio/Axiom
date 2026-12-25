@@ -1,0 +1,1161 @@
+{
+  "actions": [
+    "intro c d m f hm hd hf; have hmul := mul_nonneg (sub_nonneg.mpr hd) (le_of_lt hm); nlinarith",
+    "intro m c f q hm hc hq hf; have hmul := mul_nonneg (mul_nonneg (le_of_lt hc) (le_of_lt hm)) (sub_nonneg.mpr hq); nlinarith",
+    "intro m ref flow c delta hm hd hc h1 h2; constructor; linarith; nlinarith",
+    "intro m c f hm hf hc; linarith",
+    "intro m f c hm hf; exact (le_div_iff₀ hm).2 hf",
+    "intro V W Q c d E hV hQ hd hm hE; constructor; linarith; have hmul := mul_nonneg hd hQ; nlinarith",
+    "intro c d hd hc i hm hh; exact (mul_le_mul_of_nonneg_right hd hm.le).trans (hc i hm hh)",
+    "intro e he h i hm hh; have hp := mul_nonneg (mul_nonneg he.le hm.le) (sub_nonneg.mpr hh); have hf := h i hm hh; nlinarith",
+    "intro c d hd hr h; refine ⟨by linarith, ?_⟩; intro i hm hh; have hx := hr i hm hh; have hy := h i hm hh; nlinarith",
+    "intro c i hm hh hf hc; exact (not_lt_of_ge (hc i hm hh)) hf",
+    "intro c i hm hh hc; exact (le_div_iff₀ hm).2 (hc i hm hh)",
+    "intro x y; nlinarith [sq_nonneg (x-y)]",
+    "intro x y h; exact Finset.sum_le_sum fun i _ => h i",
+    "intro payload α overlap hp ha ho; have h := div_le_div_of_nonneg_left hp ha ho; linarith",
+    "intro M ell r n hM hell hl; have h := mul_le_mul_of_nonneg_left (pow_le_pow_left₀ hell hl n) hM; linarith",
+    "intro w ell r n hw hl hcap; exact Finset.sum_le_sum fun i _ => mul_le_mul_of_nonneg_left (pow_le_pow_left₀ (hl i) (hcap i) n) (hw i)",
+    "intro m ref mid f c d1 d2 hm h1 h2 hmargin hR hS hT; constructor; linarith; nlinarith",
+    "intro V W Q b d R A E hV hQ hd hmargin h1 h2; have hp := mul_nonneg hd hQ; nlinarith",
+    "intro e he h i hm hh; have hp := mul_nonneg (mul_nonneg he.le hm.le) (sub_nonneg.mpr hh); have hf := h i hm hh; simp only [AM, AF] at *; nlinarith",
+    "intro c d hd hr h; refine ⟨by linarith, ?_⟩; intro i hm hh; have hx := hr i hm hh; have hy := h i hm hh; simp only [AM, AF] at *; nlinarith",
+    "intro c i hm hh hf hc; have hx := hc i hm hh; simp only [AM, AF] at *; exact (not_lt_of_ge hx) hf",
+    "intro c i hm hh hf hc; have hx := (le_div_iff₀ hm).2 (hc i hm hh); simp only [AM, AF] at *; exact (not_lt_of_ge hx) hf",
+    "intro c i hc hm hh hf h; have hx := h i hm hh; have hp := mul_pos hc hm; simp only [AM, AF] at *; nlinarith",
+    "intro c d hd hc i hm hh; exact (mul_le_mul_of_nonneg_right hd hm.le).trans (hc i hm hh)",
+    "intro c i hm hh hc; exact (le_div_iff₀ hm).2 (hc i hm hh)",
+    "intro V W Q c d E hV hQ hd hm hE; constructor; linarith; have hmul := mul_nonneg hd hQ; nlinarith",
+    "intro v u h1 h2; exact YMTransfer.Training.reciprocal_floor v u _ h1 h2",
+    "intro s v u hs1 hs2 hv1 hv2; exact YMTransfer.Training.restricted_mass_floor _ s v u hs1 hs2 hv1 hv2",
+    "intro z m hs hm; exact YMTransfer.Training.zero_loading z m hs hm",
+    "intro cap mass total payload hm hc ha ht hp; exact YMTransfer.Training.ratio_payload_bound cap mass _ total payload hm hc ha ht hp",
+    "intro load weight budget hw hcap; exact YMTransfer.Training.edge_weight_budget load weight budget _ hw hcap",
+    "intro r m l w hw; exact YMTransfer.Training.weighted_midpoint_budget r m l w hw",
+    "intro i G hε h; exact NeoWilsonDoobEscape.projected_escape_of_integrated_bound C K i G hε h",
+    "intro i G hε h; exact NeoWilsonDoobEscape.projected_escape_of_ae_bound C K i G hε h",
+    "intro f e l hb hl hlocal; exact C.within_bound _ e l hb hl hlocal",
+    "intro w eig r C hw hr h; exact NeoYMSpectralCurriculum.one_mode_rate hw hr h",
+    "intro w eig r C hw hr h; exact NeoYMSpectralCurriculum.one_mode_eventual_rate hw hr h",
+    "intro w eig r C hw heig hr h; exact NeoYMSpectralCurriculum.finite_power_mixture_rate w eig r C hw heig hr h",
+    "intro w eig r hw heig hr h n; exact NeoYMSpectralCurriculum.finite_power_mixture_envelope w eig r hw heig hr h n",
+    "intro w eig r hw heig hr; exact NeoYMSpectralCurriculum.finite_power_mixture_iff w eig r hw heig hr",
+    "intro w E a m ha hw; exact NeoYMSpectralCurriculum.finite_energy_covariance_iff w E a m ha hw",
+    "intro a b C ha ha1 hb h; exact (le_div_iff₀ (by linarith : 0<1-a)).2 (by nlinarith)",
+    "intro a b ha hb h1 h2; have hp := mul_nonneg ha (sub_nonneg.mpr (le_of_lt h2)); nlinarith",
+    "intro a m h ha hm; apply Real.exp_le_exp.mpr; have hp := mul_nonneg (le_of_lt ha) (sub_nonneg.mpr hm); nlinarith",
+    "intro l e hl he h; have hx := (lt_div_iff₀ (by positivity)).1 h; nlinarith",
+    "intro p α s k hp ha hk; linarith",
+    "intro x y C D r n hx hy; nlinarith"
+  ],
+  "samples": [
+    {
+      "name": "sample_A_0_5000001",
+      "branch": "A",
+      "shape": 0,
+      "n": 5000001,
+      "label": 18,
+      "statement": "∀ e : ℝ, 0<e → (∀ i, 0<AM mass i → AM mass i≤(5000002/10000006:ℝ) → e * AM mass i * (1-AM mass i)≤AF flow i) → Rate mass flow (5000002/10000006:ℝ) (e*(1-(5000002/10000006:ℝ)))"
+    },
+    {
+      "name": "sample_A_0_6000000",
+      "branch": "A",
+      "shape": 0,
+      "n": 6000000,
+      "label": 18,
+      "statement": "∀ e : ℝ, 0<e → (∀ i, 0<AM mass i → AM mass i≤(6000001/12000004:ℝ) → e * AM mass i * (1-AM mass i)≤AF flow i) → Rate mass flow (6000001/12000004:ℝ) (e*(1-(6000001/12000004:ℝ)))"
+    },
+    {
+      "name": "sample_A_1_5000002",
+      "branch": "A",
+      "shape": 1,
+      "n": 5000002,
+      "label": 18,
+      "statement": "∀ e : ℝ, 0<e → (∀ i, 0<AM mass i → AM mass i≤(5000003/10000008:ℝ) → (1-AM mass i)*e*AM mass i≤AF flow i) → Rate mass flow (5000003/10000008:ℝ) (e*(1-(5000003/10000008:ℝ)))"
+    },
+    {
+      "name": "sample_A_1_5999999",
+      "branch": "A",
+      "shape": 1,
+      "n": 5999999,
+      "label": 18,
+      "statement": "∀ e : ℝ, 0<e → (∀ i, 0<AM mass i → AM mass i≤(6000000/12000002:ℝ) → (1-AM mass i)*e*AM mass i≤AF flow i) → Rate mass flow (6000000/12000002:ℝ) (e*(1-(6000000/12000002:ℝ)))"
+    },
+    {
+      "name": "sample_A_2_5000003",
+      "branch": "A",
+      "shape": 2,
+      "n": 5000003,
+      "label": 18,
+      "statement": "∀ e : ℝ, 0<e → (∀ i, 0<AM mass i → AM mass i≤(5000004/10000010:ℝ) → e*(AM mass i-(AM mass i)^2)≤AF flow i) → Rate mass flow (5000004/10000010:ℝ) (e*(1-(5000004/10000010:ℝ)))"
+    },
+    {
+      "name": "sample_A_2_5999998",
+      "branch": "A",
+      "shape": 2,
+      "n": 5999998,
+      "label": 18,
+      "statement": "∀ e : ℝ, 0<e → (∀ i, 0<AM mass i → AM mass i≤(5999999/12000000:ℝ) → e*(AM mass i-(AM mass i)^2)≤AF flow i) → Rate mass flow (5999999/12000000:ℝ) (e*(1-(5999999/12000000:ℝ)))"
+    },
+    {
+      "name": "sample_A_3_5000004",
+      "branch": "A",
+      "shape": 3,
+      "n": 5000004,
+      "label": 19,
+      "statement": "∀ c d : ℝ, d<c → Rate mass ref (5000005/10000012:ℝ) c → (∀ i, 0<AM mass i → AM mass i≤(5000005/10000012:ℝ) → AF ref i - d*AM mass i ≤ AF flow i) → 0<c-d ∧ Rate mass flow (5000005/10000012:ℝ) (c-d)"
+    },
+    {
+      "name": "sample_A_3_5999997",
+      "branch": "A",
+      "shape": 3,
+      "n": 5999997,
+      "label": 19,
+      "statement": "∀ c d : ℝ, d<c → Rate mass ref (5999998/11999998:ℝ) c → (∀ i, 0<AM mass i → AM mass i≤(5999998/11999998:ℝ) → AF ref i - d*AM mass i ≤ AF flow i) → 0<c-d ∧ Rate mass flow (5999998/11999998:ℝ) (c-d)"
+    },
+    {
+      "name": "sample_A_4_5000005",
+      "branch": "A",
+      "shape": 4,
+      "n": 5000005,
+      "label": 19,
+      "statement": "∀ c d : ℝ, d<c → Rate mass ref (5000006/10000014:ℝ) c → (∀ i, 0<AM mass i → AM mass i≤(5000006/10000014:ℝ) → AF ref i ≤ AF flow i + d*AM mass i) → 0<c-d ∧ Rate mass flow (5000006/10000014:ℝ) (c-d)"
+    },
+    {
+      "name": "sample_A_4_5999996",
+      "branch": "A",
+      "shape": 4,
+      "n": 5999996,
+      "label": 19,
+      "statement": "∀ c d : ℝ, d<c → Rate mass ref (5999997/11999996:ℝ) c → (∀ i, 0<AM mass i → AM mass i≤(5999997/11999996:ℝ) → AF ref i ≤ AF flow i + d*AM mass i) → 0<c-d ∧ Rate mass flow (5999997/11999996:ℝ) (c-d)"
+    },
+    {
+      "name": "sample_A_5_5000006",
+      "branch": "A",
+      "shape": 5,
+      "n": 5000006,
+      "label": 19,
+      "statement": "∀ c d : ℝ, d<c → Rate mass ref (5000007/10000016:ℝ) c → (∀ i, 0<AM mass i → AM mass i≤(5000007/10000016:ℝ) → AF flow i + d*AM mass i ≥ AF ref i) → 0<c-d ∧ Rate mass flow (5000007/10000016:ℝ) (c-d)"
+    },
+    {
+      "name": "sample_A_5_5999995",
+      "branch": "A",
+      "shape": 5,
+      "n": 5999995,
+      "label": 19,
+      "statement": "∀ c d : ℝ, d<c → Rate mass ref (5999996/11999994:ℝ) c → (∀ i, 0<AM mass i → AM mass i≤(5999996/11999994:ℝ) → AF flow i + d*AM mass i ≥ AF ref i) → 0<c-d ∧ Rate mass flow (5999996/11999994:ℝ) (c-d)"
+    },
+    {
+      "name": "sample_A_6_5000007",
+      "branch": "A",
+      "shape": 6,
+      "n": 5000007,
+      "label": 20,
+      "statement": "∀ (c:ℝ)(i:I), 0<AM mass i → AM mass i≤(5000008/10000018:ℝ) → AF flow i<c*AM mass i → ¬ Rate mass flow (5000008/10000018:ℝ) c"
+    },
+    {
+      "name": "sample_A_6_5999994",
+      "branch": "A",
+      "shape": 6,
+      "n": 5999994,
+      "label": 20,
+      "statement": "∀ (c:ℝ)(i:I), 0<AM mass i → AM mass i≤(5999995/11999992:ℝ) → AF flow i<c*AM mass i → ¬ Rate mass flow (5999995/11999992:ℝ) c"
+    },
+    {
+      "name": "sample_A_7_5000008",
+      "branch": "A",
+      "shape": 7,
+      "n": 5000008,
+      "label": 20,
+      "statement": "∀ (c:ℝ)(i:I), 0<AM mass i → AM mass i≤(5000009/10000020:ℝ) → c*AM mass i>AF flow i → ¬ Rate mass flow (5000009/10000020:ℝ) c"
+    },
+    {
+      "name": "sample_A_7_5999993",
+      "branch": "A",
+      "shape": 7,
+      "n": 5999993,
+      "label": 20,
+      "statement": "∀ (c:ℝ)(i:I), 0<AM mass i → AM mass i≤(5999994/11999990:ℝ) → c*AM mass i>AF flow i → ¬ Rate mass flow (5999994/11999990:ℝ) c"
+    },
+    {
+      "name": "sample_A_8_5000009",
+      "branch": "A",
+      "shape": 8,
+      "n": 5000009,
+      "label": 21,
+      "statement": "∀ (c:ℝ)(i:I), 0<AM mass i → AM mass i≤(5000010/10000022:ℝ) → AF flow i / AM mass i<c → ¬ Rate mass flow (5000010/10000022:ℝ) c"
+    },
+    {
+      "name": "sample_A_8_5999992",
+      "branch": "A",
+      "shape": 8,
+      "n": 5999992,
+      "label": 21,
+      "statement": "∀ (c:ℝ)(i:I), 0<AM mass i → AM mass i≤(5999993/11999988:ℝ) → AF flow i / AM mass i<c → ¬ Rate mass flow (5999993/11999988:ℝ) c"
+    },
+    {
+      "name": "sample_A_9_5000010",
+      "branch": "A",
+      "shape": 9,
+      "n": 5000010,
+      "label": 22,
+      "statement": "∀ (c:ℝ)(i:I), 0<c → 0<AM mass i → AM mass i≤(5000011/10000024:ℝ) → AF flow i=0 → ¬ Rate mass flow (5000011/10000024:ℝ) c"
+    },
+    {
+      "name": "sample_A_9_5999991",
+      "branch": "A",
+      "shape": 9,
+      "n": 5999991,
+      "label": 22,
+      "statement": "∀ (c:ℝ)(i:I), 0<c → 0<AM mass i → AM mass i≤(5999992/11999986:ℝ) → AF flow i=0 → ¬ Rate mass flow (5999992/11999986:ℝ) c"
+    },
+    {
+      "name": "sample_A_10_5000011",
+      "branch": "A",
+      "shape": 10,
+      "n": 5000011,
+      "label": 23,
+      "statement": "∀ c d:ℝ, d≤c → Rate mass flow (5000012/10000026:ℝ) c → Rate mass flow (5000012/10000026:ℝ) d"
+    },
+    {
+      "name": "sample_A_10_5999990",
+      "branch": "A",
+      "shape": 10,
+      "n": 5999990,
+      "label": 23,
+      "statement": "∀ c d:ℝ, d≤c → Rate mass flow (5999991/11999984:ℝ) c → Rate mass flow (5999991/11999984:ℝ) d"
+    },
+    {
+      "name": "sample_A_11_5000012",
+      "branch": "A",
+      "shape": 11,
+      "n": 5000012,
+      "label": 24,
+      "statement": "∀ (c:ℝ)(i:I), 0<AM mass i → AM mass i≤(5000013/10000028:ℝ) → Rate mass flow (5000013/10000028:ℝ) c → c≤AF flow i / AM mass i"
+    },
+    {
+      "name": "sample_A_11_5999989",
+      "branch": "A",
+      "shape": 11,
+      "n": 5999989,
+      "label": 24,
+      "statement": "∀ (c:ℝ)(i:I), 0<AM mass i → AM mass i≤(5999990/11999982:ℝ) → Rate mass flow (5999990/11999982:ℝ) c → c≤AF flow i / AM mass i"
+    },
+    {
+      "name": "sample_A_12_5000013",
+      "branch": "A",
+      "shape": 12,
+      "n": 5000013,
+      "label": 25,
+      "statement": "∀ (V W Q c d E:ℝ), V=W+Q → 0≤Q → 0≤d → d<c → c*V+(5000014/50000150000:ℝ)≤E+d*W+(5000014/50000150000:ℝ) → 0<c-d ∧ (c-d)*V≤E"
+    },
+    {
+      "name": "sample_A_12_5999988",
+      "branch": "A",
+      "shape": 12,
+      "n": 5999988,
+      "label": 25,
+      "statement": "∀ (V W Q c d E:ℝ), V=W+Q → 0≤Q → 0≤d → d<c → c*V+(5999989/59999900000:ℝ)≤E+d*W+(5999989/59999900000:ℝ) → 0<c-d ∧ (c-d)*V≤E"
+    },
+    {
+      "name": "sample_A_13_5000014",
+      "branch": "A",
+      "shape": 13,
+      "n": 5000014,
+      "label": 26,
+      "statement": "∀ v u:ℝ, v≤(1+(5000015/10000032:ℝ))*u → u≤(1+(5000015/10000032:ℝ))*v → u+v≤(1+(1+(5000015/10000032:ℝ)))*min u v"
+    },
+    {
+      "name": "sample_A_13_5999987",
+      "branch": "A",
+      "shape": 13,
+      "n": 5999987,
+      "label": 26,
+      "statement": "∀ v u:ℝ, v≤(1+(5999988/11999978:ℝ))*u → u≤(1+(5999988/11999978:ℝ))*v → u+v≤(1+(1+(5999988/11999978:ℝ)))*min u v"
+    },
+    {
+      "name": "sample_A_14_5000015",
+      "branch": "A",
+      "shape": 14,
+      "n": 5000015,
+      "label": 27,
+      "statement": "∀ (s:ℝ)(v u:Fin 5000016→ℝ), s≤∑ z,v z → s≤∑ z,u z → (∀ z,v z≤(1+(5000016/10000034:ℝ))*u z) → (∀ z,u z≤(1+(5000016/10000034:ℝ))*v z) → 2*s≤(1+(1+(5000016/10000034:ℝ)))*(∑ z,min (u z) (v z))"
+    },
+    {
+      "name": "sample_A_14_5999986",
+      "branch": "A",
+      "shape": 14,
+      "n": 5999986,
+      "label": 27,
+      "statement": "∀ (s:ℝ)(v u:Fin 5999987→ℝ), s≤∑ z,v z → s≤∑ z,u z → (∀ z,v z≤(1+(5999987/11999976:ℝ))*u z) → (∀ z,u z≤(1+(5999987/11999976:ℝ))*v z) → 2*s≤(1+(1+(5999987/11999976:ℝ)))*(∑ z,min (u z) (v z))"
+    },
+    {
+      "name": "sample_A_15_5000016",
+      "branch": "A",
+      "shape": 15,
+      "n": 5000016,
+      "label": 28,
+      "statement": "∀ (z:Fin 5000017)(m:Fin 5000017→ℝ), (∑ j,m j)=0 → (∀ j,0≤m j) → m z=0"
+    },
+    {
+      "name": "sample_A_15_5999985",
+      "branch": "A",
+      "shape": 15,
+      "n": 5999985,
+      "label": 28,
+      "statement": "∀ (z:Fin 5999986)(m:Fin 5999986→ℝ), (∑ j,m j)=0 → (∀ j,0≤m j) → m z=0"
+    },
+    {
+      "name": "sample_A_16_5000017",
+      "branch": "A",
+      "shape": 16,
+      "n": 5000017,
+      "label": 29,
+      "statement": "∀ cap mass total payload:ℝ, 0≤mass → 0≤cap → 0<(5000018/10000038:ℝ) → (5000018/10000038:ℝ)≤total → payload≤cap → mass*(payload/total)≤mass*(cap/(5000018/10000038:ℝ))"
+    },
+    {
+      "name": "sample_A_16_5999984",
+      "branch": "A",
+      "shape": 16,
+      "n": 5999984,
+      "label": 29,
+      "statement": "∀ cap mass total payload:ℝ, 0≤mass → 0≤cap → 0<(5999985/11999972:ℝ) → (5999985/11999972:ℝ)≤total → payload≤cap → mass*(payload/total)≤mass*(cap/(5999985/11999972:ℝ))"
+    },
+    {
+      "name": "sample_A_17_5000018",
+      "branch": "A",
+      "shape": 17,
+      "n": 5000018,
+      "label": 30,
+      "statement": "∀ (load weight budget:Fin 5000019→ℝ), (∀ e,0≤weight e) → (∀ e,load e≤(1+(5000019/10000040:ℝ))*budget e) → (∑ e,weight e*load e)≤(1+(5000019/10000040:ℝ))*(∑ e,weight e*budget e)"
+    },
+    {
+      "name": "sample_A_17_5999983",
+      "branch": "A",
+      "shape": 17,
+      "n": 5999983,
+      "label": 30,
+      "statement": "∀ (load weight budget:Fin 5999984→ℝ), (∀ e,0≤weight e) → (∀ e,load e≤(1+(5999984/11999970:ℝ))*budget e) → (∑ e,weight e*load e)≤(1+(5999984/11999970:ℝ))*(∑ e,weight e*budget e)"
+    },
+    {
+      "name": "sample_A_18_5000019",
+      "branch": "A",
+      "shape": 18,
+      "n": 5000019,
+      "label": 31,
+      "statement": "∀ (r m l w:Fin 5000020→ℝ), (∀ z,0≤w z) → (∑ z,w z*(l z-r z)^2)≤2*(∑ z,w z*((l z-m z)^2+(m z-r z)^2))"
+    },
+    {
+      "name": "sample_A_18_5999982",
+      "branch": "A",
+      "shape": 18,
+      "n": 5999982,
+      "label": 31,
+      "statement": "∀ (r m l w:Fin 5999983→ℝ), (∀ z,0≤w z) → (∑ z,w z*(l z-r z)^2)≤2*(∑ z,w z*((l z-m z)^2+(m z-r z)^2))"
+    },
+    {
+      "name": "sample_A_19_5000020",
+      "branch": "A",
+      "shape": 19,
+      "n": 5000020,
+      "label": 32,
+      "statement": "∀ (i:I)(G:Finset I), 0≤(5000021/10000044:ℝ) → ENNReal.ofReal (5000021/10000044:ℝ) * π (C.cell i) ≤ ∫⁻ x in C.cell i, K x (NeoWilsonDoobEscape.cellUnion C G) ∂π → (5000021/10000044:ℝ)≤∑ j ∈ G,C.projected K i j"
+    },
+    {
+      "name": "sample_A_19_5999981",
+      "branch": "A",
+      "shape": 19,
+      "n": 5999981,
+      "label": 32,
+      "statement": "∀ (i:I)(G:Finset I), 0≤(5999982/11999966:ℝ) → ENNReal.ofReal (5999982/11999966:ℝ) * π (C.cell i) ≤ ∫⁻ x in C.cell i, K x (NeoWilsonDoobEscape.cellUnion C G) ∂π → (5999982/11999966:ℝ)≤∑ j ∈ G,C.projected K i j"
+    },
+    {
+      "name": "sample_A_20_5000021",
+      "branch": "A",
+      "shape": 20,
+      "n": 5000021,
+      "label": 33,
+      "statement": "∀ (i:I)(G:Finset I), 0≤(5000022/10000046:ℝ) → (∀ᵐ x ∂π.restrict (C.cell i), ENNReal.ofReal (5000022/10000046:ℝ) ≤ K x (NeoWilsonDoobEscape.cellUnion C G)) → (5000022/10000046:ℝ)≤∑ j ∈ G,C.projected K i j"
+    },
+    {
+      "name": "sample_A_20_5999980",
+      "branch": "A",
+      "shape": 20,
+      "n": 5999980,
+      "label": 33,
+      "statement": "∀ (i:I)(G:Finset I), 0≤(5999981/11999964:ℝ) → (∀ᵐ x ∂π.restrict (C.cell i), ENNReal.ofReal (5999981/11999964:ℝ) ≤ K x (NeoWilsonDoobEscape.cellUnion C G)) → (5999981/11999964:ℝ)≤∑ j ∈ G,C.projected K i j"
+    },
+    {
+      "name": "sample_A_21_5000022",
+      "branch": "A",
+      "shape": 21,
+      "n": 5000022,
+      "label": 34,
+      "statement": "∀ (f:X→ℝ)(e l:I→ℝ), 0<(5000023/10000048:ℝ) → (∀ i,(5000023/10000048:ℝ)≤l i) → (∀ i,YM.Variance.variance (C.law i) f ≤ (l i)⁻¹*e i) → (5000023/10000048:ℝ)*C.within f≤∑ i,C.mass i*e i"
+    },
+    {
+      "name": "sample_A_21_5999979",
+      "branch": "A",
+      "shape": 21,
+      "n": 5999979,
+      "label": 34,
+      "statement": "∀ (f:X→ℝ)(e l:I→ℝ), 0<(5999980/11999962:ℝ) → (∀ i,(5999980/11999962:ℝ)≤l i) → (∀ i,YM.Variance.variance (C.law i) f ≤ (l i)⁻¹*e i) → (5999980/11999962:ℝ)*C.within f≤∑ i,C.mass i*e i"
+    },
+    {
+      "name": "sample_B_0_6000001",
+      "branch": "B",
+      "shape": 0,
+      "n": 6000001,
+      "label": 35,
+      "statement": "∀ w eig r C:ℝ, 0<w+(6000002/12000006:ℝ) → 0≤r → (∀ n:ℕ,(w+(6000002/12000006:ℝ))*eig^n≤C*r^n) → eig≤r"
+    },
+    {
+      "name": "sample_B_0_7000000",
+      "branch": "B",
+      "shape": 0,
+      "n": 7000000,
+      "label": 35,
+      "statement": "∀ w eig r C:ℝ, 0<w+(7000001/14000004:ℝ) → 0≤r → (∀ n:ℕ,(w+(7000001/14000004:ℝ))*eig^n≤C*r^n) → eig≤r"
+    },
+    {
+      "name": "sample_B_1_6000002",
+      "branch": "B",
+      "shape": 1,
+      "n": 6000002,
+      "label": 36,
+      "statement": "∀ w eig r C:ℝ, 0<w+(6000003/12000008:ℝ) → 0≤r → (∀ᶠ n:ℕ in atTop,(w+(6000003/12000008:ℝ))*eig^n≤C*r^n) → eig≤r"
+    },
+    {
+      "name": "sample_B_1_6999999",
+      "branch": "B",
+      "shape": 1,
+      "n": 6999999,
+      "label": 36,
+      "statement": "∀ w eig r C:ℝ, 0<w+(7000000/14000002:ℝ) → 0≤r → (∀ᶠ n:ℕ in atTop,(w+(7000000/14000002:ℝ))*eig^n≤C*r^n) → eig≤r"
+    },
+    {
+      "name": "sample_B_2_6000003",
+      "branch": "B",
+      "shape": 2,
+      "n": 6000003,
+      "label": 37,
+      "statement": "∀ (w eig:Fin 6000004→ℝ)(r C:ℝ), (∀ i,0≤w i) → (∀ i,0≤eig i) → 0≤r → (∀ n:ℕ,(∑ i,w i*(eig i)^n)≤C*r^n) → ∀ i,0<w i→eig i≤r"
+    },
+    {
+      "name": "sample_B_2_6999998",
+      "branch": "B",
+      "shape": 2,
+      "n": 6999998,
+      "label": 37,
+      "statement": "∀ (w eig:Fin 6999999→ℝ)(r C:ℝ), (∀ i,0≤w i) → (∀ i,0≤eig i) → 0≤r → (∀ n:ℕ,(∑ i,w i*(eig i)^n)≤C*r^n) → ∀ i,0<w i→eig i≤r"
+    },
+    {
+      "name": "sample_B_3_6000004",
+      "branch": "B",
+      "shape": 3,
+      "n": 6000004,
+      "label": 38,
+      "statement": "∀ (w eig:Fin 6000005→ℝ)(r:ℝ), (∀ i,0≤w i) → (∀ i,0≤eig i) → 0≤r → (∀ i,0<w i→eig i≤r) → ∀ n:ℕ,(∑ i,w i*(eig i)^n)≤(∑ i,w i)*r^n"
+    },
+    {
+      "name": "sample_B_3_6999997",
+      "branch": "B",
+      "shape": 3,
+      "n": 6999997,
+      "label": 38,
+      "statement": "∀ (w eig:Fin 6999998→ℝ)(r:ℝ), (∀ i,0≤w i) → (∀ i,0≤eig i) → 0≤r → (∀ i,0<w i→eig i≤r) → ∀ n:ℕ,(∑ i,w i*(eig i)^n)≤(∑ i,w i)*r^n"
+    },
+    {
+      "name": "sample_B_4_6000005",
+      "branch": "B",
+      "shape": 4,
+      "n": 6000005,
+      "label": 39,
+      "statement": "∀ (w eig:Fin 6000006→ℝ)(r:ℝ), (∀ i,0≤w i) → (∀ i,0≤eig i) → 0≤r → ((∃ C:ℝ,∀ n:ℕ,(∑ i,w i*(eig i)^n)≤C*r^n) ↔ (∀ i,0<w i→eig i≤r))"
+    },
+    {
+      "name": "sample_B_4_6999996",
+      "branch": "B",
+      "shape": 4,
+      "n": 6999996,
+      "label": 39,
+      "statement": "∀ (w eig:Fin 6999997→ℝ)(r:ℝ), (∀ i,0≤w i) → (∀ i,0≤eig i) → 0≤r → ((∃ C:ℝ,∀ n:ℕ,(∑ i,w i*(eig i)^n)≤C*r^n) ↔ (∀ i,0<w i→eig i≤r))"
+    },
+    {
+      "name": "sample_B_5_6000006",
+      "branch": "B",
+      "shape": 5,
+      "n": 6000006,
+      "label": 40,
+      "statement": "∀ (w E:Fin 6000007→ℝ)(a m:ℝ), 0<a → (∀ i,0≤w i) → ((∃ C:ℝ,∀ n:ℕ,(∑ i,w i*Real.exp ((n:ℝ)*(-(2*a*E i))))≤C*Real.exp ((n:ℝ)*(-(2*a*m)))) ↔ (∀ i,0<w i→m≤E i))"
+    },
+    {
+      "name": "sample_B_5_6999995",
+      "branch": "B",
+      "shape": 5,
+      "n": 6999995,
+      "label": 40,
+      "statement": "∀ (w E:Fin 6999996→ℝ)(a m:ℝ), 0<a → (∀ i,0≤w i) → ((∃ C:ℝ,∀ n:ℕ,(∑ i,w i*Real.exp ((n:ℝ)*(-(2*a*E i))))≤C*Real.exp ((n:ℝ)*(-(2*a*m)))) ↔ (∀ i,0<w i→m≤E i))"
+    },
+    {
+      "name": "sample_B_6_6000007",
+      "branch": "B",
+      "shape": 6,
+      "n": 6000007,
+      "label": 41,
+      "statement": "∀ a b C:ℝ, 0≤a → a<1 → 0≤b → (1-a)*C≤b+(6000008/12000018:ℝ) → C≤(b+(6000008/12000018:ℝ))/(1-a)"
+    },
+    {
+      "name": "sample_B_6_6999994",
+      "branch": "B",
+      "shape": 6,
+      "n": 6999994,
+      "label": 41,
+      "statement": "∀ a b C:ℝ, 0≤a → a<1 → 0≤b → (1-a)*C≤b+(6999995/13999992:ℝ) → C≤(b+(6999995/13999992:ℝ))/(1-a)"
+    },
+    {
+      "name": "sample_B_7_6000008",
+      "branch": "B",
+      "shape": 7,
+      "n": 6000008,
+      "label": 42,
+      "statement": "∀ a b:ℝ, 0≤a → 0≤b → a≤(6000009/12000020:ℝ) → b<1 → a*b<1"
+    },
+    {
+      "name": "sample_B_7_6999993",
+      "branch": "B",
+      "shape": 7,
+      "n": 6999993,
+      "label": 42,
+      "statement": "∀ a b:ℝ, 0≤a → 0≤b → a≤(6999994/13999990:ℝ) → b<1 → a*b<1"
+    },
+    {
+      "name": "sample_B_8_6000009",
+      "branch": "B",
+      "shape": 8,
+      "n": 6000009,
+      "label": 43,
+      "statement": "∀ a m h:ℝ, 0<a → m+(6000010/12000022:ℝ)≤h → Real.exp (-(2*a*h))≤Real.exp (-(2*a*(m+(6000010/12000022:ℝ))))"
+    },
+    {
+      "name": "sample_B_8_6999992",
+      "branch": "B",
+      "shape": 8,
+      "n": 6999992,
+      "label": 43,
+      "statement": "∀ a m h:ℝ, 0<a → m+(6999993/13999988:ℝ)≤h → Real.exp (-(2*a*h))≤Real.exp (-(2*a*(m+(6999993/13999988:ℝ))))"
+    },
+    {
+      "name": "sample_B_9_6000010",
+      "branch": "B",
+      "shape": 9,
+      "n": 6000010,
+      "label": 44,
+      "statement": "∀ l e:ℝ, 0<l → 0≤e → e<l/(l+18+(6000011/12000024:ℝ)) → 0<(1-e)*l-(18+(6000011/12000024:ℝ))*e"
+    },
+    {
+      "name": "sample_B_9_6999991",
+      "branch": "B",
+      "shape": 9,
+      "n": 6999991,
+      "label": 44,
+      "statement": "∀ l e:ℝ, 0<l → 0≤e → e<l/(l+18+(6999992/13999986:ℝ)) → 0<(1-e)*l-(18+(6999992/13999986:ℝ))*e"
+    },
+    {
+      "name": "sample_B_10_6000011",
+      "branch": "B",
+      "shape": 10,
+      "n": 6000011,
+      "label": 45,
+      "statement": "∀ p α s k:ℝ, p≤α*s+(1-α) → α*s≤k → 0≤(6000012/12000026:ℝ) → p-1+α≤k+(6000012/12000026:ℝ)"
+    },
+    {
+      "name": "sample_B_10_6999990",
+      "branch": "B",
+      "shape": 10,
+      "n": 6999990,
+      "label": 45,
+      "statement": "∀ p α s k:ℝ, p≤α*s+(1-α) → α*s≤k → 0≤(6999991/13999984:ℝ) → p-1+α≤k+(6999991/13999984:ℝ)"
+    },
+    {
+      "name": "sample_B_11_6000012",
+      "branch": "B",
+      "shape": 11,
+      "n": 6000012,
+      "label": 46,
+      "statement": "∀ (x y C D r:ℝ)(n:ℕ), x≤C*r^n → y≤D*r^n → x+y≤(C+D)*r^n+(6000013/12000028:ℝ)"
+    },
+    {
+      "name": "sample_B_11_6999989",
+      "branch": "B",
+      "shape": 11,
+      "n": 6999989,
+      "label": 46,
+      "statement": "∀ (x y C D r:ℝ)(n:ℕ), x≤C*r^n → y≤D*r^n → x+y≤(C+D)*r^n+(6999990/13999982:ℝ)"
+    }
+  ],
+  "heldout": [
+    {
+      "name": "holdout_A_0_7000001",
+      "branch": "A",
+      "shape": 0,
+      "n": 7000001,
+      "label": 18,
+      "statement": "∀ e : ℝ, 0<e → (∀ i, 0<AM mass i → AM mass i≤(7000002/14000006:ℝ) → e * AM mass i * (1-AM mass i)≤AF flow i) → Rate mass flow (7000002/14000006:ℝ) (e*(1-(7000002/14000006:ℝ)))"
+    },
+    {
+      "name": "holdout_A_0_7000014",
+      "branch": "A",
+      "shape": 0,
+      "n": 7000014,
+      "label": 18,
+      "statement": "∀ e : ℝ, 0<e → (∀ i, 0<AM mass i → AM mass i≤(7000015/14000032:ℝ) → e * AM mass i * (1-AM mass i)≤AF flow i) → Rate mass flow (7000015/14000032:ℝ) (e*(1-(7000015/14000032:ℝ)))"
+    },
+    {
+      "name": "holdout_A_1_7000101",
+      "branch": "A",
+      "shape": 1,
+      "n": 7000101,
+      "label": 18,
+      "statement": "∀ e : ℝ, 0<e → (∀ i, 0<AM mass i → AM mass i≤(7000102/14000206:ℝ) → (1-AM mass i)*e*AM mass i≤AF flow i) → Rate mass flow (7000102/14000206:ℝ) (e*(1-(7000102/14000206:ℝ)))"
+    },
+    {
+      "name": "holdout_A_1_7000114",
+      "branch": "A",
+      "shape": 1,
+      "n": 7000114,
+      "label": 18,
+      "statement": "∀ e : ℝ, 0<e → (∀ i, 0<AM mass i → AM mass i≤(7000115/14000232:ℝ) → (1-AM mass i)*e*AM mass i≤AF flow i) → Rate mass flow (7000115/14000232:ℝ) (e*(1-(7000115/14000232:ℝ)))"
+    },
+    {
+      "name": "holdout_A_2_7000201",
+      "branch": "A",
+      "shape": 2,
+      "n": 7000201,
+      "label": 18,
+      "statement": "∀ e : ℝ, 0<e → (∀ i, 0<AM mass i → AM mass i≤(7000202/14000406:ℝ) → e*(AM mass i-(AM mass i)^2)≤AF flow i) → Rate mass flow (7000202/14000406:ℝ) (e*(1-(7000202/14000406:ℝ)))"
+    },
+    {
+      "name": "holdout_A_2_7000214",
+      "branch": "A",
+      "shape": 2,
+      "n": 7000214,
+      "label": 18,
+      "statement": "∀ e : ℝ, 0<e → (∀ i, 0<AM mass i → AM mass i≤(7000215/14000432:ℝ) → e*(AM mass i-(AM mass i)^2)≤AF flow i) → Rate mass flow (7000215/14000432:ℝ) (e*(1-(7000215/14000432:ℝ)))"
+    },
+    {
+      "name": "holdout_A_3_7000301",
+      "branch": "A",
+      "shape": 3,
+      "n": 7000301,
+      "label": 19,
+      "statement": "∀ c d : ℝ, d<c → Rate mass ref (7000302/14000606:ℝ) c → (∀ i, 0<AM mass i → AM mass i≤(7000302/14000606:ℝ) → AF ref i - d*AM mass i ≤ AF flow i) → 0<c-d ∧ Rate mass flow (7000302/14000606:ℝ) (c-d)"
+    },
+    {
+      "name": "holdout_A_3_7000314",
+      "branch": "A",
+      "shape": 3,
+      "n": 7000314,
+      "label": 19,
+      "statement": "∀ c d : ℝ, d<c → Rate mass ref (7000315/14000632:ℝ) c → (∀ i, 0<AM mass i → AM mass i≤(7000315/14000632:ℝ) → AF ref i - d*AM mass i ≤ AF flow i) → 0<c-d ∧ Rate mass flow (7000315/14000632:ℝ) (c-d)"
+    },
+    {
+      "name": "holdout_A_4_7000401",
+      "branch": "A",
+      "shape": 4,
+      "n": 7000401,
+      "label": 19,
+      "statement": "∀ c d : ℝ, d<c → Rate mass ref (7000402/14000806:ℝ) c → (∀ i, 0<AM mass i → AM mass i≤(7000402/14000806:ℝ) → AF ref i ≤ AF flow i + d*AM mass i) → 0<c-d ∧ Rate mass flow (7000402/14000806:ℝ) (c-d)"
+    },
+    {
+      "name": "holdout_A_4_7000414",
+      "branch": "A",
+      "shape": 4,
+      "n": 7000414,
+      "label": 19,
+      "statement": "∀ c d : ℝ, d<c → Rate mass ref (7000415/14000832:ℝ) c → (∀ i, 0<AM mass i → AM mass i≤(7000415/14000832:ℝ) → AF ref i ≤ AF flow i + d*AM mass i) → 0<c-d ∧ Rate mass flow (7000415/14000832:ℝ) (c-d)"
+    },
+    {
+      "name": "holdout_A_5_7000501",
+      "branch": "A",
+      "shape": 5,
+      "n": 7000501,
+      "label": 19,
+      "statement": "∀ c d : ℝ, d<c → Rate mass ref (7000502/14001006:ℝ) c → (∀ i, 0<AM mass i → AM mass i≤(7000502/14001006:ℝ) → AF flow i + d*AM mass i ≥ AF ref i) → 0<c-d ∧ Rate mass flow (7000502/14001006:ℝ) (c-d)"
+    },
+    {
+      "name": "holdout_A_5_7000514",
+      "branch": "A",
+      "shape": 5,
+      "n": 7000514,
+      "label": 19,
+      "statement": "∀ c d : ℝ, d<c → Rate mass ref (7000515/14001032:ℝ) c → (∀ i, 0<AM mass i → AM mass i≤(7000515/14001032:ℝ) → AF flow i + d*AM mass i ≥ AF ref i) → 0<c-d ∧ Rate mass flow (7000515/14001032:ℝ) (c-d)"
+    },
+    {
+      "name": "holdout_A_6_7000601",
+      "branch": "A",
+      "shape": 6,
+      "n": 7000601,
+      "label": 20,
+      "statement": "∀ (c:ℝ)(i:I), 0<AM mass i → AM mass i≤(7000602/14001206:ℝ) → AF flow i<c*AM mass i → ¬ Rate mass flow (7000602/14001206:ℝ) c"
+    },
+    {
+      "name": "holdout_A_6_7000614",
+      "branch": "A",
+      "shape": 6,
+      "n": 7000614,
+      "label": 20,
+      "statement": "∀ (c:ℝ)(i:I), 0<AM mass i → AM mass i≤(7000615/14001232:ℝ) → AF flow i<c*AM mass i → ¬ Rate mass flow (7000615/14001232:ℝ) c"
+    },
+    {
+      "name": "holdout_A_7_7000701",
+      "branch": "A",
+      "shape": 7,
+      "n": 7000701,
+      "label": 20,
+      "statement": "∀ (c:ℝ)(i:I), 0<AM mass i → AM mass i≤(7000702/14001406:ℝ) → c*AM mass i>AF flow i → ¬ Rate mass flow (7000702/14001406:ℝ) c"
+    },
+    {
+      "name": "holdout_A_7_7000714",
+      "branch": "A",
+      "shape": 7,
+      "n": 7000714,
+      "label": 20,
+      "statement": "∀ (c:ℝ)(i:I), 0<AM mass i → AM mass i≤(7000715/14001432:ℝ) → c*AM mass i>AF flow i → ¬ Rate mass flow (7000715/14001432:ℝ) c"
+    },
+    {
+      "name": "holdout_A_8_7000801",
+      "branch": "A",
+      "shape": 8,
+      "n": 7000801,
+      "label": 21,
+      "statement": "∀ (c:ℝ)(i:I), 0<AM mass i → AM mass i≤(7000802/14001606:ℝ) → AF flow i / AM mass i<c → ¬ Rate mass flow (7000802/14001606:ℝ) c"
+    },
+    {
+      "name": "holdout_A_8_7000814",
+      "branch": "A",
+      "shape": 8,
+      "n": 7000814,
+      "label": 21,
+      "statement": "∀ (c:ℝ)(i:I), 0<AM mass i → AM mass i≤(7000815/14001632:ℝ) → AF flow i / AM mass i<c → ¬ Rate mass flow (7000815/14001632:ℝ) c"
+    },
+    {
+      "name": "holdout_A_9_7000901",
+      "branch": "A",
+      "shape": 9,
+      "n": 7000901,
+      "label": 22,
+      "statement": "∀ (c:ℝ)(i:I), 0<c → 0<AM mass i → AM mass i≤(7000902/14001806:ℝ) → AF flow i=0 → ¬ Rate mass flow (7000902/14001806:ℝ) c"
+    },
+    {
+      "name": "holdout_A_9_7000914",
+      "branch": "A",
+      "shape": 9,
+      "n": 7000914,
+      "label": 22,
+      "statement": "∀ (c:ℝ)(i:I), 0<c → 0<AM mass i → AM mass i≤(7000915/14001832:ℝ) → AF flow i=0 → ¬ Rate mass flow (7000915/14001832:ℝ) c"
+    },
+    {
+      "name": "holdout_A_10_7001001",
+      "branch": "A",
+      "shape": 10,
+      "n": 7001001,
+      "label": 23,
+      "statement": "∀ c d:ℝ, d≤c → Rate mass flow (7001002/14002006:ℝ) c → Rate mass flow (7001002/14002006:ℝ) d"
+    },
+    {
+      "name": "holdout_A_10_7001014",
+      "branch": "A",
+      "shape": 10,
+      "n": 7001014,
+      "label": 23,
+      "statement": "∀ c d:ℝ, d≤c → Rate mass flow (7001015/14002032:ℝ) c → Rate mass flow (7001015/14002032:ℝ) d"
+    },
+    {
+      "name": "holdout_A_11_7001101",
+      "branch": "A",
+      "shape": 11,
+      "n": 7001101,
+      "label": 24,
+      "statement": "∀ (c:ℝ)(i:I), 0<AM mass i → AM mass i≤(7001102/14002206:ℝ) → Rate mass flow (7001102/14002206:ℝ) c → c≤AF flow i / AM mass i"
+    },
+    {
+      "name": "holdout_A_11_7001114",
+      "branch": "A",
+      "shape": 11,
+      "n": 7001114,
+      "label": 24,
+      "statement": "∀ (c:ℝ)(i:I), 0<AM mass i → AM mass i≤(7001115/14002232:ℝ) → Rate mass flow (7001115/14002232:ℝ) c → c≤AF flow i / AM mass i"
+    },
+    {
+      "name": "holdout_A_12_7001201",
+      "branch": "A",
+      "shape": 12,
+      "n": 7001201,
+      "label": 25,
+      "statement": "∀ (V W Q c d E:ℝ), V=W+Q → 0≤Q → 0≤d → d<c → c*V+(7001202/70012030000:ℝ)≤E+d*W+(7001202/70012030000:ℝ) → 0<c-d ∧ (c-d)*V≤E"
+    },
+    {
+      "name": "holdout_A_12_7001214",
+      "branch": "A",
+      "shape": 12,
+      "n": 7001214,
+      "label": 25,
+      "statement": "∀ (V W Q c d E:ℝ), V=W+Q → 0≤Q → 0≤d → d<c → c*V+(7001215/70012160000:ℝ)≤E+d*W+(7001215/70012160000:ℝ) → 0<c-d ∧ (c-d)*V≤E"
+    },
+    {
+      "name": "holdout_A_13_7001301",
+      "branch": "A",
+      "shape": 13,
+      "n": 7001301,
+      "label": 26,
+      "statement": "∀ v u:ℝ, v≤(1+(7001302/14002606:ℝ))*u → u≤(1+(7001302/14002606:ℝ))*v → u+v≤(1+(1+(7001302/14002606:ℝ)))*min u v"
+    },
+    {
+      "name": "holdout_A_13_7001314",
+      "branch": "A",
+      "shape": 13,
+      "n": 7001314,
+      "label": 26,
+      "statement": "∀ v u:ℝ, v≤(1+(7001315/14002632:ℝ))*u → u≤(1+(7001315/14002632:ℝ))*v → u+v≤(1+(1+(7001315/14002632:ℝ)))*min u v"
+    },
+    {
+      "name": "holdout_A_14_7001401",
+      "branch": "A",
+      "shape": 14,
+      "n": 7001401,
+      "label": 27,
+      "statement": "∀ (s:ℝ)(v u:Fin 7001402→ℝ), s≤∑ z,v z → s≤∑ z,u z → (∀ z,v z≤(1+(7001402/14002806:ℝ))*u z) → (∀ z,u z≤(1+(7001402/14002806:ℝ))*v z) → 2*s≤(1+(1+(7001402/14002806:ℝ)))*(∑ z,min (u z) (v z))"
+    },
+    {
+      "name": "holdout_A_14_7001414",
+      "branch": "A",
+      "shape": 14,
+      "n": 7001414,
+      "label": 27,
+      "statement": "∀ (s:ℝ)(v u:Fin 7001415→ℝ), s≤∑ z,v z → s≤∑ z,u z → (∀ z,v z≤(1+(7001415/14002832:ℝ))*u z) → (∀ z,u z≤(1+(7001415/14002832:ℝ))*v z) → 2*s≤(1+(1+(7001415/14002832:ℝ)))*(∑ z,min (u z) (v z))"
+    },
+    {
+      "name": "holdout_A_15_7001501",
+      "branch": "A",
+      "shape": 15,
+      "n": 7001501,
+      "label": 28,
+      "statement": "∀ (z:Fin 7001502)(m:Fin 7001502→ℝ), (∑ j,m j)=0 → (∀ j,0≤m j) → m z=0"
+    },
+    {
+      "name": "holdout_A_15_7001514",
+      "branch": "A",
+      "shape": 15,
+      "n": 7001514,
+      "label": 28,
+      "statement": "∀ (z:Fin 7001515)(m:Fin 7001515→ℝ), (∑ j,m j)=0 → (∀ j,0≤m j) → m z=0"
+    },
+    {
+      "name": "holdout_A_16_7001601",
+      "branch": "A",
+      "shape": 16,
+      "n": 7001601,
+      "label": 29,
+      "statement": "∀ cap mass total payload:ℝ, 0≤mass → 0≤cap → 0<(7001602/14003206:ℝ) → (7001602/14003206:ℝ)≤total → payload≤cap → mass*(payload/total)≤mass*(cap/(7001602/14003206:ℝ))"
+    },
+    {
+      "name": "holdout_A_16_7001614",
+      "branch": "A",
+      "shape": 16,
+      "n": 7001614,
+      "label": 29,
+      "statement": "∀ cap mass total payload:ℝ, 0≤mass → 0≤cap → 0<(7001615/14003232:ℝ) → (7001615/14003232:ℝ)≤total → payload≤cap → mass*(payload/total)≤mass*(cap/(7001615/14003232:ℝ))"
+    },
+    {
+      "name": "holdout_A_17_7001701",
+      "branch": "A",
+      "shape": 17,
+      "n": 7001701,
+      "label": 30,
+      "statement": "∀ (load weight budget:Fin 7001702→ℝ), (∀ e,0≤weight e) → (∀ e,load e≤(1+(7001702/14003406:ℝ))*budget e) → (∑ e,weight e*load e)≤(1+(7001702/14003406:ℝ))*(∑ e,weight e*budget e)"
+    },
+    {
+      "name": "holdout_A_17_7001714",
+      "branch": "A",
+      "shape": 17,
+      "n": 7001714,
+      "label": 30,
+      "statement": "∀ (load weight budget:Fin 7001715→ℝ), (∀ e,0≤weight e) → (∀ e,load e≤(1+(7001715/14003432:ℝ))*budget e) → (∑ e,weight e*load e)≤(1+(7001715/14003432:ℝ))*(∑ e,weight e*budget e)"
+    },
+    {
+      "name": "holdout_A_18_7001801",
+      "branch": "A",
+      "shape": 18,
+      "n": 7001801,
+      "label": 31,
+      "statement": "∀ (r m l w:Fin 7001802→ℝ), (∀ z,0≤w z) → (∑ z,w z*(l z-r z)^2)≤2*(∑ z,w z*((l z-m z)^2+(m z-r z)^2))"
+    },
+    {
+      "name": "holdout_A_18_7001814",
+      "branch": "A",
+      "shape": 18,
+      "n": 7001814,
+      "label": 31,
+      "statement": "∀ (r m l w:Fin 7001815→ℝ), (∀ z,0≤w z) → (∑ z,w z*(l z-r z)^2)≤2*(∑ z,w z*((l z-m z)^2+(m z-r z)^2))"
+    },
+    {
+      "name": "holdout_A_19_7001901",
+      "branch": "A",
+      "shape": 19,
+      "n": 7001901,
+      "label": 32,
+      "statement": "∀ (i:I)(G:Finset I), 0≤(7001902/14003806:ℝ) → ENNReal.ofReal (7001902/14003806:ℝ) * π (C.cell i) ≤ ∫⁻ x in C.cell i, K x (NeoWilsonDoobEscape.cellUnion C G) ∂π → (7001902/14003806:ℝ)≤∑ j ∈ G,C.projected K i j"
+    },
+    {
+      "name": "holdout_A_19_7001914",
+      "branch": "A",
+      "shape": 19,
+      "n": 7001914,
+      "label": 32,
+      "statement": "∀ (i:I)(G:Finset I), 0≤(7001915/14003832:ℝ) → ENNReal.ofReal (7001915/14003832:ℝ) * π (C.cell i) ≤ ∫⁻ x in C.cell i, K x (NeoWilsonDoobEscape.cellUnion C G) ∂π → (7001915/14003832:ℝ)≤∑ j ∈ G,C.projected K i j"
+    },
+    {
+      "name": "holdout_A_20_7002001",
+      "branch": "A",
+      "shape": 20,
+      "n": 7002001,
+      "label": 33,
+      "statement": "∀ (i:I)(G:Finset I), 0≤(7002002/14004006:ℝ) → (∀ᵐ x ∂π.restrict (C.cell i), ENNReal.ofReal (7002002/14004006:ℝ) ≤ K x (NeoWilsonDoobEscape.cellUnion C G)) → (7002002/14004006:ℝ)≤∑ j ∈ G,C.projected K i j"
+    },
+    {
+      "name": "holdout_A_20_7002014",
+      "branch": "A",
+      "shape": 20,
+      "n": 7002014,
+      "label": 33,
+      "statement": "∀ (i:I)(G:Finset I), 0≤(7002015/14004032:ℝ) → (∀ᵐ x ∂π.restrict (C.cell i), ENNReal.ofReal (7002015/14004032:ℝ) ≤ K x (NeoWilsonDoobEscape.cellUnion C G)) → (7002015/14004032:ℝ)≤∑ j ∈ G,C.projected K i j"
+    },
+    {
+      "name": "holdout_A_21_7002101",
+      "branch": "A",
+      "shape": 21,
+      "n": 7002101,
+      "label": 34,
+      "statement": "∀ (f:X→ℝ)(e l:I→ℝ), 0<(7002102/14004206:ℝ) → (∀ i,(7002102/14004206:ℝ)≤l i) → (∀ i,YM.Variance.variance (C.law i) f ≤ (l i)⁻¹*e i) → (7002102/14004206:ℝ)*C.within f≤∑ i,C.mass i*e i"
+    },
+    {
+      "name": "holdout_A_21_7002114",
+      "branch": "A",
+      "shape": 21,
+      "n": 7002114,
+      "label": 34,
+      "statement": "∀ (f:X→ℝ)(e l:I→ℝ), 0<(7002115/14004232:ℝ) → (∀ i,(7002115/14004232:ℝ)≤l i) → (∀ i,YM.Variance.variance (C.law i) f ≤ (l i)⁻¹*e i) → (7002115/14004232:ℝ)*C.within f≤∑ i,C.mass i*e i"
+    },
+    {
+      "name": "holdout_B_0_7100001",
+      "branch": "B",
+      "shape": 0,
+      "n": 7100001,
+      "label": 35,
+      "statement": "∀ w eig r C:ℝ, 0<w+(7100002/14200006:ℝ) → 0≤r → (∀ n:ℕ,(w+(7100002/14200006:ℝ))*eig^n≤C*r^n) → eig≤r"
+    },
+    {
+      "name": "holdout_B_0_7100014",
+      "branch": "B",
+      "shape": 0,
+      "n": 7100014,
+      "label": 35,
+      "statement": "∀ w eig r C:ℝ, 0<w+(7100015/14200032:ℝ) → 0≤r → (∀ n:ℕ,(w+(7100015/14200032:ℝ))*eig^n≤C*r^n) → eig≤r"
+    },
+    {
+      "name": "holdout_B_1_7100101",
+      "branch": "B",
+      "shape": 1,
+      "n": 7100101,
+      "label": 36,
+      "statement": "∀ w eig r C:ℝ, 0<w+(7100102/14200206:ℝ) → 0≤r → (∀ᶠ n:ℕ in atTop,(w+(7100102/14200206:ℝ))*eig^n≤C*r^n) → eig≤r"
+    },
+    {
+      "name": "holdout_B_1_7100114",
+      "branch": "B",
+      "shape": 1,
+      "n": 7100114,
+      "label": 36,
+      "statement": "∀ w eig r C:ℝ, 0<w+(7100115/14200232:ℝ) → 0≤r → (∀ᶠ n:ℕ in atTop,(w+(7100115/14200232:ℝ))*eig^n≤C*r^n) → eig≤r"
+    },
+    {
+      "name": "holdout_B_2_7100201",
+      "branch": "B",
+      "shape": 2,
+      "n": 7100201,
+      "label": 37,
+      "statement": "∀ (w eig:Fin 7100202→ℝ)(r C:ℝ), (∀ i,0≤w i) → (∀ i,0≤eig i) → 0≤r → (∀ n:ℕ,(∑ i,w i*(eig i)^n)≤C*r^n) → ∀ i,0<w i→eig i≤r"
+    },
+    {
+      "name": "holdout_B_2_7100214",
+      "branch": "B",
+      "shape": 2,
+      "n": 7100214,
+      "label": 37,
+      "statement": "∀ (w eig:Fin 7100215→ℝ)(r C:ℝ), (∀ i,0≤w i) → (∀ i,0≤eig i) → 0≤r → (∀ n:ℕ,(∑ i,w i*(eig i)^n)≤C*r^n) → ∀ i,0<w i→eig i≤r"
+    },
+    {
+      "name": "holdout_B_3_7100301",
+      "branch": "B",
+      "shape": 3,
+      "n": 7100301,
+      "label": 38,
+      "statement": "∀ (w eig:Fin 7100302→ℝ)(r:ℝ), (∀ i,0≤w i) → (∀ i,0≤eig i) → 0≤r → (∀ i,0<w i→eig i≤r) → ∀ n:ℕ,(∑ i,w i*(eig i)^n)≤(∑ i,w i)*r^n"
+    },
+    {
+      "name": "holdout_B_3_7100314",
+      "branch": "B",
+      "shape": 3,
+      "n": 7100314,
+      "label": 38,
+      "statement": "∀ (w eig:Fin 7100315→ℝ)(r:ℝ), (∀ i,0≤w i) → (∀ i,0≤eig i) → 0≤r → (∀ i,0<w i→eig i≤r) → ∀ n:ℕ,(∑ i,w i*(eig i)^n)≤(∑ i,w i)*r^n"
+    },
+    {
+      "name": "holdout_B_4_7100401",
+      "branch": "B",
+      "shape": 4,
+      "n": 7100401,
+      "label": 39,
+      "statement": "∀ (w eig:Fin 7100402→ℝ)(r:ℝ), (∀ i,0≤w i) → (∀ i,0≤eig i) → 0≤r → ((∃ C:ℝ,∀ n:ℕ,(∑ i,w i*(eig i)^n)≤C*r^n) ↔ (∀ i,0<w i→eig i≤r))"
+    },
+    {
+      "name": "holdout_B_4_7100414",
+      "branch": "B",
+      "shape": 4,
+      "n": 7100414,
+      "label": 39,
+      "statement": "∀ (w eig:Fin 7100415→ℝ)(r:ℝ), (∀ i,0≤w i) → (∀ i,0≤eig i) → 0≤r → ((∃ C:ℝ,∀ n:ℕ,(∑ i,w i*(eig i)^n)≤C*r^n) ↔ (∀ i,0<w i→eig i≤r))"
+    },
+    {
+      "name": "holdout_B_5_7100501",
+      "branch": "B",
+      "shape": 5,
+      "n": 7100501,
+      "label": 40,
+      "statement": "∀ (w E:Fin 7100502→ℝ)(a m:ℝ), 0<a → (∀ i,0≤w i) → ((∃ C:ℝ,∀ n:ℕ,(∑ i,w i*Real.exp ((n:ℝ)*(-(2*a*E i))))≤C*Real.exp ((n:ℝ)*(-(2*a*m)))) ↔ (∀ i,0<w i→m≤E i))"
+    },
+    {
+      "name": "holdout_B_5_7100514",
+      "branch": "B",
+      "shape": 5,
+      "n": 7100514,
+      "label": 40,
+      "statement": "∀ (w E:Fin 7100515→ℝ)(a m:ℝ), 0<a → (∀ i,0≤w i) → ((∃ C:ℝ,∀ n:ℕ,(∑ i,w i*Real.exp ((n:ℝ)*(-(2*a*E i))))≤C*Real.exp ((n:ℝ)*(-(2*a*m)))) ↔ (∀ i,0<w i→m≤E i))"
+    },
+    {
+      "name": "holdout_B_6_7100601",
+      "branch": "B",
+      "shape": 6,
+      "n": 7100601,
+      "label": 41,
+      "statement": "∀ a b C:ℝ, 0≤a → a<1 → 0≤b → (1-a)*C≤b+(7100602/14201206:ℝ) → C≤(b+(7100602/14201206:ℝ))/(1-a)"
+    },
+    {
+      "name": "holdout_B_6_7100614",
+      "branch": "B",
+      "shape": 6,
+      "n": 7100614,
+      "label": 41,
+      "statement": "∀ a b C:ℝ, 0≤a → a<1 → 0≤b → (1-a)*C≤b+(7100615/14201232:ℝ) → C≤(b+(7100615/14201232:ℝ))/(1-a)"
+    },
+    {
+      "name": "holdout_B_7_7100701",
+      "branch": "B",
+      "shape": 7,
+      "n": 7100701,
+      "label": 42,
+      "statement": "∀ a b:ℝ, 0≤a → 0≤b → a≤(7100702/14201406:ℝ) → b<1 → a*b<1"
+    },
+    {
+      "name": "holdout_B_7_7100714",
+      "branch": "B",
+      "shape": 7,
+      "n": 7100714,
+      "label": 42,
+      "statement": "∀ a b:ℝ, 0≤a → 0≤b → a≤(7100715/14201432:ℝ) → b<1 → a*b<1"
+    },
+    {
+      "name": "holdout_B_8_7100801",
+      "branch": "B",
+      "shape": 8,
+      "n": 7100801,
+      "label": 43,
+      "statement": "∀ a m h:ℝ, 0<a → m+(7100802/14201606:ℝ)≤h → Real.exp (-(2*a*h))≤Real.exp (-(2*a*(m+(7100802/14201606:ℝ))))"
+    },
+    {
+      "name": "holdout_B_8_7100814",
+      "branch": "B",
+      "shape": 8,
+      "n": 7100814,
+      "label": 43,
+      "statement": "∀ a m h:ℝ, 0<a → m+(7100815/14201632:ℝ)≤h → Real.exp (-(2*a*h))≤Real.exp (-(2*a*(m+(7100815/14201632:ℝ))))"
+    },
+    {
+      "name": "holdout_B_9_7100901",
+      "branch": "B",
+      "shape": 9,
+      "n": 7100901,
+      "label": 44,
+      "statement": "∀ l e:ℝ, 0<l → 0≤e → e<l/(l+18+(7100902/14201806:ℝ)) → 0<(1-e)*l-(18+(7100902/14201806:ℝ))*e"
+    },
+    {
+      "name": "holdout_B_9_7100914",
+      "branch": "B",
+      "shape": 9,
+      "n": 7100914,
+      "label": 44,
+      "statement": "∀ l e:ℝ, 0<l → 0≤e → e<l/(l+18+(7100915/14201832:ℝ)) → 0<(1-e)*l-(18+(7100915/14201832:ℝ))*e"
+    },
+    {
+      "name": "holdout_B_10_7101001",
+      "branch": "B",
+      "shape": 10,
+      "n": 7101001,
+      "label": 45,
+      "statement": "∀ p α s k:ℝ, p≤α*s+(1-α) → α*s≤k → 0≤(7101002/14202006:ℝ) → p-1+α≤k+(7101002/14202006:ℝ)"
+    },
+    {
+      "name": "holdout_B_10_7101014",
+      "branch": "B",
+      "shape": 10,
+      "n": 7101014,
+      "label": 45,
+      "statement": "∀ p α s k:ℝ, p≤α*s+(1-α) → α*s≤k → 0≤(7101015/14202032:ℝ) → p-1+α≤k+(7101015/14202032:ℝ)"
+    },
+    {
+      "name": "holdout_B_11_7101101",
+      "branch": "B",
+      "shape": 11,
+      "n": 7101101,
+      "label": 46,
+      "statement": "∀ (x y C D r:ℝ)(n:ℕ), x≤C*r^n → y≤D*r^n → x+y≤(C+D)*r^n+(7101102/14202206:ℝ)"
+    },
+    {
+      "name": "holdout_B_11_7101114",
+      "branch": "B",
+      "shape": 11,
+      "n": 7101114,
+      "label": 46,
+      "statement": "∀ (x y C D r:ℝ)(n:ℕ), x≤C*r^n → y≤D*r^n → x+y≤(C+D)*r^n+(7101115/14202232:ℝ)"
+    }
+  ],
+  "source_checkpoint": "aae83dab00a3525d58d9f335a72d91790cd33e5ebdf206472ed0b0569f95ffc4",
+  "initial_weights_sha256": "e8cea199fa9d647cdf6aa5acc8b195a2a04523da41b1bba5e0e20d319b538407",
+  "local_source_sha256": [
+    "c52d5170244d21f7a6744fc01f5ba9ef7b3ba5cf88f4fbc740c6b3db16df5e8d",
+    "a384ca17949522e833deef34ac8a295bea31ee4f02532117b81fac702b04ee1e",
+    "43e5fb69f51df0600d3868b7888d3f9fb7629aeef7697f2da9b193d17a39f4f3"
+  ],
+  "ranges": {
+    "A": [
+      5000001,
+      6000000
+    ],
+    "B": [
+      6000001,
+      7000000
+    ]
+  },
+  "scope": "two independent bounded action-selector forks, one million conditional variants each; no physical proof or independent million agents"
+}

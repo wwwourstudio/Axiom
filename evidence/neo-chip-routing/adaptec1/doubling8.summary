@@ -1,0 +1,21 @@
+branch=0 policy=0 evaluations=215000 pair_evaluations=0 pair_accepted=0 accepted=1764 unchanged=57716 pruned=21291 changed_nets=4639 total_overflow=417408 max_overflow=42 wirelength=7479470 disconnected_nets=0
+branch=1 policy=1 evaluations=215000 pair_evaluations=0 pair_accepted=0 accepted=572 unchanged=132098 pruned=17823 changed_nets=3352 total_overflow=418776 max_overflow=42 wirelength=7471304 disconnected_nets=0
+branch=2 policy=2 evaluations=215000 pair_evaluations=0 pair_accepted=0 accepted=433 unchanged=66812 pruned=17685 changed_nets=3238 total_overflow=419670 max_overflow=42 wirelength=7469894 disconnected_nets=0
+branch=3 policy=3 evaluations=215000 pair_evaluations=38700 pair_accepted=7206 accepted=7480 unchanged=55919 pruned=34800 changed_nets=6389 total_overflow=368304 max_overflow=44 wirelength=7459989 disconnected_nets=0
+branch=4 policy=4 evaluations=215000 pair_evaluations=0 pair_accepted=0 accepted=1704 unchanged=29014 pruned=21322 changed_nets=4579 total_overflow=417484 max_overflow=42 wirelength=7478596 disconnected_nets=0
+branch=5 policy=5 evaluations=215000 pair_evaluations=0 pair_accepted=0 accepted=553 unchanged=66120 pruned=17696 changed_nets=3338 total_overflow=419106 max_overflow=42 wirelength=7471440 disconnected_nets=0
+branch=6 policy=6 evaluations=215000 pair_evaluations=0 pair_accepted=0 accepted=378 unchanged=67230 pruned=17427 changed_nets=3230 total_overflow=420330 max_overflow=42 wirelength=7470110 disconnected_nets=0
+branch=7 policy=7 evaluations=215000 pair_evaluations=86000 pair_accepted=15946 accepted=16110 unchanged=40555 pruned=56196 changed_nets=10125 total_overflow=324670 max_overflow=44 wirelength=7470305 disconnected_nets=0
+winner=7 score=324670,44,7470305
+merge_branch=3 evaluated=4521 accepted=617 total_overflow=322734 max_overflow=44
+merge_branch=0 evaluated=2977 accepted=895 total_overflow=320250 max_overflow=44
+merge_branch=4 evaluated=2872 accepted=592 total_overflow=318866 max_overflow=44
+merge_branch=1 evaluated=1678 accepted=55 total_overflow=318490 max_overflow=44
+merge_branch=5 evaluated=1646 accepted=32 total_overflow=318280 max_overflow=44
+merge_branch=2 evaluated=1546 accepted=20 total_overflow=318152 max_overflow=44
+merge_branch=6 evaluated=1564 accepted=38 total_overflow=317960 max_overflow=44
+branches=8 evaluations=2000000 pair_evaluations=229978 pair_accepted=33109 merge_evaluations=16804 merge_accepted=2249 refill_evaluations=263196 refill_accepted=10015 final_pruned=25117 total_overflow=277444 max_overflow=44 wirelength=7504429 disconnected_nets=0 overflowed_nets=63135 overloaded_edges=57622 zero_capacity_edges_used=122
+
+real	1m44.130s
+user	2m42.987s
+sys	0m1.554s

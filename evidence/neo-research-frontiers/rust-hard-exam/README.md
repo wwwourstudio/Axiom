@@ -1,0 +1,2 @@
+Author: Uncle Ted.
+Frozen 10-label Rust specialist after 700 lesson cases. Twelve fresh task groups, real rustc 1.85.1 native compiled test executable. Four extended familiar-skill groups passed (weighted graph, exact extreme median, merge, Fibonacci boundary), eight new algorithms failed. No training or repair during this exam. Deliberately raw finite-grammar selector had no abstention gate; failures define future curricula. No general coding competence or autonomous code generation claim.

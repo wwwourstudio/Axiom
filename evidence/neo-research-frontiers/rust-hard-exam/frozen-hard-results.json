@@ -1,0 +1,267 @@
+{
+  "rows": [
+    {
+      "id": 0,
+      "expected": "graph_extended",
+      "q": "Find a minimum-weight path through an undirected network with multiple intermediate nodes.",
+      "cases": [
+        [
+          "A,F|A-B=3 B-C=2 C-D=4 D-F=1 A-F=20 A-E=5 E-F=7",
+          "A-B-C-D-F:10"
+        ],
+        [
+          "P,Z|P-Q=3 X-Z=4",
+          "none"
+        ],
+        [
+          "S,S|",
+          "S:0"
+        ]
+      ],
+      "chosen": "graph",
+      "score": 3.332950988603528,
+      "margin": 1.0052258820004596,
+      "code": "fn solve(input:&str)->String { use std::cmp::Reverse; use std::collections::{BTreeMap,BTreeSet,BinaryHeap}; let (endpoints,edges)=input.split_once('|').unwrap_or((\"A,C\",input)); let Some((start,end))=endpoints.split_once(',') else{return \"invalid\".into()}; let mut adj=BTreeMap::<String,Vec<(String,u64)>>::new(); for e in edges.split_whitespace(){let Some((uv,w))=e.split_once('=') else{return \"invalid\".into()};let Some((u,v))=uv.split_once('-') else{return \"invalid\".into()};let Ok(w)=w.parse::<u64>() else{return \"invalid\".into()};adj.entry(u.into()).or_default().push((v.into(),w));adj.entry(v.into()).or_default().push((u.into(),w));} let mut heap=BinaryHeap::new();heap.push(Reverse((0u64,vec![start.to_string()])));let mut seen=BTreeSet::new();while let Some(Reverse((cost,path)))=heap.pop(){let u=path.last().unwrap();if !seen.insert(u.clone()){continue}if u==end{return format!(\"{}:{cost}\",path.join(\"-\"))}for(v,w)in adj.get(u).into_iter().flatten(){if !seen.contains(v){if let Some(next)=cost.checked_add(*w){let mut p=path.clone();p.push(v.clone());heap.push(Reverse((next,p)));}}}} \"none\".into() }"
+    },
+    {
+      "id": 1,
+      "expected": "median_extremes",
+      "q": "Find central median, preserving exact half-integer results even for maximum and negative signed integers.",
+      "cases": [
+        [
+          "9223372036854775806 9223372036854775807",
+          "9223372036854775806.5"
+        ],
+        [
+          "-3 -2",
+          "-2.5"
+        ],
+        [
+          "-9223372036854775808 9223372036854775807",
+          "-0.5"
+        ]
+      ],
+      "chosen": "median",
+      "score": 2.800927580341067,
+      "margin": 0.8116293708692544,
+      "code": "fn solve(input: &str) -> String { let mut v:Vec<i64>=input.split_whitespace().map(|x|x.parse().unwrap()).collect(); v.sort_unstable(); let n=v.len(); if n==0{return \"none\".into()} if n%2==1 {v[n/2].to_string()} else {let z=v[n/2-1] as i128+v[n/2] as i128; if z%2==0 {(z/2).to_string()} else {format!(\"{}{}.5\",if z<0{\"-\"}else{\"\"},z.abs()/2)}} }"
+    },
+    {
+      "id": 2,
+      "expected": "merge_extreme",
+      "q": "Merge two presorted signed integer streams retaining every duplicate; support an empty stream.",
+      "cases": [
+        [
+          "-9 -1 -1 7|-8 -1 6",
+          "-9 -8 -1 -1 -1 6 7"
+        ],
+        [
+          "|1 2 2",
+          "1 2 2"
+        ],
+        [
+          "|",
+          ""
+        ]
+      ],
+      "chosen": "merge",
+      "score": 5.719606782616473,
+      "margin": 2.8247088652931795,
+      "code": "fn solve(input:&str)->String {let (left,right)=input.split_once('|').unwrap_or((input,\"\"));let parse=|s:&str|s.split_whitespace().map(str::parse::<i64>).collect::<Result<Vec<_>,_>>(); let (Ok(a),Ok(b))=(parse(left),parse(right))else{return \"invalid\".into()};if !a.windows(2).all(|w|w[0]<=w[1])||!b.windows(2).all(|w|w[0]<=w[1]){return \"invalid\".into()}let(mut i,mut j)=(0,0);let mut out=Vec::new();while i<a.len()&&j<b.len(){if a[i]<=b[j]{out.push(a[i]);i+=1}else{out.push(b[j]);j+=1}}out.extend_from_slice(&a[i..]);out.extend_from_slice(&b[j..]);out.iter().map(i64::to_string).collect::<Vec<_>>().join(\" \")}"
+    },
+    {
+      "id": 3,
+      "expected": "fib_limit",
+      "q": "Generate the first requested terms of Fibonacci and handle zero and out-of-range requests.",
+      "cases": [
+        [
+          "0",
+          ""
+        ],
+        [
+          "10",
+          "0 1 1 2 3 5 8 13 21 34"
+        ],
+        [
+          "101",
+          "invalid"
+        ]
+      ],
+      "chosen": "fib",
+      "score": 4.2293249037022465,
+      "margin": 2.9862568952623896,
+      "code": "fn solve(input:&str)->String{let Ok(n)=input.trim().parse::<usize>()else{return \"invalid\".into()};if n>100{return \"invalid\".into()}let(mut a,mut b)=(0u128,1u128);let mut out=Vec::new();for _ in 0..n{out.push(a.to_string());let Some(c)=a.checked_add(b)else{return \"invalid\".into()};a=b;b=c;}out.join(\" \")}"
+    },
+    {
+      "id": 4,
+      "expected": "topological",
+      "q": "Given a directed acyclic dependency graph, return a deterministic topological order; reject cycles.",
+      "cases": [
+        [
+          "A>B A>C B>D C>D",
+          "A B C D"
+        ],
+        [
+          "B>A A>B",
+          "cycle"
+        ]
+      ],
+      "chosen": "median",
+      "score": 2.4469832350637937,
+      "margin": 0.8255656264800557,
+      "code": "fn solve(input: &str) -> String { let mut v:Vec<i64>=input.split_whitespace().map(|x|x.parse().unwrap()).collect(); v.sort_unstable(); let n=v.len(); if n==0{return \"none\".into()} if n%2==1 {v[n/2].to_string()} else {let z=v[n/2-1] as i128+v[n/2] as i128; if z%2==0 {(z/2).to_string()} else {format!(\"{}{}.5\",if z<0{\"-\"}else{\"\"},z.abs()/2)}} }"
+    },
+    {
+      "id": 5,
+      "expected": "balanced",
+      "q": "Validate matching nested parentheses, square brackets, and braces.",
+      "cases": [
+        [
+          "([{}])",
+          "true"
+        ],
+        [
+          "([)]",
+          "false"
+        ],
+        [
+          "",
+          "true"
+        ]
+      ],
+      "chosen": "merge",
+      "score": 2.941039238608445,
+      "margin": 0.6364544369308667,
+      "code": "fn solve(input:&str)->String {let (left,right)=input.split_once('|').unwrap_or((input,\"\"));let parse=|s:&str|s.split_whitespace().map(str::parse::<i64>).collect::<Result<Vec<_>,_>>(); let (Ok(a),Ok(b))=(parse(left),parse(right))else{return \"invalid\".into()};if !a.windows(2).all(|w|w[0]<=w[1])||!b.windows(2).all(|w|w[0]<=w[1]){return \"invalid\".into()}let(mut i,mut j)=(0,0);let mut out=Vec::new();while i<a.len()&&j<b.len(){if a[i]<=b[j]{out.push(a[i]);i+=1}else{out.push(b[j]);j+=1}}out.extend_from_slice(&a[i..]);out.extend_from_slice(&b[j..]);out.iter().map(i64::to_string).collect::<Vec<_>>().join(\" \")}"
+    },
+    {
+      "id": 6,
+      "expected": "lru",
+      "q": "Implement a least-recently-used cache with capacity 2, get and put commands, returning get outputs.",
+      "cases": [
+        [
+          "put a 1;put b 2;get a;put c 3;get b;get c",
+          "1 none 3"
+        ]
+      ],
+      "chosen": "unique",
+      "score": 2.893154447760226,
+      "margin": 0.40089542850758386,
+      "code": "fn solve(input: &str) -> String { use std::collections::BTreeSet; let xs: BTreeSet<i64> = input.split_whitespace().map(|x| x.parse().unwrap()).collect(); xs.iter().map(|x|x.to_string()).collect::<Vec<_>>().join(\" \") }"
+    },
+    {
+      "id": 7,
+      "expected": "longest",
+      "q": "Compute length of longest substring with no repeated characters.",
+      "cases": [
+        [
+          "abcabcbb",
+          "3"
+        ],
+        [
+          "bbbbb",
+          "1"
+        ],
+        [
+          "",
+          "0"
+        ]
+      ],
+      "chosen": "graph",
+      "score": 2.1824093432584335,
+      "margin": 0.6810851966719051,
+      "code": "fn solve(input:&str)->String { use std::cmp::Reverse; use std::collections::{BTreeMap,BTreeSet,BinaryHeap}; let (endpoints,edges)=input.split_once('|').unwrap_or((\"A,C\",input)); let Some((start,end))=endpoints.split_once(',') else{return \"invalid\".into()}; let mut adj=BTreeMap::<String,Vec<(String,u64)>>::new(); for e in edges.split_whitespace(){let Some((uv,w))=e.split_once('=') else{return \"invalid\".into()};let Some((u,v))=uv.split_once('-') else{return \"invalid\".into()};let Ok(w)=w.parse::<u64>() else{return \"invalid\".into()};adj.entry(u.into()).or_default().push((v.into(),w));adj.entry(v.into()).or_default().push((u.into(),w));} let mut heap=BinaryHeap::new();heap.push(Reverse((0u64,vec![start.to_string()])));let mut seen=BTreeSet::new();while let Some(Reverse((cost,path)))=heap.pop(){let u=path.last().unwrap();if !seen.insert(u.clone()){continue}if u==end{return format!(\"{}:{cost}\",path.join(\"-\"))}for(v,w)in adj.get(u).into_iter().flatten(){if !seen.contains(v){if let Some(next)=cost.checked_add(*w){let mut p=path.clone();p.push(v.clone());heap.push(Reverse((next,p)));}}}} \"none\".into() }"
+    },
+    {
+      "id": 8,
+      "expected": "two_sum",
+      "q": "Return zero-based indices for two numbers adding to the target.",
+      "cases": [
+        [
+          "9|2 7 11 15",
+          "0 1"
+        ],
+        [
+          "6|3 3",
+          "0 1"
+        ],
+        [
+          "4|1 2",
+          "none"
+        ]
+      ],
+      "chosen": "median",
+      "score": 2.3106791314481234,
+      "margin": 0.5320601474309357,
+      "code": "fn solve(input: &str) -> String { let mut v:Vec<i64>=input.split_whitespace().map(|x|x.parse().unwrap()).collect(); v.sort_unstable(); let n=v.len(); if n==0{return \"none\".into()} if n%2==1 {v[n/2].to_string()} else {let z=v[n/2-1] as i128+v[n/2] as i128; if z%2==0 {(z/2).to_string()} else {format!(\"{}{}.5\",if z<0{\"-\"}else{\"\"},z.abs()/2)}} }"
+    },
+    {
+      "id": 9,
+      "expected": "rle",
+      "q": "Run-length encode consecutive character sequences.",
+      "cases": [
+        [
+          "aaabbcaaaa",
+          "a3b2c1a4"
+        ],
+        [
+          "",
+          ""
+        ]
+      ],
+      "chosen": "palindrome",
+      "score": 1.2948048846795515,
+      "margin": 0.10336039153741483,
+      "code": "fn solve(input: &str) -> String { (input.chars().eq(input.chars().rev())).to_string() }"
+    },
+    {
+      "id": 10,
+      "expected": "intervals",
+      "q": "Merge overlapping inclusive intervals and output the combined intervals.",
+      "cases": [
+        [
+          "1-3 2-6 8-10 9-12",
+          "1-6 8-12"
+        ],
+        [
+          "1-2 4-5",
+          "1-2 4-5"
+        ]
+      ],
+      "chosen": "merge",
+      "score": 3.1694012961629348,
+      "margin": 0.897208208409229,
+      "code": "fn solve(input:&str)->String {let (left,right)=input.split_once('|').unwrap_or((input,\"\"));let parse=|s:&str|s.split_whitespace().map(str::parse::<i64>).collect::<Result<Vec<_>,_>>(); let (Ok(a),Ok(b))=(parse(left),parse(right))else{return \"invalid\".into()};if !a.windows(2).all(|w|w[0]<=w[1])||!b.windows(2).all(|w|w[0]<=w[1]){return \"invalid\".into()}let(mut i,mut j)=(0,0);let mut out=Vec::new();while i<a.len()&&j<b.len(){if a[i]<=b[j]{out.push(a[i]);i+=1}else{out.push(b[j]);j+=1}}out.extend_from_slice(&a[i..]);out.extend_from_slice(&b[j..]);out.iter().map(i64::to_string).collect::<Vec<_>>().join(\" \")}"
+    },
+    {
+      "id": 11,
+      "expected": "edit_distance",
+      "q": "Compute Levenshtein distance between two strings with insertion deletion substitution.",
+      "cases": [
+        [
+          "kitten|sitting",
+          "3"
+        ],
+        [
+          "|abc",
+          "3"
+        ],
+        [
+          "same|same",
+          "0"
+        ]
+      ],
+      "chosen": "merge",
+      "score": 2.275092281813042,
+      "margin": 0.04931870687713502,
+      "code": "fn solve(input:&str)->String {let (left,right)=input.split_once('|').unwrap_or((input,\"\"));let parse=|s:&str|s.split_whitespace().map(str::parse::<i64>).collect::<Result<Vec<_>,_>>(); let (Ok(a),Ok(b))=(parse(left),parse(right))else{return \"invalid\".into()};if !a.windows(2).all(|w|w[0]<=w[1])||!b.windows(2).all(|w|w[0]<=w[1]){return \"invalid\".into()}let(mut i,mut j)=(0,0);let mut out=Vec::new();while i<a.len()&&j<b.len(){if a[i]<=b[j]{out.push(a[i]);i+=1}else{out.push(b[j]);j+=1}}out.extend_from_slice(&a[i..]);out.extend_from_slice(&b[j..]);out.iter().map(i64::to_string).collect::<Vec<_>>().join(\" \")}"
+    }
+  ],
+  "compiler": {
+    "chunk_id": "0debb9",
+    "wall_time_seconds": 0.423968224,
+    "exit_code": 101,
+    "original_token_count": 610,
+    "output": "\nrunning 12 tests\ntest hard0::case_check ... ok\ntest hard10::case_check ... FAILED\ntest hard11::case_check ... FAILED\ntest hard1::case_check ... ok\ntest hard2::case_check ... ok\ntest hard3::case_check ... ok\ntest hard4::case_check ... FAILED\ntest hard5::case_check ... FAILED\ntest hard6::case_check ... FAILED\ntest hard7::case_check ... FAILED\ntest hard8::case_check ... FAILED\ntest hard9::case_check ... FAILED\n\nfailures:\n\n---- hard10::case_check stdout ----\n\nthread 'hard10::case_check' panicked at /workspace/shared/neo-rust-hard/FrozenHardExam.rs:38:25:\nassertion `left == right` failed\n  left: \"invalid\"\n right: \"1-6 8-12\"\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n\n---- hard11::case_check stdout ----\n\nthread 'hard11::case_check' panicked at /workspace/shared/neo-rust-hard/FrozenHardExam.rs:41:25:\nassertion `left == right` failed\n  left: \"invalid\"\n right: \"3\"\n\n---- hard4::case_check stdout ----\n\nthread 'hard4::case_check' panicked at /workspace/shared/neo-rust-hard/FrozenHardExam.rs:17:106:\ncalled `Result::unwrap()` on an `Err` value: ParseIntError { kind: InvalidDigit }\n\n---- hard5::case_check stdout ----\n\nthread 'hard5::case_check' panicked at /workspace/shared/neo-rust-hard/FrozenHardExam.rs:21:25:\nassertion `left == right` failed\n  left: \"invalid\"\n right: \"true\"\n\n---- hard6::case_check stdout ----\n\nthread 'hard6::case_check' panicked at /workspace/shared/neo-rust-hard/FrozenHardExam.rs:24:144:\ncalled `Result::unwrap()` on an `Err` value: ParseIntError { kind: InvalidDigit }\n\n---- hard7::case_check stdout ----\n\nthread 'hard7::case_check' panicked at /workspace/shared/neo-rust-hard/FrozenHardExam.rs:27:25:\nassertion `left == right` failed\n  left: \"invalid\"\n right: \"3\"\n\n---- hard8::case_check stdout ----\n\nthread 'hard8::case_check' panicked at /workspace/shared/neo-rust-hard/FrozenHardExam.rs:30:106:\ncalled `Result::unwrap()` on an `Err` value: ParseIntError { kind: InvalidDigit }\n\n---- hard9::case_check stdout ----\n\nthread 'hard9::case_check' panicked at /workspace/shared/neo-rust-hard/FrozenHardExam.rs:35:25:\nassertion `left == right` failed\n  left: \"false\"\n right: \"a3b2c1a4\"\n\n\nfailures:\n    hard10::case_check\n    hard11::case_check\n    hard4::case_check\n    hard5::case_check\n    hard6::case_check\n    hard7::case_check\n    hard8::case_check\n    hard9::case_check\n\ntest result: FAILED. 4 passed; 8 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s\n\n"
+  }
+}

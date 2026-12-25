@@ -1,0 +1,1003 @@
+{
+  "author": "Uncle Ted.",
+  "source_sample_sha": "58b97a3a9e57a8d243e0a82e45209551ea2c0c64563aeb376d0ae39173f4f894",
+  "archived_schema_count": 54,
+  "base_worker_checkpoint_sha": "aae83dab00a3525d58d9f335a72d91790cd33e5ebdf206472ed0b0569f95ffc4",
+  "original_teacher_unchanged": true,
+  "registered_actions": [
+    "weaken",
+    "minorization",
+    "relative",
+    "obstruction",
+    "normalization",
+    "absorption",
+    "quantified_weaken",
+    "quantified_minorization",
+    "quantified_relative",
+    "quantified_obstruction",
+    "quantified_normalization",
+    "twohop",
+    "finite_sum",
+    "mediator_ratio",
+    "spectral_power",
+    "spectral_eigenweight_sum",
+    "multiscale_relative",
+    "dirichlet_covariance_transfer"
+  ],
+  "state_definition": "18 separate archived-calibration cross-entropy losses (known previously accepted action), not physical theorem skill or new native validity",
+  "calibration_ids": [
+    "schema_0_2",
+    "schema_1_2",
+    "schema_2_2",
+    "schema_3_2",
+    "schema_4_2",
+    "schema_5_2",
+    "schema_6_2",
+    "schema_7_2",
+    "schema_8_2",
+    "schema_9_2",
+    "schema_10_2",
+    "schema_11_2",
+    "schema_12_2",
+    "schema_13_2",
+    "schema_14_2",
+    "schema_15_2",
+    "schema_16_2",
+    "schema_17_2"
+  ],
+  "practice_ids": [
+    "schema_0_0",
+    "schema_0_1",
+    "schema_1_0",
+    "schema_1_1",
+    "schema_2_0",
+    "schema_2_1",
+    "schema_3_0",
+    "schema_3_1",
+    "schema_4_0",
+    "schema_4_1",
+    "schema_5_0",
+    "schema_5_1",
+    "schema_6_0",
+    "schema_6_1",
+    "schema_7_0",
+    "schema_7_1",
+    "schema_8_0",
+    "schema_8_1",
+    "schema_9_0",
+    "schema_9_1",
+    "schema_10_0",
+    "schema_10_1",
+    "schema_11_0",
+    "schema_11_1",
+    "schema_12_0",
+    "schema_12_1",
+    "schema_13_0",
+    "schema_13_1",
+    "schema_14_0",
+    "schema_14_1",
+    "schema_15_0",
+    "schema_15_1",
+    "schema_16_0",
+    "schema_16_1",
+    "schema_17_0",
+    "schema_17_1"
+  ],
+  "episode_seed_boundaries": {
+    "train": [
+      17000,
+      17001,
+      17002,
+      17003,
+      17004,
+      17005,
+      17006,
+      17007,
+      17008,
+      17009,
+      17010,
+      17011,
+      17012,
+      17013,
+      17014,
+      17015,
+      17016,
+      17017,
+      17018,
+      17019,
+      17020,
+      17021,
+      17022,
+      17023,
+      17024,
+      17025,
+      17026,
+      17027,
+      17028,
+      17029,
+      17030,
+      17031,
+      17032,
+      17033,
+      17034,
+      17035
+    ],
+    "validation": [
+      18000,
+      18001,
+      18002,
+      18003,
+      18004,
+      18005,
+      18006,
+      18007
+    ],
+    "test": [
+      19000,
+      19001,
+      19002,
+      19003,
+      19004,
+      19005,
+      19006,
+      19007
+    ]
+  },
+  "base_known_match": 18,
+  "base_mean_loss": 0.18065164449366095,
+  "metrics": {
+    "train_transitions": 432,
+    "validation_transitions": 96,
+    "heldout_episode_transitions": 96,
+    "init_val_mae": 0.028112195309230408,
+    "best_epoch": 179,
+    "best_val_mae": 0.009153824898437317,
+    "test_identity_mae": 0.032903440363792794,
+    "test_per_action_mean_mae": 0.009447421932008971,
+    "test_ridge_mae": 0.003231635437426052,
+    "test_learned_mae": 0.010452198736740513,
+    "test_learned_rmse": 0.029112901644854514,
+    "model_parameters": 1474
+  },
+  "machine_trials": [
+    {
+      "seed": 20070,
+      "directive": {
+        "action_id": 6,
+        "family": "quantified_weaken",
+        "scores": [
+          {
+            "action_id": 6,
+            "family": "quantified_weaken",
+            "predicted_mean_next_loss": 0.22888479333690018
+          },
+          {
+            "action_id": 17,
+            "family": "dirichlet_covariance_transfer",
+            "predicted_mean_next_loss": 0.23073800919954143
+          },
+          {
+            "action_id": 0,
+            "family": "weaken",
+            "predicted_mean_next_loss": 0.23078944209961472
+          },
+          {
+            "action_id": 2,
+            "family": "relative",
+            "predicted_mean_next_loss": 0.2310872900623376
+          },
+          {
+            "action_id": 5,
+            "family": "absorption",
+            "predicted_mean_next_loss": 0.23164840336467651
+          },
+          {
+            "action_id": 3,
+            "family": "obstruction",
+            "predicted_mean_next_loss": 0.2316784038228873
+          },
+          {
+            "action_id": 13,
+            "family": "mediator_ratio",
+            "predicted_mean_next_loss": 0.23210171262222198
+          },
+          {
+            "action_id": 12,
+            "family": "finite_sum",
+            "predicted_mean_next_loss": 0.2321371413147115
+          },
+          {
+            "action_id": 11,
+            "family": "twohop",
+            "predicted_mean_next_loss": 0.2329673140392801
+          },
+          {
+            "action_id": 1,
+            "family": "minorization",
+            "predicted_mean_next_loss": 0.23369738317798017
+          },
+          {
+            "action_id": 14,
+            "family": "spectral_power",
+            "predicted_mean_next_loss": 0.23382865269705017
+          },
+          {
+            "action_id": 15,
+            "family": "spectral_eigenweight_sum",
+            "predicted_mean_next_loss": 0.2340303754107366
+          },
+          {
+            "action_id": 16,
+            "family": "multiscale_relative",
+            "predicted_mean_next_loss": 0.23485169413760498
+          },
+          {
+            "action_id": 4,
+            "family": "normalization",
+            "predicted_mean_next_loss": 0.23737798181461026
+          },
+          {
+            "action_id": 7,
+            "family": "quantified_minorization",
+            "predicted_mean_next_loss": 0.23745939957531048
+          },
+          {
+            "action_id": 8,
+            "family": "quantified_relative",
+            "predicted_mean_next_loss": 0.24262083660905961
+          },
+          {
+            "action_id": 9,
+            "family": "quantified_obstruction",
+            "predicted_mean_next_loss": 0.26232166469460133
+          },
+          {
+            "action_id": 10,
+            "family": "quantified_normalization",
+            "predicted_mean_next_loss": 0.2707904040896168
+          }
+        ],
+        "state": [
+          0.10320588312086225,
+          0.25225820296961154,
+          0.06267619032512829,
+          0.09199141157476842,
+          0.44337186797340267,
+          0.14254999233575283,
+          0.1713362574604048,
+          0.5054501252978644,
+          0.4841240747802294,
+          0.101080274625534,
+          1.2674960284665646,
+          0.054795955878535044,
+          0.05773679732031724,
+          0.040964509179875624,
+          0.054817595634191134,
+          0.08740764446749408,
+          0.11889758398223133,
+          0.10293712521952758
+        ],
+        "selected_training_ids": [
+          "schema_6_0",
+          "schema_6_1"
+        ],
+        "warmup_action_ids": [
+          13,
+          0,
+          3,
+          9,
+          2,
+          14
+        ]
+      },
+      "before_mean_loss": 0.23017208447846085,
+      "actual_next_state": [
+        0.10893332033934279,
+        0.2544407089057338,
+        0.06666036672193942,
+        0.0914160708425624,
+        0.44498694851800774,
+        0.14560279017005195,
+        0.07736657357836033,
+        0.5028255298227906,
+        0.5959898199489988,
+        0.10730122096031151,
+        1.304314969020269,
+        0.056167506244813536,
+        0.05699494998266561,
+        0.04102460416844932,
+        0.054359847768358296,
+        0.08560402089434704,
+        0.11765037145790276,
+        0.10488710078850036
+      ],
+      "actual_next_mean_loss": 0.23425148445185584,
+      "oracle_action": 4,
+      "oracle_mean_loss": 0.22778455360932076,
+      "oracle_all_action_means": [
+        0.23647483669306593,
+        0.22988641064630524,
+        0.23177215994676428,
+        0.23725498585417448,
+        0.22778455360932076,
+        0.2302866894459084,
+        0.23425148445185584,
+        0.22822378509750788,
+        0.23948319523214134,
+        0.2723205850060187,
+        0.2508513386994756,
+        0.22880278128760448,
+        0.23062409977997086,
+        0.2295182856978822,
+        0.2296962621921136,
+        0.22937773788922275,
+        0.2286073015982194,
+        0.22844529587933765
+      ],
+      "regret": 0.006466930842535079,
+      "before_known_match": 17,
+      "after_known_match": 17,
+      "actual_worker_sha_before": "d135ac445a8d12f1d6097795eba2bea9f816576e9d3aafecf65b589068268cc6",
+      "actual_worker_sha_after": "e7ed79f0119f213d6ef88ede241baf1010bab572497961b86e3c2d1ffee04e45",
+      "native_request": {
+        "goal": "\u2200 c d : \u211d, d \u2264 c \u2192 Rate mass flow (3020072 / 6040146 : \u211d) c \u2192 Rate mass flow (3020072 / 6040146 : \u211d) d",
+        "worker_ranking": [
+          {
+            "action_id": 6,
+            "family": "quantified_weaken",
+            "score": 5.619881267268683
+          },
+          {
+            "action_id": 8,
+            "family": "quantified_relative",
+            "score": 1.7455030144389667
+          },
+          {
+            "action_id": 9,
+            "family": "quantified_obstruction",
+            "score": 1.337461905173125
+          },
+          {
+            "action_id": 10,
+            "family": "quantified_normalization",
+            "score": 1.1724629996133782
+          },
+          {
+            "action_id": 7,
+            "family": "quantified_minorization",
+            "score": 0.5523794688316204
+          },
+          {
+            "action_id": 2,
+            "family": "relative",
+            "score": 0.32991512499730646
+          },
+          {
+            "action_id": 0,
+            "family": "weaken",
+            "score": 0.2966202245260058
+          },
+          {
+            "action_id": 5,
+            "family": "absorption",
+            "score": -0.4034576637364345
+          },
+          {
+            "action_id": 17,
+            "family": "dirichlet_covariance_transfer",
+            "score": -0.4601009321990006
+          },
+          {
+            "action_id": 1,
+            "family": "minorization",
+            "score": -0.681905838033285
+          },
+          {
+            "action_id": 3,
+            "family": "obstruction",
+            "score": -0.7562336051740522
+          },
+          {
+            "action_id": 4,
+            "family": "normalization",
+            "score": -0.7837974114010894
+          },
+          {
+            "action_id": 14,
+            "family": "spectral_power",
+            "score": -0.9706841064373705
+          },
+          {
+            "action_id": 11,
+            "family": "twohop",
+            "score": -1.0276591244194917
+          },
+          {
+            "action_id": 13,
+            "family": "mediator_ratio",
+            "score": -1.1340439886583764
+          },
+          {
+            "action_id": 16,
+            "family": "multiscale_relative",
+            "score": -1.1933989405342567
+          },
+          {
+            "action_id": 12,
+            "family": "finite_sum",
+            "score": -1.4152455692529733
+          },
+          {
+            "action_id": 15,
+            "family": "spectral_eigenweight_sum",
+            "score": -2.1198852667596126
+          }
+        ],
+        "selected_action_id": 6,
+        "selected_tactic": "intro c d hd hc i hm hh; exact (mul_le_mul_of_nonneg_right hd hm.le).trans (hc i hm hh)",
+        "source_sha256": "7a4fdf737acab4fcaaae64e9c7a24a8cd2d1f0a30a69193221fc2c76510bdb57",
+        "status": "unverified-new-request"
+      }
+    },
+    {
+      "seed": 20071,
+      "directive": {
+        "action_id": 17,
+        "family": "dirichlet_covariance_transfer",
+        "scores": [
+          {
+            "action_id": 17,
+            "family": "dirichlet_covariance_transfer",
+            "predicted_mean_next_loss": 0.2096912114068453
+          },
+          {
+            "action_id": 0,
+            "family": "weaken",
+            "predicted_mean_next_loss": 0.20975070966259082
+          },
+          {
+            "action_id": 5,
+            "family": "absorption",
+            "predicted_mean_next_loss": 0.21033199057548999
+          },
+          {
+            "action_id": 2,
+            "family": "relative",
+            "predicted_mean_next_loss": 0.21057690045125918
+          },
+          {
+            "action_id": 6,
+            "family": "quantified_weaken",
+            "predicted_mean_next_loss": 0.21072754957871243
+          },
+          {
+            "action_id": 3,
+            "family": "obstruction",
+            "predicted_mean_next_loss": 0.21132584684179703
+          },
+          {
+            "action_id": 13,
+            "family": "mediator_ratio",
+            "predicted_mean_next_loss": 0.21152013674499826
+          },
+          {
+            "action_id": 12,
+            "family": "finite_sum",
+            "predicted_mean_next_loss": 0.21171564050098515
+          },
+          {
+            "action_id": 15,
+            "family": "spectral_eigenweight_sum",
+            "predicted_mean_next_loss": 0.2119257947487079
+          },
+          {
+            "action_id": 1,
+            "family": "minorization",
+            "predicted_mean_next_loss": 0.21192996509249967
+          },
+          {
+            "action_id": 16,
+            "family": "multiscale_relative",
+            "predicted_mean_next_loss": 0.2120062850751002
+          },
+          {
+            "action_id": 11,
+            "family": "twohop",
+            "predicted_mean_next_loss": 0.2121940674183367
+          },
+          {
+            "action_id": 4,
+            "family": "normalization",
+            "predicted_mean_next_loss": 0.21281291851115855
+          },
+          {
+            "action_id": 14,
+            "family": "spectral_power",
+            "predicted_mean_next_loss": 0.21349438563493744
+          },
+          {
+            "action_id": 7,
+            "family": "quantified_minorization",
+            "predicted_mean_next_loss": 0.21907710533592964
+          },
+          {
+            "action_id": 8,
+            "family": "quantified_relative",
+            "predicted_mean_next_loss": 0.22342670913526452
+          },
+          {
+            "action_id": 9,
+            "family": "quantified_obstruction",
+            "predicted_mean_next_loss": 0.24517067461201292
+          },
+          {
+            "action_id": 10,
+            "family": "quantified_normalization",
+            "predicted_mean_next_loss": 0.2553357916216627
+          }
+        ],
+        "state": [
+          0.23561452703663333,
+          0.2643099496991728,
+          0.1417734300066901,
+          0.0858267686536835,
+          0.24961932918287077,
+          0.07490686414715177,
+          0.17599087484507595,
+          0.2677406397118807,
+          0.14172703317544327,
+          0.5911303178137165,
+          1.0132503960330361,
+          0.0552994699026412,
+          0.06998224151535562,
+          0.05503115836291314,
+          0.08416512547937886,
+          0.0841910632077287,
+          0.11631159113106507,
+          0.12585400602533414
+        ],
+        "selected_training_ids": [
+          "schema_17_0",
+          "schema_17_1"
+        ],
+        "warmup_action_ids": [
+          7,
+          6,
+          4,
+          8,
+          3,
+          5
+        ]
+      },
+      "before_mean_loss": 0.2129291547738762,
+      "actual_next_state": [
+        0.23582554731588626,
+        0.26448613690238454,
+        0.1402472437835594,
+        0.08623211827646847,
+        0.253757780851125,
+        0.09402349240821137,
+        0.1759160240126422,
+        0.2720744783827475,
+        0.1445759573838007,
+        0.587843415856654,
+        1.009634510213027,
+        0.05687012094610812,
+        0.06999769650029594,
+        0.054554767860204814,
+        0.08417556881882857,
+        0.08410076130254512,
+        0.11454895822465183,
+        0.06758986761556546
+      ],
+      "actual_next_mean_loss": 0.21091413592526145,
+      "oracle_action": 2,
+      "oracle_mean_loss": 0.20773053549793452,
+      "oracle_all_action_means": [
+        0.21321277361234525,
+        0.2126789430695566,
+        0.20773053549793452,
+        0.22112986845185034,
+        0.2214526883451661,
+        0.21435463880010203,
+        0.2100306854184564,
+        0.23098265546351693,
+        0.24712855164873876,
+        0.23609549934961802,
+        0.2452877459389869,
+        0.21210311321268904,
+        0.21065778344684283,
+        0.21186009235004438,
+        0.2122089220029957,
+        0.21153702554834597,
+        0.21016900816460937,
+        0.21091413592526145
+      ],
+      "regret": 0.0031836004273269325,
+      "before_known_match": 18,
+      "after_known_match": 18,
+      "actual_worker_sha_before": "135825712a4c107715a1e3b700cfc7286e39a0ae5a1b93d7111834f1b7ff341c",
+      "actual_worker_sha_after": "dafdc97042c31252c7161d569bd9dc819edf9934c3627fa8f05216d0c372e56d",
+      "native_request": {
+        "goal": "\u2200 (V W Q b d R A E : \u211d), V=W+Q \u2192 0\u2264Q \u2192 0\u2264d \u2192 d<b \u2192 b*V + (3020073 / 30200740000 : \u211d) \u2264 R+d*W + (3020073 / 30200740000 : \u211d) \u2192 R\u2264A*E \u2192 (b-d)*V\u2264A*E",
+        "worker_ranking": [
+          {
+            "action_id": 17,
+            "family": "dirichlet_covariance_transfer",
+            "score": 5.475754096352305
+          },
+          {
+            "action_id": 5,
+            "family": "absorption",
+            "score": 1.6260174995231724
+          },
+          {
+            "action_id": 8,
+            "family": "quantified_relative",
+            "score": 0.388535860683588
+          },
+          {
+            "action_id": 7,
+            "family": "quantified_minorization",
+            "score": 0.29872420196670435
+          },
+          {
+            "action_id": 4,
+            "family": "normalization",
+            "score": 0.10440760968921259
+          },
+          {
+            "action_id": 6,
+            "family": "quantified_weaken",
+            "score": 0.0019164486074363385
+          },
+          {
+            "action_id": 3,
+            "family": "obstruction",
+            "score": -0.11159905170052253
+          },
+          {
+            "action_id": 0,
+            "family": "weaken",
+            "score": -0.3337143244350641
+          },
+          {
+            "action_id": 1,
+            "family": "minorization",
+            "score": -0.35152141184388097
+          },
+          {
+            "action_id": 10,
+            "family": "quantified_normalization",
+            "score": -0.43660371312240387
+          },
+          {
+            "action_id": 11,
+            "family": "twohop",
+            "score": -0.5149220761326219
+          },
+          {
+            "action_id": 9,
+            "family": "quantified_obstruction",
+            "score": -0.5178726095662278
+          },
+          {
+            "action_id": 14,
+            "family": "spectral_power",
+            "score": -0.6652134244017243
+          },
+          {
+            "action_id": 2,
+            "family": "relative",
+            "score": -0.7895290840745963
+          },
+          {
+            "action_id": 16,
+            "family": "multiscale_relative",
+            "score": -0.8897031346622806
+          },
+          {
+            "action_id": 12,
+            "family": "finite_sum",
+            "score": -0.9977324792535238
+          },
+          {
+            "action_id": 15,
+            "family": "spectral_eigenweight_sum",
+            "score": -1.03650213345481
+          },
+          {
+            "action_id": 13,
+            "family": "mediator_ratio",
+            "score": -1.1769675902813352
+          }
+        ],
+        "selected_action_id": 17,
+        "selected_tactic": "intro V W Q b d R A E hV hQ hd hmargin h1 h2; have hp := mul_nonneg hd hQ; nlinarith",
+        "source_sha256": "4833bbbda3fdc539ba8d940fb5dc7d9116c40e7418f1d0820e4827cb1aeb2142",
+        "status": "unverified-new-request"
+      }
+    },
+    {
+      "seed": 20072,
+      "directive": {
+        "action_id": 6,
+        "family": "quantified_weaken",
+        "scores": [
+          {
+            "action_id": 6,
+            "family": "quantified_weaken",
+            "predicted_mean_next_loss": 0.20335681674571449
+          },
+          {
+            "action_id": 7,
+            "family": "quantified_minorization",
+            "predicted_mean_next_loss": 0.21089968859822317
+          },
+          {
+            "action_id": 17,
+            "family": "dirichlet_covariance_transfer",
+            "predicted_mean_next_loss": 0.21247186022100217
+          },
+          {
+            "action_id": 12,
+            "family": "finite_sum",
+            "predicted_mean_next_loss": 0.2142378111658961
+          },
+          {
+            "action_id": 13,
+            "family": "mediator_ratio",
+            "predicted_mean_next_loss": 0.2149067441660986
+          },
+          {
+            "action_id": 2,
+            "family": "relative",
+            "predicted_mean_next_loss": 0.21510968176528594
+          },
+          {
+            "action_id": 11,
+            "family": "twohop",
+            "predicted_mean_next_loss": 0.21522265698665108
+          },
+          {
+            "action_id": 1,
+            "family": "minorization",
+            "predicted_mean_next_loss": 0.21522301726558693
+          },
+          {
+            "action_id": 14,
+            "family": "spectral_power",
+            "predicted_mean_next_loss": 0.21569380528185988
+          },
+          {
+            "action_id": 15,
+            "family": "spectral_eigenweight_sum",
+            "predicted_mean_next_loss": 0.21601919300315744
+          },
+          {
+            "action_id": 16,
+            "family": "multiscale_relative",
+            "predicted_mean_next_loss": 0.21660627889482142
+          },
+          {
+            "action_id": 0,
+            "family": "weaken",
+            "predicted_mean_next_loss": 0.21728184808398388
+          },
+          {
+            "action_id": 5,
+            "family": "absorption",
+            "predicted_mean_next_loss": 0.21730044088849054
+          },
+          {
+            "action_id": 8,
+            "family": "quantified_relative",
+            "predicted_mean_next_loss": 0.21746945650384306
+          },
+          {
+            "action_id": 4,
+            "family": "normalization",
+            "predicted_mean_next_loss": 0.21958833842912118
+          },
+          {
+            "action_id": 3,
+            "family": "obstruction",
+            "predicted_mean_next_loss": 0.21969830243268781
+          },
+          {
+            "action_id": 9,
+            "family": "quantified_obstruction",
+            "predicted_mean_next_loss": 0.2305647336243658
+          },
+          {
+            "action_id": 10,
+            "family": "quantified_normalization",
+            "predicted_mean_next_loss": 0.25895865808585117
+          }
+        ],
+        "state": [
+          0.18032725851072995,
+          0.19691458191996639,
+          0.06405942753159842,
+          0.17382827792668087,
+          0.25769180244726014,
+          0.13265786580669034,
+          0.2322679737355607,
+          0.11279438815001305,
+          0.748909850250319,
+          1.0117213341435678,
+          0.35653847560373964,
+          0.0501239683613635,
+          0.047398065643040464,
+          0.05309017928932244,
+          0.054964922151211175,
+          0.08514903968848599,
+          0.10432165231698337,
+          0.10851249946463742
+        ],
+        "selected_training_ids": [
+          "schema_6_0",
+          "schema_6_1"
+        ],
+        "warmup_action_ids": [
+          15,
+          10,
+          2,
+          7,
+          12,
+          14
+        ]
+      },
+      "before_mean_loss": 0.22062619794117616,
+      "actual_next_state": [
+        0.18673471010482914,
+        0.19794978878522232,
+        0.06771024697032359,
+        0.17293751315688002,
+        0.2590852733212422,
+        0.1362099534554044,
+        0.08642029768232226,
+        0.12208683531699441,
+        0.8187892737870318,
+        0.9068878236857739,
+        0.4460187176635358,
+        0.05171803409253431,
+        0.04645641680322571,
+        0.052606323581563696,
+        0.054226955779319595,
+        0.08180685740386706,
+        0.1035564611260969,
+        0.10837517605337105
+      ],
+      "actual_next_mean_loss": 0.21664314770941878,
+      "oracle_action": 8,
+      "oracle_mean_loss": 0.21534603931896049,
+      "oracle_all_action_means": [
+        0.22379177798356004,
+        0.22291419001943277,
+        0.22146239736489962,
+        0.22678716796899032,
+        0.22962273876308453,
+        0.22137300793316572,
+        0.21664314770941878,
+        0.2461330590066765,
+        0.21534603931896049,
+        0.22103864663896253,
+        0.28366501250890824,
+        0.2201218990107115,
+        0.22056032719163374,
+        0.21941638165611407,
+        0.2208558561013873,
+        0.21826922501891297,
+        0.22054113698685351,
+        0.21826742508540029
+      ],
+      "regret": 0.0012971083904582958,
+      "before_known_match": 18,
+      "after_known_match": 18,
+      "actual_worker_sha_before": "fca1a3a2ea668267877a3316c817fe3fb29dee50f11b56a2632c3b47fbbc0bb7",
+      "actual_worker_sha_after": "ba22628f52c9a83143f0ac20d395b0cd36643a1a289073121e2641fbcbc95456",
+      "native_request": {
+        "goal": "\u2200 c d : \u211d, d \u2264 c \u2192 Rate mass flow (3020074 / 6040150 : \u211d) c \u2192 Rate mass flow (3020074 / 6040150 : \u211d) d",
+        "worker_ranking": [
+          {
+            "action_id": 6,
+            "family": "quantified_weaken",
+            "score": 5.6841296201148515
+          },
+          {
+            "action_id": 10,
+            "family": "quantified_normalization",
+            "score": 2.1194107890645544
+          },
+          {
+            "action_id": 7,
+            "family": "quantified_minorization",
+            "score": 1.7265112846919513
+          },
+          {
+            "action_id": 8,
+            "family": "quantified_relative",
+            "score": 1.503192739811509
+          },
+          {
+            "action_id": 2,
+            "family": "relative",
+            "score": 0.323130919887199
+          },
+          {
+            "action_id": 0,
+            "family": "weaken",
+            "score": -0.16829615762394834
+          },
+          {
+            "action_id": 9,
+            "family": "quantified_obstruction",
+            "score": -0.3620048924493763
+          },
+          {
+            "action_id": 5,
+            "family": "absorption",
+            "score": -0.3651476996485348
+          },
+          {
+            "action_id": 4,
+            "family": "normalization",
+            "score": -0.44054860028942033
+          },
+          {
+            "action_id": 17,
+            "family": "dirichlet_covariance_transfer",
+            "score": -0.46765352864041254
+          },
+          {
+            "action_id": 1,
+            "family": "minorization",
+            "score": -0.5015588009902732
+          },
+          {
+            "action_id": 14,
+            "family": "spectral_power",
+            "score": -1.0006635726601798
+          },
+          {
+            "action_id": 11,
+            "family": "twohop",
+            "score": -1.0047311558470067
+          },
+          {
+            "action_id": 16,
+            "family": "multiscale_relative",
+            "score": -1.1407706304148169
+          },
+          {
+            "action_id": 12,
+            "family": "finite_sum",
+            "score": -1.1873548950554669
+          },
+          {
+            "action_id": 3,
+            "family": "obstruction",
+            "score": -1.2727880136518865
+          },
+          {
+            "action_id": 13,
+            "family": "mediator_ratio",
+            "score": -1.337172882481437
+          },
+          {
+            "action_id": 15,
+            "family": "spectral_eigenweight_sum",
+            "score": -1.9998729653998606
+          }
+        ],
+        "selected_action_id": 6,
+        "selected_tactic": "intro c d hd hc i hm hh; exact (mul_le_mul_of_nonneg_right hd hm.le).trans (hc i hm hh)",
+        "source_sha256": "422aa3b5176099d21242050a5eff0d9fdd21e3079cb030431f5425a00a83faad",
+        "status": "unverified-new-request"
+      }
+    }
+  ],
+  "adapter_file_sha256": "2a8f70aef766c22f28a4dd1b849c01c63ae4019e3fff6d8a679860f0d45153a0",
+  "scope": "Real local SGD state transitions, new teacher latent prediction adapter trained on exact archive action labels; no final assessment statements used; no claim physical gap, novel reason/proof creativity or generalized teacher. Calibration examples numeric siblings and initial base trained on indexed families; not an unseen theorem exam."
+}

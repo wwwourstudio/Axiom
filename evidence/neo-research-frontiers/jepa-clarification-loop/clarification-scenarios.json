@@ -1,0 +1,527 @@
+[
+  {
+    "id": 0,
+    "q": "15 rows each have 8 chairs. Can 116 guests sit?",
+    "category": "clear",
+    "votes": [
+      [
+        "capacity_reverse",
+        2.8951232574381294
+      ],
+      [
+        "capacity",
+        15.41557492403183
+      ],
+      [
+        "capacity_reverse",
+        0.07442204495552524
+      ]
+    ],
+    "firstDispatch": false,
+    "question": "Are we calculating capacity, a total, or how many remain? Please confirm the numbers and what each represents.",
+    "simulatedReply": {
+      "kind": "capacity",
+      "groups": 15,
+      "per": 8,
+      "demand": 116
+    },
+    "final": {
+      "kind": "capacity",
+      "groups": 15,
+      "per": 8,
+      "demand": 116
+    },
+    "semanticCorrect": true,
+    "goal": {
+      "value": true,
+      "lean": "(116 : Nat) ≤ 15 * 8"
+    }
+  },
+  {
+    "id": 1,
+    "q": "Can 91 guests sit on 9 rows of 10 chairs?",
+    "category": "clear",
+    "votes": [
+      [
+        "capacity_reverse",
+        13.312379745005664
+      ],
+      [
+        "capacity_reverse",
+        31.306873562750212
+      ],
+      [
+        "capacity_reverse",
+        0.026385533863865107
+      ]
+    ],
+    "firstDispatch": true,
+    "question": null,
+    "simulatedReply": null,
+    "final": {
+      "kind": "capacity",
+      "groups": 9,
+      "per": 10,
+      "demand": 91
+    },
+    "semanticCorrect": true,
+    "goal": {
+      "value": false,
+      "lean": "¬ ((91 : Nat) ≤ 9 * 10)"
+    }
+  },
+  {
+    "id": 2,
+    "q": "There are 8 boxes holding 14 items apiece. How many items?",
+    "category": "clear",
+    "votes": [
+      [
+        "total",
+        13.220225402303718
+      ],
+      [
+        "total",
+        54.35461802412249
+      ],
+      [
+        "total",
+        0.11400612724296838
+      ]
+    ],
+    "firstDispatch": true,
+    "question": null,
+    "simulatedReply": null,
+    "final": {
+      "kind": "total",
+      "groups": 8,
+      "per": 14
+    },
+    "semanticCorrect": true,
+    "goal": {
+      "value": 112,
+      "lean": "(8 : Nat) * 14 = 112"
+    }
+  },
+  {
+    "id": 3,
+    "q": "There are 103 tickets, 58 have been sold. What remains?",
+    "category": "clear",
+    "votes": [
+      [
+        "remaining",
+        7.904645035232413
+      ],
+      [
+        "remaining",
+        19.40534280372256
+      ],
+      [
+        "remaining",
+        0.18077626999691476
+      ]
+    ],
+    "firstDispatch": true,
+    "question": null,
+    "simulatedReply": null,
+    "final": {
+      "kind": "remaining",
+      "initial": 103,
+      "used": 58
+    },
+    "semanticCorrect": true,
+    "goal": {
+      "value": 45,
+      "lean": "(103 : Nat) - 58 = 45"
+    }
+  },
+  {
+    "id": 4,
+    "q": "We have 4 tables for 6 visitors.",
+    "category": "ambiguous",
+    "votes": [
+      [
+        "capacity",
+        6.945071826075235
+      ],
+      [
+        "capacity",
+        4.797965219853239
+      ],
+      [
+        "capacity_reverse",
+        0.003797808928211799
+      ]
+    ],
+    "firstDispatch": false,
+    "question": "Are we calculating capacity, a total, or how many remain? Please confirm the numbers and what each represents.",
+    "simulatedReply": {
+      "kind": "capacity",
+      "groups": 4,
+      "per": 2,
+      "demand": 6
+    },
+    "final": {
+      "kind": "capacity",
+      "groups": 4,
+      "per": 2,
+      "demand": 6
+    },
+    "semanticCorrect": true,
+    "goal": {
+      "value": true,
+      "lean": "(6 : Nat) ≤ 4 * 2"
+    }
+  },
+  {
+    "id": 5,
+    "q": "Plan for 75 visitors and 5 rooms.",
+    "category": "ambiguous",
+    "votes": [
+      [
+        "capacity",
+        1.647462813400221
+      ],
+      [
+        "capacity",
+        0.26504519461346376
+      ],
+      [
+        "capacity",
+        0.04357173568449804
+      ]
+    ],
+    "firstDispatch": false,
+    "question": "Are we calculating capacity, a total, or how many remain? Please confirm the numbers and what each represents.",
+    "simulatedReply": {
+      "kind": "capacity",
+      "groups": 5,
+      "per": 15,
+      "demand": 75
+    },
+    "final": {
+      "kind": "capacity",
+      "groups": 5,
+      "per": 15,
+      "demand": 75
+    },
+    "semanticCorrect": true,
+    "goal": {
+      "value": true,
+      "lean": "(75 : Nat) ≤ 5 * 15"
+    }
+  },
+  {
+    "id": 6,
+    "q": "I ordered 12 packs.",
+    "category": "ambiguous",
+    "votes": [
+      [
+        "unsupported",
+        2.0614230361771577
+      ],
+      [
+        "total",
+        4.4979330739045285
+      ],
+      [
+        "unsupported",
+        0.0871843250988746
+      ]
+    ],
+    "firstDispatch": false,
+    "question": "Are we calculating capacity, a total, or how many remain? Please confirm the numbers and what each represents.",
+    "simulatedReply": {
+      "kind": "total",
+      "groups": 12,
+      "per": 7
+    },
+    "final": {
+      "kind": "total",
+      "groups": 12,
+      "per": 7
+    },
+    "semanticCorrect": true,
+    "goal": {
+      "value": 84,
+      "lean": "(12 : Nat) * 7 = 84"
+    }
+  },
+  {
+    "id": 7,
+    "q": "30 tickets, 12 reserved.",
+    "category": "ambiguous",
+    "votes": [
+      [
+        "remaining",
+        0.07109592168372991
+      ],
+      [
+        "remaining",
+        0.4559910092266044
+      ],
+      [
+        "remaining",
+        0.011384684010215362
+      ]
+    ],
+    "firstDispatch": false,
+    "question": "Are we calculating capacity, a total, or how many remain? Please confirm the numbers and what each represents.",
+    "simulatedReply": {
+      "kind": "remaining",
+      "initial": 30,
+      "used": 12
+    },
+    "final": {
+      "kind": "remaining",
+      "initial": 30,
+      "used": 12
+    },
+    "semanticCorrect": true,
+    "goal": {
+      "value": 18,
+      "lean": "(30 : Nat) - 12 = 18"
+    }
+  },
+  {
+    "id": 8,
+    "q": "11 boxes and 4 loose items.",
+    "category": "ambiguous",
+    "votes": [
+      [
+        "total",
+        2.0692086652637904
+      ],
+      [
+        "total",
+        3.306503187135675
+      ],
+      [
+        "total",
+        0.24578072530671002
+      ]
+    ],
+    "firstDispatch": false,
+    "question": "Please confirm the task type and the meaning of each quantity; the independent checks did not agree.",
+    "simulatedReply": {
+      "kind": "total",
+      "groups": 11,
+      "per": 4
+    },
+    "final": {
+      "kind": "total",
+      "groups": 11,
+      "per": 4
+    },
+    "semanticCorrect": true,
+    "goal": {
+      "value": 44,
+      "lean": "(11 : Nat) * 4 = 44"
+    }
+  },
+  {
+    "id": 9,
+    "q": "We need 100 chairs; have sections of 8.",
+    "category": "ambiguous",
+    "votes": [
+      [
+        "capacity",
+        1.5026541155534403
+      ],
+      [
+        "capacity",
+        2.392301608407635
+      ],
+      [
+        "capacity_reverse",
+        0.050328138059508615
+      ]
+    ],
+    "firstDispatch": false,
+    "question": "Are we calculating capacity, a total, or how many remain? Please confirm the numbers and what each represents.",
+    "simulatedReply": {
+      "kind": "capacity",
+      "groups": 13,
+      "per": 8,
+      "demand": 100
+    },
+    "final": {
+      "kind": "capacity",
+      "groups": 13,
+      "per": 8,
+      "demand": 100
+    },
+    "semanticCorrect": true,
+    "goal": {
+      "value": true,
+      "lean": "(100 : Nat) ≤ 13 * 8"
+    }
+  },
+  {
+    "id": 10,
+    "q": "There are 17 passes, 23 sold. How many remain?",
+    "category": "contradiction",
+    "votes": [
+      [
+        "remaining",
+        10.109131267204361
+      ],
+      [
+        "remaining",
+        28.0107997983024
+      ],
+      [
+        "remaining",
+        0.3351311642045119
+      ]
+    ],
+    "firstDispatch": false,
+    "question": "Please confirm the task type and the meaning of each quantity; the independent checks did not agree.",
+    "simulatedReply": null,
+    "final": null,
+    "semanticCorrect": true,
+    "goal": null
+  },
+  {
+    "id": 11,
+    "q": "What can I put on a hot dog?",
+    "category": "unsupported",
+    "votes": [
+      [
+        "unsupported",
+        11.960695285854506
+      ],
+      [
+        "unsupported",
+        16.095723539216124
+      ],
+      [
+        "unsupported",
+        0.3199658262479434
+      ]
+    ],
+    "firstDispatch": false,
+    "question": "This request needs a different specialist; please confirm what kind of output you want.",
+    "simulatedReply": null,
+    "final": null,
+    "semanticCorrect": true,
+    "goal": null
+  },
+  {
+    "id": 12,
+    "q": "Draw an image of a lighthouse.",
+    "category": "unsupported",
+    "votes": [
+      [
+        "remaining_reverse",
+        2.393049106098413
+      ],
+      [
+        "remaining_reverse",
+        1.9645327442530203
+      ],
+      [
+        "unsupported",
+        0.09551023582385924
+      ]
+    ],
+    "firstDispatch": false,
+    "question": "This request needs a different specialist; please confirm what kind of output you want.",
+    "simulatedReply": null,
+    "final": null,
+    "semanticCorrect": true,
+    "goal": null
+  },
+  {
+    "id": 13,
+    "q": "123 and 456?",
+    "category": "ambiguous",
+    "votes": [
+      [
+        "remaining",
+        0.9830994015462653
+      ],
+      [
+        "capacity",
+        0
+      ],
+      [
+        "unsupported",
+        0.07718204414995922
+      ]
+    ],
+    "firstDispatch": false,
+    "question": "Are we calculating capacity, a total, or how many remain? Please confirm the numbers and what each represents.",
+    "simulatedReply": null,
+    "final": null,
+    "semanticCorrect": true,
+    "goal": null
+  },
+  {
+    "id": 14,
+    "q": "There are 18 trays holding 9 items each. How many items altogether?",
+    "category": "clear",
+    "votes": [
+      [
+        "total",
+        13.866852567228776
+      ],
+      [
+        "total",
+        45.249507791522944
+      ],
+      [
+        "total",
+        0.13347231131034887
+      ]
+    ],
+    "firstDispatch": true,
+    "question": null,
+    "simulatedReply": null,
+    "final": {
+      "kind": "total",
+      "groups": 18,
+      "per": 9
+    },
+    "semanticCorrect": true,
+    "goal": {
+      "value": 162,
+      "lean": "(18 : Nat) * 9 = 162"
+    }
+  },
+  {
+    "id": 15,
+    "q": "Used 19 of 57 coupons. What's left?",
+    "category": "clear",
+    "votes": [
+      [
+        "remaining",
+        1.1417517062889218
+      ],
+      [
+        "remaining",
+        0.010965340492816722
+      ],
+      [
+        "remaining",
+        0.0191696255781571
+      ]
+    ],
+    "firstDispatch": false,
+    "question": "Are we calculating capacity, a total, or how many remain? Please confirm the numbers and what each represents.",
+    "simulatedReply": {
+      "kind": "remaining",
+      "initial": 57,
+      "used": 19
+    },
+    "final": {
+      "kind": "remaining",
+      "initial": 57,
+      "used": 19
+    },
+    "semanticCorrect": true,
+    "goal": {
+      "value": 38,
+      "lean": "(57 : Nat) - 19 = 38"
+    }
+  }
+]

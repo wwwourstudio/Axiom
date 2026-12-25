@@ -1,0 +1,94 @@
+# Yang–Mills mass gap — bottom-up research dependency ledger
+
+Author: Uncle Ted.  
+Checkpoint: 2026-12-25 UTC. This is a research plan and exact obligation index, not a proof of the Clay problem. A native Lean certificate is a certificate only of its stated hypotheses and conclusion. Analytic derivations, experimental results, and unproved physical estimates have separate statuses.
+
+## Start from the actual target
+
+For each compact simple gauge group, construct a nontrivial four-dimensional continuum quantum Yang–Mills theory satisfying the required axioms and establish a strictly positive finite physical spectral gap above its vacuum. Reference: [Clay Mathematics Institute](https://www.claymath.org/millennium/yang-mills-the-maths-gap/). The Wilson path used below is conditional on an actual tuned sequence and its exact reconstruction; see [conditional archive §§H–M](https://arxiv.org/html/2612.30552v1#A10).
+
+**Two top gates, both OPEN**:
+* G — establish a uniform physical gap for the full, actual cutoff Wilson Hilbert space in the relevant volume/cutoff family, including nontrivial excited states and discarded sectors.
+* C — construct and identify the actual interacting continuum theory from that family; prove the vacuum, time and spectral comparisons needed to transfer G. Correlation decay of a reduced observable need not be sufficient; confinement, lattice positivity, numerical experiments, finite cutoff compactness and conditional implications are not G or C individually.
+
+## 1. Set up the exact finite-cutoff objects
+
+| ID | Leaf obligation | Status and dependency |
+|---|---|---|
+| F01 | Construct lattice graph, site/link orientation, plaquette paths including periodic degeneracies, product Haar reference. | Fixed-cutoff definitions; check exact archive model. |
+| F02 | Establish compact Lie group measure, representation, bounded trace and Haar invariance. | Standard results; local trace proof native in WC. |
+| F03 | Show Wilson action is measurable, bounded at fixed finite lattice, gauge invariant under endpoints; closed holonomy transforms by conjugation. | Native local results in WC/DE; no uniform global oscillation. |
+| F04 | Show Boltzmann density integrable and normalizing constant positive; finite-volume Gibbs/conditional measures. | Local compact normalization native WC; full path law source. |
+| F05 | Show actual transfer kernel positive/selfadjoint on gauge-invariant Hilbert space by reflection positivity; identify top vacuum and normalized physical time. | Existing fixed-cutoff constructive theory, exact model identification required. |
+| F06 | Show physical ground-state transform has stationary law π and reversible row K; derive Q(dx,dy)=π(dx)K(x,dy), Q symmetric. | Source Doob machinery and native row identities DE. |
+| F07 | Identify exact coarse embedding J and P_b=J* T^b J, true physical-time τ=b a_cutoff; do not assume P_{b+c}=P_bP_c. | Existing conditional source; cutoff matching and physical clock must be justified. |
+| F08 | Select a true measurable finite partition of actual coarse state space with positive masses; decide rare cells, gauge and winding sectors. | Native abstract maps; **open** uniform physical partition with all relevant modes. |
+
+## 2. Physical route G-A: projected transport plus within-cell transport
+
+Notation: for reversible K, E(f)=½∫(f(x)-f(y))²Q(dx,dy). For a cut A, p=π(A), flow Q(A,Aᶜ). Work at a fixed positive physical matching scale (not one unrescaled elementary update). Every quantitative lower constant must be uniform over the allowed small cutoffs and spatial volumes.
+
+| ID | Leaf obligation | Status |
+|---|---|---|
+| A01 | Bound single-link action oscillation by 2β times affected-plaquette count. | Native WC; volume-independent at fixed β only. |
+| A02 | Prove four-corner mixed-link action variation ≤4β·number of shared plaquettes. | Native WC (12 declarations). |
+| A03 | Normalize conditional row and compare densities by exp of the mixed oscillation, accounting for common support. | Native WC; bare β→∞ defeats crude global row sum. |
+| A04 | Derive actual blocked log-density interactions and correlated reference contribution; control individual conditional influence c_ij. | **Open.** Distinguish bare law from ground-state/renormalized law. |
+| A05 | Prove strict uniform weighted influence contraction or an alternate block coupling (actual matrices, not postulated). | **Open.** Conditional analytic reductions WC/TC. |
+| A06 | Prove raw conditional bad-region tail at physical resolution and volume/size normalization, not a microscopic exponentially rare good set. | **Open**; finite bare-loop bounds BL are not full-field bounds. |
+| A07 | Prove uniform row-relative ground-state tilt second moment M=E_r Ω²/(E_r Ω)² under true row-normalized reference. | **Open.** Native measure Cauchy–Schwarz comparison RM converts tail to escape if M·tail<1. |
+| A08 | Establish actual stationary controlled region C with π(B)≤δ<1/2, B=Cᶜ; actual conditional B→C escape ≥ε>0. | **Open.** DE gives exact row disintegration; global all-good region can shrink with volume. |
+| A09 | Establish actual controlled-region crossing Q(S,C\S)≥h min(πS,π(C\S)) for all controlled cuts. | **Open.** Weighted block-coupling route is sufficient if A04–A05 verified. |
+| A10 | Combine A08/A09 into uniform projected conductance via true edge masses and cap. | Native MC, 20 declarations, million exact scalar checks: α=h(1−2δ), c≥min(ε,αε/(1+ε−α)) when α≤1. Not proof of A08/A09. |
+| A11 | Define reflected restriction K_i(x,dy)=1_cell(y)K(x,dy)+exit(x)δ_x(dy); probability, reversible stationary conditional π_i. | Row probability and holding-energy identities native; stationary restriction domain check required. |
+| A12 | Establish actual reflected-cell spectral inequality E_i(f)≥λr Var_{π_i}f uniformly for every required cell, including rare cells. | **Open.** Finite native mediator overlap comparison TC yields λr≥α0 r0/4 if actual common row overlap α0 and reference gap r0 hold. Whole-volume Doeblin may fail even on gapped product dynamics. |
+| A13 | Establish exact L² conditional means, total variance W+B, off-diagonal form split and correct normalization. | Source variance machinery and native measured rectangle comparison; real closed-form/domain identification must be verified. |
+| A14 | Prove E_coarse≤3 E_cross+3γW from actual reversible edge measure, γ≤1 the maximal cell exit. | Native finite and general-measure bridges; no artificial bridge margin needed in this exact restriction setting. |
+| A15 | Apply projected Cheeger λc≥c²/2 with correct reversible kernel and normalization; combine E_i + projection via G=min(λc/3, λrλc/(3γ+λc)). | Finite native decomposition; measure-domain extension dependent on A13. **Cannot infer actual λc or λr.** |
+| A16 | Transfer projected/coarse result to full physical field: true complement energy, cross bounds, eliminated-sector coercivity and exact J^*T^bJ clock/normalization at all scales. | **Open** J.33/J.35/H.33/H.39; reduced gap is insufficient. |
+| A17 | Obtain common positive physical full-field rate m, uniform cutoff and volume; show relevant vacuum subspace and spectrum. | **Open**, follows only after A04–A16 as applicable. |
+
+## 3. Alternate physical route G-B: dense gauge-invariant correlations
+
+| ID | Leaf obligation | Status |
+|---|---|---|
+| B01 | Establish finite graph gauge-invariant Wilson/spin-network algebra is dense in the correct quotient Hilbert space; include noncontractible and center-charged winding sectors. | Source theorem and analytic SU2 trace-product specialization CL; do not restrict to a finite elementary-loop list. |
+| B02 | Establish common physical-time exponential covariance rate on this dense span, with observable-dependent finite prefactors; prove all times sufficiently large, not one-time amplitude. | **Open**; native nonnegative spectral-weight rate lemmas WC. |
+| B03 | Construct normalized marked two-source log-cluster expansion of actual full law, with connected histories meeting both insertions, uniform summable coefficients, contact and boundary control. | **Open**; H.19 activity summability alone does not imply mixed-source connected bounds. |
+| B04 | Prove actual coarse-law mixing and conditional covariance of eliminated fine modes. | **Open**; exact total covariance identity HC separates these. |
+| B05 | Show localized conditional observable approximation with exponential spatial error at fixed physical radius, including large-field integrated control. | **Open**; cannot assume unconditioned massive covariance. |
+| B06 | Show exact gauge-fixed high-mode tangent constraint, block zero-mean conditional Gaussian stiffness, nonlinear Hessian/Jacobian corrections, uniform probability and global form/rare-event treatment. | Analytic local HC Hessian and microscopic cap obstruction; exact conditional fiber estimates **open**. |
+| B07 | Derive common covariance exponent by combining B03 or B04–B06 with actual retained mixing; preserve winding/coincidence/normalization conditions. | **Open.** |
+| B08 | Use nonnegative spectral measures, dense vectors, physical time and common m: if ⟨v,T^{2n}v⟩≤C_v exp(−2ma n) eventually, spectral projections above exp(−ma) annihilate dense vectors; get full gap. | Conditional analytic spectral proof CL and native scalar/finite spectral forms WC. B02/B07 are not yet proved. |
+
+A separate finite product countermodel shows single-link influence or fixed local marginals need not control global parity, and a small all-time covariance amplitude alone permits arbitrarily slow positive modes. These are tests against proposed bridges, not counterexamples to Yang–Mills.
+
+## 4. Continuum construction C, independent of the spectral search
+
+Do not collapse fixed-cutoff compactness into continuum existence. The full **52-gate** acceptance map is CT. Critical joins:
+* C01: actual tuned Wilson sequence (coupling/running, units, volume), common physical scale and operator normalization, no arbitrary cutoff path.
+* C02: gauge-invariant Euclidean local composite operator renormalization, separate coincident-point contact distributions, consistency with all test-function insertions, regulator removal.
+* C03: compactness/tightness of actual positive-resolution fields and uniform moments, then separate convergence and compatible full Schwartz extension for unflowed local Schwinger functions.
+* C04: prove continuum Euclidean covariance, symmetry, reflection positivity with correct domain/contact extension, OS growth/regularity, clustering; inherit positivity only through verified convergent tests.
+* C05: gauge identities, local observable algebra, renormalized short-distance/asymptotic-free behavior, required stress tensor/OPE and nontrivial interacting local witness, not merely a trivial vacuum.
+* C06: reconstruct OS physical Hilbert space, vacuum, nonnegative selfadjoint generator, time translations and cyclic dense local test cores; show full physical-time matrix-element convergence and correct vacuum projections.
+* C07: identify actual same cutoff and same continuum test-core limits, positive Gram convergence, common m from G, form recovery/generalized Mosco or true time-semigroup intertwining with onto vacuum-compatible unitary. No arbitrary equal-time embedding or omitted-sector shortcut.
+* C08: transfer positive finite physical spectral lower edge above vacuum, prove nonzero excited vector, all required axioms and nontriviality. Every physical and continuum premise must be proved, not axiomatized away.
+
+## 5. Detailed leaf maps and independently saved evidence
+
+- MC [Mixed-cut conductance](../mixed-cuts): 20 native Lean declarations and reproducible 1,000,000 exact arithmetic checks.
+- WC [Wilson coupling, local density and spectral templates](../wilson-coupling): 12 native local declarations, six native spectral templates; separate analytic conditional coupling and curriculum.
+- DE [Actual Doob escape identities](../doob-escape): 15 native declarations.
+- RM [Row-relative moment and lesson map](../row-moment-lessons): three native tilt comparison declarations; exact missing ground-state moment.
+- TC [Transfer comparison](../../../ym-j18-transfer-comparison): four native mediator/r=2 comparison declarations plus added finite partition and functional-inequality work.
+- BL [Straight thin Wilson path](../../../ym-j18-straight-path-minorization/atomic-lemma-map.md): **27 analytic atomic leaves** and six physical extension gates; cutoff-uniform fixed finite separated bare-loop cut under explicit hypotheses. Not renormalized full field or native certificate.
+- CL [Cyclic loop spectral route](../../../ym-wilson-loop-cyclic-gap): common decay/density, mixed-source criterion, winding obstruction.
+- HC [Conditional high-mode route](../../../ym-conditional-high-mode-gap): **14 + 9 named gates**, local Hessian and obstruction, no assumed continuum mass.
+- CT [Continuum atomic acceptance map](../../../ym-continuum-atomic-map): **52 precise acceptance gates**, dependencies, sources, inherited/conditional/open status.
+- [Million variation training](../million-structural-cuts-v1): 1,000,000 distinct indexed records, 18 structural families, 54/54 sampled native proof checks, 977 actual pooled training updates, eight shards. Fresh held-out 36/36 vs 12/36 before; exact source six 0→1→3 passes (not full gap).
+- Focused 390-example rewrite/witness pilot latest 4/6 original source questions, 26/26 fresh; remaining two routing errors. Existing first-million checkpoint preserved unmodified. Owner requests two new independent one-million-question forks of that checkpoint, disjoint records, actual concurrent execution, then note pooling and unchanged exams. No result claimed until complete.
+
+## Operating rule for atomic training
+
+Create only exercises with explicit theorem schema or statement, valid witness/inputs and a real checker. Variations must test different proof structures, not only change a number that the model ignores. Freeze exact holdouts, count actual checked schemas, separately count indexed cases and actual training updates, preserve failures and training data provenance. A million notes are not a million unique physical lemmas or independent language models. The full gap is only achieved when every required physical and continuum gate is established for the specified theory. Do not promote any unverified assumption to a theorem.

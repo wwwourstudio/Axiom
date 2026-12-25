@@ -1,0 +1,10 @@
+challenger=0 evaluated=3597 accepted=2492 total_overflow=487438 max_overflow=42
+challenger=1 evaluated=3247 accepted=1652 total_overflow=482056 max_overflow=42
+challenger=2 evaluated=2471 accepted=936 total_overflow=479132 max_overflow=42
+deterministic_edges_pruned=95620 total_overflow=457340 max_overflow=42 wirelength=7448476
+pass=1 evaluations=1000000 accepted=9907 overflow=430100 peak=42
+evaluations=1000000 accepted=9907 unchanged_proposals=254053 rejected_before_scoring=376 coarse_lane_prescreens=2261263 heat_corridor_scored=707525 heat_maze_scored=283160 heat_corridor_accepted=174 heat_maze_accepted=4653 total_overflow=430100 max_overflow=42 wirelength=7487562 disconnected_nets=0 overflowed_nets=68331 cleared_nets=4504 newly_overflowed_nets=2288 overloaded_edges=77770 zero_capacity_edges_used=169
+
+real	0m40.121s
+user	0m38.919s
+sys	0m1.172s

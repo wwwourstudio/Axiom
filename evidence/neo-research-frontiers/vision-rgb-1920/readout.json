@@ -1,0 +1,20 @@
+{
+  "resolution": [
+    1920,
+    1920
+  ],
+  "logical_pixel_assignments": 3686400,
+  "rgb_triplets": 3686400,
+  "channels": 3,
+  "rgb_bytes": 11059200,
+  "unique_coordinates": 3686400,
+  "training_scenes": 640,
+  "training_pixel_samples": 655360,
+  "shared_weights": 192,
+  "batch_size": 65536,
+  "heldout_coordinate_samples": 10000,
+  "validation_mae_rgb_255": 0.22444723546504974,
+  "png_sha256": "33a2b8ed8401310c473661916e6aff25dae7896d3627855bac4c502476a4593d",
+  "wall_seconds": 2.8244800410002426,
+  "note": "native coordinate-conditioned learned RGB palette field; no raster upscaling, no independent full reasoning agents, geometric teacher domain only."
+}

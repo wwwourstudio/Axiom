@@ -1,0 +1,116 @@
+[
+  {
+    "L": 2,
+    "beta": 2.3,
+    "time_extent": 4,
+    "spatial_extent": 8,
+    "samples_per_chain": 150,
+    "plaquette_mean_by_chain": [
+      0.6221344133333333,
+      0.6231282
+    ],
+    "internal_vmf_rejection_sampler_acceptance_by_chain": [
+      0.960281,
+      0.959991
+    ],
+    "covariance_strata": {
+      "2": {
+        "pairs_per_configuration": 576,
+        "covariance": 0.046753283398484294,
+        "mean": 0.046753283398484294,
+        "batch_sd": 0.011154821972031291,
+        "halfwidth_t9_descriptive": 0.007979124546385108,
+        "n_batches": 10
+      },
+      "4": {
+        "pairs_per_configuration": 1440,
+        "covariance": 0.004112427733757573,
+        "mean": 0.004112427733757572,
+        "batch_sd": 0.009358602904902641,
+        "halfwidth_t9_descriptive": 0.00669427610280199,
+        "n_batches": 10
+      },
+      "6": {
+        "pairs_per_configuration": 1920,
+        "covariance": 0.0035043242815120676,
+        "mean": 0.0035043242815120676,
+        "batch_sd": 0.007331975689265013,
+        "halfwidth_t9_descriptive": 0.005244615050101063,
+        "n_batches": 10
+      },
+      "8": {
+        "pairs_per_configuration": 1440,
+        "covariance": 0.00478262768818478,
+        "mean": 0.00478262768818478,
+        "batch_sd": 0.007217078783399616,
+        "halfwidth_t9_descriptive": 0.005162428465304556,
+        "n_batches": 10
+      },
+      "10": {
+        "pairs_per_configuration": 576,
+        "covariance": 0.006215327907026672,
+        "mean": 0.006215327907026672,
+        "batch_sd": 0.012735295121205173,
+        "halfwidth_t9_descriptive": 0.009109648380032581,
+        "n_batches": 10
+      },
+      "12": {
+        "pairs_per_configuration": 96,
+        "covariance": -0.003813002708921751,
+        "mean": -0.003813002708921752,
+        "batch_sd": 0.029448894018051185,
+        "halfwidth_t9_descriptive": 0.021065006121342572,
+        "n_batches": 10
+      }
+    }
+  },
+  {
+    "L": 4,
+    "beta": 2.3,
+    "time_extent": 4,
+    "spatial_extent": 8,
+    "samples_per_chain": 150,
+    "plaquette_mean_by_chain": [
+      0.6031688133333334,
+      0.6039954666666667
+    ],
+    "internal_vmf_rejection_sampler_acceptance_by_chain": [
+      0.959242,
+      0.95894
+    ],
+    "covariance_strata": {
+      "4": {
+        "pairs_per_configuration": 36,
+        "covariance": -0.006606509606182398,
+        "mean": -0.0066065096061823985,
+        "batch_sd": 0.03762772898259917,
+        "halfwidth_t9_descriptive": 0.02691538571413976,
+        "n_batches": 10
+      },
+      "8": {
+        "pairs_per_configuration": 36,
+        "covariance": -0.02346440282613275,
+        "mean": -0.02346440282613275,
+        "batch_sd": 0.03869778255836568,
+        "halfwidth_t9_descriptive": 0.027680802748472847,
+        "n_batches": 10
+      },
+      "12": {
+        "pairs_per_configuration": 12,
+        "covariance": -0.014277591090933895,
+        "mean": -0.014277591090933892,
+        "batch_sd": 0.09827790113655083,
+        "halfwidth_t9_descriptive": 0.07029889094528186,
+        "n_batches": 10
+      },
+      "same": {
+        "pairs_per_configuration": 24,
+        "covariance": -0.010976305288237809,
+        "mean": -0.01097630528823781,
+        "batch_sd": 0.05727093247306323,
+        "halfwidth_t9_descriptive": 0.040966310734134315,
+        "n_batches": 10
+      }
+    }
+  }
+]

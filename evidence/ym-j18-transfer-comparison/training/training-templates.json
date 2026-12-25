@@ -1,0 +1,108 @@
+{
+  "author": "Uncle Ted.",
+  "status": "six source-like native-verified building blocks; not a held-out exam",
+  "native_toolchain": "Lean 4.37.0-rc2 arm64 Apple",
+  "sample_schema": {
+    "id": "stable string",
+    "declaration": "qualified suffix",
+    "actions": "ordered structural labels",
+    "features": "invariant input hypothesis categories",
+    "negative_control": "counterexample design; not automatically a labelled proof",
+    "source": "OverlapTrainingTemplates.lean",
+    "split_rule": "split by structural family, not variable permutations or numerical relabellings; all descendants of a template remain in one split"
+  },
+  "templates": [
+    {
+      "id": "overlap-reciprocal-floor",
+      "declaration": "reciprocal_floor",
+      "actions": [
+        "ORDER_SPLIT_MIN",
+        "LINEAR_ARITH"
+      ],
+      "features": [
+        "pair_ratio_bounds",
+        "side_order_unknown"
+      ],
+      "negative_control": "remove reverse ratio, choose v much larger than u"
+    },
+    {
+      "id": "restricted-mass-floor",
+      "declaration": "restricted_mass_floor",
+      "actions": [
+        "USE_POINTWISE_LEMMA",
+        "FINITE_SUM_MONOTONE",
+        "SUM_ADD",
+        "SCALAR_FACTOR"
+      ],
+      "features": [
+        "two_stay_lower_bounds",
+        "all_index_ratio_bounds",
+        "finite_set"
+      ],
+      "negative_control": "remove one stay bound; construct zero remaining mass"
+    },
+    {
+      "id": "zero-loading",
+      "declaration": "zero_loading",
+      "actions": [
+        "SINGLE_LE_SUM",
+        "ZERO_MASS",
+        "ANTISYMMETRY"
+      ],
+      "features": [
+        "nonneg_all",
+        "zero_total",
+        "selected_index"
+      ],
+      "negative_control": "allow signed load with cancellation"
+    },
+    {
+      "id": "ratio-payload",
+      "declaration": "ratio_payload_bound",
+      "actions": [
+        "POSITIVE_DENOMINATORS",
+        "CROSS_PRODUCT",
+        "NONNEG_MULTIPLIER"
+      ],
+      "features": [
+        "denominator_order",
+        "strict_positive_floor",
+        "nonnegative_cap_and_mass",
+        "upper_payload_bound"
+      ],
+      "negative_control": "allow negative multiplier or denominator floor"
+    },
+    {
+      "id": "edge-weight-budget",
+      "declaration": "edge_weight_budget",
+      "actions": [
+        "FINITE_SUM_MONOTONE",
+        "NONNEG_MULTIPLIER",
+        "SCALAR_FACTOR",
+        "RING"
+      ],
+      "features": [
+        "finite_index",
+        "nonnegative_weights",
+        "pointwise_cap"
+      ],
+      "negative_control": "negative weight reverses inequality"
+    },
+    {
+      "id": "weighted-midpoint",
+      "declaration": "weighted_midpoint_budget",
+      "actions": [
+        "SQUARE_NONNEG",
+        "LINEAR_ARITH",
+        "FINITE_SUM_MONOTONE",
+        "RING"
+      ],
+      "features": [
+        "three_function_values",
+        "nonnegative_weights",
+        "finite_index"
+      ],
+      "negative_control": "negative weight invalidates direction"
+    }
+  ]
+}

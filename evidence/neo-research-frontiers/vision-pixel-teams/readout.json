@@ -1,0 +1,94 @@
+{
+  "pixel_teams": 64,
+  "examples_per_team": 1000,
+  "total_examples": 64000,
+  "shared_context": "frozen global visual adapter + observed mask; local specialist residual ridge",
+  "seconds": 0.23620279800002209,
+  "results": {
+    "0.3": {
+      "global_preserve_known": {
+        "full_mse": 0.008807579055428505,
+        "missing_mse": 0.02906924858689308,
+        "foreground_iou": 0.9068264552636922
+      },
+      "independent_pixel": {
+        "full_mse": 0.011139250707738487,
+        "missing_mse": 0.036764888881832276,
+        "foreground_iou": 0.898910376236894
+      },
+      "context_pixel_hybrid": {
+        "full_mse": 0.008007515404996762,
+        "missing_mse": 0.02642865501534572,
+        "foreground_iou": 0.9150940998379171
+      }
+    },
+    "0.5": {
+      "global_preserve_known": {
+        "full_mse": 0.019986364990472794,
+        "missing_mse": 0.03963145986199379,
+        "foreground_iou": 0.8127975408391358
+      },
+      "independent_pixel": {
+        "full_mse": 0.022124908084850976,
+        "missing_mse": 0.04387202925115038,
+        "foreground_iou": 0.8088081527770961
+      },
+      "context_pixel_hybrid": {
+        "full_mse": 0.01683552648180975,
+        "missing_mse": 0.03338358321923166,
+        "foreground_iou": 0.8417974868677233
+      }
+    },
+    "0.7": {
+      "global_preserve_known": {
+        "full_mse": 0.04152705892920494,
+        "missing_mse": 0.059297896921634674,
+        "foreground_iou": 0.6740167254172369
+      },
+      "independent_pixel": {
+        "full_mse": 0.038915136678476875,
+        "missing_mse": 0.055568245145526995,
+        "foreground_iou": 0.6818883936640677
+      },
+      "context_pixel_hybrid": {
+        "full_mse": 0.032849816176905224,
+        "missing_mse": 0.046907368034849045,
+        "foreground_iou": 0.7316401365021145
+      }
+    },
+    "0.85": {
+      "global_preserve_known": {
+        "full_mse": 0.06559164077043533,
+        "missing_mse": 0.07735306769609451,
+        "foreground_iou": 0.516628691115136
+      },
+      "independent_pixel": {
+        "full_mse": 0.05582800019702066,
+        "missing_mse": 0.06583868005709001,
+        "foreground_iou": 0.5364106791467168
+      },
+      "context_pixel_hybrid": {
+        "full_mse": 0.05130756940251618,
+        "missing_mse": 0.06050767776882461,
+        "foreground_iou": 0.6047611283367929
+      }
+    },
+    "middle_half_occluded": {
+      "global_preserve_known": {
+        "full_mse": 0.05250655114650726,
+        "missing_mse": 0.10501310229301453,
+        "foreground_iou": 0.6368699797975521
+      },
+      "independent_pixel": {
+        "full_mse": 0.03350531811903573,
+        "missing_mse": 0.06701063623807146,
+        "foreground_iou": 0.7427151328402715
+      },
+      "context_pixel_hybrid": {
+        "full_mse": 0.035075166664263295,
+        "missing_mse": 0.07015033332852659,
+        "foreground_iou": 0.7308390096598503
+      }
+    }
+  }
+}

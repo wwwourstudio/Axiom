@@ -1,0 +1,136 @@
+[
+  {
+    "id": "R-THICK-RECOVERY",
+    "checkpoint_sha256": "835165a7088de4a6236f6bb8d33e7ccd11458e2a3d8f59a9ea30bdeeb4f89d81",
+    "frozen_input_sha256": "70e1597619988508eee6f9f002a10763223cec8ac01cc3a5758bbcca76f93253",
+    "proxy_statement": "∀ weight lost err:ℝ, weight + lost = 1 → lost ≤ err → 1-err ≤ weight",
+    "proxy_n": 23000001,
+    "compatible_rank": [
+      {
+        "action_id": 104,
+        "score": 8.672081568563447,
+        "family_label": "C6 projection overlap"
+      },
+      {
+        "action_id": 108,
+        "score": 8.382393218637548,
+        "family_label": "C10 thick approximate recovery"
+      },
+      {
+        "action_id": 106,
+        "score": 8.229987556280921,
+        "family_label": "C8 invisible-mode support obstruction"
+      },
+      {
+        "action_id": 103,
+        "score": 7.8050251202495815,
+        "family_label": "C5 Casimir cutoff tail"
+      }
+    ],
+    "global_top_action": 117,
+    "selected_action": 104,
+    "selected_family": "C6 projection overlap",
+    "actual_red": "Reduced gauge-invariant thick observation must detect actual full low states uniformly in cutoff/volume, retaining winding sectors; finite full mesh already huge.",
+    "worker_instruction": "Actual conditional variance / projection overlap; independently seek a stronger omission estimate on thick labels.",
+    "fixed_worker_scope": "independent mathematical attack on stated physical red leaf: derive genuinely new exact proof/obstruction or report failure; no prewritten tactic answer, no assumption of unresolved result; preserve measure, time, gauge quotient and normalization; no paid compute",
+    "limitation": "classifier ranks scalar proxies only; compatible research families human-authored; no general physical-reasoning or creativity credit to model"
+  },
+  {
+    "id": "R-FORCE-AT",
+    "checkpoint_sha256": "835165a7088de4a6236f6bb8d33e7ccd11458e2a3d8f59a9ea30bdeeb4f89d81",
+    "frozen_input_sha256": "70e1597619988508eee6f9f002a10763223cec8ac01cc3a5758bbcca76f93253",
+    "proxy_statement": "∀ fluctuation localSum scale stiffness:ℝ, 0 ≤ scale → fluctuation ≤ scale * localSum → localSum ≤ stiffness → fluctuation ≤ scale*stiffness",
+    "proxy_n": 23000101,
+    "compatible_rank": [
+      {
+        "action_id": 101,
+        "score": 8.084521739819436,
+        "family_label": "C3 score sum bound"
+      },
+      {
+        "action_id": 116,
+        "score": 7.970780884679449,
+        "family_label": "D8 conditional force class bound"
+      },
+      {
+        "action_id": 113,
+        "score": 7.6654665162326685,
+        "family_label": "D5 connected marked coefficient domination"
+      },
+      {
+        "action_id": 102,
+        "score": 7.565105706169455,
+        "family_label": "C4 low-state gradient Jensen scalar"
+      }
+    ],
+    "global_top_action": 114,
+    "selected_action": 101,
+    "selected_family": "C3 score sum bound",
+    "actual_red": "For exact conditional Wilson fiber, uniform force-class AT C=o(L/β²) (not all functions) or exact obstruction; single-coordinate vMF PI and affine gain proved, worst-boundary Dobrushin fails.",
+    "worker_instruction": "Seek a non-volume-growing sum of actual conditional coarse force contributions.",
+    "fixed_worker_scope": "independent mathematical attack on stated physical red leaf: derive genuinely new exact proof/obstruction or report failure; no prewritten tactic answer, no assumption of unresolved result; preserve measure, time, gauge quotient and normalization; no paid compute",
+    "limitation": "classifier ranks scalar proxies only; compatible research families human-authored; no general physical-reasoning or creativity credit to model"
+  },
+  {
+    "id": "R-MARKED-TRANSPORT",
+    "checkpoint_sha256": "835165a7088de4a6236f6bb8d33e7ccd11458e2a3d8f59a9ea30bdeeb4f89d81",
+    "frozen_input_sha256": "70e1597619988508eee6f9f002a10763223cec8ac01cc3a5758bbcca76f93253",
+    "proxy_statement": "∀ w markA markB total:ℝ, markA = total → markB = total → (1-w)*markA+w*markB = total",
+    "proxy_n": 23000201,
+    "compatible_rank": [
+      {
+        "action_id": 113,
+        "score": 7.417074488191666,
+        "family_label": "D5 connected marked coefficient domination"
+      },
+      {
+        "action_id": 115,
+        "score": 7.339782585012643,
+        "family_label": "D7 physical-time weighted tail conversion"
+      },
+      {
+        "action_id": 112,
+        "score": 7.287737093495004,
+        "family_label": "D4 exact marked mass transport mixture"
+      }
+    ],
+    "global_top_action": 117,
+    "selected_action": 113,
+    "selected_family": "D5 connected marked coefficient domination",
+    "actual_red": "Actual weak-coupling matching-scale normalized marked source transport and double-source localization, including generated interactions and large fields. No unmarked RG inference.",
+    "worker_instruction": "Attack true connected double-mark coefficient domination and weighted tails; no invented polymers.",
+    "fixed_worker_scope": "independent mathematical attack on stated physical red leaf: derive genuinely new exact proof/obstruction or report failure; no prewritten tactic answer, no assumption of unresolved result; preserve measure, time, gauge quotient and normalization; no paid compute",
+    "limitation": "classifier ranks scalar proxies only; compatible research families human-authored; no general physical-reasoning or creativity credit to model"
+  },
+  {
+    "id": "R-HIDDEN-CENTER",
+    "checkpoint_sha256": "835165a7088de4a6236f6bb8d33e7ccd11458e2a3d8f59a9ea30bdeeb4f89d81",
+    "frozen_input_sha256": "70e1597619988508eee6f9f002a10763223cec8ac01cc3a5758bbcca76f93253",
+    "proxy_statement": "∀ corr signedOverlap:ℝ, corr = -corr → signedOverlap + corr = signedOverlap",
+    "proxy_n": 23000301,
+    "compatible_rank": [
+      {
+        "action_id": 107,
+        "score": 9.129668391753668,
+        "family_label": "C9 strict overlap spectral exclusion"
+      },
+      {
+        "action_id": 117,
+        "score": 7.281761676458937,
+        "family_label": "D9 spectral weight detection exclusion"
+      },
+      {
+        "action_id": 105,
+        "score": 5.872721334539818,
+        "family_label": "C7 center odd orthogonality"
+      }
+    ],
+    "global_top_action": 114,
+    "selected_action": 107,
+    "selected_family": "C9 strict overlap spectral exclusion",
+    "actual_red": "Actual full periodic center/winding hidden sectors need independent low-mode detection or positive physical threshold. Twist trace identity alone insufficient.",
+    "worker_instruction": "Attack quantitative overlap exclusion for actual center-charged low states.",
+    "fixed_worker_scope": "independent mathematical attack on stated physical red leaf: derive genuinely new exact proof/obstruction or report failure; no prewritten tactic answer, no assumption of unresolved result; preserve measure, time, gauge quotient and normalization; no paid compute",
+    "limitation": "classifier ranks scalar proxies only; compatible research families human-authored; no general physical-reasoning or creativity credit to model"
+  }
+]

@@ -1,0 +1,5 @@
+# Learned teacher successor problem-only routing
+
+Author: Uncle Ted.
+
+Accepted analytic partial results 3c50637 and bef6238 (independent review 1ce77077) narrow the original FORCE problem to the outstanding actual exterior force mean variance / force denominator comparison. No native learner-state outcome changed: unchanged exact measured 2/6, frozen learned teacher and worker checkpoints. Registry frozen before new inference at 1920e09c41f9a0425ae562609f8c500d43b65fb1. Real NumPy inference reran exit 0; all 108 acceptance predictions exactly unchanged from original. FORCE .281174492 > MARKED .191799496 > THICK .094384095 > CENTER .036901264. These conditional curriculum proxies do not predict physical theorem success. Same original mapping, max eligible score and problem-only policy. No method assigned, no training or promotion. Independent research worker activated by exact machine directive. Reproduction: prior verified runtime from v1, copy problem-registry.json as successor-problem-registry.json, run OPENBLAS_NUM_THREADS=1 python3 -B teacher_successor_problem.py.

@@ -1,0 +1,19 @@
+{
+  "author": "Uncle Ted.",
+  "resolution": [
+    1920,
+    1920
+  ],
+  "frames": 300,
+  "fps": 30,
+  "pixel_assignments": 1105920000,
+  "shader_readback_seconds": 26.962360102000275,
+  "end_to_end_seconds": 29.73255714600009,
+  "renderer": "llvmpipe (LLVM 19.1.7, 256 bits)",
+  "source": "MakeHuman CC0 head; custom geometry, pose keyframes informed by low-resolution observed timeline frames; no learned motion or authentic video",
+  "audio": "none",
+  "head_source_url": "https://raw.githubusercontent.com/makehumancommunity/makehuman/master/makehuman/data/3dobjs/base.obj",
+  "head_source_sha256": "8e761e6624b8f54536409135d1636da63b32486a90d4897f84e121d144f6fb4c",
+  "video_sha256": "1907a97d1d5bed11e1e018ef734f54f241cb919b9b627577f6557b652d1df907",
+  "video_bytes": 3274482
+}

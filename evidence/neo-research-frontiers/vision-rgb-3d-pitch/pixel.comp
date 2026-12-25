@@ -1,0 +1,66 @@
+#version 430
+layout(local_size_x=16,local_size_y=16) in;
+layout(rgba8,binding=0) writeonly uniform image2D dest;
+uniform sampler2D pos_tex;
+uniform sampler2D norm_tex;
+uniform sampler2D color_tex;
+uniform ivec2 size;
+uniform vec3 eye;
+uniform vec3 player_hip;
+uniform vec3 foot1;
+uniform vec3 foot2;
+uniform uint stamp;
+float hash(vec2 p){return fract(sin(dot(p,vec2(127.1,311.7)))*43758.5453);}
+float noise(vec2 p){vec2 i=floor(p),f=fract(p);f=f*f*(3.-2.*f);return mix(mix(hash(i),hash(i+vec2(1,0)),f.x),mix(hash(i+vec2(0,1)),hash(i+1.),f.x),f.y);}
+void main(){
+ ivec2 id=ivec2(gl_GlobalInvocationID.xy);if(any(greaterThanEqual(id,size)))return;
+ vec4 pos=texelFetch(pos_tex,id,0);vec4 nmat=texelFetch(norm_tex,id,0);vec3 c=texelFetch(color_tex,id,0).rgb;
+ vec2 uv=(vec2(id)+.5)/vec2(size);vec3 rgb;
+ if(pos.w<.5){
+  float y=uv.y;
+  vec3 sky=mix(vec3(.92,.72,.53),vec3(.31,.52,.70),smoothstep(.56,1.,y));
+  vec2 q=uv-vec2(.18,.84);sky+=vec3(.25,.16,.045)*exp(-dot(q,q)*18.);
+  float sunset=exp(-dot(q,q)*160.);
+  sky=mix(sky,vec3(1.,.89,.68),sunset*.8);
+  float roof=.60-.03*cos(uv.x*5.);
+  float row=floor((roof-y)*155.);
+  float seat=hash(vec2(floor(uv.x*480.),row));
+  vec3 crowd=mix(vec3(.10,.16,.19),vec3(.35,.37,.36),seat*.65);
+  crowd=mix(crowd,vec3(.63,.47,.33),smoothstep(.82,.96,seat)*.72);
+  float rowshadow=smoothstep(.02,.19,fract((roof-y)*155.));
+  crowd*=.70+.30*rowshadow;
+  if(y<roof&&y>.36)sky=crowd;
+  if(y<roof&&y>roof-.012)sky=vec3(.25,.29,.29);
+  if(y<.36)sky=vec3(.12,.25,.21);
+  rgb=sky;
+ }else{
+  vec3 p=pos.xyz,n=normalize(nmat.xyz);float mat=nmat.w;
+  vec3 L=normalize(vec3(.25,1.,.74)),V=normalize(eye-p),halfv=normalize(L+V);
+  float ndl=max(dot(n,L),0.), spec=pow(max(dot(n,halfv),0.),mat==2.?20.:48.);
+  if(mat==1.){ // ground
+    float d=length((p.xz-vec2(-.25,0.))/vec2(1.53,1.14));
+    float dirt=1.-smoothstep(.94,1.02,d);
+    float fine=noise(p.xz*355.),coarse=noise(p.xz*23.);
+    vec3 grass=mix(vec3(.075,.20,.095),vec3(.16,.32,.13),fine*.5+.5*coarse);
+    grass*=.88+.12*sin(p.z*4.);
+    vec3 soil=mix(vec3(.43,.25,.14),vec3(.67,.43,.26),fine*.6+coarse*.4);
+    c=mix(grass,soil,dirt);
+    float rubber=max(abs(p.x+.35)-.23,abs(p.z)-.07);c=mix(c,vec3(.83,.77,.65),1.-smoothstep(0.,.012,rubber));
+    float shadow=max(exp(-dot((p.xz-player_hip.xz-vec2(.5,-.38))/vec2(.48,.26),(p.xz-player_hip.xz-vec2(.5,-.38))/vec2(.48,.26))),max(exp(-length((p.xz-foot1.xz)/vec2(.14,.090))*3.5),exp(-length((p.xz-foot2.xz)/vec2(.14,.090))*3.5)));
+    rgb=c*(.88-.44*shadow)*(0.95+0.1*ndl);
+  }else{
+    // Fabric, leather and skin response; subtle material textures in world coordinates.
+    float detail=noise(p.xz*180.+p.y*91.),weave=.5+.5*sin(p.y*260.+p.x*154.);
+    if(mat==2.)c*=.92+.10*detail+.035*weave;
+    if(mat==3.)c*=.96+.06*detail;
+    if(mat==4.)c*=.90+.18*detail;
+    rgb=c*(.49+.64*ndl)+vec3(.19,.23,.26)*max(0.,dot(n,normalize(vec3(.7,.25,-.5))))*.14;
+    rgb+=vec3(1.,.86,.68)*spec*(mat==3.? .065:.035);
+    rgb+=c*.10*max(0.,1.-dot(n,V))*max(0.,dot(n,normalize(vec3(-.4,.4,-1.))));
+  }
+ }
+ float grain=(hash(vec2(id))-0.5)*.017;
+ float vignette=1.-.18*pow(length((uv-.5)*1.25),2.);
+ rgb=clamp(rgb*vignette+grain,0.,1.);
+ imageStore(dest,id,vec4(rgb,float(stamp)/255.));
+}

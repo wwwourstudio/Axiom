@@ -1,0 +1,5 @@
+Author: Uncle Ted.
+
+Actual shader 3D pitching CGI prototype: rasterized geometry produces a world-position/normal/material buffer. A separate GL compute invocation emits RGB at each unique pixel coordinate. All 300 native 1920-square frames use an alpha write stamp as coverage check before RGB extraction. 1,105,920,000 verified assignments, 29.73 s cloud CPU including encoding (llvmpipe). Scene director is scripted manually, informed by seven publicly visible YouTube timeline previews; streaming was unavailable, no videos downloaded, no learned motion. The actual subject is a generic procedural player, not a photorealistic Nolan Ryan likeness. No Stable Diffusion. Silent output.
+
+CC0 head mesh: MakeHuman base.obj, source and SHA-256 in readout.json. Fetch that exact source or supply matching local file, verify checksum first. License: https://github.com/makehumancommunity/makehuman/blob/master/LICENSE.md . Only facial/head geometry is used; clothes and field are procedural. Requires Python numpy/scipy/Pillow/moderngl/glcontext, FFmpeg, GL 4.3/EGL. W=1920 FRAMES=300 python render.py. PREVIEW=1 W=768 python render.py for keyframes.

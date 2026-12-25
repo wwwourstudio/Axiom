@@ -1,0 +1,19 @@
+ReflectedPartitionGap.lean:107:18: warning: Variable name `hB` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hB
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+ReflectedPartitionGap.lean:124:53: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+ReflectedPartitionGap.lean:124:49: warning: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+ReflectedPartitionGap.lean:124:53: warning: Unused tactic linter: `ring` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'YMTransfer.Decomposition.triple_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'YMTransfer.Decomposition.coarse_bridge_from_edges' depends on axioms: [propext, Classical.choice, Quot.sound]
+'YMTransfer.Decomposition.partition_coarse_bridge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'YMTransfer.Decomposition.decomposition_gap' depends on axioms: [propext, Classical.choice, Quot.sound]

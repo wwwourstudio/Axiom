@@ -1,0 +1,17 @@
+InfluenceAtoms.lean:20:5: warning: Variable name `hl` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hl
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+InfluenceAtoms.lean:20:32: warning: Variable name `hh` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hh
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'YMTransfer.Influence.likelihood_envelope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'YMTransfer.Influence.likelihood_ratio_tv_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'YMTransfer.Influence.block_weighted_elimination' depends on axioms: [propext, Classical.choice, Quot.sound]
+'YMTransfer.Influence.two_projection_variance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'YMTransfer.Influence.min_sq_le_product' depends on axioms: [propext, Classical.choice, Quot.sound]

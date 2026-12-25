@@ -1,0 +1,3 @@
+Author: Uncle Ted.
+
+Native square 1920×1920 video, 10 s, 30 fps, 300 frames. Scripted JEPA-style director provides continuous scene and pitch keyframes, slowed 2.5x; GLSL compute shader writes RGB once per coordinate. Readback alpha is an internal per-frame stamp, audited on all coordinates before RGB encode. 1,105,920,000 verified logical assignments, no raster upscale, no audio. Actual Mesa llvmpipe cloud CPU, 16.71 seconds dispatch+readback, 31.27 seconds full render+encode, 9.59 delivered frames/s. Not learned motion or real Nolan Ryan footage, no GPU benchmark. Dependencies: moderngl/glcontext, NumPy, Pillow, FFmpeg; OpenGL 4.3/EGL.

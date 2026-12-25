@@ -1,0 +1,78 @@
+#version 430
+layout(local_size_x=16,local_size_y=16) in;
+layout(rgba8,binding=0) writeonly uniform image2D pixels;
+uniform ivec2 size;
+uniform float t;
+uniform uint stamp;
+uniform vec2 joint[14];
+uniform vec2 ball;
+uniform float ball_on;
+float aa(float d){return 1.-smoothstep(-.018,.018,d);}
+float cap(vec2 p,vec2 a,vec2 b,float r){vec2 v=b-a;return length(p-a-v*clamp(dot(p-a,v)/max(dot(v,v),.0001),0.,1.))-r;}
+float ell(vec2 p,vec2 c,vec2 s){return (length((p-c)/s)-1.)*min(s.x,s.y);}
+vec3 over(vec3 bg,vec3 fg,float d){return mix(bg,fg,aa(d));}
+float hash(vec2 p){return fract(sin(dot(p,vec2(127.1,311.7)))*43758.5453);}
+void main(){
+ ivec2 id=ivec2(gl_GlobalInvocationID.xy);
+ if(any(greaterThanEqual(id,size)))return;
+ vec2 p=(vec2(id)+.5)/vec2(size);p=(p-.5)*vec2(9.,9.);p.y=-p.y;
+ vec3 sky=mix(vec3(.96,.62,.39),vec3(.09,.20,.38),clamp((p.y+.1)/4.7,0.,1.));
+ float glow=exp(-dot(p-vec2(3.1,2.8),p-vec2(3.1,2.8))*.5);
+ sky=mix(sky,vec3(1.,.81,.52),glow*.8);
+ sky=over(sky,vec3(1.,.88,.63),length(p-vec2(3.1,2.8))-.4);
+ vec3 col=sky;
+ // Stadium bowl, grandstand and softly varied audience.
+ float bowl=.75+.24*cos(p.x*.42);
+ if(p.y<bowl && p.y>-.65){
+   float levels=step(.53,fract((p.y-bowl)*7.));
+   float seats=hash(floor(vec2(p.x*23.,p.y*24.)));
+   col=mix(vec3(.10,.18,.24),vec3(.39,.46,.48),levels*.18+seats*.30);
+   col=mix(col,vec3(.74,.58,.37),step(.91,seats)*.5);
+ }
+ col=over(col,vec3(.10,.17,.23),max(abs(p.y-bowl)-.055,-.8));
+ // Field slopes toward the mound.
+ if(p.y<-.38){
+   float stripe=.5+.5*sin(p.x*1.6/(1.+.18*(-p.y)));
+   col=mix(vec3(.08,.25,.19),vec3(.15,.36,.22),stripe*.6);
+   col=mix(col,vec3(.05,.18,.16),smoothstep(-.4,-4.5,p.y)*.2);
+ }
+ col=over(col,vec3(.69,.43,.26),ell(p,vec2(-1.35,-1.76),vec2(3.15,1.02)));
+ col=mix(col,vec3(.88,.61,.36),aa(ell(p,vec2(-1.15,-1.6),vec2(2.65,.74)))*.5);
+ col=over(col,vec3(.88,.82,.68),ell(p,vec2(-1.5,-1.6),vec2(.37,.08)));
+ // Ground shadows.
+ col=mix(col,vec3(.14,.12,.14),aa(ell(p,vec2(-.8,-1.98),vec2(1.9,.26)))*.40);
+ vec3 blue=vec3(.07,.18,.37), white=vec3(.89,.91,.93), shade=vec3(.58,.68,.79), skin=vec3(.88,.61,.42), shoe=vec3(.09,.12,.20), glove=vec3(.48,.26,.13);
+ // joint order: hips, shoulders, head, back knee/ankle, lead knee/ankle, glove elbow/hand, throw elbow/hand, cap brim, back toe, front toe.
+ vec2 hip=joint[0],sh=joint[1],head=joint[2];
+ // far throwing-side leg 
+ col=over(col,shade,cap(p,hip,joint[3],.24));col=over(col,shade,cap(p,joint[3],joint[4],.18));
+ col=over(col,blue,cap(p,mix(joint[3],joint[4],.7),joint[4],.145));
+ col=over(col,shoe,cap(p,joint[4],joint[12],.137));
+ // far arm (glove side)
+ col=over(col,blue,cap(p,sh,joint[7],.19));col=over(col,skin,cap(p,joint[7],joint[8],.12));
+ col=over(col,glove,ell(p,joint[8],vec2(.29,.23)));
+ // lead leg and pants, rendered on top
+ col=over(col,white,cap(p,hip,joint[5],.26));col=over(col,white,cap(p,joint[5],joint[6],.19));
+ col=over(col,blue,cap(p,mix(joint[5],joint[6],.72),joint[6],.15));
+ col=over(col,shoe,cap(p,joint[6],joint[13],.14));
+ // Torso jersey
+ col=over(col,shade,cap(p,hip,sh,.40));
+ col=over(col,white,cap(p,hip+vec2(.055,0),sh+vec2(.06,.04),.34));
+ col=over(col,blue,cap(p,hip+vec2(-.26,-.01),hip+vec2(.26,-.01),.06));
+ col=over(col,skin,cap(p,sh,head,.15));
+ col=over(col,skin,ell(p,head,vec2(.25,.32)));
+ col=over(col,vec3(.75,.43,.29),ell(p,head+vec2(.19,-.02),vec2(.11,.08)));
+ // cap crown and brim
+ col=over(col,blue,ell(p,head+vec2(-.03,.16),vec2(.28,.19)));
+ col=over(col,blue,cap(p,head+vec2(.04,.16),joint[11],.048));
+ col=over(col,vec3(.12,.13,.15),ell(p,head+vec2(.14,.02),vec2(.032,.026)));
+ // Near throwing arm, shoulder sleeve + forearm and hand
+ col=over(col,blue,cap(p,sh,joint[9],.19));
+ col=over(col,skin,cap(p,joint[9],joint[10],.115));
+ col=over(col,skin,ell(p,joint[10],vec2(.14,.11)));
+ if(ball_on>.5) col=over(col,vec3(.99,.97,.86),length(p-ball)-.095);
+ // Subtle film grain and vignette, no external image or texture.
+ float vig=1.-.22*pow(length(p/vec2(9.2,5.7)),1.6);
+ col=clamp(col*vig+(hash(vec2(id))-0.5)*.025,0.,1.);
+ imageStore(pixels,id,vec4(col,float(stamp)/255.));
+}

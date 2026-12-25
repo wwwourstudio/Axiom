@@ -1,0 +1,24 @@
+{
+  "logical_rgb_assignments": 1105920000,
+  "pixels_per_frame": 3686400,
+  "workgroups_per_frame": [
+    120,
+    120
+  ],
+  "resolution": [
+    1920,
+    1920
+  ],
+  "fps": 30,
+  "frames": 300,
+  "mean_frame_change": 0.19901496440198035,
+  "renderer": "llvmpipe (LLVM 19.1.7, 256 bits)",
+  "dispatch_readback_seconds": 16.708534381001982,
+  "complete_wall_seconds": 31.268323632000033,
+  "audio": "none",
+  "scope": "actual GLSL compute shader, software Mesa CPU, independent RGB pixel invocations, scripted scene plan; 2.5x slow motion; native square viewport; frame-stamped write coverage audit",
+  "mp4_sha256": "8ab2402f979d87f23bbe6fdc3ffd55e9e16befdafa1dc58696f8f909e4425abb",
+  "encoded_bytes": 1193177,
+  "ffprobe_verified_duration": 10,
+  "ffprobe_verified_frames": 300
+}

@@ -1,0 +1,67 @@
+{
+  "scope": "synthetic scratch-only revised after independent review, no repository write",
+  "axiom_main_inspected": "555d0f258878d41c71d56675bb0694e13e707170",
+  "files": [
+    {
+      "name": "README.md",
+      "sha256": "4211e45fa1749494828c9f4b744b9b2e6a5f0e9e4277e2b02aaffd99612e1212",
+      "bytes": 6507
+    },
+    {
+      "name": "scoped_content_edit.py",
+      "sha256": "c4e9087351bf07426f944dd634aa91d186b2ed706c12dd2f884b4f682be86528",
+      "bytes": 11316
+    },
+    {
+      "name": "test_scoped_content_edit.py",
+      "sha256": "cca76a925fcadcb48d1dffbec1680720ecfcad631b70b14f64d6a6d426460bc5",
+      "bytes": 7980
+    },
+    {
+      "name": "synthetic_edit_router.py",
+      "sha256": "37e7c294d6618cbe65cdb8be9c8e70c5be0001d287ccece09ca640d1a9cff09e",
+      "bytes": 6616
+    },
+    {
+      "name": "audit_copy_qualification.py",
+      "sha256": "7547ba5e2f9cf2597abc7573a30ef68792a544959385d7965cf5433f4e109a84",
+      "bytes": 1897
+    },
+    {
+      "name": "test_report.txt",
+      "sha256": "f961111b9587c73bbb7518cf08c9d7c69268607126586fe023f597ec2eda4d83",
+      "bytes": 1234
+    },
+    {
+      "name": "router_benchmark.json",
+      "sha256": "171725f894d8f30d379afd1a0a1b958ded7080ec77b795a480c63484cced3c1d",
+      "bytes": 1149
+    },
+    {
+      "name": "example_request.json",
+      "sha256": "504f835d05626e22c22e5ad4e36b3349a92f786e2ac8ee5877b446955041315f",
+      "bytes": 604
+    },
+    {
+      "name": "example_accept.json",
+      "sha256": "5d25213558102960ebaf27b6255d956f8eae594435c6c4b9ae3155a23fa87d38",
+      "bytes": 737
+    },
+    {
+      "name": "example_proposal.json",
+      "sha256": "df7b0f0e5a87938b1c8f761d758ad58bdfad5fd4892aaad998f875b020c81cb0",
+      "bytes": 1455
+    },
+    {
+      "name": "example_accepted.json",
+      "sha256": "ae83fd424c4e0de799594a487da66c7b747b91e6ff60e3ee8410937d63f3b9ab",
+      "bytes": 473
+    },
+    {
+      "name": "audit_copy_receipts.json",
+      "sha256": "35ef56c363854cbe9252b206892066e2c5a55794a32e02b778b382be4691f774",
+      "bytes": 3915
+    }
+  ],
+  "revision": "v2 source/target/candidate whole-fragment delimiter rejection; corrected exact phrase disjointness"
+}

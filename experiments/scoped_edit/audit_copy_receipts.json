@@ -1,0 +1,73 @@
+{
+  "scope": "original synthetic audit-copy fixture only; no real Gardenia or website edit",
+  "initial": "<section><p data-axiom-edit-id=\"collections\">Synced collections</p><p data-axiom-edit-id=\"draft-status\">Draft saved</p><p>Unchanged note</p></section>",
+  "final": "<section><p data-axiom-edit-id=\"collections\">Configured collections</p><p data-axiom-edit-id=\"draft-status\">Draft saved on this device</p><p>Unchanged note</p></section>",
+  "receipts": [
+    {
+      "scope": {
+        "artifact_id": "fixture-audit-copy",
+        "expected_source_sha256": "5ee889fa08bab7e26c535ba058880920c00947f3ca3a5bc0f7045cc753a2b143",
+        "allowed_targets": [
+          "collections"
+        ],
+        "allowed_operations": [
+          "replace_text"
+        ]
+      },
+      "goal": {
+        "operation": "replace_text",
+        "target_id": "collections",
+        "expected_text": "Synced collections",
+        "text": "Configured collections"
+      },
+      "diff": "--- fixture-audit-copy:before\n+++ fixture-audit-copy:preview\n@@ -1 +1 @@\n-<section><p data-axiom-edit-id=\"collections\">Synced collections</p><p data-axiom-edit-id=\"draft-status\">Draft saved</p><p>Unchanged note</p></section>\n+<section><p data-axiom-edit-id=\"collections\">Configured collections</p><p data-axiom-edit-id=\"draft-status\">Draft saved</p><p>Unchanged note</p></section>\n",
+      "approval": {
+        "confirmed": true,
+        "proposal_sha256": "044fd83bd45e3aca322bfdcf2616e8d9bfd86ddc64fa0552b218d81635202cd6"
+      },
+      "accepted": {
+        "status": "accepted-in-memory",
+        "artifact_id": "fixture-audit-copy",
+        "source_sha256": "5ee889fa08bab7e26c535ba058880920c00947f3ca3a5bc0f7045cc753a2b143",
+        "candidate_sha256": "175df4172f8cc495972c513a523dae9a12a1f93263b5ace14b46e9443311583b",
+        "proposal_sha256": "044fd83bd45e3aca322bfdcf2616e8d9bfd86ddc64fa0552b218d81635202cd6",
+        "candidate": "<section><p data-axiom-edit-id=\"collections\">Configured collections</p><p data-axiom-edit-id=\"draft-status\">Draft saved</p><p>Unchanged note</p></section>"
+      }
+    },
+    {
+      "scope": {
+        "artifact_id": "fixture-audit-copy",
+        "expected_source_sha256": "175df4172f8cc495972c513a523dae9a12a1f93263b5ace14b46e9443311583b",
+        "allowed_targets": [
+          "draft-status"
+        ],
+        "allowed_operations": [
+          "replace_text"
+        ]
+      },
+      "goal": {
+        "operation": "replace_text",
+        "target_id": "draft-status",
+        "expected_text": "Draft saved",
+        "text": "Draft saved on this device"
+      },
+      "diff": "--- fixture-audit-copy:before\n+++ fixture-audit-copy:preview\n@@ -1 +1 @@\n-<section><p data-axiom-edit-id=\"collections\">Configured collections</p><p data-axiom-edit-id=\"draft-status\">Draft saved</p><p>Unchanged note</p></section>\n+<section><p data-axiom-edit-id=\"collections\">Configured collections</p><p data-axiom-edit-id=\"draft-status\">Draft saved on this device</p><p>Unchanged note</p></section>\n",
+      "approval": {
+        "confirmed": true,
+        "proposal_sha256": "ee8d8e5f6fcd51f0fae7f12b9134c22f01317535d582664035a522ca120a6877"
+      },
+      "accepted": {
+        "status": "accepted-in-memory",
+        "artifact_id": "fixture-audit-copy",
+        "source_sha256": "175df4172f8cc495972c513a523dae9a12a1f93263b5ace14b46e9443311583b",
+        "candidate_sha256": "785d59bf2cbacbe1403124423c0cd729dcb9e5122783e2b8b9a4d1a5cc597a3d",
+        "proposal_sha256": "ee8d8e5f6fcd51f0fae7f12b9134c22f01317535d582664035a522ca120a6877",
+        "candidate": "<section><p data-axiom-edit-id=\"collections\">Configured collections</p><p data-axiom-edit-id=\"draft-status\">Draft saved on this device</p><p>Unchanged note</p></section>"
+      }
+    }
+  ],
+  "accepted_count": 2,
+  "replayed_stale_approvals_rejected": 2,
+  "jepa_trained": false,
+  "actual_site_change": false
+}

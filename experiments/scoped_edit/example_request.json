@@ -1,0 +1,22 @@
+{
+  "action": "propose",
+  "source": "<main><h1 data-axiom-edit-id=\"title\">Original &amp; simple</h1><p data-axiom-edit-id=\"body\">Existing line</p></main>",
+  "scope": {
+    "artifact_id": "fixture-sample",
+    "expected_source_sha256": "e370a83f2784306ee1cb82e6a541914ba717a1fb17cacfa4314e7ba93892b3d3",
+    "allowed_targets": [
+      "title"
+    ],
+    "allowed_operations": [
+      "replace_text",
+      "prefix_text",
+      "suffix_text"
+    ]
+  },
+  "goal": {
+    "operation": "replace_text",
+    "target_id": "title",
+    "expected_text": "Original & simple",
+    "text": "New & simpler"
+  }
+}

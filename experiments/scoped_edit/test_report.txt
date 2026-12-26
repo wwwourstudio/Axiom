@@ -1,0 +1,16 @@
+test_approval_binding (test_scoped_content_edit.Test.test_approval_binding) ... ok
+test_cli_actual_entrypoint (test_scoped_content_edit.Test.test_cli_actual_entrypoint) ... ok
+test_determinism_and_nonmutating (test_scoped_content_edit.Test.test_determinism_and_nonmutating) ... ok
+test_literal_markup_escaped (test_scoped_content_edit.Test.test_literal_markup_escaped) ... ok
+test_no_composed_marker_at_edit_boundary (test_scoped_content_edit.Test.test_no_composed_marker_at_edit_boundary) ... ok
+test_no_template_markers_anywhere_in_source (test_scoped_content_edit.Test.test_no_template_markers_anywhere_in_source) ... ok
+test_plain_multiple_lines_unicode (test_scoped_content_edit.Test.test_plain_multiple_lines_unicode) ... ok
+test_prefix_suffix_preserve_entity_bytes (test_scoped_content_edit.Test.test_prefix_suffix_preserve_entity_bytes) ... ok
+test_real_in_memory_edit (test_scoped_content_edit.Test.test_real_in_memory_edit) ... ok
+test_reject_unsupported_markup (test_scoped_content_edit.Test.test_reject_unsupported_markup) ... ok
+test_scope_and_unsafe_goal (test_scoped_content_edit.Test.test_scope_and_unsafe_goal) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.388s
+
+OK

@@ -1,0 +1,41 @@
+{
+  "scope": "synthetic lexical operation suggestions, never an authorization or edit execution",
+  "train": 30,
+  "development": {
+    "known": 12,
+    "correct": 4,
+    "wrong": 0,
+    "abstained_known": 8,
+    "unclear": 6,
+    "unclear_abstained": 6
+  },
+  "selected_development_margin": 1.5,
+  "development_rule_baseline": {
+    "known": 12,
+    "correct": 12,
+    "wrong": 0,
+    "abstained_known": 0,
+    "unclear": 6,
+    "unclear_abstained": 6
+  },
+  "heldout_rule_baseline": {
+    "known": 24,
+    "correct": 24,
+    "wrong": 0,
+    "abstained_known": 0,
+    "unclear": 8,
+    "unclear_abstained": 7
+  },
+  "heldout_learned_candidate": {
+    "known": 24,
+    "correct": 8,
+    "wrong": 0,
+    "abstained_known": 16,
+    "unclear": 8,
+    "unclear_abstained": 8
+  },
+  "typed_operation_baseline": "explicit trusted operation is deterministic and does not need a learner",
+  "promotion": false,
+  "exact_phrase_sets_disjoint": true,
+  "limits": "Hand-authored artificial phrases, familiar lexical cues, no user data or semantic generalization. Router suggests only. Actual editor requires independent typed scope/hash/operation approval."
+}

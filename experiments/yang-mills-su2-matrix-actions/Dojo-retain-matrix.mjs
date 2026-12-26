@@ -1,0 +1,8 @@
+import{createHash}from'node:crypto';import{readFileSync}from'node:fs';import assert from'node:assert/strict';
+const names=['retain','request','omit'],sha=x=>createHash('sha256').update(x).digest('hex'),digest=x=>sha(JSON.stringify(x)),enc=x=>[(x[0]+x[1])/2,(x[0]-x[1]+1)/2,(x[2]+x[3])/2,(x[2]-x[3]+1)/2],cls=i=>Array.from({length:4},(_,j)=>+(i===j)),dot=(a,b)=>a.reduce((s,x,i)=>s+x*b[i],0);
+function predict(m,r){const x=[...enc(r.before),...r.action],h=m.w.map((w,i)=>Math.tanh(dot(w,x)+m.b[i]));return m.v.map((w,i)=>dot(w,h)+m.c[i]);}
+function choose(m,r){const y=predict(m,r);return names.map((_,i)=>[i,enc(cls(i)).reduce((s,x,j)=>s+(x-y[j])**2,0)]).sort((a,b)=>a[1]-b[1])[0][0];}
+const cp=JSON.parse(readFileSync(process.argv[2]));assert.equal(cp.modelSha256,'ceb9b50b5e59f14df5a2c7c6c96741db2e0eb4f3c65b4a7fef83a234d5e0be69');assert.equal(digest(cp.model),cp.modelSha256);
+const graph=JSON.parse(readFileSync(process.argv[3]));assert.equal(graph.verification.allFourNativeAcceptedViaModelSelectedSourceAction,true);
+const data=graph.nodes.filter(n=>["M01","M02","M03","M04","M05","M00","M06"].includes(n.id)).map(n=>[n.id,[1,+(n.status==="native_verified_candidate"),0,0],n.statement]);
+const records=data.map(([id,before,scope])=>{const r={before,action:[0,0,0]};return {id,before,scope,actual:names[choose(cp.model,r)],latent:predict(cp.model,r),acceptedPhysicalProof:false};}); console.log(JSON.stringify({modelSha256:cp.modelSha256,graphSha256:sha(readFileSync(process.argv[3])),records,qualification:"Frozen actual learned typed note model, input witnesses independently gated native; no physical proof."},null,2));

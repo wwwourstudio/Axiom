@@ -1,0 +1,128 @@
+{
+  "originalCheckpoint": "711be30503480132536b5e0fcd8188a1430af025314537c36bd821fef31367ab",
+  "originalRuntimeSourceSHA256": "3dc0b0418ed7269d0891c81fc2396894d44d89c355b7ee9c47feccc96f90d93f",
+  "optimizer": "same 600-step .4 learning-rate linear softmax objective and original trigram feature as existing Neo exponential route lesson; NumPy CPU port (Metal inaccessible), not same original weights or new canonical model",
+  "training": [
+    {
+      "statement": "(a b : \u2102) (h : Complex.normSq a + Complex.normSq b = 1) :\n    a * (starRingEnd \u2102) a + b * (starRingEnd \u2102) b = 1",
+      "label": 0,
+      "source": "native verified standalone Lumenary same-source scalar norm; prior native exit0"
+    },
+    {
+      "statement": "(a b : \u2102)\n  (h' : a * (starRingEnd \u2102) a + b * (starRingEnd \u2102) b = 1) :\n  (!![a, -(starRingEnd \u2102) b; b, (starRingEnd \u2102) a] : Matrix (Fin 2) (Fin 2) \u2102) *\n  star (!![a, -(starRingEnd \u2102) b; b, (starRingEnd \u2102) a] : Matrix (Fin 2) (Fin 2) \u2102) = 1",
+      "label": 1,
+      "source": "native verified extracted public matrix subgoal; independent teacher exit0"
+    }
+  ],
+  "lossBefore": 0.6931471824645996,
+  "lossAfter": 0.013416120782494545,
+  "trainingAccuracy": 1.0,
+  "heldoutRows": [
+    {
+      "target": "held_i_sq",
+      "statement": "(!![Complex.I, 0; 0, -Complex.I] : Matrix (Fin 2) (Fin 2) \u2102) * (!![Complex.I, 0; 0, -Complex.I] : Matrix (Fin 2) (Fin 2) \u2102) = -1",
+      "choice": 0,
+      "scores": [
+        0.18677918612957,
+        -0.18678037822246552
+      ],
+      "original10ClassScores": [
+        2.9946069717407227,
+        2.3957066535949707,
+        2.459822177886963,
+        0.2023606300354004,
+        -3.4679505825042725,
+        -1.0985581874847412,
+        0.33947694301605225,
+        0.019861876964569092,
+        -2.941445827484131,
+        -0.9038809537887573
+      ],
+      "originalTopClass": 0,
+      "actionSHA256": "2d5a7794671c2e8e992785b1300ff6af136e3ee3a262e9b2ea217a7f84028cdb",
+      "fileSHA256": "c7cb054d8b836f90f58c9ae6af197d5ab7ce48c7e02c0b16542cb6557a6d14df",
+      "source": "held_i_sq.lean"
+    },
+    {
+      "target": "held_j_sq",
+      "statement": "(!![0, -1; 1, 0] : Matrix (Fin 2) (Fin 2) \u2102) * (!![0, -1; 1, 0] : Matrix (Fin 2) (Fin 2) \u2102) = -1",
+      "choice": 1,
+      "scores": [
+        -2.066270112991333,
+        2.0662693977355957
+      ],
+      "original10ClassScores": [
+        0.6671067476272583,
+        2.3232321739196777,
+        0.2198505401611328,
+        2.4458673000335693,
+        -2.6592016220092773,
+        0.06998217105865479,
+        -1.3360792398452759,
+        2.0722427368164062,
+        -3.3849401473999023,
+        -0.41806063055992126
+      ],
+      "originalTopClass": 3,
+      "actionSHA256": "996f127f83dae031ce04891a1c8fa4c6b1f226295d04871cca06d5f06b5e31f1",
+      "fileSHA256": "af707cea5e4e300bd156fcc59c441ad179ba7e76fa9fb1f15f84d3a86fa0eeb9",
+      "source": "held_j_sq.lean"
+    },
+    {
+      "target": "held_ij",
+      "statement": "(!![Complex.I, 0; 0, -Complex.I] : Matrix (Fin 2) (Fin 2) \u2102) * (!![0, -1; 1, 0] : Matrix (Fin 2) (Fin 2) \u2102) = (!![0, -Complex.I; -Complex.I, 0] : Matrix (Fin 2) (Fin 2) \u2102)",
+      "choice": 1,
+      "scores": [
+        -0.43918725848197937,
+        0.4391861855983734
+      ],
+      "original10ClassScores": [
+        2.4779672622680664,
+        2.4572629928588867,
+        1.3868169784545898,
+        1.1171718835830688,
+        -3.0716161727905273,
+        -0.9755507707595825,
+        0.07504355907440186,
+        0.9397377967834473,
+        -3.6972172260284424,
+        -0.7096165418624878
+      ],
+      "originalTopClass": 0,
+      "actionSHA256": "996f127f83dae031ce04891a1c8fa4c6b1f226295d04871cca06d5f06b5e31f1",
+      "fileSHA256": "0a02d6865637add4c8fb5b67ebc3533047d293e2d4ebedfa6f4c6f39ad425559",
+      "source": "held_ij.lean"
+    },
+    {
+      "target": "held_ji",
+      "statement": "(!![0, -1; 1, 0] : Matrix (Fin 2) (Fin 2) \u2102) * (!![Complex.I, 0; 0, -Complex.I] : Matrix (Fin 2) (Fin 2) \u2102) = -(!![0, -Complex.I; -Complex.I, 0] : Matrix (Fin 2) (Fin 2) \u2102)",
+      "choice": 1,
+      "scores": [
+        -0.4809979498386383,
+        0.48099690675735474
+      ],
+      "original10ClassScores": [
+        2.4513018131256104,
+        2.4212117195129395,
+        1.3915016651153564,
+        1.1023924350738525,
+        -3.1440916061401367,
+        -0.9180339574813843,
+        0.08190959692001343,
+        0.9303537607192993,
+        -3.653090000152588,
+        -0.6634558439254761
+      ],
+      "originalTopClass": 0,
+      "actionSHA256": "996f127f83dae031ce04891a1c8fa4c6b1f226295d04871cca06d5f06b5e31f1",
+      "fileSHA256": "39beddff4476421813ddaf41eb9986f11f87e7502d23f571a5cc1c4d23b758ef",
+      "source": "held_ji.lean"
+    }
+  ],
+  "adapterSHA256": "31ae47c02f29b25486cd92f002f6a2eaaa70718b117040c4c7bdc74a4616e813",
+  "actions": [
+    "\n  rw [Complex.mul_conj, Complex.mul_conj, \u2190 Complex.ofReal_add, h, Complex.ofReal_one]",
+    "\n  ext i j\n  fin_cases i <;> fin_cases j <;>\n    simp [Matrix.mul_apply, Fin.sum_univ_two, Matrix.star_apply] <;>\n    first | ring1 | linear_combination h'"
+  ],
+  "classificationNotProof": "Only two source-derived verified teacher examples; four heldout proof statements exact narrow check, not independent broad generalization or genuine new physical proof. Native gate separate."
+}

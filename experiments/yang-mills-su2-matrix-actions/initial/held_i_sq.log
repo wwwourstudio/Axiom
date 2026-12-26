@@ -1,0 +1,7 @@
+initial/held_i_sq.lean:11:6: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  ?z * (starRingEnd ℂ) ?z
+in the target expression
+  !![Complex.I, 0; 0, -Complex.I] * !![Complex.I, 0; 0, -Complex.I] = -1
+
+⊢ !![Complex.I, 0; 0, -Complex.I] * !![Complex.I, 0; 0, -Complex.I] = -1
+'held_i_sq' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]

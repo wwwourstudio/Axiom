@@ -1,0 +1,19 @@
+initial/held_ij.lean:13:46: warning: This simp argument is unused:
+  Matrix.star_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Matrix.mul_apply, Fin.sum_univ_two]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+initial/held_ij.lean:14:4: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+initial/held_ij.lean:13:65: warning: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+initial/held_ij.lean:14:4: warning: Unused tactic linter: `first
+| ring1
+| linear_combination h'` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'held_ij' depends on axioms: [propext, Classical.choice, Quot.sound]

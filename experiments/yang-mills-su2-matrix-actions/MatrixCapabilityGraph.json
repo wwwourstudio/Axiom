@@ -1,0 +1,144 @@
+{
+  "schema": "axiom.matrix-entry-capability-graph.v1",
+  "scope": "Candidate Samelson right-complex matrix representation only; no exact Axiom physical identity or mass gap proof.",
+  "teacher": {
+    "source": "Lumenary Academy MatrixGroups.lean",
+    "blob": "bb9c95c01ddbebd0763e43440c274c9dfe493a2e",
+    "license": "Apache-2.0",
+    "knownNativeProofs": 2,
+    "teacherMatrixSourceSHA": "e67df9ad944d617ee52518cba464ed30634e8f03d98838301e272183c7683673",
+    "teacherMatrixLogSHA": "1a3ce29d61e9896a875fb9c49a17736681c7a4115eb76c2c2d7b464fe097a3e3"
+  },
+  "nodes": [
+    {
+      "id": "T",
+      "status": "verified",
+      "statement": "Two exact native teacher demonstrations"
+    },
+    {
+      "id": "A",
+      "status": "trained",
+      "depends": [
+        "T"
+      ],
+      "statement": "Original trigram route selection; I² false route, other 3 choose source matrix action"
+    },
+    {
+      "id": "A.I",
+      "status": "resolved_after_branch",
+      "depends": [
+        "A"
+      ],
+      "statement": "Observed missing typed matrix feature; same 2 training examples augmented with typed finite matrix signature. No heldout labels."
+    },
+    {
+      "id": "F",
+      "depends": [
+        "A",
+        "A.I"
+      ],
+      "status": "native_verified_tactic_stage",
+      "statement": "Extensionality + Fin2 enumeration source action for all 4; verified jointly within each independent basis proof."
+    },
+    {
+      "id": "S",
+      "depends": [
+        "F"
+      ],
+      "status": "native_verified_tactic_stage",
+      "statement": "Scalar simp solved all 4 proofs; public ring/linear fallback linter-unreachable. No standalone scalar entry proofs claimed."
+    },
+    {
+      "id": "M01",
+      "depends": [
+        "S"
+      ],
+      "status": "native_verified_candidate",
+      "statement": "I²=-1",
+      "firstExit": 1,
+      "retakeExit": 0,
+      "logSHA": "41dac65c469baacb3e924c62012bc5af6f9b09efdacc22197b9075a9ff9b436c",
+      "sourceSHA": "6492fa04053467ccc4be13f6546941b736eed831fbc60343bd5684691bad1b11"
+    },
+    {
+      "id": "M02",
+      "depends": [
+        "S"
+      ],
+      "status": "native_verified_candidate",
+      "statement": "J²=-1",
+      "firstExit": 0,
+      "logSHA": "9e07d2e004666a10b1da625da3ffa0952dcc4757be13cfa6e3824f8b5a97de5e"
+    },
+    {
+      "id": "M03",
+      "depends": [
+        "S"
+      ],
+      "status": "native_verified_candidate",
+      "statement": "IJ=K",
+      "firstExit": 0,
+      "logSHA": "8f58c1d1f0094a1b72d68fa1072149b70ad060f913857299c1a59eb00a8a2f0e"
+    },
+    {
+      "id": "M04",
+      "depends": [
+        "S"
+      ],
+      "status": "native_verified_candidate",
+      "statement": "JI=-K",
+      "firstExit": 0,
+      "logSHA": "2daa6ae7474ab05accd8529ef28a693b5570176d6757fffb64e5bfe01101483b"
+    },
+    {
+      "id": "M05",
+      "depends": [
+        "M01",
+        "M02",
+        "M03",
+        "M04"
+      ],
+      "status": "candidate_ready",
+      "statement": "Construct concrete Matrix QuaternionAlgebra.Basis using four exact verified candidate premises; require native qualification and actual model routing."
+    },
+    {
+      "id": "M06",
+      "depends": [
+        "M05"
+      ],
+      "status": "blocked",
+      "statement": "Apply existing liftHom to candidate basis."
+    },
+    {
+      "id": "M00",
+      "status": "open_physical_binding",
+      "statement": "Exact Axiom physical quaternion/trace/Haar model and right-complex coordinate convention mapping."
+    },
+    {
+      "id": "M07",
+      "depends": [
+        "M00",
+        "M06"
+      ],
+      "status": "blocked_physical_binding",
+      "statement": "Actual Axiom-to-external multiplication crosswalk"
+    }
+  ],
+  "model": {
+    "initial": "42059c4e2fcf83a05f6619b614f05dcff20a1544eeb7150a8360f23959b3c6db",
+    "initialWeights": "31ae47c02f29b25486cd92f002f6a2eaaa70718b117040c4c7bdc74a4616e813",
+    "retake": "0679eb2a31348abec7e82fea4c8bdb3588cd001f73417ce61a51210981b3646d",
+    "retakeWeights": "8f89441ebe815e6154aa77d1b4187f7e049a674497f23b970be6181fa7591508",
+    "scope": "CPU NumPy port of actual Neo original trigram linear route optimizer, isolated model; two examples; 3/4 heldout initial, 1/1 targeted failure retake. No global generalization or shared weight overwrite."
+  },
+  "verification": {
+    "allowedAxioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "firstFailure": "rewrite missing scalar pattern in matrix goal; exit1, sorryAx tainted and rejected",
+    "allFourNativeAcceptedViaModelSelectedSourceAction": true,
+    "actualAxiomPhysicalProofs": 0
+  }
+}

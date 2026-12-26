@@ -1,0 +1,53 @@
+{
+  "originalCheckpoint": "711be30503480132536b5e0fcd8188a1430af025314537c36bd821fef31367ab",
+  "originalRuntimeSourceSHA256": "3dc0b0418ed7269d0891c81fc2396894d44d89c355b7ee9c47feccc96f90d93f",
+  "optimizer": "same 600-step .4 learning-rate linear softmax objective and original trigram feature plus one explicitly typed finite-matrix signature feature (not label) as existing Neo exponential route lesson; NumPy CPU port (Metal inaccessible), not same original weights or new canonical model",
+  "training": [
+    {
+      "statement": "(a b : \u2102) (h : Complex.normSq a + Complex.normSq b = 1) :\n    a * (starRingEnd \u2102) a + b * (starRingEnd \u2102) b = 1",
+      "label": 0,
+      "source": "native verified standalone Lumenary same-source scalar norm; prior native exit0"
+    },
+    {
+      "statement": "(a b : \u2102)\n  (h' : a * (starRingEnd \u2102) a + b * (starRingEnd \u2102) b = 1) :\n  (!![a, -(starRingEnd \u2102) b; b, (starRingEnd \u2102) a] : Matrix (Fin 2) (Fin 2) \u2102) *\n  star (!![a, -(starRingEnd \u2102) b; b, (starRingEnd \u2102) a] : Matrix (Fin 2) (Fin 2) \u2102) = 1",
+      "label": 1,
+      "source": "native verified extracted public matrix subgoal; independent teacher exit0"
+    }
+  ],
+  "lossBefore": 0.6931471824645996,
+  "lossAfter": 0.0055649299174547195,
+  "trainingAccuracy": 1.0,
+  "heldoutRows": [
+    {
+      "target": "held_i_sq",
+      "statement": "(!![Complex.I, 0; 0, -Complex.I] : Matrix (Fin 2) (Fin 2) \u2102) * (!![Complex.I, 0; 0, -Complex.I] : Matrix (Fin 2) (Fin 2) \u2102) = -1",
+      "choice": 1,
+      "scores": [
+        -1.778153896331787,
+        1.7781521081924438
+      ],
+      "original10ClassScores": [
+        2.9946069717407227,
+        2.3957066535949707,
+        2.459822177886963,
+        0.2023606300354004,
+        -3.4679505825042725,
+        -1.0985581874847412,
+        0.33947694301605225,
+        0.019861876964569092,
+        -2.941445827484131,
+        -0.9038809537887573
+      ],
+      "originalTopClass": 0,
+      "actionSHA256": "996f127f83dae031ce04891a1c8fa4c6b1f226295d04871cca06d5f06b5e31f1",
+      "fileSHA256": "6492fa04053467ccc4be13f6546941b736eed831fbc60343bd5684691bad1b11",
+      "source": "held_i_sq.lean"
+    }
+  ],
+  "adapterSHA256": "8f89441ebe815e6154aa77d1b4187f7e049a674497f23b970be6181fa7591508",
+  "actions": [
+    "\n  rw [Complex.mul_conj, Complex.mul_conj, \u2190 Complex.ofReal_add, h, Complex.ofReal_one]",
+    "\n  ext i j\n  fin_cases i <;> fin_cases j <;>\n    simp [Matrix.mul_apply, Fin.sum_univ_two, Matrix.star_apply] <;>\n    first | ring1 | linear_combination h'"
+  ],
+  "classificationNotProof": "Failure-localized retake I-squared only; two original source-derived verified teacher examples, no previous heldout labels or successful proofs in training, not independent broad generalization or genuine new physical proof. Native gate separate."
+}

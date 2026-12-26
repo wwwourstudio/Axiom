@@ -1,0 +1,133 @@
+{
+  "modelSha256": "ceb9b50b5e59f14df5a2c7c6c96741db2e0eb4f3c65b4a7fef83a234d5e0be69",
+  "graphSha256": "87ebea6afa75684bffff1065513d5b46335c4ef15087097828988d9c7814150c",
+  "records": [
+    {
+      "id": "M01",
+      "before": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "scope": "I²=-1",
+      "actual": "retain",
+      "latent": [
+        0.45313990665180715,
+        0.7279546851643317,
+        0.05349594977487629,
+        0.5463376393754338
+      ],
+      "acceptedPhysicalProof": false
+    },
+    {
+      "id": "M02",
+      "before": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "scope": "J²=-1",
+      "actual": "retain",
+      "latent": [
+        0.45313990665180715,
+        0.7279546851643317,
+        0.05349594977487629,
+        0.5463376393754338
+      ],
+      "acceptedPhysicalProof": false
+    },
+    {
+      "id": "M03",
+      "before": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "scope": "IJ=K",
+      "actual": "retain",
+      "latent": [
+        0.45313990665180715,
+        0.7279546851643317,
+        0.05349594977487629,
+        0.5463376393754338
+      ],
+      "acceptedPhysicalProof": false
+    },
+    {
+      "id": "M04",
+      "before": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "scope": "JI=-K",
+      "actual": "retain",
+      "latent": [
+        0.45313990665180715,
+        0.7279546851643317,
+        0.05349594977487629,
+        0.5463376393754338
+      ],
+      "acceptedPhysicalProof": false
+    },
+    {
+      "id": "M05",
+      "before": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "scope": "Construct concrete Matrix QuaternionAlgebra.Basis using four exact verified candidate premises; require native qualification and actual model routing.",
+      "actual": "request",
+      "latent": [
+        0.4727416584430575,
+        0.2114519094250883,
+        0.031062691117733354,
+        0.5282815880423198
+      ],
+      "acceptedPhysicalProof": false
+    },
+    {
+      "id": "M06",
+      "before": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "scope": "Apply existing liftHom to candidate basis.",
+      "actual": "request",
+      "latent": [
+        0.4727416584430575,
+        0.2114519094250883,
+        0.031062691117733354,
+        0.5282815880423198
+      ],
+      "acceptedPhysicalProof": false
+    },
+    {
+      "id": "M00",
+      "before": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "scope": "Exact Axiom physical quaternion/trace/Haar model and right-complex coordinate convention mapping.",
+      "actual": "request",
+      "latent": [
+        0.4727416584430575,
+        0.2114519094250883,
+        0.031062691117733354,
+        0.5282815880423198
+      ],
+      "acceptedPhysicalProof": false
+    }
+  ],
+  "qualification": "Frozen actual learned typed note model, input witnesses independently gated native; no physical proof."
+}

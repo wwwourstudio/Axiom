@@ -1,0 +1,348 @@
+{
+  "macInitialMetadata": {
+    "scope": "warm in-memory SQLite metadata-only on Mac; no disk fsync, remote calls, GPU, native compilation or probability of throughput inferred",
+    "machine": "arm64",
+    "sqlite": "3.54.0",
+    "samples": [
+      {
+        "n": 100,
+        "baseline_late_ready": {
+          "median_us": 54.917,
+          "p95_us": 138.25,
+          "vm_ops_lower_bound": 3000,
+          "result": "000099"
+        },
+        "frontier_late_ready": {
+          "median_us": 1.125,
+          "p95_us": 1.75,
+          "vm_ops_lower_bound": 0,
+          "result": "000099"
+        },
+        "active_scan": {
+          "median_us": 4.459,
+          "p95_us": 5,
+          "vm_ops_lower_bound": 300,
+          "result": 0
+        },
+        "baseline_plan": [
+          "SCAN j",
+          "CORRELATED SCALAR SUBQUERY 1",
+          "SEARCH d USING INDEX sqlite_autoindex_deps_1 (job=?)",
+          "SEARCH p USING INDEX sqlite_autoindex_jobs_1 (id=?)"
+        ],
+        "active_partial_index": {
+          "median_us": 1.125,
+          "p95_us": 1.625,
+          "vm_ops_lower_bound": 0,
+          "result": 0
+        },
+        "baseline_all_blocked": {
+          "median_us": 57,
+          "p95_us": 63.292,
+          "vm_ops_lower_bound": 3000,
+          "result": null
+        },
+        "frontier_all_blocked": {
+          "median_us": 0.917,
+          "p95_us": 1.542,
+          "vm_ops_lower_bound": 0,
+          "result": null
+        },
+        "fanout_ready_publish_us": 60.125,
+        "fanout_published": 100,
+        "baseline_first_ready": {
+          "median_us": 2.541,
+          "p95_us": 2.667,
+          "vm_ops_lower_bound": 100,
+          "result": "000000"
+        },
+        "frontier_first_ready": {
+          "median_us": 1.083,
+          "p95_us": 1.167,
+          "vm_ops_lower_bound": 0,
+          "result": "000000"
+        },
+        "baseline_consume_100_us": 846.084,
+        "frontier_consume_100_us": 603
+      },
+      {
+        "n": 1000,
+        "baseline_late_ready": {
+          "median_us": 668.958,
+          "p95_us": 974.709,
+          "vm_ops_lower_bound": 30000,
+          "result": "000999"
+        },
+        "frontier_late_ready": {
+          "median_us": 1.083,
+          "p95_us": 1.541,
+          "vm_ops_lower_bound": 0,
+          "result": "000999"
+        },
+        "active_scan": {
+          "median_us": 34.125,
+          "p95_us": 36.25,
+          "vm_ops_lower_bound": 3000,
+          "result": 0
+        },
+        "baseline_plan": [
+          "SCAN j",
+          "CORRELATED SCALAR SUBQUERY 1",
+          "SEARCH d USING INDEX sqlite_autoindex_deps_1 (job=?)",
+          "SEARCH p USING INDEX sqlite_autoindex_jobs_1 (id=?)"
+        ],
+        "active_partial_index": {
+          "median_us": 1.042,
+          "p95_us": 1.125,
+          "vm_ops_lower_bound": 0,
+          "result": 0
+        },
+        "baseline_all_blocked": {
+          "median_us": 664.375,
+          "p95_us": 980.083,
+          "vm_ops_lower_bound": 30000,
+          "result": null
+        },
+        "frontier_all_blocked": {
+          "median_us": 0.917,
+          "p95_us": 1.25,
+          "vm_ops_lower_bound": 0,
+          "result": null
+        },
+        "fanout_ready_publish_us": 165.167,
+        "fanout_published": 1000,
+        "baseline_first_ready": {
+          "median_us": 2.75,
+          "p95_us": 3.084,
+          "vm_ops_lower_bound": 100,
+          "result": "000000"
+        },
+        "frontier_first_ready": {
+          "median_us": 1.083,
+          "p95_us": 1.209,
+          "vm_ops_lower_bound": 0,
+          "result": "000000"
+        },
+        "baseline_consume_200_us": 1848.708,
+        "frontier_consume_200_us": 1113.208
+      },
+      {
+        "n": 10000,
+        "baseline_late_ready": {
+          "median_us": 7409.146,
+          "p95_us": 8499.583,
+          "vm_ops_lower_bound": 300000,
+          "result": "009999"
+        },
+        "frontier_late_ready": {
+          "median_us": 1.084,
+          "p95_us": 2.375,
+          "vm_ops_lower_bound": 0,
+          "result": "009999"
+        },
+        "active_scan": {
+          "median_us": 339.792,
+          "p95_us": 615.375,
+          "vm_ops_lower_bound": 30000,
+          "result": 0
+        },
+        "baseline_plan": [
+          "SCAN j",
+          "CORRELATED SCALAR SUBQUERY 1",
+          "SEARCH d USING INDEX sqlite_autoindex_deps_1 (job=?)",
+          "SEARCH p USING INDEX sqlite_autoindex_jobs_1 (id=?)"
+        ],
+        "active_partial_index": {
+          "median_us": 1.084,
+          "p95_us": 1.416,
+          "vm_ops_lower_bound": 100,
+          "result": 0
+        },
+        "baseline_all_blocked": {
+          "median_us": 7625.771,
+          "p95_us": 8631.5,
+          "vm_ops_lower_bound": 300000,
+          "result": null
+        },
+        "frontier_all_blocked": {
+          "median_us": 0.917,
+          "p95_us": 1.875,
+          "vm_ops_lower_bound": 0,
+          "result": null
+        },
+        "fanout_ready_publish_us": 1518.125,
+        "fanout_published": 10000,
+        "baseline_first_ready": {
+          "median_us": 2.75,
+          "p95_us": 2.833,
+          "vm_ops_lower_bound": 0,
+          "result": "000000"
+        },
+        "frontier_first_ready": {
+          "median_us": 1.083,
+          "p95_us": 1.167,
+          "vm_ops_lower_bound": 0,
+          "result": "000000"
+        },
+        "baseline_consume_200_us": 1856.5,
+        "frontier_consume_200_us": 1180.084
+      }
+    ]
+  },
+  "macWalMetadata": {
+    "scope": "local temporary file, SQLite WAL synchronous FULL, simple 128B rows, 100 total inserts per case; no proof jobs",
+    "runs": [
+      {
+        "writers": 1,
+        "batch": 1,
+        "rows": 100,
+        "commits": 100,
+        "wall_ms": 12.38,
+        "commit_median_us": 57.874,
+        "lock_wait_p95_us": 6.584,
+        "lock_wait_max_us": 21.834
+      },
+      {
+        "writers": 2,
+        "batch": 1,
+        "rows": 100,
+        "commits": 100,
+        "wall_ms": 10.956,
+        "commit_median_us": 53.771,
+        "lock_wait_p95_us": 5.458,
+        "lock_wait_max_us": 4146.625
+      },
+      {
+        "writers": 1,
+        "batch": 10,
+        "rows": 100,
+        "commits": 10,
+        "wall_ms": 3.778,
+        "commit_median_us": 88.562,
+        "lock_wait_p95_us": 8.667,
+        "lock_wait_max_us": 9.417
+      },
+      {
+        "writers": 2,
+        "batch": 10,
+        "rows": 100,
+        "commits": 10,
+        "wall_ms": 6.521,
+        "commit_median_us": 82.438,
+        "lock_wait_p95_us": 29.375,
+        "lock_wait_max_us": 1529.708
+      }
+    ]
+  },
+  "initialJoinRegression": {
+    "baseline10kMedianUs": 7866.291,
+    "incorrectJoin10kMedianUs": 7795.084,
+    "plan": "SCAN j; correlated dependency lookups; ready lookup; temporary sort"
+  },
+  "correctedIntegratedQuery": {
+    "scope": "actual patched SQL, warm disk-backed metadata read, cloud CPU; no service throughput or proofs",
+    "samples": [
+      {
+        "nodes": 100,
+        "baseline": {
+          "median_us": 51.508,
+          "id": "00099"
+        },
+        "patched_query": {
+          "median_us": 3.535,
+          "id": "00099"
+        },
+        "patched_query_plan": [
+          "SCAN r USING INDEX sqlite_autoindex_ready_2",
+          "SEARCH j USING INDEX sqlite_autoindex_jobs_1 (id=?)",
+          "CORRELATED SCALAR SUBQUERY 1",
+          "SEARCH d USING INDEX sqlite_autoindex_deps_1 (job=?)",
+          "SEARCH p USING INDEX sqlite_autoindex_jobs_1 (id=?)"
+        ]
+      },
+      {
+        "nodes": 1000,
+        "baseline": {
+          "median_us": 782.995,
+          "id": "00999"
+        },
+        "patched_query": {
+          "median_us": 3.696,
+          "id": "00999"
+        },
+        "patched_query_plan": [
+          "SCAN r USING INDEX sqlite_autoindex_ready_2",
+          "SEARCH j USING INDEX sqlite_autoindex_jobs_1 (id=?)",
+          "CORRELATED SCALAR SUBQUERY 1",
+          "SEARCH d USING INDEX sqlite_autoindex_deps_1 (job=?)",
+          "SEARCH p USING INDEX sqlite_autoindex_jobs_1 (id=?)"
+        ]
+      },
+      {
+        "nodes": 10000,
+        "baseline": {
+          "median_us": 8962.127,
+          "id": "09999"
+        },
+        "patched_query": {
+          "median_us": 3.916,
+          "id": "09999"
+        },
+        "patched_query_plan": [
+          "SCAN r USING INDEX sqlite_autoindex_ready_2",
+          "SEARCH j USING INDEX sqlite_autoindex_jobs_1 (id=?)",
+          "CORRELATED SCALAR SUBQUERY 1",
+          "SEARCH d USING INDEX sqlite_autoindex_deps_1 (job=?)",
+          "SEARCH p USING INDEX sqlite_autoindex_jobs_1 (id=?)"
+        ]
+      }
+    ]
+  },
+  "correctedMetadataTests": {
+    "scope": "metadata only, actual patched queue claim used; synthetic state transitions never admitted as proofs; multi-lease metadata prototype only",
+    "samples": [
+      {
+        "n": 100,
+        "rootA_publish_wall_us": 272.67,
+        "rootB_publish_wall_us": 157.49,
+        "oracle_all_stages": true,
+        "distinct_concurrent_metadata_leases": 3,
+        "fourth_blocked": true,
+        "single_expiry_isolation": true,
+        "two_attempt_cap": true,
+        "bad_branch_stays_blocked": true
+      },
+      {
+        "n": 1000,
+        "rootA_publish_wall_us": 1786.39,
+        "rootB_publish_wall_us": 1241.86,
+        "oracle_all_stages": true,
+        "distinct_concurrent_metadata_leases": 3,
+        "fourth_blocked": true,
+        "single_expiry_isolation": true,
+        "two_attempt_cap": true,
+        "bad_branch_stays_blocked": true
+      },
+      {
+        "n": 10000,
+        "rootA_publish_wall_us": 21291.28,
+        "rootB_publish_wall_us": 15780.52,
+        "oracle_all_stages": true,
+        "distinct_concurrent_metadata_leases": 3,
+        "fourth_blocked": true,
+        "single_expiry_isolation": true,
+        "two_attempt_cap": true,
+        "bad_branch_stays_blocked": true
+      }
+    ],
+    "rejected_branch_unlocked": true,
+    "actual_patch_auth_lease_restart": true,
+    "native_rerun_at_metadata_test_time": "blocked Mac offline/cloud toolchain reset; later exact native regression passed (native-tests.log)"
+  },
+  "sourceSHA256": {
+    "queue_service": "29d2f264656ff0a83328306cec2f92035119268e4fd3090b1ad675d435849612",
+    "frontier": "3f97752e15919ae6a0be496e958e5cd3d2413cf5d64b09686a3ee575888d1b78",
+    "test_frontier": "77647416ab5504e0f7a6bb35ceaf91f17b7abc4aa73ead412824c8d8b6799edd",
+    "test_queue": "8ad4aa8bde62b8b900a90717fe402d61f232ab4df457dc0dc4ae8a19b7ac80b0"
+  }
+}

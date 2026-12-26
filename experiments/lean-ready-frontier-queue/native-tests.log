@@ -1,0 +1,41 @@
+Initial failure rejected, dependent gated; service restart
+{
+  "authNegative": 2,
+  "staleLeaseRejected": true,
+  "leaseRecovered": true,
+  "duplicateAdmissionChecked": 4,
+  "nativeAccepted": 3,
+  "nativeRejected": 1,
+  "dependentGated": true,
+  "acceptedObjectUnchanged": true,
+  "repeatAccepted": 0,
+  "status": {
+    "jobs": [
+      {
+        "name": "Independent",
+        "state": "accepted",
+        "attempt": 2,
+        "artifact": "bd21abae1e78e8b2ef411d7089cdcb72e521ddc765c952726a26e55940ec3027"
+      },
+      {
+        "name": "PrerequisiteFailed",
+        "state": "rejected",
+        "attempt": 1,
+        "artifact": null
+      },
+      {
+        "name": "Prerequisite",
+        "state": "accepted",
+        "attempt": 1,
+        "artifact": "d11101ee2576b7a409efeac985f3d36daf8d3a810c6f920bceb5ffc415d3e6bc"
+      },
+      {
+        "name": "Dependent",
+        "state": "accepted",
+        "attempt": 1,
+        "artifact": "138facd5e33317c049040a43e2454df199211fab8a2c0ca7be7632c454b31800"
+      }
+    ],
+    "receipts": 4
+  }
+}

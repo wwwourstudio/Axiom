@@ -1,0 +1,55 @@
+{
+  "scope": "Qualified exact limited one-universal-real-binder alpha-normalization adapter + isolated action6/17 worker. No general Lean parser/semantics claim; no physical theorem or shared checkpoint update. Strictly preserves ordered binders, free symbols, premise/operator order and numeric constants. Rejects nested/malformed/scope-ambiguous syntax. External native Lean always verifies.",
+  "baseCheckpointSHA256": "f44abf5f5316212319b29ec4b4dd5a94c5402cb421235d035180d81ddb1373e9",
+  "trainingRows": 100,
+  "nativeLabelsReused": 100,
+  "nativePriorPoolSHA256": "cf3c88a1445fecd1a5b33cfadbab3f7a87a2d6e3ec5e61b3056c4c7d90da0bd7",
+  "updates": 6,
+  "fresh": {
+    "lexicalBaselineTop1": 100,
+    "adapterUntrainedTop1": 100,
+    "actualAdaptedNativeProved": 100,
+    "byFamilyNative": [
+      50,
+      50
+    ],
+    "retakesNativePass": 3,
+    "retakesNativeSourcePreviouslyVerified": true
+  },
+  "controlledAlias": {
+    "controls": 100,
+    "lexicalOriginalCorrect": 100,
+    "lexicalAliasCorrect": 50,
+    "lexicalDecisionFlips": 50,
+    "adaptedAliasCorrect": 100,
+    "adaptedDecisionFlips": 0,
+    "exactNormalizedFeatureEquality": 100,
+    "nativeProofScope": "Original fresh representatives checked; not separately native compiled alpha aliases."
+  },
+  "normalizationControls": {
+    "alphaExact": 203,
+    "malformedRejected": 5,
+    "premiseStructureDistinct": 2
+  },
+  "candidateCheckpointSHA256": "e606936a41aceb05a09635b73e5fde7f6eec04c770180fc4c01bbca72af54e0e",
+  "rawWeightSHA256": "f4e3b15174b5d5f515b2903c57b617b5842c8dd47acbe5d8e0e8b8d89de9273c",
+  "nativePoolElapsedSeconds": 30.85379283397924,
+  "nativeAuditCount": 103,
+  "noFurtherTraining": true,
+  "noSharedPromotion": true,
+  "next": "Qualify only exact typed scope; integrate with independent receipt router and broaden syntax/structured feature support via new proof-backed tasks, not blind lexical training.",
+  "checksums": {
+    "adapter.py": "a8c99ea8ecffc5b151ee72af634fb883a3d9a191309573ee9c57e21be4da63fb",
+    "manifest.json": "cb7ab342ca95242326c523e0d44b59a92aa5a6182d18f34a53da27c15d9dcbef",
+    "stage100.json": "013c405fbc1bfbc2328b59b6b57990f69d8ac3db9de9caab1a4ebcd58c21f722",
+    "adapted100.npz": "e606936a41aceb05a09635b73e5fde7f6eec04c770180fc4c01bbca72af54e0e",
+    "alias-controls.json": "41339c9291a7663a9daf906b11a9f19631138f90ca09849b5478de1f6a4aa179",
+    "native-pool.json": "1fbab574e4558907706227a0dea24432b746b2dd2a64e97965ad36f1a1271ca8",
+    "adapt100_0.lean": "0a976a484b703d440a8b20a1a740939bb1675d9c91ebe77410ff3a209c795391",
+    "adapt100_1.lean": "7723d84e1bd35da0d26a1674d393d36d0e5ef47bacaf6cc29b5bd4ece89fcb83",
+    "retake100.lean": "61ac434e65c7c054c45aab428d5e73b088051a98074b95ea3574f9e47c4803dc",
+    "adapt100_0.lean.txt": "b3ec2336651b100df50a75388eab0303431fbc5183859844159178bf91ef562b",
+    "adapt100_1.lean.txt": "5cfdaee164f614edd61b62c37643658c37259bf3b1c89cdaf56a56516d3f72f2",
+    "retake100.lean.txt": "fc5999d6a97f9856d1c590190a3e32bde6b505e67933d22def3589300d340bde"
+  }
+}

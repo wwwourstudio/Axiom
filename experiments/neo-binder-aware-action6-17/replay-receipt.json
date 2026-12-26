@@ -1,0 +1,14 @@
+{
+  "exactWeightBytes": true,
+  "numericWeightMaxDiff": 0.0,
+  "lexicalFresh": 100,
+  "adaptedFresh": 100,
+  "lexicalAlias": 50,
+  "adaptedAlias": 100,
+  "retakes": [
+    17,
+    17,
+    17
+  ],
+  "nativeProofs": "separate Lean pool receipts; this script only verifies numeric replay"
+}

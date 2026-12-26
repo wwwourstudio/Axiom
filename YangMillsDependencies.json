@@ -2937,12 +2937,12 @@
           },
           {
             "id": "B.08",
-            "status": "open_unregistered_feature_adapter",
+            "status": "qualified_bounded_binder_adapter",
             "deps": [
               "B.06",
               "B.07"
             ],
-            "claim": "Use binder-aware normalized premise/goal shape or typed feature adapter to remove alpha-name sensitivity; train and independently check on fresh lexical/structural variants before promotion; no more repetitive labels currently."
+            "claim": "Strict one explicit universal real-binder group normalized by position; preserves ordered references, premises, free symbols and token structure. Actual isolated 6/17 Neo candidate, native 100/100 fresh and 3/3 retakes; no broader Lean semantics or physical proof."
           }
         ]
       },
@@ -3040,7 +3040,141 @@
           "scope": "Alpha-renaming only; same n and same premises/mathematical statement. Actual model score changes demonstrate lexical sensitivity, not diagnostic of every internal feature."
         }
       },
-      "next": "B.08 binder-aware normalized premise/goal feature adapter; no additional repetitive labels until a structurally distinct candidate is qualified."
+      "next": "Use independently verified bounded binder-aware specialty with exact typed receipt routing; unsupported scopes fail closed. Physical obligations still open.",
+      "binderAwareVerified": {
+        "path": "experiments/neo-binder-aware-action6-17/",
+        "scope": "Exact limited statement normalization; isolated actual Neo checkpoint, no canonical overwrite or new physical theorem",
+        "existing100NativeLabelsReused": 100,
+        "updates": 6,
+        "freshNativeProofs": 100,
+        "freshCount": 100,
+        "originalRetakesNative": 3,
+        "originalRetakesPreviouslyVerifiedSource": true,
+        "lexicalFreshTop1": 100,
+        "lexicalAliasTop1": 50,
+        "lexicalAliasDecisionFlips": 50,
+        "adaptedAliasTop1": 100,
+        "adaptedAliasDecisionFlips": 0,
+        "alphaExactControls": 203,
+        "malformedScopeRejected": 5,
+        "premiseDifferenceControls": 2,
+        "adapterAliasRepresentativeOnlyNative": true,
+        "portableReplayExactWeightBytes": true,
+        "portableReplayNumericMaxDiff": 0,
+        "checkpointSHA256": "e606936a41aceb05a09635b73e5fde7f6eec04c770180fc4c01bbca72af54e0e",
+        "rawWeightSHA256": "f4e3b15174b5d5f515b2903c57b617b5842c8dd47acbe5d8e0e8b8d89de9273c",
+        "nativePoolSHA256": "1fbab574e4558907706227a0dea24432b746b2dd2a64e97965ad36f1a1271ca8",
+        "aliasControlSHA256": "41339c9291a7663a9daf906b11a9f19631138f90ca09849b5478de1f6a4aa179",
+        "artifactIndex": [
+          {
+            "path": "README.md",
+            "bytes": 2989,
+            "lines": 25,
+            "sha256": "c2838a9b79e9825a7bd0b218f4dfd6495451813e3698586838c9afb070775a66",
+            "gitBlob": "379250c29933636827f0ec54b8e0a62052bce030"
+          },
+          {
+            "path": "adapt100_0.lean",
+            "bytes": 21671,
+            "lines": 110,
+            "sha256": "0a976a484b703d440a8b20a1a740939bb1675d9c91ebe77410ff3a209c795391",
+            "gitBlob": "cf4351b6d79f458f37d95c4cf28ac0a44094d183"
+          },
+          {
+            "path": "adapt100_1.lean",
+            "bytes": 47601,
+            "lines": 110,
+            "sha256": "7723d84e1bd35da0d26a1674d393d36d0e5ef47bacaf6cc29b5bd4ece89fcb83",
+            "gitBlob": "6b1344a1e9b96f73889bc423c58402e1a9371a82"
+          },
+          {
+            "path": "adapted100.npz.b64",
+            "bytes": 48177,
+            "lines": 1,
+            "sha256": "0a92cddecaae52c417b7e8b0fe2051d35f54898f1190853581023ab781e4fb6e",
+            "gitBlob": "88b767eecc4e35f165c25e373af2d30ac10e4b99"
+          },
+          {
+            "path": "alias-controls.json",
+            "bytes": 42079,
+            "lines": 1112,
+            "sha256": "41339c9291a7663a9daf906b11a9f19631138f90ca09849b5478de1f6a4aa179",
+            "gitBlob": "286b21ecf2b5ab6d4bad91db62daba470d3089bf"
+          },
+          {
+            "path": "binder_adapter.py",
+            "bytes": 1845,
+            "lines": 42,
+            "sha256": "c97a599247d5d17f3b6e8eb345cb09c0d379872af2be429b4b0edd570105eb55",
+            "gitBlob": "36f12bd7cd6f9c002951115c32ffbd41150c531f"
+          },
+          {
+            "path": "manifest.json",
+            "bytes": 124980,
+            "lines": 1237,
+            "sha256": "8c33c7439500362b4c573c65fd1e213c291da5bbe4cb1700985dedd354f061bb",
+            "gitBlob": "70f058e74cf25e0933194e107d22937ab55653d4"
+          },
+          {
+            "path": "native-pool.json",
+            "bytes": 1541,
+            "lines": 46,
+            "sha256": "1fbab574e4558907706227a0dea24432b746b2dd2a64e97965ad36f1a1271ca8",
+            "gitBlob": "bf259915c914ac1741b19b97f1639f39a944564b"
+          },
+          {
+            "path": "prior-label-pool.json",
+            "bytes": 1151,
+            "lines": 34,
+            "sha256": "cf3c88a1445fecd1a5b33cfadbab3f7a87a2d6e3ec5e61b3056c4c7d90da0bd7",
+            "gitBlob": "0fbac4574529791bf69b0d27618e232c49013509"
+          },
+          {
+            "path": "qualification-summary.json",
+            "bytes": 3016,
+            "lines": 55,
+            "sha256": "240e2a5a5b6ce66066bf49181030b4a7490c5b7dbcb7ef70c2b8dfee1120e009",
+            "gitBlob": "33a06983e84b88b1873e02ef565a33fd2943ff2d"
+          },
+          {
+            "path": "rehearsallabel0.lean",
+            "bytes": 20076,
+            "lines": 110,
+            "sha256": "0cd66899f261ae9bb96a4e36a44009e4bf17ba9d606b38f119c6bb443ad1c0f2",
+            "gitBlob": "9d2b9e947ab1da5616dcfd834a5d211e7e029d30"
+          },
+          {
+            "path": "rehearsallabel1.lean",
+            "bytes": 43966,
+            "lines": 110,
+            "sha256": "28fd0cca43f44c02cf0c875d83eb8d8f5a133b5e4fc9b9870c34ceae5f73255d",
+            "gitBlob": "538da21db6aa9ab17b2add0f70f5ecd5579364f2"
+          },
+          {
+            "path": "replay-receipt.json",
+            "bytes": 287,
+            "lines": 14,
+            "sha256": "446fa8443640faa31f9747782ac2bc82d254c9b7703de76779eb568cd1655765",
+            "gitBlob": "48d56813878906a162f996a2bd451f4958a86b4c"
+          },
+          {
+            "path": "replay.py",
+            "bytes": 4647,
+            "lines": 55,
+            "sha256": "bf040a4d501e33a5c479f180c18793f2ea0cb993498303c826bdc99a1d14064c",
+            "gitBlob": "56726660f97ccb434a90868e54d786a5cf7b021a"
+          },
+          {
+            "path": "retake100.lean",
+            "bytes": 2794,
+            "lines": 16,
+            "sha256": "61ac434e65c7c054c45aab428d5e73b088051a98074b95ea3574f9e47c4803dc",
+            "gitBlob": "9d87f84cb5cac8afa2cbf34d34933bd2fec491cd"
+          }
+        ],
+        "generalPromotion": false,
+        "physicalProof": false
+      }
     }
   }
 }

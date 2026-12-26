@@ -1,0 +1,46 @@
+{
+  "nativeWorkerLimit": 2,
+  "filesChecked": 3,
+  "verifiedFiles": 3,
+  "elapsedSeconds": 30.85379283397924,
+  "sumJobWallSeconds": 53.05055062496103,
+  "jobs": [
+    {
+      "file": "adapt100_0.lean",
+      "sourceSHA256": "0a976a484b703d440a8b20a1a740939bb1675d9c91ebe77410ff3a209c795391",
+      "startedAtSeconds": 0.002445042016915977,
+      "finishedAtSeconds": 16.850610584020615,
+      "wallSeconds": 16.848165832925588,
+      "nativeExitCode": 0,
+      "verified": true,
+      "axiomAudits": 50,
+      "peakRSSBytes": 952156160,
+      "cpuSeconds": 4.45
+    },
+    {
+      "file": "adapt100_1.lean",
+      "sourceSHA256": "7723d84e1bd35da0d26a1674d393d36d0e5ef47bacaf6cc29b5bd4ece89fcb83",
+      "startedAtSeconds": 0.002538749948143959,
+      "finishedAtSeconds": 22.202531874994747,
+      "wallSeconds": 22.19999329210259,
+      "nativeExitCode": 0,
+      "verified": true,
+      "axiomAudits": 50,
+      "peakRSSBytes": 970915840,
+      "cpuSeconds": 9.14
+    },
+    {
+      "file": "retake100.lean",
+      "sourceSHA256": "61ac434e65c7c054c45aab428d5e73b088051a98074b95ea3574f9e47c4803dc",
+      "startedAtSeconds": 16.8510415420169,
+      "finishedAtSeconds": 30.853432958945632,
+      "wallSeconds": 14.002391499932855,
+      "nativeExitCode": 0,
+      "verified": true,
+      "axiomAudits": 3,
+      "peakRSSBytes": 1090306048,
+      "cpuSeconds": 4.02
+    }
+  ],
+  "note": "Independent native Lean processes, shared on-disk Mathlib cache. This is compiler concurrency, not infinite compute or a mathematical breakthrough."
+}

@@ -1625,20 +1625,20 @@
   },
   "portableMaster": {
     "path": "YangMills.lean",
-    "commit": "6ec77e88e9ca4b9bd7ead7ce7b433648dd0772e7",
-    "gitBlob": "5ad8e2d15973b27a9e591bbb1e82d3941cbd8c92",
-    "sha256": "3f1eeab1ba7ca7d34c1893f660b6c8677529bd3819ede8dd581beb7aaddfd0c5",
+    "commit": "5f68f0a54e6589f7686ffd0dba5fd97266e4150f",
+    "gitBlob": "43830eee9c5b2e5a1025eac90b58c70d9aeab8d5",
+    "sha256": "786a95875be8a82f54f601ec00f45349e9808c6056d5413864a969ad9c88eb99",
     "nativeLean": "4.37.0-rc2",
     "nativeMathlibOnly": true,
     "lean4web4_38Tested": false,
     "nativeExit": 0,
     "activeTheoremsAxiomAudited": 480,
     "errors": 0,
-    "lintWarnings": 239,
+    "lintWarnings": 0,
     "sorryAx": 0,
-    "lines": 6622,
-    "bytes": 414399,
-    "nativeLogSha256": "1be1760efb9f8d57dc46ddc6bf92e94664facd91678b1aa7d8983b9be6c49573",
+    "lines": 6710,
+    "bytes": 419959,
+    "nativeLogSha256": "eecf82999a7d42976fc39e01bc589c51e152c2e95bed7cf5dfeac409e9ce4726",
     "unavailableExternalImports": [
       "CoarseProjection",
       "DoobKernel",
@@ -1657,7 +1657,35 @@
       "M056"
     ],
     "previousReferenceEnabledRevision": "d625ef98c135b1fc006c674e5b86e0eada0eae24",
-    "reason": "Stock Mathlib does not contain the three separately restored reference modules. The complete source is retained as inactive comments for the 10 affected sections; no external source is redistributed. Previous local-reference successful verification is retained, but not claimed as current Mathlib-only proof coverage."
+    "reason": "Stock Mathlib does not contain the three separately restored reference modules. The complete source is retained as inactive comments for the 10 affected sections; no external source is redistributed. Previous local-reference successful verification is retained, but not claimed as current Mathlib-only proof coverage.",
+    "commentOnlyExternalAudit": {
+      "scope": "Source citations and separate open dependency overlays only. Existing active Lean prefix byte-exact; no new declarations, hypotheses, axiom receipts or physical closure.",
+      "baseQualifiedBlob": "2f3a3c7c9f2b7c66c80989bd38d3f41205c91e9c",
+      "appendedUTF8Bytes": 3059,
+      "unchangedNamedPrintedAxiomMaps": 294,
+      "supplements": [
+        {
+          "path": "YangMillsExternalBridge20261028.json",
+          "gitBlob": "67bd5012e606391b1b159a17c493a95c756f9039",
+          "sha256": "f21a980afac83dfc3c7b30e5f993c72d0f20c34fcf1d0d324b7723f3f49618f8",
+          "nodes": 31,
+          "edges": 67,
+          "namespace": "EXT20261028",
+          "status": "source audit / open crosswalk, not new native proof"
+        },
+        {
+          "path": "YangMillsExternalAtomic20261028.json",
+          "gitBlob": "696f9cef167dbdb96c84b0c7acfd703ffeb255d8",
+          "sha256": "b45c7a1b5eab81032192d84be637e8f704b8b2e5fe19a50323670f0c2c93bd33",
+          "atomicChildren": 37,
+          "parentMappings": 10,
+          "childEdges": 72,
+          "namespace": "EXT20261028",
+          "status": "open atomic source-identification obligations"
+        }
+      ],
+      "validation": "All supplement IDs unique, namespaces disjoint, no dangling refs, overlay and child DAG acyclic, ten parent gates resolve. The central physical graph remains unchanged."
+    }
   },
   "deepPhysicalGraph": {
     "schema": "axiom.yang-mills.deep-physical-subdag.v1",

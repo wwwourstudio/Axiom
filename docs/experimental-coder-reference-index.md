@@ -73,3 +73,37 @@ Every worker returns a source pointer, exact observed result, expected result, e
 **Qualitative design:** Visual hierarchy, typography, rhythm, composition, brand coherence, clarity are taste observations. Keep separate from reproducible QA; no conversion predictions or numeric aesthetic score without an independent study.
 
 Record outcomes as pass, fail, not_applicable, not_tested. Compare identical, held-out task families against a frozen baseline and deterministic verified rules. Seal evaluator answers away from the learner; hold task family, compute budget and policy constant. Proposed metrics: verified acceptable outcomes; material unknowns clarified; correct source/version selection; unsupported claims; unauthorized effects; runtime/compute per verified outcome. Treat any unapproved side effect as a gate failure. A reference index is not a model test; no training, benchmark result, deployment, or release is represented here.
+
+## Rust-first reusable kernels and Frontier evidence (proposed)
+
+| Source | Type | Study | Limitation |
+| --- | --- | --- | --- |
+| [Rust Project](https://doc.rust-lang.org/book/) | technical-documentation | Ownership, borrowing, errors, concurrency and bounded computation. | Choose Rust for justified kernels, not rewrite of the current website. |
+| [Rust Project](https://doc.rust-lang.org/cargo/) | technical-documentation | Cargo manifests, lockfiles, reproducible build and tests. | Pinned versions and reviewed dependencies govern. |
+| [Rust Project](https://rust-lang.org/learn/) | technical-documentation | Learning resources and local offline rustup documentation. | Installed toolchain version is the reference. |
+| [Rust and WebAssembly Working Group](https://wasm-bindgen.github.io/wasm-bindgen/) | technical-documentation | Typed Rust/Wasm browser boundary and interoperability. | Benchmark crossing overhead, serialization and browser compatibility; no arbitrary host privileges. |
+| [W3C](https://www.w3.org/TR/webgpu/) | frontier-standard-draft | Compute pipelines, buffers, bind groups, device capabilities. | Candidate Recommendation Draft, not a final recommendation; check current status and support. |
+| [W3C](https://www.w3.org/TR/WGSL/) | frontier-standard-draft | Shader language semantics, compute and rendering, storage and workgroup discipline. | Candidate Recommendation Draft; capability checks, validation and fallback required. |
+| [Three.js](https://threejs.org/docs/) | technical-documentation | Scene graph, materials, cameras, renderers, animation and disposal. | Use matching release documentation; preserve native or static fallback. |
+| [Three.js](https://threejs.org/examples/) | inspiration | Public rendering and animation demonstrations. | Inspiration only; no copying code/assets without licence check. |
+| [wgpu crate documentation](https://docs.rs/wgpu/latest/wgpu/) | technical-documentation | Rust native/browser GPU API and capability discovery. | Choose locked crate version, backend/device limits, native or browser fallback; latest link is discovery only. |
+| [WebAssembly](https://webassembly.org/) | technical-documentation | Portable sandboxed execution concepts and browser interoperability. | Do not treat Wasm as proof of host policy; test runtime/browser support. |
+
+- Rust-first reusable computational kernels when an actual measured bottleneck and correct typed boundary justify it. Use Rust/Wasm for stable numeric/data transforms or graphics and existing web stack for UI; do not rewrite or vendor an unrelated runtime.
+- Prefer existing native CPU/browser API baseline; compare candidate on same authorized input, output tolerances, device and browser. Include serialization, compile/warmup, shader compilation, buffer transfer, memory, bandwidth, latency, energy only if measured, and failed runs.
+- GPU compute and animation only when invited or normal user-requested display work; feature detection, adapter and limits validation, device-loss recovery, memory bounds, native image/CPU/static fallback and reduced-motion preferences. No background hidden training or data egress.
+- A proposed proof/SNARK receipt can attest an explicitly formalized mathematical constraint or receipt validity given assumptions; cannot establish real-world availability, UX satisfaction, performance, empirical facts, model learning, or safe host runtime on its own. No implementation.
+
+Frontier evidence record fields: `kernel_id`, `purpose_and_exact_contract`, `source_provenance_and_licence`, `own_or_third_party`, `source_and_lockfile_revision`, `toolchain_and_backend_versions`, `device_and_browser_capabilities`, `input_and_output_hashes_or_synthetic_fixture_ids`, `test_and_verification_method`, `passed`, `failed`, `hard_cases_and_unknowns`, `bugs_and_limitations`, `compute_time_wall_time_memory_transfer_cost_energy_if_measured`, `fallback_behavior`, `regression_tests`, `review_status`, `rollback_digest`.
+
+### Evidence and upstream update process
+
+1. First record candidate source or kernel in Frontier notes with version, owner/licence, scope and actual measurements.
+2. Reject unverified or private data, unresolved licence, unexplained regressions and unbounded dependencies. Preserve failed evidence and baseline.
+3. Independently qualify exact contract, reference versions, tests, held-out outcomes, fallback performance and resource budgets; no blind updates.
+4. Use only owner-approved versioned candidate promotions after review; preserve rollback and requalification for each app. GitHub stores reviewed notes; no self-modifying updater or source ingestion by this document.
+
+- **rust-kernel** (rust, cargo, rustlearn, wasmbindgen, webassembly): Identify one measured reusable computation, compare existing baseline and proposed Rust/Wasm boundary, report versions, cost, correctness checks and fallback; no rewrite or install. Frontier evidence record, not executable kernel.
+- **graphics-kernel** (webgpu, wgsl, threejs, threeexamples, wgpu, webassembly): Inspect one existing web/compute/animated graphics path. Determine current supported backend, frame cost, memory/transfer limits, device loss and reduced-motion behavior; use same authorized fixture for baseline comparison. Frontier evidence record, native fallback, no code, render generation or background training.
+
+No implemented kernel, mathematical proof receipt, runtime, source update mechanism or benchmark is delivered by this index.

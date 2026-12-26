@@ -1,0 +1,13 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {consoleView,VERSION} from './console.mjs';
+const iso='2026-12-27T00:00:00.000Z',future='2027-01-27T00:00:00.000Z';
+const empty={schema:VERSION,state:'unconfigured',sites:[],keys:[],receipts:[],license:null};
+const fixture={...empty,state:'connected',sites:[{id:'site_a',name:'Synthetic A',status:'active',pairing:'not-paired'}],keys:[{id:'key_a',siteId:'site_a',label:'Fixture metadata',status:'active',createdAt:iso,expiresAt:future,scopes:['status.read']}],receipts:[{id:'receipt_a',siteId:'site_a',at:iso,outcome:'unavailable'}]};
+test('unknown and missing fields fail closed',()=>{for(const raw of [null,{}, {...fixture,token:'fake'}, {...fixture,state:'admin'}, {...fixture,schema:'unknown'}])assert.deepEqual(consoleView(raw),empty)});
+test('inactive connection never exposes data',()=>{for(const state of ['signed-out','loading','unavailable','unconfigured'])assert.deepEqual(consoleView({...fixture,state}),{...empty,state})});
+test('valid connected synthetic metadata retained',()=>assert.deepEqual(consoleView(fixture),fixture));
+test('malformed site and key references fail closed',()=>{for(const f of [{...fixture,sites:[]},{...fixture,sites:[fixture.sites[0],fixture.sites[0]]},{...fixture,keys:[{...fixture.keys[0],siteId:'unlisted'}]},{...fixture,receipts:[{...fixture.receipts[0],siteId:'unlisted'}]}])assert.deepEqual(consoleView(f),empty)});
+test('secret-bearing, admin and broad key fields rejected',()=>{for(const k of [{...fixture.keys[0],secret:'synthetic'},{...fixture.keys[0],scopes:['matrix.admin']},{...fixture.keys[0],scopes:['*']},{...fixture.keys[0],scopes:['status.read','status.read']},{...fixture.keys[0],expiresAt:iso}])assert.deepEqual(consoleView({...fixture,keys:[k]}),empty)});
+test('invalid receipts and license statuses fail closed',()=>{for(const f of [{...fixture,receipts:[{...fixture.receipts[0],outcome:'verified-model'}]},{...fixture,license:{status:'paid',renewsAt:future}},{...fixture,license:{status:'active',renewsAt:'tomorrow'}}])assert.deepEqual(consoleView(f),empty)});
+test('bounds enforced, input object never mutated',()=>{assert.deepEqual(consoleView({...fixture,sites:Array(51).fill(fixture.sites[0])}),empty);const v=consoleView(fixture);v.sites[0].name='changed';assert.equal(fixture.sites[0].name,'Synthetic A')});

@@ -1,0 +1,30 @@
+rules_version = '2';
+service cloud.firestore {
+ match /databases/{database}/documents {
+   function verifiedOwner(uid) {
+     return request.auth != null && request.auth.uid == uid
+       && request.auth.token.email_verified == true
+       && request.auth.token.axiom_owner == true;
+   }
+   // These routes contain sanitized metadata only. All browser writes denied.
+   match /owners/{uid}/sites/{siteId} {
+     allow read: if verifiedOwner(uid);
+     allow write: if false;
+   }
+   match /owners/{uid}/keyMetadata/{keyId} {
+     allow read: if verifiedOwner(uid);
+     allow write: if false;
+   }
+   match /owners/{uid}/receiptMetadata/{receiptId} {
+     allow read: if verifiedOwner(uid);
+     allow write: if false;
+   }
+   match /owners/{uid}/license/current {
+     allow read: if verifiedOwner(uid);
+     allow write: if false;
+   }
+   // Includes private key digests, pairing nonces, device identities, and global
+   // Matrix administration. Never direct browser paths, including for Matrix.
+   match /{document=**} { allow read, write: if false; }
+ }
+}

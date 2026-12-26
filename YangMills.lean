@@ -735,7 +735,7 @@ Standalone source is mathematical research or curriculum, not a physical mass-ga
 namespace MassGapArchive.M002
 
 theorem lesson_rule_0 : ∀ w p q k : ℝ, 0 < p → 0 < q → p*(w*k/p) = q*(w*k/q) := by
-  intros; field_simp <;> ring
+  intros; field_simp -- formerly followed by <;> ring (no goals remained)
 #print axioms lesson_rule_0
 
 theorem lesson_rule_1 : ∀ w p k : ℝ, 0 < p → (w*k+p)-p = w*k := by
@@ -749,7 +749,7 @@ Original Git blob d1a04a595d833c4fa10b81ba7c0a2e69275832e6. Redundant imports li
 Standalone source is mathematical research or curriculum, not a physical mass-gap certificate. -/
 namespace MassGapArchive.M003
 theorem neo_corrected_retake : ∀ w p q : ℝ, 0 < p → 0 < q → p*(w/p) = q*(w/q) := by
-  intros; field_simp <;> ring
+  intros; field_simp -- formerly followed by <;> ring (no goals remained)
 #print axioms neo_corrected_retake
 
 end MassGapArchive.M003
@@ -785,7 +785,7 @@ theorem exam_exponential_contraction : ∀ t m : ℝ, 0 ≤ t → 0 ≤ m → Re
 #print axioms exam_exponential_contraction
 
 theorem exam_transfer_semigroup : ∀ s t m : ℝ, Real.exp (-(s+t)*m) = Real.exp (-s*m) * Real.exp (-t*m) := by
-  intros; rw [← Real.exp_add]; congr 1 <;> ring
+  intros; rw [← Real.exp_add]; congr 1; ring
 #print axioms exam_transfer_semigroup
 
 theorem exam_generator_dominance : ∀ x : ℝ, 0 ≤ x → 1 - Real.exp (-x) ≤ x := by
@@ -805,7 +805,7 @@ theorem exam_two_step_loss : ∀ a b r s m : ℝ, 0 ≤ a → 0 ≤ b → a ≤ 
 #print axioms exam_two_step_loss
 
 theorem exam_reversible_balance : ∀ w p q : ℝ, 0 < p → 0 < q → p*(w/p) = q*(w/q) := by
-  intros; field_simp <;> ring
+  intros; field_simp -- formerly followed by <;> ring (no goals remained)
 #print axioms exam_reversible_balance
 
 theorem exam_scaled_time_order : ∀ a m₁ m₂ : ℝ, 0 < a → m₁ ≤ m₂ → (1-Real.exp (-a*m₁))/a ≤ (1-Real.exp (-a*m₂))/a := by
@@ -1058,7 +1058,7 @@ Standalone source is mathematical research or curriculum, not a physical mass-ga
 namespace MassGapArchive.M018
 
 theorem semigroup_rule_0 : ∀ s t m k : ℝ, Real.exp (-(s+t)*m*k) = Real.exp (-s*m*k) * Real.exp (-t*m*k) := by
-  intros; rw [← Real.exp_add]; congr 1 <;> ring
+  intros; rw [← Real.exp_add]; congr 1; ring
 #print axioms semigroup_rule_0
 
 theorem semigroup_rule_1 : ∀ s t m k : ℝ, Real.exp ((-s*m*k)+(-t*m*k)) = Real.exp (-s*m*k)*Real.exp (-t*m*k) := by
@@ -1072,7 +1072,7 @@ Original Git blob 9fe2782688bd8c8db1d0e77687e4c8b413442499. Redundant imports li
 Standalone source is mathematical research or curriculum, not a physical mass-gap certificate. -/
 namespace MassGapArchive.M019
 theorem neo_semigroup_retake : ∀ s t m : ℝ, Real.exp (-(s+t)*m) = Real.exp (-s*m) * Real.exp (-t*m) := by
-  intros; rw [← Real.exp_add]; congr 1 <;> ring
+  intros; rw [← Real.exp_add]; congr 1; ring
 #print axioms neo_semigroup_retake
 
 end MassGapArchive.M019
@@ -3000,13 +3000,15 @@ namespace MassGapArchive.M032
 set_option maxHeartbeats 100000
 theorem neo_conductance_team_2 : ∀ (e p q flow : ℝ), 0 < e → 0 ≤ p → p ≤ 1/2 → q = 1-p → e*p*q ≤ flow → (e/2)*p ≤ flow := by
   intro e p q flow he hp hp2 hq hflow
-  first
-    | (ring_nf at *; linarith; done)
-    | (rw [hq] at *; nlinarith [mul_nonneg (mul_nonneg he.le hp) (sub_nonneg.mpr hp2)]; done)
-    | (exact?; done)
-    | (apply?; done)
-    | (grind; done)
-    | (positivity; done)
+  -- Historical proof-search fallback scripts (kept for provenance):
+  --   first
+  --     | (ring_nf at *; linarith; done)
+  --     | (rw [hq] at *; nlinarith [mul_nonneg (mul_nonneg he.le hp) (sub_nonneg.mpr hp2)]; done)
+  --     | (exact?; done)
+  --     | (apply?; done)
+  --     | (grind; done)
+  --     | (positivity; done)
+  rw [hq] at *; nlinarith [mul_nonneg (mul_nonneg he.le hp) (sub_nonneg.mpr hp2)]
 #print axioms neo_conductance_team_2
 
 end MassGapArchive.M032
@@ -3056,52 +3058,62 @@ namespace NeoYMConductanceRepair
 
 set_option maxHeartbeats 60000 in
 theorem neo_complement_half : ∀ p q : ℝ, p ≤ 1/2 → q = 1-p → 1/2 ≤ q := by
-  first
-    | (intros; gcongr; done)
-    | (intros; linarith; done)
-    | (intros; nlinarith; done)
-    | (intros; positivity; done)
-    | (intros; ring; done)
+  -- Historical proof-search fallback scripts (kept for provenance):
+  --   first
+  --     | (intros; gcongr; done)
+  --     | (intros; linarith; done)
+  --     | (intros; nlinarith; done)
+  --     | (intros; positivity; done)
+  --     | (intros; ring; done)
+  intros; linarith
 #print axioms neo_complement_half
 
 set_option maxHeartbeats 60000 in
 theorem neo_product_nonnegative : ∀ e p : ℝ, 0 < e → 0 ≤ p → 0 ≤ e*p := by
-  first
-    | (intros; positivity; done)
-    | (intros; ring; done)
-    | (intros; gcongr; done)
-    | (intros; linarith; done)
-    | (intros; nlinarith; done)
+  -- Historical proof-search fallback scripts (kept for provenance):
+  --   first
+  --     | (intros; positivity; done)
+  --     | (intros; ring; done)
+  --     | (intros; gcongr; done)
+  --     | (intros; linarith; done)
+  --     | (intros; nlinarith; done)
+  intros; positivity
 #print axioms neo_product_nonnegative
 
 set_option maxHeartbeats 60000 in
 theorem neo_monotone_half : ∀ r q : ℝ, 0 ≤ r → 1/2 ≤ q → r/2 ≤ r*q := by
-  first
-    | (intros; gcongr; done)
-    | (intros; linarith; done)
-    | (intros; nlinarith; done)
-    | (intros; positivity; done)
-    | (intros; ring; done)
+  -- Historical proof-search fallback scripts (kept for provenance):
+  --   first
+  --     | (intros; gcongr; done)
+  --     | (intros; linarith; done)
+  --     | (intros; nlinarith; done)
+  --     | (intros; positivity; done)
+  --     | (intros; ring; done)
+  intros; nlinarith
 #print axioms neo_monotone_half
 
 set_option maxHeartbeats 60000 in
 theorem neo_half_reassociate : ∀ e p : ℝ, (e/2)*p = (e*p)/2 := by
-  first
-    | (intros; gcongr; done)
-    | (intros; positivity; done)
-    | (intros; linarith; done)
-    | (intros; nlinarith; done)
-    | (intros; ring; done)
+  -- Historical proof-search fallback scripts (kept for provenance):
+  --   first
+  --     | (intros; gcongr; done)
+  --     | (intros; positivity; done)
+  --     | (intros; linarith; done)
+  --     | (intros; nlinarith; done)
+  --     | (intros; ring; done)
+  intros; linarith
 #print axioms neo_half_reassociate
 
 set_option maxHeartbeats 60000 in
 theorem neo_flow_chain : ∀ a b c : ℝ, a ≤ b → b ≤ c → a ≤ c := by
-  first
-    | (intros; gcongr; done)
-    | (intros; linarith; done)
-    | (intros; nlinarith; done)
-    | (intros; positivity; done)
-    | (intros; ring; done)
+  -- Historical proof-search fallback scripts (kept for provenance):
+  --   first
+  --     | (intros; gcongr; done)
+  --     | (intros; linarith; done)
+  --     | (intros; nlinarith; done)
+  --     | (intros; positivity; done)
+  --     | (intros; ring; done)
+  intros; linarith
 #print axioms neo_flow_chain
 
 end NeoYMConductanceRepair
@@ -3117,15 +3129,17 @@ namespace NeoYMObstructionAtoms
 
 set_option maxHeartbeats 100000 in
 theorem neo_threshold_eventual : ∀ (f : ℕ → ℝ) (e : ℝ), Tendsto f atTop (𝓝 0) → 0 < e → ∀ᶠ n in atTop, f n < e := by
-  first
-    | (intros; solve_by_elim; done)
-    | (intros; aesop; done)
-    | (intros; first | solve_by_elim | exact?; done)
-    | (intros; exact?; done)
-    | (intros; apply?; done)
-    | (intros; first | exact? | assumption; done)
-    | (intros; grind; done)
-    | (intros; simp_all; done)
+  -- Historical proof-search fallback scripts (kept for provenance):
+  --   first
+  --     | (intros; solve_by_elim; done)
+  --     | (intros; aesop; done)
+  --     | (intros; first | solve_by_elim | exact?; done)
+  --     | (intros; exact?; done)
+  --     | (intros; apply?; done)
+  --     | (intros; first | exact? | assumption; done)
+  --     | (intros; grind; done)
+  --     | (intros; simp_all; done)
+  intros; first | solve_by_elim | exact?
 #print axioms neo_threshold_eventual
 
 -- set_option maxHeartbeats 100000 in
@@ -3320,45 +3334,53 @@ namespace NeoYMTwoMillion
 
 set_option maxHeartbeats 70000 in
 theorem neo_threshold_eventual_team_1 : ∀ (f : ℕ → ℝ) (e : ℝ), Tendsto f atTop (𝓝 0) → 0 < e → ∀ᶠ n in atTop, f n < e := by
-  first
-    | (intros; exact?; done)
-    | (exact?; done)
-    | (apply?; done)
-    | (solve_by_elim; done)
-    | (intros; apply?; done)
+  -- Historical proof-search fallback scripts (kept for provenance):
+  --   first
+  --     | (intros; exact?; done)
+  --     | (exact?; done)
+  --     | (apply?; done)
+  --     | (solve_by_elim; done)
+  --     | (intros; apply?; done)
+  intros; exact?
 #print axioms neo_threshold_eventual_team_1
 
 set_option maxHeartbeats 70000 in
 theorem neo_threshold_eventual_team_2 : ∀ (f : ℕ → ℝ) (e : ℝ), Tendsto f atTop (𝓝 0) → 0 < e → ∀ᶠ n in atTop, f n < e := by
-  first
-    | (intros; solve_by_elim; done)
-    | (exact?; done)
-    | (apply?; done)
-    | (solve_by_elim; done)
-    | (intros; exact?; done)
-    | (intros; first | solve_by_elim | exact?; done)
+  -- Historical proof-search fallback scripts (kept for provenance):
+  --   first
+  --     | (intros; solve_by_elim; done)
+  --     | (exact?; done)
+  --     | (apply?; done)
+  --     | (solve_by_elim; done)
+  --     | (intros; exact?; done)
+  --     | (intros; first | solve_by_elim | exact?; done)
+  exact?
 #print axioms neo_threshold_eventual_team_2
 
 set_option maxHeartbeats 70000 in
 theorem neo_threshold_eventual_team_3 : ∀ (f : ℕ → ℝ) (e : ℝ), Tendsto f atTop (𝓝 0) → 0 < e → ∀ᶠ n in atTop, f n < e := by
-  first
-    | (intros; aesop; done)
-    | (exact?; done)
-    | (apply?; done)
-    | (solve_by_elim; done)
-    | (intros; exact?; done)
-    | (intros; first | aesop | exact?; done)
+  -- Historical proof-search fallback scripts (kept for provenance):
+  --   first
+  --     | (intros; aesop; done)
+  --     | (exact?; done)
+  --     | (apply?; done)
+  --     | (solve_by_elim; done)
+  --     | (intros; exact?; done)
+  --     | (intros; first | aesop | exact?; done)
+  exact?
 #print axioms neo_threshold_eventual_team_3
 
 set_option maxHeartbeats 70000 in
 theorem neo_threshold_eventual_team_4 : ∀ (f : ℕ → ℝ) (e : ℝ), Tendsto f atTop (𝓝 0) → 0 < e → ∀ᶠ n in atTop, f n < e := by
-  first
-    | (intros; simp_all; done)
-    | (exact?; done)
-    | (apply?; done)
-    | (solve_by_elim; done)
-    | (intros; exact?; done)
-    | (intros; first | simp_all | exact?; done)
+  -- Historical proof-search fallback scripts (kept for provenance):
+  --   first
+  --     | (intros; simp_all; done)
+  --     | (exact?; done)
+  --     | (apply?; done)
+  --     | (solve_by_elim; done)
+  --     | (intros; exact?; done)
+  --     | (intros; first | simp_all | exact?; done)
+  exact?
 #print axioms neo_threshold_eventual_team_4
 
 -- set_option maxHeartbeats 70000 in
@@ -3386,13 +3408,15 @@ theorem neo_threshold_eventual_team_4 : ∀ (f : ℕ → ℝ) (e : ℝ), Tendsto
 
 set_option maxHeartbeats 70000 in
 theorem neo_eventual_witness_team_7 : ∀ (P : ℕ → Prop), (∀ᶠ n in atTop, P n) → ∃ n, P n := by
-  first
-    | (intros; aesop; done)
-    | (exact?; done)
-    | (apply?; done)
-    | (solve_by_elim; done)
-    | (intros; exact?; done)
-    | (intros; first | aesop | exact?; done)
+  -- Historical proof-search fallback scripts (kept for provenance):
+  --   first
+  --     | (intros; aesop; done)
+  --     | (exact?; done)
+  --     | (apply?; done)
+  --     | (solve_by_elim; done)
+  --     | (intros; exact?; done)
+  --     | (intros; first | aesop | exact?; done)
+  intros; aesop
 #print axioms neo_eventual_witness_team_7
 
 -- set_option maxHeartbeats 70000 in
@@ -3419,28 +3443,32 @@ namespace NeoYMVolumeObstruction
 
 set_option maxHeartbeats 100000 in
 theorem neo_positive_each : ∀ n : ℕ, 0 < (1/2:ℝ)^n := by
-  first
-    | (intros; positivity; done)
-    | (intros; norm_num; done)
-    | (intros; simp; done)
-    | (intros; rw [← div_pow]; norm_num; done)
-    | (intros; grind; done)
-    | (intros; nlinarith; done)
-    | (exact?; done)
-    | (intros; exact?; done)
+  -- Historical proof-search fallback scripts (kept for provenance):
+  --   first
+  --     | (intros; positivity; done)
+  --     | (intros; norm_num; done)
+  --     | (intros; simp; done)
+  --     | (intros; rw [← div_pow]; norm_num; done)
+  --     | (intros; grind; done)
+  --     | (intros; nlinarith; done)
+  --     | (exact?; done)
+  --     | (intros; exact?; done)
+  intros; positivity
 #print axioms neo_positive_each
 
 set_option maxHeartbeats 100000 in
 theorem neo_vanishing_ratio : Tendsto (fun n : ℕ => (1/2:ℝ)^n) atTop (𝓝 0) := by
-  first
-    | (intros; grind; done)
-    | (intros; nlinarith; done)
-    | (intros; positivity; done)
-    | (intros; norm_num; done)
-    | (exact?; done)
-    | (intros; exact?; done)
-    | (intros; simp; done)
-    | (intros; rw [← div_pow]; norm_num; done)
+  -- Historical proof-search fallback scripts (kept for provenance):
+  --   first
+  --     | (intros; grind; done)
+  --     | (intros; nlinarith; done)
+  --     | (intros; positivity; done)
+  --     | (intros; norm_num; done)
+  --     | (exact?; done)
+  --     | (intros; exact?; done)
+  --     | (intros; simp; done)
+  --     | (intros; rw [← div_pow]; norm_num; done)
+  norm_num
 #print axioms neo_vanishing_ratio
 
 -- set_option maxHeartbeats 100000 in
@@ -3459,15 +3487,17 @@ theorem neo_vanishing_ratio : Tendsto (fun n : ℕ => (1/2:ℝ)^n) atTop (𝓝 0
 
 set_option maxHeartbeats 100000 in
 theorem neo_ratio_formula : ∀ n : ℕ, (1/4:ℝ)^n / (1/2:ℝ)^n = (1/2:ℝ)^n := by
-  first
-    | (intros; positivity; done)
-    | (intros; norm_num; done)
-    | (intros; nlinarith; done)
-    | (intros; simp; done)
-    | (intros; rw [← div_pow]; norm_num; done)
-    | (intros; grind; done)
-    | (exact?; done)
-    | (intros; exact?; done)
+  -- Historical proof-search fallback scripts (kept for provenance):
+  --   first
+  --     | (intros; positivity; done)
+  --     | (intros; norm_num; done)
+  --     | (intros; nlinarith; done)
+  --     | (intros; simp; done)
+  --     | (intros; rw [← div_pow]; norm_num; done)
+  --     | (intros; grind; done)
+  --     | (exact?; done)
+  --     | (intros; exact?; done)
+  intros; rw [← div_pow]; norm_num
 #print axioms neo_ratio_formula
 
 end NeoYMVolumeObstruction
@@ -3483,41 +3513,47 @@ namespace NeoYMVolumeRetake
 
 set_option maxHeartbeats 100000 in
 theorem neo_positive_each : ∀ n : ℕ, 0 < (1/2:ℝ)^n := by
-  first
-    | (intros; positivity; done)
-    | (intros; norm_num; done)
-    | (intros; simp; done)
-    | (intros; rw [← div_pow]; norm_num; done)
-    | (intros; grind; done)
-    | (intros; nlinarith; done)
-    | (exact?; done)
-    | (intros; exact?; done)
+  -- Historical proof-search fallback scripts (kept for provenance):
+  --   first
+  --     | (intros; positivity; done)
+  --     | (intros; norm_num; done)
+  --     | (intros; simp; done)
+  --     | (intros; rw [← div_pow]; norm_num; done)
+  --     | (intros; grind; done)
+  --     | (intros; nlinarith; done)
+  --     | (exact?; done)
+  --     | (intros; exact?; done)
+  intros; positivity
 #print axioms neo_positive_each
 
 set_option maxHeartbeats 100000 in
 theorem neo_vanishing_ratio : Tendsto (fun n : ℕ => (1/2:ℝ)^n) atTop (𝓝 0) := by
-  first
-    | (intros; grind; done)
-    | (intros; nlinarith; done)
-    | (intros; positivity; done)
-    | (intros; norm_num; done)
-    | (exact?; done)
-    | (intros; exact?; done)
-    | (intros; simp; done)
-    | (intros; rw [← div_pow]; norm_num; done)
+  -- Historical proof-search fallback scripts (kept for provenance):
+  --   first
+  --     | (intros; grind; done)
+  --     | (intros; nlinarith; done)
+  --     | (intros; positivity; done)
+  --     | (intros; norm_num; done)
+  --     | (exact?; done)
+  --     | (intros; exact?; done)
+  --     | (intros; simp; done)
+  --     | (intros; rw [← div_pow]; norm_num; done)
+  norm_num
 #print axioms neo_vanishing_ratio
 
 set_option maxHeartbeats 100000 in
 theorem neo_ratio_formula : ∀ n : ℕ, (1/4:ℝ)^n / (1/2:ℝ)^n = (1/2:ℝ)^n := by
-  first
-    | (intros; positivity; done)
-    | (intros; norm_num; done)
-    | (intros; nlinarith; done)
-    | (intros; simp; done)
-    | (intros; rw [← div_pow]; norm_num; done)
-    | (intros; grind; done)
-    | (exact?; done)
-    | (intros; exact?; done)
+  -- Historical proof-search fallback scripts (kept for provenance):
+  --   first
+  --     | (intros; positivity; done)
+  --     | (intros; norm_num; done)
+  --     | (intros; nlinarith; done)
+  --     | (intros; simp; done)
+  --     | (intros; rw [← div_pow]; norm_num; done)
+  --     | (intros; grind; done)
+  --     | (exact?; done)
+  --     | (intros; exact?; done)
+  intros; rw [← div_pow]; norm_num
 #print axioms neo_ratio_formula
 
 -- set_option maxHeartbeats 75000 in
@@ -6186,7 +6222,7 @@ theorem likelihood_envelope (l h x : ℝ)
     nlinarith [mul_nonneg (sub_nonneg.mpr hl) (sub_nonneg.mpr hxh)]
 
 theorem likelihood_ratio_tv_bound (l h r : ℝ)
-    (hl : 0 < l) (hl1 : l ≤ 1) (hh : 1 ≤ h) (hlh : l < h)
+    (_hl : 0 < l) (hl1 : l ≤ 1) (_hh : 1 ≤ h) (hlh : l < h)
     (hr : 1 < r) (hratio : h ≤ r^2*l) :
     (1-l)*(h-1)/(h-l) ≤ (r-1)/(r+1) := by
   have hwidth : l < r^2*l := hlh.trans_le hratio
@@ -6351,7 +6387,7 @@ theorem partition_coarse_bridge {X I : Type*} [Fintype X] [DecidableEq I]
 /-- Exact scalar gluing with the standard dimensionless Jerrum-Son-type constant. -/
 theorem decomposition_gap (lr lc γ W B Ein Eout Ec : ℝ)
     (hr : 0 < lr) (hc : 0 < lc) (hγ : 0 ≤ γ)
-    (hW : 0 ≤ W) (hB : 0 ≤ B) (hOut : 0 ≤ Eout)
+    (hW : 0 ≤ W) (_hB : 0 ≤ B) (hOut : 0 ≤ Eout)
     (hwithin : lr*W ≤ Ein) (hbetween : lc*B ≤ Ec)
     (hbridge : Ec ≤ 3*Eout+3*γ*W) :
     min (lc/3) (lc*lr/(3*γ+lc))*(W+B) ≤ Ein+Eout := by
@@ -6368,7 +6404,7 @@ theorem decomposition_gap (lr lc γ W B Ein Eout Ec : ℝ)
       _ = G*(3*γ+lc) := by ring
       _ ≤ (lc*lr/(3*γ+lc))*(3*γ+lc) :=
         mul_le_mul_of_nonneg_right h hden.le
-      _ = lr*lc := by field_simp [ne_of_gt hden] <;> ring
+      _ = lr*lc := by field_simp [ne_of_gt hden] -- formerly followed by <;> ring (no goals remained)
   have h1 := mul_le_mul_of_nonneg_left hbridge hG
   have h2 := mul_le_mul_of_nonneg_left hbetween hG
   have h3 := mul_le_mul_of_nonneg_right hGr hW

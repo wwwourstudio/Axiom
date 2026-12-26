@@ -998,5 +998,519 @@
     ],
     "note": "Native Mac proof used pinned objects and verified source hashes. These are external reference modules; source redistribution permission not established, so not copied into Axiom. Mathlib imports also required."
   },
-  "expandedMasterStatus": "Pending consolidated native compile; existing MassGapFull.lean remains the verified active root at publication of this dependency graph."
+  "expandedMaster": {
+    "path": "YangMills.lean",
+    "sourceCommit": "d625ef98c135b1fc006c674e5b86e0eada0eae24",
+    "gitBlob": "ad9ababfa758c8ec7629f1eb77ea2855cfb41675",
+    "sha256": "ac22d114bc25476e54cead93ab10f6116e437303c9b0a909091098afa779e3b0",
+    "nativeLean": "4.37.0-rc2",
+    "nativeExit": 0,
+    "activeTheoremAxiomAudits": 699,
+    "errors": 0,
+    "lintWarnings": 243,
+    "sorryAx": 0,
+    "lines": 6615,
+    "bytes": 403298,
+    "archiveSections": 63,
+    "rejectedOrIncompatibleCommented": 154,
+    "nativeLogSha256": "6ede40ac2b9a68455b72751c9d7d80061ee9927220238007cbd5c875bf4b886d",
+    "oldRootRetiredCommit": "65fac26392684ffd3b577b710d62545006c1be7b",
+    "archivedRejectedBySection": {
+      "M030": [
+        "pilot_cal_0_act_1",
+        "pilot_cal_0_act_10",
+        "pilot_cal_0_act_11",
+        "pilot_cal_0_act_12",
+        "pilot_cal_0_act_13",
+        "pilot_cal_0_act_14",
+        "pilot_cal_0_act_15",
+        "pilot_cal_0_act_16",
+        "pilot_cal_0_act_17",
+        "pilot_cal_0_act_2",
+        "pilot_cal_0_act_3",
+        "pilot_cal_0_act_4",
+        "pilot_cal_0_act_5",
+        "pilot_cal_0_act_6",
+        "pilot_cal_0_act_7",
+        "pilot_cal_0_act_8",
+        "pilot_cal_0_act_9",
+        "pilot_cal_1_act_0",
+        "pilot_cal_1_act_1",
+        "pilot_cal_1_act_10",
+        "pilot_cal_1_act_11",
+        "pilot_cal_1_act_12",
+        "pilot_cal_1_act_13",
+        "pilot_cal_1_act_14",
+        "pilot_cal_1_act_15",
+        "pilot_cal_1_act_16",
+        "pilot_cal_1_act_17",
+        "pilot_cal_1_act_3",
+        "pilot_cal_1_act_4",
+        "pilot_cal_1_act_5",
+        "pilot_cal_1_act_6",
+        "pilot_cal_1_act_7",
+        "pilot_cal_1_act_8",
+        "pilot_cal_1_act_9",
+        "pilot_cal_2_act_0",
+        "pilot_cal_2_act_1",
+        "pilot_cal_2_act_10",
+        "pilot_cal_2_act_11",
+        "pilot_cal_2_act_12",
+        "pilot_cal_2_act_13",
+        "pilot_cal_2_act_14",
+        "pilot_cal_2_act_15",
+        "pilot_cal_2_act_16",
+        "pilot_cal_2_act_17",
+        "pilot_cal_2_act_2",
+        "pilot_cal_2_act_3",
+        "pilot_cal_2_act_4",
+        "pilot_cal_2_act_5",
+        "pilot_cal_2_act_7",
+        "pilot_cal_2_act_8",
+        "pilot_cal_2_act_9",
+        "pilot_cal_3_act_0",
+        "pilot_cal_3_act_1",
+        "pilot_cal_3_act_10",
+        "pilot_cal_3_act_11",
+        "pilot_cal_3_act_12",
+        "pilot_cal_3_act_13",
+        "pilot_cal_3_act_14",
+        "pilot_cal_3_act_15",
+        "pilot_cal_3_act_16",
+        "pilot_cal_3_act_17",
+        "pilot_cal_3_act_2",
+        "pilot_cal_3_act_3",
+        "pilot_cal_3_act_4",
+        "pilot_cal_3_act_5",
+        "pilot_cal_3_act_6",
+        "pilot_cal_3_act_7",
+        "pilot_cal_3_act_9",
+        "pilot_cal_4_act_0",
+        "pilot_cal_4_act_1",
+        "pilot_cal_4_act_10",
+        "pilot_cal_4_act_11",
+        "pilot_cal_4_act_12",
+        "pilot_cal_4_act_13",
+        "pilot_cal_4_act_15",
+        "pilot_cal_4_act_16",
+        "pilot_cal_4_act_17",
+        "pilot_cal_4_act_2",
+        "pilot_cal_4_act_3",
+        "pilot_cal_4_act_4",
+        "pilot_cal_4_act_5",
+        "pilot_cal_4_act_6",
+        "pilot_cal_4_act_7",
+        "pilot_cal_4_act_8",
+        "pilot_cal_4_act_9",
+        "pilot_cal_5_act_0",
+        "pilot_cal_5_act_1",
+        "pilot_cal_5_act_10",
+        "pilot_cal_5_act_11",
+        "pilot_cal_5_act_12",
+        "pilot_cal_5_act_13",
+        "pilot_cal_5_act_14",
+        "pilot_cal_5_act_15",
+        "pilot_cal_5_act_16",
+        "pilot_cal_5_act_2",
+        "pilot_cal_5_act_3",
+        "pilot_cal_5_act_4",
+        "pilot_cal_5_act_5",
+        "pilot_cal_5_act_6",
+        "pilot_cal_5_act_7",
+        "pilot_cal_5_act_8",
+        "pilot_cal_5_act_9"
+      ],
+      "M036": [
+        "neo_eventual_witness"
+      ],
+      "M038": [
+        "neo_eventual_witness_team_5",
+        "neo_eventual_witness_team_6",
+        "neo_eventual_witness_team_8"
+      ],
+      "M040": [
+        "retry_no_uniform_floor_0",
+        "retry_no_uniform_floor_1",
+        "retry_no_uniform_floor_2",
+        "retry_no_uniform_floor_3"
+      ],
+      "M049": [
+        "neo_assembled_normal_form",
+        "neo_assembled_retrieval"
+      ],
+      "M051": [
+        "neo_multiply_bound_automation_retry",
+        "neo_multiply_bound_simp_retry",
+        "neo_ordered_retry_algebra_retry",
+        "neo_ordered_retry_automation_retry",
+        "neo_ordered_retry_simp_retry",
+        "neo_square_nonnegative_algebra_retry",
+        "neo_square_nonnegative_automation_retry",
+        "neo_square_nonnegative_simp_retry",
+        "neo_weighted_join_algebra_retry",
+        "neo_weighted_join_automation_retry",
+        "neo_weighted_join_simp_retry"
+      ],
+      "M052": [
+        "neo_coordinate_cancel_automation",
+        "neo_coordinate_cancel_retrieval",
+        "neo_coordinate_cancel_simplification",
+        "neo_eigenvector_action_algebra",
+        "neo_eigenvector_action_retrieval",
+        "neo_orthogonal_pair_algebra",
+        "neo_orthogonal_pair_retrieval",
+        "neo_orthogonal_pair_simplification",
+        "neo_sorted_spectrum_algebra",
+        "neo_sorted_spectrum_automation",
+        "neo_sorted_spectrum_retrieval",
+        "neo_sorted_spectrum_simplification",
+        "neo_unit_eigenvector_algebra",
+        "neo_unit_eigenvector_retrieval",
+        "neo_weighted_upper_algebra",
+        "neo_weighted_upper_automation",
+        "neo_weighted_upper_retrieval",
+        "neo_weighted_upper_simplification"
+      ],
+      "M031": [
+        "neo_conductance_team_1"
+      ],
+      "M033": [
+        "neo_conductance_team_3"
+      ],
+      "M034": [
+        "neo_conductance_team_4"
+      ],
+      "M037": [
+        "neo_assembly_finalist_1",
+        "neo_assembly_finalist_10",
+        "neo_assembly_finalist_2",
+        "neo_assembly_finalist_3",
+        "neo_assembly_finalist_4",
+        "neo_assembly_finalist_5",
+        "neo_assembly_finalist_6",
+        "neo_assembly_finalist_7",
+        "neo_assembly_finalist_9"
+      ],
+      "M039": [
+        "neo_no_uniform_floor"
+      ]
+    },
+    "sourceSections": [
+      {
+        "id": "M001",
+        "path": "evidence/neo-research-frontiers/YangMillsFrontier.lean",
+        "originalGitBlob": "b73488e0d6365e5dc491095316a4b240e3e2e7ab"
+      },
+      {
+        "id": "M002",
+        "path": "evidence/neo-research-frontiers/distributed-curriculum/NeoYMBalanceLessonRules.lean",
+        "originalGitBlob": "862e0c38ac00bbf677dc11070f22d8798ae853c6"
+      },
+      {
+        "id": "M003",
+        "path": "evidence/neo-research-frontiers/distributed-curriculum/NeoYMBalanceRetake.lean",
+        "originalGitBlob": "d1a04a595d833c4fa10b81ba7c0a2e69275832e6"
+      },
+      {
+        "id": "M004",
+        "path": "evidence/neo-research-frontiers/distributed-curriculum/NeoYMExamStrict.lean",
+        "originalGitBlob": "58848044a9a5a7598eba914874d17ed1737b9d98"
+      },
+      {
+        "id": "M005",
+        "path": "evidence/neo-research-frontiers/distributed-curriculum/NeoYMExamStrictClean.lean",
+        "originalGitBlob": "18abf3bb3a8e429ead6bb3ffae54069df0d07d71"
+      },
+      {
+        "id": "M006",
+        "path": "evidence/neo-research-frontiers/distributed-curriculum/NeoYMGeneratorBoundRetake.lean",
+        "originalGitBlob": "4f903d733fa9bb9a815a80c48bf22fb6a1b54d6a"
+      },
+      {
+        "id": "M007",
+        "path": "evidence/neo-research-frontiers/distributed-curriculum/NeoYMGeneratorLessonRules.lean",
+        "originalGitBlob": "45ce4dc046512a088aae240e0b8cd90073e18652"
+      },
+      {
+        "id": "M008",
+        "path": "evidence/neo-research-frontiers/distributed-curriculum/NeoYMMillionLessonRetake.lean",
+        "originalGitBlob": "f571789ad69a4a65e3f198abf726a2cd4bc9474f"
+      },
+      {
+        "id": "M009",
+        "path": "evidence/neo-research-frontiers/distributed-curriculum/NeoYMMillionLessonRules.lean",
+        "originalGitBlob": "386e18ce237da398e16651fa7c3bfc83d58ec809"
+      },
+      {
+        "id": "M010",
+        "path": "evidence/neo-research-frontiers/distributed-curriculum/NeoYMPerturbationLessonRules.lean",
+        "originalGitBlob": "1b880e1d4a39af7e2fed6dd96a8227491df68349"
+      },
+      {
+        "id": "M011",
+        "path": "evidence/neo-research-frontiers/distributed-curriculum/NeoYMPerturbationRetake.lean",
+        "originalGitBlob": "b6b735e5874c1a288d7863d146aa8a7ef30b5a23"
+      },
+      {
+        "id": "M012",
+        "path": "evidence/neo-research-frontiers/distributed-curriculum/NeoYMReverseLossLessonRules.lean",
+        "originalGitBlob": "8be1a00a548e064cf48cb2f4895c74d163d76582"
+      },
+      {
+        "id": "M013",
+        "path": "evidence/neo-research-frontiers/distributed-curriculum/NeoYMReverseLossRetake.lean",
+        "originalGitBlob": "7d6b4defaa17e9a6a30e8e8c1fdd2b99022eb655"
+      },
+      {
+        "id": "M014",
+        "path": "evidence/neo-research-frontiers/distributed-curriculum/NeoYMScaledTimeLessonRules.lean",
+        "originalGitBlob": "e75b4f8104a28884918736166104e108f1d68351"
+      },
+      {
+        "id": "M015",
+        "path": "evidence/neo-research-frontiers/distributed-curriculum/NeoYMScaledTimeRetake.lean",
+        "originalGitBlob": "f15453fc70455251add3c18a23b248ec666f402f"
+      },
+      {
+        "id": "M016",
+        "path": "evidence/neo-research-frontiers/distributed-curriculum/NeoYMSectorCoercivityRetake.lean",
+        "originalGitBlob": "cf9c7c957b96bad77dc73a365e252c3e32e9b380"
+      },
+      {
+        "id": "M017",
+        "path": "evidence/neo-research-frontiers/distributed-curriculum/NeoYMSectorLessonRules.lean",
+        "originalGitBlob": "db9f4c7ff45373d8d12d9e12dc10c7f151ad169f"
+      },
+      {
+        "id": "M018",
+        "path": "evidence/neo-research-frontiers/distributed-curriculum/NeoYMSemigroupLessonRules.lean",
+        "originalGitBlob": "ad9cd049bde1b38bbebb0b2ecec3831bedda3ad0"
+      },
+      {
+        "id": "M019",
+        "path": "evidence/neo-research-frontiers/distributed-curriculum/NeoYMSemigroupRetake.lean",
+        "originalGitBlob": "9fe2782688bd8c8db1d0e77687e4c8b413442499"
+      },
+      {
+        "id": "M020",
+        "path": "evidence/neo-research-frontiers/physical-ym/doob-escape/NeoWilsonDoobEscape.lean",
+        "originalGitBlob": "c412b04f6e5bb7e6b2147e382b136bb6ba1ffa85"
+      },
+      {
+        "id": "M021",
+        "path": "evidence/neo-research-frontiers/physical-ym/measured-bridge/NeoWilsonMeasuredBridge.lean",
+        "originalGitBlob": "af7cea46a48e38224929a3bbc7b2b097f8ddc939"
+      },
+      {
+        "id": "M022",
+        "path": "evidence/neo-research-frontiers/physical-ym/mixed-cuts/NeoWilsonMixedCuts.lean",
+        "originalGitBlob": "c8d4cacf6f5b0c043a1e796ab5a6e3733ffd9a76"
+      },
+      {
+        "id": "M023",
+        "path": "evidence/neo-research-frontiers/physical-ym/reference-replay/NeoWilsonReferenceFrontier.lean",
+        "originalGitBlob": "246fddcf531c1a5f1074d033a44256f688c51e86"
+      },
+      {
+        "id": "M024",
+        "path": "evidence/neo-research-frontiers/physical-ym/reflected-restriction/NeoWilsonReflection.lean",
+        "originalGitBlob": "c779cdee8300fcc22b0d79ef9c5e503bbb45c0aa"
+      },
+      {
+        "id": "M025",
+        "path": "evidence/neo-research-frontiers/physical-ym/row-moment-lessons/NeoWilsonRowMoment.lean",
+        "originalGitBlob": "713f1a43832cdee480f023a24b32013ec91346d8"
+      },
+      {
+        "id": "M026",
+        "path": "evidence/neo-research-frontiers/physical-ym/sequential-projection/NeoWilsonSequentialProjection.lean",
+        "originalGitBlob": "aeedf712ceb000acb4bad8aa45c21255dc8c5dae"
+      },
+      {
+        "id": "M027",
+        "path": "evidence/neo-research-frontiers/physical-ym/teacher-conditional-dynamics-v1/teacher-native-requests/task-20070.lean",
+        "originalGitBlob": "458c91a95053bcccdd3809c36224f0c3210fe1d7"
+      },
+      {
+        "id": "M028",
+        "path": "evidence/neo-research-frontiers/physical-ym/teacher-conditional-dynamics-v1/teacher-native-requests/task-20071.lean",
+        "originalGitBlob": "a2a7ab172b69ded05eefa4a04061c840237020f2"
+      },
+      {
+        "id": "M029",
+        "path": "evidence/neo-research-frontiers/physical-ym/teacher-conditional-dynamics-v1/teacher-native-requests/task-20072.lean",
+        "originalGitBlob": "a55cc05359394f9c324ba32b38e21fddc03b4ba8"
+      },
+      {
+        "id": "M030",
+        "path": "evidence/neo-research-frontiers/physical-ym/teacher-native-acceptance-pilot-v1/acceptance-pilot.lean",
+        "originalGitBlob": "db7214a8508dcd74695743bbb7202fb1167c76e2"
+      },
+      {
+        "id": "M031",
+        "path": "evidence/neo-research-frontiers/physical-ym/tournament/NeoYMConductanceFinalist1.lean",
+        "originalGitBlob": "6f2e8a03b9280f46aac0ecb6ea213b4fa95a53e1"
+      },
+      {
+        "id": "M032",
+        "path": "evidence/neo-research-frontiers/physical-ym/tournament/NeoYMConductanceFinalist2.lean",
+        "originalGitBlob": "283b5984fd8a1ce84ef8dbb27026bef64ac39392"
+      },
+      {
+        "id": "M033",
+        "path": "evidence/neo-research-frontiers/physical-ym/tournament/NeoYMConductanceFinalist3.lean",
+        "originalGitBlob": "7c766db62af7454c6f947ad70fe1ffc58a8f8e13"
+      },
+      {
+        "id": "M034",
+        "path": "evidence/neo-research-frontiers/physical-ym/tournament/NeoYMConductanceFinalist4.lean",
+        "originalGitBlob": "f63c0cf316675b683d8406b014e9388ffe45a193"
+      },
+      {
+        "id": "M035",
+        "path": "evidence/neo-research-frontiers/physical-ym/tournament/NeoYMConductanceRepair.lean",
+        "originalGitBlob": "c0d8f66238fbb26cc87368a825254648cf4856ae"
+      },
+      {
+        "id": "M036",
+        "path": "evidence/neo-research-frontiers/physical-ym/tournament/NeoYMObstructionAtoms.lean",
+        "originalGitBlob": "dcd7dc102ae4a3f423f4ec38ee626315a446d91a"
+      },
+      {
+        "id": "M037",
+        "path": "evidence/neo-research-frontiers/physical-ym/tournament/NeoYMTenMillion.lean",
+        "originalGitBlob": "1a0f1ef102edb5819f79e4b50c2f9d01eb8d23fd"
+      },
+      {
+        "id": "M038",
+        "path": "evidence/neo-research-frontiers/physical-ym/tournament/NeoYMTwoMillion.lean",
+        "originalGitBlob": "b020f48f77ee545497ffe6f224365e0196a424bb"
+      },
+      {
+        "id": "M039",
+        "path": "evidence/neo-research-frontiers/physical-ym/tournament/NeoYMVolumeObstruction.lean",
+        "originalGitBlob": "38810f5c65e14ce4c1b242cc509e704c47f2b5a7"
+      },
+      {
+        "id": "M040",
+        "path": "evidence/neo-research-frontiers/physical-ym/tournament/NeoYMVolumeRetake.lean",
+        "originalGitBlob": "829b8eaefc0774070f98abdeb55b1a812142b0a8"
+      },
+      {
+        "id": "M041",
+        "path": "evidence/neo-research-frontiers/physical-ym/tournament/YangMillsPhysicalConductanceTarget.lean",
+        "originalGitBlob": "8f49a438fe4c323c0014c269a1937c759e8df9b6"
+      },
+      {
+        "id": "M042",
+        "path": "evidence/neo-research-frontiers/physical-ym/w3-soft-modes/NeoWilsonW3Atoms.lean",
+        "originalGitBlob": "9da088a6cb2f2ef900758b5f95a209c1fe2e6e82"
+      },
+      {
+        "id": "M043",
+        "path": "evidence/neo-research-frontiers/physical-ym/wilson-coupling/NeoWilsonLocalOscillationCompact.lean",
+        "originalGitBlob": "7a2dc200dd90a35a1331c40de058153d725ad5e1"
+      },
+      {
+        "id": "M044",
+        "path": "evidence/neo-research-frontiers/physical-ym/wilson-coupling/NeoWilsonMixedInfluence.lean",
+        "originalGitBlob": "9d433282fda4a53b75e368d2665817b30c95ea6d"
+      },
+      {
+        "id": "M045",
+        "path": "evidence/neo-research-frontiers/physical-ym/wilson-coupling/NeoYMSpectralCurriculum.lean",
+        "originalGitBlob": "697238d218ba528acd3011e40d94f4bc9e767aa1"
+      },
+      {
+        "id": "M046",
+        "path": "evidence/neo-research-frontiers/ym-tournament/YangMillsGapRoutes.lean",
+        "originalGitBlob": "20a98d23837dd3f8a53d5b1fe2f6e90b31da9113"
+      },
+      {
+        "id": "M047",
+        "path": "evidence/neo-research-frontiers/ym-tournament/YangMillsToyChain.lean",
+        "originalGitBlob": "91eab604b7e24c7328ea215a784fb10382dc8208"
+      },
+      {
+        "id": "M048",
+        "path": "evidence/neo-research-frontiers/ym-tournament/YangMillsToyGapCertificate.lean",
+        "originalGitBlob": "3baf879730eea72e53af1fb863725046b326bfce"
+      },
+      {
+        "id": "M049",
+        "path": "evidence/neo-research-frontiers/ym-tournament/instances/NeoYMAssemblyInstances.lean",
+        "originalGitBlob": "e90d57eba914d88e3dca37f665b8370cacc30239"
+      },
+      {
+        "id": "M050",
+        "path": "evidence/neo-research-frontiers/ym-tournament/instances/NeoYMJoinInstances.lean",
+        "originalGitBlob": "0ad968186deacc481dd6c67dc3fbd1e59676c3a6"
+      },
+      {
+        "id": "M051",
+        "path": "evidence/neo-research-frontiers/ym-tournament/instances/NeoYMSpectralFork.lean",
+        "originalGitBlob": "ef0c63c19d6e2a9b54c7401f162fc3f01e77c093"
+      },
+      {
+        "id": "M052",
+        "path": "evidence/neo-research-frontiers/ym-tournament/instances/NeoYMSpectralInstances.lean",
+        "originalGitBlob": "9cfd7e58f42b5a2202e923f64232f2ca3bb9206b"
+      },
+      {
+        "id": "M053",
+        "path": "evidence/neo-research-frontiers/ym-tournament/instances/NeoYMVerifiedInstances.lean",
+        "originalGitBlob": "0b431e08e24699301f2ece2fa758cf3a00d71605"
+      },
+      {
+        "id": "M054",
+        "path": "evidence/neo-research-frontiers/ym-tournament/instances/YangMillsToyComplete.lean",
+        "originalGitBlob": "6a8b2bcc81aec777238b70ebfde2d0066a2ae3f4"
+      },
+      {
+        "id": "M055",
+        "path": "evidence/neo-research-frontiers/ym-tournament/instances/YangMillsToySpectralBridge.lean",
+        "originalGitBlob": "ee54b8362166553b87b23fbba8be9b09becfb478"
+      },
+      {
+        "id": "M056",
+        "path": "evidence/neo-wilson-backward-20-million-v1/dispatch_worker_1.lean",
+        "originalGitBlob": "ce21a5142b73e4c54077c5f388c11e65dc6ef787"
+      },
+      {
+        "id": "M057",
+        "path": "evidence/neo-wilson-backward-20-million-v1/native_gate.lean",
+        "originalGitBlob": "f16042f9f34276de01280a5dbbacc30ecc610d54"
+      },
+      {
+        "id": "M058",
+        "path": "evidence/ym-j18-reflected-cell-stay/W1ScalarTemplates.lean",
+        "originalGitBlob": "c7fd4d2b652750d3c241a64250d2b2e79d244484"
+      },
+      {
+        "id": "TransferLinked",
+        "path": "evidence/ym-j18-transfer-comparison/TwoHopComparison.lean",
+        "originalGitBlob": "16b886b00f59c9ba06cca5457fabed469462c892"
+      },
+      {
+        "id": "M061",
+        "path": "evidence/ym-j18-transfer-comparison/decomposition/InfluenceAtoms.lean",
+        "originalGitBlob": "18a375e514ce62728329d5de2603589df5b12a6e"
+      },
+      {
+        "id": "M062",
+        "path": "evidence/ym-j18-transfer-comparison/decomposition/ReflectedPartitionGap.lean",
+        "originalGitBlob": "6f9ac1c069807be7ad59a429b09d764c7f9101c0"
+      },
+      {
+        "id": "M063",
+        "path": "evidence/ym-j18-transfer-comparison/training/OverlapTrainingTemplates.lean",
+        "originalGitBlob": "5dc6abb8a6caeec2b51decc9f29c30663d5afcc7"
+      },
+      {
+        "id": "TransferLinked",
+        "path": "evidence/ym-j18-transfer-comparison/OverlapConstruction.lean",
+        "originalGitBlob": "696461d62db208b41276a64812e8df5a0a6e4485"
+      }
+    ]
+  }
 }

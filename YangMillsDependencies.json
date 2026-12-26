@@ -1,0 +1,1002 @@
+{
+  "schema": "axiom.yang-mills.dependencies.v1",
+  "scope": "Research dependency ledger; no full Yang–Mills proof or inferred physical facts. Source DAG and continuum obligations overlap.",
+  "sourceRevision": "05e94e61fa59bf8f4c1da92562193af70d02aade",
+  "sourceGraph": {
+    "nodeCount": 48,
+    "openPhysicalLeaves": 7,
+    "blockedApplications": 14,
+    "verifiedDAG": true,
+    "nodes": [
+      {
+        "id": "G01",
+        "group": "shared",
+        "status": "accepted_definition",
+        "deps": [],
+        "claim": "Fix original stationary unpinned SU(2) Wilson law, finite even dyadic periods >=4, beta>=2, all original times, eligible nonwrapped spatial geometry.",
+        "evidence": "v61 registry and e44a4b8c9888b59cdd6fb98617818849110eac7e",
+        "action": ""
+      },
+      {
+        "id": "G02",
+        "group": "shared",
+        "status": "accepted_definition",
+        "deps": [
+          "G01"
+        ],
+        "claim": "Use actual canonical centered bounded F_i=M_i(h)-E M_i(h), fixed source stencil/halo and h=0 trivial case; no artificial source.",
+        "evidence": "v61 registry and 8df4b86e9096615f165d1602a62b31b10a2ec530",
+        "action": ""
+      },
+      {
+        "id": "G03",
+        "group": "shared",
+        "status": "accepted_analytic",
+        "deps": [
+          "G01",
+          "G02"
+        ],
+        "claim": "True old outgoing interior H_R, old exterior B_old, new exterior B nested, sufficient crossing shell S_R contained in B_old\\B; f=P_Bold F has S_R-measurable version.",
+        "evidence": "v29/v59 referenced in 27aefb5d69b01050a978c525bfb2e50e6f227f1b",
+        "action": ""
+      },
+      {
+        "id": "G04",
+        "group": "shared",
+        "status": "accepted_analytic",
+        "deps": [
+          "G03"
+        ],
+        "claim": "Match every genuine old-shell coordinate with actual private inward mate disjoint F,B, including ordinary seam cases; complete class coverage K<=684, ordinary nonsaturated geometry.",
+        "evidence": "v59 adea2d11ef20ab160061bda13f621225435e75de",
+        "action": ""
+      },
+      {
+        "id": "G05",
+        "group": "shared",
+        "status": "accepted_analytic",
+        "deps": [
+          "G04"
+        ],
+        "claim": "Full raw complement y_c for each proper matched class; conditional product only within class; F,g fixed under Q_c=P_yc; no cross-class independence.",
+        "evidence": "v58/v59 516c27ce1171b456d264611e4f3d2bf8b426b990 54c5887b80e2c793f2956eb3efd82fc65e03c349",
+        "action": ""
+      },
+      {
+        "id": "G06",
+        "group": "shared",
+        "status": "accepted_analytic",
+        "deps": [
+          "G05"
+        ],
+        "claim": "Actual all-strength pair channel innovation epsilon_beta >= c beta^-3; good-row loss >=1/2 and Hoeffding support accounting; no source-relative variance lower inferred.",
+        "evidence": "v58 516c27ce1171b456d264611e4f3d2bf8b426b990",
+        "action": ""
+      },
+      {
+        "id": "G07",
+        "group": "shared",
+        "status": "accepted_analytic",
+        "deps": [
+          "G03"
+        ],
+        "claim": "Nested Pythagoras f=P_BoldF,g=P_BF,J=||g||²,r=f-g,D=||r||² and D=J_old-J.",
+        "evidence": "v61 8df4b86e9096615f165d1602a62b31b10a2ec530",
+        "action": ""
+      },
+      {
+        "id": "G08",
+        "group": "shared",
+        "status": "accepted_analytic",
+        "deps": [
+          "G05",
+          "G07"
+        ],
+        "claim": "A=P_Bold(I-(1/K)sum Q_c)P_Bold on old-exterior L²; 0<=A<=I; T_R/K=<r,A r>.",
+        "evidence": "v60/v61 54c5887b80e2c793f2956eb3efd82fc65e03c349 8df4b86e9096615f165d1602a62b31b10a2ec530",
+        "action": ""
+      },
+      {
+        "id": "G09",
+        "group": "shared",
+        "status": "accepted_analytic",
+        "deps": [
+          "G01",
+          "G04"
+        ],
+        "claim": "Finite selected-coordinate DLR Haar-equivalence at fixed beta and finite spatial regulator; no product exterior law assumed.",
+        "evidence": "v61 e44a4b8c9888b59cdd6fb98617818849110eac7e",
+        "action": ""
+      },
+      {
+        "id": "G10",
+        "group": "shared",
+        "status": "accepted_analytic",
+        "deps": [
+          "G09"
+        ],
+        "claim": "From each singleton invariance, finite joint deletion using finite Haar equivalence and Fubini; completed sigma-field invariance.",
+        "evidence": "v61 e44a4b8c9888b59cdd6fb98617818849110eac7e",
+        "action": ""
+      },
+      {
+        "id": "G11",
+        "group": "shared",
+        "status": "accepted_analytic",
+        "deps": [
+          "G10"
+        ],
+        "claim": "Relative temporal-tail triviality via actual finite-width conditional bridge at fixed regulator, all original time; constants not uniform physically.",
+        "evidence": "v61 e44a4b8c9888b59cdd6fb98617818849110eac7e 27aefb5d69b01050a978c525bfb2e50e6f227f1b",
+        "action": ""
+      },
+      {
+        "id": "G12",
+        "group": "shared",
+        "status": "accepted_analytic",
+        "deps": [
+          "G08",
+          "G11"
+        ],
+        "claim": "Define nonshell W=B_old\\S_R, B subset W; ker A=L²(W). W may strictly exceed B.",
+        "evidence": "v61 e44a4b8c9888b59cdd6fb98617818849110eac7e",
+        "action": ""
+      },
+      {
+        "id": "G13",
+        "group": "shared",
+        "status": "accepted_analytic",
+        "deps": [
+          "G07",
+          "G12"
+        ],
+        "claim": "g_W=P_WF,s=f-g_W,d0=||g_W-g||²=J_W-J,d_*=||s||²; D=d_*+d0, ν_r=ν_s+d0δ0, ν_s({0})=0, positive-band measure unchanged.",
+        "evidence": "v61 8df4b86e9096615f165d1602a62b31b10a2ec530 9fd0788934f7c588d43879d411161742c5a0ae7a",
+        "action": ""
+      },
+      {
+        "id": "G14",
+        "group": "shared",
+        "status": "accepted_analytic",
+        "deps": [
+          "G06",
+          "G08",
+          "G13"
+        ],
+        "claim": "Paid decrement D>=d0+(epsilon_beta/K)T_R=d0+epsilon_beta∫_(0,1]lambda dν_s; separate orthogonal decrement, no double counting.",
+        "evidence": "v61 8df4b86e9096615f165d1602a62b31b10a2ec530",
+        "action": ""
+      },
+      {
+        "id": "G15",
+        "group": "shared",
+        "status": "accepted_analytic",
+        "deps": [
+          "G08"
+        ],
+        "claim": "Canonical reciprocal high-loss upper ∫lambda/(1-lambda)dν<=A_old, no λ=1 atom; cannot invert it into low-loss exclusion.",
+        "evidence": "v60 54c5887b80e2c793f2956eb3efd82fc65e03c349",
+        "action": ""
+      },
+      {
+        "id": "G16",
+        "group": "shared",
+        "status": "accepted_analytic",
+        "deps": [
+          "G03",
+          "G04",
+          "G12"
+        ],
+        "claim": "Graph erosion H_(n+1)=H_n∪S_n, B_(n+1)=W_n exactly; same operator convention per step gives zero atom; eligible containment H_out(R0+floor(n/6))⊂H_n⊂H_out(R0+n).",
+        "evidence": "v61 9fd0788934f7c588d43879d411161742c5a0ae7a",
+        "action": ""
+      },
+      {
+        "id": "G17",
+        "group": "shared",
+        "status": "accepted_analytic_alternative",
+        "deps": [
+          "G03",
+          "G08",
+          "G11"
+        ],
+        "claim": "Alternative reduced exterior E=B∨S_R retains f,g,r,D,T_R, removes zero atom via ker A0=L²(B), positive spectrum generally changes. Do not stack with graph route.",
+        "evidence": "v61 27aefb5d69b01050a978c525bfb2e50e6f227f1b",
+        "action": ""
+      },
+      {
+        "id": "H00",
+        "group": "assumption_mapping",
+        "status": "open_unregistered",
+        "deps": [
+          "G07",
+          "G13",
+          "G14"
+        ],
+        "claim": "Explicitly bind generic Neo-17 V,W,Q,b,d,R,A,E to actual physical variables, or use the exact source-derived spectral route instead. No existing mapping permits claiming abstract hV,hQ,hd,hmargin,h1,h2 proven physically.",
+        "evidence": "worker 17 conditional lemma; v61 machine directive",
+        "action": ""
+      },
+      {
+        "id": "C01",
+        "group": "formal_control",
+        "status": "ready_template",
+        "deps": [],
+        "claim": "Conditional finite sum order (pad <=684 classes with zeros); exact Fin 684 template, not physical lower.",
+        "evidence": "registered course12; native finite_sum prerequisites",
+        "action": "12",
+        "conditionalNativeProofStatus": {
+          "status": "accepted_native_conditional",
+          "proof": "Neo action12"
+        }
+      },
+      {
+        "id": "C02",
+        "group": "formal_control",
+        "status": "accepted_native_prior",
+        "deps": [],
+        "claim": "Generic conditional absorption (b-d)V<=AE given hV,hQ,hd,hmargin,h1,h2; all hypotheses explicit.",
+        "evidence": "previous six-worker Lean receipt 469dc225…; registered course17",
+        "action": "17",
+        "conditionalNativeProofStatus": {
+          "status": "accepted_native_conditional",
+          "proof": "Neo17 prior proof"
+        }
+      },
+      {
+        "id": "C03",
+        "group": "formal_control",
+        "status": "ready_new_shape",
+        "deps": [],
+        "claim": "Scalar intermediate branch: d0≥ηJ and D≥d0 imply D≥ηJ. Does not prove d0/J lower.",
+        "evidence": "v61 8df4b86e9096615f165d1602a62b31b10a2ec530",
+        "action": "",
+        "conditionalNativeProofStatus": {
+          "status": "accepted_native_conditional",
+          "proof": "independently verified existing action3 (not Neo selection)"
+        }
+      },
+      {
+        "id": "C04",
+        "group": "formal_control",
+        "status": "ready_new_shape",
+        "deps": [],
+        "claim": "Scalar resolvent kernel: 0≤λ≤t, t>0 imply 1≤2t/(λ+t).",
+        "evidence": "sufficient bridge for actual low-band mass via standard positive integration; scaffolding derived from 27aefb5d69b01050a978c525bfb2e50e6f227f1b",
+        "action": "",
+        "conditionalNativeProofStatus": {
+          "status": "accepted_native_conditional",
+          "proof": "author-written conditional algebra in original verified master"
+        }
+      },
+      {
+        "id": "C05",
+        "group": "formal_control",
+        "status": "ready_new_shape",
+        "deps": [],
+        "claim": "Scalar band subtraction: D_*≥ρJ and low≤(ρ−η)J imply D_*−low≥ηJ.",
+        "evidence": "source-specific required estimates separated; v61 8df4b86e9096615f165d1602a62b31b10a2ec530",
+        "action": "",
+        "conditionalNativeProofStatus": {
+          "status": "accepted_native_conditional",
+          "proof": "author-written conditional algebra in original verified master"
+        }
+      },
+      {
+        "id": "C06",
+        "group": "formal_control",
+        "status": "ready_new_shape",
+        "deps": [],
+        "claim": "Scalar band-to-energy: t≥0, M≥ηJ, E≥tM imply E≥tηJ.",
+        "evidence": "v61 conditional criterion 8df4b86e9096615f165d1602a62b31b10a2ec530",
+        "action": "",
+        "conditionalNativeProofStatus": {
+          "status": "accepted_native_conditional",
+          "proof": "author-written conditional algebra in original verified master"
+        }
+      },
+      {
+        "id": "C07",
+        "group": "formal_control",
+        "status": "ready_new_shape",
+        "deps": [],
+        "claim": "Scalar paid decrement: D≥d0+εE, d0≥0, ε≥0, E≥tηJ imply D≥ε(tηJ).",
+        "evidence": "v61 exact inequality 8df4b86e9096615f165d1602a62b31b10a2ec530",
+        "action": "",
+        "conditionalNativeProofStatus": {
+          "status": "accepted_native_conditional",
+          "proof": "author-written conditional algebra in original verified master"
+        }
+      },
+      {
+        "id": "C08",
+        "group": "formal_control",
+        "status": "ready_new_shape",
+        "deps": [],
+        "claim": "One-step algebra: D=J_old−J_new, D≥δJ_new imply J_old≥(1+δ)J_new.",
+        "evidence": "graph-shell profile sufficient recurrence",
+        "action": "",
+        "conditionalNativeProofStatus": {
+          "status": "accepted_native_conditional",
+          "proof": "author-written conditional algebra in original verified master"
+        }
+      },
+      {
+        "id": "C09",
+        "group": "formal_control",
+        "status": "ready_new_shape",
+        "deps": [],
+        "claim": "Two-step product: J0≥(1+δ0)J1, J1≥(1+δ1)J2, δ0≥0 imply J0≥(1+δ0)(1+δ1)J2.",
+        "evidence": "conditional accumulation",
+        "action": "",
+        "conditionalNativeProofStatus": {
+          "status": "accepted_native_conditional",
+          "proof": "author-written conditional algebra in original verified master"
+        }
+      },
+      {
+        "id": "C10",
+        "group": "formal_control",
+        "status": "ready_new_shape",
+        "deps": [],
+        "claim": "Outgoing bound transfer by order: J_out≤J_graph≤P implies J_out≤P.",
+        "evidence": "v61 graph containment 9fd0788934f7c588d43879d411161742c5a0ae7a",
+        "action": "",
+        "conditionalNativeProofStatus": {
+          "status": "accepted_native_conditional",
+          "proof": "author-written conditional algebra in original verified master"
+        }
+      },
+      {
+        "id": "S01",
+        "group": "actual_source_comparison_h1",
+        "status": "open_unregistered",
+        "deps": [
+          "G07",
+          "G13"
+        ],
+        "claim": "At each actual radius handle J=0 trivially; for J>0 determine whether d0/J actual intermediate decrement carries a measurable positive/cutoff-compatible fraction. No J floor assumed.",
+        "evidence": "remaining v61 gate 8df4b86e9096615f165d1602a62b31b10a2ec530",
+        "action": ""
+      },
+      {
+        "id": "S02",
+        "group": "actual_source_comparison_h1",
+        "status": "open_unregistered",
+        "deps": [
+          "G13",
+          "G16"
+        ],
+        "claim": "Graph-erosion branch has d0=0, so require actual remaining mass d_*=||s||² relative surviving J (or a block-summed comparison). Establish source lower d_*≥ρJ or alternative joint physical fraction with verified schedule.",
+        "evidence": "remaining v61 gate 9fd0788934f7c588d43879d411161742c5a0ae7a",
+        "action": ""
+      },
+      {
+        "id": "S03",
+        "group": "actual_source_comparison_h1",
+        "status": "open_unregistered",
+        "deps": [
+          "G02",
+          "G07",
+          "G13",
+          "G15"
+        ],
+        "claim": "Establish true canonical-source conditional response/regularized resolvent upper R_t=∫t/(λ+t)dν_s relative to actual J or d_*, uniformly in cutoff/geometry. Zero atom and high-loss upper do not imply this.",
+        "evidence": "remaining v61 red 54c5887b80e2c793f2956eb3efd82fc65e03c349 27aefb5d69b01050a978c525bfb2e50e6f227f1b",
+        "action": ""
+      },
+      {
+        "id": "S04",
+        "group": "actual_source_comparison_h1",
+        "status": "blocked",
+        "deps": [
+          "S03",
+          "C04"
+        ],
+        "claim": "Integrate pointwise kernel comparison for 0<λ≤t: ν_s((0,t])≤2 R_t. Actual measure application must preserve the exact compressed operator and source; scalar proof alone insufficient.",
+        "evidence": "nonnegative integration; source-derived conditional route",
+        "action": ""
+      },
+      {
+        "id": "S05",
+        "group": "actual_source_comparison_h1",
+        "status": "blocked",
+        "deps": [
+          "S02",
+          "S04",
+          "C05"
+        ],
+        "claim": "Choose quantitative target 2 R_t≤(ρ−η)J. Then ν_s((t,1])≥ηJ. Need actual bounds, not an assumed favorable fraction.",
+        "evidence": "v61 conditional criterion; S02 and S03 are open",
+        "action": ""
+      },
+      {
+        "id": "S06",
+        "group": "actual_source_comparison_h1",
+        "status": "blocked",
+        "deps": [
+          "G08",
+          "G13",
+          "S05",
+          "C06"
+        ],
+        "claim": "Integrate actual spectral energy ∫λdν_s≥t ν_s((t,1])≥tηJ, same ν_s convention, no source created by atom removal.",
+        "evidence": "conditional bridge from 8df4b86e9096615f165d1602a62b31b10a2ec530",
+        "action": ""
+      },
+      {
+        "id": "S07",
+        "group": "actual_source_comparison_h1",
+        "status": "blocked",
+        "deps": [
+          "G07",
+          "S01",
+          "C03"
+        ],
+        "claim": "Alternative direct/intermediate branch: if actual d0/J meets required bound, its own decrement pays it; do not demand d0=0.",
+        "evidence": "conditional 8df4b86e9096615f165d1602a62b31b10a2ec530",
+        "action": ""
+      },
+      {
+        "id": "M01",
+        "group": "uniform_margin_hmargin",
+        "status": "open_unregistered",
+        "deps": [
+          "G01",
+          "G06",
+          "G13"
+        ],
+        "claim": "Freeze admissible schedules t>0,ρ≥η>0 and physical scale under which comparison constants are claimed; choose without assuming J positivity or source mass. Quantitative condition not supplied by v61.",
+        "evidence": "source requirement, no positive margin proven",
+        "action": ""
+      },
+      {
+        "id": "M02",
+        "group": "uniform_margin_hmargin",
+        "status": "blocked",
+        "deps": [
+          "M01",
+          "S05"
+        ],
+        "claim": "Prove actual positive-band/source margin under chosen schedules in the actual stationary model; if t,η vary, provide explicit lower rate. This is an open physical estimate, not an arithmetic proof.",
+        "evidence": "v61 red",
+        "action": ""
+      },
+      {
+        "id": "M03",
+        "group": "uniform_margin_hmargin",
+        "status": "blocked",
+        "deps": [
+          "G14",
+          "M02",
+          "S06",
+          "C07"
+        ],
+        "claim": "Combine accepted εβ≥cβ^-3 and actual tη to δ=εβ tη>0, or use S07 direct d0 branch. Need actual cutoff-compatible δ, not generic positivity.",
+        "evidence": "v61 paid decrement",
+        "action": ""
+      },
+      {
+        "id": "T01",
+        "group": "cutoff_transfer_h2",
+        "status": "open_unregistered",
+        "deps": [
+          "G01",
+          "G02"
+        ],
+        "claim": "Bind beta, a_lat, matching length L and source normalization to actual physical cutoff path; verify regimes and constants, no assuming β=O(log 1/a_lat) suffices.",
+        "evidence": "v61 registry/context; physical matching gate",
+        "action": ""
+      },
+      {
+        "id": "T02",
+        "group": "cutoff_transfer_h2",
+        "status": "blocked",
+        "deps": [
+          "S06",
+          "M03",
+          "C08"
+        ],
+        "claim": "For every eligible graph-shell step with actual source estimate establish D_n≥δ_n J_(n+1), hence J_n≥(1+δ_n)J_(n+1).",
+        "evidence": "conditional recurrence",
+        "action": ""
+      },
+      {
+        "id": "T03",
+        "group": "cutoff_transfer_h2",
+        "status": "blocked",
+        "deps": [
+          "T02",
+          "C09"
+        ],
+        "claim": "Accumulate actual verified multi-step product J_N≤J_0 ∏(1+δ_n)^−1; control skipped/exceptional steps and never double count source losses.",
+        "evidence": "finite induction needs actual bounds",
+        "action": ""
+      },
+      {
+        "id": "T04",
+        "group": "cutoff_transfer_h2",
+        "status": "open_unregistered",
+        "deps": [
+          "T01",
+          "G16"
+        ],
+        "claim": "Prove eligible shell-density/coverage across physical radius, handle saturated/wrapping directions with actual geometry, not inferred from nonsaturating containment alone.",
+        "evidence": "v61 9fd0788934f7c588d43879d411161742c5a0ae7a",
+        "action": ""
+      },
+      {
+        "id": "T05",
+        "group": "cutoff_transfer_h2",
+        "status": "blocked",
+        "deps": [
+          "T03",
+          "T04",
+          "T01"
+        ],
+        "claim": "Actual cumulative lower ∑ log(1+δ_n)≥q log(1+N/L) (q>3, required normalization) or other cutoff-compatible decrement profile; no assumed favorable schedule.",
+        "evidence": "physical profile gate remains open",
+        "action": ""
+      },
+      {
+        "id": "T06",
+        "group": "cutoff_transfer_h2",
+        "status": "blocked",
+        "deps": [
+          "G16",
+          "T05",
+          "C10"
+        ],
+        "claim": "Transfer genuine graph-shell J_n profile to outgoing J_out(R0+n)≤J_n using accepted eligible geometry and actual amplitude/matching adjustment.",
+        "evidence": "v61 9fd0788934f7c588d43879d411161742c5a0ae7a",
+        "action": ""
+      },
+      {
+        "id": "T07",
+        "group": "cutoff_transfer_h2",
+        "status": "blocked",
+        "deps": [
+          "T06",
+          "H00"
+        ],
+        "claim": "Actual physical energy/upper comparison R≤AE for chosen binding, or exact alternative source transfer sufficient for full target; not supplied by template.",
+        "evidence": "selected qualitative route not physical h2 proof",
+        "action": ""
+      },
+      {
+        "id": "Z01",
+        "group": "full_mass_gap",
+        "status": "blocked",
+        "deps": [
+          "T06"
+        ],
+        "claim": "Separate physical hidden-center/winding-sector recovery and full-field uniform gap, not a consequence of a reduced source profile alone.",
+        "evidence": "v61 registry, ledger G17/B02",
+        "action": ""
+      },
+      {
+        "id": "Z02",
+        "group": "full_mass_gap",
+        "status": "blocked",
+        "deps": [
+          "Z01",
+          "T01"
+        ],
+        "claim": "Verify genuine tuned continuum construction, correct physical time, OS reconstruction and spectral comparison; both full G and C gates still open.",
+        "evidence": "continuum atomic acceptance map",
+        "action": ""
+      },
+      {
+        "id": "Z03",
+        "group": "full_mass_gap",
+        "status": "blocked",
+        "deps": [
+          "Z01",
+          "Z02"
+        ],
+        "claim": "Full Clay Yang–Mills target only after complete physical and continuum hypotheses independently proved. No conclusion now.",
+        "evidence": "ledger full G/C",
+        "action": ""
+      }
+    ]
+  },
+  "continuum": {
+    "numberedInterfaces": 52,
+    "openComponentCount": 33,
+    "ledger": "evidence/ym-continuum-atomic-map/README.md",
+    "obligations": [
+      {
+        "id": "C01",
+        "statement": "Finite compact-link Wilson partition function Z is finite and positive; normalized measure exists relative to product Haar.",
+        "dependenciesText": "compact G, continuous finite action",
+        "ledgerStatus": "I",
+        "hasOpenComponent": false
+      },
+      {
+        "id": "C02",
+        "statement": "Exact lattice gauge transformation on links preserves Haar and all plaquette trace factors, hence the law.",
+        "dependenciesText": "C01",
+        "ledgerStatus": "I",
+        "hasOpenComponent": false
+      },
+      {
+        "id": "C03",
+        "statement": "Appropriate time-link and time-site reflection quadratic forms are nonnegative on physical positive-time cylinders.",
+        "dependenciesText": "Wilson reflection-positive discretization; actual boundary/reflection compatibility",
+        "ledgerStatus": "I at stated discretization",
+        "hasOpenComponent": false
+      },
+      {
+        "id": "C04",
+        "statement": "Normalized symmetric positive transfer on the physical fixed-volume space has the specified stationary top singlet state; its time step is a.",
+        "dependenciesText": "C01–03, strict kernel positivity and spectral construction",
+        "ledgerStatus": "I, fixed cutoff",
+        "hasOpenComponent": false
+      },
+      {
+        "id": "C05",
+        "statement": "At fixed cutoff, a consistent subsequence of increasing boxes has a local weak limit on the countably indexed product of compact link spaces.",
+        "dependenciesText": "C01, compactness/projection consistency",
+        "ledgerStatus": "I",
+        "hasOpenComponent": false
+      },
+      {
+        "id": "C06",
+        "statement": "Local weak limit preserves cylinder reflection positivity, gauge symmetry and supported inherited translations.",
+        "dependenciesText": "C02–03,C05; continuous local tests",
+        "ledgerStatus": "C",
+        "hasOpenComponent": false
+      },
+      {
+        "id": "C07",
+        "statement": "Select a cutoff stationary state family whose spatial limit is translation invariant and boundary independent on all declared observables.",
+        "dependenciesText": "C04–06",
+        "ledgerStatus": "O; subsequential compactness does not prove uniqueness",
+        "hasOpenComponent": true
+      },
+      {
+        "id": "C08",
+        "statement": "Exact blocking pushforward, source measures, gauge equivariance and retained/complement spaces are identified at every scale.",
+        "dependenciesText": "C02–04; actual block maps",
+        "ledgerStatus": "I/C for exact pushforward; O for physical matching identifications",
+        "hasOpenComponent": true
+      },
+      {
+        "id": "C09",
+        "statement": "Derive uniform one-step relevant/marginal/stable coordinate estimates from actual pushed-forward Wilson interactions; sum all multiscale exceptional histories with uniform constants.",
+        "dependenciesText": "C08; H.13/H.19",
+        "ledgerStatus": "O",
+        "hasOpenComponent": true
+      },
+      {
+        "id": "C10",
+        "statement": "Prove chosen gauge-invariant relevant/marginal coordinates exhaustive and remaining interactions contract.",
+        "dependenciesText": "C09; H.23",
+        "ledgerStatus": "O",
+        "hasOpenComponent": true
+      },
+      {
+        "id": "C11",
+        "statement": "Tune and match an RG family with a single physical calibration, universal asymptotically free coefficients and controlled remainders across horizons.",
+        "dependenciesText": "C09–10; I.33, J.33, K.43",
+        "ledgerStatus": "O",
+        "hasOpenComponent": true
+      },
+      {
+        "id": "C12",
+        "statement": "Prove terminal physical form gap, discarded-sector coercivity and reverse-transfer losses leaving a common strictly positive margin.",
+        "dependenciesText": "C11; H.33–35; J.33 plus either J.10/J.18 or J.23/J.27",
+        "ledgerStatus": "O; local raw-loop result does not fill this",
+        "hasOpenComponent": true
+      },
+      {
+        "id": "C13",
+        "statement": "On every sufficiently fine selected cutoff and all volumes, H_a,V form dominates m_*",
+        "dependenciesText": "",
+        "ledgerStatus": "(I−P_a,V)u",
+        "hasOpenComponent": false
+      },
+      {
+        "id": "C14",
+        "statement": "Every fixed positive-resolution observable is a specified gauge-invariant smeared/regularized coordinate with cutoff-independent target topology; local unflowed fields are a separate family.",
+        "dependenciesText": "C07,C11; K.8",
+        "ledgerStatus": "O",
+        "hasOpenComponent": true
+      },
+      {
+        "id": "C15",
+        "statement": "For every ε>0 choose a compact subset in the joint regularized state space with probability ≥1−ε uniformly over selected cutoff states.",
+        "dependenciesText": "C14; K.8",
+        "ledgerStatus": "O",
+        "hasOpenComponent": true
+      },
+      {
+        "id": "C16",
+        "statement": "Prokhorov/subsequence gives joint Radon law on that space with weak convergence for bounded continuous tests.",
+        "dependenciesText": "C15 and topology hypotheses",
+        "ledgerStatus": "C",
+        "hasOpenComponent": false
+      },
+      {
+        "id": "C17",
+        "statement": "For every regularized label tuple and Schwartz test, obtain seminorm-based uniform moment bounds of order high enough for uniform integrability.",
+        "dependenciesText": "C14; K.12",
+        "ledgerStatus": "O",
+        "hasOpenComponent": true
+      },
+      {
+        "id": "C18",
+        "statement": "Regularized polynomial moments converge on common tests, define tempered distribution tensors and inherit permutation symmetry.",
+        "dependenciesText": "C16–17; uniform integrability and continuity",
+        "ledgerStatus": "C",
+        "hasOpenComponent": false
+      },
+      {
+        "id": "C19",
+        "statement": "Lattice approximations to arbitrary physical translations converge consistently, and rotations in compact subsets of O(4) have vanishing anisotropy error.",
+        "dependenciesText": "C18; K.19–20",
+        "ledgerStatus": "O",
+        "hasOpenComponent": true
+      },
+      {
+        "id": "C20",
+        "statement": "Full Euclidean covariance of regularized Schwinger tensors follows by density and convergence.",
+        "dependenciesText": "C18–19",
+        "ledgerStatus": "C",
+        "hasOpenComponent": false
+      },
+      {
+        "id": "C21",
+        "statement": "Reflection action on regularized insertions respects time-support/reflection-compatible approximants; reflected polynomial evaluations converge.",
+        "dependenciesText": "C03,C18; K.23 premises",
+        "ledgerStatus": "O",
+        "hasOpenComponent": true
+      },
+      {
+        "id": "C22",
+        "statement": "Regularized continuum reflection positivity follows by limit on finite positive-time polynomial tests.",
+        "dependenciesText": "C21",
+        "ledgerStatus": "C",
+        "hasOpenComponent": false
+      },
+      {
+        "id": "C23",
+        "statement": "Supply uniform factorial/order-controlled bound across n using a fixed continuous Hilbertian Schwartz seminorm; regularized positive OS norm and higher connected witness survive.",
+        "dependenciesText": "C17–18; K.29/K.35",
+        "ledgerStatus": "O",
+        "hasOpenComponent": true
+      },
+      {
+        "id": "C24",
+        "statement": "Construct actual renormalized unflowed O_P,a for generating gauge-invariant local differential curvature-polynomial labels P with fixed tensor conjugations and mixing prescriptions.",
+        "dependenciesText": "C11; K.42/K.43",
+        "ledgerStatus": "O",
+        "hasOpenComponent": true
+      },
+      {
+        "id": "C25",
+        "statement": "For each local field tuple, renormalized joint distributions converge on Schwartz tests flat to all orders on every coincidence diagonal.",
+        "dependenciesText": "C24, selected state family C07",
+        "ledgerStatus": "O",
+        "hasOpenComponent": true
+      },
+      {
+        "id": "C26",
+        "statement": "Construct a specified full-Schwartz extension and prove convergence to it, with consistent contact counterterms.",
+        "dependenciesText": "C25; independent K.43 data",
+        "ledgerStatus": "O",
+        "hasOpenComponent": true
+      },
+      {
+        "id": "C27",
+        "statement": "Full local distributions are tempered and normalized at degree 0; form a continuous functional on the finite-word Borchers-Uhlmann test algebra.",
+        "dependenciesText": "C26; distribution seminorm estimates",
+        "ledgerStatus": "O",
+        "hasOpenComponent": true
+      },
+      {
+        "id": "C28",
+        "statement": "Tensor permutation symmetry, conjugation and Euclidean covariance hold on full local tests including contacts, not only separated tests.",
+        "dependenciesText": "C26–27",
+        "ledgerStatus": "O",
+        "hasOpenComponent": true
+      },
+      {
+        "id": "C29",
+        "statement": "For every finite collection of positive-time test words F_i and complex c_i, sum conj(c_i)c_j S(Θ F_i F_j)≥0.",
+        "dependenciesText": "C26–28; actual reflection-compatible contact extension",
+        "ledgerStatus": "O for local family",
+        "hasOpenComponent": true
+      },
+      {
+        "id": "C30",
+        "statement": "The local corrected OS growth criterion holds, e.g. source's sufficient factorial bound with uniform order controls.",
+        "dependenciesText": "C27; M.6/B.11",
+        "ledgerStatus": "O",
+        "hasOpenComponent": true
+      },
+      {
+        "id": "C31",
+        "statement": "For each local finite test word pair F,G with separated translated supports, S(F τ_xG)→S(F)S(G) along the required Euclidean directions.",
+        "dependenciesText": "C26–30; actual uniform clustering or independent proof",
+        "ledgerStatus": "O",
+        "hasOpenComponent": true
+      },
+      {
+        "id": "C32",
+        "statement": "Gauge Ward rows, curvature/Bianchi and differential descendants pass on all Schwartz tests with predetermined contact terms; no disappearing identities at diagonals.",
+        "dependenciesText": "C24–28; K.43",
+        "ledgerStatus": "O",
+        "hasOpenComponent": true
+      },
+      {
+        "id": "C33",
+        "statement": "Fix operator mixing by nondegenerate renormalization conditions and match curvature-square/action coefficient, short-distance/OPE/asymptotic freedom predictions to C11.",
+        "dependenciesText": "C24–28,C32",
+        "ledgerStatus": "O",
+        "hasOpenComponent": true
+      },
+      {
+        "id": "C34",
+        "statement": "For every auxiliary regulator or relevant/marginal deformation, prove vanishing FULL local Schwinger differences by insertion estimates; small bare coefficients alone insufficient.",
+        "dependenciesText": "C24–26,C33",
+        "ledgerStatus": "O",
+        "hasOpenComponent": true
+      },
+      {
+        "id": "C35",
+        "statement": "Construct conserved normalized local stress tensor with Ward/contact relations, and reconstruct its charges as the translation generators on their stated domain.",
+        "dependenciesText": "C32–34,C39 below",
+        "ledgerStatus": "O",
+        "hasOpenComponent": true
+      },
+      {
+        "id": "C36",
+        "statement": "A centered positive-time local test word has strictly positive local OS norm; at least one separated-support higher connected local correlator is nonzero.",
+        "dependenciesText": "C26,C29; witnesses independent of C23",
+        "ledgerStatus": "O",
+        "hasOpenComponent": true
+      },
+      {
+        "id": "C37",
+        "statement": "Local field family generates intended physical cyclic sector and separates local states; specify all additional field labels if needed.",
+        "dependenciesText": "C24,C32–36",
+        "ledgerStatus": "O",
+        "hasOpenComponent": true
+      },
+      {
+        "id": "C38",
+        "statement": "Positive reflected sesquilinear form yields null-space quotient and completed physical Hilbert space; unit gives norm-one vacuum.",
+        "dependenciesText": "C29; C30; positivity Cauchy–Schwarz",
+        "ledgerStatus": "C",
+        "hasOpenComponent": false
+      },
+      {
+        "id": "C39",
+        "statement": "Corrected OS reconstruction gives strongly continuous Poincaré action, positive energy, common invariant dense field domain, local commuting fields on that domain, cyclic invariant vacuum and nonnegative self-adjoint H_loc.",
+        "dependenciesText": "C27–31,C38; established reconstruction theorem",
+        "ledgerStatus": "I/C",
+        "hasOpenComponent": false
+      },
+      {
+        "id": "C40",
+        "statement": "If required, promote weak domain locality to local bounded operator algebras via essential self-adjointness and strong commutation of spacelike separated closures, plus covariance and cyclicity.",
+        "dependenciesText": "C39; B.13 explicitly extra",
+        "ledgerStatus": "O; optional stronger net, not automatic",
+        "hasOpenComponent": true
+      },
+      {
+        "id": "C41",
+        "statement": "A common bounded gauge-invariant positive-time algebra C has quotient images dense in every cutoff physical Hilbert space and its continuum bounded space.",
+        "dependenciesText": "C07,C11,C37; L.37",
+        "ledgerStatus": "O",
+        "hasOpenComponent": true
+      },
+      {
+        "id": "C42",
+        "statement": "Reflection norm pairings converge for every F,G in C, including common unit vector normalized in all spaces.",
+        "dependenciesText": "C41; L.37",
+        "ledgerStatus": "O",
+        "hasOpenComponent": true
+      },
+      {
+        "id": "C43",
+        "statement": "For every fixed physical t≥0 and F,G∈C, ⟨[F]_a,S_a(t)[G]_a⟩→⟨[F],S_b(t)[G]⟩. S_b is strongly continuous symmetric contraction semigroup with invariant unit; cutoff/continuum use same physical time.",
+        "dependenciesText": "C41–42; L.37",
+        "ledgerStatus": "O",
+        "hasOpenComponent": true
+      },
+      {
+        "id": "C44",
+        "statement": "From convergence of core pairings and semigroup composition, weak plus norm convergence yields intrinsic strong semigroup convergence; extend to all convergent vectors by contractivity.",
+        "dependenciesText": "C41–43, self-adjoint semigroups",
+        "ledgerStatus": "C",
+        "hasOpenComponent": false
+      },
+      {
+        "id": "C45",
+        "statement": "Generalized Mosco recovery for closed nonnegative physical energy forms follows from that strong semigroup convergence; the common normalized unit gives strongly convergent vacuum projections.",
+        "dependenciesText": "C44; L.35–36, L.39",
+        "ledgerStatus": "I/C",
+        "hasOpenComponent": false
+      },
+      {
+        "id": "C46",
+        "statement": "Alternative common-rate route: cutoff dense centered vectors satisfy ⟨v,S_a(t)v⟩≤C_a,v exp(−m_*t) for all t≥0, one volume/cutoff-independent m_*>0.",
+        "dependenciesText": "C12, or independent genuine physical estimate",
+        "ledgerStatus": "O; equivalent to gap once spectral theorem applied",
+        "hasOpenComponent": true
+      },
+      {
+        "id": "C47",
+        "statement": "For each spectral interval (0,r] with r<m_*, positivity of spectral measure and C46 force spectral weight zero on dense centered core, hence everywhere.",
+        "dependenciesText": "C46; spectral theorem",
+        "ledgerStatus": "C",
+        "hasOpenComponent": false
+      },
+      {
+        "id": "C48",
+        "statement": "Cutoff form lower bound passes through recovery: E_a(u_a)→E(u), u_a→u and P_a u_a→Pu imply E(u)≥m_*",
+        "dependenciesText": "",
+        "ledgerStatus": "(I−P)u",
+        "hasOpenComponent": false
+      },
+      {
+        "id": "C49",
+        "statement": "Construct onto vacuum-preserving unitary W from full bounded comparison Hilbert space onto the cyclic local reconstruction, intertwining semigroups for every physical t≥0.",
+        "dependenciesText": "C37,C39,C41–43; M.29/K.43",
+        "ledgerStatus": "O (central independent interface)",
+        "hasOpenComponent": true
+      },
+      {
+        "id": "C50",
+        "statement": "Equality of generators and domains under W follows from semigroup uniqueness, so C48 transfers to actual local H_loc.",
+        "dependenciesText": "C49,C48",
+        "ledgerStatus": "C",
+        "hasOpenComponent": false
+      },
+      {
+        "id": "C51",
+        "statement": "The reconstructed physical kernel consists only of the vacuum via C50 and invariant unit; positive local witness ensures nonzero complement, hence finite positive bottom of positive spectrum ≥m_*.",
+        "dependenciesText": "C36,C50; spectral theorem",
+        "ledgerStatus": "C",
+        "hasOpenComponent": false
+      },
+      {
+        "id": "C52",
+        "statement": "All above statements hold for each compact simple G with same theory identification, physical units, unbounded spatial exhaustion and required axiomatic endpoint.",
+        "dependenciesText": "C01–51; Clay §4",
+        "ledgerStatus": "O, final target",
+        "hasOpenComponent": true
+      }
+    ]
+  },
+  "dispatchPolicy": {
+    "fullGraphAccess": "JEPA only",
+    "workerScope": "One atomic obligation and minimum accepted dependencies; no full graph",
+    "notes": "Workers return proof candidates and exact checker receipts to JEPA",
+    "unlock": "Independent native Lean acceptance with approved axioms and every predecessor verified; physical obligations need source-relative mathematical proof",
+    "recheck": "Recheck affected consumers only when accepted dependency changes",
+    "failure": "Failed attempts never become accepted nodes; preserve notes and branch after 10 seconds without useful progress"
+  },
+  "qualification": "The full physical gap and continuum construction remain open.",
+  "externalPrerequisites": {
+    "source": "Restored conditional Yang–Mills construction, revision 146 (external to Axiom)",
+    "modules": [
+      {
+        "module": "CoarseProjection",
+        "sha256": "2a93d0bed1152ab396a8e5aa8044a77e30d99534d5b6f7cf63ea984a9a8bf762"
+      },
+      {
+        "module": "DoobKernel",
+        "sha256": "5fd01b9456cd23e1b99ee2d9657eb3ba602608c2aae7f632bdfc6b30861743f3"
+      },
+      {
+        "module": "PlaquetteAction",
+        "sha256": "b77042160a872b96751686904e0c6e7c11f95e9f005f88fdc14d3a79e10b25fc"
+      }
+    ],
+    "note": "Native Mac proof used pinned objects and verified source hashes. These are external reference modules; source redistribution permission not established, so not copied into Axiom. Mathlib imports also required."
+  },
+  "expandedMasterStatus": "Pending consolidated native compile; existing MassGapFull.lean remains the verified active root at publication of this dependency graph."
+}

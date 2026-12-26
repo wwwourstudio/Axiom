@@ -61,7 +61,7 @@ For any 2<α<3 choose 2<s<α. Hölder with exponents s/2 and s/(s−2) for Q²Δ
     **E[r² ||V^-1||²]
        ≤ C_(r,α) D ℓ_D² (1+H/D)^(2/α).**               (4)
 
-If D=0 left zero, no divide. For H fixed and D→0, the right tends to zero up to logarithm (since 2/α<1); it does not remain bounded relative D. This is a genuine source-weighted inverse-square cost using exact canonical source and actual conditional rows. No physical claim it is small enough at an eligible scale.
+If D=0 left zero, no divide. For H fixed and D→0, the right tends to zero up to logarithm (since 2/α<1); it does not remain bounded relative D. Since actual ||F||²≤C_r A_h by the known thermal L⁴ envelope, H,D≤C_r A_h. For A_h>0 the right of (4), divided by A_h, is at most C_(r,α) (D/A_h)^(1−2/α) [1+log_+(A_h/D)]². In particular it is bounded uniformly by a constant and tends to zero as D/A_h→0, or bounded by C_(r,α,ε) (D/A_h)^(1−2/α−ε) for any 0<ε<1−2/α. If A_h=0 the canonical source is zero. The same absolute consequence holds for D_G in (5). This is a genuine cutoff-independent source-weighted inverse-square cost relative the known thermal envelope A_h, using exact canonical source and actual conditional rows. It is **not** a uniform bound relative D or J, and no physical claim it is small enough at an eligible scale.
 
 ## 4. Local condition innovation and exact invariant coordinate use
 

@@ -66,9 +66,9 @@ If C_R saturates all spatial directions, the exterior is trivial and the invaria
 
 At each θ a sufficient local matrix condition is \(v_dv_d^*\preceq W_R(θ) S_d(θ)\) for every finite family d, with one nonnegative measurable profile W_R independent of d. Because v_d lies in range almost everywhere, this is exactly the bound \(v_d^* S_d^\dagger v_d≤W_R\) (conjugate by inverse square root on range). We may instead allow family-dependent profiles with a uniform bound on their integrals. Either choice
 \[
- \sup_d\int W_{R,d}(θ)dθ/(2π)≤A_L^2(1+R/L)^{-2q},\quad q>3,                 \tag{2}
+ \sup_d\int W_{R,d}(θ)dθ/(2π)≤A_L(1+R/L)^{-q},\quad q>3,                 \tag{2}
 \]
-suffices for the machine-selected norm decay by (1). Even weaker, bound integrated regularized Schur quantities for **all** finite d, uniformly as η→0, without a pointwise profile. The necessary and sufficient integrated statement is (1) with this same threshold; (2) makes the frequency/collective structure explicit. Constants and limits must be uniform in actual admissible β, a_lat, spatial periods and growing R/L. \(a_{\rm lat}R\) and \(a_{\rm lat}L\) remain physical lengths. No cap time T replaced by an effective θ. With the actual norm amplitude \(A_L\), the existing required extrapolation budget remains independently
+suffices for the machine-selected **squared-norm** decay by (1). The exact registry uses superscript 2 in ||m_R||²; a separate stricter norm-amplitude bound would require its amplitude squared and exponent doubled, but is not required by v29. Even weaker, bound integrated regularized Schur quantities for **all** finite d, uniformly as η→0, without a pointwise profile. The necessary and sufficient integrated statement is (1) with this same threshold; (2) makes the frequency/collective structure explicit. Constants and limits must be uniform in actual admissible β, a_lat, spatial periods and growing R/L. \(a_{\rm lat}R\) and \(a_{\rm lat}L\) remain physical lengths. No cap time T replaced by an effective θ. With the actual squared-predictor amplitude \(A_L\), the existing required extrapolation budget remains independently
 \[
  m_{\rm extrap}>6/(q-3),\quad
  C_{m_{\rm extrap}}\beta^{-8/(m_{\rm extrap}+2)}

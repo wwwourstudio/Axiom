@@ -1,0 +1,4 @@
+# v50 actual saved teacher problem-only replay
+Author: Uncle Ted.
+
+Pre-inference registry 502a98e1871d1580aeb5cc0dd7a669aee5c7dd71, SHA-256 5ca63e39abffddfb2bacc4256cf5d9c122b7b01971be3f5f5632830703631733. Actual finite read-only NumPy exit0, verified immutable teacher SHA and all108 predictions unchanged. Teacher archive 2a2c88a76e1cddbdac627442260bb69ba9a5ad43 / evidence/neo-research-frontiers/physical-ym/teacher-native-acceptance-pilot-v1/native-acceptance-teacher-candidate.npz; measured state 2cd361dcab8f9048ff0757e708a8ef9351de2509 / evidence/neo-research-frontiers/physical-ym/teacher-next-step-routing-v1/teacher-next-native-result.json, native2/6 unchanged. Experimental 1242 scalar acceptance predictor not proof solver. FORCE .2811744920025052, MARKED .19179949586774944, THICK .09438409469081072, CENTER .036901263781222285. Primary only, no independent new replay or learner update. No tactic selected; v49 scope informs registry refinement only.

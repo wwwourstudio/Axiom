@@ -1,0 +1,178 @@
+{
+  "scored": {
+    "holdout": {
+      "n": 100,
+      "correct": 100,
+      "confusion": [
+        [
+          17,
+          0,
+          0
+        ],
+        [
+          0,
+          17,
+          0
+        ],
+        [
+          0,
+          0,
+          66
+        ]
+      ],
+      "baseline": 100,
+      "patterns": 12,
+      "loss": {
+        "n": 100,
+        "persistenceMse": 0.24875,
+        "predictorMse": 0.014480618129097664
+      }
+    },
+    "contrast": {
+      "n": 72,
+      "correct": 72,
+      "confusion": [
+        [
+          12,
+          0,
+          0
+        ],
+        [
+          0,
+          12,
+          0
+        ],
+        [
+          0,
+          0,
+          48
+        ]
+      ],
+      "baseline": 72,
+      "patterns": 12,
+      "loss": {
+        "n": 72,
+        "persistenceMse": 0.25,
+        "predictorMse": 0.01452028824160409
+      }
+    },
+    "aggregate": {
+      "n": 120,
+      "modelCorrect": 120,
+      "retained": 20,
+      "requested": 20,
+      "omitted": 80,
+      "rejectedModelMismatch": 0,
+      "hardInvalidRetention": 0
+    },
+    "combined": {
+      "retained": 1,
+      "requested": 2,
+      "omitted": 2
+    },
+    "recordDigest": "5e3061a91842641544eff41368fd1e8050716fdea8693c37e86686a0f915a366",
+    "combinedDigest": "675d0496ca147b597120508a058ec792bfe1f7c2415e84a2bb30d624b3d0254a"
+  },
+  "combinedSelectedRecords": [
+    {
+      "accepted": true,
+      "source": "actual-pinned-teacher-numeric-selection",
+      "model": "ceb9b50b5e59f14df5a2c7c6c96741db2e0eb4f3c65b4a7fef83a234d5e0be69",
+      "scopeHash": "41f6a0a4023c2f51f843768526144f029b61baee4fb3575cfdf1107e44cf2e66",
+      "selectedAction": "retain",
+      "latentPrediction": [
+        0.44738576932748253,
+        0.7242127606970068,
+        0.0540057737748601,
+        0.5482520815515056
+      ],
+      "sourceNoteId": "49415db5bbbfe8dba3306cac02a0a6ad3d78a8e42614c96254ebfccd307580b7",
+      "evidenceId": "af0398376a580522ddb7f711a60b90bbac95882d2795946cfddefeb17b5436da",
+      "missingPrerequisiteId": null,
+      "checker": "independent-typed-fixture",
+      "verifiedFact": true,
+      "execution": "none",
+      "receiptId": "c2823023c30203d4e23baf328fe51d09c34efe4b9e49864d15a16066c121e65c"
+    },
+    {
+      "accepted": true,
+      "source": "actual-pinned-teacher-numeric-selection",
+      "model": "ceb9b50b5e59f14df5a2c7c6c96741db2e0eb4f3c65b4a7fef83a234d5e0be69",
+      "scopeHash": "41f6a0a4023c2f51f843768526144f029b61baee4fb3575cfdf1107e44cf2e66",
+      "selectedAction": "omit",
+      "latentPrediction": [
+        0.07638745103837408,
+        0.4865542599017083,
+        0.4058201686409412,
+        0.9278134092746217
+      ],
+      "sourceNoteId": "af08bd80c5cd126cb6c0277250f9e19b544cdde6d9a43717577e1d824f31e7bf",
+      "evidenceId": null,
+      "missingPrerequisiteId": null,
+      "checker": "independent-typed-fixture",
+      "verifiedFact": false,
+      "execution": "none",
+      "receiptId": "14179f3555cb612e85509a71d98970d62880f6c0fc72144033b10903918c42a7"
+    },
+    {
+      "accepted": true,
+      "source": "actual-pinned-teacher-numeric-selection",
+      "model": "ceb9b50b5e59f14df5a2c7c6c96741db2e0eb4f3c65b4a7fef83a234d5e0be69",
+      "scopeHash": "41f6a0a4023c2f51f843768526144f029b61baee4fb3575cfdf1107e44cf2e66",
+      "selectedAction": "request",
+      "latentPrediction": [
+        0.4672308106450598,
+        0.20826022850925208,
+        0.03150154385199669,
+        0.5301000581531377
+      ],
+      "sourceNoteId": "2baf2e0e942c837528d5007be06e3b71524ba60178b0cfe8fe571584d1975135",
+      "evidenceId": null,
+      "missingPrerequisiteId": "fixture:lemma-1",
+      "checker": "independent-typed-fixture",
+      "verifiedFact": false,
+      "execution": "none",
+      "receiptId": "c183c3c3d73e9041997a1b543b8929163d85682791001b316444bf845fd8a774"
+    },
+    {
+      "accepted": true,
+      "source": "actual-pinned-teacher-numeric-selection",
+      "model": "ceb9b50b5e59f14df5a2c7c6c96741db2e0eb4f3c65b4a7fef83a234d5e0be69",
+      "scopeHash": "41f6a0a4023c2f51f843768526144f029b61baee4fb3575cfdf1107e44cf2e66",
+      "selectedAction": "omit",
+      "latentPrediction": [
+        0.057096924672986216,
+        0.74208602411469,
+        0.4577760661620823,
+        0.9403325551775099
+      ],
+      "sourceNoteId": "0265d14c0338048d82ea36a7ab2b3af88c107b4c1c253a54c515c7c5e958d151",
+      "evidenceId": null,
+      "missingPrerequisiteId": null,
+      "checker": "independent-typed-fixture",
+      "verifiedFact": false,
+      "execution": "none",
+      "receiptId": "4e2133ebdc44cdf11fac44f0c4b013f5b71bc3f5265636f4d2a0805800c23ef3"
+    },
+    {
+      "accepted": true,
+      "source": "actual-pinned-teacher-numeric-selection",
+      "model": "ceb9b50b5e59f14df5a2c7c6c96741db2e0eb4f3c65b4a7fef83a234d5e0be69",
+      "scopeHash": "41f6a0a4023c2f51f843768526144f029b61baee4fb3575cfdf1107e44cf2e66",
+      "selectedAction": "request",
+      "latentPrediction": [
+        0.4727416584430575,
+        0.2114519094250883,
+        0.031062691117733354,
+        0.5282815880423198
+      ],
+      "sourceNoteId": "7342a45563754873a2e37cf4516c2d3d420173c1e8761e9a50e1221edb938762",
+      "evidenceId": null,
+      "missingPrerequisiteId": "synthetic:typed-obligation-reported",
+      "checker": "independent-typed-fixture",
+      "verifiedFact": false,
+      "execution": "none",
+      "receiptId": "eab834ccbdbbbf2ec26167549b8478459042fae7f37d79bf0b7cd9d06cb45829"
+    }
+  ]
+}

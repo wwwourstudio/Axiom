@@ -1,0 +1,84 @@
+{
+  "version": "axiom.site.v1",
+  "siteId": "rmi-example",
+  "sourceRevision": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+  "components": [
+    {
+      "page": "studio",
+      "component": "coach",
+      "capabilities": [
+        {
+          "id": "coach-help",
+          "kinds": [
+            "status",
+            "help"
+          ],
+          "inputs": [],
+          "evidenceKinds": [],
+          "availability": "unavailable"
+        }
+      ]
+    },
+    {
+      "page": "studio",
+      "component": "chords",
+      "capabilities": [
+        {
+          "id": "chord-help",
+          "kinds": [
+            "status",
+            "help",
+            "proposal"
+          ],
+          "inputs": [
+            {
+              "name": "mode",
+              "kind": "enum",
+              "required": true,
+              "values": [
+                "major",
+                "minor"
+              ]
+            }
+          ],
+          "evidenceKinds": [
+            "project-context"
+          ],
+          "availability": "unavailable"
+        }
+      ]
+    },
+    {
+      "page": "studio",
+      "component": "lyrics",
+      "capabilities": [
+        {
+          "id": "lyrics-help",
+          "kinds": [
+            "status",
+            "help"
+          ],
+          "inputs": [],
+          "evidenceKinds": [],
+          "availability": "manual"
+        }
+      ]
+    },
+    {
+      "page": "studio",
+      "component": "mix",
+      "capabilities": [
+        {
+          "id": "mix-help",
+          "kinds": [
+            "status",
+            "help"
+          ],
+          "inputs": [],
+          "evidenceKinds": [],
+          "availability": "unavailable"
+        }
+      ]
+    }
+  ]
+}

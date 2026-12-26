@@ -1,3 +1,8 @@
+import Mathlib.Algebra.QuaternionBasis
+import Mathlib.LinearAlgebra.UnitaryGroup
+import Mathlib.Analysis.Complex.Basic
+import Mathlib.Tactic.LinearCombination
+import Mathlib.Tactic.FinCases
 import Lean.Util.CollectAxioms
 import Mathlib.Analysis.SpecialFunctions.Exp
 import Mathlib.Analysis.SpecificLimits.Basic
@@ -6639,6 +6644,91 @@ visible as commented exact source and do not enter the proof environment.
 No missing physical assumption is converted into an axiom. Exact source blob SHA
 recorded above each section. Three external restored reference modules are NOT imported. Their dependent sections are inactive archive text in this portable edition.
 -/
+
+/-!
+## Finite SU(2) candidate matrix bridge — native verified, not physical identification
+
+Source: Lumenary Academy, Apache-2.0, MatrixGroups.lean at Git blob
+bb9c95c01ddbebd0763e43440c274c9dfe493a2e.
+https://github.com/lumenary-academy/lumenary-scientia/blob/main/formal/Lumenary/MatrixGroups.lean
+License and prior named product receipts: experiments/yang-mills-su2-matrix-actions/.
+The source norm and membership statements and bodies are retained; the namespace
+is local to this archive. The four candidate quaternion relation proofs are the
+native-accepted Neo-selected source tactic; only their unused simp argument and
+unreachable fallback arms (reported by native lint) are removed. M05 is the
+explicitly authorized instructor constructor example selected by the isolated
+Neo source route; M06 and the finite range use selected existing Mathlib actions.
+M06's noncomputable marker is the compiler-requested mechanical correction.
+M00 actual physical representation/trace/Haar binding, inverse, subgroup match and
+continuity remain OPEN. M07 stays blocked. No mass-gap conclusion is asserted.
+-/
+namespace MassGapArchive.SU2MatrixBridge
+open Matrix
+
+theorem su2_norm_source (a b : ℂ) (h : Complex.normSq a + Complex.normSq b = 1) :
+    a * (starRingEnd ℂ) a + b * (starRingEnd ℂ) b = 1 := by
+  rw [Complex.mul_conj, Complex.mul_conj, ← Complex.ofReal_add, h, Complex.ofReal_one]
+#print axioms su2_norm_source
+
+theorem su2_mem (a b : ℂ) (h : Complex.normSq a + Complex.normSq b = 1) :
+    !![a, -(starRingEnd ℂ) b; b, (starRingEnd ℂ) a] ∈ Matrix.specialUnitaryGroup (Fin 2) ℂ := by
+  rw [Matrix.mem_specialUnitaryGroup_iff, Matrix.mem_unitaryGroup_iff]
+  have h' : a * (starRingEnd ℂ) a + b * (starRingEnd ℂ) b = 1 := by
+    rw [Complex.mul_conj, Complex.mul_conj, ← Complex.ofReal_add, h, Complex.ofReal_one]
+  refine ⟨?_, ?_⟩
+  · ext i j
+    fin_cases i <;> fin_cases j <;>
+      simp [Matrix.mul_apply, Fin.sum_univ_two, Matrix.star_apply] <;>
+      first | ring1 | linear_combination h'
+  · simp [Matrix.det_fin_two]
+    linear_combination h'
+#print axioms su2_mem
+
+
+theorem held_i_sq : (!![Complex.I, 0; 0, -Complex.I] : Matrix (Fin 2) (Fin 2) ℂ) * (!![Complex.I, 0; 0, -Complex.I] : Matrix (Fin 2) (Fin 2) ℂ) = -1 := by
+  ext i j
+  fin_cases i <;> fin_cases j <;>
+    simp [Matrix.mul_apply, Fin.sum_univ_two]
+
+theorem held_j_sq : (!![0, -1; 1, 0] : Matrix (Fin 2) (Fin 2) ℂ) * (!![0, -1; 1, 0] : Matrix (Fin 2) (Fin 2) ℂ) = -1 := by
+  ext i j
+  fin_cases i <;> fin_cases j <;>
+    simp [Matrix.mul_apply, Fin.sum_univ_two]
+
+theorem held_ij : (!![Complex.I, 0; 0, -Complex.I] : Matrix (Fin 2) (Fin 2) ℂ) * (!![0, -1; 1, 0] : Matrix (Fin 2) (Fin 2) ℂ) = (!![0, -Complex.I; -Complex.I, 0] : Matrix (Fin 2) (Fin 2) ℂ) := by
+  ext i j
+  fin_cases i <;> fin_cases j <;>
+    simp [Matrix.mul_apply, Fin.sum_univ_two]
+
+theorem held_ji : (!![0, -1; 1, 0] : Matrix (Fin 2) (Fin 2) ℂ) * (!![Complex.I, 0; 0, -Complex.I] : Matrix (Fin 2) (Fin 2) ℂ) = -(!![0, -Complex.I; -Complex.I, 0] : Matrix (Fin 2) (Fin 2) ℂ) := by
+  ext i j
+  fin_cases i <;> fin_cases j <;>
+    simp [Matrix.mul_apply, Fin.sum_univ_two]
+
+def M05_basis : QuaternionAlgebra.Basis (R := ℝ)
+    (Matrix (Fin 2) (Fin 2) ℂ) (-1) 0 (-1) where
+  i := (!![Complex.I, 0; 0, -Complex.I] : Matrix (Fin 2) (Fin 2) ℂ)
+  j := (!![0, -1; 1, 0] : Matrix (Fin 2) (Fin 2) ℂ)
+  k := (!![0, -Complex.I; -Complex.I, 0] : Matrix (Fin 2) (Fin 2) ℂ)
+  i_mul_i := by simpa only [neg_one_smul, zero_smul, add_zero] using held_i_sq
+  j_mul_j := by simpa only [neg_one_smul] using held_j_sq
+  i_mul_j := held_ij
+  j_mul_i := by simpa only [zero_smul, zero_sub] using held_ji
+#print axioms M05_basis
+
+noncomputable def M06_lift : QuaternionAlgebra ℝ (-1) 0 (-1) →ₐ[ℝ] Matrix (Fin 2) (Fin 2) ℂ :=
+  QuaternionAlgebra.Basis.liftHom M05_basis
+#print axioms M06_lift
+
+theorem M00_candidate_range : M06_lift.range = Algebra.adjoin ℝ {M05_basis.i, M05_basis.j, M05_basis.k} :=
+  QuaternionAlgebra.Basis.range_liftHom M05_basis
+#print axioms M00_candidate_range
+
+#print axioms held_i_sq
+#print axioms held_j_sq
+#print axioms held_ij
+#print axioms held_ji
+end MassGapArchive.SU2MatrixBridge
 
 open Lean Elab Command in
 elab "#massgapAuditAll" : command => do

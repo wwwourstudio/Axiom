@@ -1,0 +1,93 @@
+{
+  "scope": "private additive candidate, research source and aggregate only, no production promotion",
+  "pinned_main": "16bea0cd90d247dca595b69c1206647a2194b5e7",
+  "pinned_root_tree": "482c49a87bc53fe36daac5e56d9cda6d8bfdfcce",
+  "pinned_experiments_tree": "7e55c7477f01ea3601a07f9f6f42a61642fc07ce",
+  "recommended_path": "experiments/voice_real_english_qualification/",
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 6194,
+      "sha256": "fefd9e5dcd5dffc723bb165b5d5ea393166eb4215e33da0e0765b45af622e9f4",
+      "git_blob_sha1": "10ec1cfc0486065a064c72c8d29a1bc1a1a0ab2b"
+    },
+    {
+      "path": "acoustic/acoustic-envelope-metrics.json",
+      "bytes": 4556,
+      "sha256": "d35340368fc68208b4ebf26eda21a442776d2bb7ebac2cb9d467945da4f6e21e",
+      "git_blob_sha1": "727bb037c3c18812c3daca8ebc7d24dae4236447"
+    },
+    {
+      "path": "acoustic/acoustic_envelope_v1.py",
+      "bytes": 6713,
+      "sha256": "f6cd2cca66d58580930332aa7aa38d583a198f06288062c6eeceba3354bf5d21",
+      "git_blob_sha1": "95f8c0b3c09ca8b03feac4463802d761bd873d1a"
+    },
+    {
+      "path": "prosody/text-prosody-metrics.json",
+      "bytes": 5536,
+      "sha256": "07bd78583fd564b9e85492812a53ab19970735a73f94fe9d86ce1c18060dba79",
+      "git_blob_sha1": "95b4b86119c4a8c646f5b251d5707c4be419ba8e"
+    },
+    {
+      "path": "prosody/text_prosody_branches.py",
+      "bytes": 11046,
+      "sha256": "c560751c9268e30492c8b7e8a9055ea65bf333710bb21fc2623cde0b23d7448e",
+      "git_blob_sha1": "99b61b8a13c34d222876bf943d9d3b60a6ec77c9"
+    },
+    {
+      "path": "stt_v1/aggregate_private_stt.json",
+      "bytes": 6710,
+      "sha256": "568bb47c2406475d67ec68289963ccc75c2eb7dbcfde038494dea828cff57153",
+      "git_blob_sha1": "3b80577ae01eeeb1d9f5a4576fea414c88e6a876"
+    },
+    {
+      "path": "stt_v1/original_stt.py",
+      "bytes": 9578,
+      "sha256": "c260a40c72eb3c34cf2aac4564a768efb3fb81fa780b8019e58a464ee4c75ab3",
+      "git_blob_sha1": "06a766adf17c8da9b8ac836ede3279863bff3978"
+    },
+    {
+      "path": "stt_v1/run_private.py",
+      "bytes": 3329,
+      "sha256": "8147cc88da98e752471adb1b696605a866759f1888411b563cb0a97312dc816b",
+      "git_blob_sha1": "31186a7629a156166d8ff9529148c869d57be439"
+    },
+    {
+      "path": "stt_v1/test_ctc.py",
+      "bytes": 1349,
+      "sha256": "9fefc9fcc6dd7064fadc7b63ee91d65d813a37f85c16a0767b03bcaa1cefca25",
+      "git_blob_sha1": "1097efc299f17f9b6bc84cf5cf9402ce2c4dd8f7"
+    },
+    {
+      "path": "stt_v2/aggregate_stt_v2.json",
+      "bytes": 11050,
+      "sha256": "d95dc7738db56308101662f6cf7f6badcb8b869846bb4ae183dabb776ea7d919",
+      "git_blob_sha1": "596614a59b15fda30cfd48a89b7244bce8e7ccd1"
+    },
+    {
+      "path": "stt_v2/original_stt_v1.py",
+      "bytes": 9578,
+      "sha256": "c260a40c72eb3c34cf2aac4564a768efb3fb81fa780b8019e58a464ee4c75ab3",
+      "git_blob_sha1": "06a766adf17c8da9b8ac836ede3279863bff3978"
+    },
+    {
+      "path": "stt_v2/test_v2.py",
+      "bytes": 834,
+      "sha256": "3dcc2f5a865a811ac18063639f4e53d5978a95e9f528947b3bd71ac0b87f9e47",
+      "git_blob_sha1": "942cb67ff2d76bc0d21c59df9fcee9fcb9fb2df5"
+    },
+    {
+      "path": "stt_v2/train_v2.py",
+      "bytes": 9526,
+      "sha256": "cb6f07666c098b09290be8d44c2d752d2caf6d258f80ad06fa63f4baf1567ee9",
+      "git_blob_sha1": "94110a90ccf1fa934ea31eaa925f8d5979e60653"
+    },
+    {
+      "path": "test_recorded_evidence.py",
+      "bytes": 3244,
+      "sha256": "0fb2e61b9ad1f77830977591f6ad2d9bd85685d517cf79320511b73e4aaf36d1",
+      "git_blob_sha1": "06bbeba3168fb4db001b1cb1c6a8b7cd2ce90eeb"
+    }
+  ]
+}

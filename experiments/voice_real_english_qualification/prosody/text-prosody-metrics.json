@@ -1,0 +1,203 @@
+{
+  "status": "single-speaker-general-relative-prosody-research-only",
+  "source": "https://huggingface.co/datasets/alejandro-hp/AlephTTS-data",
+  "licence": "Speaker-published CC0 conversational/stream_lines spoken transcripts and recordings; no impersonation, no identifiable replica, synthetic outputs must be labelled.",
+  "counts": {
+    "train": 33,
+    "development": 10,
+    "heldout": 12
+  },
+  "skipped_due_to_periodicity": {
+    "train": 3,
+    "development": 2,
+    "heldout": 0
+  },
+  "split": "exact normalized sentence hashes grouped before audio download; 36/12/12 selected, no repeated normalized sentence. Same speaker, not speaker-disjoint or phoneme-aligned.",
+  "features": "text length, heuristic vowel-group syllable proxy, punctuation and word-length counts; no learned identity representation or raw transcript export",
+  "metrics": {
+    "baseline": {
+      "rmse": [
+        0.43647859298360936,
+        240.08304844085916,
+        2.8536289549601137,
+        0.05651372400670992
+      ],
+      "mae": [
+        0.3510773130544984,
+        211.31560100578542,
+        2.3326326941358357,
+        0.044248956007215616
+      ],
+      "normalized_mse": 0.9812360698521915
+    },
+    "development": {
+      "linear_ridge": {
+        "rmse": [
+          0.20447449418065808,
+          373.9174277003124,
+          2.247649161178314,
+          0.050694534426863225
+        ],
+        "mae": [
+          0.16509021280714248,
+          249.0561600872562,
+          1.961756454851501,
+          0.039913300973014584
+        ],
+        "normalized_mse": 0.9002453508362113
+      },
+      "rbf_kernel": {
+        "rmse": [
+          0.21817322997880656,
+          318.7359416016874,
+          2.315216460658634,
+          0.056092543530657915
+        ],
+        "mae": [
+          0.19214845535488348,
+          232.5909560037147,
+          1.927082964666902,
+          0.04711158652170141
+        ],
+        "normalized_mse": 0.8179783735027574
+      },
+      "small_tanh_network": {
+        "rmse": [
+          0.21248119920715033,
+          314.1562569264388,
+          1.9721722393019816,
+          0.05703519766881165
+        ],
+        "mae": [
+          0.188726744829894,
+          213.4493812894279,
+          1.6098660937158347,
+          0.048076642107783465
+        ],
+        "normalized_mse": 0.7491308521913894
+      }
+    },
+    "fixed_branch_selection_on_development": "small_tanh_network",
+    "heldout": {
+      "linear_ridge": {
+        "rmse": [
+          0.3157612435048974,
+          289.0135822722828,
+          3.674611565322385,
+          0.05314029356193282
+        ],
+        "mae": [
+          0.2687013253607064,
+          222.16922248960586,
+          2.8840294771338577,
+          0.041719211760684494
+        ],
+        "normalized_mse": 1.1475580455982175
+      },
+      "rbf_kernel": {
+        "rmse": [
+          0.6491360384610642,
+          221.16670492150217,
+          2.931112347309142,
+          0.04766342327340627
+        ],
+        "mae": [
+          0.46172011852327616,
+          168.65601615327995,
+          2.2497276069922547,
+          0.03940014896387665
+        ],
+        "normalized_mse": 1.2418809532295203
+      },
+      "small_tanh_network": {
+        "rmse": [
+          0.4640369279057463,
+          278.76186276893725,
+          2.931010255854008,
+          0.057755456899411944
+        ],
+        "mae": [
+          0.35817349639224777,
+          204.2229010743952,
+          2.278722637791779,
+          0.043438122941825426
+        ],
+        "normalized_mse": 1.1129002278931475
+      }
+    },
+    "selected_branch_heldout": {
+      "rmse": [
+        0.4640369279057463,
+        278.76186276893725,
+        2.931010255854008,
+        0.057755456899411944
+      ],
+      "mae": [
+        0.35817349639224777,
+        204.2229010743952,
+        2.278722637791779,
+        0.043438122941825426
+      ],
+      "normalized_mse": 1.1129002278931475
+    },
+    "contextual_bandit": {
+      "actions": [
+        "linear_ridge",
+        "rbf_kernel",
+        "small_tanh_network"
+      ],
+      "training_steps": 240,
+      "reward": "negative normalized squared feature error on dev only",
+      "development_reward_visits": [
+        [
+          11,
+          6,
+          64
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          35,
+          14,
+          110
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "heldout": {
+        "rmse": [
+          0.4640369279057463,
+          278.76186276893725,
+          2.931010255854008,
+          0.057755456899411944
+        ],
+        "mae": [
+          0.35817349639224777,
+          204.2229010743952,
+          2.278722637791779,
+          0.043438122941825426
+        ],
+        "normalized_mse": 1.1129002278931475
+      },
+      "not_production_rl": true
+    },
+    "candidate_weights_persisted": false,
+    "target_order": [
+      "clip_duration_seconds",
+      "relative_pitch_tail_minus_head_cents",
+      "relative_energy_tail_minus_head_db",
+      "periodic_frame_fraction"
+    ]
+  },
+  "synthetic_calibration": 3,
+  "wall_seconds": 6.894706326000005,
+  "numpy_version": "2.3.5",
+  "audio_generated": false,
+  "limitations": "Clip-level duration and relative acoustic proxies from one speaker; no phoneme alignment, arbitrary G2P, acoustic decoder/vocoder, naturalness, speaker identity distinction, or human intelligibility test. Tiny test set. Bandit chooses among regression predictions, not actions in real speech environment."
+}

@@ -1,0 +1,133 @@
+{
+  "scope": "forecast next 10ms relative broad-band spectral shape from 3 past/current audio frames only; no speech generation",
+  "source": "https://huggingface.co/datasets/alejandro-hp/AlephTTS-data",
+  "consent": "speaker-published CC0 conversational/stream_lines, no identity reproduction",
+  "split": "36 original train /12 original development; original 12 test excluded; 12 additional distinct exact-normalized sentences held out until fixed candidate chosen. Same speaker, not family/speaker separated.",
+  "train_clips": 36,
+  "dev_clips": 12,
+  "train_frames": 11789,
+  "heldout_baseline_selected_on_dev": "velocity_0",
+  "candidate_selected_on_dev": "ridge_0.05_scale_1",
+  "development_baselines": {
+    "velocity_0": {
+      "clip_equal_mse_db2": 16.28638037279529,
+      "clip_equal_rmse_db": 4.035638781258215,
+      "clip_equal_mae_db": 2.84819859152919,
+      "frames": 3617,
+      "clips": 12
+    },
+    "velocity_0.25": {
+      "clip_equal_mse_db2": 16.558151146168786,
+      "clip_equal_rmse_db": 4.069170818013024,
+      "clip_equal_mae_db": 2.8718285670145374,
+      "frames": 3617,
+      "clips": 12
+    },
+    "velocity_0.5": {
+      "clip_equal_mse_db2": 18.889665385008843,
+      "clip_equal_rmse_db": 4.346224267684405,
+      "clip_equal_mae_db": 3.0840184483204562,
+      "frames": 3617,
+      "clips": 12
+    },
+    "velocity_0.75": {
+      "clip_equal_mse_db2": 23.28092308931547,
+      "clip_equal_rmse_db": 4.825030889985625,
+      "clip_equal_mae_db": 3.439689282051193,
+      "frames": 3617,
+      "clips": 12
+    },
+    "velocity_1": {
+      "clip_equal_mse_db2": 29.731924259088654,
+      "clip_equal_rmse_db": 5.452698805095387,
+      "clip_equal_mae_db": 3.8934719889321285,
+      "frames": 3617,
+      "clips": 12
+    }
+  },
+  "development_candidates": {
+    "ridge_0.05_scale_0.5": {
+      "clip_equal_mse_db2": 14.472455497230106,
+      "clip_equal_rmse_db": 3.8042680632718437,
+      "clip_equal_mae_db": 2.7092615336119565,
+      "frames": 3617,
+      "clips": 12
+    },
+    "ridge_0.05_scale_1": {
+      "clip_equal_mse_db2": 13.738885693651277,
+      "clip_equal_rmse_db": 3.7066002878178375,
+      "clip_equal_mae_db": 2.689287699959977,
+      "frames": 3617,
+      "clips": 12
+    },
+    "ridge_0.5_scale_0.5": {
+      "clip_equal_mse_db2": 14.880163135041046,
+      "clip_equal_rmse_db": 3.8574814497338865,
+      "clip_equal_mae_db": 2.7401551585077253,
+      "frames": 3617,
+      "clips": 12
+    },
+    "ridge_0.5_scale_1": {
+      "clip_equal_mse_db2": 14.120978334891538,
+      "clip_equal_rmse_db": 3.757789022136759,
+      "clip_equal_mae_db": 2.699878994213178,
+      "frames": 3617,
+      "clips": 12
+    },
+    "ridge_5_scale_0.5": {
+      "clip_equal_mse_db2": 15.6507104017435,
+      "clip_equal_rmse_db": 3.9560978756526612,
+      "clip_equal_mae_db": 2.7999112794662313,
+      "frames": 3617,
+      "clips": 12
+    },
+    "ridge_5_scale_1": {
+      "clip_equal_mse_db2": 15.1507416343683,
+      "clip_equal_rmse_db": 3.8923953594628977,
+      "clip_equal_mae_db": 2.765185628861427,
+      "frames": 3617,
+      "clips": 12
+    },
+    "ridge_50_scale_0.5": {
+      "clip_equal_mse_db2": 16.17504530910536,
+      "clip_equal_rmse_db": 4.021821143351027,
+      "clip_equal_mae_db": 2.8397070921875094,
+      "frames": 3617,
+      "clips": 12
+    },
+    "ridge_50_scale_1": {
+      "clip_equal_mse_db2": 16.067699475632796,
+      "clip_equal_rmse_db": 4.008453501742635,
+      "clip_equal_mae_db": 2.831654724417907,
+      "frames": 3617,
+      "clips": 12
+    }
+  },
+  "heldout_baseline": {
+    "clip_equal_mse_db2": 15.894417626164357,
+    "clip_equal_rmse_db": 3.986780358405057,
+    "clip_equal_mae_db": 2.842000173146335,
+    "frames": 3547,
+    "clips": 12
+  },
+  "heldout_candidate": {
+    "clip_equal_mse_db2": 13.44082520056088,
+    "clip_equal_rmse_db": 3.6661731001905626,
+    "clip_equal_mae_db": 2.6876668178413436,
+    "frames": 3547,
+    "clips": 12
+  },
+  "paired_clip_mse_delta_ci95_db2": [
+    -2.8139037212369944,
+    -2.00590216408514
+  ],
+  "promotion": false,
+  "credible_improvement_observed": true,
+  "relative_mse_reduction": 0.1543681865741675,
+  "synthetic_amplitude_invariance_check": "PASS",
+  "audio_or_weights_exported": false,
+  "original_audio_generated": false,
+  "wall_seconds": 5.444102187999988,
+  "numpy_version": "2.3.5",
+  "limits": "One consented speaker, 12 fresh clips not speaker independent, aggregate coarse spectral dynamics only, correlated frames. Cannot infer intelligibility, text-conditioned synthesis, naturalness, or identity distinctness."
+}

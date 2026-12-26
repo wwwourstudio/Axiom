@@ -1,0 +1,239 @@
+{
+  "kind": "single-donor clip-level original character CTC research prototype",
+  "seed": 271828,
+  "parameters": 9639,
+  "split": {
+    "train": 36,
+    "development": 12,
+    "heldout": 12
+  },
+  "family_audit": {
+    "exact_or_word_multiset_cross_split": 0,
+    "near_edit_distance_cross_split": 0,
+    "family_definition": "normalized exact or word multiset, or <=15% character edit distance for >=12 chars; semantic families not established"
+  },
+  "epochs_completed": 24,
+  "selected_epoch": 18,
+  "history": [
+    {
+      "epoch": 1,
+      "train_CTC": 6.948366734871155,
+      "development_CTC": 5.796285191689749,
+      "development_CER": 0.9127086007702182,
+      "development_WER": 1.0555555555555556
+    },
+    {
+      "epoch": 2,
+      "train_CTC": 4.711176434375622,
+      "development_CTC": 4.288714768128771,
+      "development_CER": 0.7291399229781772,
+      "development_WER": 1.0246913580246915
+    },
+    {
+      "epoch": 3,
+      "train_CTC": 3.8762577540492393,
+      "development_CTC": 3.7989458444800577,
+      "development_CER": 0.7355584082156611,
+      "development_WER": 1.0061728395061729
+    },
+    {
+      "epoch": 4,
+      "train_CTC": 3.5745553852647753,
+      "development_CTC": 3.5926398256563417,
+      "development_CER": 0.7355584082156611,
+      "development_WER": 1.0
+    },
+    {
+      "epoch": 5,
+      "train_CTC": 3.4020128868955215,
+      "development_CTC": 3.498925405033523,
+      "development_CER": 0.7329910141206675,
+      "development_WER": 1.0
+    },
+    {
+      "epoch": 6,
+      "train_CTC": 3.2751070711322803,
+      "development_CTC": 3.4200201779052226,
+      "development_CER": 0.7291399229781772,
+      "development_WER": 1.0
+    },
+    {
+      "epoch": 7,
+      "train_CTC": 3.1627918348645405,
+      "development_CTC": 3.3761652201489283,
+      "development_CER": 0.7188703465982028,
+      "development_WER": 1.0061728395061729
+    },
+    {
+      "epoch": 8,
+      "train_CTC": 3.069775385370571,
+      "development_CTC": 3.3349184260672344,
+      "development_CER": 0.7124518613607189,
+      "development_WER": 1.0
+    },
+    {
+      "epoch": 9,
+      "train_CTC": 2.9808187269973767,
+      "development_CTC": 3.3055553401555637,
+      "development_CER": 0.7137355584082157,
+      "development_WER": 1.0
+    },
+    {
+      "epoch": 10,
+      "train_CTC": 2.909103137757065,
+      "development_CTC": 3.2812840820398272,
+      "development_CER": 0.711168164313222,
+      "development_WER": 1.0
+    },
+    {
+      "epoch": 11,
+      "train_CTC": 2.8476190756283755,
+      "development_CTC": 3.27040710455197,
+      "development_CER": 0.7086007702182285,
+      "development_WER": 1.0
+    },
+    {
+      "epoch": 12,
+      "train_CTC": 2.7864971150635793,
+      "development_CTC": 3.248369027115524,
+      "development_CER": 0.7034659820282413,
+      "development_WER": 0.9876543209876543
+    },
+    {
+      "epoch": 13,
+      "train_CTC": 2.7263227629064035,
+      "development_CTC": 3.237207013745176,
+      "development_CER": 0.7073170731707317,
+      "development_WER": 0.9876543209876543
+    },
+    {
+      "epoch": 14,
+      "train_CTC": 2.6852392609943734,
+      "development_CTC": 3.23710397227615,
+      "development_CER": 0.7008985879332478,
+      "development_WER": 0.9938271604938271
+    },
+    {
+      "epoch": 15,
+      "train_CTC": 2.6373780644202776,
+      "development_CTC": 3.2320626956940166,
+      "development_CER": 0.699614890885751,
+      "development_WER": 1.0
+    },
+    {
+      "epoch": 16,
+      "train_CTC": 2.596188518364576,
+      "development_CTC": 3.2204306305516144,
+      "development_CER": 0.6970474967907574,
+      "development_WER": 1.0061728395061729
+    },
+    {
+      "epoch": 17,
+      "train_CTC": 2.5572391842154296,
+      "development_CTC": 3.230945473805304,
+      "development_CER": 0.7008985879332478,
+      "development_WER": 0.9938271604938271
+    },
+    {
+      "epoch": 18,
+      "train_CTC": 2.5178790748505078,
+      "development_CTC": 3.224986224457966,
+      "development_CER": 0.6919127086007703,
+      "development_WER": 1.0
+    },
+    {
+      "epoch": 19,
+      "train_CTC": 2.472908795595713,
+      "development_CTC": 3.2274312349909913,
+      "development_CER": 0.6944801026957638,
+      "development_WER": 1.0
+    },
+    {
+      "epoch": 20,
+      "train_CTC": 2.445702163520969,
+      "development_CTC": 3.2346686192796716,
+      "development_CER": 0.7021822849807445,
+      "development_WER": 1.0061728395061729
+    },
+    {
+      "epoch": 21,
+      "train_CTC": 2.408435993089455,
+      "development_CTC": 3.243487390654277,
+      "development_CER": 0.699614890885751,
+      "development_WER": 1.0123456790123457
+    },
+    {
+      "epoch": 22,
+      "train_CTC": 2.376801973016256,
+      "development_CTC": 3.2465430736951326,
+      "development_CER": 0.6983311938382541,
+      "development_WER": 1.0061728395061729
+    },
+    {
+      "epoch": 23,
+      "train_CTC": 2.3460736907292934,
+      "development_CTC": 3.2521827839621262,
+      "development_CER": 0.7008985879332478,
+      "development_WER": 1.0061728395061729
+    },
+    {
+      "epoch": 24,
+      "train_CTC": 2.3152551902777083,
+      "development_CTC": 3.2691475978084394,
+      "development_CER": 0.7060333761232349,
+      "development_WER": 1.0
+    }
+  ],
+  "fit_seconds": 6.387,
+  "heldout_ctc": 3.156915383066457,
+  "heldout": {
+    "utterances": 12,
+    "characters": 728,
+    "words": 151,
+    "character_edits": 517,
+    "word_edits": 154,
+    "CER": 0.7101648351648352,
+    "WER": 1.0198675496688743,
+    "exact_normalized_sentences": 0,
+    "empty_predictions": 0
+  },
+  "nearest_training_utterance_baseline": {
+    "utterances": 12,
+    "characters": 728,
+    "words": 151,
+    "character_edits": 632,
+    "word_edits": 163,
+    "CER": 0.8681318681318682,
+    "WER": 1.0794701986754967,
+    "exact_normalized_sentences": 0,
+    "empty_predictions": 0
+  },
+  "empty_baseline": {
+    "utterances": 12,
+    "characters": 728,
+    "words": 151,
+    "character_edits": 728,
+    "word_edits": 151,
+    "CER": 1.0,
+    "WER": 1.0,
+    "exact_normalized_sentences": 0,
+    "empty_predictions": 12
+  },
+  "beats_both_heldout_CER_and_WER": false,
+  "qualification": "research only; no speaker diversity, semantic family or independently collected test evidence; no general ASR claim",
+  "no_weights_or_raw_data_saved": true,
+  "status": "completed",
+  "manifest_sha256": "8b6f6a931c4e2e173e9598ff49e7ac6b5a82d5574fd72ce4f1f43991ba39dfeb",
+  "audio_seconds_by_split": {
+    "train": 137.728,
+    "development": 43.776,
+    "heldout": 40.896
+  },
+  "acoustic_frames_by_split": {
+    "train": 6911,
+    "development": 2197,
+    "heldout": 2051
+  },
+  "original_audio_transcript_export": false,
+  "model_weight_export": false
+}

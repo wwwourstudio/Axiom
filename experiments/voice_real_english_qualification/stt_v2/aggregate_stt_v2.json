@@ -1,0 +1,386 @@
+{
+  "status": "completed",
+  "source": "consented local single-donor paired clips; no raw data/weights export",
+  "old_manifest_sha256": "8b6f6a931c4e2e173e9598ff49e7ac6b5a82d5574fd72ce4f1f43991ba39dfeb",
+  "fresh_manifest_sha256": "e190e3bb901c2d0437b106b14df424b0c1e554fea97dbd177d94fec4e4c47b3d",
+  "split": {
+    "train": 48,
+    "development": 12,
+    "heldout": 12
+  },
+  "old_consumed_test_now_train": 12,
+  "fresh_sealed_evaluated_once": true,
+  "family_audit": {
+    "exact_or_word_multiset_cross_split": 0,
+    "near_edit_distance_cross_split": 0,
+    "family_definition": "normalized exact or word multiset, or <=15% character edit distance for >=12 chars; semantic families not established"
+  },
+  "decoded_seconds": {
+    "train": 178.624,
+    "development": 43.776,
+    "heldout": 41.152
+  },
+  "recipes": [
+    {
+      "recipe": "original_5_frame",
+      "model": {
+        "parameters": 9639,
+        "epochs_completed": 10,
+        "selected_epoch": 4,
+        "fit_seconds": 3.532,
+        "dev_history": [
+          {
+            "epoch": 1,
+            "train_ctc": 6.53735255857421,
+            "dev_ctc": 5.117890086804498,
+            "dev_WER": 1.0864197530864197,
+            "dev_CER": 0.766367137355584
+          },
+          {
+            "epoch": 2,
+            "train_ctc": 4.141540650223,
+            "dev_ctc": 3.7741094455597497,
+            "dev_WER": 1.0185185185185186,
+            "dev_CER": 0.7265725288831836
+          },
+          {
+            "epoch": 3,
+            "train_ctc": 3.5532793626247288,
+            "dev_ctc": 3.5224853423269225,
+            "dev_WER": 0.9938271604938271,
+            "dev_CER": 0.7175866495507061
+          },
+          {
+            "epoch": 4,
+            "train_ctc": 3.333272578077158,
+            "dev_ctc": 3.3740703395442933,
+            "dev_WER": 0.9876543209876543,
+            "dev_CER": 0.7188703465982028
+          },
+          {
+            "epoch": 5,
+            "train_ctc": 3.1777115690229585,
+            "dev_ctc": 3.280569068816051,
+            "dev_WER": 1.0,
+            "dev_CER": 0.7060333761232349
+          },
+          {
+            "epoch": 6,
+            "train_ctc": 3.0521162754922897,
+            "dev_ctc": 3.2332311814554697,
+            "dev_WER": 1.0061728395061729,
+            "dev_CER": 0.6957637997432606
+          },
+          {
+            "epoch": 7,
+            "train_ctc": 2.9515160956757427,
+            "dev_ctc": 3.1969226890568696,
+            "dev_WER": 1.0061728395061729,
+            "dev_CER": 0.6906290115532734
+          },
+          {
+            "epoch": 8,
+            "train_ctc": 2.8673063397806406,
+            "dev_ctc": 3.1746339475126155,
+            "dev_WER": 1.0,
+            "dev_CER": 0.6970474967907574
+          },
+          {
+            "epoch": 9,
+            "train_ctc": 2.795482149309438,
+            "dev_ctc": 3.1626130255037626,
+            "dev_WER": 1.0,
+            "dev_CER": 0.6983311938382541
+          },
+          {
+            "epoch": 10,
+            "train_ctc": 2.735851381778376,
+            "dev_ctc": 3.1525857709479648,
+            "dev_WER": 1.0,
+            "dev_CER": 0.6919127086007703
+          }
+        ]
+      },
+      "decoder": {
+        "method": "beam",
+        "alpha": 0.15,
+        "development": {
+          "utterances": 12,
+          "characters": 779,
+          "words": 162,
+          "character_edits": 551,
+          "word_edits": 160,
+          "CER": 0.7073170731707317,
+          "WER": 0.9876543209876543,
+          "exact_normalized_sentences": 0,
+          "empty_predictions": 0
+        }
+      },
+      "all_dev_decoders": [
+        {
+          "method": "greedy",
+          "alpha": null,
+          "development": {
+            "utterances": 12,
+            "characters": 779,
+            "words": 162,
+            "character_edits": 560,
+            "word_edits": 160,
+            "CER": 0.7188703465982028,
+            "WER": 0.9876543209876543,
+            "exact_normalized_sentences": 0,
+            "empty_predictions": 0
+          }
+        },
+        {
+          "method": "beam",
+          "alpha": 0.0,
+          "development": {
+            "utterances": 12,
+            "characters": 779,
+            "words": 162,
+            "character_edits": 552,
+            "word_edits": 160,
+            "CER": 0.7086007702182285,
+            "WER": 0.9876543209876543,
+            "exact_normalized_sentences": 0,
+            "empty_predictions": 0
+          }
+        },
+        {
+          "method": "beam",
+          "alpha": 0.15,
+          "development": {
+            "utterances": 12,
+            "characters": 779,
+            "words": 162,
+            "character_edits": 551,
+            "word_edits": 160,
+            "CER": 0.7073170731707317,
+            "WER": 0.9876543209876543,
+            "exact_normalized_sentences": 0,
+            "empty_predictions": 0
+          }
+        },
+        {
+          "method": "beam",
+          "alpha": 0.35,
+          "development": {
+            "utterances": 12,
+            "characters": 779,
+            "words": 162,
+            "character_edits": 551,
+            "word_edits": 160,
+            "CER": 0.7073170731707317,
+            "WER": 0.9876543209876543,
+            "exact_normalized_sentences": 0,
+            "empty_predictions": 0
+          }
+        }
+      ],
+      "fresh_heldout": {
+        "utterances": 12,
+        "characters": 727,
+        "words": 146,
+        "character_edits": 515,
+        "word_edits": 147,
+        "CER": 0.7083906464924347,
+        "WER": 1.0068493150684932,
+        "exact_normalized_sentences": 0,
+        "empty_predictions": 0
+      }
+    },
+    {
+      "recipe": "wider_DTDNN_9_offset_CMVN_decay",
+      "model": {
+        "parameters": 15783,
+        "epochs_completed": 8,
+        "selected_epoch": 2,
+        "fit_seconds": 2.687,
+        "dev_history": [
+          {
+            "epoch": 1,
+            "train_ctc": 5.9520650503268575,
+            "dev_ctc": 4.37691700218056,
+            "dev_WER": 1.1049382716049383,
+            "dev_CER": 0.7355584082156611
+          },
+          {
+            "epoch": 2,
+            "train_ctc": 3.7057718135268574,
+            "dev_ctc": 3.5556679549380275,
+            "dev_WER": 1.0185185185185186,
+            "dev_CER": 0.7188703465982028
+          },
+          {
+            "epoch": 3,
+            "train_ctc": 3.2736925558021794,
+            "dev_ctc": 3.4484362035137335,
+            "dev_WER": 1.0246913580246915,
+            "dev_CER": 0.7252888318356868
+          },
+          {
+            "epoch": 4,
+            "train_ctc": 3.068784736381266,
+            "dev_ctc": 3.375391180719037,
+            "dev_WER": 1.0246913580246915,
+            "dev_CER": 0.7124518613607189
+          },
+          {
+            "epoch": 5,
+            "train_ctc": 2.9099121871945806,
+            "dev_ctc": 3.3343827463900086,
+            "dev_WER": 1.0493827160493827,
+            "dev_CER": 0.7047496790757382
+          },
+          {
+            "epoch": 6,
+            "train_ctc": 2.7797611858104236,
+            "dev_ctc": 3.323299516951003,
+            "dev_WER": 1.0555555555555556,
+            "dev_CER": 0.7098844672657253
+          },
+          {
+            "epoch": 7,
+            "train_ctc": 2.6576186535794655,
+            "dev_ctc": 3.307693230495188,
+            "dev_WER": 1.0432098765432098,
+            "dev_CER": 0.7060333761232349
+          },
+          {
+            "epoch": 8,
+            "train_ctc": 2.54148711387016,
+            "dev_ctc": 3.2969930349969996,
+            "dev_WER": 1.0432098765432098,
+            "dev_CER": 0.711168164313222
+          }
+        ]
+      },
+      "decoder": {
+        "method": "beam",
+        "alpha": 0.35,
+        "development": {
+          "utterances": 12,
+          "characters": 779,
+          "words": 162,
+          "character_edits": 580,
+          "word_edits": 161,
+          "CER": 0.7445442875481386,
+          "WER": 0.9938271604938271,
+          "exact_normalized_sentences": 0,
+          "empty_predictions": 0
+        }
+      },
+      "all_dev_decoders": [
+        {
+          "method": "greedy",
+          "alpha": null,
+          "development": {
+            "utterances": 12,
+            "characters": 779,
+            "words": 162,
+            "character_edits": 560,
+            "word_edits": 165,
+            "CER": 0.7188703465982028,
+            "WER": 1.0185185185185186,
+            "exact_normalized_sentences": 0,
+            "empty_predictions": 0
+          }
+        },
+        {
+          "method": "beam",
+          "alpha": 0.0,
+          "development": {
+            "utterances": 12,
+            "characters": 779,
+            "words": 162,
+            "character_edits": 558,
+            "word_edits": 165,
+            "CER": 0.7163029525032092,
+            "WER": 1.0185185185185186,
+            "exact_normalized_sentences": 0,
+            "empty_predictions": 0
+          }
+        },
+        {
+          "method": "beam",
+          "alpha": 0.15,
+          "development": {
+            "utterances": 12,
+            "characters": 779,
+            "words": 162,
+            "character_edits": 570,
+            "word_edits": 162,
+            "CER": 0.7317073170731707,
+            "WER": 1.0,
+            "exact_normalized_sentences": 0,
+            "empty_predictions": 0
+          }
+        },
+        {
+          "method": "beam",
+          "alpha": 0.35,
+          "development": {
+            "utterances": 12,
+            "characters": 779,
+            "words": 162,
+            "character_edits": 580,
+            "word_edits": 161,
+            "CER": 0.7445442875481386,
+            "WER": 0.9938271604938271,
+            "exact_normalized_sentences": 0,
+            "empty_predictions": 0
+          }
+        }
+      ],
+      "fresh_heldout": {
+        "utterances": 12,
+        "characters": 727,
+        "words": 146,
+        "character_edits": 519,
+        "word_edits": 145,
+        "CER": 0.7138927097661623,
+        "WER": 0.9931506849315068,
+        "exact_normalized_sentences": 0,
+        "empty_predictions": 0
+      }
+    }
+  ],
+  "selected_by_dev_only": "original_5_frame",
+  "selected_heldout": {
+    "utterances": 12,
+    "characters": 727,
+    "words": 146,
+    "character_edits": 515,
+    "word_edits": 147,
+    "CER": 0.7083906464924347,
+    "WER": 1.0068493150684932,
+    "exact_normalized_sentences": 0,
+    "empty_predictions": 0
+  },
+  "nearest_training_baseline": {
+    "utterances": 12,
+    "characters": 727,
+    "words": 146,
+    "character_edits": 665,
+    "word_edits": 174,
+    "CER": 0.9147180192572214,
+    "WER": 1.1917808219178083,
+    "exact_normalized_sentences": 0,
+    "empty_predictions": 0
+  },
+  "empty_baseline": {
+    "utterances": 12,
+    "characters": 727,
+    "words": 146,
+    "character_edits": 727,
+    "word_edits": 146,
+    "CER": 1.0,
+    "WER": 1.0,
+    "exact_normalized_sentences": 0,
+    "empty_predictions": 12
+  },
+  "beats_both_CER_WER": false,
+  "natural_transcription_qualification": false,
+  "source_and_aggregate_only": true
+}

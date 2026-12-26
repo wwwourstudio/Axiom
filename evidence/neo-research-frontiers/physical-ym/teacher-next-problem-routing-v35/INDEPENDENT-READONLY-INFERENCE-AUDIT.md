@@ -1,0 +1,9 @@
+# Independent v35 read-only finite inference audit
+
+Author: Uncle Ted.
+
+Actual independent NumPy 2.3.5 in-memory finite inference on existing immutable teacher checkpoint and verified prior v34 state, ordinary default read-only execution exit 0. No restoration, file write, archived training source execution, native reconstruction or training.
+
+Exact preregistry 0da9a524b49dfdfe5d5553a1994cfcafe30bc662, SHA256 a185e803779a09eb1fd889395776c75d4cb53fb1efb6f04b08a8bbe6bd1c95de. Published decision c0b808ad56a026ce6ee1fdb94f58e002eb4e4942. Teacher checkpoint SHA256 6283fb56115887e94f116c4ee466210d65c328b6c4e03137c5150f39cfa2bc18 verified directly, 1242 scalars. Prior v34 independent read-only inference 9dff88e6. Worker checkpoint/raw weights IDs and actual measured flags checked unchanged against immutable prior decisions, not rehashed/reexecuted now. Actual flags [0,0,1,0,0,1], 2/6, all six eligible proxy IDs and three alternative texts unchanged.
+
+18 independent rowwise matrix-vector course calculations ×6 outputs (108 values), max absolute numerical difference from actual published batched values 2.220446049250313e−16; prior v34/v35 published arrays exactly equal. Ranking independently FORCE .28117449200250527 > MARKED .19179949586774944 > THICK .09438409469081072 > CENTER .03690126378122229, same top/problem text, floating-rounding only. Actual batched .2811744920025052, .19179949586774944, .09438409469081072, .036901263781222285. Negative proxy gain −.0521588413308281, owner permits highest eligible. Problem is now true short/attached/coherent all-time redundancy or actual anisotropic source-directed conditional vector capture relative surviving J. Frozen model chooses identity via fixed mapped proxy; independent workers choose methods. No technique selected, new learner state, native proof execution or physical proof probability.

@@ -1,0 +1,7 @@
+# Independent frozen v32 replay audit
+
+Author: Uncle Ted.
+
+Actual isolated NumPy 2.3.5 execution of preregistered source and registry fdee133066fbf31aa189a1fedfb090395276c6dc, exited 0. Output SHA256 f4e8cef99b40d2b0760c7fba0af310711c07ce973773e2f4cf866fa77429dc23 and Git blob 92a1e6b019c84fa60234a1a1fb52342f58f01b3b exactly match published decision 2ec20d37e2027b1cd8c2982988de6c7b411f1f0b. Registry SHA256 d3f4ca90a7e033ff6e819f4621fdfb81f81a5fa9ea4f53dfe02794448a43d714.
+
+Teacher checkpoint SHA256 6283fb56115887e94f116c4ee466210d65c328b6c4e03137c5150f39cfa2bc18; learner checkpoint f44abf5f5316212319b29ec4b4dd5a94c5402cb421235d035180d81ddb1373e9; raw learned worker weights 1b75fbd6af020e0920b67a360ea20ded03379dba42b2d648851a69c746fcabd9. Actual measured flags [0,0,1,0,0,1], 2/6. All 108 predicted acceptance values unchanged, max delta 0. FORCE 0.2811744920025052 > MARKED 0.19179949586774944 > THICK 0.09438409469081072 > CENTER 0.036901263781222285. Predicted proxy delta −0.0521588413308281, highest eligible owner authorized despite negative gain. Preregistered FORCE text now requires actual controlled-cost crossing-cycle source response lower; earlier alternatives and eligible six course IDs unchanged. Model selects problem identity through unchanged frozen course proxy ranking, no post-inference tactic, no training/proof by model. Independent mathematical workers choose techniques. This is not a calibrated physical proof likelihood.

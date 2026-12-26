@@ -1,0 +1,20 @@
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+import {spawnSync} from 'node:child_process';
+import {fileURLToPath} from 'node:url';
+import {join} from 'node:path';
+import {createAxiomCore,AXIOM_ARTIFACTS} from './browser-core.mjs';
+const root=fileURLToPath(new URL('../../',import.meta.url));
+const teacherBytes=readFileSync(join(root,AXIOM_ARTIFACTS.teacher.path)),headsBytes=readFileSync(join(root,AXIOM_ARTIFACTS.heads.path));
+const dir=process.env.AXIOM_REFERENCE_DIR,python=process.env.AXIOM_REFERENCE_PYTHON;
+const core=await createAxiomCore({teacherBytes,headsBytes});
+let seed=47; const rand=()=>((seed=(Math.imul(seed,1664525)+1013904223)>>>0)/4294967296);
+const requests=[...[Array(6).fill(0),Array(6).fill(1),[.1,.2,.3,.4,.5,.6],...Array.from({length:100},()=>Array.from({length:6},rand))].map(state=>({kind:'teacher_plan',state})),...["∀ a b cap : Nat, a + b ≤ cap → a ≤ cap ∧ b ≤ cap","n + 0 = n","a ∣ b → a ∣ b * c","x = y → y = x","if b then true else false","∀ α : Type, id α = α","é É ∀ foo 🚀","a * b = b * a","a^2 ≥ 0","0 < n + 1"].map(goal=>({kind:'math_proposal',goal})),...["Validate matching nested parentheses, square brackets, and braces.","Reverse a vector.","Merge sorted arrays.","Find a longest substring.","Count unique integers.","Compute edit distance.","Topological sort.","Find the median."].map(question=>({kind:'rust_proposal',question}))];
+if(!dir||!python)throw new Error('Set AXIOM_REFERENCE_DIR and AXIOM_REFERENCE_PYTHON to the existing compact Python runtime for a real parity check.');
+const py=spawnSync(python,['-B','-c','import sys,json;sys.path.insert(0,sys.argv[1]);from axiom_core import Core;c=Core(sys.argv[1]);print(json.dumps([c.dispatch(r) for r in json.load(sys.stdin)],allow_nan=False))',dir],{input:JSON.stringify(requests),encoding:'utf8',timeout:15000,maxBuffer:2e6});assert.equal(py.status,0,py.stderr);
+const expected=JSON.parse(py.stdout);let max=0;
+for(let i=0;i<requests.length;i++){const a=core.dispatch(requests[i]),b=expected[i];if(requests[i].kind==='teacher_plan'){assert.equal(a.action,b.action);assert.equal(a.subject,b.subject);for(let j=0;j<3;j++){max=Math.max(max,Math.abs(a.scores[j]-b.scores[j]));for(let k=0;k<6;k++)max=Math.max(max,Math.abs(a.predicted_states[j][k]-b.predicted_states[j][k]));}}else assert.deepEqual(a,b);}
+assert.ok(max<1e-12);
+assert.equal(core.dispatch({kind:'chat',text:'hello'}).status,'unsupported');assert.equal(core.dispatch({kind:'teacher_plan',state:[0]}).status,'unsupported');assert.equal(core.dispatch({kind:'math_proposal',goal:'x'.repeat(4097)}).status,'unsupported');assert.equal(core.dispatch({kind:'curriculum_step'}).status,'unsupported');
+const tampered=new Uint8Array(headsBytes);tampered[23]^=1;await assert.rejects(createAxiomCore({teacherBytes,headsBytes:tampered}),/digest mismatch/);
+console.log(JSON.stringify({comparisons:requests.length,teacherComparisons:103,mathRustComparisons:18,maxAbsolutePredictionDifference:max,negativeControls:5,fetches:0}));

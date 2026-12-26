@@ -737,9 +737,9 @@
       },
       {
         "id": "C13",
-        "statement": "On every sufficiently fine selected cutoff and all volumes, H_a,V form dominates m_*",
-        "dependenciesText": "",
-        "ledgerStatus": "(I−P_a,V)u",
+        "statement": "On every sufficiently fine selected cutoff and all volumes, H_a,V form dominates m_*||(I−P_a,V)u||² with the same m_*>0.",
+        "dependenciesText": "C12; J.35",
+        "ledgerStatus": "C",
         "hasOpenComponent": false
       },
       {
@@ -982,9 +982,9 @@
       },
       {
         "id": "C48",
-        "statement": "Cutoff form lower bound passes through recovery: E_a(u_a)→E(u), u_a→u and P_a u_a→Pu imply E(u)≥m_*",
-        "dependenciesText": "",
-        "ledgerStatus": "(I−P)u",
+        "statement": "Cutoff form lower bound passes through recovery: E_a(u_a)→E(u), u_a→u and P_a u_a→Pu imply E(u)≥m_*||(I−P)u||².",
+        "dependenciesText": "C13 or C47; C45",
+        "ledgerStatus": "C",
         "hasOpenComponent": false
       },
       {

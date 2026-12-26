@@ -1,0 +1,14 @@
+# Independent v51 audit — actual logarithmic decrement matched-profile accumulation
+Author: Uncle Ted.
+
+Reviewed [adec4e525915e58c0237eb9f5250d11a7d48ebc9](https://github.com/wwwourstudio/Axiom/blob/adec4e525915e58c0237eb9f5250d11a7d48ebc9/evidence/ym-j18-transfer-comparison/TEACHER-WEIGHTED-THERMAL-LOG-DECREMENT-MATCHED-PROFILE.md). **PASS as conditional scalar consequence of genuine nested Wilson source, not new source lower.** Independent convergence with ab9c7588; shared mechanism credited once.
+
+1. Actual fixed regulator source chain B_(n+1)⊂B_n, exact nested g, J, D with J_n≤C_r A_h. Hypothetical actual D_n(1+log_+(A_h/D_n))≥κ_n J_(n+1), valid from independent γ_n βJ source gradient lower and v50 true I_e≤D score criterion in separated geometry. D/J zero conventions legitimate, no source lower or uniform logarithm assumed.
+
+2. Scale x_n=J_n/A_h, d_n=D_n/A_h, y_n=log(C/x_n)≥0, z_n=y_(n+1)−y_n≥0. For z≤1, z≤e^z−1≤2z and log_+(1/d)≤y_next+log(1/z) (C≥1), hence capped k≤2z(L′+log(1/z)), L′=1+y_next≥1. Function z(L′+log1/z) nondecreasing on (0,1]. r=1+log1/k, z_*=k/[16(L′+r)] gives 2z_*(L′+log1/z_*)<k because v=L′+r≥2, (L′+log1/k)/v≤1, log v/v≤1/e, log16/v≤log16/2; total bracket <8. Thus z≥z_* also if z>1. Square difference (1+y_next)²−(1+y)²≥zL′≥k/[16(1+r)] since L′≥1. Zero k monotone. Exact sum S_n=Σ k/[2+log1/k] and exponent **J_n≤C A_h exp[1−sqrt((1+y_0)²+S_n/16)]**. No false multiplicative bound relative J_0 when J_0 extremely tiny.
+
+3. Actual profile conversion: only genuinely separated verified steps, fixed matching L, bounded R0/L and increment ≤C1L. For R between R_n,R_(n+1), monotonic J_R≤J_n and n≥(R−R0)/(C1L)−1; positive uniform κ gives stretched exponential count, arbitrary fixed q power with A_L=C_q A_h by elementary max. Variable S_n≥16q² log²(1+R_(n+1)/L) ensures preceding J_n profile covers until next radius (or R_n with bounded interpolation/constants); additive finite initial allowance paid by A_L. Beyond last eligible shell only monotonic last bound unless actual saturation; no arbitrary coverage/continuum inferred. Prior actual cap, matching/extrapolation, renormalized trajectory separate.
+
+4. Explicit dyadic sharpness scalar comparison: x_n=e^(−a√(n+1)), d_n=x_n−x_(n+1)>0, z_n=a/(√(n+2)+√(n+1)), d_n/x_next≥z_n, 1+log(1/d_n)≥1+a√(n+1). Product ≥a²/(1+√2), so for a≥√[κ(1+√2)] indeed obeys same logarithmic decrement and initial upper thermal bound. At geometrically growing radii x_n not O(R_n^-q) for any q>0. This is a sharp logical limitation of those scalar hypotheses, NOT an actual Wilson or canonical sequence. Distinct explicit constant and countersequence, shared accumulation with ab9c7588 counted once. Actual source gradient lower, genuinely adequate shell coverage, matching cap and continuum still red; no native training or physical gap claim.
+
+Scoped PASS.

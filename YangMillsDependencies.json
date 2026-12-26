@@ -1625,20 +1625,20 @@
   },
   "portableMaster": {
     "path": "YangMills.lean",
-    "commit": "5f68f0a54e6589f7686ffd0dba5fd97266e4150f",
-    "gitBlob": "43830eee9c5b2e5a1025eac90b58c70d9aeab8d5",
-    "sha256": "786a95875be8a82f54f601ec00f45349e9808c6056d5413864a969ad9c88eb99",
+    "commit": "625bc1c60674503f36d5dad72005b3c06244bd07",
+    "gitBlob": "0c1d49adcbdc00102ecc22b0f027efc81cec4e5b",
+    "sha256": "da45b5854f54cc33f9a1a0eacb14907daac215e166d18f3f9b2bca743e82b5e6",
     "nativeLean": "4.37.0-rc2",
     "nativeMathlibOnly": true,
     "lean4web4_38Tested": false,
     "nativeExit": 0,
-    "activeTheoremsAxiomAudited": 480,
+    "activeTheoremsAxiomAudited": 490,
     "errors": 0,
     "lintWarnings": 0,
     "sorryAx": 0,
-    "lines": 6710,
-    "bytes": 419959,
-    "nativeLogSha256": "eecf82999a7d42976fc39e01bc589c51e152c2e95bed7cf5dfeac409e9ce4726",
+    "lines": 6800,
+    "bytes": 424352,
+    "nativeLogSha256": "a2ce973ada83c7f11af55a59d1162ef5bcd97606b171b085e5d7e61c3b40230d",
     "unavailableExternalImports": [
       "CoarseProjection",
       "DoobKernel",
@@ -1685,6 +1685,30 @@
         }
       ],
       "validation": "All supplement IDs unique, namespaces disjoint, no dangling refs, overlay and child DAG acyclic, ten parent gates resolve. The central physical graph remains unchanged."
+    },
+    "finiteSU2MatrixBridge": {
+      "scope": "Additive namespaced finite candidate source proofs/stock algebra lift only; exact prior root retained, M00 actual physical source binding and M07 open.",
+      "baseQualifiedBlob": "43830eee9c5b2e5a1025eac90b58c70d9aeab8d5",
+      "explicitTheoremsAdded": 7,
+      "explicitDefinitionsAdded": 2,
+      "actualTheoremConstantIncrease": 10,
+      "unchangedNamedPrintedAxiomMaps": 294,
+      "newNamedPrintedAxiomMaps": 9,
+      "allowedAxioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "supplement": {
+        "path": "YangMillsSU2MatrixBridge.json",
+        "gitBlob": "708a702cae1f018e8a634b427d97e26c4c8a6a6f",
+        "sha256": "3d7e67593fecb9cca3d75f1ec029f486c7377ca60a0fc899c0195d1bba47480d",
+        "nodes": 25,
+        "edges": 32,
+        "rootDeclarationLinks": 9,
+        "physicalProofsClosed": 0
+      },
+      "validation": "Entire root compiled with native pinned Lean, zero warnings/errors; old 294 named axiom maps exact, active theorem audit 490, no unapproved axioms; graph DAG checked. Central physical graph unchanged."
     }
   },
   "deepPhysicalGraph": {

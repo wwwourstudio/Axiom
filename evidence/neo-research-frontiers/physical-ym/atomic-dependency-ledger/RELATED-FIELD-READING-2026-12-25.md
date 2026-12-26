@@ -1,0 +1,20 @@
+# Related-field reading for Axiom's Yang–Mills research
+Prepared for Uncle Ted. — 2026-12-25 Central. Research context, NOT an accepted proof result, a worker assignment, new training labels, or a new model decision.
+
+## Primary literature
+
+- **Shabir, Gunara, Faizal (18 Dec 2026),** [Spectral Convergence and Continuum Gap Persistence in Yang-Mills Theory](https://arxiv.org/html/2612.30552v1). The preprint explicitly makes its four-dimensional continuum theorem conditional. Its model uses the normalized Wilson transfer and controls discarded modes as well as retained ones. The dense-core spectral criterion (Prop. 2.2) permits insertion-dependent finite prefactors but requires one common positive physical-time exponent. Section 8 lists unproved matching, discarded-sector, trajectory and reconstruction inputs. The weighted divergence calculation (equations 2594–2597) reduces a cutoff spectral-edge estimate to weighted derivative energy of a solution of a divergence equation; uniform control of that energy in physical units remains open. Section 9 reports a staged Lean 4.36/mathlib verification; the [published proof archive v1.0.0](https://github.com/aslone186/yang-mills-mass-gap-lean/releases/tag/v1.0.0) is an external comparison source, not independently reproduced by Axiom. A typechecked conditional theorem does not discharge its inputs.
+- **Shen, Zhu and Zhu,** [A stochastic analysis approach to lattice Yang–Mills at strong coupling](https://arxiv.org/abs/2204.12737): actual infinite-volume Poincaré/log-Sobolev inequalities and decay at suitably small inverse coupling, not the asymptotically free weak-coupling continuum.
+- **Chatterjee,** [A scaling limit of SU(2) lattice Yang–Mills–Higgs theory](https://arxiv.org/abs/2401.10507): rigorous massive Gaussian scaling limit in a different model with fundamental Higgs and specified tuning; not pure SU(2).
+- **Chatterjee and Yakir,** [Correlation decay for U(1) lattice Higgs theory: the case of small mass](https://arxiv.org/abs/2509.19176): exponential decay by massive-reference cluster expansion, abelian Higgs only.
+- **Shen, Smith and Zhu,** [A new derivation of the finite N master loop equation for lattice Yang–Mills](https://arxiv.org/abs/2202.00880): exact finite-N loop identities, not a closure or mass-gap bound.
+
+## Possible research interfaces (our own analysis, NOT claimed by the sources)
+
+1. Use the external matching/discarded-mode construction as a cross-check against Axiom's existing physical gap G and continuum C obligations. Keep cutoff spacing, stationary measure, and physical clock explicit. Compare theorem arguments, not only axiom lists.
+2. The weighted-divergence calculation suggests examining source-specific local correctors and a physical-unit energy budget on the *actual* vacuum law. An auxiliary heat-bath mixing rate or fixed-cube convergence is not automatically that estimate. The missing energy control must be derived, not assumed. This is a candidate bridge for the next problem registry review, not a hand-selected proof tactic.
+3. Treat strong coupling and Higgs results as positive controls: separate transport/localization identities that hold without a mass term from arguments depending on a massive reference or small beta. Do not extrapolate either to the pure Wilson continuum.
+4. Exact finite-N loop identities are a possible independent path to controlling actual neutral source collective correlations, but a closure assumption or a fixed-loop calculation is not a uniform dense-core proof.
+5. For any imported formal results, inspect licenses and exact declarations first, map hypotheses and dependencies, run pinned Lean and #print axioms independently if used. Never attribute external results to Axiom or import a missing physical hypothesis as a new axiom.
+
+This packet provides cited external context to the shared research ledger for the next actual saved-model problem-selection cycle. It does not imply JEPA has learned or ingested those papers through gradient updates. Current v28 choice remains frozen; do not change its task mid-wave.

@@ -57,19 +57,19 @@ For centered (under π_q) f_y and centered test k(w), covariance equals the inte
     Var(b_y(w)|y) ≤ (1/2) Var(f_y(q)|y)
                   ≤ E[Var(f|Y)|y].                        (4)
 
-The last inequality uses exact law of total variance (Var f=Var b+mean conditional variance), not independence f and w in the actual posterior. No derivatives of source or angular coefficients. It includes both the fixed-latitude angular variance AND the radial variance of the private staple mean (take axis A as in v56; Var(b|y)=E[Var(b|y,a·w)|y]+Var(E[b|y,a·w]|y)). Since g is Y-measurable, D≥E Var(f|Y). Therefore
+The last inequality uses exact law of total variance (Var f=Var b+mean conditional variance), not independence f and w in the actual posterior. No derivatives of source or angular coefficients. It includes both the fixed-latitude angular variance AND the radial variance of the private staple mean (take axis A as in v56; Var(b|y)=E[Var(b|y,a·w)|y]+Var(E[b|y,a·w]|y)). Since g is Y'-measurable, D≥E Var(f|Y') already by the tower. The genuinely stronger conclusion of (4) is that the *specific single-coordinate innovation* E Var(f|Y), not merely D, dominates the transmitted full predictor on good pairs. Therefore
 
-    D ≥ E[1_good Var(b|Y')],                              (5)
-    D ≥ (1/2)E[1_good Var(f|Y')].
+    E Var(f|Y) ≥ E[1_good Var(b|Y')],                    (5)
+    E Var(f|Y) ≥ (1/2)E[1_good Var(f|Y')].
 
-These are direct actual single-pair decrement bounds and do not incur the earlier angular source-weighted logarithm, on the specified strong event at β large. No assertion that the full old-shell residual is in the pair, or that the complete-color score K_E is the left side of (5). The latter would need compatible simultaneous pair/control with correlated latent complement.
+These are actual single-pair innovation comparisons (D then dominates their left sides, but D≥E Var(b|Y') alone is an elementary tower and not new) and do not incur the earlier angular source-weighted logarithm, on the specified strong event at β large. No assertion that the full old-shell residual is in the pair, or that the complete-color score K_E is the left side of (5). The latter would need compatible simultaneous pair/control with correlated latent complement.
 
 For the actual strong set, the inherited uniform thermal defect tail also bounds the exceptional probability. If |A|<4, then for every actual q, Σ of its five corresponding (1−q·w_j)≥5−|A|>1. So some actual incident defect exceeds 1/5; the same reasoning with w,L for the other link. Union bound over at most ten actual plaquettes, using checked actual defect exponential tail at β≥2, gives P(bad)≤C e^(−cβ). Canonical source all-order bound ||F_i||_p≤C_r p²√A_h, A_h=|h|⁴β^−4, transfers to f,b by conditional Jensen. Thus E[1_bad Var(b|Y')]≤E[1_bad b²]≤||b||_4² P(bad)^(1/2)≤C_r A_h e^(−c'β). In particular the unconditional actual single-pair comparison is
 
-    D ≥ E Var(b|Y') − C_r A_h e^(−c'β)                  (6)
+    E Var(f|Y) ≥ E Var(b|Y') − C_r A_h e^(−c'β)                  (6)
 
 for β≥β0. Here probability, norm and actual conditional predictor are in the same original stationary law. The error is not divided by J or called negligible relative to J.
 
 ## 5. Remaining physical limitation
 
-This is one actual eligible private pair where the strong five-return conditional geometry holds. The result controls genuine complete angular/radial transfer of the old predictor by D, not just β² second-chaos mass or a prescribed angular test. It is a local source-relative criterion only if actual E[1_good Var(b|Y')]≥γJ at enough physical shell steps, which is not proved. Nor is collective pair assembly over growing spatial radius/all-time shell established. The compact Laplace argument is an analytic uniform existence of β0, not a numerical estimate of β0. No lower on J, no assumption of J/A_h, no conditional factorization of different hidden staples, no restricted reflection positivity, no physical rate/continuum/mass-gap claim. Independent review requested. No training/Lean.
+This is one actual eligible private pair where the strong five-return conditional geometry holds. The result controls genuine complete angular/radial transfer of the old predictor by the specific one-link conditional innovation E Var(f|Y), hence also D, not just β² second-chaos mass or a prescribed angular test. It is a local source-relative criterion only if actual E[1_good Var(b|Y')]≥γJ at enough physical shell steps, which is not proved. Nor is collective pair assembly over growing spatial radius/all-time shell established. The compact Laplace argument is an analytic uniform existence of β0, not a numerical estimate of β0. No lower on J, no assumption of J/A_h, no conditional factorization of different hidden staples, no restricted reflection positivity, no physical rate/continuum/mass-gap claim. Independent review requested. No training/Lean.

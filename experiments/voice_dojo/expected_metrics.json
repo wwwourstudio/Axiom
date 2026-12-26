@@ -1,0 +1,140 @@
+{
+  "asr_pcm_decode": {
+    "distance": 0.13793965073844233,
+    "label": "kena",
+    "margin": 0.10206873798648153,
+    "reason": "toy pattern match only"
+  },
+  "frontend": {
+    "abstained": 45,
+    "baseline_exact": 4,
+    "exact": 41,
+    "failures": 0,
+    "lexicon_words": 139,
+    "negative_cases": 45,
+    "ready_cases": 41,
+    "scope": "handwritten US-English normalization fixtures, not speech or natural prosody",
+    "unittest_groups": 6
+  },
+  "source_sha256": {
+    "original_toy_asr.py": "2749e77dd4dacb7f9522c49940f78c1c0d678fdbaadcaf5241a0941bee6cdcfe",
+    "original_tts_frontend.py": "2e74f69293e8550919cb48b62606aa1f17958acd0535db604558c64e4810cebd",
+    "test_original_tts_frontend.py": "bcd81aedfb5475d9b368359137fd3df885295e7c2e89dabe4e3709c7502ca317",
+    "voice_track_v0.py": "cb5f73c0aa89094ce980ecfc00f14c81686c4828253105a7fa6a1e8fa850904a"
+  },
+  "synthetic_prosody": {
+    "acoustic": {
+      "clipped_samples": 0,
+      "mean_abs_pitch_error_hz": 0.31161407806452857,
+      "pcm_sha256": "c46bc25a079a03a156fbf23e04a02338b094a7d007839c34518d599d8f295e33",
+      "pitch_detected": 7,
+      "sample_rate_hz": 24000,
+      "samples": 21434,
+      "voiced_pitch_probes": 7
+    },
+    "counts": {
+      "development": 180,
+      "heldout": 300,
+      "train": 660
+    },
+    "deterministic_pcm": true,
+    "duration_ms": {
+      "baseline_mae": 12.863667288704514,
+      "baseline_rmse": 15.155499524876175,
+      "count": 300,
+      "learner_mae": 3.781432440175613,
+      "learner_rmse": 4.5292621666181505
+    },
+    "input_controls_rejected": 6,
+    "network_calls": 0,
+    "pitch_hz": {
+      "baseline_mae": 10.833420059996337,
+      "baseline_rmse": 13.06100682597313,
+      "count": 198,
+      "learner_mae": 1.0100133494073178,
+      "learner_rmse": 1.1761965919742419
+    },
+    "pretrained_weights": false,
+    "selected_epochs": {
+      "duration": 240,
+      "pitch": 240
+    }
+  },
+  "toy_asr": {
+    "calibration": {
+      "correct_before_abstention": 60,
+      "total": 60
+    },
+    "coverage": 0.9944444444444445,
+    "families": {
+      "H1": {
+        "correct": 60,
+        "total": 60
+      },
+      "H2": {
+        "abstained": 1,
+        "correct": 59,
+        "total": 60
+      },
+      "H3": {
+        "correct": 60,
+        "total": 60
+      }
+    },
+    "heldout": {
+      "abstained": 1,
+      "baseline_top1": 94,
+      "correct": 179,
+      "sequence_top1": 180,
+      "total": 180
+    },
+    "heldout_answered_accuracy": 1.0,
+    "heldout_exact_match": 0.9944444444444445,
+    "negative_cases": {
+      "ambiguous-mixture": {
+        "abstained": 10,
+        "total": 12
+      },
+      "clipping": {
+        "abstained": 5,
+        "total": 5
+      },
+      "malformed": {
+        "abstained": 1,
+        "total": 1
+      },
+      "noise": {
+        "abstained": 5,
+        "total": 5
+      },
+      "one-syllable": {
+        "abstained": 12,
+        "total": 12
+      },
+      "silence": {
+        "abstained": 5,
+        "total": 5
+      },
+      "three-syllable": {
+        "abstained": 12,
+        "total": 12
+      },
+      "too-short": {
+        "abstained": 1,
+        "total": 1
+      },
+      "unknown-pair": {
+        "abstained": 11,
+        "total": 12
+      }
+    },
+    "order_agnostic_baseline_top1": 0.5222222222222223,
+    "scope": "invented isolated two-syllable synthetic acoustic patterns; NOT English or realistic recordings",
+    "sequence_top1": 1.0,
+    "thresholds": {
+      "max_distance": 0.2786145961675559,
+      "min_margin": 0.0294338338337254
+    },
+    "train_count": 126
+  }
+}

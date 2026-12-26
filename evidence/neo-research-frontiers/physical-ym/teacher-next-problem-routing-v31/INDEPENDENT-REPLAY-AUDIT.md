@@ -1,0 +1,7 @@
+# Independent frozen v31 replay audit
+
+Author: Uncle Ted.
+
+Actual NumPy 2.3.5 independent replay executed exact preregistered source and registry b6cbf6019a4f887245b2e8275da915caa93c2e6c, exit 0. Result SHA256 5aed7f89a6abecb64a4c0fb80e83561689dde2a8bc166bfb2329074c7389f32c and git blob 4b153f036b3b3f85cf59df03eb59d7f26812848f exactly match published decision d1d062f7bf0b93afd10da01b830277c972a87c3f. Registry SHA256 ee6bc9a78f640ff2f696a5f16d540eab513dc4c5dd50c08fdaf22c270413448c.
+
+Teacher SHA256 6283fb56115887e94f116c4ee466210d65c328b6c4e03137c5150f39cfa2bc18; learner checkpoint f44abf5f5316212319b29ec4b4dd5a94c5402cb421235d035180d81ddb1373e9; raw worker weights 1b75fbd6af020e0920b67a360ea20ded03379dba42b2d648851a69c746fcabd9. Actual flags [0,0,1,0,0,1], 2/6. All 108 predicted acceptance values unchanged, max delta 0. Exact mapped-proxy rank FORCE .2811744920025052 > MARKED .19179949586774944 > THICK .09438409469081072 > CENTER .036901263781222285. Predicted proxy gain −.0521588413308281, highest eligible allowed by owner. The preregistered FORCE problem text now demands a nontrivial actual source-specific relative lower shell loss vs surviving true exterior predictor at growing physical radius; alternative three descriptions and six eligible course IDs unchanged. No learner update, training, technique selection or proof performed by this frozen mathematical curriculum selector. Independent mathematical methods chosen by workers. This is not actual physical proof probability.

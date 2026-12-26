@@ -1,0 +1,733 @@
+{
+  "schema": "axiom.external-ym-20261028.source-audit-bridge-overlay.v1",
+  "scope": "Read-only bounded formal source audit/instructor overlay. No external build or new native proof, no source code redistributed. External reported kernel checks distinct from Axiom independently verified conditional controls.",
+  "fromCommit": "319ecd5274241200b27bb5b143a59133fd670ea6",
+  "assessment": "https://alexisdpc.github.io/yang-mills/references/assessment-1-2026-11-10.pdf",
+  "sourcePins": {
+    "submission/LICENSE": {
+      "gitBlob": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64",
+      "url": "https://github.com/yang-mills-group/YM/blob/319ecd5274241200b27bb5b143a59133fd670ea6/submissions/openai-20261028/submission/LICENSE"
+    },
+    "submission/NOTICE": {
+      "gitBlob": "248b0976ef5d0a382f3b24422ea1c8c6f66f47b0",
+      "url": "https://github.com/yang-mills-group/YM/blob/319ecd5274241200b27bb5b143a59133fd670ea6/submissions/openai-20261028/submission/NOTICE"
+    },
+    "submission/THIRD_PARTY.md": {
+      "gitBlob": "f172623c7475e3593b7ef17d2b0a639ad9afd3ff",
+      "url": "https://github.com/yang-mills-group/YM/blob/319ecd5274241200b27bb5b143a59133fd670ea6/submissions/openai-20261028/submission/THIRD_PARTY.md"
+    },
+    "submission/lean-toolchain": {
+      "gitBlob": "94b9f495baff80fd9cb44aad8f4762cb3b2066fe",
+      "url": "https://github.com/yang-mills-group/YM/blob/319ecd5274241200b27bb5b143a59133fd670ea6/submissions/openai-20261028/submission/lean-toolchain"
+    },
+    "submission/lake-manifest.json": {
+      "gitBlob": "d631b6d31e0b740725e7e6b27435db3dd1348a2e",
+      "url": "https://github.com/yang-mills-group/YM/blob/319ecd5274241200b27bb5b143a59133fd670ea6/submissions/openai-20261028/submission/lake-manifest.json"
+    },
+    "submission/README.md": {
+      "gitBlob": "5a28085a2c3ec28df4f0b3e91d478c607ad2c747",
+      "url": "https://github.com/yang-mills-group/YM/blob/319ecd5274241200b27bb5b143a59133fd670ea6/submissions/openai-20261028/submission/README.md"
+    },
+    "docs/checks.md": {
+      "gitBlob": "87474d281f9bfa3070969815ca5b68579ba093ed",
+      "url": "https://github.com/yang-mills-group/YM/blob/319ecd5274241200b27bb5b143a59133fd670ea6/submissions/openai-20261028/docs/checks.md"
+    },
+    "docs/examples/README.md": {
+      "gitBlob": "00e0c2a525bc23f02aa4d195fff872c531399308",
+      "url": "https://github.com/yang-mills-group/YM/blob/319ecd5274241200b27bb5b143a59133fd670ea6/submissions/openai-20261028/docs/examples/README.md"
+    },
+    "submission/ChallengeSpec.lean": {
+      "gitBlob": "b161625f436a8c5c9f5a8241df916ab7612d6276",
+      "url": "https://github.com/yang-mills-group/YM/blob/319ecd5274241200b27bb5b143a59133fd670ea6/submissions/openai-20261028/submission/ChallengeSpec.lean"
+    },
+    "submission/Solution.lean": {
+      "gitBlob": "840270835f3ef60e74d461c83631dc380a859aa4",
+      "url": "https://github.com/yang-mills-group/YM/blob/319ecd5274241200b27bb5b143a59133fd670ea6/submissions/openai-20261028/submission/Solution.lean"
+    },
+    "submission/Construction.lean": {
+      "gitBlob": "bc1efd87404a5157687cf1a639ef436071c93fdd",
+      "url": "https://github.com/yang-mills-group/YM/blob/319ecd5274241200b27bb5b143a59133fd670ea6/submissions/openai-20261028/submission/Construction.lean"
+    },
+    "checks/AcceptanceSpec.lean": {
+      "gitBlob": "c8ba61da441bd8052877d789d2f67de78a4cccd6",
+      "url": "https://github.com/yang-mills-group/YM/blob/319ecd5274241200b27bb5b143a59133fd670ea6/submissions/openai-20261028/checks/AcceptanceSpec.lean"
+    },
+    "checks/CombinedAcceptance.lean": {
+      "gitBlob": "2b22d1c94ca5b21fdfaae89e97e6c05ad7096af9",
+      "url": "https://github.com/yang-mills-group/YM/blob/319ecd5274241200b27bb5b143a59133fd670ea6/submissions/openai-20261028/checks/CombinedAcceptance.lean"
+    },
+    "checks/RemainingObligations.lean": {
+      "gitBlob": "b77623bb6b61b909fdd1650a3874c8383902c72c",
+      "url": "https://github.com/yang-mills-group/YM/blob/319ecd5274241200b27bb5b143a59133fd670ea6/submissions/openai-20261028/checks/RemainingObligations.lean"
+    },
+    "submission/PublicTheory.lean": {
+      "gitBlob": "c5d26f8e84f4d324dcd214dff93162d9487cd29a",
+      "url": "https://github.com/yang-mills-group/YM/blob/319ecd5274241200b27bb5b143a59133fd670ea6/submissions/openai-20261028/submission/PublicTheory.lean"
+    },
+    "checks/TwoPointPhysicalObservable.lean": {
+      "gitBlob": "10e3d2a6058066c928f1e20fb50f913f42b3f312",
+      "url": "https://github.com/yang-mills-group/YM/blob/319ecd5274241200b27bb5b143a59133fd670ea6/submissions/openai-20261028/checks/TwoPointPhysicalObservable.lean"
+    },
+    "checks/CommonScaleAudit.lean": {
+      "gitBlob": "fd7eac1ad31e550c4e6f70dc6a1e0e8a91812418",
+      "url": "https://github.com/yang-mills-group/YM/blob/319ecd5274241200b27bb5b143a59133fd670ea6/submissions/openai-20261028/checks/CommonScaleAudit.lean"
+    },
+    "checks/CompleteOS.lean": {
+      "gitBlob": "5d81655661e8cbd276a0c4ac13259926bb103606",
+      "url": "https://github.com/yang-mills-group/YM/blob/319ecd5274241200b27bb5b143a59133fd670ea6/submissions/openai-20261028/checks/CompleteOS.lean"
+    },
+    "submission/HierarchyBridge.lean": {
+      "gitBlob": "5c3f29983a2d8f5376f3df2c9e34ea96cadf45dd",
+      "url": "https://github.com/yang-mills-group/YM/blob/319ecd5274241200b27bb5b143a59133fd670ea6/submissions/openai-20261028/submission/HierarchyBridge.lean"
+    },
+    "submission/PublicWilson.lean": {
+      "gitBlob": "ccf44de9da2ff0010c02be77deff03e447a720bc",
+      "url": "https://github.com/yang-mills-group/YM/blob/319ecd5274241200b27bb5b143a59133fd670ea6/submissions/openai-20261028/submission/PublicWilson.lean"
+    },
+    "docs/examples/OctoberChain.lean": {
+      "gitBlob": "bf79a7a65f288970f2276f8b373e076fcff7fc2b",
+      "url": "https://github.com/yang-mills-group/YM/blob/319ecd5274241200b27bb5b143a59133fd670ea6/submissions/openai-20261028/docs/examples/OctoberChain.lean"
+    },
+    "docs/examples/LatticeAndScale-20261028.lean": {
+      "gitBlob": "d4da1d085ab190747334f42e7ef1171168ee4ea0",
+      "url": "https://github.com/yang-mills-group/YM/blob/319ecd5274241200b27bb5b143a59133fd670ea6/submissions/openai-20261028/docs/examples/LatticeAndScale-20261028.lean"
+    },
+    "checks/OPESpec.lean": {
+      "gitBlob": "c470f0afb57744ce2f0596e97033de747de5fa5f",
+      "url": "https://github.com/yang-mills-group/YM/blob/319ecd5274241200b27bb5b143a59133fd670ea6/submissions/openai-20261028/checks/OPESpec.lean"
+    },
+    "checks/OPECheck.lean": {
+      "gitBlob": "87baa3e02f36aee7b611bac2fe940c504c01c87c",
+      "url": "https://github.com/yang-mills-group/YM/blob/319ecd5274241200b27bb5b143a59133fd670ea6/submissions/openai-20261028/checks/OPECheck.lean"
+    },
+    "submission/PublicView.lean": {
+      "gitBlob": "37b509f4e507f0142c1175d8012a91ee7e45e36e",
+      "url": "https://github.com/yang-mills-group/YM/blob/319ecd5274241200b27bb5b143a59133fd670ea6/submissions/openai-20261028/submission/PublicView.lean"
+    },
+    "submission/YM/Fields/System.lean": {
+      "gitBlob": "c4c7af14bcdeedd8e3443a619ea48d8e7eeac147",
+      "url": "https://github.com/yang-mills-group/YM/blob/319ecd5274241200b27bb5b143a59133fd670ea6/submissions/openai-20261028/submission/YM/Fields/System.lean"
+    },
+    "submission/YM/Fields/Spectrum.lean": {
+      "gitBlob": "91db0fd3dd8f4f9b8ae7ca446fee02a67c7ba99b",
+      "url": "https://github.com/yang-mills-group/YM/blob/319ecd5274241200b27bb5b143a59133fd670ea6/submissions/openai-20261028/submission/YM/Fields/Spectrum.lean"
+    },
+    "submission/YM/Fields/Motion.lean": {
+      "gitBlob": "25e239fcb1570ed27b19375ca6acc33baa39e224",
+      "url": "https://github.com/yang-mills-group/YM/blob/319ecd5274241200b27bb5b143a59133fd670ea6/submissions/openai-20261028/submission/YM/Fields/Motion.lean"
+    },
+    "submission/YM/OS/Dynamics.lean": {
+      "gitBlob": "9cf31712fb6d77ef0c28dd6bf809bde2fe2197b6",
+      "url": "https://github.com/yang-mills-group/YM/blob/319ecd5274241200b27bb5b143a59133fd670ea6/submissions/openai-20261028/submission/YM/OS/Dynamics.lean"
+    },
+    "submission/YM/OS/Flow.lean": {
+      "gitBlob": "57b52d008a1aaf5a0efe3726f0d2aab14e26cc74",
+      "url": "https://github.com/yang-mills-group/YM/blob/319ecd5274241200b27bb5b143a59133fd670ea6/submissions/openai-20261028/submission/YM/OS/Flow.lean"
+    },
+    "submission/YM/Fields/Lo.lean": {
+      "gitBlob": "9118f3b4e86c22941b65ad251df0f4616f0ffff7",
+      "url": "https://github.com/yang-mills-group/YM/blob/319ecd5274241200b27bb5b143a59133fd670ea6/submissions/openai-20261028/submission/YM/Fields/Lo.lean"
+    },
+    "submission/YM/Fields/Tall.lean": {
+      "gitBlob": "0e21113b769eb28a152519660a9f425382e4e597",
+      "url": "https://github.com/yang-mills-group/YM/blob/319ecd5274241200b27bb5b143a59133fd670ea6/submissions/openai-20261028/submission/YM/Fields/Tall.lean"
+    },
+    "submission/YM/Fields/Star.lean": {
+      "gitBlob": "9518a3a533021bf3def4b647e09c28a628a8fcf3",
+      "url": "https://github.com/yang-mills-group/YM/blob/319ecd5274241200b27bb5b143a59133fd670ea6/submissions/openai-20261028/submission/YM/Fields/Star.lean"
+    },
+    "submission/YM/Nonperturbative/HeadlineSpec.lean": {
+      "gitBlob": "21d692f3dbdbe053ad6da4593381400689484e7c",
+      "url": "https://github.com/yang-mills-group/YM/blob/319ecd5274241200b27bb5b143a59133fd670ea6/submissions/openai-20261028/submission/YM/Nonperturbative/HeadlineSpec.lean"
+    },
+    "submission/YM/Heat/Lift.lean": {
+      "gitBlob": "7c433563efe1f44330129ec5c6d18104f2bd2dc9",
+      "url": "https://github.com/yang-mills-group/YM/blob/319ecd5274241200b27bb5b143a59133fd670ea6/submissions/openai-20261028/submission/YM/Heat/Lift.lean"
+    },
+    "submission/YM/Phase/Mixture.lean": {
+      "gitBlob": "8902c2d9c06f2d1509c9be4cf6e75742cbebe561",
+      "url": "https://github.com/yang-mills-group/YM/blob/319ecd5274241200b27bb5b143a59133fd670ea6/submissions/openai-20261028/submission/YM/Phase/Mixture.lean"
+    }
+  },
+  "license": {
+    "project": "Apache-2.0",
+    "notice": "submission/NOTICE; THIRD_PARTY.md tracks source credits and pinned dependencies; preserve all required notices if future licensed reuse.",
+    "toolchain": "Lean 4.32.0",
+    "mathlib": "81a5d257c8e410db227a6665ed08f64fea08e997",
+    "comparatorKernel": "Lean 4.34.0 (review report)"
+  },
+  "reviewReported": {
+    "sourceFiles": 9477,
+    "rebuiltModules": 9470,
+    "minutes": 184,
+    "projectDeclarations": 250319,
+    "reachablePrincipalDeclarations": 100168,
+    "principalRoots": 17,
+    "externalBoundaryDeclarations": 14364,
+    "allowedAxioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "warnings": 2453,
+    "referenceSorry": "Challenge.lean only, not imported into actual solution proof",
+    "comparator": [
+      "2026-10-30 jointExistence",
+      "2026-11-03 combined_acceptance",
+      "2026-11-05 OPE.constructed"
+    ],
+    "controls": [
+      "valid proof admitted",
+      "changed proposition refused",
+      "changed definition refused",
+      "added axiom refused"
+    ],
+    "limits": [
+      "macOS run lacked Linux process isolation",
+      "no separate external kernel implementation",
+      "human definitions review extensive not exhaustive",
+      "not our local rebuild"
+    ]
+  },
+  "A1_A8": [
+    {
+      "id": "A1",
+      "scope": "Selected centered trace scalar OS axioms and arity growth, zero-diagonal Schwartz, not independently verified all-field OS",
+      "nodes": [
+        "EXT20261028.EXT05"
+      ]
+    },
+    {
+      "id": "A2",
+      "scope": "Registered invariant polynomial labels, null quotient, cyclic dense domain and faithfulness; not comparison to independent cutoff physical Hilbert",
+      "nodes": [
+        "EXT20261028.EXT06"
+      ]
+    },
+    {
+      "id": "A3",
+      "scope": "Exact normalized finite Wilson law after coupling conversion, UV and selected IR convergence",
+      "nodes": [
+        "EXT20261028.EXT03",
+        "EXT20261028.EXT04"
+      ]
+    },
+    {
+      "id": "A4",
+      "scope": "Leading short-distance centered trace coefficient, not infrared spectral bound",
+      "nodes": [
+        "EXT20261028.EXT06"
+      ]
+    },
+    {
+      "id": "A5",
+      "scope": "Common scale, positive probe eighth root, not spectral mass",
+      "nodes": [
+        "EXT20261028.EXT03",
+        "EXT20261028.EXT08"
+      ]
+    },
+    {
+      "id": "A6",
+      "scope": "Fixed-source translation Ward identity, all phases and central fields, not automatic cutoff-Hamiltonian identification",
+      "nodes": [
+        "EXT20261028.EXT07"
+      ]
+    },
+    {
+      "id": "A7",
+      "scope": "Combined same-witness acceptance stronger than original existential target",
+      "nodes": [
+        "EXT20261028.EXT07"
+      ]
+    },
+    {
+      "id": "A8",
+      "scope": "Separate explicit-radius OPE; not matched existential witness nor all-orders perturbative values",
+      "nodes": [
+        "EXT20261028.EXT09"
+      ]
+    }
+  ],
+  "ownAxiom": {
+    "rootBlob": "5ad8e2d15973b27a9e591bbb1e82d3941cbd8c92",
+    "rootSHA256": "3f1eeab1ba7ca7d34c1893f660b6c8677529bd3819ede8dd581beb7aaddfd0c5",
+    "graphBlob": "6c4c716a41aea2b2c23e7dd6f8592b0e500304a0",
+    "nativeConditional": "MassGapFull.conditional_limit_form_gap, FormComparisonInputs mass_pos, uniform_cutoff_form_bound, actual_energy_recovery, actual_vacuum_relative_norm_recovery; existing Axiom conditional theorem, no actual model instantiated.",
+    "nativePhysicalDiagnostic": "Prior exact first missing goal H00 actual absorption binding OR G14 actual matched paid decrement identification, negative control refused.",
+    "physicalFrontier": [
+      "H00.04",
+      "S01.02",
+      "S02.03",
+      "S03.06",
+      "T01.02",
+      "T01.03",
+      "T04.02"
+    ],
+    "noStatusChange": true
+  },
+  "nodes": [
+    {
+      "id": "EXT20261028.EXT01",
+      "status": "external_reported_checked_source_read",
+      "claim": "One actual Wilson family and subsequential continuum hierarchy per strictly increasing volume sequence, satisfying Wilson origin, reconstruction, OPE and nontriviality.",
+      "source": "submission/ChallengeSpec.lean:177–188; submission/Solution.lean:4",
+      "deps": [],
+      "scope": "Original public specification omits some detailed lattice-construction identifications."
+    },
+    {
+      "id": "EXT20261028.EXT02",
+      "status": "external_reported_checked_source_read",
+      "claim": "Detailed construction fixes positive blocking penalty and family before extraction; retained table, Final witness, phases, reader, contact devices and scale certificate.",
+      "source": "submission/Construction.lean:15–31",
+      "deps": [],
+      "scope": "External source read; claimed kernel/Comparator acceptance is reported by assessment, not independently rerun locally."
+    },
+    {
+      "id": "EXT20261028.EXT03",
+      "status": "external_reported_checked_source_read",
+      "claim": "Normalized finite Wilson measure agrees with independent lattice-gauge formulation after explicit coupling conversion; finite moments and common-scale family retained.",
+      "source": "checks/AcceptanceSpec.lean:34–59; checks/CombinedAcceptance.lean:13–39",
+      "deps": [
+        "EXT20261028.EXT02"
+      ],
+      "scope": "External source read; claimed kernel/Comparator acceptance is reported by assessment, not independently rerun locally."
+    },
+    {
+      "id": "EXT20261028.EXT04",
+      "status": "external_reported_checked_source_read",
+      "claim": "Full fixed-volume UV convergence of separated tests followed by one selected IR subsequence of mixed hierarchy.",
+      "source": "submission/PublicWilson.lean:85–90; checks/AcceptanceSpec.lean:46–48",
+      "deps": [
+        "EXT20261028.EXT03"
+      ],
+      "scope": "External source read; claimed kernel/Comparator acceptance is reported by assessment, not independently rerun locally."
+    },
+    {
+      "id": "EXT20261028.EXT05",
+      "status": "external_reported_checked_source_read",
+      "claim": "Phase average, probability/full support and selected scalar trace OS E0–E4 plus arity-growth on zero-diagonal Schwartz tests.",
+      "source": "checks/AcceptanceSpec.lean:63–80; checks/CompleteOS.lean:14–67",
+      "deps": [
+        "EXT20261028.EXT04"
+      ],
+      "scope": "External source read; claimed kernel/Comparator acceptance is reported by assessment, not independently rerun locally."
+    },
+    {
+      "id": "EXT20261028.EXT06",
+      "status": "external_reported_checked_source_read",
+      "claim": "Wightman local operators/faithfulness, common dense word domain, selected-phase analytic root and boundary recovery.",
+      "source": "submission/ChallengeSpec.lean:117–143; submission/HierarchyBridge.lean:79–115; submission/PublicView.lean:102–142",
+      "deps": [
+        "EXT20261028.EXT02",
+        "EXT20261028.EXT04"
+      ],
+      "scope": "External source read; claimed kernel/Comparator acceptance is reported by assessment, not independently rerun locally."
+    },
+    {
+      "id": "EXT20261028.EXT07",
+      "status": "external_reported_checked_source_read",
+      "claim": "External combined acceptance enforces all principal clauses on one Family/refinement/Table/Final value; repairs weak original public target.",
+      "source": "checks/AcceptanceSpec.lean:141–176; checks/CombinedAcceptance.lean:111–120",
+      "deps": [
+        "EXT20261028.EXT02",
+        "EXT20261028.EXT03",
+        "EXT20261028.EXT04",
+        "EXT20261028.EXT05",
+        "EXT20261028.EXT06"
+      ],
+      "scope": "External source read; claimed kernel/Comparator acceptance is reported by assessment, not independently rerun locally."
+    },
+    {
+      "id": "EXT20261028.EXT08",
+      "status": "external_reported_checked_source_read",
+      "claim": "A5 mass-like probe is positive eighth root of a particular nonzero fixed separated smeared correlation; not spectral gap nor canonical mass.",
+      "source": "checks/TwoPointPhysicalObservable.lean:129–159; docs/examples/LatticeAndScale-20261028.lean:136–158",
+      "deps": [
+        "EXT20261028.EXT04",
+        "EXT20261028.EXT05"
+      ],
+      "scope": "External source read; claimed kernel/Comparator acceptance is reported by assessment, not independently rerun locally."
+    },
+    {
+      "id": "EXT20261028.EXT09",
+      "status": "external_reported_checked_source_read",
+      "claim": "A8 explicit-radius OPE alignment is separately checked; no witness equality between its existential and combined endpoint. Can apply from_source to an already established hierarchy.",
+      "source": "checks/OPECheck.lean:17–65; checks/OPESpec.lean:31",
+      "deps": [
+        "EXT20261028.EXT01"
+      ],
+      "scope": "External source read; claimed kernel/Comparator acceptance is reported by assessment, not independently rerun locally."
+    },
+    {
+      "id": "EXT20261028.B01",
+      "status": "external_reported_checked_source_read",
+      "claim": "On fixed selected chamber C, a strongly continuous self-adjoint contractive Euclidean semigroup E(t) is a formal structure; chamber GNS and its normalized ground vector are named.",
+      "source": "submission/YM/OS/Flow.lean:94–106; submission/YM/Phase/Mixture.lean:23–35",
+      "deps": [
+        "EXT20261028.EXT02"
+      ],
+      "scope": "External source read; claimed kernel/Comparator acceptance is reported by assessment, not independently rerun locally."
+    },
+    {
+      "id": "EXT20261028.B02",
+      "status": "external_reported_checked_source_read",
+      "claim": "Outfield.daylight obtains an isometric linear embedding U by universal embedding of the same word inner product; requires actual Soil, Outfield, Action and covariant word action.",
+      "source": "submission/YM/Fields/Lo.lean:76–82",
+      "deps": [
+        "EXT20261028.B01",
+        "EXT20261028.EXT06"
+      ],
+      "scope": "External source read; claimed kernel/Comparator acceptance is reported by assessment, not independently rerun locally."
+    },
+    {
+      "id": "EXT20261028.B03",
+      "status": "external_reported_checked_source_read",
+      "claim": "Action.Intervenes packages norm preservation, joint translation intertwining and mapping of distinguished vacuum.",
+      "source": "submission/YM/Fields/Spectrum.lean:101–106",
+      "deps": [
+        "EXT20261028.B02"
+      ],
+      "scope": "External source read; claimed kernel/Comparator acceptance is reported by assessment, not independently rerun locally."
+    },
+    {
+      "id": "EXT20261028.B04",
+      "status": "external_reported_checked_source_read",
+      "claim": "Action.spectrum proves forward-cone support, using a local intermediate equality of entire diagonal joint momentum measures via characteristic functions and isometry.",
+      "source": "submission/YM/Fields/Spectrum.lean:108–114",
+      "deps": [
+        "EXT20261028.B03"
+      ],
+      "scope": "External source read; claimed kernel/Comparator acceptance is reported by assessment, not independently rerun locally."
+    },
+    {
+      "id": "EXT20261028.B05",
+      "status": "external_reported_checked_source_read",
+      "claim": "Heat.Lift defines joint PVM and J(x,v,w,z); nonnegative time support and complex-time damped diagonal integral on positive imaginary times.",
+      "source": "submission/YM/Heat/Lift.lean:60–65,95–114",
+      "deps": [
+        "EXT20261028.B01"
+      ],
+      "scope": "External source read; claimed kernel/Comparator acceptance is reported by assessment, not independently rerun locally."
+    },
+    {
+      "id": "EXT20261028.B06",
+      "status": "external_reported_checked_source_read",
+      "claim": "Chamber.UniqueHeat and Action.only transfer translation-invariant line uniqueness into Wightman space using embedding; no positive lower bound follows.",
+      "source": "submission/YM/Phase/Mixture.lean:35; submission/YM/Fields/Spectrum.lean:116–121",
+      "deps": [
+        "EXT20261028.B01",
+        "EXT20261028.B03"
+      ],
+      "scope": "External source read; claimed kernel/Comparator acceptance is reported by assessment, not independently rerun locally."
+    },
+    {
+      "id": "EXT20261028.B07",
+      "status": "external_reported_checked_source_read",
+      "claim": "harvest consumes the embedding and UniqueHeat to deliver a Wightman.Realizes witness; Realizes retains spectral/forward/unique fields, not a public U field.",
+      "source": "submission/YM/Fields/Lo.lean:85–95; submission/YM/Fields/System.lean:117–135",
+      "deps": [
+        "EXT20261028.B03",
+        "EXT20261028.B04",
+        "EXT20261028.B06"
+      ],
+      "scope": "External source read; claimed kernel/Comparator acceptance is reported by assessment, not independently rerun locally."
+    },
+    {
+      "id": "EXT20261028.B08",
+      "status": "external_reported_checked_source_read",
+      "claim": "Public view uses same action.orbit translations and momentum PVM; W0 includes spectral representation, forward support and phase-invariant vacuum line.",
+      "source": "submission/PublicView.lean:30–49,122–125; submission/PublicTheory.lean:169–200,270–278",
+      "deps": [
+        "EXT20261028.B07"
+      ],
+      "scope": "External source read; claimed kernel/Comparator acceptance is reported by assessment, not independently rerun locally."
+    },
+    {
+      "id": "EXT20261028.M01",
+      "status": "open_crosswalk_obligation",
+      "claim": "Exact Wilson family/coupling normalization and common mesh/period identification between Axiom stationary SU(2) raw law and external finite isotropic four-dimensional Wilson family.",
+      "deps": [
+        "EXT20261028.EXT03"
+      ],
+      "axiomOverlay": [
+        "G01",
+        "G02",
+        "T01.02",
+        "T01.03",
+        "C08",
+        "C11"
+      ],
+      "question": "Do our finite measures and β/action conventions agree under explicit measurable maps, not only gauge-group name?"
+    },
+    {
+      "id": "EXT20261028.M02",
+      "status": "open_crosswalk_obligation",
+      "claim": "Exact comparison of limit order: Axiom original-time stationary limit at spatial cutoff versus external full UV at fixed physical four-volume then extracted IR limit.",
+      "deps": [
+        "EXT20261028.M01",
+        "EXT20261028.EXT04"
+      ],
+      "axiomOverlay": [
+        "G01",
+        "T01",
+        "T04",
+        "Z02",
+        "C07",
+        "C14–18"
+      ],
+      "question": "Can the same selected family/witness be reached, or prove permitted limit interchange/diagonal extraction? No generic interchange."
+    },
+    {
+      "id": "EXT20261028.M03",
+      "status": "open_crosswalk_obligation",
+      "claim": "Align selected character phase with the Axiom cutoff comparison state, not merely the mixed table; identify vacuum projector(s) and centered canonical source on that exact phase.",
+      "deps": [
+        "EXT20261028.M02",
+        "EXT20261028.EXT05",
+        "EXT20261028.B01"
+      ],
+      "axiomOverlay": [
+        "G02",
+        "Z01",
+        "Z02",
+        "C37",
+        "C41",
+        "C49"
+      ],
+      "question": "Lattice limit is mixed. Can a bound be proved on the selected phase by explicit approximation, or a mixed-ground-sector comparison that transfers rigorously?"
+    },
+    {
+      "id": "EXT20261028.M04",
+      "status": "open_crosswalk_obligation",
+      "claim": "Map canonical Axiom neutral source and old/new shell conditional projections to actual external labels, measure, sigma-fields and projected vector norms; establish H00 physical absorption or G14 actual matched paid decrement.",
+      "deps": [
+        "EXT20261028.M01",
+        "EXT20261028.M03"
+      ],
+      "axiomOverlay": [
+        "H00.04",
+        "H00.05",
+        "G14",
+        "S01",
+        "S02",
+        "S03",
+        "T04.02"
+      ],
+      "question": "Which exact source and branch? Conditional equality V=W+Q and scalar proxy do not identify the physical objects; G14 analytic bound is not a native physical binding."
+    },
+    {
+      "id": "EXT20261028.M05",
+      "status": "open_crosswalk_obligation",
+      "claim": "Establish a common dense physical positive-time field/core across cutoff and selected OS Hilbert space, including all hidden/complement sectors, not just the selected stress trace.",
+      "deps": [
+        "EXT20261028.M03",
+        "EXT20261028.EXT06"
+      ],
+      "axiomOverlay": [
+        "Z01",
+        "C14",
+        "C24–31",
+        "C37",
+        "C41"
+      ],
+      "question": "Which dense family and approximants cover every physical centered vector?"
+    },
+    {
+      "id": "EXT20261028.M06",
+      "status": "open_crosswalk_obligation",
+      "claim": "Match physical time units, coordinate axis and action normalization for each cutoff step and the external OS semigroup; identify time-axis spectral pushforward.",
+      "deps": [
+        "EXT20261028.M01",
+        "EXT20261028.M02",
+        "EXT20261028.B05",
+        "EXT20261028.B08"
+      ],
+      "axiomOverlay": [
+        "T01.03",
+        "T04",
+        "C04",
+        "C43"
+      ],
+      "question": "Does actual step a and selected axis yield same t? No dimensionless transfer-ratio or fixed-probe confusion."
+    },
+    {
+      "id": "EXT20261028.M07",
+      "status": "open_crosswalk_obligation",
+      "claim": "Prove cutoff reflection inner-product and norm convergence on common core, including overlap with normalized vacuum or declared full ground projector.",
+      "deps": [
+        "EXT20261028.M03",
+        "EXT20261028.M05"
+      ],
+      "axiomOverlay": [
+        "C42",
+        "C45",
+        "FormComparisonInputs.actual_vacuum_relative_norm_recovery"
+      ],
+      "question": "Do common words and vacuum projections agree on the same selected comparison sequence?"
+    },
+    {
+      "id": "EXT20261028.M08",
+      "status": "open_crosswalk_obligation",
+      "claim": "Prove cutoff-to-selected-OS semigroup matrix-element convergence for all fixed physical times and common core vectors.",
+      "deps": [
+        "EXT20261028.M05",
+        "EXT20261028.M06",
+        "EXT20261028.M07"
+      ],
+      "axiomOverlay": [
+        "C43",
+        "C44"
+      ],
+      "question": "Can source-separated convergence be extended to the reflection/positive-time form pairings with required test domains?"
+    },
+    {
+      "id": "EXT20261028.M09",
+      "status": "open_crosswalk_obligation",
+      "claim": "Prove actual uniform positive cutoff physical energy bound over full centered dense core, or common autocovariance rate, with no hidden light modes and cutoff/volume-independent m>0.",
+      "deps": [
+        "EXT20261028.M04",
+        "EXT20261028.M05",
+        "EXT20261028.M06"
+      ],
+      "axiomOverlay": [
+        "H00/G14",
+        "S01–S03",
+        "M01",
+        "T01",
+        "T04",
+        "T05",
+        "Z01",
+        "C12",
+        "C13",
+        "C46",
+        "FormComparisonInputs.mass_pos",
+        "FormComparisonInputs.uniform_cutoff_form_bound"
+      ],
+      "question": "Does shell/source estimate extend to all required vectors, and does the margin survive physical scaling? This is the central still-open gap."
+    },
+    {
+      "id": "EXT20261028.M10",
+      "status": "source_backed_candidate_not_native_verified",
+      "claim": "Use strong semigroup/Mosco or exact form recovery bridge only if same state/phase and physical comparisons hold; provide energy and vacuum-relative recovery for the FormComparison state.",
+      "deps": [
+        "EXT20261028.M07",
+        "EXT20261028.M08",
+        "EXT20261028.M09"
+      ],
+      "axiomOverlay": [
+        "C44",
+        "C45",
+        "C48",
+        "FormComparisonInputs.actual_energy_recovery",
+        "FormComparisonInputs.actual_vacuum_relative_norm_recovery"
+      ],
+      "scope": "Existing Axiom conditional scalar theorem transfers a known common lower bound under these recovery assumptions; it does not prove any of them."
+    },
+    {
+      "id": "EXT20261028.M11",
+      "status": "source_backed_candidate_not_native_verified",
+      "claim": "Expose source-local diagonal equality P.μ x = C.flow.ℚmeasure.diagonal (W x) as named verifier-checked candidate on exact Intervenes data, retaining/reobtaining same U and Wightman witness instead of inventing an equality.",
+      "deps": [
+        "EXT20261028.B02",
+        "EXT20261028.B03",
+        "EXT20261028.B04",
+        "EXT20261028.B07",
+        "EXT20261028.B08",
+        "EXT20261028.M03",
+        "EXT20261028.M06"
+      ],
+      "axiomOverlay": [
+        "C49",
+        "C50"
+      ],
+      "scope": "Local proof argument already exists within Action.spectrum; exported lemma/same-witness bridge not verified by us. Isometric embedding may suffice in one-way OS→Wightman lower-bound route; no onto equivalence claim."
+    },
+    {
+      "id": "EXT20261028.M12",
+      "status": "source_backed_candidate_not_native_verified",
+      "claim": "From actual selected OS positive-time exponential/form bound, prove exclusion of time momentum (0,m) via nonnegative spectral measure and exact positive time Laplace representation; separate zero-energy line and nonzero complement.",
+      "deps": [
+        "EXT20261028.B05",
+        "EXT20261028.B06",
+        "EXT20261028.M09",
+        "EXT20261028.M10"
+      ],
+      "axiomOverlay": [
+        "C46",
+        "C47",
+        "C48",
+        "C51"
+      ],
+      "scope": "Needs actual spectral theorem/form domain proof on selected chamber. Positive support and vacuum uniqueness alone do not imply an isolated zero."
+    },
+    {
+      "id": "EXT20261028.M13",
+      "status": "source_backed_candidate_not_native_verified",
+      "claim": "Transfer selected OS spectral exclusion to public Wightman PVM via M11 same joint diagonal measures and time normalization, preserve vacuum line; check nontrivial excitation. Obtain positive gap for same selected witness.",
+      "deps": [
+        "EXT20261028.M11",
+        "EXT20261028.M12",
+        "EXT20261028.B08",
+        "EXT20261028.EXT06"
+      ],
+      "axiomOverlay": [
+        "C49",
+        "C50",
+        "C51",
+        "Z02"
+      ],
+      "scope": "Candidate alternative endpoint; no new Lean theorem or proof term produced. Does not prove same Hilbert equivalence, uniqueness of mixed vacuum/phase, volume limit or all-group gap."
+    },
+    {
+      "id": "EXT20261028.M14",
+      "status": "open_crosswalk_obligation",
+      "claim": "Extend physical gap route beyond SU(2) to each compact simple gauge group and establish endpoint claimed by Clay at agreed scope.",
+      "deps": [
+        "EXT20261028.M13",
+        "EXT20261028.EXT07"
+      ],
+      "axiomOverlay": [
+        "C52"
+      ],
+      "question": "External existence is general; our physical estimates are SU(2) and must not inherit generality automatically."
+    }
+  ],
+  "negativeControls": [
+    {
+      "name": "Positive energy and unique vacuum are insufficient",
+      "example": "One vacuum plus positive levels 1/n: nonnegative spectrum and one zero eigenvector but accumulation at zero; conceptual counterexample, not external model."
+    },
+    {
+      "name": "Positive fixed probe is not a mass gap",
+      "example": "Nonzero two-point spectral integral can occur while positive spectral support accumulates at zero. Actual A5 explicitly defines an eighth-root correlation quantity."
+    },
+    {
+      "name": "Physical units",
+      "example": "Dimensionless transfer ratio exp(-a²) implies physical decay rate a tending to zero; positivity at every cutoff does not give a uniform gap."
+    },
+    {
+      "name": "Phase vs volume uniqueness",
+      "example": "Two separate one-vacuum components may form a mixed theory with extra invariant sector; selected Wightman uniqueness does not identify every phase/volume limit."
+    },
+    {
+      "name": "Scope/hidden sector",
+      "example": "A gap estimate on one scalar source can omit vectors in another sector whose energies accumulate at zero. Full dense centered core or valid comparison is necessary."
+    },
+    {
+      "name": "Limit-order obstruction",
+      "example": "A simple two-index indicator 1_{N>p} has different iterated limits. Exact stationary-time vs UV/IR comparison requires proof, not interchange by notation."
+    }
+  ],
+  "notes": "Graph dependencies are source-backed conceptual prerequisites/overlay, not exact whole proof dependency DAG. Named candidate extraction M11 must be verified in matching external environment; source local equality exists but no standalone new theorem or Axiom closure claimed.",
+  "validation": {
+    "nodeCount": 31,
+    "edgeCount": 67,
+    "externalSourceNodes": 17,
+    "openCrosswalkNodes": 10,
+    "candidateNodes": 4,
+    "acyclic": true
+  },
+  "idNamespace": "EXT20261028",
+  "idExplanation": "All node IDs are namespace-qualified; axiomOverlay values refer to existing Axiom graph IDs (not this separate overlay)."
+}

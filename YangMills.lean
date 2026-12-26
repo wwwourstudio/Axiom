@@ -6656,3 +6656,55 @@ elab "#massgapAuditAll" : command => do
   logInfo m!"ALL ARCHIVE THEOREMS AXIOM AUDITED: {checked}"
 set_option maxHeartbeats 0 in
 #massgapAuditAll
+
+/-
+External source audit — October 28 2026 Yang–Mills construction.
+Primary review: Yang–Mills group, 2026-11-10 assessment; public source
+yang-mills-group/YM pinned 319ecd5274241200b27bb5b143a59133fd670ea6,
+submissions/openai-20261028. Apache-2.0 with NOTICE/third-party attribution;
+Lean 4.32.0, Mathlib 81a5d257c8e410db227a6665ed08f64fea08e997.
+This is a source audit, not local external kernel replay or import.
+
+The group's independently checked stronger endpoint
+YMReview.Acceptance.combined_acceptance retains one Wilson family,
+refinement, mixed table and selected-phase reconstruction witness.
+Reported public jointExistence/combined/OPE Comparator checks passed
+at their stated scope. The public Wightman W0 forward-cone condition and
+one invariant vacuum line within a selected phase do not imply a positive
+mass gap. A5 TwoPointScale.MassLimit is a positive fixed separated
+correlation-root quantity, explicitly not a spectral mass. The selected
+scalar stress-trace OS bridge is not a full cutoff physical Hilbert comparison;
+mixed-phase agreement and large-volume uniqueness remain unproved.
+
+Source-supported bridge candidate: external YM/Fields/Lo.lean:76–95
+Outfield.daylight obtains a vacuum-preserving isometric translation
+intertwiner into selected OS chamber. Fields/Spectrum.lean:103–121
+Action.Intervenes carries the compatibility, and Action.spectrum uses
+an intermediate equality between diagonal momentum measures.
+YM/Heat/Lift.lean:60–65,95–114 relates heat matrix elements to a damped
+joint spectral measure. The public witness does not expose an onto map;
+an exact same-witness isometric spectral comparison may suffice for
+one-way OS-to-Wightman gap transfer if its hypotheses are verified.
+
+Open Axiom interfaces, unchanged: H00 actual physical absorption binding
+OR G14 actual paid-decrement identification; source-relative margin,
+physical cutoff normalization/coverage, full centered core uniform gap
+(C12,C13,C46), common core and physical time pairings/recovery
+(C41–45), and exact selected chamber/Wightman identification (C49–51).
+Axiom's stationary-time SU(2) raw law and the external finite isotropic
+torus full-UV then mixed IR subsequence are not already the same limit.
+Identify measure/action conventions, order of limits, selected phase,
+vacuum projection, actual field/source, full dense core and physical
+time before applying any external bridge or conditional FormComparison.
+No existing theorem, hypothesis, proof-acceptance state or axis of
+generality is promoted by this comment. No mass gap claimed.
+-/
+
+
+/-
+Source-audit graph supplements (metadata only; no central physical status is changed):
+* YangMillsExternalBridge20261028.json — 31 nodes, 67 dependency edges.
+* YangMillsExternalAtomic20261028.json — 37 atomic children of ten open mappings, 72 child dependency edges.
+The EXT20261028 namespace is separate from the original physical DAG. The cited external reported results
+are not new local Lean declarations or proof receipts. No hypothesis is discharged by this section.
+-/

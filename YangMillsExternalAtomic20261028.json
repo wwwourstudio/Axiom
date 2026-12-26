@@ -1,0 +1,745 @@
+{
+  "schema": "axiom.external-ym-20261028.atomic-crosswalk.v1",
+  "baseOverlaySHA256": "f21a980afac83dfc3c7b30e5f993c72d0f20c34fcf1d0d324b7723f3f49618f8",
+  "externalCommit": "319ecd5274241200b27bb5b143a59133fd670ea6",
+  "scope": "Instructor/source-backed atomic decomposition; no native proof, no parent status change. External citations are reference templates only until same type, phase and time verified. Ready means source comparison can be investigated, not proof action available.",
+  "parentGates": {
+    "EXT20261028.M01": {
+      "all": [
+        "EXT20261028.M01.01",
+        "EXT20261028.M01.02",
+        "EXT20261028.M01.03",
+        "EXT20261028.M01.04"
+      ]
+    },
+    "EXT20261028.M02": {
+      "all": [
+        "EXT20261028.M02.01",
+        "EXT20261028.M02.02",
+        "EXT20261028.M02.03",
+        "EXT20261028.M02.04",
+        "EXT20261028.M02.05"
+      ]
+    },
+    "EXT20261028.M03": {
+      "all": [
+        "EXT20261028.M03.01",
+        "EXT20261028.M03.02",
+        "EXT20261028.M03.03",
+        "EXT20261028.M03.04"
+      ]
+    },
+    "EXT20261028.M04": {
+      "all": [
+        "EXT20261028.M04.01",
+        "EXT20261028.M04.02"
+      ],
+      "oneOf": [
+        [
+          "EXT20261028.M04.03"
+        ],
+        [
+          "EXT20261028.M04.04"
+        ]
+      ],
+      "note": "Gate is source-route identification, not finished gap estimate. Generic H00 actual symbol-binding OR direct actual G14 paid-decrement binding; never both. M09 subsequently establishes quantitative margins and full-core rate, avoiding a circular requirement."
+    },
+    "EXT20261028.M05": {
+      "all": [
+        "EXT20261028.M05.01",
+        "EXT20261028.M05.02",
+        "EXT20261028.M05.03",
+        "EXT20261028.M05.04"
+      ]
+    },
+    "EXT20261028.M06": {
+      "all": [
+        "EXT20261028.M06.01",
+        "EXT20261028.M06.02",
+        "EXT20261028.M06.03"
+      ]
+    },
+    "EXT20261028.M07": {
+      "all": [
+        "EXT20261028.M07.01",
+        "EXT20261028.M07.02",
+        "EXT20261028.M07.03"
+      ]
+    },
+    "EXT20261028.M08": {
+      "all": [
+        "EXT20261028.M08.01",
+        "EXT20261028.M08.02",
+        "EXT20261028.M08.03"
+      ]
+    },
+    "EXT20261028.M09": {
+      "all": [
+        "EXT20261028.M09.01",
+        "EXT20261028.M09.02",
+        "EXT20261028.M09.03",
+        "EXT20261028.M09.04"
+      ],
+      "requiresParentGate": [
+        "EXT20261028.M04"
+      ]
+    },
+    "EXT20261028.M14": {
+      "all": [
+        "EXT20261028.M14.01",
+        "EXT20261028.M14.02",
+        "EXT20261028.M14.03"
+      ]
+    }
+  },
+  "atomicNodes": [
+    {
+      "id": "EXT20261028.M01.01",
+      "parent": "EXT20261028.M01",
+      "status": "open_actual_identification",
+      "claim": "Match SU(2) defining matrix representation, trace convention and Haar probability.",
+      "deps": [
+        "EXT20261028.EXT03"
+      ],
+      "source": "ConcreteSU2.lean:8–17; PublicTheory.lean:25–39; LGTWilsonBridge.lean:88",
+      "check": "Exact group identity/isomorphism and measure-preserving pushforward.",
+      "axiomOverlay": [
+        "G01",
+        "T01.02"
+      ]
+    },
+    {
+      "id": "EXT20261028.M01.02",
+      "parent": "EXT20261028.M01",
+      "status": "open_actual_identification",
+      "claim": "Specify common finite link/site/plaquette map or explicit rectangular versus isotropic comparison.",
+      "deps": [
+        "EXT20261028.M01.01"
+      ],
+      "source": "PublicWilson.lean:11–29; LGTWilsonBridge.lean:12–56",
+      "check": "Match temporal/spatial periods, orientation and boundaries; no all-time substitution.",
+      "axiomOverlay": [
+        "G01",
+        "T04.02"
+      ]
+    },
+    {
+      "id": "EXT20261028.M01.03",
+      "parent": "EXT20261028.M01",
+      "status": "open_actual_identification",
+      "claim": "Match coefficient/sign of plaquette action and beta conventions under that geometry.",
+      "deps": [
+        "EXT20261028.M01.01",
+        "EXT20261028.M01.02"
+      ],
+      "source": "LGTWilsonBridge.lean:67–107; WilsonBridge.lean:32–43",
+      "check": "Exact transformed weight, partition and law equality/comparison, finite domain only.",
+      "axiomOverlay": [
+        "G01",
+        "C01",
+        "C08",
+        "T01.02"
+      ]
+    },
+    {
+      "id": "EXT20261028.M01.04",
+      "parent": "EXT20261028.M01",
+      "status": "open_actual_identification",
+      "claim": "Identify actual unpinned observations, support, gauge averaging and finite moments.",
+      "deps": [
+        "EXT20261028.M01.03"
+      ],
+      "source": "WilsonBridge.lean:49–62; AcceptanceSpec.lean:43–45",
+      "check": "Preserve actual source expectation and observables, not just partition function.",
+      "axiomOverlay": [
+        "G02",
+        "G03",
+        "T01.03"
+      ]
+    },
+    {
+      "id": "EXT20261028.M02.01",
+      "parent": "EXT20261028.M02",
+      "status": "open_actual_identification",
+      "claim": "Specify temporal exhaustion at fixed spatial period/cutoff and boundary conditions.",
+      "deps": [
+        "EXT20261028.M01.02",
+        "EXT20261028.M01.03"
+      ],
+      "source": "Axiom G01; PublicWilson.lean:11–12,85–90",
+      "check": "Index map and cylinder test class; no implied rectangular result from l^4 law.",
+      "axiomOverlay": [
+        "G01",
+        "C04–07",
+        "T04.02"
+      ]
+    },
+    {
+      "id": "EXT20261028.M02.02",
+      "parent": "EXT20261028.M02",
+      "status": "open_actual_identification",
+      "claim": "Prove stationary-time local cylinder convergence at fixed spatial period/cutoff.",
+      "deps": [
+        "EXT20261028.M02.01",
+        "EXT20261028.M01.04"
+      ],
+      "source": "Axiom G01; external fixed-volume UV statement",
+      "check": "Actual temporal approximation theorem, invariance/positivity conditions.",
+      "axiomOverlay": [
+        "C05",
+        "C06",
+        "C07",
+        "G01"
+      ]
+    },
+    {
+      "id": "EXT20261028.M02.03",
+      "parent": "EXT20261028.M02",
+      "status": "open_actual_identification",
+      "claim": "Choose common physical mesh/period sequence and align temporal-first cutoff with UV/IR refinement.",
+      "deps": [
+        "EXT20261028.M02.02",
+        "EXT20261028.EXT04"
+      ],
+      "source": "PublicWilson.lean:85–90; AcceptanceSpec.lean:46–59",
+      "check": "Exact common quantifiers, test classes and scales.",
+      "axiomOverlay": [
+        "T01",
+        "T04",
+        "C14–18"
+      ]
+    },
+    {
+      "id": "EXT20261028.M02.04",
+      "parent": "EXT20261028.M02",
+      "status": "open_actual_identification",
+      "claim": "Prove legitimate limit interchange/diagonal extraction or direct equality of limits on common tests.",
+      "deps": [
+        "EXT20261028.M02.03"
+      ],
+      "source": "assessment §5–6; Axiom G01",
+      "check": "Prove common sequence identity or uniform estimates; not compactness-only interchange.",
+      "axiomOverlay": [
+        "Z02",
+        "C07",
+        "C17",
+        "C18",
+        "C25"
+      ]
+    },
+    {
+      "id": "EXT20261028.M02.05",
+      "parent": "EXT20261028.M02",
+      "status": "open_actual_identification",
+      "claim": "Identify matched mixed continuum table on same external Final witness.",
+      "deps": [
+        "EXT20261028.M02.04",
+        "EXT20261028.EXT07"
+      ],
+      "source": "CombinedAcceptance.lean:111–120; PhaseAndOS",
+      "check": "Retain same table/family and all declared common tests.",
+      "axiomOverlay": [
+        "Z02",
+        "C37",
+        "C49"
+      ]
+    },
+    {
+      "id": "EXT20261028.M03.01",
+      "parent": "EXT20261028.M03",
+      "status": "open_actual_identification",
+      "claim": "Bind exact mixed table, OS ground sector and character probability to matched F.",
+      "deps": [
+        "EXT20261028.M02.05",
+        "EXT20261028.EXT05",
+        "EXT20261028.B01"
+      ],
+      "source": "AcceptanceSpec.lean:63–80; Phase/Mixture.lean:23–35",
+      "check": "Distinguish mixed ground sector from selected one-dimensional phase.",
+      "axiomOverlay": [
+        "Z02",
+        "C37",
+        "C39"
+      ]
+    },
+    {
+      "id": "EXT20261028.M03.02",
+      "parent": "EXT20261028.M03",
+      "status": "open_actual_identification",
+      "claim": "Choose actual selected-phase approximation OR prove mixed-ground-sector bound transfers to selected phase.",
+      "deps": [
+        "EXT20261028.M03.01"
+      ],
+      "source": "assessment §6.2; ChallengeSpec.lean:124–138",
+      "check": "Same F and chosen character/route; no implied uniqueness.",
+      "axiomOverlay": [
+        "Z01",
+        "Z02",
+        "C41",
+        "C49"
+      ]
+    },
+    {
+      "id": "EXT20261028.M03.03",
+      "parent": "EXT20261028.M03",
+      "status": "open_actual_identification",
+      "claim": "Match normalized vacuum/ground projections and source centering to chosen route.",
+      "deps": [
+        "EXT20261028.M03.02",
+        "EXT20261028.M01.04"
+      ],
+      "source": "Phase/Mixture.lean:30–35; Fields/Spectrum.lean:103–106",
+      "check": "Actual norms and vacuum pairing; trace centering not canonical source.",
+      "axiomOverlay": [
+        "G02",
+        "C42",
+        "C45",
+        "C49"
+      ]
+    },
+    {
+      "id": "EXT20261028.M03.04",
+      "parent": "EXT20261028.M03",
+      "status": "open_actual_identification",
+      "claim": "Prove source/core approximation of chosen selected or mixed-sector target.",
+      "deps": [
+        "EXT20261028.M03.03"
+      ],
+      "source": "PhaseAndOS phase average; Axiom C41–43",
+      "check": "Specify boundary/conditioned approximation or rigorous mixed-to-component comparison.",
+      "axiomOverlay": [
+        "C41",
+        "C42",
+        "C43",
+        "Z02"
+      ]
+    },
+    {
+      "id": "EXT20261028.M04.01",
+      "parent": "EXT20261028.M04",
+      "status": "open_actual_identification",
+      "claim": "Identify actual canonical neutral source and physical normalization/stencil on matched measure.",
+      "deps": [
+        "EXT20261028.M01.04",
+        "EXT20261028.M03.04"
+      ],
+      "source": "Axiom G02; WilsonFamily.finiteMoment; OctoberChain",
+      "check": "Exact label/source, support and units; no stress-trace substitution.",
+      "axiomOverlay": [
+        "G02",
+        "T01.03"
+      ]
+    },
+    {
+      "id": "EXT20261028.M04.02",
+      "parent": "EXT20261028.M04",
+      "status": "open_actual_identification",
+      "claim": "Identify nested exterior sigma-fields, actual conditional L² projections and source vector norms.",
+      "deps": [
+        "EXT20261028.M04.01"
+      ],
+      "source": "Axiom G03,H00.01–02",
+      "check": "Actual nesting, measure and source; external scalar OS does not supply shell geometry.",
+      "axiomOverlay": [
+        "H00.01",
+        "H00.02",
+        "G03",
+        "T04.02"
+      ]
+    },
+    {
+      "id": "EXT20261028.M04.03",
+      "parent": "EXT20261028.M04",
+      "status": "open_actual_identification",
+      "claim": "Generic H00 route: bind physical V,W,Q and comparison symbols coherently, prove structural equality and definition-level signs; leave strict margin/source/transfer estimates to M09.",
+      "deps": [
+        "EXT20261028.M04.02"
+      ],
+      "source": "Axiom H00.04–08; C02 conditional",
+      "check": "Exact V=W+Q and actual symbol map, hQ/hd only where definitional; do not assert hmargin/h1/h2 or H00.08 before downstream source and transfer proofs.",
+      "axiomOverlay": [
+        "H00.04",
+        "H00.05"
+      ]
+    },
+    {
+      "id": "EXT20261028.M04.04",
+      "parent": "EXT20261028.M04",
+      "status": "open_actual_identification",
+      "claim": "Alternative G14 branch: identify actual matched paid decrement and spectral source measure.",
+      "deps": [
+        "EXT20261028.M04.02"
+      ],
+      "source": "Axiom G14,H00.09–12",
+      "check": "Actual class-product scope, source mass, no double counting.",
+      "axiomOverlay": [
+        "G14",
+        "H00.09",
+        "H00.10",
+        "H00.11",
+        "H00.12"
+      ]
+    },
+    {
+      "id": "EXT20261028.M05.01",
+      "parent": "EXT20261028.M05",
+      "status": "open_actual_identification",
+      "claim": "Define common positive-time gauge-invariant test algebra and cutoff/continuum approximants.",
+      "deps": [
+        "EXT20261028.M03.04",
+        "EXT20261028.M04.01",
+        "EXT20261028.EXT06"
+      ],
+      "source": "Axiom C41; external word domain",
+      "check": "Same typed test class; explicit bounded/properly regularized elements.",
+      "axiomOverlay": [
+        "C14",
+        "C24",
+        "C37",
+        "C41"
+      ]
+    },
+    {
+      "id": "EXT20261028.M05.02",
+      "parent": "EXT20261028.M05",
+      "status": "open_actual_identification",
+      "claim": "Match reflection tests, contact prescription and null quotient of approximants.",
+      "deps": [
+        "EXT20261028.M05.01"
+      ],
+      "source": "PhaseAndOS zero-diagonal scalar domain; Reconstructed",
+      "check": "Actual full core quotient, not only trace OS.",
+      "axiomOverlay": [
+        "C21",
+        "C29",
+        "C38",
+        "C41"
+      ]
+    },
+    {
+      "id": "EXT20261028.M05.03",
+      "parent": "EXT20261028.M05",
+      "status": "open_actual_identification",
+      "claim": "Prove density of common cutoff images in full physical spaces including hidden sectors.",
+      "deps": [
+        "EXT20261028.M05.02"
+      ],
+      "source": "Axiom Z01,C41",
+      "check": "Actual spanning/closure; no scalar-sector inference.",
+      "axiomOverlay": [
+        "Z01",
+        "C12",
+        "C41"
+      ]
+    },
+    {
+      "id": "EXT20261028.M05.04",
+      "parent": "EXT20261028.M05",
+      "status": "open_actual_identification",
+      "claim": "Prove common image density in required selected OS chamber or exact Wightman range.",
+      "deps": [
+        "EXT20261028.M05.02",
+        "EXT20261028.B02"
+      ],
+      "source": "Fields.Lo.daylight; PublicView denseDomain",
+      "check": "Distinguish onto from one-direction sufficient range.",
+      "axiomOverlay": [
+        "C41",
+        "C49"
+      ]
+    },
+    {
+      "id": "EXT20261028.M06.01",
+      "parent": "EXT20261028.M06",
+      "status": "open_actual_identification",
+      "claim": "Match coordinate time axis/orientation and physical mesh between transfer and external semigroup/PVM.",
+      "deps": [
+        "EXT20261028.M01.01",
+        "EXT20261028.M02.03",
+        "EXT20261028.B05"
+      ],
+      "source": "PublicTheory.lean:53–57; OS/Flow.lean:94–106; Heat/Lift.lean:60–65",
+      "check": "Distinguish axis index a from physical spacing.",
+      "axiomOverlay": [
+        "C04",
+        "T01.03",
+        "C43"
+      ]
+    },
+    {
+      "id": "EXT20261028.M06.02",
+      "parent": "EXT20261028.M06",
+      "status": "open_actual_identification",
+      "claim": "Prove cutoff normalized transfer step represents physical duration a_N and correct generator scale.",
+      "deps": [
+        "EXT20261028.M06.01",
+        "EXT20261028.M01.03"
+      ],
+      "source": "Axiom C04,C43; CommonScale.physical_side",
+      "check": "Same t and normalized transfer, not raw dimensionless ratio.",
+      "axiomOverlay": [
+        "C04",
+        "C13",
+        "T01",
+        "C43"
+      ]
+    },
+    {
+      "id": "EXT20261028.M06.03",
+      "parent": "EXT20261028.M06",
+      "status": "open_actual_identification",
+      "claim": "Identify time-component PVM pushforward and heat matrix elements for actual selected witness.",
+      "deps": [
+        "EXT20261028.M06.01",
+        "EXT20261028.M03.03",
+        "EXT20261028.B05",
+        "EXT20261028.B08"
+      ],
+      "source": "Heat.Lift.heat; Action.Intervenes; PublicView",
+      "check": "Axis sign, physical units, phase and diagonal measure.",
+      "axiomOverlay": [
+        "C43",
+        "C49",
+        "C50"
+      ]
+    },
+    {
+      "id": "EXT20261028.M07.01",
+      "parent": "EXT20261028.M07",
+      "status": "open_actual_identification",
+      "claim": "Prove reflection-pairing convergence on every common core pair.",
+      "deps": [
+        "EXT20261028.M05.03",
+        "EXT20261028.M05.04",
+        "EXT20261028.M03.04"
+      ],
+      "source": "Axiom C42; PhaseAndOS",
+      "check": "Full common pairings, not just separated trace distribution limit.",
+      "axiomOverlay": [
+        "C42"
+      ]
+    },
+    {
+      "id": "EXT20261028.M07.02",
+      "parent": "EXT20261028.M07",
+      "status": "open_actual_identification",
+      "claim": "Prove normalized ground/vacuum projection convergence and common overlaps.",
+      "deps": [
+        "EXT20261028.M07.01",
+        "EXT20261028.M03.03"
+      ],
+      "source": "Axiom C45; Chamber.omega0; Intervenes.start",
+      "check": "Same selected/ground projection along cutoff sequence.",
+      "axiomOverlay": [
+        "C45"
+      ]
+    },
+    {
+      "id": "EXT20261028.M07.03",
+      "parent": "EXT20261028.M07",
+      "status": "open_actual_identification",
+      "claim": "Prove vacuum-relative squared-norm recovery for chosen state sequence.",
+      "deps": [
+        "EXT20261028.M07.01",
+        "EXT20261028.M07.02"
+      ],
+      "source": "Axiom FormComparisonInputs line425–426",
+      "check": "Actual native limit equality required.",
+      "axiomOverlay": [
+        "C45",
+        "C48"
+      ]
+    },
+    {
+      "id": "EXT20261028.M08.01",
+      "parent": "EXT20261028.M08",
+      "status": "open_actual_identification",
+      "claim": "Prove cutoff-to-target physical time-shift pairings on common core.",
+      "deps": [
+        "EXT20261028.M05.03",
+        "EXT20261028.M05.04",
+        "EXT20261028.M06.02",
+        "EXT20261028.M07.01"
+      ],
+      "source": "Axiom C43; Heat.Lift.J",
+      "check": "Every fixed physical t and F,G on same state/sequence.",
+      "axiomOverlay": [
+        "C43"
+      ]
+    },
+    {
+      "id": "EXT20261028.M08.02",
+      "parent": "EXT20261028.M08",
+      "status": "open_actual_identification",
+      "claim": "Establish strong contractive semigroup convergence with compatible state norms and composition.",
+      "deps": [
+        "EXT20261028.M08.01",
+        "EXT20261028.M07.01"
+      ],
+      "source": "Axiom C44; OS.Semigroup",
+      "check": "Same Hilbert comparison and physical time; not pointwise trace.",
+      "axiomOverlay": [
+        "C44"
+      ]
+    },
+    {
+      "id": "EXT20261028.M08.03",
+      "parent": "EXT20261028.M08",
+      "status": "open_actual_identification",
+      "claim": "Obtain actual closed energy-form recovery for the same comparison sequence.",
+      "deps": [
+        "EXT20261028.M08.02",
+        "EXT20261028.M07.02"
+      ],
+      "source": "Axiom C45,C48; FormComparisonInputs",
+      "check": "Recovery sequence and domain, no assumed Mosco theorem.",
+      "axiomOverlay": [
+        "C45",
+        "C48"
+      ]
+    },
+    {
+      "id": "EXT20261028.M09.01",
+      "parent": "EXT20261028.M09",
+      "status": "open_actual_identification",
+      "claim": "Choose actual source margin route S01 OR (S02 and S03), plus classified shell coverage.",
+      "deps": [
+        "EXT20261028.M04.02",
+        "EXT20261028.M06.02"
+      ],
+      "source": "Axiom S01.02,S02.03,S03.06,T04.02",
+      "check": "Proof of physical relative source inequalities and geometry.",
+      "axiomOverlay": [
+        "S01",
+        "S02",
+        "S03",
+        "T04"
+      ]
+    },
+    {
+      "id": "EXT20261028.M09.02",
+      "parent": "EXT20261028.M09",
+      "status": "open_actual_identification",
+      "claim": "Establish uniform multiscale margin schedule and terminal/complement/transfer loss control.",
+      "deps": [
+        "EXT20261028.M09.01"
+      ],
+      "source": "Axiom M01,T01,T04,T05,C12",
+      "check": "One cutoff/volume-independent physical margin.",
+      "axiomOverlay": [
+        "M01",
+        "T01",
+        "T04",
+        "T05",
+        "C12",
+        "H00.06",
+        "H00.07"
+      ]
+    },
+    {
+      "id": "EXT20261028.M09.03",
+      "parent": "EXT20261028.M09",
+      "status": "open_actual_identification",
+      "claim": "Extend source estimate to full common centered cutoff core, hidden sectors and nonzero complement.",
+      "deps": [
+        "EXT20261028.M09.02",
+        "EXT20261028.M05.03",
+        "EXT20261028.M06.02"
+      ],
+      "source": "Axiom Z01,C12,C13,C46",
+      "check": "No full gap inference from one source.",
+      "axiomOverlay": [
+        "Z01",
+        "C12",
+        "C13",
+        "C46"
+      ]
+    },
+    {
+      "id": "EXT20261028.M09.04",
+      "parent": "EXT20261028.M09",
+      "status": "open_actual_identification",
+      "claim": "Prove uniform positive mass-scale cutoff form lower bound or common autocovariance rate over full core.",
+      "deps": [
+        "EXT20261028.M09.03"
+      ],
+      "source": "Axiom FormComparisonInputs; C13,C46",
+      "check": "m>0 independent of cutoff/volume in physical units.",
+      "axiomOverlay": [
+        "C13",
+        "C46",
+        "FormComparisonInputs"
+      ]
+    },
+    {
+      "id": "EXT20261028.M14.01",
+      "parent": "EXT20261028.M14",
+      "status": "open_actual_identification",
+      "claim": "For every compact simple G, identify matching representation/family/normalization.",
+      "deps": [
+        "EXT20261028.M01.01",
+        "EXT20261028.M01.03",
+        "EXT20261028.EXT07"
+      ],
+      "source": "external constructed all-group witness; Axiom C52",
+      "check": "External existence does not transfer SU(2) physical estimates.",
+      "axiomOverlay": [
+        "C52"
+      ]
+    },
+    {
+      "id": "EXT20261028.M14.02",
+      "parent": "EXT20261028.M14",
+      "status": "open_actual_identification",
+      "claim": "Establish actual source/full-core gap estimate per group with proper phase/time bridge.",
+      "deps": [
+        "EXT20261028.M14.01",
+        "EXT20261028.M09.04",
+        "EXT20261028.M06.03"
+      ],
+      "source": "Axiom C52; G01–Z02",
+      "check": "Group-specific m, uniform within cutoff family.",
+      "axiomOverlay": [
+        "C52"
+      ]
+    },
+    {
+      "id": "EXT20261028.M14.03",
+      "parent": "EXT20261028.M14",
+      "status": "open_actual_identification",
+      "claim": "Verify final same-theory compact simple group spectral gap/nontriviality endpoint.",
+      "deps": [
+        "EXT20261028.M14.02",
+        "EXT20261028.M13"
+      ],
+      "source": "Axiom C52; JointExistence and CombinedAcceptance",
+      "check": "No full endpoint or uniqueness assumed.",
+      "axiomOverlay": [
+        "C52"
+      ]
+    }
+  ],
+  "sourceAdditionalPins": {
+    "submission/ConcreteSU2.lean": {
+      "blob": "8b0b23fad62ee4bf7bcc2ae0d63b5c7207f61717",
+      "url": "https://github.com/yang-mills-group/YM/blob/319ecd5274241200b27bb5b143a59133fd670ea6/submissions/openai-20261028/submission/ConcreteSU2.lean"
+    },
+    "checks/LGTWilsonBridge.lean": {
+      "blob": "9133454ed54f4951e3773c821f43cfb7b786b152",
+      "url": "https://github.com/yang-mills-group/YM/blob/319ecd5274241200b27bb5b143a59133fd670ea6/submissions/openai-20261028/checks/LGTWilsonBridge.lean"
+    },
+    "submission/WilsonBridge.lean": {
+      "blob": "e5452589dc52378ccb2e92d0f8e8b537651e4144",
+      "url": "https://github.com/yang-mills-group/YM/blob/319ecd5274241200b27bb5b143a59133fd670ea6/submissions/openai-20261028/submission/WilsonBridge.lean"
+    }
+  },
+  "initialSharedRoot": "EXT20261028.M01.01",
+  "nextSharedRoot": "EXT20261028.M01.02",
+  "validation": {
+    "atomicNodes": 37,
+    "parents": 10,
+    "childEdges": 72,
+    "acyclicChildOrder": true
+  },
+  "modelBoundary": "Dojo structured note model may choose request/retain/omit on typed measured features; cannot author semantic graph or prove identifications. Graph source and ordering are instructor provenance."
+}

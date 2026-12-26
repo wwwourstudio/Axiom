@@ -1,0 +1,163 @@
+{
+  "scope": "original synthetic JSX status-copy fixture only; no real Gardenia source or app execution",
+  "task": "Owner-directed fixture edit: replace exact status label 'Synced collections' with 'Configured collections' (no claim of sync).",
+  "request": {
+    "action": "propose",
+    "source": "export function Fixture() {\n  return (\n<main>\n    <h1 data-axiom-edit-id=\"heading\">Synthetic workspace</h1>\n    <p data-axiom-edit-id=\"status\">Synced collections</p>\n    <p id=\"note\">Untouched note</p>\n  </main>\n  );\n}\n",
+    "scope": {
+      "artifact_id": "fixture-react-status",
+      "expected_source_sha256": "0d38560029457973a73e1afbe039eb00dede02723351bdce4f534cbcf4ade15d",
+      "allowed_targets": [
+        "status"
+      ],
+      "allowed_operations": [
+        "replace_text"
+      ]
+    },
+    "goal": {
+      "operation": "replace_text",
+      "target_id": "status",
+      "expected_text": "Synced collections",
+      "text": "Configured collections"
+    }
+  },
+  "proposal": {
+    "status": "review-required",
+    "proposal_sha256": "86914b0f204a69df31b2f586cf37961c4065db811aef608cf62824ebf8fc6b2b",
+    "proposal": {
+      "schema": "axiom-synthetic-static-jsx-edit-v1",
+      "scope": {
+        "artifact_id": "fixture-react-status",
+        "expected_source_sha256": "0d38560029457973a73e1afbe039eb00dede02723351bdce4f534cbcf4ade15d",
+        "allowed_targets": [
+          "status"
+        ],
+        "allowed_operations": [
+          "replace_text"
+        ]
+      },
+      "goal": {
+        "operation": "replace_text",
+        "target_id": "status",
+        "expected_text": "Synced collections",
+        "text": "Configured collections"
+      },
+      "source_sha256": "0d38560029457973a73e1afbe039eb00dede02723351bdce4f534cbcf4ade15d",
+      "candidate_sha256": "7691f4f87a22a6827a1c7e9df0daf799c2ce3fab426669588baf878f87b808a6",
+      "inner_proposal_sha256": "c90430de984c4f91c84f2d5db980c321814ea9220afdb93f0f62c3254b6dbc00",
+      "html_dependency_sha256": "c4e9087351bf07426f944dd634aa91d186b2ed706c12dd2f884b4f682be86528",
+      "source_span": [
+        143,
+        161
+      ],
+      "text_before": "Synced collections",
+      "text_after": "Configured collections"
+    },
+    "diff": "--- fixture-react-status:before\n+++ fixture-react-status:preview\n@@ -2,7 +2,7 @@\n   return (\n <main>\n     <h1 data-axiom-edit-id=\"heading\">Synthetic workspace</h1>\n-    <p data-axiom-edit-id=\"status\">Synced collections</p>\n+    <p data-axiom-edit-id=\"status\">Configured collections</p>\n     <p id=\"note\">Untouched note</p>\n   </main>\n   );\n",
+    "candidate": "export function Fixture() {\n  return (\n<main>\n    <h1 data-axiom-edit-id=\"heading\">Synthetic workspace</h1>\n    <p data-axiom-edit-id=\"status\">Configured collections</p>\n    <p id=\"note\">Untouched note</p>\n  </main>\n  );\n}\n"
+  },
+  "synthetic_approval": {
+    "confirmed": true,
+    "proposal_sha256": "86914b0f204a69df31b2f586cf37961c4065db811aef608cf62824ebf8fc6b2b"
+  },
+  "accepted": {
+    "status": "accepted-in-memory",
+    "artifact_id": "fixture-react-status",
+    "source_sha256": "0d38560029457973a73e1afbe039eb00dede02723351bdce4f534cbcf4ade15d",
+    "candidate_sha256": "7691f4f87a22a6827a1c7e9df0daf799c2ce3fab426669588baf878f87b808a6",
+    "proposal_sha256": "86914b0f204a69df31b2f586cf37961c4065db811aef608cf62824ebf8fc6b2b",
+    "candidate": "export function Fixture() {\n  return (\n<main>\n    <h1 data-axiom-edit-id=\"heading\">Synthetic workspace</h1>\n    <p data-axiom-edit-id=\"status\">Configured collections</p>\n    <p id=\"note\">Untouched note</p>\n  </main>\n  );\n}\n"
+  },
+  "refusals": {
+    "wrong_expected_label": {
+      "status": "refused",
+      "reason": "expected-text-mismatch"
+    },
+    "out_of_scope_target": {
+      "status": "refused",
+      "reason": "target-out-of-scope"
+    },
+    "absent_target": {
+      "status": "refused",
+      "reason": "target-not-found"
+    },
+    "stale_source": {
+      "status": "refused",
+      "reason": "stale-or-invalid-full-source"
+    },
+    "wrong_approval": {
+      "status": "refused",
+      "reason": "matching-explicit-approval-required"
+    }
+  },
+  "inverse_request": {
+    "action": "propose",
+    "source": "export function Fixture() {\n  return (\n<main>\n    <h1 data-axiom-edit-id=\"heading\">Synthetic workspace</h1>\n    <p data-axiom-edit-id=\"status\">Configured collections</p>\n    <p id=\"note\">Untouched note</p>\n  </main>\n  );\n}\n",
+    "scope": {
+      "artifact_id": "fixture-react-status",
+      "expected_source_sha256": "7691f4f87a22a6827a1c7e9df0daf799c2ce3fab426669588baf878f87b808a6",
+      "allowed_targets": [
+        "status"
+      ],
+      "allowed_operations": [
+        "replace_text"
+      ]
+    },
+    "goal": {
+      "operation": "replace_text",
+      "target_id": "status",
+      "expected_text": "Configured collections",
+      "text": "Synced collections"
+    }
+  },
+  "inverse_proposal": {
+    "status": "review-required",
+    "proposal_sha256": "065a92a966d4aa87ff7567728d1ef6186423864567d9bdc4a38e423035803d3a",
+    "proposal": {
+      "schema": "axiom-synthetic-static-jsx-edit-v1",
+      "scope": {
+        "artifact_id": "fixture-react-status",
+        "expected_source_sha256": "7691f4f87a22a6827a1c7e9df0daf799c2ce3fab426669588baf878f87b808a6",
+        "allowed_targets": [
+          "status"
+        ],
+        "allowed_operations": [
+          "replace_text"
+        ]
+      },
+      "goal": {
+        "operation": "replace_text",
+        "target_id": "status",
+        "expected_text": "Configured collections",
+        "text": "Synced collections"
+      },
+      "source_sha256": "7691f4f87a22a6827a1c7e9df0daf799c2ce3fab426669588baf878f87b808a6",
+      "candidate_sha256": "0d38560029457973a73e1afbe039eb00dede02723351bdce4f534cbcf4ade15d",
+      "inner_proposal_sha256": "dfdffa483739c31bed6913b15bf17d513b32c2b9e614eb434c168611cfba5fe4",
+      "html_dependency_sha256": "c4e9087351bf07426f944dd634aa91d186b2ed706c12dd2f884b4f682be86528",
+      "source_span": [
+        143,
+        165
+      ],
+      "text_before": "Configured collections",
+      "text_after": "Synced collections"
+    },
+    "diff": "--- fixture-react-status:before\n+++ fixture-react-status:preview\n@@ -2,7 +2,7 @@\n   return (\n <main>\n     <h1 data-axiom-edit-id=\"heading\">Synthetic workspace</h1>\n-    <p data-axiom-edit-id=\"status\">Configured collections</p>\n+    <p data-axiom-edit-id=\"status\">Synced collections</p>\n     <p id=\"note\">Untouched note</p>\n   </main>\n   );\n",
+    "candidate": "export function Fixture() {\n  return (\n<main>\n    <h1 data-axiom-edit-id=\"heading\">Synthetic workspace</h1>\n    <p data-axiom-edit-id=\"status\">Synced collections</p>\n    <p id=\"note\">Untouched note</p>\n  </main>\n  );\n}\n"
+  },
+  "inverse_synthetic_approval": {
+    "confirmed": true,
+    "proposal_sha256": "065a92a966d4aa87ff7567728d1ef6186423864567d9bdc4a38e423035803d3a"
+  },
+  "restored": {
+    "status": "accepted-in-memory",
+    "artifact_id": "fixture-react-status",
+    "source_sha256": "7691f4f87a22a6827a1c7e9df0daf799c2ce3fab426669588baf878f87b808a6",
+    "candidate_sha256": "0d38560029457973a73e1afbe039eb00dede02723351bdce4f534cbcf4ade15d",
+    "proposal_sha256": "065a92a966d4aa87ff7567728d1ef6186423864567d9bdc4a38e423035803d3a",
+    "candidate": "export function Fixture() {\n  return (\n<main>\n    <h1 data-axiom-edit-id=\"heading\">Synthetic workspace</h1>\n    <p data-axiom-edit-id=\"status\">Synced collections</p>\n    <p id=\"note\">Untouched note</p>\n  </main>\n  );\n}\n"
+  },
+  "exact_original_restored": true,
+  "jepa_trained": false,
+  "actual_site_change": false
+}

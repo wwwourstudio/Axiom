@@ -1,0 +1,14 @@
+test_actual_cli (test_static_jsx_edit.Test.test_actual_cli) ... ok
+test_frozen_dependency (test_static_jsx_edit.Test.test_frozen_dependency) ... ok
+test_inverse_edit_requires_fresh_approval (test_static_jsx_edit.Test.test_inverse_edit_requires_fresh_approval) ... ok
+test_literal_text_escapes_and_brace_rejection (test_static_jsx_edit.Test.test_literal_text_escapes_and_brace_rejection) ... ok
+test_nonstatic_jsx_refused (test_static_jsx_edit.Test.test_nonstatic_jsx_refused) ... ok
+test_runtime_candidate_and_explicit_accept (test_static_jsx_edit.Test.test_runtime_candidate_and_explicit_accept) ... ok
+test_stale_changed_approval_and_inner_digest_refusal (test_static_jsx_edit.Test.test_stale_changed_approval_and_inner_digest_refusal) ... ok
+test_unicode_and_encoded_line_separators_refused (test_static_jsx_edit.Test.test_unicode_and_encoded_line_separators_refused) ... ok
+test_wrong_scope_and_label (test_static_jsx_edit.Test.test_wrong_scope_and_label) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.351s
+
+OK

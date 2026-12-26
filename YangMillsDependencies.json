@@ -1612,5 +1612,1197 @@
     ],
     "previousReferenceEnabledRevision": "d625ef98c135b1fc006c674e5b86e0eada0eae24",
     "reason": "Stock Mathlib does not contain the three separately restored reference modules. The complete source is retained as inactive comments for the 10 affected sections; no external source is redistributed. Previous local-reference successful verification is retained, but not claimed as current Mathlib-only proof coverage."
+  },
+  "deepPhysicalGraph": {
+    "schema": "axiom.yang-mills.deep-physical-subdag.v1",
+    "scope": "Independent source-backed atomic decomposition, not learned graph generation or new physical proof. Original 48 IDs retained; 62 child and alternative IDs.",
+    "counts": {
+      "newChildren": 62,
+      "totalNodes": 110,
+      "newStatus": {
+        "accepted_analytic": 11,
+        "accepted_native_conditional": 3,
+        "open": 31,
+        "conditional": 13,
+        "accepted_analytic_alternative": 1,
+        "definition": 3
+      },
+      "sourceBranchChildren": 52,
+      "alternativeChildren": 10
+    },
+    "parentGates": {
+      "H00": {
+        "all": [],
+        "oneOf": [
+          [
+            "H00.08"
+          ],
+          [
+            "H00.12"
+          ]
+        ],
+        "note": "Generic absorption OR direct spectral route, not both."
+      },
+      "S01": {
+        "all": [
+          "S01.05"
+        ],
+        "note": "Direct intermediate branch only; d0=0 graph branch not applicable."
+      },
+      "S02": {
+        "all": [
+          "S02.05"
+        ],
+        "note": "Graph/source remaining-mass comparison, or newly verified block substitute with same physical target."
+      },
+      "S03": {
+        "all": [
+          "S03.07"
+        ],
+        "note": "Actual uniform source resolvent comparison; reduced branch S03.04 optional, not assumed."
+      },
+      "M01": {
+        "all": [
+          "M01.03",
+          "M01.04"
+        ],
+        "note": "Schedule and margins; cumulative result M01.06 remains separate downstream obligation."
+      },
+      "T01": {
+        "all": [
+          "T01.05"
+        ],
+        "note": "Physical cutoff path binding."
+      },
+      "T04": {
+        "all": [
+          "T04.04",
+          "T04.05"
+        ],
+        "note": "Eligible coverage and accumulated paid margin."
+      }
+    },
+    "atomicChildren": [
+      {
+        "id": "H00.01",
+        "parent": "H00",
+        "status": "accepted_analytic",
+        "dependsOn": [
+          "G01",
+          "G02",
+          "G03"
+        ],
+        "statement": "Specify actual L²(μ_β), source F, old/new exterior sigma-fields, conditional-expectation projections; all symbols refer to the original raw law.",
+        "independentCheck": "Identify exact law and domain; no toy substitution.",
+        "source": "e44a4b8c9888b59cdd6fb98617818849110eac7e",
+        "branch": "shared"
+      },
+      {
+        "id": "H00.02",
+        "parent": "H00",
+        "status": "accepted_analytic",
+        "dependsOn": [
+          "H00.01",
+          "G07",
+          "G13"
+        ],
+        "statement": "Identify J=||g||², J_old=||f||², d0=||g_W−g||², d_*=||f−g_W||², D=d0+d_*; all nonnegative by square norms.",
+        "independentCheck": "Independent Pythagorean bridge under nested projections.",
+        "source": "8df4b86e9096615f165d1602a62b31b10a2ec530",
+        "branch": "shared"
+      },
+      {
+        "id": "H00.03",
+        "parent": "H00",
+        "status": "accepted_native_conditional",
+        "dependsOn": [
+          "C02"
+        ],
+        "statement": "Generic Neo17 absorption inequality (b−d)V≤AE from V=W+Q and explicit hQ,hd,hmargin,h1,h2.",
+        "independentCheck": "Portable MassGapFull.ctl_C02_neo17, not physical identification.",
+        "source": "YangMills.lean",
+        "branch": "shared"
+      },
+      {
+        "id": "H00.04",
+        "parent": "H00",
+        "status": "open",
+        "dependsOn": [
+          "H00.02",
+          "H00.03"
+        ],
+        "statement": "Choose exact actual V,W,Q on a single physical branch and prove the equality V=W+Q in that branch; candidate symbols must not conflate r with f or J with d_*.",
+        "independentCheck": "Typed physical expression map with units, identities and quantifiers; reject mere renaming.",
+        "source": "8df4b86e9096615f165d1602a62b31b10a2ec530",
+        "branch": "generic_absorption"
+      },
+      {
+        "id": "H00.05",
+        "parent": "H00",
+        "status": "open",
+        "dependsOn": [
+          "H00.04"
+        ],
+        "statement": "Bind b,d,R,A,E to actual quantities of the same branch with compatible units and signs; R is not arbitrarily set to bV.",
+        "independentCheck": "Prove definitions and sign fields from actual model.",
+        "source": "v61 registry",
+        "branch": "generic_absorption"
+      },
+      {
+        "id": "H00.06",
+        "parent": "H00",
+        "status": "open",
+        "dependsOn": [
+          "H00.05",
+          "M01.03",
+          "M01.04"
+        ],
+        "statement": "Depending on chosen route, establish actual uniform b−d>0 and h1 source comparison without requiring mutually exclusive S01 and graph-erosion S02. Parent gate uses selected source branch, not literal conjunction.",
+        "independentCheck": "Check branch-specific proof inputs; split guard, source term proof, no double-counting.",
+        "source": "8df4b86e9096615f165d1602a62b31b10a2ec530",
+        "branch": "generic_absorption",
+        "oneOfPrerequisiteSets": [
+          [
+            "S01.05"
+          ],
+          [
+            "S02.05",
+            "S03.07"
+          ]
+        ],
+        "gate": "Choose exactly one registered branch; actual h1 must be identified/proved, not automatically inferred from these sufficient profile controls."
+      },
+      {
+        "id": "H00.07",
+        "parent": "H00",
+        "status": "open",
+        "dependsOn": [
+          "H00.05",
+          "T01",
+          "T04"
+        ],
+        "statement": "Establish actual h2 R≤AE in cutoff-compatible units with independently bounded constants.",
+        "independentCheck": "Use physical transfer bound; explicit universal quantification.",
+        "source": "v61 registry",
+        "branch": "generic_absorption"
+      },
+      {
+        "id": "H00.08",
+        "parent": "H00",
+        "status": "conditional",
+        "dependsOn": [
+          "H00.03",
+          "H00.04",
+          "H00.05",
+          "H00.06",
+          "H00.07"
+        ],
+        "statement": "Instantiate generic absorption only after all six actual hypotheses are proved for one branch.",
+        "independentCheck": "Native theorem instantiation with proof terms (not new trusted hypotheses).",
+        "source": "YangMills.lean",
+        "branch": "generic_absorption"
+      },
+      {
+        "id": "H00.09",
+        "parent": "H00",
+        "status": "accepted_analytic",
+        "dependsOn": [
+          "H00.02",
+          "G14"
+        ],
+        "statement": "Source-independent paid decrement identity/inequality D≥d0+εβ∫λ dν_s; no double counting.",
+        "independentCheck": "Review spectral theorem and class-product scope, do not assume source-relative mass.",
+        "source": "8df4b86e9096615f165d1602a62b31b10a2ec530",
+        "branch": "direct_spectral"
+      },
+      {
+        "id": "H00.10",
+        "parent": "H00",
+        "status": "conditional",
+        "dependsOn": [
+          "H00.09",
+          "S01"
+        ],
+        "statement": "Intermediate-radius direct branch: if d0≥ηJ for J>0, D≥ηJ.",
+        "independentCheck": "Portable scalar lower-bound proof; physical d0 ratio is open.",
+        "source": "YangMills.lean",
+        "branch": "direct_spectral"
+      },
+      {
+        "id": "H00.11",
+        "parent": "H00",
+        "status": "conditional",
+        "dependsOn": [
+          "H00.09",
+          "S02",
+          "S03",
+          "M01"
+        ],
+        "statement": "Positive-band branch: if d_*≥ρJ and regularized low-loss budget excludes at most (ρ−η)J then band mass ≥ηJ and D≥εβ λ0 ηJ.",
+        "independentCheck": "Portable conditional source and spectral algebra; all physical parameters explicit.",
+        "source": "YangMills.lean",
+        "branch": "direct_spectral"
+      },
+      {
+        "id": "H00.12",
+        "parent": "H00",
+        "status": "conditional",
+        "dependsOn": [
+          "T01.05",
+          "T04.05"
+        ],
+        "statement": "Direct route avoids generic mapping: prove selected branch, physical transfer and matching. OR branch between H00.10 and H00.11; unresolved conditions never inferred.",
+        "independentCheck": "Independent checked proof of one branch plus cutoff transfer/coverage.",
+        "source": "8df4b86e9096615f165d1602a62b31b10a2ec530",
+        "branch": "direct_spectral",
+        "oneOfPrerequisiteSets": [
+          [
+            "H00.10"
+          ],
+          [
+            "H00.11"
+          ]
+        ],
+        "gate": "OR source branches; no double counting."
+      },
+      {
+        "id": "S01.01",
+        "parent": "S01",
+        "status": "accepted_analytic",
+        "dependsOn": [
+          "G07",
+          "G13"
+        ],
+        "statement": "On a nested shell W and B, d0=J_W−J≥0; J=0 case D≥ηJ is tautological.",
+        "independentCheck": "Squared norm and nested Pythagoras, no J positivity assumption.",
+        "source": "8df4b86e9096615f165d1602a62b31b10a2ec530",
+        "branch": "shared"
+      },
+      {
+        "id": "S01.02",
+        "parent": "S01",
+        "status": "open",
+        "dependsOn": [
+          "S01.01",
+          "G03",
+          "G04"
+        ],
+        "statement": "Classify actual ordinary nonsaturated shells with strict W⊃B (exclude W=B and graph-erosion branch).",
+        "independentCheck": "Explicit geometric/stencil characterization for every regulator/radius.",
+        "source": "8df4b86e9096615f165d1602a62b31b10a2ec530",
+        "branch": "shared"
+      },
+      {
+        "id": "S01.03",
+        "parent": "S01",
+        "status": "open",
+        "dependsOn": [
+          "S01.02",
+          "G02"
+        ],
+        "statement": "Establish actual source conditional variation on W\\B given B; d0=E Var(E[F|W]|B).",
+        "independentCheck": "Prove conditional expression on real μ_β and exact F, including time extension.",
+        "source": "8df4b86e9096615f165d1602a62b31b10a2ec530",
+        "branch": "shared"
+      },
+      {
+        "id": "S01.04",
+        "parent": "S01",
+        "status": "open",
+        "dependsOn": [
+          "S01.03"
+        ],
+        "statement": "For J>0 derive a lower bound on this conditional variation relative to ||E[F|B]||², not source absolute variance.",
+        "independentCheck": "One-shell physical estimate or verified counterexample/zero branch.",
+        "source": "8df4b86e9096615f165d1602a62b31b10a2ec530",
+        "branch": "shared"
+      },
+      {
+        "id": "S01.05",
+        "parent": "S01",
+        "status": "open",
+        "dependsOn": [
+          "S01.04",
+          "M01.03",
+          "T01.05"
+        ],
+        "statement": "Proof that ratio lower bound η remains valid along chosen cutoff/volume/radius schedule (or identify admissible geometry where it need not).",
+        "independentCheck": "Uniform constants and precise quantifiers; no J floor.",
+        "source": "8df4b86e9096615f165d1602a62b31b10a2ec530",
+        "branch": "shared"
+      },
+      {
+        "id": "S01.06",
+        "parent": "S01",
+        "status": "conditional",
+        "dependsOn": [
+          "S01.05",
+          "H00.09"
+        ],
+        "statement": "Use positive η to pay D≥d0≥ηJ on eligible direct shells; ineligible cases require alternative branch.",
+        "independentCheck": "Lean algebra and separate schedule coverage.",
+        "source": "8df4b86e9096615f165d1602a62b31b10a2ec530",
+        "branch": "shared"
+      },
+      {
+        "id": "S02.01",
+        "parent": "S02",
+        "status": "accepted_analytic",
+        "dependsOn": [
+          "G13",
+          "G16"
+        ],
+        "statement": "Graph erosion defines B_new=W, hence g_W=g, d0=0, D=d_* and no zero spectral atom.",
+        "independentCheck": "Exact geometric identity and nested projection proof.",
+        "source": "9fd0788934f7c588d43879d411161742c5a0ae7a",
+        "branch": "shared"
+      },
+      {
+        "id": "S02.02",
+        "parent": "S02",
+        "status": "accepted_analytic",
+        "dependsOn": [
+          "S02.01"
+        ],
+        "statement": "J=0 handled trivially; for J>0, the ratio d_*/J refers to actual physical surviving variance, not arbitrary eigenvector norm.",
+        "independentCheck": "Definition; no uniform bound.",
+        "source": "9fd0788934f7c588d43879d411161742c5a0ae7a",
+        "branch": "shared"
+      },
+      {
+        "id": "S02.03",
+        "parent": "S02",
+        "status": "open",
+        "dependsOn": [
+          "S02.02",
+          "G02",
+          "G05"
+        ],
+        "statement": "Derive actual conditional predictor variation under genuine eroded shell as functional of canonical F and original μ_β.",
+        "independentCheck": "Specify measurable map and conditional variance; preserve full raw all-time source.",
+        "source": "9fd0788934f7c588d43879d411161742c5a0ae7a",
+        "branch": "shared"
+      },
+      {
+        "id": "S02.04",
+        "parent": "S02",
+        "status": "open",
+        "dependsOn": [
+          "S02.03",
+          "G06"
+        ],
+        "statement": "Relate source-induced predictor variance on removed shell to surviving J, not local pair-channel variance alone.",
+        "independentCheck": "Prove quantitative response to true canonical source; identify precise failure if zero.",
+        "source": "9fd0788934f7c588d43879d411161742c5a0ae7a",
+        "branch": "shared"
+      },
+      {
+        "id": "S02.05",
+        "parent": "S02",
+        "status": "open",
+        "dependsOn": [
+          "S02.04",
+          "T04.04",
+          "M01.03"
+        ],
+        "statement": "Obtain lower fraction d_*≥ρJ uniformly for admissible erosion steps or construct rigorously bounded block-sum substitute.",
+        "independentCheck": "Uniform ρ schedule / source-specific inequality, with no per-shell floor assumed.",
+        "source": "9fd0788934f7c588d43879d411161742c5a0ae7a",
+        "branch": "shared"
+      },
+      {
+        "id": "S02.06",
+        "parent": "S02",
+        "status": "conditional",
+        "dependsOn": [
+          "S02.05",
+          "S03.08"
+        ],
+        "statement": "Combine remaining mass with low-loss exclusion to certify positive spectral mass; this is graph branch, not d0 direct.",
+        "independentCheck": "Conditional band estimate using exact ν_s.",
+        "source": "9fd0788934f7c588d43879d411161742c5a0ae7a",
+        "branch": "shared"
+      },
+      {
+        "id": "S03.01",
+        "parent": "S03",
+        "status": "accepted_analytic",
+        "dependsOn": [
+          "G08",
+          "G13"
+        ],
+        "statement": "0≤A≤I, ν_s finite nonnegative measure, total mass d_*, ν_s({0})=0 at fixed regulator.",
+        "independentCheck": "Spectral measure construction and exact kernel; not uniform gap.",
+        "source": "e44a4b8c9888b59cdd6fb98617818849110eac7e",
+        "branch": "shared"
+      },
+      {
+        "id": "S03.02",
+        "parent": "S03",
+        "status": "accepted_analytic",
+        "dependsOn": [
+          "S03.01",
+          "G15"
+        ],
+        "statement": "Existing reciprocal high-loss upper ∫λ/(1−λ)dν_s≤A_old constrains high λ only; no near-zero lower spectral gap follows.",
+        "independentCheck": "Check monotonic integrand; preserve negative scope.",
+        "source": "54c5887b80e2c793f2956eb3efd82fc65e03c349",
+        "branch": "shared"
+      },
+      {
+        "id": "S03.03",
+        "parent": "S03",
+        "status": "conditional",
+        "dependsOn": [
+          "S03.01"
+        ],
+        "statement": "For t>0 and 0<λ0≤1, indicator_[0,λ0]≤(1+λ0/t)t/(λ+t); hence low-loss mass ≤(1+λ0/t)R_t.",
+        "independentCheck": "Pointwise scalar algebra and monotonic measure integration; root already has conditional band control.",
+        "source": "27aefb5d69b01050a978c525bfb2e50e6f227f1b",
+        "branch": "shared"
+      },
+      {
+        "id": "S03.04",
+        "parent": "S03",
+        "status": "accepted_analytic_alternative",
+        "dependsOn": [
+          "G17",
+          "S03.01"
+        ],
+        "statement": "Reduced genuine exterior E=B∨S_R retains same f,g,D,T_R and no zero atom; regularized low-loss comparison is structural, not uniform. Its spectrum need not match original.",
+        "independentCheck": "Keep as alternative reduced route, never combine spectra as if equal.",
+        "source": "27aefb5d69b01050a978c525bfb2e50e6f227f1b",
+        "branch": "reduced_exterior"
+      },
+      {
+        "id": "S03.05",
+        "parent": "S03",
+        "status": "accepted_analytic",
+        "dependsOn": [
+          "S03.01",
+          "G02",
+          "G05"
+        ],
+        "statement": "At fixed regulator and t>0, define u=(A+tI)⁻¹ s and actual R_t=t〈s,u〉 on old-exterior L². Show type/domain and positivity; this definition uses existing bounded operator resolvent, not physical source estimate.",
+        "independentCheck": "Exact fixed-regulator resolvent follows from A≥0; uniform relative estimate is S03.06.",
+        "source": "27aefb5d69b01050a978c525bfb2e50e6f227f1b",
+        "branch": "shared"
+      },
+      {
+        "id": "S03.06",
+        "parent": "S03",
+        "status": "open",
+        "dependsOn": [
+          "S03.05"
+        ],
+        "statement": "Derive upper R_t=t〈s,(A+tI)⁻¹s〉 relative to J or d_* using genuine canonical law, with constants not from abstract high-loss moment.",
+        "independentCheck": "Exact source-to-resolvent comparison or rigorous obstruction; no synthetic spectral fit.",
+        "source": "54c5887b80e2c793f2956eb3efd82fc65e03c349",
+        "branch": "shared"
+      },
+      {
+        "id": "S03.07",
+        "parent": "S03",
+        "status": "open",
+        "dependsOn": [
+          "S03.06",
+          "M01.04",
+          "T01.05"
+        ],
+        "statement": "Uniformly obtain R_t≤(ρ−η)/(1+λ0/t) J along chosen cutoff and radius path, or equivalent d_* ratio with same margin.",
+        "independentCheck": "Physical low-loss source estimate, ρ≥η>0, explicit dependence and domain.",
+        "source": "27aefb5d69b01050a978c525bfb2e50e6f227f1b",
+        "branch": "shared"
+      },
+      {
+        "id": "S03.08",
+        "parent": "S03",
+        "status": "conditional",
+        "dependsOn": [
+          "S03.03",
+          "S03.07",
+          "S02.05"
+        ],
+        "statement": "Conclude ν_s([λ0,1])≥ηJ from d_*≥ρJ and R_t budget; for cutoff intervals endpoint convention consistent.",
+        "independentCheck": "Existing verified scalar profile proof; physical d_* from S02.05 required.",
+        "source": "YangMills.lean",
+        "branch": "shared"
+      },
+      {
+        "id": "S03.09",
+        "parent": "S03",
+        "status": "conditional",
+        "dependsOn": [
+          "S03.08",
+          "H00.09"
+        ],
+        "statement": "Paid decrement D≥d0+εβ λ0 ηJ; no new raw sweep or spectral-gap assertion.",
+        "independentCheck": "Lean algebra from source assumptions; not uniform without T01/T04.",
+        "source": "YangMills.lean",
+        "branch": "shared"
+      },
+      {
+        "id": "M01.01",
+        "parent": "M01",
+        "status": "accepted_analytic",
+        "dependsOn": [
+          "G06"
+        ],
+        "statement": "Local actual pair innovation εβ≥cβ⁻³ at β≥2; no J floor or source fraction supplied.",
+        "independentCheck": "Use verified genuine pair-channel estimate with all raw rows and matched classes.",
+        "source": "516c27ce1171b456d264611e4f3d2bf8b426b990",
+        "branch": "shared"
+      },
+      {
+        "id": "M01.02",
+        "parent": "M01",
+        "status": "definition",
+        "dependsOn": [
+          "G01",
+          "M01.01"
+        ],
+        "statement": "Define candidate admissible schedule tuple (β,a,R,t,λ0,ρ,η,K) with 0<λ0≤1,t>0,0<η≤ρ,K≤684 on eligible geometry.",
+        "independentCheck": "Machine-check types and quantifiers; no proof such schedule works.",
+        "source": "8df4b86e9096615f165d1602a62b31b10a2ec530",
+        "branch": "shared"
+      },
+      {
+        "id": "M01.03",
+        "parent": "M01",
+        "status": "open",
+        "dependsOn": [
+          "M01.02",
+          "T01.05"
+        ],
+        "statement": "Choose source fraction ρ≥η>0 independent of cutoffs in the asserted physical route, or exact cutoff-dependent functions with explicit product lower bound.",
+        "independentCheck": "Nonvanishing margin proven from actual law; circular if assumed from desired decay.",
+        "source": "v61 registry",
+        "branch": "shared"
+      },
+      {
+        "id": "M01.04",
+        "parent": "M01",
+        "status": "open",
+        "dependsOn": [
+          "M01.02",
+          "T01.05"
+        ],
+        "statement": "Choose t comparable to λ0 at eligible physical scale and prove regularized bound target with declared t/λ0 dependence.",
+        "independentCheck": "Admissibility and uniform constants, no generic fixed-regulator convergence.",
+        "source": "27aefb5d69b01050a978c525bfb2e50e6f227f1b",
+        "branch": "shared"
+      },
+      {
+        "id": "M01.05",
+        "parent": "M01",
+        "status": "conditional",
+        "dependsOn": [
+          "M01.01",
+          "M01.03",
+          "M01.04"
+        ],
+        "statement": "Define positive local paid margin c_R=εβ λ0 η for spectral branch (or η for direct d0 branch); if all positive then each local decrement is nonzero.",
+        "independentCheck": "Scalar multiplication positivity, not cumulative uniform rate.",
+        "source": "YangMills.lean",
+        "branch": "shared"
+      },
+      {
+        "id": "M01.06",
+        "parent": "M01",
+        "status": "open",
+        "dependsOn": [
+          "M01.05",
+          "T04.05"
+        ],
+        "statement": "Prove cumulative admissible shell margin sum or product bound large enough on physical radius to meet selected q>3/exponential decay criterion.",
+        "independentCheck": "Derive explicit target with physical units; no extrapolation of fixed cutoff.",
+        "source": "v61 registry",
+        "branch": "shared"
+      },
+      {
+        "id": "T01.01",
+        "parent": "T01",
+        "status": "definition",
+        "dependsOn": [
+          "G01"
+        ],
+        "statement": "Specify directed cutoff path a_lat↓0, β(a_lat), spatial periods/volume limits, original Euclidean time and physical matching length L; define physical distance from lattice radius.",
+        "independentCheck": "Explicit directed set and order of limits; values not assumed.",
+        "source": "v61 registry",
+        "branch": "shared"
+      },
+      {
+        "id": "T01.02",
+        "parent": "T01",
+        "status": "open",
+        "dependsOn": [
+          "T01.01",
+          "G01"
+        ],
+        "statement": "Construct/tune actual Wilson family with a common physical calibration; prove relevant/marginal matching and controlled remainders (continuum C09–C11).",
+        "independentCheck": "Physical RG proof not replaced by β=O(log1/a).",
+        "source": "evidence/ym-continuum-atomic-map/README.md",
+        "branch": "shared"
+      },
+      {
+        "id": "T01.03",
+        "parent": "T01",
+        "status": "open",
+        "dependsOn": [
+          "T01.01",
+          "G02"
+        ],
+        "statement": "Match canonical source normalization/stencil to actual cutoff-independent physical observable; handle h=0 and scaling of J; preserve gauge invariance.",
+        "independentCheck": "Operator and measure convergence with declared normalization.",
+        "source": "v61 registry",
+        "branch": "shared"
+      },
+      {
+        "id": "T01.04",
+        "parent": "T01",
+        "status": "open",
+        "dependsOn": [
+          "T01.02",
+          "T01.03"
+        ],
+        "statement": "Control time/volume/cutoff interchange or chosen order using actual estimates uniform where needed.",
+        "independentCheck": "Establish admissible regulator family, not finite β time-bridge alone.",
+        "source": "evidence/ym-continuum-atomic-map/README.md",
+        "branch": "shared"
+      },
+      {
+        "id": "T01.05",
+        "parent": "T01",
+        "status": "open",
+        "dependsOn": [
+          "T01.04"
+        ],
+        "statement": "Establish physical matching relation for β,a_lat,L and admissible radius/threshold schedules; state constant dependence exactly.",
+        "independentCheck": "Proof of calibration and regime, not mere asymptotic heuristic.",
+        "source": "v61 registry",
+        "branch": "shared"
+      },
+      {
+        "id": "T01.06",
+        "parent": "T01",
+        "status": "conditional",
+        "dependsOn": [
+          "T01.05",
+          "M01.05",
+          "T04.05"
+        ],
+        "statement": "Translate local decrement profile into physical bound, and quantify accumulation without double counting.",
+        "independentCheck": "Native scalar recurrence and source/cutoff inputs; physical conclusions wait.",
+        "source": "YangMills.lean",
+        "branch": "shared"
+      },
+      {
+        "id": "T04.01",
+        "parent": "T04",
+        "status": "accepted_analytic",
+        "dependsOn": [
+          "G04",
+          "G16"
+        ],
+        "statement": "Nonwrapped nonsaturating eligible containment H_out(R0+⌊n/6⌋)⊂H_n⊂H_out(R0+n), K≤684 matched-class ordinary geometry.",
+        "independentCheck": "Exact geometry scope; not all radii/volumes.",
+        "source": "9fd0788934f7c588d43879d411161742c5a0ae7a",
+        "branch": "shared"
+      },
+      {
+        "id": "T04.02",
+        "parent": "T04",
+        "status": "open",
+        "dependsOn": [
+          "T04.01",
+          "G01"
+        ],
+        "statement": "Classify all shell geometries along actual path incl seam, saturated and wrapped directions, preserving full original-time cross-section.",
+        "independentCheck": "Combinatorial definition over actual periodic raw graph; explicit exclusion and coverage.",
+        "source": "9fd0788934f7c588d43879d411161742c5a0ae7a",
+        "branch": "shared"
+      },
+      {
+        "id": "T04.03",
+        "parent": "T04",
+        "status": "open",
+        "dependsOn": [
+          "T04.02",
+          "G04"
+        ],
+        "statement": "Prove matched-class cover and proper private mates for every additional eligible geometry not already covered by G04 ordinary/seam proof; or justify alternative shell route for exceptions.",
+        "independentCheck": "Independent finite graph verification with symbolic/general proof, not numerical spot checks.",
+        "source": "9fd0788934f7c588d43879d411161742c5a0ae7a",
+        "branch": "shared"
+      },
+      {
+        "id": "T04.04",
+        "parent": "T04",
+        "status": "open",
+        "dependsOn": [
+          "T04.03",
+          "T01.05"
+        ],
+        "statement": "Define and bound number of eligible steps versus physical radius uniformly in cutoff/volume, incl any skipped saturated/wrapped steps.",
+        "independentCheck": "Proof of shell density / coverage; containment alone insufficient.",
+        "source": "9fd0788934f7c588d43879d411161742c5a0ae7a",
+        "branch": "shared"
+      },
+      {
+        "id": "T04.05",
+        "parent": "T04",
+        "status": "open",
+        "dependsOn": [
+          "T04.04",
+          "M01.05"
+        ],
+        "statement": "Bound total paid margins over actual eligible shells or blocks and control gaps; satisfy cumulative physical target.",
+        "independentCheck": "Verify schedule sum lower bound without claiming positivity from shell counts alone.",
+        "source": "9fd0788934f7c588d43879d411161742c5a0ae7a",
+        "branch": "shared"
+      },
+      {
+        "id": "T04.06",
+        "parent": "T04",
+        "status": "conditional",
+        "dependsOn": [
+          "T04.04"
+        ],
+        "statement": "Given nonnegative per-block eligible counts and explicit minimum bounds, sum bounds preserves aggregate count; no geometry proof supplied.",
+        "independentCheck": "Finite arithmetic/sum theorem already covered by accepted C01; no duplicate Neo training.",
+        "source": "YangMills.lean",
+        "branch": "shared"
+      },
+      {
+        "id": "T04.07",
+        "parent": "T04",
+        "status": "conditional",
+        "dependsOn": [
+          "T04.05",
+          "T01.05"
+        ],
+        "statement": "Transfer cumulative bound to physical source shell decay using exact recurrence and physical distance conversion.",
+        "independentCheck": "Conditional product profile; no physical uniform bound until T04.05.",
+        "source": "YangMills.lean",
+        "branch": "shared"
+      },
+      {
+        "id": "ALT.01",
+        "parent": "H00",
+        "status": "definition",
+        "dependsOn": [
+          "H00.01"
+        ],
+        "statement": "Alternative candidate: define finite projected-row Markov kernel K and stationary weights π for a chosen physical compression; state whether reversibility and source projection identities hold.",
+        "independentCheck": "Need exact actual pushforward and correct normalization, not arbitrary numerical matrix.",
+        "source": "Unregistered candidate; not attributed to external paper",
+        "branch": "projected_row"
+      },
+      {
+        "id": "ALT.02",
+        "parent": "H00",
+        "status": "open",
+        "dependsOn": [
+          "ALT.01",
+          "T01.03"
+        ],
+        "statement": "Prove actual projected row/kernel is well-defined and preserves physical measure, with appropriate reversibility/self-adjoint representation on chosen finite subspace.",
+        "independentCheck": "Native proof on actual physical objects with explicit compression; no model substitution.",
+        "source": "Unregistered candidate; not attributed to external paper",
+        "branch": "projected_row"
+      },
+      {
+        "id": "ALT.03",
+        "parent": "H00",
+        "status": "open",
+        "dependsOn": [
+          "ALT.02"
+        ],
+        "statement": "Establish weighted divergence/Dirichlet form identity for actual row flows q(x,y)=π(x)K(x,y), including orientation, normalization, edge symmetry and boundary terms.",
+        "independentCheck": "Candidate identity 〈f,(I−K)f〉_π=(1/2)Σ_{x,y} q(x,y)(f(x)−f(y))² needs exact finite reversible rows. No source proof claimed.",
+        "source": "Unregistered candidate; not attributed to external paper",
+        "branch": "projected_row"
+      },
+      {
+        "id": "ALT.04",
+        "parent": "H00",
+        "status": "open",
+        "dependsOn": [
+          "ALT.03",
+          "T01.05"
+        ],
+        "statement": "Prove nonconstant spectrum lower bound of actual finite projected-row Dirichlet form in physical units and uniformly across cutoff/volume; link its accepted subspace to canonical source.",
+        "independentCheck": "Finite numeric eigenvalue screening is not rigorous uniform estimate; verify symbolic/interval certificate and uniform theorem separately.",
+        "source": "Unregistered candidate; not attributed to external paper",
+        "branch": "projected_row"
+      },
+      {
+        "id": "ALT.05",
+        "parent": "H00",
+        "status": "open",
+        "dependsOn": [
+          "ALT.04",
+          "G17"
+        ],
+        "statement": "Show any verified projected-row bound transfers to original full gauge-invariant complement and correct source sector; unresolved winding/hidden modes remain.",
+        "independentCheck": "Need explicit comparison and discarded-sector coercivity; finite row gap alone insufficient.",
+        "source": "Unregistered candidate; Axiom G17 and C12",
+        "branch": "projected_row"
+      },
+      {
+        "id": "ALT.06",
+        "parent": "H00",
+        "status": "accepted_native_conditional",
+        "dependsOn": [
+          "H00.03"
+        ],
+        "statement": "External-paper comparison: scalar shifted two-sector positivity given both diagonal margins and determinant/coupling inequality, independently formalized by sibling worker.",
+        "independentCheck": "Independent native theorem AxiomExternalComparisonAudit.positive_shifted_two_sector, standard axioms only; not original paper author's Lean code.",
+        "source": "Shabir–Gunara–Faizal arXiv:2612.30552v1 §4.2–4.3 (CC BY 4.0), https://arxiv.org/html/2612.30552v1",
+        "branch": "external_comparison"
+      },
+      {
+        "id": "ALT.07",
+        "parent": "H00",
+        "status": "open",
+        "dependsOn": [
+          "ALT.06",
+          "T01.05"
+        ],
+        "statement": "Prove actual full/coarse/discarded-sector diagonal coercivities and offdiagonal coupling bounds entering shifted determinant branch in the same Wilson matching sequence.",
+        "independentCheck": "Paper §4.2 eq 4.4–4.6 conditional; do not identify with physical shell source estimate automatically.",
+        "source": "Shabir–Gunara–Faizal arXiv:2612.30552v1 §4.2–4.3 (CC BY 4.0), https://arxiv.org/html/2612.30552v1",
+        "branch": "external_comparison"
+      },
+      {
+        "id": "ALT.08",
+        "parent": "H00",
+        "status": "accepted_native_conditional",
+        "dependsOn": [
+          "H00.03"
+        ],
+        "statement": "External-paper comparison: weighted two-step reverse loss accounting, independently formalized; exact pullback ε=δ=0 alone insufficient to prove discarded-sector positivity.",
+        "independentCheck": "Sibling worker native theorem AxiomExternalComparisonAudit.reverse_two_step; mathematical scalar inequality only, not weighted divergence.",
+        "source": "Shabir–Gunara–Faizal arXiv:2612.30552v1 §4.2–4.3 (CC BY 4.0), https://arxiv.org/html/2612.30552v1",
+        "branch": "external_comparison"
+      },
+      {
+        "id": "ALT.09",
+        "parent": "H00",
+        "status": "open",
+        "dependsOn": [
+          "ALT.07",
+          "ALT.08",
+          "T01.05"
+        ],
+        "statement": "Prove actual per-scale reverse losses, discarded-sector positivity and cumulative uniform margin along the same physical cutoff sequence.",
+        "independentCheck": "Paper §4.3 eq 4.15,4.20,4.21; no claim of paper-proved hypotheses.",
+        "source": "Shabir–Gunara–Faizal arXiv:2612.30552v1 §4.2–4.3 (CC BY 4.0), https://arxiv.org/html/2612.30552v1",
+        "branch": "external_comparison"
+      },
+      {
+        "id": "ALT.10",
+        "parent": "H00",
+        "status": "open",
+        "dependsOn": [
+          "ALT.09"
+        ],
+        "statement": "Derive paper's six conditional hypotheses S2.22/23/24/26/27/28 with genuine full Wilson theory identification and same-sequence continuum reconstruction.",
+        "independentCheck": "Crosswalk C08–C10; C11/C14–17/T01; C12/C13/C46/C47; C07/C14–31/C38–43/C49; C32–37/C49/C52; C41–45/C48/C50–51. These conceptual matches are inferred, not theorem equivalences.",
+        "source": "Shabir–Gunara–Faizal arXiv:2612.30552v1 §4.2–4.3 (CC BY 4.0), https://arxiv.org/html/2612.30552v1",
+        "branch": "external_comparison"
+      }
+    ],
+    "topologicalOrder": [
+      "G01",
+      "G02",
+      "G03",
+      "G04",
+      "G05",
+      "G06",
+      "G07",
+      "G08",
+      "G09",
+      "G10",
+      "G11",
+      "G12",
+      "G13",
+      "G14",
+      "G15",
+      "G16",
+      "G17",
+      "C02",
+      "H00.03",
+      "H00.01",
+      "H00.02",
+      "H00.04",
+      "H00.05",
+      "M01.01",
+      "M01.02",
+      "T01.01",
+      "T01.02",
+      "T01.03",
+      "T01.04",
+      "T01.05",
+      "M01.03",
+      "M01.04",
+      "S01.01",
+      "S01.02",
+      "S01.03",
+      "S01.04",
+      "S01.05",
+      "S02.01",
+      "S02.02",
+      "S02.03",
+      "S02.04",
+      "T04.01",
+      "T04.02",
+      "T04.03",
+      "T04.04",
+      "S02.05",
+      "S03.01",
+      "S03.05",
+      "S03.06",
+      "S03.07",
+      "H00.06",
+      "T01",
+      "M01.05",
+      "T04.05",
+      "T04",
+      "H00.07",
+      "H00.08",
+      "H00.09",
+      "S01",
+      "H00.10",
+      "S02",
+      "S03",
+      "M01",
+      "H00.11",
+      "H00.12",
+      "H00",
+      "C01",
+      "C03",
+      "C04",
+      "C05",
+      "C06",
+      "C07",
+      "C08",
+      "C09",
+      "C10",
+      "S04",
+      "S05",
+      "S06",
+      "S07",
+      "M02",
+      "M03",
+      "T02",
+      "T03",
+      "T05",
+      "T06",
+      "T07",
+      "Z01",
+      "Z02",
+      "Z03",
+      "S01.06",
+      "S03.03",
+      "S03.08",
+      "S02.06",
+      "S03.02",
+      "S03.04",
+      "S03.09",
+      "M01.06",
+      "T01.06",
+      "T04.06",
+      "T04.07",
+      "ALT.01",
+      "ALT.02",
+      "ALT.03",
+      "ALT.04",
+      "ALT.05",
+      "ALT.06",
+      "ALT.07",
+      "ALT.08",
+      "ALT.09",
+      "ALT.10"
+    ],
+    "readyPhysicalNodes": [
+      {
+        "id": "H00.04",
+        "statement": "Choose exact actual V,W,Q on a single physical branch and prove the equality V=W+Q in that branch; candidate symbols must not conflate r with f or J with d_*.",
+        "requiredCapability": "typed binding of abstract variables to actual nested conditional expectation and equality proof"
+      },
+      {
+        "id": "S01.02",
+        "statement": "Classify actual ordinary nonsaturated shells with strict W⊃B (exclude W=B and graph-erosion branch).",
+        "requiredCapability": "symbolic actual shell geometry with strict containment and branch guards"
+      },
+      {
+        "id": "S02.03",
+        "statement": "Derive actual conditional predictor variation under genuine eroded shell as functional of canonical F and original μ_β.",
+        "requiredCapability": "conditional expectation as a measurable canonical source functional on actual Wilson raw law"
+      },
+      {
+        "id": "S03.06",
+        "statement": "Derive upper R_t=t〈s,(A+tI)⁻¹s〉 relative to J or d_* using genuine canonical law, with constants not from abstract high-loss moment.",
+        "requiredCapability": "actual source-to-resolvent estimate in Hilbert L², uniform constants; no generic scalar proof action"
+      },
+      {
+        "id": "T01.02",
+        "statement": "Construct/tune actual Wilson family with a common physical calibration; prove relevant/marginal matching and controlled remainders (continuum C09–C11).",
+        "requiredCapability": "construct tuned Wilson family with RG calibration, no finite scalar tool"
+      },
+      {
+        "id": "T01.03",
+        "statement": "Match canonical source normalization/stencil to actual cutoff-independent physical observable; handle h=0 and scaling of J; preserve gauge invariance.",
+        "requiredCapability": "physical observable normalization and gauge-invariant cutoff limit"
+      },
+      {
+        "id": "T04.02",
+        "statement": "Classify all shell geometries along actual path incl seam, saturated and wrapped directions, preserving full original-time cross-section.",
+        "requiredCapability": "finite-period geometry classification with all-time scope and saturated/wrapped cases"
+      }
+    ],
+    "qualifiedDispatch": {
+      "registeredCompatibleReadyNodes": [],
+      "actualPinnedTeacherReplay": {
+        "teacherSHA256": "6283fb56115887e94f116c4ee466210d65c328b6c4e03137c5150f39cfa2bc18",
+        "modelParameters": 1242,
+        "nativeFlags": [
+          0,
+          0,
+          1,
+          0,
+          0,
+          1
+        ],
+        "strictBitwiseEqual": true,
+        "numericMaxDifference": 0,
+        "rankedCourses": [
+          {
+            "course": 0,
+            "family": "weaken",
+            "score": 0.3341406036776718
+          },
+          {
+            "course": 6,
+            "family": "quantified_weaken",
+            "score": 0.31150440729715373
+          },
+          {
+            "course": 17,
+            "family": "dirichlet_covariance_transfer",
+            "score": 0.2811744920025052
+          },
+          {
+            "course": 2,
+            "family": "relative",
+            "score": 0.24627604003223189
+          },
+          {
+            "course": 8,
+            "family": "quantified_relative",
+            "score": 0.19370212606706896
+          },
+          {
+            "course": 14,
+            "family": "spectral_power",
+            "score": 0.19179949586774944
+          },
+          {
+            "course": 3,
+            "family": "obstruction",
+            "score": 0.09854414999178958
+          },
+          {
+            "course": 9,
+            "family": "quantified_obstruction",
+            "score": 0.0951991753844788
+          },
+          {
+            "course": 13,
+            "family": "mediator_ratio",
+            "score": 0.09438409469081072
+          },
+          {
+            "course": 4,
+            "family": "normalization",
+            "score": 0.0640424706677602
+          },
+          {
+            "course": 1,
+            "family": "minorization",
+            "score": 0.05382478816519312
+          },
+          {
+            "course": 11,
+            "family": "twohop",
+            "score": 0.04622872891131107
+          },
+          {
+            "course": 15,
+            "family": "spectral_eigenweight_sum",
+            "score": 0.036901263781222285
+          },
+          {
+            "course": 12,
+            "family": "finite_sum",
+            "score": 0.034205399204405164
+          },
+          {
+            "course": 7,
+            "family": "quantified_minorization",
+            "score": 0.032067760419607794
+          },
+          {
+            "course": 5,
+            "family": "absorption",
+            "score": 0.030238802645964253
+          },
+          {
+            "course": 16,
+            "family": "multiscale_relative",
+            "score": 0.024398029859336267
+          },
+          {
+            "course": 10,
+            "family": "quantified_normalization",
+            "score": 0.015278183443440202
+          }
+        ],
+        "inputStateUnchanged": true,
+        "typedEligibleNewPhysicalAtoms": [],
+        "rankingScope": "Frozen actual model inference only; no new physical atom maps to a supported native action. Typed dispatch abstains."
+      },
+      "actualNeoNewDispatchCount": 0,
+      "leanPoolNewCandidateCount": 0,
+      "decision": "Typed action compatibility empty; do not repeat solved controls or manufacture proof labels.",
+      "newPhysicalProofs": 0
+    },
+    "externalPaper": {
+      "link": "https://arxiv.org/html/2612.30552v1",
+      "scope": "Conditional hypotheses S2.22/23/24/26/27/28 and independently checked scalar two-sector/reverse-loss analogues only; no projected-row or weighted-divergence result attributed."
+    },
+    "verifiedPrimitiveReferences": [
+      {
+        "id": "P02",
+        "referenceOnly": true,
+        "relatesTo": [
+          "H00.04",
+          "S02.03"
+        ],
+        "name": "AxiomPrimitiveReplay.nested_residual_projection_zero",
+        "statement": "For U≤V orthogonally complemented submodules, U.starProjection(x−V.starProjection x)=0.",
+        "sourceSHA256": "ade562326128d1ed2183816bc37580ca1b3d5d73c19886a6e73c299cd4d659e0",
+        "nativeLogSHA256": "f81e7f9b1628b7a255d04a4b193aa7bd2b118d834d763b53002ed920cbefda61",
+        "nativeLean": "4.37.0-rc2",
+        "exitCode": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "provenance": "Independent author-written Mathlib specialization, not Neo-authored; no physical Wilson mapping or new registered action."
+      }
+    ]
   }
 }

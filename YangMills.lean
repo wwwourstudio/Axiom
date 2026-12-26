@@ -11,9 +11,6 @@ import Mathlib.Analysis.SpecialFunctions.Pow.Real
 import Mathlib.Topology.Algebra.Order.Field
 import Mathlib.Tactic.FieldSimp
 import Mathlib.Tactic.GCongr
-import CoarseProjection
-import DoobKernel
-import PlaquetteAction
 import Mathlib.Probability.Kernel.Composition.IntegralCompProd
 import Mathlib.MeasureTheory.Integral.Lebesgue.Countable
 import Mathlib.Tactic.NormNum
@@ -28,7 +25,7 @@ import Mathlib.MeasureTheory.Integral.Bochner.Basic
 import Mathlib.MeasureTheory.Function.LocallyIntegrable
 import Mathlib.Analysis.InnerProductSpace.Spectrum
 import Mathlib.Algebra.Order.Field.Basic
-/-! Consolidation of all discoverable Axiom Yang–Mills Lean research at commit 05e94e61. External restored reference modules (CoarseProjection, DoobKernel, PlaquetteAction) remain imports; proved statements preserve all hypotheses. No unresolved physical claim is an axiom. -/
+/-! Consolidation of all discoverable Axiom Yang–Mills Lean research at commit 05e94e61. External restored reference modules (CoarseProjection, DoobKernel, PlaquetteAction) are not imported; dependent sections are preserved as inactive archive text; proved statements preserve all hypotheses. No unresolved physical claim is an axiom. -/
 
 /-!
 # MassGapFull — honest conditional proof-interface master (Axiom)
@@ -1080,1146 +1077,1151 @@ theorem neo_semigroup_retake : ∀ s t m : ℝ, Real.exp (-(s+t)*m) = Real.exp (
 
 end MassGapArchive.M019
 
-/-! Archive M020: evidence/neo-research-frontiers/physical-ym/doob-escape/NeoWilsonDoobEscape.lean
-Original Git blob c412b04f6e5bb7e6b2147e382b136bb6ba1ffa85. Redundant imports lifted; source statements/proofs preserved.
-Standalone source is mathematical research or curriculum, not a physical mass-gap certificate. -/
-namespace MassGapArchive.M020
-
-/-!
-Author: Uncle Ted.
-Actual archived Wilson reference Doob row and projected-cell escape formula.
-The missing physical lower bound is left explicit; these are conditional
-deductions on the original kernel, not a synthetic replacement.
--/
-open MeasureTheory ProbabilityTheory Set Filter
-open scoped ProbabilityTheory ENNReal BigOperators
-noncomputable section
-namespace NeoWilsonDoobEscape
-
-section Projected
-variable {X I : Type*} [MeasurableSpace X] [Fintype I] [DecidableEq I]
-variable {π : Measure X} [IsProbabilityMeasure π]
-variable (C : YM.Variance.Cells π I) (K : Kernel X X) [IsMarkovKernel K]
-
-/-- Actual set of configurations belonging to selected matching cells. -/
-def cellUnion (G : Finset I) : Set X := C.label ⁻¹' (G : Set I)
-
-omit [Fintype I] [DecidableEq I] [IsProbabilityMeasure π] in
-theorem cellUnion_measurable (G : Finset I) : MeasurableSet (cellUnion C G) := by
-  unfold cellUnion
-  rw [C.label_preimage]
-  exact G.measurableSet_biUnion fun i _ => C.meas i
-
-omit [Fintype I] [DecidableEq I] in
-/-- Exact archive projected mass-flow formula with no division by a point mass. -/
-theorem projected_row_mass (i : I) (G : Finset I) :
-    C.mass i * (∑ j ∈ G, C.projected K i j) =
-      (π ⊗ₘ K).real (C.cell i ×ˢ cellUnion C G) := by
-  have h := C.union_flow K ({i} : Finset I) G
-  simp only [Finset.coe_singleton, C.label_fiber, Finset.sum_singleton, ← Finset.mul_sum] at h
-  exact h.symm
-
-omit [Fintype I] [DecidableEq I] in
-/-- Disintegrate the true edge law over the positive-mass conditioning cell. -/
-theorem projected_row_disintegration (i : I) (G : Finset I) :
-    (∑ j ∈ G, C.projected K i j) =
-      (∫⁻ x in C.cell i, K x (cellUnion C G) ∂π).toReal / C.mass i := by
-  have h := projected_row_mass C K i G
-  unfold Measure.real at h
-  rw [Measure.compProd_apply_prod (C.meas i) (cellUnion_measurable C G)] at h
-  apply (eq_div_iff (C.mass_pos i).ne').2
-  linarith [mul_comm (C.mass i) (∑ j ∈ G, C.projected K i j)]
-
-omit [Fintype I] [DecidableEq I] in
-/-- The weakest convenient input is the conditional integrated row bound;
-    no lower bound on individual fine states is necessary. -/
-theorem projected_escape_of_integrated_bound (i : I) (G : Finset I) {ε : ℝ}
-    (hε : 0 ≤ ε)
-    (h : ENNReal.ofReal ε * π (C.cell i) ≤
-      ∫⁻ x in C.cell i, K x (cellUnion C G) ∂π) :
-    ε ≤ ∑ j ∈ G, C.projected K i j := by
-  rw [← Measure.compProd_apply_prod (C.meas i) (cellUnion_measurable C G)] at h
-  have hr := ENNReal.toReal_mono (measure_ne_top (π ⊗ₘ K) _) h
-  rw [ENNReal.toReal_mul, ENNReal.toReal_ofReal hε] at hr
-  change ε * C.mass i ≤ (π ⊗ₘ K).real (C.cell i ×ˢ cellUnion C G) at hr
-  rw [← projected_row_mass C K i G] at hr
-  exact le_of_mul_le_mul_right (by simpa [mul_comm] using hr) (C.mass_pos i)
-
-omit [Fintype I] [DecidableEq I] in
-theorem projected_escape_of_ae_bound (i : I) (G : Finset I) {ε : ℝ}
-    (hε : 0 ≤ ε)
-    (h : ∀ᵐ x ∂π.restrict (C.cell i), ENNReal.ofReal ε ≤ K x (cellUnion C G)) :
-    ε ≤ ∑ j ∈ G, C.projected K i j := by
-  apply projected_escape_of_integrated_bound C K i G hε
-  calc
-    _ = ∫⁻ _ in C.cell i, ENNReal.ofReal ε ∂π := by rw [lintegral_const, Measure.restrict_apply_univ]
-    _ ≤ _ := lintegral_mono_ae h
-
-end Projected
-
-section Doob
-variable {X I : Type*} [MeasurableSpace X] [Fintype I] [DecidableEq I]
-variable (μ : Measure X) [IsProbabilityMeasure μ]
-variable (Ω : X → ℝ) (k : X × X → ℝ)
-variable (hΩ : Measurable Ω) (hk : Measurable k)
-variable [IsProbabilityMeasure (YM.Doob.law μ Ω)]
-
-/-- Actual destination-ground-state-weighted Wilson row measure. -/
-def weightedRow (x : X) (D : Set X) : ℝ≥0∞ :=
-  ∫⁻ y in D, ENNReal.ofReal (Ω y * k (x,y)) ∂μ
-
-omit [IsProbabilityMeasure μ] [IsProbabilityMeasure (YM.Doob.law μ Ω)] in
-include hΩ hk in
-/-- The source-state Ω(x) cancels in ratios within a row. The destination
-    Ω(y) remains, so gauge invariance/strict positivity alone is insufficient. -/
-theorem doob_weighted_row_identity (x : X) (D : Set X) (hx : 0 < Ω x) :
-    (∫⁻ y in D, YM.Doob.transitionDensity Ω k x y ∂μ) =
-      ENNReal.ofReal (1 / Ω x) * weightedRow μ Ω k x D := by
-  have hm : Measurable (fun y => ENNReal.ofReal (Ω y * k (x,y))) :=
-    (hΩ.mul (hk.comp measurable_prodMk_left)).ennreal_ofReal
-  unfold weightedRow
-  rw [← lintegral_const_mul _ hm]
-  apply lintegral_congr
-  intro y
-  rw [YM.Doob.transitionDensity, ← ENNReal.ofReal_mul (by positivity : 0 ≤ 1 / Ω x)]
-  congr 1
-  ring
-
-omit [IsProbabilityMeasure μ] [IsProbabilityMeasure (YM.Doob.law μ Ω)] in
-include hΩ hk in
-/-- A destination-weighted relative-row lower bound implies the original
-    Doob row probability lower bound, with source amplitude cancelled. -/
-theorem doob_escape_of_relative_weighted_row (x : X) (D : Set X) (hx : 0 < Ω x)
-    (hnorm : (∫⁻ y, YM.Doob.transitionDensity Ω k x y ∂μ) = 1)
-    (e : ℝ≥0∞)
-    (hrel : e * weightedRow μ Ω k x Set.univ ≤ weightedRow μ Ω k x D) :
-    e ≤ ∫⁻ y in D, YM.Doob.transitionDensity Ω k x y ∂μ := by
-  have htot := doob_weighted_row_identity μ Ω k hΩ hk x Set.univ hx
-  rw [Measure.restrict_univ, hnorm] at htot
-  calc
-    e = e * 1 := by simp
-    _ = e * (ENNReal.ofReal (1 / Ω x) * weightedRow μ Ω k x Set.univ) := by rw [← htot]
-    _ = ENNReal.ofReal (1 / Ω x) * (e * weightedRow μ Ω k x Set.univ) := by ac_rfl
-    _ ≤ ENNReal.ofReal (1 / Ω x) * weightedRow μ Ω k x D := by gcongr
-    _ = _ := (doob_weighted_row_identity μ Ω k hΩ hk x D hx).symm
-
-variable (rows : ∀ᵐ x ∂μ, (∫⁻ y, YM.Doob.transitionDensity Ω k x y ∂μ) = 1)
-variable (pos : ∀ᵐ x ∂μ, 0 < Ω x)
-variable (C : YM.Variance.Cells (YM.Doob.law μ Ω) I)
-
-omit [Fintype I] [DecidableEq I] in
-include rows pos in
-/-- Exact source Doob edge density / stationary cell mass ratio. -/
-theorem projected_doob_edge_ratio (i : I) (G : Finset I) :
-    (∑ j ∈ G, C.projected (YM.Doob.transition μ Ω k hΩ hk) i j) =
-      (((μ.prod μ).withDensity (YM.Doob.edgeDensity Ω k)).real
-        (C.cell i ×ˢ cellUnion C G)) / C.mass i := by
-  have h := projected_row_mass C (YM.Doob.transition μ Ω k hΩ hk) i G
-  rw [YM.Doob.transition_edge μ Ω k hΩ hk rows pos] at h
-  apply (eq_div_iff (C.mass_pos i).ne').2
-  linarith [mul_comm (C.mass i) (∑ j ∈ G, C.projected (YM.Doob.transition μ Ω k hΩ hk) i j)]
-
-omit [Fintype I] [DecidableEq I] in
-include rows in
-/-- Actual cell-averaged Doob row: the fallback rows are a.e. irrelevant
-    under the vacuum law because it is absolutely continuous to base Haar. -/
-theorem projected_doob_disintegration (i : I) (G : Finset I) :
-    (∑ j ∈ G, C.projected (YM.Doob.transition μ Ω k hΩ hk) i j) =
-      (∫⁻ x in C.cell i, ∫⁻ y in cellUnion C G,
-        YM.Doob.transitionDensity Ω k x y ∂μ ∂YM.Doob.law μ Ω).toReal / C.mass i := by
-  rw [projected_row_disintegration C (YM.Doob.transition μ Ω k hΩ hk) i G]
-  congr 2
-  apply lintegral_congr_ae
-  have h := (YM.Doob.law_ac μ Ω).ae_le (YM.Doob.transition_ae μ Ω k hΩ hk rows)
-  filter_upwards [ae_restrict_of_ae h] with x hx
-  rw [hx, withDensity_apply _ (cellUnion_measurable C G)]
-
-omit [Fintype I] [DecidableEq I] in
-include rows pos in
-/-- Physical sufficient condition as an actual source row inequality,
-    allowing any regulator-dependent good-cell set G. -/
-theorem projected_doob_escape_of_relative_rows (i : I) (G : Finset I) {ε : ℝ}
-    (hε : 0 ≤ ε)
-    (hrel : ∀ᵐ x ∂(YM.Doob.law μ Ω).restrict (C.cell i),
-      ENNReal.ofReal ε * weightedRow μ Ω k x Set.univ ≤
-        weightedRow μ Ω k x (cellUnion C G)) :
-    ε ≤ ∑ j ∈ G, C.projected (YM.Doob.transition μ Ω k hΩ hk) i j := by
-  apply projected_escape_of_ae_bound C (YM.Doob.transition μ Ω k hΩ hk) i G hε
-  have hrow := (YM.Doob.law_ac μ Ω).ae_le rows
-  have hpos := (YM.Doob.law_ac μ Ω).ae_le pos
-  have hae := (YM.Doob.law_ac μ Ω).ae_le (YM.Doob.transition_ae μ Ω k hΩ hk rows)
-  filter_upwards [ae_restrict_of_ae hrow, ae_restrict_of_ae hpos, ae_restrict_of_ae hae, hrel]
-    with x hn hp ht hr
-  rw [ht, withDensity_apply _ (cellUnion_measurable C G)]
-  exact doob_escape_of_relative_weighted_row μ Ω k hΩ hk x (cellUnion C G) hp hn _ hr
-
-end Doob
-
-section DefectThreshold
-variable {I : Type*} [Fintype I] [DecidableEq I]
-
-/-- Cells with bounded nonnegative defect fraction; not the vanishingly rare
-    event that every plaquette is good. -/
-def goodCells (d : I → ℝ) (s : ℝ) : Finset I :=
-  Finset.univ.filter fun j => d j ≤ s
-
-/-- Finite probability Markov inequality in the actual cell weights. -/
-theorem defect_threshold_mass (w d : I → ℝ) (s u : ℝ)
-    (hw : ∀ j, 0 ≤ w j) (hn : ∑ j, w j = 1)
-    (hd : ∀ j, 0 ≤ d j) (hs : 0 < s)
-    (hu : ∑ j, w j * d j ≤ u) :
-    1-u/s ≤ ∑ j ∈ goodCells d s, w j := by
-  classical
-  let G := goodCells d s
-  have hsplit : (∑ j ∈ G, w j)+(∑ j ∈ Gᶜ, w j) = 1 := by
-    rw [Finset.sum_add_sum_compl, hn]
-  have hbad : s*(∑ j ∈ Gᶜ, w j) ≤ ∑ j, w j*d j := by
-    rw [Finset.mul_sum]
-    calc
-      _ ≤ ∑ j ∈ Gᶜ, w j*d j := by
-        apply Finset.sum_le_sum
-        intro j hj
-        have hjs : s < d j := by
-          simpa [G,goodCells] using hj
-        rw [mul_comm s]
-        exact mul_le_mul_of_nonneg_left hjs.le (hw j)
-      _ ≤ _ := Finset.sum_le_sum_of_subset_of_nonneg (Finset.subset_univ _) fun j _ _ =>
-        mul_nonneg (hw j) (hd j)
-  have hdiv : (∑ j ∈ Gᶜ, w j) ≤ u/s := by
-    apply (le_div_iff₀ hs).2
-    simpa only [mul_comm s] using hbad.trans hu
-  change 1-u/s ≤ ∑ j ∈ G, w j
-  linarith
-
-variable {X : Type*} [MeasurableSpace X] {π : Measure X} [IsProbabilityMeasure π]
-variable (C : YM.Variance.Cells π I)
-
-/-- Uniform expected defect density controls the stationary mass of a
-    threshold good region, conditional on the genuine regulated measure. -/
-theorem stationary_good_mass_of_defect (d : I → ℝ) (s r : ℝ)
-    (hd : ∀ j, 0 ≤ d j) (hs : 0 < s) (hr : ∑ j, C.mass j * d j ≤ r) :
-    1-r/s ≤ ∑ j ∈ goodCells d s, C.mass j :=
-  defect_threshold_mass C.mass d s r (fun j => (C.mass_pos j).le) C.mass_sum hd hs hr
-
-/-- An exact conditional expected-defect estimate for the actual projected
-    row supplies the bad-cell escape premise, not just a marginal rarity. -/
-theorem projected_escape_of_defect (K : Kernel X X) [IsMarkovKernel K]
-    (symm : (π ⊗ₘ K).map Prod.swap = π ⊗ₘ K)
-    (i : I) (d : I → ℝ) (s u : ℝ)
-    (hd : ∀ j, 0 ≤ d j) (hs : 0 < s)
-    (hu : ∑ j, C.projected K i j * d j ≤ u) :
-    1-u/s ≤ ∑ j ∈ goodCells d s, C.projected K i j := by
-  have hp := C.projected_reversible K symm
-  exact defect_threshold_mass (C.projected K i) d s u (hp.nonneg i) (hp.rows i) hd hs hu
-
-end DefectThreshold
-
-section Gauge
-open YM.Wilson YM.Blocking
-variable {G V X E I : Type*} [Group G] [NormedAddCommGroup V] [InnerProductSpace ℂ V]
-    [FiniteDimensional ℂ V] [Fintype I]
-    (ρ : G →* (V ≃ₗᵢ[ℂ] V)) (s t : E → X)
-    (base : I → X) (loops : ∀ i : I, Path (bothDirections s t) (base i) (base i))
-
-/-- Number of low-trace Wilson plaquettes divided by number of plaquettes.
-    Threshold choice and link to physical controlled patches remain open. -/
-def lowTraceFraction (cut : ℝ) (U : E → G) : ℝ :=
-    (∑ i, if plaquetteTrace ρ s t base loops U i false < cut then (1 : ℝ) else 0) /
-      (Fintype.card I : ℝ)
-
-/-- Exact trace conjugacy makes this genuine Wilson defect fraction gauge
-    invariant. A gauge transform of a bad configuration cannot make it good. -/
-theorem lowTraceFraction_gauge_invariant (cut : ℝ) (g : X → G) (U : E → G) :
-    lowTraceFraction ρ s t base loops cut (fun e => g (s e) * U e * (g (t e))⁻¹) =
-      lowTraceFraction ρ s t base loops cut U := by
-  unfold lowTraceFraction
-  simp only [plaquette_trace_eq, closed_loop_gauge, character_conjugate]
-
-theorem gauge_does_not_escape_bad_fraction (cut threshold : ℝ) (g : X → G) (U : E → G)
-    (hb : threshold < lowTraceFraction ρ s t base loops cut U) :
-    threshold < lowTraceFraction ρ s t base loops cut (fun e => g (s e) * U e * (g (t e))⁻¹) := by
-  rw [lowTraceFraction_gauge_invariant]
-  exact hb
-
-end Gauge
-
-#print axioms cellUnion_measurable
-#print axioms projected_row_mass
-#print axioms projected_row_disintegration
-#print axioms projected_escape_of_integrated_bound
-#print axioms projected_escape_of_ae_bound
-#print axioms doob_weighted_row_identity
-#print axioms doob_escape_of_relative_weighted_row
-#print axioms projected_doob_edge_ratio
-#print axioms projected_doob_disintegration
-#print axioms projected_doob_escape_of_relative_rows
-#print axioms defect_threshold_mass
-#print axioms stationary_good_mass_of_defect
-#print axioms projected_escape_of_defect
-#print axioms lowTraceFraction_gauge_invariant
-#print axioms gauge_does_not_escape_bad_fraction
-
-end NeoWilsonDoobEscape
-
-
-end
-end MassGapArchive.M020
-
-/-! Archive M021: evidence/neo-research-frontiers/physical-ym/measured-bridge/NeoWilsonMeasuredBridge.lean
-Original Git blob af7cea46a48e38224929a3bbc7b2b097f8ddc939. Redundant imports lifted; source statements/proofs preserved.
-Standalone source is mathematical research or curriculum, not a physical mass-gap certificate. -/
-namespace MassGapArchive.M021
-
-/-!
-Author: Uncle Ted.
-Measure-level bridge ingredients on the actual source stationary edge measure.
-No finite discretization of the gauge configuration space is substituted.
-The actual within-cell Poincare estimates remain open.
--/
-open MeasureTheory ProbabilityTheory Set
-open scoped ENNReal ProbabilityTheory BigOperators
-noncomputable section
-namespace NeoWilsonMeasuredBridge
-
-variable {X : Type*} [MeasurableSpace X]
-variable (μ : Measure X) [IsProbabilityMeasure μ]
-variable (K : Kernel X X) [IsMarkovKernel K]
-
-/-- Integrate a source-only nonnegative observable over a true edge rectangle. -/
-theorem rectangle_source_lintegral (S T : Set X) (hS : MeasurableSet S)
-    (hT : MeasurableSet T) (a : X → ℝ≥0∞) (ha : Measurable a) :
-    (∫⁻ p in S ×ˢ T, a p.1 ∂(μ ⊗ₘ K)) =
-      ∫⁻ x in S, a x * K x T ∂μ := by
-  rw [← lintegral_indicator (hS.prod hT),
-    Measure.lintegral_compProd (show Measurable (fun p : X × X => (S ×ˢ T).indicator (fun p => a p.1) p) from (ha.comp measurable_fst).indicator (hS.prod hT)),
-    ← lintegral_indicator hS]
-  apply lintegral_congr
-  intro x
-  by_cases hx : x ∈ S
-  · rw [indicator_of_mem hx]
-    have he : (fun y => (S ×ˢ T).indicator (fun p : X × X => a p.1) (x,y)) =
-        T.indicator (fun _ => a x) := by
-      funext y
-      by_cases hy : y ∈ T <;> simp [hx,hy,indicator]
-    rw [he, lintegral_indicator hT, lintegral_const, Measure.restrict_apply_univ]
-  · rw [indicator_of_notMem hx]
-    have he : (fun y => (S ×ˢ T).indicator (fun p : X × X => a p.1) (x,y)) = 0 := by
-      funext y
-      simp [hx,indicator]
-    rw [he]
-    change (∫⁻ y : X, (0:ℝ≥0∞) ∂K x) = 0
-    exact lintegral_zero
-
-/-- Within-cell deviation integrated along departing edges consumes at most
-    gamma times the actual stationary within-cell deviation. -/
-theorem cross_source_capacity (S : Set X) (hS : MeasurableSet S)
-    (a : X → ℝ≥0∞) (ha : Measurable a) (γ : ℝ≥0∞)
-    (hγ : ∀ᵐ x ∂μ.restrict S, K x Sᶜ ≤ γ) :
-    (∫⁻ p in S ×ˢ Sᶜ, a p.1 ∂(μ ⊗ₘ K)) ≤
-      γ * ∫⁻ x in S, a x ∂μ := by
-  rw [rectangle_source_lintegral μ K S Sᶜ hS hS.compl a ha,
-    ← lintegral_const_mul _ ha]
-  apply lintegral_mono_ae
-  filter_upwards [hγ] with x hx
-  calc
-    _ ≤ a x * γ := by gcongr
-    _ = _ := mul_comm _ _
-
-/-- The reflected restriction holds a rejected exit at its current state. -/
-def reflectedRow (S : Set X) (x : X) : Measure X :=
-  (K x).restrict S + K x Sᶜ • Measure.dirac x
-
-theorem reflectedRow_probability (S : Set X) (hS : MeasurableSet S) (x : X) :
-    reflectedRow K S x univ = 1 := by
-  unfold reflectedRow
-  rw [add_apply, Measure.restrict_apply_univ, smul_apply]
-  simp only [Measure.dirac_apply_of_mem (mem_univ x), smul_eq_mul, mul_one]
-  exact (measure_add_measure_compl hS).trans measure_univ
-
-omit [IsMarkovKernel K] in
-/-- Holding an attempted exit adds no jump energy, for any measurable real
-    observable on the full configuration space. -/
-theorem reflectedRow_energy (S : Set X) (x : X) (f : X → ℝ) (hf : Measurable f) :
-    (∫⁻ y, ENNReal.ofReal ((f x-f y)^2) ∂reflectedRow K S x) =
-      ∫⁻ y in S, ENNReal.ofReal ((f x-f y)^2) ∂K x := by
-  have hm : Measurable (fun y => ENNReal.ofReal ((f x-f y)^2)) :=
-    ((measurable_const.sub hf).pow_const 2).ennreal_ofReal
-  unfold reflectedRow
-  rw [lintegral_add_measure, lintegral_smul_measure, lintegral_dirac' x hm]
-  simp
-
-theorem three_point_square (a b u v : ℝ) :
-    (a-b)^2 ≤ 3*((a-u)^2+(u-v)^2+(v-b)^2) := by
-  nlinarith [sq_nonneg ((a-u)-(u-v)), sq_nonneg ((a-u)-(v-b)),
-    sq_nonneg ((u-v)-(v-b))]
-
-omit [IsProbabilityMeasure μ] [IsMarkovKernel K] in
-/-- Exact three-term bridge over a measured edge rectangle, with arbitrary
-    constants a,b, not a numerical representative sample of the continuum. -/
-theorem rectangle_three_term (S T : Set X) (f : X → ℝ) (hf : Measurable f)
-    (a b : ℝ) :
-    ENNReal.ofReal ((a-b)^2) * (μ ⊗ₘ K) (S ×ˢ T) ≤
-      3 * ((∫⁻ p in S ×ˢ T, ENNReal.ofReal ((a-f p.1)^2) ∂(μ ⊗ₘ K)) +
-           (∫⁻ p in S ×ˢ T, ENNReal.ofReal ((f p.1-f p.2)^2) ∂(μ ⊗ₘ K)) +
-           (∫⁻ p in S ×ˢ T, ENNReal.ofReal ((f p.2-b)^2) ∂(μ ⊗ₘ K))) := by
-  let Q := (μ ⊗ₘ K).restrict (S ×ˢ T)
-  let A := fun p : X × X => ENNReal.ofReal ((a-f p.1)^2)
-  let D := fun p : X × X => ENNReal.ofReal ((f p.1-f p.2)^2)
-  let B := fun p : X × X => ENNReal.ofReal ((f p.2-b)^2)
-  have hA : Measurable A := ((measurable_const.sub (hf.comp measurable_fst)).pow_const 2).ennreal_ofReal
-  have hD : Measurable D := (((hf.comp measurable_fst).sub (hf.comp measurable_snd)).pow_const 2).ennreal_ofReal
-  have hB : Measurable B := (((hf.comp measurable_snd).sub measurable_const).pow_const 2).ennreal_ofReal
-  have hpoint (p : X × X) : ENNReal.ofReal ((a-b)^2) ≤ 3*(A p+D p+B p) := by
-    dsimp [A,D,B]
-    rw [← ENNReal.ofReal_add (sq_nonneg _) (sq_nonneg _),
-      ← ENNReal.ofReal_add (add_nonneg (sq_nonneg _) (sq_nonneg _)) (sq_nonneg _)]
-    change ENNReal.ofReal ((a-b)^2) ≤ ENNReal.ofReal 3 * ENNReal.ofReal _
-    rw [← ENNReal.ofReal_mul (by norm_num : (0:ℝ) ≤ 3)]
-    exact ENNReal.ofReal_le_ofReal (three_point_square a b (f p.1) (f p.2))
-  change _ ≤ 3*((∫⁻ p, A p ∂Q)+(∫⁻ p, D p ∂Q)+(∫⁻ p, B p ∂Q))
-  calc
-    _ = ∫⁻ _, ENNReal.ofReal ((a-b)^2) ∂Q := by rw [lintegral_const, Measure.restrict_apply_univ]
-    _ ≤ ∫⁻ p, 3*(A p+D p+B p) ∂Q := lintegral_mono hpoint
-    _ = _ := by
-      rw [lintegral_const_mul _ (show Measurable (fun p => A p+D p+B p) from (hA.add hD).add hB),
-        lintegral_add_left (show Measurable (fun p => A p+D p) from hA.add hD) B, lintegral_add_left hA D]
-
-variable {I : Type*} [Fintype I] [DecidableEq I]
-variable (C : YM.Variance.Cells μ I)
-
-omit [Fintype I] [DecidableEq I] in
-/-- Apply the measured bridge to the genuine original projected edge mass. -/
-theorem projected_rectangle_three_term (i j : I) (f : X → ℝ) (hf : Measurable f)
-    (m : I → ℝ) :
-    ENNReal.ofReal (C.mass i * C.projected K i j) * ENNReal.ofReal ((m i-m j)^2) ≤
-      3 * ((∫⁻ p in C.cell i ×ˢ C.cell j, ENNReal.ofReal ((m i-f p.1)^2) ∂(μ ⊗ₘ K)) +
-           (∫⁻ p in C.cell i ×ˢ C.cell j, ENNReal.ofReal ((f p.1-f p.2)^2) ∂(μ ⊗ₘ K)) +
-           (∫⁻ p in C.cell i ×ˢ C.cell j, ENNReal.ofReal ((f p.2-m j)^2) ∂(μ ⊗ₘ K))) := by
-  rw [C.projected_flow K i j]
-  unfold Measure.real
-  rw [ENNReal.ofReal_toReal (measure_ne_top (μ ⊗ₘ K) _), mul_comm]
-  exact rectangle_three_term μ K (C.cell i) (C.cell j) f hf (m i) (m j)
-
-omit [IsProbabilityMeasure μ] [IsMarkovKernel K] in
-/-- Exact swap identity for destination-only deviation over edge rectangles. -/
-theorem swapped_destination_lintegral
-    (symm : (μ ⊗ₘ K).map Prod.swap = μ ⊗ₘ K)
-    (S T : Set X) (hS : MeasurableSet S) (hT : MeasurableSet T)
-    (a : X → ℝ≥0∞) (ha : Measurable a) :
-    (∫⁻ p in S ×ˢ T, a p.2 ∂(μ ⊗ₘ K)) =
-      ∫⁻ p in T ×ˢ S, a p.1 ∂(μ ⊗ₘ K) := by
-  let Q := μ ⊗ₘ K
-  have hpres : MeasurePreserving Prod.swap Q Q := ⟨measurable_swap, symm⟩
-  let g : X × X → ℝ≥0∞ := (T ×ˢ S).indicator (fun p => a p.1)
-  have hg : Measurable g := (ha.comp measurable_fst).indicator (hT.prod hS)
-  rw [← lintegral_indicator (hS.prod hT), ← lintegral_indicator (hT.prod hS)]
-  have he : (fun p : X × X => (S ×ˢ T).indicator (fun p => a p.2) p) = g ∘ Prod.swap := by
-    funext p
-    rcases p with ⟨x,y⟩
-    by_cases hx : x ∈ S <;> by_cases hy : y ∈ T <;> simp [g,hx,hy,indicator]
-  rw [he]
-  exact hpres.lintegral_comp hg
-
-omit [IsProbabilityMeasure μ] in
-/-- Exact union of all cross rectangles, leaving one selected cell out. -/
-theorem cell_other_union (i : I) :
-    (⋃ j ∈ Finset.univ.erase i, C.cell j) = (C.cell i)ᶜ := by
-  ext x
-  simp only [Set.mem_iUnion, Finset.mem_erase, Finset.mem_univ, and_true, Set.mem_compl_iff]
-  constructor
-  · rintro ⟨j, hji, hx⟩ hi
-    exact Set.disjoint_left.mp (C.disj hji) hx hi
-  · intro hi
-    obtain ⟨j, hj⟩ := C.exists_label x
-    have hji : j ≠ i := by
-      intro he
-      exact hi (he ▸ hj)
-    exact ⟨j,hji,hj⟩
-
-/-- Summing the exact cross-rectangle source capacities loses no factor
-    equal to the number of cells. -/
-theorem summed_cross_source_capacity (a : I → X → ℝ≥0∞) (ha : ∀ i, Measurable (a i))
-    (γ : ℝ≥0∞)
-    (hγ : ∀ i, ∀ᵐ x ∂μ.restrict (C.cell i), K x (C.cell i)ᶜ ≤ γ) :
-    (∑ i, ∑ j ∈ Finset.univ.erase i,
-      ∫⁻ p in C.cell i ×ˢ C.cell j, a i p.1 ∂(μ ⊗ₘ K)) ≤
-      γ * ∑ i, ∫⁻ x in C.cell i, a i x ∂μ := by
-  rw [Finset.mul_sum]
-  apply Finset.sum_le_sum
-  intro i _
-  have hd : Set.PairwiseDisjoint (↑(Finset.univ.erase i) : Set I)
-      (fun j => C.cell i ×ˢ C.cell j) := by
-    intro j _ l _ hjl
-    exact Set.disjoint_left.mpr fun p hp hq => Set.disjoint_left.mp (C.disj hjl) hp.2 hq.2
-  have hm : ∀ j ∈ Finset.univ.erase i, MeasurableSet (C.cell i ×ˢ C.cell j) :=
-    fun j _ => (C.meas i).prod (C.meas j)
-  have he := lintegral_biUnion_finset (μ := μ ⊗ₘ K) hd hm (fun p => a i p.1)
-  rw [← he]
-  have hset : (⋃ j ∈ Finset.univ.erase i, C.cell i ×ˢ C.cell j) =
-      C.cell i ×ˢ (C.cell i)ᶜ := by
-    rw [← cell_other_union μ C i]
-    ext p
-    simp only [Set.mem_iUnion, Set.mem_prod]
-    tauto
-  rw [hset]
-  exact cross_source_capacity μ K (C.cell i) (C.meas i) (a i) (ha i) γ (hγ i)
-
-/-- Off-diagonal finite sum is invariant under transposing indices. -/
-theorem offdiag_swap (F : I → I → ℝ≥0∞) :
-    (∑ i, ∑ j ∈ Finset.univ.erase i, F j i) =
-      ∑ i, ∑ j ∈ Finset.univ.erase i, F i j := by
-  have he (i : I) : Finset.univ.erase i = Finset.univ.filter (fun j => j ≠ i) := by
-    ext j
-    simp
-  simp_rw [he, Finset.sum_filter]
-  rw [Finset.sum_comm]
-  apply Finset.sum_congr rfl
-  intro i _
-  apply Finset.sum_congr rfl
-  intro j _
-  by_cases hij : i=j
-  · simp [hij]
-  · simp [hij, Ne.symm hij]
-
-/-- Cross-cell projected form before its common factor 1/2. -/
-def coarseCross (m : I → ℝ) : ℝ≥0∞ :=
-  ∑ i, ∑ j ∈ Finset.univ.erase i,
-    ENNReal.ofReal (C.mass i * C.projected K i j) * ENNReal.ofReal ((m i-m j)^2)
-
-def actualCross (f : X → ℝ) : ℝ≥0∞ :=
-  ∑ i, ∑ j ∈ Finset.univ.erase i,
-    ∫⁻ p in C.cell i ×ˢ C.cell j, ENNReal.ofReal ((f p.1-f p.2)^2) ∂(μ ⊗ₘ K)
-
-def withinDeviation (f : X → ℝ) (m : I → ℝ) : ℝ≥0∞ :=
-  ∑ i, ∫⁻ x in C.cell i, ENNReal.ofReal ((m i-f x)^2) ∂μ
-
-/-- Exact measurable-cell three-term bridge for the original joint edge law.
-    No conditioning on point masses, no independence assumption. The caller
-    may choose the actual conditional means as m. -/
-theorem measured_cross_bridge
-    (symm : (μ ⊗ₘ K).map Prod.swap = μ ⊗ₘ K)
-    (f : X → ℝ) (hf : Measurable f) (m : I → ℝ) (γ : ℝ≥0∞)
-    (hγ : ∀ i, ∀ᵐ x ∂μ.restrict (C.cell i), K x (C.cell i)ᶜ ≤ γ) :
-    coarseCross μ K C m ≤
-      3 * (actualCross μ K C f + 2 * (γ * withinDeviation μ C f m)) := by
-  let A := fun i j : I => ∫⁻ p in C.cell i ×ˢ C.cell j,
-    ENNReal.ofReal ((m i-f p.1)^2) ∂(μ ⊗ₘ K)
-  let B := fun i j : I => ∫⁻ p in C.cell i ×ˢ C.cell j,
-    ENNReal.ofReal ((f p.2-m j)^2) ∂(μ ⊗ₘ K)
-  let D := fun i j : I => ∫⁻ p in C.cell i ×ˢ C.cell j,
-    ENNReal.ofReal ((f p.1-f p.2)^2) ∂(μ ⊗ₘ K)
-  let L := ∑ i, ∑ j ∈ Finset.univ.erase i, A i j
-  let R := ∑ i, ∑ j ∈ Finset.univ.erase i, B i j
-  have hL : L ≤ γ * withinDeviation μ C f m := by
-    exact summed_cross_source_capacity μ K C (fun i x => ENNReal.ofReal ((m i-f x)^2))
-      (fun i => ((measurable_const.sub hf).pow_const 2).ennreal_ofReal) γ hγ
-  have hBA (i j : I) : B i j = A j i := by
-    dsimp [B,A]
-    rw [swapped_destination_lintegral μ K symm (C.cell i) (C.cell j)
-      (C.meas i) (C.meas j) (fun x => ENNReal.ofReal ((f x-m j)^2))
-      (((hf.sub measurable_const).pow_const 2).ennreal_ofReal)]
-    congr 1
-    funext p
-    congr 1
-    ring
-  have hR : R = L := by
-    dsimp [R,L]
-    simp_rw [hBA]
-    exact offdiag_swap A
-  have hbridge : coarseCross μ K C m ≤ 3*(L+actualCross μ K C f+R) := by
-    unfold coarseCross
-    calc
-      _ ≤ ∑ i, ∑ j ∈ Finset.univ.erase i, 3*(A i j+D i j+B i j) :=
-        Finset.sum_le_sum fun i _ => Finset.sum_le_sum fun j _ =>
-          projected_rectangle_three_term μ K C i j f hf m
-      _ = _ := by
-        simp only [L,R,actualCross,D]
-        simp_rw [mul_add, Finset.sum_add_distrib, Finset.mul_sum]
-  rw [hR] at hbridge
-  calc
-    _ ≤ _ := hbridge
-    _ ≤ 3*((γ*withinDeviation μ C f m)+actualCross μ K C f+
-      (γ*withinDeviation μ C f m)) := by gcongr
-    _ = _ := by rw [two_mul]; ac_rfl
-
-#print axioms rectangle_source_lintegral
-#print axioms cross_source_capacity
-#print axioms reflectedRow_probability
-#print axioms reflectedRow_energy
-#print axioms three_point_square
-#print axioms rectangle_three_term
-#print axioms projected_rectangle_three_term
-#print axioms swapped_destination_lintegral
-#print axioms cell_other_union
-#print axioms summed_cross_source_capacity
-#print axioms offdiag_swap
-#print axioms measured_cross_bridge
-end NeoWilsonMeasuredBridge
-
-
-end
-end MassGapArchive.M021
-
-/-! Archive M022: evidence/neo-research-frontiers/physical-ym/mixed-cuts/NeoWilsonMixedCuts.lean
-Original Git blob c8d4cacf6f5b0c043a1e796ab5a6e3733ffd9a76. Redundant imports lifted; source statements/proofs preserved.
-Standalone source is mathematical research or curriculum, not a physical mass-gap certificate. -/
-namespace MassGapArchive.M022
-
-/-!
-Author: Uncle Ted.
-A conditional sufficient criterion for the exact projected-conductance predicate
-from the Wilson reference archive. The good/bad separation estimates are still
-physical obligations; no Yang–Mills gap or continuum construction is claimed.
--/
-open MeasureTheory ProbabilityTheory Finset
-open scoped BigOperators
-noncomputable section
-namespace NeoWilsonMixedCuts
-
-variable {X I : Type*} [MeasurableSpace X] [Fintype I] [DecidableEq I]
-variable {μ : Measure X} [IsProbabilityMeasure μ]
-variable (C : YM.Variance.Cells μ I) (P : I → I → ℝ)
-
-def massSet (S : Finset I) : ℝ := ∑ i ∈ S, C.mass i
-
-def flow (S T : Finset I) : ℝ := ∑ i ∈ S, ∑ j ∈ T, C.mass i * P i j
-
-omit [Fintype I] [DecidableEq I] in
-theorem mass_nonnegative (S : Finset I) : 0 ≤ massSet C S :=
-  Finset.sum_nonneg fun i _ => (C.mass_pos i).le
-
-omit [Fintype I] [DecidableEq I] in
-theorem mass_mono {S T : Finset I} (h : S ⊆ T) : massSet C S ≤ massSet C T := by
-  unfold massSet
-  exact Finset.sum_le_sum_of_subset_of_nonneg h fun i _ _ => (C.mass_pos i).le
-
-omit [Fintype I] [IsProbabilityMeasure μ] in
-theorem mass_split (S G : Finset I) :
-    massSet C (S ∩ G) + massSet C (S \ G) = massSet C S := by
-  unfold massSet
-  have hs : S ∩ G ⊆ S := Finset.inter_subset_left
-  have he : S \ (S ∩ G) = S \ G := by
-    ext i
-    simp only [Finset.mem_sdiff, Finset.mem_inter]
-    tauto
-  have h := Finset.sum_sdiff (f := C.mass) hs
-  rw [he] at h
-  linarith
-
-omit [DecidableEq I] in
-theorem flow_mono_left (hP : C.Reversible P) {S T U : Finset I} (h : S ⊆ T) :
-    flow C P S U ≤ flow C P T U := by
-  unfold flow
-  exact Finset.sum_le_sum_of_subset_of_nonneg h fun i _ _ =>
-    Finset.sum_nonneg fun j _ => mul_nonneg (C.mass_pos i).le (hP.nonneg i j)
-
-omit [DecidableEq I] in
-theorem flow_mono_right (hP : C.Reversible P) {S T U : Finset I} (h : T ⊆ U) :
-    flow C P S T ≤ flow C P S U := by
-  unfold flow
-  apply Finset.sum_le_sum
-  intro i _
-  exact Finset.sum_le_sum_of_subset_of_nonneg h fun j _ _ =>
-    mul_nonneg (C.mass_pos i).le (hP.nonneg i j)
-
-omit [Fintype I] [IsProbabilityMeasure μ] in
-theorem flow_right_split (S G A : Finset I) :
-    flow C P S (G ∩ A) + flow C P S (G \ A) = flow C P S G := by
-  unfold flow
-  rw [← Finset.sum_add_distrib]
-  refine Finset.sum_congr rfl ?_
-  intro i _
-  have hs : G ∩ A ⊆ G := Finset.inter_subset_left
-  have he : G \ (G ∩ A) = G \ A := by
-    ext j
-    simp only [Finset.mem_sdiff, Finset.mem_inter]
-    tauto
-  have h := Finset.sum_sdiff (f := fun j => C.mass i * P i j) hs
-  rw [he] at h
-  linarith
-
-omit [DecidableEq I] in
-theorem incoming_le_mass (hP : C.Reversible P) (S T : Finset I) :
-    flow C P S T ≤ massSet C T := by
-  calc
-    _ ≤ flow C P Finset.univ T := flow_mono_left C P hP (Finset.subset_univ S)
-    _ = _ := by
-      unfold flow massSet
-      rw [Finset.sum_comm]
-      exact Finset.sum_congr rfl fun j _ => C.invariant hP j
-
-theorem escape_minus_incoming (hP : C.Reversible P) (A G : Finset I) {ε : ℝ}
-    (hbad : ∀ i ∈ A \ G, ε ≤ ∑ j ∈ G, P i j) :
-    ε * massSet C (A \ G) - massSet C (A ∩ G) ≤ flow C P A Aᶜ := by
-  have hb : ε * massSet C (A \ G) ≤ flow C P (A \ G) G := by
-    unfold massSet flow
-    rw [Finset.mul_sum]
-    refine Finset.sum_le_sum fun i hi => ?_
-    rw [← Finset.mul_sum, mul_comm ε (C.mass i)]
-    exact mul_le_mul_of_nonneg_left (hbad i hi) (C.mass_pos i).le
-  have hs := flow_right_split C P (A \ G) G A
-  have hi := incoming_le_mass C P hP (A \ G) (G ∩ A)
-  rw [Finset.inter_comm G A] at hi hs
-  have hsub : G \ A ⊆ Aᶜ := by
-    intro j hj
-    exact Finset.mem_compl.mpr (Finset.mem_sdiff.mp hj).2
-  have hmono := (flow_mono_left C P hP (Finset.sdiff_subset : A \ G ⊆ A)).trans
-    (flow_mono_right C P hP (S := A) hsub)
-  linarith
-
-theorem controlled_cut_visible (hP : C.Reversible P) (A G : Finset I) :
-    flow C P (A ∩ G) (G \ A) ≤ flow C P A Aᶜ := by
-  have hsub : G \ A ⊆ Aᶜ := by
-    intro j hj
-    exact Finset.mem_compl.mpr (Finset.mem_sdiff.mp hj).2
-  exact (flow_mono_left C P hP (Finset.inter_subset_left : A ∩ G ⊆ A)).trans
-    (flow_mono_right C P hP (S := A) hsub)
-
-/-- Exact scalar case split. β captures the restriction estimate after the
-    controlled-region mass correction, independent of regulator. -/
-theorem mixed_cut_scalar {g b q ε β : ℝ} (hg : 0 ≤ g) (hb : 0 ≤ b)
-    (hε : 0 < ε) (hβ : 0 < β) (h₁ : ε*b-g ≤ q) (h₂ : β*g ≤ q) :
-    min 1 β * (ε/(2+ε)) * (g+b) ≤ q := by
-  have hden : 0 < 2+ε := by linarith
-  have hfrac : 0 ≤ ε/(2+ε) := div_nonneg hε.le hden.le
-  have hmin : 0 ≤ min 1 β := le_min (by norm_num) hβ.le
-  by_cases hs : g ≤ ε/2*b
-  · have hbound : ε/(2+ε)*(g+b) ≤ ε/2*b := by
-      rw [div_mul_eq_mul_div₀]
-      apply (div_le_iff₀ hden).2
-      nlinarith [mul_le_mul_of_nonneg_left hs hε.le]
-    have hm : min 1 β * (ε/(2+ε)*(g+b)) ≤ ε/(2+ε)*(g+b) := by
-      simpa using mul_le_mul_of_nonneg_right (min_le_left 1 β) (mul_nonneg hfrac (add_nonneg hg hb))
-    calc
-      _ = min 1 β * (ε/(2+ε)*(g+b)) := by ring
-      _ ≤ _ := hm
-      _ ≤ _ := hbound
-      _ ≤ q := by linarith
-  · have hh : ε/(2+ε)*(g+b) ≤ g := by
-      rw [div_mul_eq_mul_div₀]
-      apply (div_le_iff₀ hden).2
-      nlinarith
-    calc
-      _ = min 1 β * (ε/(2+ε)*(g+b)) := by ring
-      _ ≤ min 1 β * g := mul_le_mul_of_nonneg_left hh hmin
-      _ ≤ β*g := mul_le_mul_of_nonneg_right (min_le_right 1 β) hg
-      _ ≤ q := h₂
-
-/-- Two local physical estimates suffice for the exact source finite projected
-    matrix: return out of the bad region, and expansion inside the good region.
-    The good region may vary with the regulator. -/
-theorem two_region_all_cuts (hP : C.Reversible P) (G : Finset I)
-    {δ ε h : ℝ} (hδ₀ : 0 ≤ δ) (hδ : δ < 1/2)
-    (hε : 0 < ε) (hh : 0 < h)
-    (hmass : 1-δ ≤ massSet C G)
-    (hbad : ∀ i ∉ G, ε ≤ ∑ j ∈ G, P i j)
-    (hgood : ∀ S : Finset I, S ⊆ G →
-      h * min (massSet C S) (massSet C G-massSet C S) ≤ flow C P S (G \ S)) :
-    ∀ A : Finset I, 0 < massSet C A → massSet C A ≤ 1/2 →
-      (min 1 (h*(1-2*δ)) * (ε/(2+ε))) * massSet C A ≤ flow C P A Aᶜ := by
-  intro A _ ha
-  let g := massSet C (A ∩ G)
-  let b := massSet C (A \ G)
-  have hg : 0 ≤ g := mass_nonnegative C _
-  have hb : 0 ≤ b := mass_nonnegative C _
-  have hsplit : g+b = massSet C A := mass_split C A G
-  have hghalf : g ≤ 1/2 := by linarith
-  have hfactor : 0 < 1-2*δ := by linarith
-  have hmin : (1-2*δ)*g ≤ min g (massSet C G-g) := by
-    apply le_min
-    · nlinarith [mul_nonneg hδ₀ hg]
-    · nlinarith [mul_nonneg hδ₀ (sub_nonneg.mpr hghalf)]
-  have hhgood := hgood (A ∩ G) Finset.inter_subset_right
-  have he : G \ (A ∩ G) = G \ A := by
-    ext j
-    simp only [Finset.mem_sdiff, Finset.mem_inter]
-    tauto
-  rw [he] at hhgood
-  have h₂ : (h*(1-2*δ))*g ≤ flow C P A Aᶜ := by
-    calc
-      _ = h*((1-2*δ)*g) := by ring
-      _ ≤ h*min g (massSet C G-g) := mul_le_mul_of_nonneg_left hmin hh.le
-      _ ≤ flow C P (A ∩ G) (G \ A) := hhgood
-      _ ≤ _ := controlled_cut_visible C P hP A G
-  have h₁ : ε*b-g ≤ flow C P A Aᶜ := escape_minus_incoming C P hP A G
-    (fun i hi => hbad i (Finset.mem_sdiff.mp hi).2)
-  rw [← hsplit]
-  exact mixed_cut_scalar hg hb hε (mul_pos hh hfactor) h₁ h₂
-
-/-- Conclusion is the archive's genuine ProjectedConductance, not a replacement
-    finite exercise. Still conditional on missing Wilson estimates. -/
-theorem exact_projected_conductance (K : Kernel X X) [IsMarkovKernel K]
-    (symm : (μ ⊗ₘ K).map Prod.swap = μ ⊗ₘ K) (G : Finset I)
-    {δ ε h : ℝ} (hδ₀ : 0 ≤ δ) (hδ : δ < 1/2)
-    (hε : 0 < ε) (hh : 0 < h)
-    (hmass : 1-δ ≤ massSet C G)
-    (hbad : ∀ i ∉ G, ε ≤ ∑ j ∈ G, C.projected K i j)
-    (hgood : ∀ S : Finset I, S ⊆ G →
-      h * min (massSet C S) (massSet C G-massSet C S) ≤ flow C (C.projected K) S (G \ S)) :
-    C.ProjectedConductance K (min 1 (h*(1-2*δ)) * (ε/(2+ε))) := by
-  rw [C.projectedConductance_iff K]
-  exact two_region_all_cuts C (C.projected K) (C.projected_reversible K symm)
-    G hδ₀ hδ hε hh hmass hbad hgood
-
-/-- Uniform conclusion across the actual regulator-dependent Wilson slice
-family once the SAME positive physical estimates have been established. -/
-theorem uniform_exact_projected_conductance
-    {A : Type*} {Y Cell : A → Type*} [∀ a, MeasurableSpace (Y a)]
-    [∀ a, Fintype (Cell a)] [∀ a, DecidableEq (Cell a)]
-    (ν : ∀ a, Measure (Y a)) [∀ a, IsProbabilityMeasure (ν a)]
-    (D : ∀ a, YM.Variance.Cells (ν a) (Cell a))
-    (K : ∀ a, Kernel (Y a) (Y a)) [∀ a, IsMarkovKernel (K a)]
-    (symm : ∀ a, (ν a ⊗ₘ K a).map Prod.swap = ν a ⊗ₘ K a)
-    (G : ∀ a, Finset (Cell a))
-    {δ ε h : ℝ} (hδ₀ : 0 ≤ δ) (hδ : δ < 1/2)
-    (hε : 0 < ε) (hh : 0 < h)
-    (hmass : ∀ a, 1-δ ≤ massSet (D a) (G a))
-    (hbad : ∀ a i, i ∉ G a → ε ≤ ∑ j ∈ G a, (D a).projected (K a) i j)
-    (hgood : ∀ a (S : Finset (Cell a)), S ⊆ G a →
-      h * min (massSet (D a) S) (massSet (D a) (G a)-massSet (D a) S) ≤
-        flow (D a) ((D a).projected (K a)) S (G a \ S)) :
-    ∃ c : ℝ, 0 < c ∧ ∀ a, (D a).ProjectedConductance (K a) c := by
-  have hfactor : 0 < 1-2*δ := by linarith
-  have hden : 0 < 2+ε := by linarith
-  refine ⟨min 1 (h*(1-2*δ)) * (ε/(2+ε)),
-    mul_pos (lt_min (by norm_num) (mul_pos hh hfactor)) (div_pos hε hden), ?_⟩
-  intro a
-  exact exact_projected_conductance (D a) (K a) (symm a) (G a)
-    hδ₀ hδ hε hh (hmass a) (hbad a) (hgood a)
-
-omit [DecidableEq I] [IsProbabilityMeasure μ] in
-/-- Reverse flow equality for the source's actual reversible matrix. -/
-theorem flow_symmetric (hP : C.Reversible P) (S T : Finset I) :
-    flow C P S T = flow C P T S := by
-  unfold flow
-  rw [Finset.sum_comm]
-  exact Finset.sum_congr rfl fun j _ => Finset.sum_congr rfl fun i _ => hP.balance i j
-
-/-- Distinct incoming origin sets consume the same column capacity. -/
-theorem incoming_disjoint_capacity (hP : C.Reversible P) (S T U : Finset I)
-    (hd : Disjoint S T) :
-    flow C P S U + flow C P T U ≤ massSet C U := by
-  have hsum : flow C P (S ∪ T) U = flow C P S U + flow C P T U := by
-    unfold flow
-    exact Finset.sum_union hd
-  rw [← hsum]
-  exact incoming_le_mass C P hP _ _
-
-/-- The controlled and large-field contributions both escape through the
-    same complement; use reversibility to charge the controlled crossing
-    to incoming capacity. -/
-theorem capacity_cut_bound (hP : C.Reversible P) (A G : Finset I) {ε : ℝ}
-    (hbad : ∀ i ∈ A \ G, ε ≤ ∑ j ∈ G, P i j) :
-    ε * massSet C (A \ G) - massSet C (A ∩ G) +
-      2 * flow C P (A ∩ G) (G \ A) ≤ flow C P A Aᶜ := by
-  have hb : ε * massSet C (A \ G) ≤ flow C P (A \ G) G := by
-    unfold massSet flow
-    rw [Finset.mul_sum]
-    refine Finset.sum_le_sum fun i hi => ?_
-    rw [← Finset.mul_sum, mul_comm ε (C.mass i)]
-    exact mul_le_mul_of_nonneg_left (hbad i hi) (C.mass_pos i).le
-  have hsplit := flow_right_split C P (A \ G) G A
-  rw [Finset.inter_comm G A] at hsplit
-  have hd : Disjoint (A \ G) (G \ A) :=
-    Finset.disjoint_left.mpr fun i hi hj => (Finset.mem_sdiff.mp hi).2 (Finset.mem_sdiff.mp hj).1
-  have hcap := incoming_disjoint_capacity C P hP (A \ G) (G \ A) (A ∩ G) hd
-  rw [flow_symmetric C P hP (G \ A) (A ∩ G)] at hcap
-  have hleft : flow C P (A ∩ G) (G \ A) + flow C P (A \ G) (G \ A) =
-      flow C P A (G \ A) := by
-    unfold flow
-    exact Finset.sum_inter_add_sum_sdiff A G _
-  have hsub : G \ A ⊆ Aᶜ := by
-    intro j hj
-    exact Finset.mem_compl.mpr (Finset.mem_sdiff.mp hj).2
-  have hmono := flow_mono_right C P hP (S := A) hsub
-  linarith
-
-/-- Stronger scalar estimate from both capacity inequalities. -/
-theorem sharp_capacity_scalar {g b q ε α : ℝ}
-    (hg : 0 ≤ g) (hb : 0 ≤ b) (hε : 0 < ε)
-    (hα : 0 < α) (hα1 : α ≤ 1)
-    (h₁ : α*g ≤ q) (h₂ : ε*b-g+2*α*g ≤ q) :
-    min ε (α*ε/(1+ε-α)) * (g+b) ≤ q := by
-  have hden : 0 < 1+ε-α := by linarith
-  have hmass : 0 ≤ g+b := add_nonneg hg hb
-  by_cases hd : 0 ≤ 1+ε-2*α
-  · have hA := mul_le_mul_of_nonneg_left h₁ hd
-    have hB := mul_le_mul_of_nonneg_left h₂ hα.le
-    have hh : (α*ε/(1+ε-α))*(g+b) ≤ q := by
-      rw [div_mul_eq_mul_div₀]
-      apply (div_le_iff₀ hden).2
-      nlinarith
-    exact (mul_le_mul_of_nonneg_right (min_le_right _ _) hmass).trans hh
-  · have hh : ε*(g+b) ≤ q := by
-      have hlt : 1+ε-2*α < 0 := lt_of_not_ge hd
-      have hneg : 0 ≤ -(1+ε-2*α) := by linarith
-      nlinarith [mul_nonneg hneg hg]
-    exact (mul_le_mul_of_nonneg_right (min_le_left _ _) hmass).trans hh
-
-/-- Sharper projected-conductance criterion using the same missing physical
-    estimates, with α≤1 (can always weaken the good constant to ≤1). -/
-theorem sharp_exact_projected_conductance (K : Kernel X X) [IsMarkovKernel K]
-    (symm : (μ ⊗ₘ K).map Prod.swap = μ ⊗ₘ K) (G : Finset I)
-    {δ ε h : ℝ} (hδ₀ : 0 ≤ δ) (hδ : δ < 1/2)
-    (hε : 0 < ε) (hh : 0 < h) (hα1 : h*(1-2*δ) ≤ 1)
-    (hmass : 1-δ ≤ massSet C G)
-    (hbad : ∀ i ∉ G, ε ≤ ∑ j ∈ G, C.projected K i j)
-    (hgood : ∀ S : Finset I, S ⊆ G →
-      h * min (massSet C S) (massSet C G-massSet C S) ≤ flow C (C.projected K) S (G \ S)) :
-    C.ProjectedConductance K
-      (min ε ((h*(1-2*δ))*ε/(1+ε-h*(1-2*δ)))) := by
-  rw [C.projectedConductance_iff K]
-  intro A _ ha
-  let P := C.projected K
-  let g := massSet C (A ∩ G)
-  let b := massSet C (A \ G)
-  let α := h*(1-2*δ)
-  have hP : C.Reversible P := C.projected_reversible K symm
-  have hg : 0 ≤ g := mass_nonnegative C _
-  have hb : 0 ≤ b := mass_nonnegative C _
-  have hsplit : g+b = massSet C A := mass_split C A G
-  have hamass : massSet C A ≤ 1/2 := ha
-  have hghalf : g ≤ 1/2 := by linarith
-  have hfactor : 0 < 1-2*δ := by linarith
-  have hmin : (1-2*δ)*g ≤ min g (massSet C G-g) := by
-    apply le_min
-    · nlinarith [mul_nonneg hδ₀ hg]
-    · nlinarith [mul_nonneg hδ₀ (sub_nonneg.mpr hghalf)]
-  have hhgood := hgood (A ∩ G) Finset.inter_subset_right
-  have he : G \ (A ∩ G) = G \ A := by
-    ext j
-    simp only [Finset.mem_sdiff, Finset.mem_inter]
-    tauto
-  rw [he] at hhgood
-  have hcontrol : α*g ≤ flow C P (A ∩ G) (G \ A) := by
-    calc
-      _ = h*((1-2*δ)*g) := by dsimp [α]; ring
-      _ ≤ h*min g (massSet C G-g) := mul_le_mul_of_nonneg_left hmin hh.le
-      _ ≤ _ := hhgood
-  have h₁ := hcontrol.trans (controlled_cut_visible C P hP A G)
-  have hcap : ε*b-g+2*flow C P (A ∩ G) (G \ A) ≤ flow C P A Aᶜ :=
-    capacity_cut_bound C P hP A G (fun i hi => hbad i (Finset.mem_sdiff.mp hi).2)
-  have h₂ : ε*b-g+2*α*g ≤ flow C P A Aᶜ := by linarith
-  have hs := sharp_capacity_scalar hg hb hε (mul_pos hh hfactor) hα1 h₁ h₂
-  rw [hsplit] at hs
-  exact hs
-
-/-- Positive sharpened constant, common to every admissible cutoff. -/
-theorem sharp_rate_positive {δ ε h : ℝ} (hδ : δ < 1/2) (hε : 0 < ε)
-    (hh : 0 < h) (hα1 : h*(1-2*δ) ≤ 1) :
-    0 < min ε ((h*(1-2*δ))*ε/(1+ε-h*(1-2*δ))) := by
-  have hfactor : 0 < 1-2*δ := by linarith
-  have hden : 0 < 1+ε-h*(1-2*δ) := by linarith
-  exact lt_min hε (div_pos (mul_pos (mul_pos hh hfactor) hε) hden)
-
-/-- Uniform stronger bound using the exact original projected-conductance
-predicate. This conditional theorem still requires actual Wilson data. -/
-theorem uniform_sharp_exact_projected_conductance
-    {A : Type*} {Y Cell : A → Type*} [∀ a, MeasurableSpace (Y a)]
-    [∀ a, Fintype (Cell a)] [∀ a, DecidableEq (Cell a)]
-    (ν : ∀ a, Measure (Y a)) [∀ a, IsProbabilityMeasure (ν a)]
-    (D : ∀ a, YM.Variance.Cells (ν a) (Cell a))
-    (K : ∀ a, Kernel (Y a) (Y a)) [∀ a, IsMarkovKernel (K a)]
-    (symm : ∀ a, (ν a ⊗ₘ K a).map Prod.swap = ν a ⊗ₘ K a)
-    (G : ∀ a, Finset (Cell a))
-    {δ ε h : ℝ} (hδ₀ : 0 ≤ δ) (hδ : δ < 1/2)
-    (hε : 0 < ε) (hh : 0 < h) (hα1 : h*(1-2*δ) ≤ 1)
-    (hmass : ∀ a, 1-δ ≤ massSet (D a) (G a))
-    (hbad : ∀ a i, i ∉ G a → ε ≤ ∑ j ∈ G a, (D a).projected (K a) i j)
-    (hgood : ∀ a (S : Finset (Cell a)), S ⊆ G a →
-      h * min (massSet (D a) S) (massSet (D a) (G a)-massSet (D a) S) ≤
-        flow (D a) ((D a).projected (K a)) S (G a \ S)) :
-    ∃ c : ℝ, 0 < c ∧ ∀ a, (D a).ProjectedConductance (K a) c := by
-  refine ⟨min ε ((h*(1-2*δ))*ε/(1+ε-h*(1-2*δ))),
-    sharp_rate_positive hδ hε hh hα1, ?_⟩
-  intro a
-  exact sharp_exact_projected_conductance (D a) (K a) (symm a) (G a)
-    hδ₀ hδ hε hh hα1 (hmass a) (hbad a) (hgood a)
-
-#print axioms mass_nonnegative
-#print axioms mass_mono
-#print axioms mass_split
-#print axioms flow_mono_left
-#print axioms flow_mono_right
-#print axioms flow_right_split
-#print axioms incoming_le_mass
-#print axioms controlled_cut_visible
-#print axioms flow_symmetric
-#print axioms incoming_disjoint_capacity
-#print axioms escape_minus_incoming
-#print axioms mixed_cut_scalar
-#print axioms two_region_all_cuts
-#print axioms exact_projected_conductance
-#print axioms uniform_exact_projected_conductance
-#print axioms capacity_cut_bound
-#print axioms sharp_capacity_scalar
-#print axioms sharp_exact_projected_conductance
-#print axioms sharp_rate_positive
-#print axioms uniform_sharp_exact_projected_conductance
-end NeoWilsonMixedCuts
-
-
-end
-end MassGapArchive.M022
-
-/-! Archive M023: evidence/neo-research-frontiers/physical-ym/reference-replay/NeoWilsonReferenceFrontier.lean
-Original Git blob 246fddcf531c1a5f1074d033a44256f688c51e86. Redundant imports lifted; source statements/proofs preserved.
-Standalone source is mathematical research or curriculum, not a physical mass-gap certificate. -/
-namespace MassGapArchive.M023
-
-/-!
-Author: Uncle Ted.
-Statement interface, using actual reconstructed source definitions from the
-Shabir–Gunara–Faizal conditional archive v1.0.0 (arXiv:2612.30552).
-The tuned physical Wilson inputs and uniform estimate are NOT asserted here.
--/
-open MeasureTheory ProbabilityTheory
-namespace NeoWilsonReferenceFrontier
-
-variable {A : Type*} {X Cell : A → Type*} [∀ a, MeasurableSpace (X a)]
-
-/-- Uniform crossing bound on the genuine source predicate, across all
-admissible volume/cutoff indices. The real Wilson measures and kernels
-must be supplied by the physical construction. This is an open obligation. -/
-def UniformWilsonProjectedConductance
-    (μ : ∀ a, Measure (X a))
-    (C : ∀ a, YM.Variance.Cells (μ a) (Cell a))
-    (K : ∀ a, Kernel (X a) (X a)) : Prop :=
-  ∃ c : ℝ, 0 < c ∧ ∀ a, (C a).ProjectedConductance (K a) c
-
-#check UniformWilsonProjectedConductance
-#check YM.Variance.Cells.projectedConductance_iff
-#check YM.Doob.transition_edge
-#print axioms YM.Variance.Cells.projectedConductance_iff
-#print axioms YM.Doob.transition_edge
-
-end NeoWilsonReferenceFrontier
-
-end MassGapArchive.M023
-
-/-! Archive M024: evidence/neo-research-frontiers/physical-ym/reflected-restriction/NeoWilsonReflection.lean
-Original Git blob c779cdee8300fcc22b0d79ef9c5e503bbb45c0aa. Redundant imports lifted; source statements/proofs preserved.
-Standalone source is mathematical research or curriculum, not a physical mass-gap certificate. -/
-namespace MassGapArchive.M024
-
-/-!
-Author: Uncle Ted.
-Actual reflected restriction of the original reversible edge law.
-Holding exits is diagonal and produces no new within-cell motion.
-No physical within-cell Poincare inequality is asserted.
--/
-open MeasureTheory ProbabilityTheory Set
-open scoped ENNReal ProbabilityTheory
-noncomputable section
-namespace NeoWilsonReflection
-
-variable {X : Type*} [MeasurableSpace X]
-variable (μ : Measure X) [IsProbabilityMeasure μ]
-variable (K : Kernel X X) [IsMarkovKernel K]
-variable (S : Set X) (hS : MeasurableSet S)
-
-/-- Measurable kernel with actual restricted row plus a hold atom. -/
-def reflectedKernel : Kernel X X where
-  toFun x := (K x).restrict S + K x Sᶜ • Measure.dirac x
-  measurable' := by
-    refine Measure.measurable_of_measurable_coe _ fun T hT => ?_
-    simp_rw [add_apply, Measure.restrict_apply hT, smul_apply, smul_eq_mul, Measure.dirac_apply' _ hT]
-    exact (K.measurable_coe (hT.inter hS)).add ((K.measurable_coe hS.compl).mul
-      (measurable_const.indicator hT))
-
-omit [IsMarkovKernel K] in
-theorem reflected_apply (x : X) :
-    reflectedKernel K S hS x = (K x).restrict S + K x Sᶜ • Measure.dirac x := rfl
-
-instance reflected_markov : IsMarkovKernel (reflectedKernel K S hS) := by
-  constructor
-  intro x
-  constructor
-  rw [reflected_apply, add_apply, Measure.restrict_apply_univ, smul_apply]
-  simp only [Measure.dirac_apply_of_mem (mem_univ x), smul_eq_mul, mul_one]
-  exact (measure_add_measure_compl hS).trans measure_univ
-
-/-- Restricted joint law is original joint law on S×S plus a diagonal hold
-    contribution. On rectangles this is exact, including rare cells. -/
-theorem reflected_joint_rectangle (A B : Set X)
-    (hA : MeasurableSet A) (hB : MeasurableSet B) :
-    (μ.restrict S ⊗ₘ reflectedKernel K S hS) (A ×ˢ B) =
-      (μ ⊗ₘ K) ((A ∩ S) ×ˢ (B ∩ S)) +
-        ∫⁻ x in B ∩ (A ∩ S), K x Sᶜ ∂μ := by
-  rw [Measure.compProd_apply_prod hA hB, Measure.restrict_restrict hA]
-  simp_rw [reflected_apply, add_apply, Measure.restrict_apply hB, smul_apply, smul_eq_mul]
-  rw [lintegral_add_left (K.measurable_coe (hB.inter hS)),
-    ← Measure.compProd_apply_prod (hA.inter hS) (hB.inter hS)]
-  congr 1
-  have he : (fun x => K x Sᶜ * Measure.dirac x B) =
-      B.indicator (fun x => K x Sᶜ) := by
-    funext x
-    by_cases hx : x ∈ B <;> simp [Measure.dirac_apply' _ hB,hx,indicator]
-  rw [he, lintegral_indicator hB, Measure.restrict_restrict hB]
-
-/-- Reversibility is inherited by the exact reflected kernel with respect
-    to the unnormalized stationary restriction. -/
-theorem reflected_joint_symmetric
-    (symm : (μ ⊗ₘ K).map Prod.swap = μ ⊗ₘ K) :
-    ((μ.restrict S) ⊗ₘ reflectedKernel K S hS).map Prod.swap =
-       (μ.restrict S) ⊗ₘ reflectedKernel K S hS := by
-  apply Measure.ext_prod
-  intro A B hA hB
-  rw [Measure.map_apply measurable_swap (hA.prod hB)]
-  have swapAB : Prod.swap ⁻¹' (A ×ˢ B) = B ×ˢ A := by
-    ext p
-    simp [and_comm]
-  rw [swapAB, reflected_joint_rectangle μ K S hS B A hB hA,
-    reflected_joint_rectangle μ K S hS A B hA hB]
-  have h := congrArg (fun M : Measure (X × X) => M ((A ∩ S) ×ˢ (B ∩ S))) symm
-  rw [Measure.map_apply measurable_swap ((hA.inter hS).prod (hB.inter hS))] at h
-  have he : Prod.swap ⁻¹' ((A ∩ S) ×ˢ (B ∩ S)) = (B ∩ S) ×ˢ (A ∩ S) := by
-    ext p
-    simp [and_comm]
-  rw [he] at h
-  have hs : A ∩ (B ∩ S) = B ∩ (A ∩ S) := by
-    ext x
-    simp only [mem_inter_iff]
-    tauto
-  rw [h, hs]
-
-/-- Normalize the source restricted law; reversibility is not lost. -/
-theorem reflected_conditional_symmetric
-    (symm : (μ ⊗ₘ K).map Prod.swap = μ ⊗ₘ K) :
-    ((ProbabilityTheory.cond μ S) ⊗ₘ reflectedKernel K S hS).map Prod.swap =
-      (ProbabilityTheory.cond μ S) ⊗ₘ reflectedKernel K S hS := by
-  unfold ProbabilityTheory.cond
-  rw [Measure.compProd_smul_left, Measure.map_smul _ measurable_swap.aemeasurable, reflected_joint_symmetric μ K S hS symm]
-
-/-- Expressed on the actual archive conditional cell measure. -/
-theorem reflected_actual_cell_symmetric
-    {I : Type*} [Fintype I] (C : YM.Variance.Cells μ I) (i : I)
-    (symm : (μ ⊗ₘ K).map Prod.swap = μ ⊗ₘ K) :
-    ((C.law i) ⊗ₘ reflectedKernel K (C.cell i) (C.meas i)).map Prod.swap =
-      C.law i ⊗ₘ reflectedKernel K (C.cell i) (C.meas i) :=
-  reflected_conditional_symmetric μ K (C.cell i) (C.meas i) symm
-
-/-- Actual conditional stationary second marginal. -/
-theorem reflected_actual_cell_stationary
-    {I : Type*} [Fintype I] (C : YM.Variance.Cells μ I) (i : I)
-    (symm : (μ ⊗ₘ K).map Prod.swap = μ ⊗ₘ K) :
-    ((C.law i) ⊗ₘ reflectedKernel K (C.cell i) (C.meas i)).snd = C.law i := by
-  have h := congrArg Measure.fst (reflected_actual_cell_symmetric μ K C i symm)
-  rw [Measure.fst_map_swap, Measure.fst_compProd] at h
-  exact h
-
-#print axioms reflected_apply
-#print axioms reflected_joint_rectangle
-#print axioms reflected_joint_symmetric
-#print axioms reflected_conditional_symmetric
-#print axioms reflected_actual_cell_symmetric
-#print axioms reflected_actual_cell_stationary
-end NeoWilsonReflection
-
-
-end
-end MassGapArchive.M024
-
+/-! PORTABILITY ARCHIVE M020: source requires an external restored reference module unavailable in standard Mathlib. Entire prior source is retained below, inactive. Its previously proven local-reference statements are not removed from the research provenance or asserted as Mathlib-only theorems. -/
+-- /-! Archive M020: evidence/neo-research-frontiers/physical-ym/doob-escape/NeoWilsonDoobEscape.lean
+-- Original Git blob c412b04f6e5bb7e6b2147e382b136bb6ba1ffa85. Redundant imports lifted; source statements/proofs preserved.
+-- Standalone source is mathematical research or curriculum, not a physical mass-gap certificate. -/
+-- namespace MassGapArchive.M020
+-- 
+-- /-!
+-- Author: Uncle Ted.
+-- Actual archived Wilson reference Doob row and projected-cell escape formula.
+-- The missing physical lower bound is left explicit; these are conditional
+-- deductions on the original kernel, not a synthetic replacement.
+-- -/
+-- open MeasureTheory ProbabilityTheory Set Filter
+-- open scoped ProbabilityTheory ENNReal BigOperators
+-- noncomputable section
+-- namespace NeoWilsonDoobEscape
+-- 
+-- section Projected
+-- variable {X I : Type*} [MeasurableSpace X] [Fintype I] [DecidableEq I]
+-- variable {π : Measure X} [IsProbabilityMeasure π]
+-- variable (C : YM.Variance.Cells π I) (K : Kernel X X) [IsMarkovKernel K]
+-- 
+-- /-- Actual set of configurations belonging to selected matching cells. -/
+-- def cellUnion (G : Finset I) : Set X := C.label ⁻¹' (G : Set I)
+-- 
+-- omit [Fintype I] [DecidableEq I] [IsProbabilityMeasure π] in
+-- theorem cellUnion_measurable (G : Finset I) : MeasurableSet (cellUnion C G) := by
+--   unfold cellUnion
+--   rw [C.label_preimage]
+--   exact G.measurableSet_biUnion fun i _ => C.meas i
+-- 
+-- omit [Fintype I] [DecidableEq I] in
+-- /-- Exact archive projected mass-flow formula with no division by a point mass. -/
+-- theorem projected_row_mass (i : I) (G : Finset I) :
+--     C.mass i * (∑ j ∈ G, C.projected K i j) =
+--       (π ⊗ₘ K).real (C.cell i ×ˢ cellUnion C G) := by
+--   have h := C.union_flow K ({i} : Finset I) G
+--   simp only [Finset.coe_singleton, C.label_fiber, Finset.sum_singleton, ← Finset.mul_sum] at h
+--   exact h.symm
+-- 
+-- omit [Fintype I] [DecidableEq I] in
+-- /-- Disintegrate the true edge law over the positive-mass conditioning cell. -/
+-- theorem projected_row_disintegration (i : I) (G : Finset I) :
+--     (∑ j ∈ G, C.projected K i j) =
+--       (∫⁻ x in C.cell i, K x (cellUnion C G) ∂π).toReal / C.mass i := by
+--   have h := projected_row_mass C K i G
+--   unfold Measure.real at h
+--   rw [Measure.compProd_apply_prod (C.meas i) (cellUnion_measurable C G)] at h
+--   apply (eq_div_iff (C.mass_pos i).ne').2
+--   linarith [mul_comm (C.mass i) (∑ j ∈ G, C.projected K i j)]
+-- 
+-- omit [Fintype I] [DecidableEq I] in
+-- /-- The weakest convenient input is the conditional integrated row bound;
+--     no lower bound on individual fine states is necessary. -/
+-- theorem projected_escape_of_integrated_bound (i : I) (G : Finset I) {ε : ℝ}
+--     (hε : 0 ≤ ε)
+--     (h : ENNReal.ofReal ε * π (C.cell i) ≤
+--       ∫⁻ x in C.cell i, K x (cellUnion C G) ∂π) :
+--     ε ≤ ∑ j ∈ G, C.projected K i j := by
+--   rw [← Measure.compProd_apply_prod (C.meas i) (cellUnion_measurable C G)] at h
+--   have hr := ENNReal.toReal_mono (measure_ne_top (π ⊗ₘ K) _) h
+--   rw [ENNReal.toReal_mul, ENNReal.toReal_ofReal hε] at hr
+--   change ε * C.mass i ≤ (π ⊗ₘ K).real (C.cell i ×ˢ cellUnion C G) at hr
+--   rw [← projected_row_mass C K i G] at hr
+--   exact le_of_mul_le_mul_right (by simpa [mul_comm] using hr) (C.mass_pos i)
+-- 
+-- omit [Fintype I] [DecidableEq I] in
+-- theorem projected_escape_of_ae_bound (i : I) (G : Finset I) {ε : ℝ}
+--     (hε : 0 ≤ ε)
+--     (h : ∀ᵐ x ∂π.restrict (C.cell i), ENNReal.ofReal ε ≤ K x (cellUnion C G)) :
+--     ε ≤ ∑ j ∈ G, C.projected K i j := by
+--   apply projected_escape_of_integrated_bound C K i G hε
+--   calc
+--     _ = ∫⁻ _ in C.cell i, ENNReal.ofReal ε ∂π := by rw [lintegral_const, Measure.restrict_apply_univ]
+--     _ ≤ _ := lintegral_mono_ae h
+-- 
+-- end Projected
+-- 
+-- section Doob
+-- variable {X I : Type*} [MeasurableSpace X] [Fintype I] [DecidableEq I]
+-- variable (μ : Measure X) [IsProbabilityMeasure μ]
+-- variable (Ω : X → ℝ) (k : X × X → ℝ)
+-- variable (hΩ : Measurable Ω) (hk : Measurable k)
+-- variable [IsProbabilityMeasure (YM.Doob.law μ Ω)]
+-- 
+-- /-- Actual destination-ground-state-weighted Wilson row measure. -/
+-- def weightedRow (x : X) (D : Set X) : ℝ≥0∞ :=
+--   ∫⁻ y in D, ENNReal.ofReal (Ω y * k (x,y)) ∂μ
+-- 
+-- omit [IsProbabilityMeasure μ] [IsProbabilityMeasure (YM.Doob.law μ Ω)] in
+-- include hΩ hk in
+-- /-- The source-state Ω(x) cancels in ratios within a row. The destination
+--     Ω(y) remains, so gauge invariance/strict positivity alone is insufficient. -/
+-- theorem doob_weighted_row_identity (x : X) (D : Set X) (hx : 0 < Ω x) :
+--     (∫⁻ y in D, YM.Doob.transitionDensity Ω k x y ∂μ) =
+--       ENNReal.ofReal (1 / Ω x) * weightedRow μ Ω k x D := by
+--   have hm : Measurable (fun y => ENNReal.ofReal (Ω y * k (x,y))) :=
+--     (hΩ.mul (hk.comp measurable_prodMk_left)).ennreal_ofReal
+--   unfold weightedRow
+--   rw [← lintegral_const_mul _ hm]
+--   apply lintegral_congr
+--   intro y
+--   rw [YM.Doob.transitionDensity, ← ENNReal.ofReal_mul (by positivity : 0 ≤ 1 / Ω x)]
+--   congr 1
+--   ring
+-- 
+-- omit [IsProbabilityMeasure μ] [IsProbabilityMeasure (YM.Doob.law μ Ω)] in
+-- include hΩ hk in
+-- /-- A destination-weighted relative-row lower bound implies the original
+--     Doob row probability lower bound, with source amplitude cancelled. -/
+-- theorem doob_escape_of_relative_weighted_row (x : X) (D : Set X) (hx : 0 < Ω x)
+--     (hnorm : (∫⁻ y, YM.Doob.transitionDensity Ω k x y ∂μ) = 1)
+--     (e : ℝ≥0∞)
+--     (hrel : e * weightedRow μ Ω k x Set.univ ≤ weightedRow μ Ω k x D) :
+--     e ≤ ∫⁻ y in D, YM.Doob.transitionDensity Ω k x y ∂μ := by
+--   have htot := doob_weighted_row_identity μ Ω k hΩ hk x Set.univ hx
+--   rw [Measure.restrict_univ, hnorm] at htot
+--   calc
+--     e = e * 1 := by simp
+--     _ = e * (ENNReal.ofReal (1 / Ω x) * weightedRow μ Ω k x Set.univ) := by rw [← htot]
+--     _ = ENNReal.ofReal (1 / Ω x) * (e * weightedRow μ Ω k x Set.univ) := by ac_rfl
+--     _ ≤ ENNReal.ofReal (1 / Ω x) * weightedRow μ Ω k x D := by gcongr
+--     _ = _ := (doob_weighted_row_identity μ Ω k hΩ hk x D hx).symm
+-- 
+-- variable (rows : ∀ᵐ x ∂μ, (∫⁻ y, YM.Doob.transitionDensity Ω k x y ∂μ) = 1)
+-- variable (pos : ∀ᵐ x ∂μ, 0 < Ω x)
+-- variable (C : YM.Variance.Cells (YM.Doob.law μ Ω) I)
+-- 
+-- omit [Fintype I] [DecidableEq I] in
+-- include rows pos in
+-- /-- Exact source Doob edge density / stationary cell mass ratio. -/
+-- theorem projected_doob_edge_ratio (i : I) (G : Finset I) :
+--     (∑ j ∈ G, C.projected (YM.Doob.transition μ Ω k hΩ hk) i j) =
+--       (((μ.prod μ).withDensity (YM.Doob.edgeDensity Ω k)).real
+--         (C.cell i ×ˢ cellUnion C G)) / C.mass i := by
+--   have h := projected_row_mass C (YM.Doob.transition μ Ω k hΩ hk) i G
+--   rw [YM.Doob.transition_edge μ Ω k hΩ hk rows pos] at h
+--   apply (eq_div_iff (C.mass_pos i).ne').2
+--   linarith [mul_comm (C.mass i) (∑ j ∈ G, C.projected (YM.Doob.transition μ Ω k hΩ hk) i j)]
+-- 
+-- omit [Fintype I] [DecidableEq I] in
+-- include rows in
+-- /-- Actual cell-averaged Doob row: the fallback rows are a.e. irrelevant
+--     under the vacuum law because it is absolutely continuous to base Haar. -/
+-- theorem projected_doob_disintegration (i : I) (G : Finset I) :
+--     (∑ j ∈ G, C.projected (YM.Doob.transition μ Ω k hΩ hk) i j) =
+--       (∫⁻ x in C.cell i, ∫⁻ y in cellUnion C G,
+--         YM.Doob.transitionDensity Ω k x y ∂μ ∂YM.Doob.law μ Ω).toReal / C.mass i := by
+--   rw [projected_row_disintegration C (YM.Doob.transition μ Ω k hΩ hk) i G]
+--   congr 2
+--   apply lintegral_congr_ae
+--   have h := (YM.Doob.law_ac μ Ω).ae_le (YM.Doob.transition_ae μ Ω k hΩ hk rows)
+--   filter_upwards [ae_restrict_of_ae h] with x hx
+--   rw [hx, withDensity_apply _ (cellUnion_measurable C G)]
+-- 
+-- omit [Fintype I] [DecidableEq I] in
+-- include rows pos in
+-- /-- Physical sufficient condition as an actual source row inequality,
+--     allowing any regulator-dependent good-cell set G. -/
+-- theorem projected_doob_escape_of_relative_rows (i : I) (G : Finset I) {ε : ℝ}
+--     (hε : 0 ≤ ε)
+--     (hrel : ∀ᵐ x ∂(YM.Doob.law μ Ω).restrict (C.cell i),
+--       ENNReal.ofReal ε * weightedRow μ Ω k x Set.univ ≤
+--         weightedRow μ Ω k x (cellUnion C G)) :
+--     ε ≤ ∑ j ∈ G, C.projected (YM.Doob.transition μ Ω k hΩ hk) i j := by
+--   apply projected_escape_of_ae_bound C (YM.Doob.transition μ Ω k hΩ hk) i G hε
+--   have hrow := (YM.Doob.law_ac μ Ω).ae_le rows
+--   have hpos := (YM.Doob.law_ac μ Ω).ae_le pos
+--   have hae := (YM.Doob.law_ac μ Ω).ae_le (YM.Doob.transition_ae μ Ω k hΩ hk rows)
+--   filter_upwards [ae_restrict_of_ae hrow, ae_restrict_of_ae hpos, ae_restrict_of_ae hae, hrel]
+--     with x hn hp ht hr
+--   rw [ht, withDensity_apply _ (cellUnion_measurable C G)]
+--   exact doob_escape_of_relative_weighted_row μ Ω k hΩ hk x (cellUnion C G) hp hn _ hr
+-- 
+-- end Doob
+-- 
+-- section DefectThreshold
+-- variable {I : Type*} [Fintype I] [DecidableEq I]
+-- 
+-- /-- Cells with bounded nonnegative defect fraction; not the vanishingly rare
+--     event that every plaquette is good. -/
+-- def goodCells (d : I → ℝ) (s : ℝ) : Finset I :=
+--   Finset.univ.filter fun j => d j ≤ s
+-- 
+-- /-- Finite probability Markov inequality in the actual cell weights. -/
+-- theorem defect_threshold_mass (w d : I → ℝ) (s u : ℝ)
+--     (hw : ∀ j, 0 ≤ w j) (hn : ∑ j, w j = 1)
+--     (hd : ∀ j, 0 ≤ d j) (hs : 0 < s)
+--     (hu : ∑ j, w j * d j ≤ u) :
+--     1-u/s ≤ ∑ j ∈ goodCells d s, w j := by
+--   classical
+--   let G := goodCells d s
+--   have hsplit : (∑ j ∈ G, w j)+(∑ j ∈ Gᶜ, w j) = 1 := by
+--     rw [Finset.sum_add_sum_compl, hn]
+--   have hbad : s*(∑ j ∈ Gᶜ, w j) ≤ ∑ j, w j*d j := by
+--     rw [Finset.mul_sum]
+--     calc
+--       _ ≤ ∑ j ∈ Gᶜ, w j*d j := by
+--         apply Finset.sum_le_sum
+--         intro j hj
+--         have hjs : s < d j := by
+--           simpa [G,goodCells] using hj
+--         rw [mul_comm s]
+--         exact mul_le_mul_of_nonneg_left hjs.le (hw j)
+--       _ ≤ _ := Finset.sum_le_sum_of_subset_of_nonneg (Finset.subset_univ _) fun j _ _ =>
+--         mul_nonneg (hw j) (hd j)
+--   have hdiv : (∑ j ∈ Gᶜ, w j) ≤ u/s := by
+--     apply (le_div_iff₀ hs).2
+--     simpa only [mul_comm s] using hbad.trans hu
+--   change 1-u/s ≤ ∑ j ∈ G, w j
+--   linarith
+-- 
+-- variable {X : Type*} [MeasurableSpace X] {π : Measure X} [IsProbabilityMeasure π]
+-- variable (C : YM.Variance.Cells π I)
+-- 
+-- /-- Uniform expected defect density controls the stationary mass of a
+--     threshold good region, conditional on the genuine regulated measure. -/
+-- theorem stationary_good_mass_of_defect (d : I → ℝ) (s r : ℝ)
+--     (hd : ∀ j, 0 ≤ d j) (hs : 0 < s) (hr : ∑ j, C.mass j * d j ≤ r) :
+--     1-r/s ≤ ∑ j ∈ goodCells d s, C.mass j :=
+--   defect_threshold_mass C.mass d s r (fun j => (C.mass_pos j).le) C.mass_sum hd hs hr
+-- 
+-- /-- An exact conditional expected-defect estimate for the actual projected
+--     row supplies the bad-cell escape premise, not just a marginal rarity. -/
+-- theorem projected_escape_of_defect (K : Kernel X X) [IsMarkovKernel K]
+--     (symm : (π ⊗ₘ K).map Prod.swap = π ⊗ₘ K)
+--     (i : I) (d : I → ℝ) (s u : ℝ)
+--     (hd : ∀ j, 0 ≤ d j) (hs : 0 < s)
+--     (hu : ∑ j, C.projected K i j * d j ≤ u) :
+--     1-u/s ≤ ∑ j ∈ goodCells d s, C.projected K i j := by
+--   have hp := C.projected_reversible K symm
+--   exact defect_threshold_mass (C.projected K i) d s u (hp.nonneg i) (hp.rows i) hd hs hu
+-- 
+-- end DefectThreshold
+-- 
+-- section Gauge
+-- open YM.Wilson YM.Blocking
+-- variable {G V X E I : Type*} [Group G] [NormedAddCommGroup V] [InnerProductSpace ℂ V]
+--     [FiniteDimensional ℂ V] [Fintype I]
+--     (ρ : G →* (V ≃ₗᵢ[ℂ] V)) (s t : E → X)
+--     (base : I → X) (loops : ∀ i : I, Path (bothDirections s t) (base i) (base i))
+-- 
+-- /-- Number of low-trace Wilson plaquettes divided by number of plaquettes.
+--     Threshold choice and link to physical controlled patches remain open. -/
+-- def lowTraceFraction (cut : ℝ) (U : E → G) : ℝ :=
+--     (∑ i, if plaquetteTrace ρ s t base loops U i false < cut then (1 : ℝ) else 0) /
+--       (Fintype.card I : ℝ)
+-- 
+-- /-- Exact trace conjugacy makes this genuine Wilson defect fraction gauge
+--     invariant. A gauge transform of a bad configuration cannot make it good. -/
+-- theorem lowTraceFraction_gauge_invariant (cut : ℝ) (g : X → G) (U : E → G) :
+--     lowTraceFraction ρ s t base loops cut (fun e => g (s e) * U e * (g (t e))⁻¹) =
+--       lowTraceFraction ρ s t base loops cut U := by
+--   unfold lowTraceFraction
+--   simp only [plaquette_trace_eq, closed_loop_gauge, character_conjugate]
+-- 
+-- theorem gauge_does_not_escape_bad_fraction (cut threshold : ℝ) (g : X → G) (U : E → G)
+--     (hb : threshold < lowTraceFraction ρ s t base loops cut U) :
+--     threshold < lowTraceFraction ρ s t base loops cut (fun e => g (s e) * U e * (g (t e))⁻¹) := by
+--   rw [lowTraceFraction_gauge_invariant]
+--   exact hb
+-- 
+-- end Gauge
+-- 
+-- #print axioms cellUnion_measurable
+-- #print axioms projected_row_mass
+-- #print axioms projected_row_disintegration
+-- #print axioms projected_escape_of_integrated_bound
+-- #print axioms projected_escape_of_ae_bound
+-- #print axioms doob_weighted_row_identity
+-- #print axioms doob_escape_of_relative_weighted_row
+-- #print axioms projected_doob_edge_ratio
+-- #print axioms projected_doob_disintegration
+-- #print axioms projected_doob_escape_of_relative_rows
+-- #print axioms defect_threshold_mass
+-- #print axioms stationary_good_mass_of_defect
+-- #print axioms projected_escape_of_defect
+-- #print axioms lowTraceFraction_gauge_invariant
+-- #print axioms gauge_does_not_escape_bad_fraction
+-- 
+-- end NeoWilsonDoobEscape
+-- 
+-- 
+-- end
+-- end MassGapArchive.M020
+-- 
+/-! PORTABILITY ARCHIVE M021: source requires an external restored reference module unavailable in standard Mathlib. Entire prior source is retained below, inactive. Its previously proven local-reference statements are not removed from the research provenance or asserted as Mathlib-only theorems. -/
+-- /-! Archive M021: evidence/neo-research-frontiers/physical-ym/measured-bridge/NeoWilsonMeasuredBridge.lean
+-- Original Git blob af7cea46a48e38224929a3bbc7b2b097f8ddc939. Redundant imports lifted; source statements/proofs preserved.
+-- Standalone source is mathematical research or curriculum, not a physical mass-gap certificate. -/
+-- namespace MassGapArchive.M021
+-- 
+-- /-!
+-- Author: Uncle Ted.
+-- Measure-level bridge ingredients on the actual source stationary edge measure.
+-- No finite discretization of the gauge configuration space is substituted.
+-- The actual within-cell Poincare estimates remain open.
+-- -/
+-- open MeasureTheory ProbabilityTheory Set
+-- open scoped ENNReal ProbabilityTheory BigOperators
+-- noncomputable section
+-- namespace NeoWilsonMeasuredBridge
+-- 
+-- variable {X : Type*} [MeasurableSpace X]
+-- variable (μ : Measure X) [IsProbabilityMeasure μ]
+-- variable (K : Kernel X X) [IsMarkovKernel K]
+-- 
+-- /-- Integrate a source-only nonnegative observable over a true edge rectangle. -/
+-- theorem rectangle_source_lintegral (S T : Set X) (hS : MeasurableSet S)
+--     (hT : MeasurableSet T) (a : X → ℝ≥0∞) (ha : Measurable a) :
+--     (∫⁻ p in S ×ˢ T, a p.1 ∂(μ ⊗ₘ K)) =
+--       ∫⁻ x in S, a x * K x T ∂μ := by
+--   rw [← lintegral_indicator (hS.prod hT),
+--     Measure.lintegral_compProd (show Measurable (fun p : X × X => (S ×ˢ T).indicator (fun p => a p.1) p) from (ha.comp measurable_fst).indicator (hS.prod hT)),
+--     ← lintegral_indicator hS]
+--   apply lintegral_congr
+--   intro x
+--   by_cases hx : x ∈ S
+--   · rw [indicator_of_mem hx]
+--     have he : (fun y => (S ×ˢ T).indicator (fun p : X × X => a p.1) (x,y)) =
+--         T.indicator (fun _ => a x) := by
+--       funext y
+--       by_cases hy : y ∈ T <;> simp [hx,hy,indicator]
+--     rw [he, lintegral_indicator hT, lintegral_const, Measure.restrict_apply_univ]
+--   · rw [indicator_of_notMem hx]
+--     have he : (fun y => (S ×ˢ T).indicator (fun p : X × X => a p.1) (x,y)) = 0 := by
+--       funext y
+--       simp [hx,indicator]
+--     rw [he]
+--     change (∫⁻ y : X, (0:ℝ≥0∞) ∂K x) = 0
+--     exact lintegral_zero
+-- 
+-- /-- Within-cell deviation integrated along departing edges consumes at most
+--     gamma times the actual stationary within-cell deviation. -/
+-- theorem cross_source_capacity (S : Set X) (hS : MeasurableSet S)
+--     (a : X → ℝ≥0∞) (ha : Measurable a) (γ : ℝ≥0∞)
+--     (hγ : ∀ᵐ x ∂μ.restrict S, K x Sᶜ ≤ γ) :
+--     (∫⁻ p in S ×ˢ Sᶜ, a p.1 ∂(μ ⊗ₘ K)) ≤
+--       γ * ∫⁻ x in S, a x ∂μ := by
+--   rw [rectangle_source_lintegral μ K S Sᶜ hS hS.compl a ha,
+--     ← lintegral_const_mul _ ha]
+--   apply lintegral_mono_ae
+--   filter_upwards [hγ] with x hx
+--   calc
+--     _ ≤ a x * γ := by gcongr
+--     _ = _ := mul_comm _ _
+-- 
+-- /-- The reflected restriction holds a rejected exit at its current state. -/
+-- def reflectedRow (S : Set X) (x : X) : Measure X :=
+--   (K x).restrict S + K x Sᶜ • Measure.dirac x
+-- 
+-- theorem reflectedRow_probability (S : Set X) (hS : MeasurableSet S) (x : X) :
+--     reflectedRow K S x univ = 1 := by
+--   unfold reflectedRow
+--   rw [add_apply, Measure.restrict_apply_univ, smul_apply]
+--   simp only [Measure.dirac_apply_of_mem (mem_univ x), smul_eq_mul, mul_one]
+--   exact (measure_add_measure_compl hS).trans measure_univ
+-- 
+-- omit [IsMarkovKernel K] in
+-- /-- Holding an attempted exit adds no jump energy, for any measurable real
+--     observable on the full configuration space. -/
+-- theorem reflectedRow_energy (S : Set X) (x : X) (f : X → ℝ) (hf : Measurable f) :
+--     (∫⁻ y, ENNReal.ofReal ((f x-f y)^2) ∂reflectedRow K S x) =
+--       ∫⁻ y in S, ENNReal.ofReal ((f x-f y)^2) ∂K x := by
+--   have hm : Measurable (fun y => ENNReal.ofReal ((f x-f y)^2)) :=
+--     ((measurable_const.sub hf).pow_const 2).ennreal_ofReal
+--   unfold reflectedRow
+--   rw [lintegral_add_measure, lintegral_smul_measure, lintegral_dirac' x hm]
+--   simp
+-- 
+-- theorem three_point_square (a b u v : ℝ) :
+--     (a-b)^2 ≤ 3*((a-u)^2+(u-v)^2+(v-b)^2) := by
+--   nlinarith [sq_nonneg ((a-u)-(u-v)), sq_nonneg ((a-u)-(v-b)),
+--     sq_nonneg ((u-v)-(v-b))]
+-- 
+-- omit [IsProbabilityMeasure μ] [IsMarkovKernel K] in
+-- /-- Exact three-term bridge over a measured edge rectangle, with arbitrary
+--     constants a,b, not a numerical representative sample of the continuum. -/
+-- theorem rectangle_three_term (S T : Set X) (f : X → ℝ) (hf : Measurable f)
+--     (a b : ℝ) :
+--     ENNReal.ofReal ((a-b)^2) * (μ ⊗ₘ K) (S ×ˢ T) ≤
+--       3 * ((∫⁻ p in S ×ˢ T, ENNReal.ofReal ((a-f p.1)^2) ∂(μ ⊗ₘ K)) +
+--            (∫⁻ p in S ×ˢ T, ENNReal.ofReal ((f p.1-f p.2)^2) ∂(μ ⊗ₘ K)) +
+--            (∫⁻ p in S ×ˢ T, ENNReal.ofReal ((f p.2-b)^2) ∂(μ ⊗ₘ K))) := by
+--   let Q := (μ ⊗ₘ K).restrict (S ×ˢ T)
+--   let A := fun p : X × X => ENNReal.ofReal ((a-f p.1)^2)
+--   let D := fun p : X × X => ENNReal.ofReal ((f p.1-f p.2)^2)
+--   let B := fun p : X × X => ENNReal.ofReal ((f p.2-b)^2)
+--   have hA : Measurable A := ((measurable_const.sub (hf.comp measurable_fst)).pow_const 2).ennreal_ofReal
+--   have hD : Measurable D := (((hf.comp measurable_fst).sub (hf.comp measurable_snd)).pow_const 2).ennreal_ofReal
+--   have hB : Measurable B := (((hf.comp measurable_snd).sub measurable_const).pow_const 2).ennreal_ofReal
+--   have hpoint (p : X × X) : ENNReal.ofReal ((a-b)^2) ≤ 3*(A p+D p+B p) := by
+--     dsimp [A,D,B]
+--     rw [← ENNReal.ofReal_add (sq_nonneg _) (sq_nonneg _),
+--       ← ENNReal.ofReal_add (add_nonneg (sq_nonneg _) (sq_nonneg _)) (sq_nonneg _)]
+--     change ENNReal.ofReal ((a-b)^2) ≤ ENNReal.ofReal 3 * ENNReal.ofReal _
+--     rw [← ENNReal.ofReal_mul (by norm_num : (0:ℝ) ≤ 3)]
+--     exact ENNReal.ofReal_le_ofReal (three_point_square a b (f p.1) (f p.2))
+--   change _ ≤ 3*((∫⁻ p, A p ∂Q)+(∫⁻ p, D p ∂Q)+(∫⁻ p, B p ∂Q))
+--   calc
+--     _ = ∫⁻ _, ENNReal.ofReal ((a-b)^2) ∂Q := by rw [lintegral_const, Measure.restrict_apply_univ]
+--     _ ≤ ∫⁻ p, 3*(A p+D p+B p) ∂Q := lintegral_mono hpoint
+--     _ = _ := by
+--       rw [lintegral_const_mul _ (show Measurable (fun p => A p+D p+B p) from (hA.add hD).add hB),
+--         lintegral_add_left (show Measurable (fun p => A p+D p) from hA.add hD) B, lintegral_add_left hA D]
+-- 
+-- variable {I : Type*} [Fintype I] [DecidableEq I]
+-- variable (C : YM.Variance.Cells μ I)
+-- 
+-- omit [Fintype I] [DecidableEq I] in
+-- /-- Apply the measured bridge to the genuine original projected edge mass. -/
+-- theorem projected_rectangle_three_term (i j : I) (f : X → ℝ) (hf : Measurable f)
+--     (m : I → ℝ) :
+--     ENNReal.ofReal (C.mass i * C.projected K i j) * ENNReal.ofReal ((m i-m j)^2) ≤
+--       3 * ((∫⁻ p in C.cell i ×ˢ C.cell j, ENNReal.ofReal ((m i-f p.1)^2) ∂(μ ⊗ₘ K)) +
+--            (∫⁻ p in C.cell i ×ˢ C.cell j, ENNReal.ofReal ((f p.1-f p.2)^2) ∂(μ ⊗ₘ K)) +
+--            (∫⁻ p in C.cell i ×ˢ C.cell j, ENNReal.ofReal ((f p.2-m j)^2) ∂(μ ⊗ₘ K))) := by
+--   rw [C.projected_flow K i j]
+--   unfold Measure.real
+--   rw [ENNReal.ofReal_toReal (measure_ne_top (μ ⊗ₘ K) _), mul_comm]
+--   exact rectangle_three_term μ K (C.cell i) (C.cell j) f hf (m i) (m j)
+-- 
+-- omit [IsProbabilityMeasure μ] [IsMarkovKernel K] in
+-- /-- Exact swap identity for destination-only deviation over edge rectangles. -/
+-- theorem swapped_destination_lintegral
+--     (symm : (μ ⊗ₘ K).map Prod.swap = μ ⊗ₘ K)
+--     (S T : Set X) (hS : MeasurableSet S) (hT : MeasurableSet T)
+--     (a : X → ℝ≥0∞) (ha : Measurable a) :
+--     (∫⁻ p in S ×ˢ T, a p.2 ∂(μ ⊗ₘ K)) =
+--       ∫⁻ p in T ×ˢ S, a p.1 ∂(μ ⊗ₘ K) := by
+--   let Q := μ ⊗ₘ K
+--   have hpres : MeasurePreserving Prod.swap Q Q := ⟨measurable_swap, symm⟩
+--   let g : X × X → ℝ≥0∞ := (T ×ˢ S).indicator (fun p => a p.1)
+--   have hg : Measurable g := (ha.comp measurable_fst).indicator (hT.prod hS)
+--   rw [← lintegral_indicator (hS.prod hT), ← lintegral_indicator (hT.prod hS)]
+--   have he : (fun p : X × X => (S ×ˢ T).indicator (fun p => a p.2) p) = g ∘ Prod.swap := by
+--     funext p
+--     rcases p with ⟨x,y⟩
+--     by_cases hx : x ∈ S <;> by_cases hy : y ∈ T <;> simp [g,hx,hy,indicator]
+--   rw [he]
+--   exact hpres.lintegral_comp hg
+-- 
+-- omit [IsProbabilityMeasure μ] in
+-- /-- Exact union of all cross rectangles, leaving one selected cell out. -/
+-- theorem cell_other_union (i : I) :
+--     (⋃ j ∈ Finset.univ.erase i, C.cell j) = (C.cell i)ᶜ := by
+--   ext x
+--   simp only [Set.mem_iUnion, Finset.mem_erase, Finset.mem_univ, and_true, Set.mem_compl_iff]
+--   constructor
+--   · rintro ⟨j, hji, hx⟩ hi
+--     exact Set.disjoint_left.mp (C.disj hji) hx hi
+--   · intro hi
+--     obtain ⟨j, hj⟩ := C.exists_label x
+--     have hji : j ≠ i := by
+--       intro he
+--       exact hi (he ▸ hj)
+--     exact ⟨j,hji,hj⟩
+-- 
+-- /-- Summing the exact cross-rectangle source capacities loses no factor
+--     equal to the number of cells. -/
+-- theorem summed_cross_source_capacity (a : I → X → ℝ≥0∞) (ha : ∀ i, Measurable (a i))
+--     (γ : ℝ≥0∞)
+--     (hγ : ∀ i, ∀ᵐ x ∂μ.restrict (C.cell i), K x (C.cell i)ᶜ ≤ γ) :
+--     (∑ i, ∑ j ∈ Finset.univ.erase i,
+--       ∫⁻ p in C.cell i ×ˢ C.cell j, a i p.1 ∂(μ ⊗ₘ K)) ≤
+--       γ * ∑ i, ∫⁻ x in C.cell i, a i x ∂μ := by
+--   rw [Finset.mul_sum]
+--   apply Finset.sum_le_sum
+--   intro i _
+--   have hd : Set.PairwiseDisjoint (↑(Finset.univ.erase i) : Set I)
+--       (fun j => C.cell i ×ˢ C.cell j) := by
+--     intro j _ l _ hjl
+--     exact Set.disjoint_left.mpr fun p hp hq => Set.disjoint_left.mp (C.disj hjl) hp.2 hq.2
+--   have hm : ∀ j ∈ Finset.univ.erase i, MeasurableSet (C.cell i ×ˢ C.cell j) :=
+--     fun j _ => (C.meas i).prod (C.meas j)
+--   have he := lintegral_biUnion_finset (μ := μ ⊗ₘ K) hd hm (fun p => a i p.1)
+--   rw [← he]
+--   have hset : (⋃ j ∈ Finset.univ.erase i, C.cell i ×ˢ C.cell j) =
+--       C.cell i ×ˢ (C.cell i)ᶜ := by
+--     rw [← cell_other_union μ C i]
+--     ext p
+--     simp only [Set.mem_iUnion, Set.mem_prod]
+--     tauto
+--   rw [hset]
+--   exact cross_source_capacity μ K (C.cell i) (C.meas i) (a i) (ha i) γ (hγ i)
+-- 
+-- /-- Off-diagonal finite sum is invariant under transposing indices. -/
+-- theorem offdiag_swap (F : I → I → ℝ≥0∞) :
+--     (∑ i, ∑ j ∈ Finset.univ.erase i, F j i) =
+--       ∑ i, ∑ j ∈ Finset.univ.erase i, F i j := by
+--   have he (i : I) : Finset.univ.erase i = Finset.univ.filter (fun j => j ≠ i) := by
+--     ext j
+--     simp
+--   simp_rw [he, Finset.sum_filter]
+--   rw [Finset.sum_comm]
+--   apply Finset.sum_congr rfl
+--   intro i _
+--   apply Finset.sum_congr rfl
+--   intro j _
+--   by_cases hij : i=j
+--   · simp [hij]
+--   · simp [hij, Ne.symm hij]
+-- 
+-- /-- Cross-cell projected form before its common factor 1/2. -/
+-- def coarseCross (m : I → ℝ) : ℝ≥0∞ :=
+--   ∑ i, ∑ j ∈ Finset.univ.erase i,
+--     ENNReal.ofReal (C.mass i * C.projected K i j) * ENNReal.ofReal ((m i-m j)^2)
+-- 
+-- def actualCross (f : X → ℝ) : ℝ≥0∞ :=
+--   ∑ i, ∑ j ∈ Finset.univ.erase i,
+--     ∫⁻ p in C.cell i ×ˢ C.cell j, ENNReal.ofReal ((f p.1-f p.2)^2) ∂(μ ⊗ₘ K)
+-- 
+-- def withinDeviation (f : X → ℝ) (m : I → ℝ) : ℝ≥0∞ :=
+--   ∑ i, ∫⁻ x in C.cell i, ENNReal.ofReal ((m i-f x)^2) ∂μ
+-- 
+-- /-- Exact measurable-cell three-term bridge for the original joint edge law.
+--     No conditioning on point masses, no independence assumption. The caller
+--     may choose the actual conditional means as m. -/
+-- theorem measured_cross_bridge
+--     (symm : (μ ⊗ₘ K).map Prod.swap = μ ⊗ₘ K)
+--     (f : X → ℝ) (hf : Measurable f) (m : I → ℝ) (γ : ℝ≥0∞)
+--     (hγ : ∀ i, ∀ᵐ x ∂μ.restrict (C.cell i), K x (C.cell i)ᶜ ≤ γ) :
+--     coarseCross μ K C m ≤
+--       3 * (actualCross μ K C f + 2 * (γ * withinDeviation μ C f m)) := by
+--   let A := fun i j : I => ∫⁻ p in C.cell i ×ˢ C.cell j,
+--     ENNReal.ofReal ((m i-f p.1)^2) ∂(μ ⊗ₘ K)
+--   let B := fun i j : I => ∫⁻ p in C.cell i ×ˢ C.cell j,
+--     ENNReal.ofReal ((f p.2-m j)^2) ∂(μ ⊗ₘ K)
+--   let D := fun i j : I => ∫⁻ p in C.cell i ×ˢ C.cell j,
+--     ENNReal.ofReal ((f p.1-f p.2)^2) ∂(μ ⊗ₘ K)
+--   let L := ∑ i, ∑ j ∈ Finset.univ.erase i, A i j
+--   let R := ∑ i, ∑ j ∈ Finset.univ.erase i, B i j
+--   have hL : L ≤ γ * withinDeviation μ C f m := by
+--     exact summed_cross_source_capacity μ K C (fun i x => ENNReal.ofReal ((m i-f x)^2))
+--       (fun i => ((measurable_const.sub hf).pow_const 2).ennreal_ofReal) γ hγ
+--   have hBA (i j : I) : B i j = A j i := by
+--     dsimp [B,A]
+--     rw [swapped_destination_lintegral μ K symm (C.cell i) (C.cell j)
+--       (C.meas i) (C.meas j) (fun x => ENNReal.ofReal ((f x-m j)^2))
+--       (((hf.sub measurable_const).pow_const 2).ennreal_ofReal)]
+--     congr 1
+--     funext p
+--     congr 1
+--     ring
+--   have hR : R = L := by
+--     dsimp [R,L]
+--     simp_rw [hBA]
+--     exact offdiag_swap A
+--   have hbridge : coarseCross μ K C m ≤ 3*(L+actualCross μ K C f+R) := by
+--     unfold coarseCross
+--     calc
+--       _ ≤ ∑ i, ∑ j ∈ Finset.univ.erase i, 3*(A i j+D i j+B i j) :=
+--         Finset.sum_le_sum fun i _ => Finset.sum_le_sum fun j _ =>
+--           projected_rectangle_three_term μ K C i j f hf m
+--       _ = _ := by
+--         simp only [L,R,actualCross,D]
+--         simp_rw [mul_add, Finset.sum_add_distrib, Finset.mul_sum]
+--   rw [hR] at hbridge
+--   calc
+--     _ ≤ _ := hbridge
+--     _ ≤ 3*((γ*withinDeviation μ C f m)+actualCross μ K C f+
+--       (γ*withinDeviation μ C f m)) := by gcongr
+--     _ = _ := by rw [two_mul]; ac_rfl
+-- 
+-- #print axioms rectangle_source_lintegral
+-- #print axioms cross_source_capacity
+-- #print axioms reflectedRow_probability
+-- #print axioms reflectedRow_energy
+-- #print axioms three_point_square
+-- #print axioms rectangle_three_term
+-- #print axioms projected_rectangle_three_term
+-- #print axioms swapped_destination_lintegral
+-- #print axioms cell_other_union
+-- #print axioms summed_cross_source_capacity
+-- #print axioms offdiag_swap
+-- #print axioms measured_cross_bridge
+-- end NeoWilsonMeasuredBridge
+-- 
+-- 
+-- end
+-- end MassGapArchive.M021
+-- 
+/-! PORTABILITY ARCHIVE M022: source requires an external restored reference module unavailable in standard Mathlib. Entire prior source is retained below, inactive. Its previously proven local-reference statements are not removed from the research provenance or asserted as Mathlib-only theorems. -/
+-- /-! Archive M022: evidence/neo-research-frontiers/physical-ym/mixed-cuts/NeoWilsonMixedCuts.lean
+-- Original Git blob c8d4cacf6f5b0c043a1e796ab5a6e3733ffd9a76. Redundant imports lifted; source statements/proofs preserved.
+-- Standalone source is mathematical research or curriculum, not a physical mass-gap certificate. -/
+-- namespace MassGapArchive.M022
+-- 
+-- /-!
+-- Author: Uncle Ted.
+-- A conditional sufficient criterion for the exact projected-conductance predicate
+-- from the Wilson reference archive. The good/bad separation estimates are still
+-- physical obligations; no Yang–Mills gap or continuum construction is claimed.
+-- -/
+-- open MeasureTheory ProbabilityTheory Finset
+-- open scoped BigOperators
+-- noncomputable section
+-- namespace NeoWilsonMixedCuts
+-- 
+-- variable {X I : Type*} [MeasurableSpace X] [Fintype I] [DecidableEq I]
+-- variable {μ : Measure X} [IsProbabilityMeasure μ]
+-- variable (C : YM.Variance.Cells μ I) (P : I → I → ℝ)
+-- 
+-- def massSet (S : Finset I) : ℝ := ∑ i ∈ S, C.mass i
+-- 
+-- def flow (S T : Finset I) : ℝ := ∑ i ∈ S, ∑ j ∈ T, C.mass i * P i j
+-- 
+-- omit [Fintype I] [DecidableEq I] in
+-- theorem mass_nonnegative (S : Finset I) : 0 ≤ massSet C S :=
+--   Finset.sum_nonneg fun i _ => (C.mass_pos i).le
+-- 
+-- omit [Fintype I] [DecidableEq I] in
+-- theorem mass_mono {S T : Finset I} (h : S ⊆ T) : massSet C S ≤ massSet C T := by
+--   unfold massSet
+--   exact Finset.sum_le_sum_of_subset_of_nonneg h fun i _ _ => (C.mass_pos i).le
+-- 
+-- omit [Fintype I] [IsProbabilityMeasure μ] in
+-- theorem mass_split (S G : Finset I) :
+--     massSet C (S ∩ G) + massSet C (S \ G) = massSet C S := by
+--   unfold massSet
+--   have hs : S ∩ G ⊆ S := Finset.inter_subset_left
+--   have he : S \ (S ∩ G) = S \ G := by
+--     ext i
+--     simp only [Finset.mem_sdiff, Finset.mem_inter]
+--     tauto
+--   have h := Finset.sum_sdiff (f := C.mass) hs
+--   rw [he] at h
+--   linarith
+-- 
+-- omit [DecidableEq I] in
+-- theorem flow_mono_left (hP : C.Reversible P) {S T U : Finset I} (h : S ⊆ T) :
+--     flow C P S U ≤ flow C P T U := by
+--   unfold flow
+--   exact Finset.sum_le_sum_of_subset_of_nonneg h fun i _ _ =>
+--     Finset.sum_nonneg fun j _ => mul_nonneg (C.mass_pos i).le (hP.nonneg i j)
+-- 
+-- omit [DecidableEq I] in
+-- theorem flow_mono_right (hP : C.Reversible P) {S T U : Finset I} (h : T ⊆ U) :
+--     flow C P S T ≤ flow C P S U := by
+--   unfold flow
+--   apply Finset.sum_le_sum
+--   intro i _
+--   exact Finset.sum_le_sum_of_subset_of_nonneg h fun j _ _ =>
+--     mul_nonneg (C.mass_pos i).le (hP.nonneg i j)
+-- 
+-- omit [Fintype I] [IsProbabilityMeasure μ] in
+-- theorem flow_right_split (S G A : Finset I) :
+--     flow C P S (G ∩ A) + flow C P S (G \ A) = flow C P S G := by
+--   unfold flow
+--   rw [← Finset.sum_add_distrib]
+--   refine Finset.sum_congr rfl ?_
+--   intro i _
+--   have hs : G ∩ A ⊆ G := Finset.inter_subset_left
+--   have he : G \ (G ∩ A) = G \ A := by
+--     ext j
+--     simp only [Finset.mem_sdiff, Finset.mem_inter]
+--     tauto
+--   have h := Finset.sum_sdiff (f := fun j => C.mass i * P i j) hs
+--   rw [he] at h
+--   linarith
+-- 
+-- omit [DecidableEq I] in
+-- theorem incoming_le_mass (hP : C.Reversible P) (S T : Finset I) :
+--     flow C P S T ≤ massSet C T := by
+--   calc
+--     _ ≤ flow C P Finset.univ T := flow_mono_left C P hP (Finset.subset_univ S)
+--     _ = _ := by
+--       unfold flow massSet
+--       rw [Finset.sum_comm]
+--       exact Finset.sum_congr rfl fun j _ => C.invariant hP j
+-- 
+-- theorem escape_minus_incoming (hP : C.Reversible P) (A G : Finset I) {ε : ℝ}
+--     (hbad : ∀ i ∈ A \ G, ε ≤ ∑ j ∈ G, P i j) :
+--     ε * massSet C (A \ G) - massSet C (A ∩ G) ≤ flow C P A Aᶜ := by
+--   have hb : ε * massSet C (A \ G) ≤ flow C P (A \ G) G := by
+--     unfold massSet flow
+--     rw [Finset.mul_sum]
+--     refine Finset.sum_le_sum fun i hi => ?_
+--     rw [← Finset.mul_sum, mul_comm ε (C.mass i)]
+--     exact mul_le_mul_of_nonneg_left (hbad i hi) (C.mass_pos i).le
+--   have hs := flow_right_split C P (A \ G) G A
+--   have hi := incoming_le_mass C P hP (A \ G) (G ∩ A)
+--   rw [Finset.inter_comm G A] at hi hs
+--   have hsub : G \ A ⊆ Aᶜ := by
+--     intro j hj
+--     exact Finset.mem_compl.mpr (Finset.mem_sdiff.mp hj).2
+--   have hmono := (flow_mono_left C P hP (Finset.sdiff_subset : A \ G ⊆ A)).trans
+--     (flow_mono_right C P hP (S := A) hsub)
+--   linarith
+-- 
+-- theorem controlled_cut_visible (hP : C.Reversible P) (A G : Finset I) :
+--     flow C P (A ∩ G) (G \ A) ≤ flow C P A Aᶜ := by
+--   have hsub : G \ A ⊆ Aᶜ := by
+--     intro j hj
+--     exact Finset.mem_compl.mpr (Finset.mem_sdiff.mp hj).2
+--   exact (flow_mono_left C P hP (Finset.inter_subset_left : A ∩ G ⊆ A)).trans
+--     (flow_mono_right C P hP (S := A) hsub)
+-- 
+-- /-- Exact scalar case split. β captures the restriction estimate after the
+--     controlled-region mass correction, independent of regulator. -/
+-- theorem mixed_cut_scalar {g b q ε β : ℝ} (hg : 0 ≤ g) (hb : 0 ≤ b)
+--     (hε : 0 < ε) (hβ : 0 < β) (h₁ : ε*b-g ≤ q) (h₂ : β*g ≤ q) :
+--     min 1 β * (ε/(2+ε)) * (g+b) ≤ q := by
+--   have hden : 0 < 2+ε := by linarith
+--   have hfrac : 0 ≤ ε/(2+ε) := div_nonneg hε.le hden.le
+--   have hmin : 0 ≤ min 1 β := le_min (by norm_num) hβ.le
+--   by_cases hs : g ≤ ε/2*b
+--   · have hbound : ε/(2+ε)*(g+b) ≤ ε/2*b := by
+--       rw [div_mul_eq_mul_div₀]
+--       apply (div_le_iff₀ hden).2
+--       nlinarith [mul_le_mul_of_nonneg_left hs hε.le]
+--     have hm : min 1 β * (ε/(2+ε)*(g+b)) ≤ ε/(2+ε)*(g+b) := by
+--       simpa using mul_le_mul_of_nonneg_right (min_le_left 1 β) (mul_nonneg hfrac (add_nonneg hg hb))
+--     calc
+--       _ = min 1 β * (ε/(2+ε)*(g+b)) := by ring
+--       _ ≤ _ := hm
+--       _ ≤ _ := hbound
+--       _ ≤ q := by linarith
+--   · have hh : ε/(2+ε)*(g+b) ≤ g := by
+--       rw [div_mul_eq_mul_div₀]
+--       apply (div_le_iff₀ hden).2
+--       nlinarith
+--     calc
+--       _ = min 1 β * (ε/(2+ε)*(g+b)) := by ring
+--       _ ≤ min 1 β * g := mul_le_mul_of_nonneg_left hh hmin
+--       _ ≤ β*g := mul_le_mul_of_nonneg_right (min_le_right 1 β) hg
+--       _ ≤ q := h₂
+-- 
+-- /-- Two local physical estimates suffice for the exact source finite projected
+--     matrix: return out of the bad region, and expansion inside the good region.
+--     The good region may vary with the regulator. -/
+-- theorem two_region_all_cuts (hP : C.Reversible P) (G : Finset I)
+--     {δ ε h : ℝ} (hδ₀ : 0 ≤ δ) (hδ : δ < 1/2)
+--     (hε : 0 < ε) (hh : 0 < h)
+--     (hmass : 1-δ ≤ massSet C G)
+--     (hbad : ∀ i ∉ G, ε ≤ ∑ j ∈ G, P i j)
+--     (hgood : ∀ S : Finset I, S ⊆ G →
+--       h * min (massSet C S) (massSet C G-massSet C S) ≤ flow C P S (G \ S)) :
+--     ∀ A : Finset I, 0 < massSet C A → massSet C A ≤ 1/2 →
+--       (min 1 (h*(1-2*δ)) * (ε/(2+ε))) * massSet C A ≤ flow C P A Aᶜ := by
+--   intro A _ ha
+--   let g := massSet C (A ∩ G)
+--   let b := massSet C (A \ G)
+--   have hg : 0 ≤ g := mass_nonnegative C _
+--   have hb : 0 ≤ b := mass_nonnegative C _
+--   have hsplit : g+b = massSet C A := mass_split C A G
+--   have hghalf : g ≤ 1/2 := by linarith
+--   have hfactor : 0 < 1-2*δ := by linarith
+--   have hmin : (1-2*δ)*g ≤ min g (massSet C G-g) := by
+--     apply le_min
+--     · nlinarith [mul_nonneg hδ₀ hg]
+--     · nlinarith [mul_nonneg hδ₀ (sub_nonneg.mpr hghalf)]
+--   have hhgood := hgood (A ∩ G) Finset.inter_subset_right
+--   have he : G \ (A ∩ G) = G \ A := by
+--     ext j
+--     simp only [Finset.mem_sdiff, Finset.mem_inter]
+--     tauto
+--   rw [he] at hhgood
+--   have h₂ : (h*(1-2*δ))*g ≤ flow C P A Aᶜ := by
+--     calc
+--       _ = h*((1-2*δ)*g) := by ring
+--       _ ≤ h*min g (massSet C G-g) := mul_le_mul_of_nonneg_left hmin hh.le
+--       _ ≤ flow C P (A ∩ G) (G \ A) := hhgood
+--       _ ≤ _ := controlled_cut_visible C P hP A G
+--   have h₁ : ε*b-g ≤ flow C P A Aᶜ := escape_minus_incoming C P hP A G
+--     (fun i hi => hbad i (Finset.mem_sdiff.mp hi).2)
+--   rw [← hsplit]
+--   exact mixed_cut_scalar hg hb hε (mul_pos hh hfactor) h₁ h₂
+-- 
+-- /-- Conclusion is the archive's genuine ProjectedConductance, not a replacement
+--     finite exercise. Still conditional on missing Wilson estimates. -/
+-- theorem exact_projected_conductance (K : Kernel X X) [IsMarkovKernel K]
+--     (symm : (μ ⊗ₘ K).map Prod.swap = μ ⊗ₘ K) (G : Finset I)
+--     {δ ε h : ℝ} (hδ₀ : 0 ≤ δ) (hδ : δ < 1/2)
+--     (hε : 0 < ε) (hh : 0 < h)
+--     (hmass : 1-δ ≤ massSet C G)
+--     (hbad : ∀ i ∉ G, ε ≤ ∑ j ∈ G, C.projected K i j)
+--     (hgood : ∀ S : Finset I, S ⊆ G →
+--       h * min (massSet C S) (massSet C G-massSet C S) ≤ flow C (C.projected K) S (G \ S)) :
+--     C.ProjectedConductance K (min 1 (h*(1-2*δ)) * (ε/(2+ε))) := by
+--   rw [C.projectedConductance_iff K]
+--   exact two_region_all_cuts C (C.projected K) (C.projected_reversible K symm)
+--     G hδ₀ hδ hε hh hmass hbad hgood
+-- 
+-- /-- Uniform conclusion across the actual regulator-dependent Wilson slice
+-- family once the SAME positive physical estimates have been established. -/
+-- theorem uniform_exact_projected_conductance
+--     {A : Type*} {Y Cell : A → Type*} [∀ a, MeasurableSpace (Y a)]
+--     [∀ a, Fintype (Cell a)] [∀ a, DecidableEq (Cell a)]
+--     (ν : ∀ a, Measure (Y a)) [∀ a, IsProbabilityMeasure (ν a)]
+--     (D : ∀ a, YM.Variance.Cells (ν a) (Cell a))
+--     (K : ∀ a, Kernel (Y a) (Y a)) [∀ a, IsMarkovKernel (K a)]
+--     (symm : ∀ a, (ν a ⊗ₘ K a).map Prod.swap = ν a ⊗ₘ K a)
+--     (G : ∀ a, Finset (Cell a))
+--     {δ ε h : ℝ} (hδ₀ : 0 ≤ δ) (hδ : δ < 1/2)
+--     (hε : 0 < ε) (hh : 0 < h)
+--     (hmass : ∀ a, 1-δ ≤ massSet (D a) (G a))
+--     (hbad : ∀ a i, i ∉ G a → ε ≤ ∑ j ∈ G a, (D a).projected (K a) i j)
+--     (hgood : ∀ a (S : Finset (Cell a)), S ⊆ G a →
+--       h * min (massSet (D a) S) (massSet (D a) (G a)-massSet (D a) S) ≤
+--         flow (D a) ((D a).projected (K a)) S (G a \ S)) :
+--     ∃ c : ℝ, 0 < c ∧ ∀ a, (D a).ProjectedConductance (K a) c := by
+--   have hfactor : 0 < 1-2*δ := by linarith
+--   have hden : 0 < 2+ε := by linarith
+--   refine ⟨min 1 (h*(1-2*δ)) * (ε/(2+ε)),
+--     mul_pos (lt_min (by norm_num) (mul_pos hh hfactor)) (div_pos hε hden), ?_⟩
+--   intro a
+--   exact exact_projected_conductance (D a) (K a) (symm a) (G a)
+--     hδ₀ hδ hε hh (hmass a) (hbad a) (hgood a)
+-- 
+-- omit [DecidableEq I] [IsProbabilityMeasure μ] in
+-- /-- Reverse flow equality for the source's actual reversible matrix. -/
+-- theorem flow_symmetric (hP : C.Reversible P) (S T : Finset I) :
+--     flow C P S T = flow C P T S := by
+--   unfold flow
+--   rw [Finset.sum_comm]
+--   exact Finset.sum_congr rfl fun j _ => Finset.sum_congr rfl fun i _ => hP.balance i j
+-- 
+-- /-- Distinct incoming origin sets consume the same column capacity. -/
+-- theorem incoming_disjoint_capacity (hP : C.Reversible P) (S T U : Finset I)
+--     (hd : Disjoint S T) :
+--     flow C P S U + flow C P T U ≤ massSet C U := by
+--   have hsum : flow C P (S ∪ T) U = flow C P S U + flow C P T U := by
+--     unfold flow
+--     exact Finset.sum_union hd
+--   rw [← hsum]
+--   exact incoming_le_mass C P hP _ _
+-- 
+-- /-- The controlled and large-field contributions both escape through the
+--     same complement; use reversibility to charge the controlled crossing
+--     to incoming capacity. -/
+-- theorem capacity_cut_bound (hP : C.Reversible P) (A G : Finset I) {ε : ℝ}
+--     (hbad : ∀ i ∈ A \ G, ε ≤ ∑ j ∈ G, P i j) :
+--     ε * massSet C (A \ G) - massSet C (A ∩ G) +
+--       2 * flow C P (A ∩ G) (G \ A) ≤ flow C P A Aᶜ := by
+--   have hb : ε * massSet C (A \ G) ≤ flow C P (A \ G) G := by
+--     unfold massSet flow
+--     rw [Finset.mul_sum]
+--     refine Finset.sum_le_sum fun i hi => ?_
+--     rw [← Finset.mul_sum, mul_comm ε (C.mass i)]
+--     exact mul_le_mul_of_nonneg_left (hbad i hi) (C.mass_pos i).le
+--   have hsplit := flow_right_split C P (A \ G) G A
+--   rw [Finset.inter_comm G A] at hsplit
+--   have hd : Disjoint (A \ G) (G \ A) :=
+--     Finset.disjoint_left.mpr fun i hi hj => (Finset.mem_sdiff.mp hi).2 (Finset.mem_sdiff.mp hj).1
+--   have hcap := incoming_disjoint_capacity C P hP (A \ G) (G \ A) (A ∩ G) hd
+--   rw [flow_symmetric C P hP (G \ A) (A ∩ G)] at hcap
+--   have hleft : flow C P (A ∩ G) (G \ A) + flow C P (A \ G) (G \ A) =
+--       flow C P A (G \ A) := by
+--     unfold flow
+--     exact Finset.sum_inter_add_sum_sdiff A G _
+--   have hsub : G \ A ⊆ Aᶜ := by
+--     intro j hj
+--     exact Finset.mem_compl.mpr (Finset.mem_sdiff.mp hj).2
+--   have hmono := flow_mono_right C P hP (S := A) hsub
+--   linarith
+-- 
+-- /-- Stronger scalar estimate from both capacity inequalities. -/
+-- theorem sharp_capacity_scalar {g b q ε α : ℝ}
+--     (hg : 0 ≤ g) (hb : 0 ≤ b) (hε : 0 < ε)
+--     (hα : 0 < α) (hα1 : α ≤ 1)
+--     (h₁ : α*g ≤ q) (h₂ : ε*b-g+2*α*g ≤ q) :
+--     min ε (α*ε/(1+ε-α)) * (g+b) ≤ q := by
+--   have hden : 0 < 1+ε-α := by linarith
+--   have hmass : 0 ≤ g+b := add_nonneg hg hb
+--   by_cases hd : 0 ≤ 1+ε-2*α
+--   · have hA := mul_le_mul_of_nonneg_left h₁ hd
+--     have hB := mul_le_mul_of_nonneg_left h₂ hα.le
+--     have hh : (α*ε/(1+ε-α))*(g+b) ≤ q := by
+--       rw [div_mul_eq_mul_div₀]
+--       apply (div_le_iff₀ hden).2
+--       nlinarith
+--     exact (mul_le_mul_of_nonneg_right (min_le_right _ _) hmass).trans hh
+--   · have hh : ε*(g+b) ≤ q := by
+--       have hlt : 1+ε-2*α < 0 := lt_of_not_ge hd
+--       have hneg : 0 ≤ -(1+ε-2*α) := by linarith
+--       nlinarith [mul_nonneg hneg hg]
+--     exact (mul_le_mul_of_nonneg_right (min_le_left _ _) hmass).trans hh
+-- 
+-- /-- Sharper projected-conductance criterion using the same missing physical
+--     estimates, with α≤1 (can always weaken the good constant to ≤1). -/
+-- theorem sharp_exact_projected_conductance (K : Kernel X X) [IsMarkovKernel K]
+--     (symm : (μ ⊗ₘ K).map Prod.swap = μ ⊗ₘ K) (G : Finset I)
+--     {δ ε h : ℝ} (hδ₀ : 0 ≤ δ) (hδ : δ < 1/2)
+--     (hε : 0 < ε) (hh : 0 < h) (hα1 : h*(1-2*δ) ≤ 1)
+--     (hmass : 1-δ ≤ massSet C G)
+--     (hbad : ∀ i ∉ G, ε ≤ ∑ j ∈ G, C.projected K i j)
+--     (hgood : ∀ S : Finset I, S ⊆ G →
+--       h * min (massSet C S) (massSet C G-massSet C S) ≤ flow C (C.projected K) S (G \ S)) :
+--     C.ProjectedConductance K
+--       (min ε ((h*(1-2*δ))*ε/(1+ε-h*(1-2*δ)))) := by
+--   rw [C.projectedConductance_iff K]
+--   intro A _ ha
+--   let P := C.projected K
+--   let g := massSet C (A ∩ G)
+--   let b := massSet C (A \ G)
+--   let α := h*(1-2*δ)
+--   have hP : C.Reversible P := C.projected_reversible K symm
+--   have hg : 0 ≤ g := mass_nonnegative C _
+--   have hb : 0 ≤ b := mass_nonnegative C _
+--   have hsplit : g+b = massSet C A := mass_split C A G
+--   have hamass : massSet C A ≤ 1/2 := ha
+--   have hghalf : g ≤ 1/2 := by linarith
+--   have hfactor : 0 < 1-2*δ := by linarith
+--   have hmin : (1-2*δ)*g ≤ min g (massSet C G-g) := by
+--     apply le_min
+--     · nlinarith [mul_nonneg hδ₀ hg]
+--     · nlinarith [mul_nonneg hδ₀ (sub_nonneg.mpr hghalf)]
+--   have hhgood := hgood (A ∩ G) Finset.inter_subset_right
+--   have he : G \ (A ∩ G) = G \ A := by
+--     ext j
+--     simp only [Finset.mem_sdiff, Finset.mem_inter]
+--     tauto
+--   rw [he] at hhgood
+--   have hcontrol : α*g ≤ flow C P (A ∩ G) (G \ A) := by
+--     calc
+--       _ = h*((1-2*δ)*g) := by dsimp [α]; ring
+--       _ ≤ h*min g (massSet C G-g) := mul_le_mul_of_nonneg_left hmin hh.le
+--       _ ≤ _ := hhgood
+--   have h₁ := hcontrol.trans (controlled_cut_visible C P hP A G)
+--   have hcap : ε*b-g+2*flow C P (A ∩ G) (G \ A) ≤ flow C P A Aᶜ :=
+--     capacity_cut_bound C P hP A G (fun i hi => hbad i (Finset.mem_sdiff.mp hi).2)
+--   have h₂ : ε*b-g+2*α*g ≤ flow C P A Aᶜ := by linarith
+--   have hs := sharp_capacity_scalar hg hb hε (mul_pos hh hfactor) hα1 h₁ h₂
+--   rw [hsplit] at hs
+--   exact hs
+-- 
+-- /-- Positive sharpened constant, common to every admissible cutoff. -/
+-- theorem sharp_rate_positive {δ ε h : ℝ} (hδ : δ < 1/2) (hε : 0 < ε)
+--     (hh : 0 < h) (hα1 : h*(1-2*δ) ≤ 1) :
+--     0 < min ε ((h*(1-2*δ))*ε/(1+ε-h*(1-2*δ))) := by
+--   have hfactor : 0 < 1-2*δ := by linarith
+--   have hden : 0 < 1+ε-h*(1-2*δ) := by linarith
+--   exact lt_min hε (div_pos (mul_pos (mul_pos hh hfactor) hε) hden)
+-- 
+-- /-- Uniform stronger bound using the exact original projected-conductance
+-- predicate. This conditional theorem still requires actual Wilson data. -/
+-- theorem uniform_sharp_exact_projected_conductance
+--     {A : Type*} {Y Cell : A → Type*} [∀ a, MeasurableSpace (Y a)]
+--     [∀ a, Fintype (Cell a)] [∀ a, DecidableEq (Cell a)]
+--     (ν : ∀ a, Measure (Y a)) [∀ a, IsProbabilityMeasure (ν a)]
+--     (D : ∀ a, YM.Variance.Cells (ν a) (Cell a))
+--     (K : ∀ a, Kernel (Y a) (Y a)) [∀ a, IsMarkovKernel (K a)]
+--     (symm : ∀ a, (ν a ⊗ₘ K a).map Prod.swap = ν a ⊗ₘ K a)
+--     (G : ∀ a, Finset (Cell a))
+--     {δ ε h : ℝ} (hδ₀ : 0 ≤ δ) (hδ : δ < 1/2)
+--     (hε : 0 < ε) (hh : 0 < h) (hα1 : h*(1-2*δ) ≤ 1)
+--     (hmass : ∀ a, 1-δ ≤ massSet (D a) (G a))
+--     (hbad : ∀ a i, i ∉ G a → ε ≤ ∑ j ∈ G a, (D a).projected (K a) i j)
+--     (hgood : ∀ a (S : Finset (Cell a)), S ⊆ G a →
+--       h * min (massSet (D a) S) (massSet (D a) (G a)-massSet (D a) S) ≤
+--         flow (D a) ((D a).projected (K a)) S (G a \ S)) :
+--     ∃ c : ℝ, 0 < c ∧ ∀ a, (D a).ProjectedConductance (K a) c := by
+--   refine ⟨min ε ((h*(1-2*δ))*ε/(1+ε-h*(1-2*δ))),
+--     sharp_rate_positive hδ hε hh hα1, ?_⟩
+--   intro a
+--   exact sharp_exact_projected_conductance (D a) (K a) (symm a) (G a)
+--     hδ₀ hδ hε hh hα1 (hmass a) (hbad a) (hgood a)
+-- 
+-- #print axioms mass_nonnegative
+-- #print axioms mass_mono
+-- #print axioms mass_split
+-- #print axioms flow_mono_left
+-- #print axioms flow_mono_right
+-- #print axioms flow_right_split
+-- #print axioms incoming_le_mass
+-- #print axioms controlled_cut_visible
+-- #print axioms flow_symmetric
+-- #print axioms incoming_disjoint_capacity
+-- #print axioms escape_minus_incoming
+-- #print axioms mixed_cut_scalar
+-- #print axioms two_region_all_cuts
+-- #print axioms exact_projected_conductance
+-- #print axioms uniform_exact_projected_conductance
+-- #print axioms capacity_cut_bound
+-- #print axioms sharp_capacity_scalar
+-- #print axioms sharp_exact_projected_conductance
+-- #print axioms sharp_rate_positive
+-- #print axioms uniform_sharp_exact_projected_conductance
+-- end NeoWilsonMixedCuts
+-- 
+-- 
+-- end
+-- end MassGapArchive.M022
+-- 
+/-! PORTABILITY ARCHIVE M023: source requires an external restored reference module unavailable in standard Mathlib. Entire prior source is retained below, inactive. Its previously proven local-reference statements are not removed from the research provenance or asserted as Mathlib-only theorems. -/
+-- /-! Archive M023: evidence/neo-research-frontiers/physical-ym/reference-replay/NeoWilsonReferenceFrontier.lean
+-- Original Git blob 246fddcf531c1a5f1074d033a44256f688c51e86. Redundant imports lifted; source statements/proofs preserved.
+-- Standalone source is mathematical research or curriculum, not a physical mass-gap certificate. -/
+-- namespace MassGapArchive.M023
+-- 
+-- /-!
+-- Author: Uncle Ted.
+-- Statement interface, using actual reconstructed source definitions from the
+-- Shabir–Gunara–Faizal conditional archive v1.0.0 (arXiv:2612.30552).
+-- The tuned physical Wilson inputs and uniform estimate are NOT asserted here.
+-- -/
+-- open MeasureTheory ProbabilityTheory
+-- namespace NeoWilsonReferenceFrontier
+-- 
+-- variable {A : Type*} {X Cell : A → Type*} [∀ a, MeasurableSpace (X a)]
+-- 
+-- /-- Uniform crossing bound on the genuine source predicate, across all
+-- admissible volume/cutoff indices. The real Wilson measures and kernels
+-- must be supplied by the physical construction. This is an open obligation. -/
+-- def UniformWilsonProjectedConductance
+--     (μ : ∀ a, Measure (X a))
+--     (C : ∀ a, YM.Variance.Cells (μ a) (Cell a))
+--     (K : ∀ a, Kernel (X a) (X a)) : Prop :=
+--   ∃ c : ℝ, 0 < c ∧ ∀ a, (C a).ProjectedConductance (K a) c
+-- 
+-- #check UniformWilsonProjectedConductance
+-- #check YM.Variance.Cells.projectedConductance_iff
+-- #check YM.Doob.transition_edge
+-- #print axioms YM.Variance.Cells.projectedConductance_iff
+-- #print axioms YM.Doob.transition_edge
+-- 
+-- end NeoWilsonReferenceFrontier
+-- 
+-- end MassGapArchive.M023
+-- 
+/-! PORTABILITY ARCHIVE M024: source requires an external restored reference module unavailable in standard Mathlib. Entire prior source is retained below, inactive. Its previously proven local-reference statements are not removed from the research provenance or asserted as Mathlib-only theorems. -/
+-- /-! Archive M024: evidence/neo-research-frontiers/physical-ym/reflected-restriction/NeoWilsonReflection.lean
+-- Original Git blob c779cdee8300fcc22b0d79ef9c5e503bbb45c0aa. Redundant imports lifted; source statements/proofs preserved.
+-- Standalone source is mathematical research or curriculum, not a physical mass-gap certificate. -/
+-- namespace MassGapArchive.M024
+-- 
+-- /-!
+-- Author: Uncle Ted.
+-- Actual reflected restriction of the original reversible edge law.
+-- Holding exits is diagonal and produces no new within-cell motion.
+-- No physical within-cell Poincare inequality is asserted.
+-- -/
+-- open MeasureTheory ProbabilityTheory Set
+-- open scoped ENNReal ProbabilityTheory
+-- noncomputable section
+-- namespace NeoWilsonReflection
+-- 
+-- variable {X : Type*} [MeasurableSpace X]
+-- variable (μ : Measure X) [IsProbabilityMeasure μ]
+-- variable (K : Kernel X X) [IsMarkovKernel K]
+-- variable (S : Set X) (hS : MeasurableSet S)
+-- 
+-- /-- Measurable kernel with actual restricted row plus a hold atom. -/
+-- def reflectedKernel : Kernel X X where
+--   toFun x := (K x).restrict S + K x Sᶜ • Measure.dirac x
+--   measurable' := by
+--     refine Measure.measurable_of_measurable_coe _ fun T hT => ?_
+--     simp_rw [add_apply, Measure.restrict_apply hT, smul_apply, smul_eq_mul, Measure.dirac_apply' _ hT]
+--     exact (K.measurable_coe (hT.inter hS)).add ((K.measurable_coe hS.compl).mul
+--       (measurable_const.indicator hT))
+-- 
+-- omit [IsMarkovKernel K] in
+-- theorem reflected_apply (x : X) :
+--     reflectedKernel K S hS x = (K x).restrict S + K x Sᶜ • Measure.dirac x := rfl
+-- 
+-- instance reflected_markov : IsMarkovKernel (reflectedKernel K S hS) := by
+--   constructor
+--   intro x
+--   constructor
+--   rw [reflected_apply, add_apply, Measure.restrict_apply_univ, smul_apply]
+--   simp only [Measure.dirac_apply_of_mem (mem_univ x), smul_eq_mul, mul_one]
+--   exact (measure_add_measure_compl hS).trans measure_univ
+-- 
+-- /-- Restricted joint law is original joint law on S×S plus a diagonal hold
+--     contribution. On rectangles this is exact, including rare cells. -/
+-- theorem reflected_joint_rectangle (A B : Set X)
+--     (hA : MeasurableSet A) (hB : MeasurableSet B) :
+--     (μ.restrict S ⊗ₘ reflectedKernel K S hS) (A ×ˢ B) =
+--       (μ ⊗ₘ K) ((A ∩ S) ×ˢ (B ∩ S)) +
+--         ∫⁻ x in B ∩ (A ∩ S), K x Sᶜ ∂μ := by
+--   rw [Measure.compProd_apply_prod hA hB, Measure.restrict_restrict hA]
+--   simp_rw [reflected_apply, add_apply, Measure.restrict_apply hB, smul_apply, smul_eq_mul]
+--   rw [lintegral_add_left (K.measurable_coe (hB.inter hS)),
+--     ← Measure.compProd_apply_prod (hA.inter hS) (hB.inter hS)]
+--   congr 1
+--   have he : (fun x => K x Sᶜ * Measure.dirac x B) =
+--       B.indicator (fun x => K x Sᶜ) := by
+--     funext x
+--     by_cases hx : x ∈ B <;> simp [Measure.dirac_apply' _ hB,hx,indicator]
+--   rw [he, lintegral_indicator hB, Measure.restrict_restrict hB]
+-- 
+-- /-- Reversibility is inherited by the exact reflected kernel with respect
+--     to the unnormalized stationary restriction. -/
+-- theorem reflected_joint_symmetric
+--     (symm : (μ ⊗ₘ K).map Prod.swap = μ ⊗ₘ K) :
+--     ((μ.restrict S) ⊗ₘ reflectedKernel K S hS).map Prod.swap =
+--        (μ.restrict S) ⊗ₘ reflectedKernel K S hS := by
+--   apply Measure.ext_prod
+--   intro A B hA hB
+--   rw [Measure.map_apply measurable_swap (hA.prod hB)]
+--   have swapAB : Prod.swap ⁻¹' (A ×ˢ B) = B ×ˢ A := by
+--     ext p
+--     simp [and_comm]
+--   rw [swapAB, reflected_joint_rectangle μ K S hS B A hB hA,
+--     reflected_joint_rectangle μ K S hS A B hA hB]
+--   have h := congrArg (fun M : Measure (X × X) => M ((A ∩ S) ×ˢ (B ∩ S))) symm
+--   rw [Measure.map_apply measurable_swap ((hA.inter hS).prod (hB.inter hS))] at h
+--   have he : Prod.swap ⁻¹' ((A ∩ S) ×ˢ (B ∩ S)) = (B ∩ S) ×ˢ (A ∩ S) := by
+--     ext p
+--     simp [and_comm]
+--   rw [he] at h
+--   have hs : A ∩ (B ∩ S) = B ∩ (A ∩ S) := by
+--     ext x
+--     simp only [mem_inter_iff]
+--     tauto
+--   rw [h, hs]
+-- 
+-- /-- Normalize the source restricted law; reversibility is not lost. -/
+-- theorem reflected_conditional_symmetric
+--     (symm : (μ ⊗ₘ K).map Prod.swap = μ ⊗ₘ K) :
+--     ((ProbabilityTheory.cond μ S) ⊗ₘ reflectedKernel K S hS).map Prod.swap =
+--       (ProbabilityTheory.cond μ S) ⊗ₘ reflectedKernel K S hS := by
+--   unfold ProbabilityTheory.cond
+--   rw [Measure.compProd_smul_left, Measure.map_smul _ measurable_swap.aemeasurable, reflected_joint_symmetric μ K S hS symm]
+-- 
+-- /-- Expressed on the actual archive conditional cell measure. -/
+-- theorem reflected_actual_cell_symmetric
+--     {I : Type*} [Fintype I] (C : YM.Variance.Cells μ I) (i : I)
+--     (symm : (μ ⊗ₘ K).map Prod.swap = μ ⊗ₘ K) :
+--     ((C.law i) ⊗ₘ reflectedKernel K (C.cell i) (C.meas i)).map Prod.swap =
+--       C.law i ⊗ₘ reflectedKernel K (C.cell i) (C.meas i) :=
+--   reflected_conditional_symmetric μ K (C.cell i) (C.meas i) symm
+-- 
+-- /-- Actual conditional stationary second marginal. -/
+-- theorem reflected_actual_cell_stationary
+--     {I : Type*} [Fintype I] (C : YM.Variance.Cells μ I) (i : I)
+--     (symm : (μ ⊗ₘ K).map Prod.swap = μ ⊗ₘ K) :
+--     ((C.law i) ⊗ₘ reflectedKernel K (C.cell i) (C.meas i)).snd = C.law i := by
+--   have h := congrArg Measure.fst (reflected_actual_cell_symmetric μ K C i symm)
+--   rw [Measure.fst_map_swap, Measure.fst_compProd] at h
+--   exact h
+-- 
+-- #print axioms reflected_apply
+-- #print axioms reflected_joint_rectangle
+-- #print axioms reflected_joint_symmetric
+-- #print axioms reflected_conditional_symmetric
+-- #print axioms reflected_actual_cell_symmetric
+-- #print axioms reflected_actual_cell_stationary
+-- end NeoWilsonReflection
+-- 
+-- 
+-- end
+-- end MassGapArchive.M024
+-- 
 /-! Archive M025: evidence/neo-research-frontiers/physical-ym/row-moment-lessons/NeoWilsonRowMoment.lean
 Original Git blob 713f1a43832cdee480f023a24b32013ec91346d8. Redundant imports lifted; source statements/proofs preserved.
 Standalone source is mathematical research or curriculum, not a physical mass-gap certificate. -/
@@ -2305,224 +2307,225 @@ end NeoWilsonRowMoment
 end
 end MassGapArchive.M025
 
-/-! Archive M026: evidence/neo-research-frontiers/physical-ym/sequential-projection/NeoWilsonSequentialProjection.lean
-Original Git blob aeedf712ceb000acb4bad8aa45c21255dc8c5dae. Redundant imports lifted; source statements/proofs preserved.
-Standalone source is mathematical research or curriculum, not a physical mass-gap certificate. -/
-namespace MassGapArchive.M026
-
-/-!
-Author: Uncle Ted.
-Sufficient sequential conditional factorization criterion for the original
-projected Wilson matrix, with a uniform loss budget. No independence assumed,
-no claim the factorization/loss hypothesis holds in physical theory.
--/
-open MeasureTheory ProbabilityTheory Finset
-open scoped BigOperators ProbabilityTheory
-noncomputable section
-namespace NeoWilsonSequentialProjection
-
-theorem exp_loss_le_one_sub {z : ℝ} (hz : 0 ≤ z) (hz2 : z ≤ 1/2) :
-    Real.exp (-2*z) ≤ 1-z := by
-  have hp : 0 ≤ 1-z := by linarith
-  have he : 1+2*z ≤ Real.exp (2*z) := by
-    linarith [Real.add_one_le_exp (2*z)]
-  have hprod := mul_le_mul_of_nonneg_left he hp
-  have h1 : 1 ≤ (1-z)*Real.exp (2*z) := by
-    nlinarith [mul_nonneg hz (sub_nonneg.mpr hz2)]
-  rw [show -2*z = -(2*z) by ring, Real.exp_neg, ← one_div]
-  exact (div_le_iff₀ (Real.exp_pos _)).2 h1
-
-theorem product_retention_of_budget {R : Type*} [Fintype R]
-    (η : R → ℝ) {L : ℝ} (hη0 : ∀ r, 0 ≤ η r)
-    (hη2 : ∀ r, η r ≤ 1/2) (hbudget : ∑ r, η r ≤ L) :
-    Real.exp (-2*L) ≤ ∏ r, (1-η r) := by
-  calc
-    _ ≤ Real.exp (-2 * ∑ r, η r) := Real.exp_le_exp.mpr (by linarith)
-    _ = ∏ r, Real.exp (-2*η r) := by rw [← Real.exp_sum, Finset.mul_sum]
-    _ ≤ _ := Finset.prod_le_prod₀ (fun r _ => (Real.exp_pos _).le)
-      (fun r _ => exp_loss_le_one_sub (hη0 r) (hη2 r))
-
-theorem factorized_minorization {R : Type*} [Fintype R]
-    (p q η : R → ℝ) {L : ℝ}
-    (_hp : ∀ r, 0 ≤ p r) (hq : ∀ r, 0 ≤ q r)
-    (hη0 : ∀ r, 0 ≤ η r) (hη2 : ∀ r, η r ≤ 1/2)
-    (hbudget : ∑ r, η r ≤ L)
-    (hlocal : ∀ r, (1-η r)*q r ≤ p r) :
-    Real.exp (-2*L) * (∏ r, q r) ≤ ∏ r, p r := by
-  have hqprod : 0 ≤ ∏ r, q r := Finset.prod_nonneg fun r _ => hq r
-  calc
-    _ ≤ (∏ r, (1-η r))*(∏ r, q r) :=
-      mul_le_mul_of_nonneg_right (product_retention_of_budget η hη0 hη2 hbudget) hqprod
-    _ = ∏ r, (1-η r)*q r := (Finset.prod_mul_distrib).symm
-    _ ≤ _ := Finset.prod_le_prod₀ (fun r _ => mul_nonneg (by linarith [hη2 r]) (hq r))
-      (fun r _ => hlocal r)
-
-variable {X I : Type*} [MeasurableSpace X] [Fintype I] [DecidableEq I]
-variable {μ : Measure X} [IsProbabilityMeasure μ]
-variable (C : YM.Variance.Cells μ I) (K : Kernel X X) [IsMarkovKernel K]
-
-/-- Exact source all-cut criterion under a joint projected row minorization. -/
-theorem projected_conductance_of_minorization {c : ℝ} (hc : 0 ≤ c)
-    (hminor : ∀ i j, c*C.mass j ≤ C.projected K i j) :
-    C.ProjectedConductance K (c/2) := by
-  rw [C.projectedConductance_iff K]
-  intro S hs0 hs
-  have hsum : (∑ i ∈ S, C.mass i) + (∑ j ∈ Sᶜ, C.mass j) = 1 := by
-    rw [Finset.sum_add_sum_compl, C.mass_sum]
-  have hcomp : 1/2 ≤ ∑ j ∈ Sᶜ, C.mass j := by linarith
-  calc
-    _ = (c*(∑ i ∈ S, C.mass i))*(1/2) := by ring
-    _ ≤ (c*(∑ i ∈ S, C.mass i))*(∑ j ∈ Sᶜ, C.mass j) :=
-      mul_le_mul_of_nonneg_left hcomp (mul_nonneg hc hs0.le)
-    _ = (∑ i ∈ S, C.mass i)*(c*(∑ j ∈ Sᶜ, C.mass j)) := by ring
-    _ = ∑ i ∈ S, C.mass i*(c*(∑ j ∈ Sᶜ, C.mass j)) := by rw [Finset.sum_mul]
-    _ = ∑ i ∈ S, ∑ j ∈ Sᶜ, C.mass i*(c*C.mass j) := by
-      refine Finset.sum_congr rfl fun i _ => ?_
-      rw [Finset.mul_sum, Finset.mul_sum]
-    _ ≤ _ := Finset.sum_le_sum fun i _ => Finset.sum_le_sum fun j _ =>
-      mul_le_mul_of_nonneg_left (hminor i j) (C.mass_pos i).le
-
-/-- The p and q factors are conditional probabilities for the same output
-    history, supplied by genuine disintegration; exact factorizations
-    required. Marginal minorization does not imply this hypothesis. -/
-theorem projected_sequential_conductance {R : Type*} [Fintype R]
-    (p : I → I → R → ℝ) (q : I → R → ℝ) (η : R → ℝ) {L : ℝ}
-    (hp : ∀ i j r, 0 ≤ p i j r) (hq : ∀ j r, 0 ≤ q j r)
-    (hη0 : ∀ r, 0 ≤ η r) (hη2 : ∀ r, η r ≤ 1/2)
-    (hbudget : ∑ r, η r ≤ L)
-    (hP : ∀ i j, C.projected K i j = ∏ r, p i j r)
-    (hπ : ∀ j, C.mass j = ∏ r, q j r)
-    (hlocal : ∀ i j r, (1-η r)*q j r ≤ p i j r) :
-    C.ProjectedConductance K (Real.exp (-2*L)/2) := by
-  apply projected_conductance_of_minorization C K (Real.exp_pos _).le
-  intro i j
-  rw [hP i j, hπ j]
-  exact factorized_minorization (p i j) (q j) η (hp i j) (hq j)
-    hη0 hη2 hbudget (hlocal i j)
-
-/-- Uniform statement across varying volume/cutoff indices, block counts,
-    and finite cells, with one common summable conditional-loss budget. -/
-theorem uniform_projected_sequential_conductance
-    {A : Type*} {Y Cell Block : A → Type*} [∀ a, MeasurableSpace (Y a)]
-    [∀ a, Fintype (Cell a)] [∀ a, DecidableEq (Cell a)] [∀ a, Fintype (Block a)]
-    (ν : ∀ a, Measure (Y a)) [∀ a, IsProbabilityMeasure (ν a)]
-    (D : ∀ a, YM.Variance.Cells (ν a) (Cell a))
-    (T : ∀ a, Kernel (Y a) (Y a)) [∀ a, IsMarkovKernel (T a)]
-    (p : ∀ a, Cell a → Cell a → Block a → ℝ)
-    (q : ∀ a, Cell a → Block a → ℝ) (η : ∀ a, Block a → ℝ) {L : ℝ}
-    (hp : ∀ a i j r, 0 ≤ p a i j r) (hq : ∀ a j r, 0 ≤ q a j r)
-    (hη0 : ∀ a r, 0 ≤ η a r) (hη2 : ∀ a r, η a r ≤ 1/2)
-    (hbudget : ∀ a, ∑ r, η a r ≤ L)
-    (hP : ∀ a i j, (D a).projected (T a) i j = ∏ r, p a i j r)
-    (hπ : ∀ a j, (D a).mass j = ∏ r, q a j r)
-    (hlocal : ∀ a i j r, (1-η a r)*q a j r ≤ p a i j r) :
-    ∃ c : ℝ, 0 < c ∧ ∀ a, (D a).ProjectedConductance (T a) c := by
-  refine ⟨Real.exp (-2*L)/2, by positivity, ?_⟩
-  intro a
-  exact projected_sequential_conductance (D a) (T a) (p a) (q a) (η a)
-    (hp a) (hq a) (hη0 a) (hη2 a) (hbudget a) (hP a) (hπ a) (hlocal a)
-
-omit [DecidableEq I] in
-/-- Actual stationary cell mass lower bound from a joint-observable
-minorization and original reversibility, not from marginal independence. -/
-theorem stationary_mass_lower_of_joint_minorization
-    (symm : (μ ⊗ₘ K).map Prod.swap = μ ⊗ₘ K)
-    (w : I → ℝ) {a : ℝ}
-    (hminor : ∀ i j, a*w j ≤ C.projected K i j) (U : Finset I) :
-    a*(∑ j ∈ U,w j) ≤ ∑ j ∈ U,C.mass j := by
-  have hp := C.projected_reversible K symm
-  rw [Finset.mul_sum]
-  refine Finset.sum_le_sum fun j _ => ?_
-  calc
-    _ = (∑ i,C.mass i)*(a*w j) := by rw [C.mass_sum,one_mul]
-    _ = ∑ i,C.mass i*(a*w j) := by rw [Finset.sum_mul]
-    _ ≤ ∑ i,C.mass i*C.projected K i j :=
-      Finset.sum_le_sum fun i _ => mul_le_mul_of_nonneg_left (hminor i j) (C.mass_pos i).le
-    _ = _ := C.invariant hp j
-
-omit [Fintype I] [DecidableEq I] [IsProbabilityMeasure μ] [IsMarkovKernel K] in
-/-- Quantitative stay probability in a fixed local-bin cell. -/
-theorem projected_stay_lower_of_joint_minorization
-    (w : I → ℝ) {a : ℝ}
-    (hminor : ∀ i j, a*w j ≤ C.projected K i j) (i : I) (S : Finset I) :
-    a*(∑ j ∈ S, w j) ≤ ∑ j ∈ S,C.projected K i j := by
-  rw [Finset.mul_sum]
-  exact Finset.sum_le_sum fun j _ => hminor i j
-
-/-- Stationary marginal upper bound derived via complementary joint minorization. -/
-theorem stationary_mass_upper_of_joint_minorization
-    (symm : (μ ⊗ₘ K).map Prod.swap = μ ⊗ₘ K)
-    (w : I → ℝ) (hw : ∑ j,w j = 1) {a : ℝ}
-    (hminor : ∀ i j, a*w j ≤ C.projected K i j) (U : Finset I) :
-    (∑ j ∈ U,C.mass j) ≤ a*(∑ j ∈ U,w j)+(1-a) := by
-  have hc := stationary_mass_lower_of_joint_minorization C K symm w hminor Uᶜ
-  have hsC : (∑ j ∈ U,C.mass j)+(∑ j ∈ Uᶜ,C.mass j) = 1 := by
-    rw [Finset.sum_add_sum_compl,C.mass_sum]
-  have hsw : (∑ j ∈ U,w j)+(∑ j ∈ Uᶜ,w j) = 1 := by
-    rw [Finset.sum_add_sum_compl,hw]
-  have hweighted := congrArg (fun x : ℝ => a*x) hsw
-  rw [mul_add,mul_one] at hweighted
-  linarith
-
-/-- Actual reflected conditional LOCAL-OBSERVABLE projection: for S a fixed
-positive-reference-mass cell on the joint observable labels, all cuts A⊆S
-with mass at most half the cell have original inside-S flow at least
-(a*referenceMass(S))/4 times their mass. Dividing by mass(S) gives the
-same conductance constant for the reflected conditional projection.
-Diagonal holds contribute no cut flow. This gives no high-mode full-cell gap. -/
-theorem fixed_cell_projected_escape
-    (symm : (μ ⊗ₘ K).map Prod.swap = μ ⊗ₘ K)
-    (w : I → ℝ) (hw : ∑ j,w j = 1) {a : ℝ}
-    (hminor : ∀ i j, a*w j ≤ C.projected K i j) (S A : Finset I)
-    (hA : A ⊆ S)
-    (hhalf : (∑ i ∈ A,C.mass i) ≤ (∑ i ∈ S,C.mass i)/2)
-    (hloss : 1-a ≤ a*(∑ j ∈ S,w j)/4) :
-    a*(∑ j ∈ S,w j)/4 * (∑ i ∈ A,C.mass i) ≤
-      ∑ i ∈ A, ∑ j ∈ S \ A,C.mass i*C.projected K i j := by
-  have hlower := stationary_mass_lower_of_joint_minorization C K symm w hminor S
-  have hupper := stationary_mass_upper_of_joint_minorization C K symm w hw hminor (S \ A)
-  have hs : (∑ i ∈ S \ A,C.mass i)+(∑ i ∈ A,C.mass i) = ∑ i ∈ S,C.mass i :=
-    Finset.sum_sdiff hA
-  have hcut : a*(∑ j ∈ S,w j)/4 ≤ a*(∑ j ∈ S \ A,w j) := by linarith
-  rw [Finset.mul_sum]
-  refine Finset.sum_le_sum fun i _ => ?_
-  rw [← Finset.mul_sum, mul_comm (a*(∑ j ∈ S,w j)/4)]
-  exact mul_le_mul_of_nonneg_left
-    (hcut.trans (projected_stay_lower_of_joint_minorization C K w hminor i (S \ A)))
-    (C.mass_pos i).le
-
-/-- Normalized conditional cut form for actual original inside-cell flows. -/
-theorem fixed_cell_conditional_cut
-    (symm : (μ ⊗ₘ K).map Prod.swap = μ ⊗ₘ K)
-    (w : I → ℝ) (hw : ∑ j,w j = 1) {a : ℝ}
-    (hminor : ∀ i j, a*w j ≤ C.projected K i j) (S A : Finset I)
-    (hA : A ⊆ S) (hS : 0 < ∑ i ∈ S,C.mass i)
-    (hhalf : (∑ i ∈ A,C.mass i) ≤ (∑ i ∈ S,C.mass i)/2)
-    (hloss : 1-a ≤ a*(∑ j ∈ S,w j)/4) :
-    (a*(∑ j ∈ S,w j)/4) * ((∑ i ∈ A,C.mass i)/(∑ i ∈ S,C.mass i)) ≤
-      (∑ i ∈ A, ∑ j ∈ S \ A,C.mass i*C.projected K i j)/(∑ i ∈ S,C.mass i) := by
-  calc
-    _ = ((a*(∑ j ∈ S,w j)/4)*(∑ i ∈ A,C.mass i))/(∑ i ∈ S,C.mass i) := by ring
-    _ ≤ _ := div_le_div_of_nonneg_right
-      (fixed_cell_projected_escape C K symm w hw hminor S A hA hhalf hloss) hS.le
-
-#print axioms exp_loss_le_one_sub
-#print axioms product_retention_of_budget
-#print axioms factorized_minorization
-#print axioms projected_conductance_of_minorization
-#print axioms projected_sequential_conductance
-#print axioms uniform_projected_sequential_conductance
-#print axioms stationary_mass_lower_of_joint_minorization
-#print axioms projected_stay_lower_of_joint_minorization
-#print axioms stationary_mass_upper_of_joint_minorization
-#print axioms fixed_cell_projected_escape
-#print axioms fixed_cell_conditional_cut
-end NeoWilsonSequentialProjection
-
-
-end
-end MassGapArchive.M026
-
+/-! PORTABILITY ARCHIVE M026: source requires an external restored reference module unavailable in standard Mathlib. Entire prior source is retained below, inactive. Its previously proven local-reference statements are not removed from the research provenance or asserted as Mathlib-only theorems. -/
+-- /-! Archive M026: evidence/neo-research-frontiers/physical-ym/sequential-projection/NeoWilsonSequentialProjection.lean
+-- Original Git blob aeedf712ceb000acb4bad8aa45c21255dc8c5dae. Redundant imports lifted; source statements/proofs preserved.
+-- Standalone source is mathematical research or curriculum, not a physical mass-gap certificate. -/
+-- namespace MassGapArchive.M026
+-- 
+-- /-!
+-- Author: Uncle Ted.
+-- Sufficient sequential conditional factorization criterion for the original
+-- projected Wilson matrix, with a uniform loss budget. No independence assumed,
+-- no claim the factorization/loss hypothesis holds in physical theory.
+-- -/
+-- open MeasureTheory ProbabilityTheory Finset
+-- open scoped BigOperators ProbabilityTheory
+-- noncomputable section
+-- namespace NeoWilsonSequentialProjection
+-- 
+-- theorem exp_loss_le_one_sub {z : ℝ} (hz : 0 ≤ z) (hz2 : z ≤ 1/2) :
+--     Real.exp (-2*z) ≤ 1-z := by
+--   have hp : 0 ≤ 1-z := by linarith
+--   have he : 1+2*z ≤ Real.exp (2*z) := by
+--     linarith [Real.add_one_le_exp (2*z)]
+--   have hprod := mul_le_mul_of_nonneg_left he hp
+--   have h1 : 1 ≤ (1-z)*Real.exp (2*z) := by
+--     nlinarith [mul_nonneg hz (sub_nonneg.mpr hz2)]
+--   rw [show -2*z = -(2*z) by ring, Real.exp_neg, ← one_div]
+--   exact (div_le_iff₀ (Real.exp_pos _)).2 h1
+-- 
+-- theorem product_retention_of_budget {R : Type*} [Fintype R]
+--     (η : R → ℝ) {L : ℝ} (hη0 : ∀ r, 0 ≤ η r)
+--     (hη2 : ∀ r, η r ≤ 1/2) (hbudget : ∑ r, η r ≤ L) :
+--     Real.exp (-2*L) ≤ ∏ r, (1-η r) := by
+--   calc
+--     _ ≤ Real.exp (-2 * ∑ r, η r) := Real.exp_le_exp.mpr (by linarith)
+--     _ = ∏ r, Real.exp (-2*η r) := by rw [← Real.exp_sum, Finset.mul_sum]
+--     _ ≤ _ := Finset.prod_le_prod₀ (fun r _ => (Real.exp_pos _).le)
+--       (fun r _ => exp_loss_le_one_sub (hη0 r) (hη2 r))
+-- 
+-- theorem factorized_minorization {R : Type*} [Fintype R]
+--     (p q η : R → ℝ) {L : ℝ}
+--     (_hp : ∀ r, 0 ≤ p r) (hq : ∀ r, 0 ≤ q r)
+--     (hη0 : ∀ r, 0 ≤ η r) (hη2 : ∀ r, η r ≤ 1/2)
+--     (hbudget : ∑ r, η r ≤ L)
+--     (hlocal : ∀ r, (1-η r)*q r ≤ p r) :
+--     Real.exp (-2*L) * (∏ r, q r) ≤ ∏ r, p r := by
+--   have hqprod : 0 ≤ ∏ r, q r := Finset.prod_nonneg fun r _ => hq r
+--   calc
+--     _ ≤ (∏ r, (1-η r))*(∏ r, q r) :=
+--       mul_le_mul_of_nonneg_right (product_retention_of_budget η hη0 hη2 hbudget) hqprod
+--     _ = ∏ r, (1-η r)*q r := (Finset.prod_mul_distrib).symm
+--     _ ≤ _ := Finset.prod_le_prod₀ (fun r _ => mul_nonneg (by linarith [hη2 r]) (hq r))
+--       (fun r _ => hlocal r)
+-- 
+-- variable {X I : Type*} [MeasurableSpace X] [Fintype I] [DecidableEq I]
+-- variable {μ : Measure X} [IsProbabilityMeasure μ]
+-- variable (C : YM.Variance.Cells μ I) (K : Kernel X X) [IsMarkovKernel K]
+-- 
+-- /-- Exact source all-cut criterion under a joint projected row minorization. -/
+-- theorem projected_conductance_of_minorization {c : ℝ} (hc : 0 ≤ c)
+--     (hminor : ∀ i j, c*C.mass j ≤ C.projected K i j) :
+--     C.ProjectedConductance K (c/2) := by
+--   rw [C.projectedConductance_iff K]
+--   intro S hs0 hs
+--   have hsum : (∑ i ∈ S, C.mass i) + (∑ j ∈ Sᶜ, C.mass j) = 1 := by
+--     rw [Finset.sum_add_sum_compl, C.mass_sum]
+--   have hcomp : 1/2 ≤ ∑ j ∈ Sᶜ, C.mass j := by linarith
+--   calc
+--     _ = (c*(∑ i ∈ S, C.mass i))*(1/2) := by ring
+--     _ ≤ (c*(∑ i ∈ S, C.mass i))*(∑ j ∈ Sᶜ, C.mass j) :=
+--       mul_le_mul_of_nonneg_left hcomp (mul_nonneg hc hs0.le)
+--     _ = (∑ i ∈ S, C.mass i)*(c*(∑ j ∈ Sᶜ, C.mass j)) := by ring
+--     _ = ∑ i ∈ S, C.mass i*(c*(∑ j ∈ Sᶜ, C.mass j)) := by rw [Finset.sum_mul]
+--     _ = ∑ i ∈ S, ∑ j ∈ Sᶜ, C.mass i*(c*C.mass j) := by
+--       refine Finset.sum_congr rfl fun i _ => ?_
+--       rw [Finset.mul_sum, Finset.mul_sum]
+--     _ ≤ _ := Finset.sum_le_sum fun i _ => Finset.sum_le_sum fun j _ =>
+--       mul_le_mul_of_nonneg_left (hminor i j) (C.mass_pos i).le
+-- 
+-- /-- The p and q factors are conditional probabilities for the same output
+--     history, supplied by genuine disintegration; exact factorizations
+--     required. Marginal minorization does not imply this hypothesis. -/
+-- theorem projected_sequential_conductance {R : Type*} [Fintype R]
+--     (p : I → I → R → ℝ) (q : I → R → ℝ) (η : R → ℝ) {L : ℝ}
+--     (hp : ∀ i j r, 0 ≤ p i j r) (hq : ∀ j r, 0 ≤ q j r)
+--     (hη0 : ∀ r, 0 ≤ η r) (hη2 : ∀ r, η r ≤ 1/2)
+--     (hbudget : ∑ r, η r ≤ L)
+--     (hP : ∀ i j, C.projected K i j = ∏ r, p i j r)
+--     (hπ : ∀ j, C.mass j = ∏ r, q j r)
+--     (hlocal : ∀ i j r, (1-η r)*q j r ≤ p i j r) :
+--     C.ProjectedConductance K (Real.exp (-2*L)/2) := by
+--   apply projected_conductance_of_minorization C K (Real.exp_pos _).le
+--   intro i j
+--   rw [hP i j, hπ j]
+--   exact factorized_minorization (p i j) (q j) η (hp i j) (hq j)
+--     hη0 hη2 hbudget (hlocal i j)
+-- 
+-- /-- Uniform statement across varying volume/cutoff indices, block counts,
+--     and finite cells, with one common summable conditional-loss budget. -/
+-- theorem uniform_projected_sequential_conductance
+--     {A : Type*} {Y Cell Block : A → Type*} [∀ a, MeasurableSpace (Y a)]
+--     [∀ a, Fintype (Cell a)] [∀ a, DecidableEq (Cell a)] [∀ a, Fintype (Block a)]
+--     (ν : ∀ a, Measure (Y a)) [∀ a, IsProbabilityMeasure (ν a)]
+--     (D : ∀ a, YM.Variance.Cells (ν a) (Cell a))
+--     (T : ∀ a, Kernel (Y a) (Y a)) [∀ a, IsMarkovKernel (T a)]
+--     (p : ∀ a, Cell a → Cell a → Block a → ℝ)
+--     (q : ∀ a, Cell a → Block a → ℝ) (η : ∀ a, Block a → ℝ) {L : ℝ}
+--     (hp : ∀ a i j r, 0 ≤ p a i j r) (hq : ∀ a j r, 0 ≤ q a j r)
+--     (hη0 : ∀ a r, 0 ≤ η a r) (hη2 : ∀ a r, η a r ≤ 1/2)
+--     (hbudget : ∀ a, ∑ r, η a r ≤ L)
+--     (hP : ∀ a i j, (D a).projected (T a) i j = ∏ r, p a i j r)
+--     (hπ : ∀ a j, (D a).mass j = ∏ r, q a j r)
+--     (hlocal : ∀ a i j r, (1-η a r)*q a j r ≤ p a i j r) :
+--     ∃ c : ℝ, 0 < c ∧ ∀ a, (D a).ProjectedConductance (T a) c := by
+--   refine ⟨Real.exp (-2*L)/2, by positivity, ?_⟩
+--   intro a
+--   exact projected_sequential_conductance (D a) (T a) (p a) (q a) (η a)
+--     (hp a) (hq a) (hη0 a) (hη2 a) (hbudget a) (hP a) (hπ a) (hlocal a)
+-- 
+-- omit [DecidableEq I] in
+-- /-- Actual stationary cell mass lower bound from a joint-observable
+-- minorization and original reversibility, not from marginal independence. -/
+-- theorem stationary_mass_lower_of_joint_minorization
+--     (symm : (μ ⊗ₘ K).map Prod.swap = μ ⊗ₘ K)
+--     (w : I → ℝ) {a : ℝ}
+--     (hminor : ∀ i j, a*w j ≤ C.projected K i j) (U : Finset I) :
+--     a*(∑ j ∈ U,w j) ≤ ∑ j ∈ U,C.mass j := by
+--   have hp := C.projected_reversible K symm
+--   rw [Finset.mul_sum]
+--   refine Finset.sum_le_sum fun j _ => ?_
+--   calc
+--     _ = (∑ i,C.mass i)*(a*w j) := by rw [C.mass_sum,one_mul]
+--     _ = ∑ i,C.mass i*(a*w j) := by rw [Finset.sum_mul]
+--     _ ≤ ∑ i,C.mass i*C.projected K i j :=
+--       Finset.sum_le_sum fun i _ => mul_le_mul_of_nonneg_left (hminor i j) (C.mass_pos i).le
+--     _ = _ := C.invariant hp j
+-- 
+-- omit [Fintype I] [DecidableEq I] [IsProbabilityMeasure μ] [IsMarkovKernel K] in
+-- /-- Quantitative stay probability in a fixed local-bin cell. -/
+-- theorem projected_stay_lower_of_joint_minorization
+--     (w : I → ℝ) {a : ℝ}
+--     (hminor : ∀ i j, a*w j ≤ C.projected K i j) (i : I) (S : Finset I) :
+--     a*(∑ j ∈ S, w j) ≤ ∑ j ∈ S,C.projected K i j := by
+--   rw [Finset.mul_sum]
+--   exact Finset.sum_le_sum fun j _ => hminor i j
+-- 
+-- /-- Stationary marginal upper bound derived via complementary joint minorization. -/
+-- theorem stationary_mass_upper_of_joint_minorization
+--     (symm : (μ ⊗ₘ K).map Prod.swap = μ ⊗ₘ K)
+--     (w : I → ℝ) (hw : ∑ j,w j = 1) {a : ℝ}
+--     (hminor : ∀ i j, a*w j ≤ C.projected K i j) (U : Finset I) :
+--     (∑ j ∈ U,C.mass j) ≤ a*(∑ j ∈ U,w j)+(1-a) := by
+--   have hc := stationary_mass_lower_of_joint_minorization C K symm w hminor Uᶜ
+--   have hsC : (∑ j ∈ U,C.mass j)+(∑ j ∈ Uᶜ,C.mass j) = 1 := by
+--     rw [Finset.sum_add_sum_compl,C.mass_sum]
+--   have hsw : (∑ j ∈ U,w j)+(∑ j ∈ Uᶜ,w j) = 1 := by
+--     rw [Finset.sum_add_sum_compl,hw]
+--   have hweighted := congrArg (fun x : ℝ => a*x) hsw
+--   rw [mul_add,mul_one] at hweighted
+--   linarith
+-- 
+-- /-- Actual reflected conditional LOCAL-OBSERVABLE projection: for S a fixed
+-- positive-reference-mass cell on the joint observable labels, all cuts A⊆S
+-- with mass at most half the cell have original inside-S flow at least
+-- (a*referenceMass(S))/4 times their mass. Dividing by mass(S) gives the
+-- same conductance constant for the reflected conditional projection.
+-- Diagonal holds contribute no cut flow. This gives no high-mode full-cell gap. -/
+-- theorem fixed_cell_projected_escape
+--     (symm : (μ ⊗ₘ K).map Prod.swap = μ ⊗ₘ K)
+--     (w : I → ℝ) (hw : ∑ j,w j = 1) {a : ℝ}
+--     (hminor : ∀ i j, a*w j ≤ C.projected K i j) (S A : Finset I)
+--     (hA : A ⊆ S)
+--     (hhalf : (∑ i ∈ A,C.mass i) ≤ (∑ i ∈ S,C.mass i)/2)
+--     (hloss : 1-a ≤ a*(∑ j ∈ S,w j)/4) :
+--     a*(∑ j ∈ S,w j)/4 * (∑ i ∈ A,C.mass i) ≤
+--       ∑ i ∈ A, ∑ j ∈ S \ A,C.mass i*C.projected K i j := by
+--   have hlower := stationary_mass_lower_of_joint_minorization C K symm w hminor S
+--   have hupper := stationary_mass_upper_of_joint_minorization C K symm w hw hminor (S \ A)
+--   have hs : (∑ i ∈ S \ A,C.mass i)+(∑ i ∈ A,C.mass i) = ∑ i ∈ S,C.mass i :=
+--     Finset.sum_sdiff hA
+--   have hcut : a*(∑ j ∈ S,w j)/4 ≤ a*(∑ j ∈ S \ A,w j) := by linarith
+--   rw [Finset.mul_sum]
+--   refine Finset.sum_le_sum fun i _ => ?_
+--   rw [← Finset.mul_sum, mul_comm (a*(∑ j ∈ S,w j)/4)]
+--   exact mul_le_mul_of_nonneg_left
+--     (hcut.trans (projected_stay_lower_of_joint_minorization C K w hminor i (S \ A)))
+--     (C.mass_pos i).le
+-- 
+-- /-- Normalized conditional cut form for actual original inside-cell flows. -/
+-- theorem fixed_cell_conditional_cut
+--     (symm : (μ ⊗ₘ K).map Prod.swap = μ ⊗ₘ K)
+--     (w : I → ℝ) (hw : ∑ j,w j = 1) {a : ℝ}
+--     (hminor : ∀ i j, a*w j ≤ C.projected K i j) (S A : Finset I)
+--     (hA : A ⊆ S) (hS : 0 < ∑ i ∈ S,C.mass i)
+--     (hhalf : (∑ i ∈ A,C.mass i) ≤ (∑ i ∈ S,C.mass i)/2)
+--     (hloss : 1-a ≤ a*(∑ j ∈ S,w j)/4) :
+--     (a*(∑ j ∈ S,w j)/4) * ((∑ i ∈ A,C.mass i)/(∑ i ∈ S,C.mass i)) ≤
+--       (∑ i ∈ A, ∑ j ∈ S \ A,C.mass i*C.projected K i j)/(∑ i ∈ S,C.mass i) := by
+--   calc
+--     _ = ((a*(∑ j ∈ S,w j)/4)*(∑ i ∈ A,C.mass i))/(∑ i ∈ S,C.mass i) := by ring
+--     _ ≤ _ := div_le_div_of_nonneg_right
+--       (fixed_cell_projected_escape C K symm w hw hminor S A hA hhalf hloss) hS.le
+-- 
+-- #print axioms exp_loss_le_one_sub
+-- #print axioms product_retention_of_budget
+-- #print axioms factorized_minorization
+-- #print axioms projected_conductance_of_minorization
+-- #print axioms projected_sequential_conductance
+-- #print axioms uniform_projected_sequential_conductance
+-- #print axioms stationary_mass_lower_of_joint_minorization
+-- #print axioms projected_stay_lower_of_joint_minorization
+-- #print axioms stationary_mass_upper_of_joint_minorization
+-- #print axioms fixed_cell_projected_escape
+-- #print axioms fixed_cell_conditional_cut
+-- end NeoWilsonSequentialProjection
+-- 
+-- 
+-- end
+-- end MassGapArchive.M026
+-- 
 /-! Archive M027: evidence/neo-research-frontiers/physical-ym/teacher-conditional-dynamics-v1/teacher-native-requests/task-20070.lean
 Original Git blob 458c91a95053bcccdd3809c36224f0c3210fe1d7. Redundant imports lifted; source statements/proofs preserved.
 Standalone source is mathematical research or curriculum, not a physical mass-gap certificate. -/
@@ -3595,655 +3598,658 @@ end YangMillsPhysicalConductanceTarget
 end
 end MassGapArchive.M041
 
-/-! Archive M042: evidence/neo-research-frontiers/physical-ym/w3-soft-modes/NeoWilsonW3Atoms.lean
-Original Git blob 9da088a6cb2f2ef900758b5f95a209c1fe2e6e82. Redundant imports lifted; source statements/proofs preserved.
-Standalone source is mathematical research or curriculum, not a physical mass-gap certificate. -/
-namespace MassGapArchive.M042
-
-/-!
-Author: Uncle Ted.
-Representative exact conditional W3 lesson forms. The actual physical
-stationary cell approximate tensorization is not asserted.
--/
-open MeasureTheory ProbabilityTheory Finset
-open scoped ENNReal BigOperators
-noncomputable section
-namespace NeoWilsonW3Atoms
-
-section ActualCell
-variable {X I : Type*} {exterior : MeasurableSpace X} [ambient : MeasurableSpace X] [Fintype I]
-variable {μ : Measure X} [IsProbabilityMeasure μ]
-variable (C : YM.Variance.Cells μ I)
-
-omit [Fintype I] [IsProbabilityMeasure μ] in
-theorem actual_cell_law (i : I) (A : Set X) :
-    C.law i A = (μ (C.cell i))⁻¹ * μ (C.cell i ∩ A) := by
-  exact ProbabilityTheory.cond_apply (C.meas i) μ A
-
-omit [Fintype I] in
-theorem actual_cell_support (i : I) : C.law i (C.cell i) = 1 := by
-  unfold YM.Variance.Cells.law
-  exact ProbabilityTheory.cond_apply_self (C.pos i).ne' (measure_ne_top _ _)
-
-omit [Fintype I] in
-
-theorem actual_cell_total_variance (hle : exterior ≤ ambient)
-    (i : I) (f : X → ℝ) (hf : MemLp f 2 (C.law i)) :
-    YM.Variance.variance (C.law i) f =
-      (∫ x, YM.Variance.conditionalVariance (C.law i) exterior f x ∂C.law i) +
-      YM.Variance.variance (C.law i) ((C.law i)[f | exterior]) := by
-  exact YM.Variance.total_variance hle hf
-
-end ActualCell
-
-/-- Finite two-sample representative of the actual conditional-fiber identity. -/
-theorem binary_fiber_variance (p q u v : ℝ) (h : p+q=1) :
-    p*u^2+q*v^2-(p*u+q*v)^2 = p*q*(u-v)^2 := by
-  rw [show q=1-p by linarith]
-  ring
-
-/-- Bayes normalization cancellation with explicit positive conditional masses. -/
-theorem conditioning_ratio_cancel (c d n : ℝ) (hc : 0<c) (hd : 0<d) :
-    (n/c)/(d/c) = n/d := by
-  field_simp
-
-section MeasureOrder
-variable {X : Type*} [MeasurableSpace X]
-variable (m ν : Measure X)
-
-/-- A nonnegative actual residual integrand can be transported by genuine
-    measure domination; no model-specific density bound is assumed proved. -/
-theorem residual_integral_upper (g : X → ℝ) {b : ℝ} (hb : 0 ≤ b)
-    (hdom : m ≤ ENNReal.ofReal b • ν)
-    (hgn : 0 ≤ᵐ[ENNReal.ofReal b • ν] g)
-    (hg : Integrable g (ENNReal.ofReal b • ν)) :
-    (∫ x,g x ∂m) ≤ b*(∫ x,g x ∂ν) := by
-  have h := integral_mono_measure hdom hgn hg
-  rw [integral_smul_measure, ENNReal.toReal_ofReal hb, smul_eq_mul] at h
-  exact h
-end MeasureOrder
-
-/-- Correct direction to transport AT through two-sided conditional
-    density comparison after the individual residual infima are bounded. -/
-theorem atomization_constant_compare {J : Type*} [Fintype J]
-    (Rn Rm : J → ℝ) {Vn Vm a b c : ℝ}
-    (ha : 0<a) (hb : 0≤b) (hc : 0≤c)
-    (hv : Vm ≤ b*Vn) (hAT : Vn ≤ c*(∑ j,Rn j))
-    (hres : ∀ j, a*Rn j ≤ Rm j) :
-    Vm ≤ (b/a*c)*(∑ j,Rm j) := by
-  have hs : a*(∑ j,Rn j) ≤ ∑ j,Rm j := by
-    rw [Finset.mul_sum]
-    exact Finset.sum_le_sum fun j _ => hres j
-  have hquot : (∑ j,Rn j) ≤ (∑ j,Rm j)/a := by
-    apply (le_div_iff₀ ha).2
-    simpa [mul_comm] using hs
-  calc
-    _ ≤ b*Vn := hv
-    _ ≤ b*(c*(∑ j,Rn j)) := mul_le_mul_of_nonneg_left hAT hb
-    _ ≤ b*(c*((∑ j,Rm j)/a)) := mul_le_mul_of_nonneg_left (mul_le_mul_of_nonneg_left hquot hc) hb
-    _ = _ := by ring
-
-/-- Actual conditional projection sweep norm contraction and telescoping
-    implies this scalar closure; contraction itself remains a physical input. -/
-theorem block_residual_sweep_closure {J : Type*} [Fintype J]
-    (r : J → ℝ) {N ρ : ℝ} (hN : 0≤N) (hρ : ρ<1)
-    (ht : (1-ρ)*N ≤ ∑ j,r j) :
-    (1-ρ)^2*N^2 ≤ (Fintype.card J : ℝ)*(∑ j,(r j)^2) := by
-  have hz : 0≤(1-ρ)*N := mul_nonneg (by linarith) hN
-  have hs := pow_le_pow_left₀ hz ht 2
-  have hcs := Finset.sum_mul_sq_le_sq_mul_sq Finset.univ (fun _ : J => (1:ℝ)) r
-  simp only [one_mul,one_pow,Finset.sum_const,Finset.card_univ,nsmul_eq_mul,mul_one] at hcs
-  rw [mul_pow] at hs
-  exact hs.trans hcs
-
-theorem uniform_sweep_constant {l L ρ R : ℝ}
-    (hl : 0≤l) (hL : l≤L) (hρ : ρ≤R) (hR : R<1) :
-    l/(1-ρ)^2 ≤ L/(1-R)^2 := by
-  have hden : 0<(1-R)^2 := sq_pos_of_pos (by linarith)
-  have hd : (1-R)^2 ≤ (1-ρ)^2 := by
-    apply pow_le_pow_left₀ (by linarith)
-    linarith
-  exact (div_le_div_of_nonneg_left hl hden hd).trans
-    (div_le_div_of_nonneg_right hL hden.le)
-
-/-- Exact arithmetic for the full-support correlated-bit obstruction:
-    variance 4(1-δ), sum of the two conditional residuals 8δ(1-δ).
-    This is not a Wilson example. -/
-theorem correlated_bit_AT_ratio (δ : ℝ) (hδ : 0<δ) (hδ1 : δ<1) :
-    (4*(1-δ))/(8*δ*(1-δ)) = 1/(2*δ) := by
-  have h : 1-δ ≠ 0 := by linarith
-  field_simp
-  norm_num
-
-#print axioms actual_cell_law
-#print axioms actual_cell_support
-#print axioms actual_cell_total_variance
-#print axioms binary_fiber_variance
-#print axioms conditioning_ratio_cancel
-#print axioms residual_integral_upper
-#print axioms atomization_constant_compare
-#print axioms block_residual_sweep_closure
-#print axioms uniform_sweep_constant
-#print axioms correlated_bit_AT_ratio
-end NeoWilsonW3Atoms
-
-
-end
-end MassGapArchive.M042
-
-/-! Archive M043: evidence/neo-research-frontiers/physical-ym/wilson-coupling/NeoWilsonLocalOscillationCompact.lean
-Original Git blob 7a2dc200dd90a35a1331c40de058153d725ad5e1. Redundant imports lifted; source statements/proofs preserved.
-Standalone source is mathematical research or curriculum, not a physical mass-gap certificate. -/
-namespace MassGapArchive.M043
-
-/-! Author: Uncle Ted.
-Local Wilson action oscillation at a given lattice. Not a continuum gap.
-The set D of affected plaquettes must be proved bounded for the actual lattice
-update; the exact effective matching-scale action may contain additional terms. -/
-open Module YM.Blocking YM.Wilson
-open scoped BigOperators
-namespace NeoWilsonLocalOscillation
-noncomputable section
-variable {G V X E I : Type*} [Group G] [NormedAddCommGroup V] [InnerProductSpace ℂ V]
-    [FiniteDimensional ℂ V] [Fintype I]
-    (π : G →* (V ≃ₗᵢ[ℂ] V)) (s t : E → X)
-    (base : I → X) (loops : ∀ i : I, Path (bothDirections s t) (base i) (base i))
-
-omit [Fintype I] in
-theorem plaquette_unit_bound (U : E → G) (i : I) (rev : Bool)
-    (hV : 0 < finrank ℂ V) :
-    |(finrank ℂ V : ℝ)⁻¹ * YM.Wilson.plaquetteTrace π s t base loops U i rev| ≤ 1 := by
-  have hp : (0 : ℝ) < finrank ℂ V := by exact_mod_cast hV
-  rw [YM.Wilson.plaquette_trace_eq, abs_mul, abs_of_nonneg (inv_nonneg.mpr hp.le)]
-  calc
-    _ ≤ (finrank ℂ V : ℝ)⁻¹ * (finrank ℂ V : ℝ) :=
-      mul_le_mul_of_nonneg_left (YM.Wilson.character_real_bound π _) (inv_nonneg.mpr hp.le)
-    _ = 1 := inv_mul_cancel₀ hp.ne'
-
-theorem local_action_difference
-    (β : ℝ) (hβ : 0 ≤ β) (hV : 0 < finrank ℂ V)
-    (a : I → Bool) (U W : E → G) (D : Finset I)
-    (outside : ∀ i, i ∉ D →
-      YM.Wilson.plaquetteTrace π s t base loops U i (a i) =
-      YM.Wilson.plaquetteTrace π s t base loops W i (a i)) :
-    |YM.Wilson.plaquetteAction π s t base loops β a U -
-      YM.Wilson.plaquetteAction π s t base loops β a W| ≤ 2 * β * D.card := by
-  classical
-  let f : I → ℝ := fun i =>
-    (1 - (finrank ℂ V : ℝ)⁻¹ * YM.Wilson.plaquetteTrace π s t base loops U i (a i)) -
-    (1 - (finrank ℂ V : ℝ)⁻¹ * YM.Wilson.plaquetteTrace π s t base loops W i (a i))
-  have hs : (∑ i : I, f i) = ∑ i ∈ D, f i := by
-    symm
-    apply Finset.sum_subset (Finset.subset_univ D)
-    intro i _ hi
-    simp [f, outside i hi]
-  have hb (i : I) : |f i| ≤ 2 := by
-    have h1 := abs_le.mp (plaquette_unit_bound π s t base loops U i (a i) hV)
-    have h2 := abs_le.mp (plaquette_unit_bound π s t base loops W i (a i) hV)
-    apply abs_le.mpr
-    dsimp [f]
-    constructor <;> linarith
-  unfold YM.Wilson.plaquetteAction
-  rw [← mul_sub, ← Finset.sum_sub_distrib]
-  change |β * ∑ i : I, f i| ≤ _
-  rw [hs, abs_mul, abs_of_nonneg hβ]
-  calc
-    _ ≤ β * ∑ i ∈ D, |f i| := mul_le_mul_of_nonneg_left (Finset.abs_sum_le_sum_abs _ _) hβ
-    _ ≤ β * ∑ _i ∈ D, (2 : ℝ) := mul_le_mul_of_nonneg_left (Finset.sum_le_sum fun i _ => hb i) hβ
-    _ = 2 * β * D.card := by simp; ring
-
-theorem local_boltzmann_comparison
-    (β : ℝ) (hβ : 0 ≤ β) (hV : 0 < finrank ℂ V)
-    (a : I → Bool) (U W : E → G) (D : Finset I)
-    (outside : ∀ i, i ∉ D →
-      YM.Wilson.plaquetteTrace π s t base loops U i (a i) =
-      YM.Wilson.plaquetteTrace π s t base loops W i (a i)) :
-    Real.exp (-(2 * β * D.card)) * Real.exp (-YM.Wilson.plaquetteAction π s t base loops β a W)
-      ≤ Real.exp (-YM.Wilson.plaquetteAction π s t base loops β a U) := by
-  have h := (abs_le.mp (local_action_difference π s t base loops β hβ hV a U W D outside)).2
-  rw [← Real.exp_add]
-  apply Real.exp_le_exp.mpr
-  linarith
-
-
-/-- Actual holonomy agrees on an unchanged closed link path. -/
-theorem holonomy_agree (U W : E → G) (l : List (E × Bool))
-    (h : ∀ e ∈ l, U e.1 = W e.1) :
-    holonomy (linkConfiguration s t U).val l =
-      holonomy (linkConfiguration s t W).val l := by
-  induction l with
-  | nil => rfl
-  | cons e l ih =>
-    rw [holonomy_cons, holonomy_cons, ih (fun j hj => h j (List.mem_cons_of_mem _ hj))]
-    have he := h e (by simp)
-    congr 1
-    change (if e.2 then (U e.1)⁻¹ else U e.1) = (if e.2 then (W e.1)⁻¹ else W e.1)
-    rw [he]
-
-/-- A one-link change only affects loops actually containing that link.
-The theorem does not assume trace equality. -/
-theorem one_link_action_difference [DecidableEq E]
-    (β : ℝ) (hβ : 0 ≤ β) (hV : 0 < finrank ℂ V)
-    (a : I → Bool) (U W : E → G) (e : E)
-    (h : ∀ j, j ≠ e → U j = W j) :
-    |plaquetteAction π s t base loops β a U -
-      plaquetteAction π s t base loops β a W| ≤
-      2 * β * (Finset.univ.filter (fun i => e ∈ (loops i).edges.map Prod.fst)).card := by
-  classical
-  apply local_action_difference π s t base loops β hβ hV a U W
-  intro i hi
-  have hnot : e ∉ (loops i).edges.map Prod.fst := by simpa using hi
-  rw [plaquette_trace_eq, plaquette_trace_eq]
-  rw [holonomy_agree s t U W (loops i).edges]
-  intro j hj
-  apply h j.1
-  intro he
-  apply hnot
-  exact List.mem_map.mpr ⟨j, hj, he⟩
-
-open MeasureTheory in
-/-- If every pair of weights in a conditional cell has the local ratio
-bound, normalization against a probability reference gives an actual
-density floor. Integrability is an explicit analytic requirement. -/
-theorem normalize_weight_floor {Y : Type*} [MeasurableSpace Y] (μ : MeasureTheory.Measure Y)
-    [MeasureTheory.IsProbabilityMeasure μ]
-    (w : Y → ℝ) (c : ℝ)
-    (hw : MeasureTheory.Integrable w μ)
-    (hZ : 0 < ∫ y, w y ∂μ)
-    (hpair : ∀ x y, c * w y ≤ w x) (x : Y) :
-    c ≤ w x / (∫ y, w y ∂μ) := by
-  apply (le_div_iff₀ hZ).mpr
-  have hi : (∫ y, c * w y ∂μ) ≤ ∫ _y, w x ∂μ :=
-    integral_mono (hw.const_mul c) (integrable_const _) (hpair x)
-  simpa [integral_const_mul] using hi
-
-
-open MeasureTheory in
-/-- The normalized Wilson conditional density of one updated link has a
-local uniform Haar floor on compact normalized Haar if its weight is
-integrable and the normalizer positive.  This is the Gibbs conditional,
-not the physical vacuum-weighted time-slice transfer. -/
-theorem one_link_conditional_density_floor [DecidableEq E] [MeasurableSpace G]
-    (μ : MeasureTheory.Measure G) [MeasureTheory.IsProbabilityMeasure μ]
-    (β : ℝ) (hβ : 0 ≤ β) (hV : 0 < finrank ℂ V)
-    (a : I → Bool) (U : E → G) (e : E)
-    (hw : MeasureTheory.Integrable (fun g =>
-      Real.exp (-plaquetteAction π s t base loops β a (Function.update U e g))) μ)
-    (hZ : 0 < ∫ g, Real.exp (-plaquetteAction π s t base loops β a (Function.update U e g)) ∂μ)
-    (x : G) :
-    Real.exp (-(2 * β * (Finset.univ.filter (fun i => e ∈ (loops i).edges.map Prod.fst)).card))
-      ≤ Real.exp (-plaquetteAction π s t base loops β a (Function.update U e x)) /
-      (∫ g, Real.exp (-plaquetteAction π s t base loops β a (Function.update U e g)) ∂μ) := by
-  apply normalize_weight_floor μ _ _ hw hZ
-  intro g h
-  have hsame : ∀ j, j ≠ e → (Function.update U e g) j = (Function.update U e h) j := by
-    intro j hj
-    simp [Function.update_of_ne hj]
-  have hosc := (abs_le.mp (one_link_action_difference π s t base loops β hβ hV a
-    (Function.update U e g) (Function.update U e h) e hsame)).2
-  rw [← Real.exp_add]
-  apply Real.exp_le_exp.mpr
-  linarith
-
-
-open MeasureTheory in
-/-- On compact link group, continuity supplies both analytic prerequisites
-of the one-link conditional density floor. No coercivity axiom is added. -/
-theorem compact_one_link_conditional_density_floor [DecidableEq E]
-    [TopologicalSpace G] [IsTopologicalGroup G] [CompactSpace G]
-    [MeasurableSpace G] [BorelSpace G]
-    (μ : MeasureTheory.Measure G) [MeasureTheory.IsProbabilityMeasure μ]
-    (hπ : ∀ x : V, Continuous (fun g => π g x))
-    (β : ℝ) (hβ : 0 ≤ β) (hV : 0 < finrank ℂ V)
-    (a : I → Bool) (U : E → G) (e : E) (x : G) :
-    Real.exp (-(2 * β * (Finset.univ.filter (fun i => e ∈ (loops i).edges.map Prod.fst)).card))
-      ≤ Real.exp (-plaquetteAction π s t base loops β a (Function.update U e x)) /
-      (∫ g, Real.exp (-plaquetteAction π s t base loops β a (Function.update U e g)) ∂μ) := by
-  have hu : Continuous (fun g : G => Function.update U e g) := continuous_const.update e continuous_id
-  have hS := (action_continuous π s t base loops β hπ a).comp hu
-  have hw : Continuous (fun g : G =>
-      Real.exp (-plaquetteAction π s t base loops β a (Function.update U e g))) := hS.neg.rexp
-  have hi := hw.integrable_of_hasCompactSupport (μ := μ) (HasCompactSupport.of_compactSpace _)
-  exact one_link_conditional_density_floor π s t base loops μ β hβ hV a U e hi (integral_exp_pos hi) x
-
-#print axioms compact_one_link_conditional_density_floor
-#print axioms one_link_conditional_density_floor
-#print axioms plaquette_unit_bound
-#print axioms holonomy_agree
-#print axioms one_link_action_difference
-#print axioms normalize_weight_floor
-#print axioms local_action_difference
-#print axioms local_boltzmann_comparison
-end
-end NeoWilsonLocalOscillation
-
-
-end MassGapArchive.M043
-
-/-! Archive M044: evidence/neo-research-frontiers/physical-ym/wilson-coupling/NeoWilsonMixedInfluence.lean
-Original Git blob 9d433282fda4a53b75e368d2665817b30c95ea6d. Redundant imports lifted; source statements/proofs preserved.
-Standalone source is mathematical research or curriculum, not a physical mass-gap certificate. -/
-namespace MassGapArchive.M044
-
-/-! Author: Uncle Ted.
-Local Wilson action oscillation at a given lattice. Not a continuum gap.
-The set D of affected plaquettes must be proved bounded for the actual lattice
-update; the exact effective matching-scale action may contain additional terms. -/
-open Module YM.Blocking YM.Wilson
-open scoped BigOperators
-namespace NeoWilsonLocalOscillation
-noncomputable section
-variable {G V X E I : Type*} [Group G] [NormedAddCommGroup V] [InnerProductSpace ℂ V]
-    [FiniteDimensional ℂ V] [Fintype I]
-    (π : G →* (V ≃ₗᵢ[ℂ] V)) (s t : E → X)
-    (base : I → X) (loops : ∀ i : I, Path (bothDirections s t) (base i) (base i))
-
-omit [Fintype I] in
-theorem plaquette_unit_bound (U : E → G) (i : I) (rev : Bool)
-    (hV : 0 < finrank ℂ V) :
-    |(finrank ℂ V : ℝ)⁻¹ * YM.Wilson.plaquetteTrace π s t base loops U i rev| ≤ 1 := by
-  have hp : (0 : ℝ) < finrank ℂ V := by exact_mod_cast hV
-  rw [YM.Wilson.plaquette_trace_eq, abs_mul, abs_of_nonneg (inv_nonneg.mpr hp.le)]
-  calc
-    _ ≤ (finrank ℂ V : ℝ)⁻¹ * (finrank ℂ V : ℝ) :=
-      mul_le_mul_of_nonneg_left (YM.Wilson.character_real_bound π _) (inv_nonneg.mpr hp.le)
-    _ = 1 := inv_mul_cancel₀ hp.ne'
-
-theorem local_action_difference
-    (β : ℝ) (hβ : 0 ≤ β) (hV : 0 < finrank ℂ V)
-    (a : I → Bool) (U W : E → G) (D : Finset I)
-    (outside : ∀ i, i ∉ D →
-      YM.Wilson.plaquetteTrace π s t base loops U i (a i) =
-      YM.Wilson.plaquetteTrace π s t base loops W i (a i)) :
-    |YM.Wilson.plaquetteAction π s t base loops β a U -
-      YM.Wilson.plaquetteAction π s t base loops β a W| ≤ 2 * β * D.card := by
-  classical
-  let f : I → ℝ := fun i =>
-    (1 - (finrank ℂ V : ℝ)⁻¹ * YM.Wilson.plaquetteTrace π s t base loops U i (a i)) -
-    (1 - (finrank ℂ V : ℝ)⁻¹ * YM.Wilson.plaquetteTrace π s t base loops W i (a i))
-  have hs : (∑ i : I, f i) = ∑ i ∈ D, f i := by
-    symm
-    apply Finset.sum_subset (Finset.subset_univ D)
-    intro i _ hi
-    simp [f, outside i hi]
-  have hb (i : I) : |f i| ≤ 2 := by
-    have h1 := abs_le.mp (plaquette_unit_bound π s t base loops U i (a i) hV)
-    have h2 := abs_le.mp (plaquette_unit_bound π s t base loops W i (a i) hV)
-    apply abs_le.mpr
-    dsimp [f]
-    constructor <;> linarith
-  unfold YM.Wilson.plaquetteAction
-  rw [← mul_sub, ← Finset.sum_sub_distrib]
-  change |β * ∑ i : I, f i| ≤ _
-  rw [hs, abs_mul, abs_of_nonneg hβ]
-  calc
-    _ ≤ β * ∑ i ∈ D, |f i| := mul_le_mul_of_nonneg_left (Finset.abs_sum_le_sum_abs _ _) hβ
-    _ ≤ β * ∑ _i ∈ D, (2 : ℝ) := mul_le_mul_of_nonneg_left (Finset.sum_le_sum fun i _ => hb i) hβ
-    _ = 2 * β * D.card := by simp; ring
-
-theorem local_boltzmann_comparison
-    (β : ℝ) (hβ : 0 ≤ β) (hV : 0 < finrank ℂ V)
-    (a : I → Bool) (U W : E → G) (D : Finset I)
-    (outside : ∀ i, i ∉ D →
-      YM.Wilson.plaquetteTrace π s t base loops U i (a i) =
-      YM.Wilson.plaquetteTrace π s t base loops W i (a i)) :
-    Real.exp (-(2 * β * D.card)) * Real.exp (-YM.Wilson.plaquetteAction π s t base loops β a W)
-      ≤ Real.exp (-YM.Wilson.plaquetteAction π s t base loops β a U) := by
-  have h := (abs_le.mp (local_action_difference π s t base loops β hβ hV a U W D outside)).2
-  rw [← Real.exp_add]
-  apply Real.exp_le_exp.mpr
-  linarith
-
-
-/-- Actual holonomy agrees on an unchanged closed link path. -/
-theorem holonomy_agree (U W : E → G) (l : List (E × Bool))
-    (h : ∀ e ∈ l, U e.1 = W e.1) :
-    holonomy (linkConfiguration s t U).val l =
-      holonomy (linkConfiguration s t W).val l := by
-  induction l with
-  | nil => rfl
-  | cons e l ih =>
-    rw [holonomy_cons, holonomy_cons, ih (fun j hj => h j (List.mem_cons_of_mem _ hj))]
-    have he := h e (by simp)
-    congr 1
-    change (if e.2 then (U e.1)⁻¹ else U e.1) = (if e.2 then (W e.1)⁻¹ else W e.1)
-    rw [he]
-
-/-- A one-link change only affects loops actually containing that link.
-The theorem does not assume trace equality. -/
-theorem one_link_action_difference [DecidableEq E]
-    (β : ℝ) (hβ : 0 ≤ β) (hV : 0 < finrank ℂ V)
-    (a : I → Bool) (U W : E → G) (e : E)
-    (h : ∀ j, j ≠ e → U j = W j) :
-    |plaquetteAction π s t base loops β a U -
-      plaquetteAction π s t base loops β a W| ≤
-      2 * β * (Finset.univ.filter (fun i => e ∈ (loops i).edges.map Prod.fst)).card := by
-  classical
-  apply local_action_difference π s t base loops β hβ hV a U W
-  intro i hi
-  have hnot : e ∉ (loops i).edges.map Prod.fst := by simpa using hi
-  rw [plaquette_trace_eq, plaquette_trace_eq]
-  rw [holonomy_agree s t U W (loops i).edges]
-  intro j hj
-  apply h j.1
-  intro he
-  apply hnot
-  exact List.mem_map.mpr ⟨j, hj, he⟩
-
-open MeasureTheory in
-/-- If every pair of weights in a conditional cell has the local ratio
-bound, normalization against a probability reference gives an actual
-density floor. Integrability is an explicit analytic requirement. -/
-theorem normalize_weight_floor {Y : Type*} [MeasurableSpace Y] (μ : MeasureTheory.Measure Y)
-    [MeasureTheory.IsProbabilityMeasure μ]
-    (w : Y → ℝ) (c : ℝ)
-    (hw : MeasureTheory.Integrable w μ)
-    (hZ : 0 < ∫ y, w y ∂μ)
-    (hpair : ∀ x y, c * w y ≤ w x) (x : Y) :
-    c ≤ w x / (∫ y, w y ∂μ) := by
-  apply (le_div_iff₀ hZ).mpr
-  have hi : (∫ y, c * w y ∂μ) ≤ ∫ _y, w x ∂μ :=
-    integral_mono (hw.const_mul c) (integrable_const _) (hpair x)
-  simpa [integral_const_mul] using hi
-
-
-open MeasureTheory in
-/-- The normalized Wilson conditional density of one updated link has a
-local uniform Haar floor on compact normalized Haar if its weight is
-integrable and the normalizer positive.  This is the Gibbs conditional,
-not the physical vacuum-weighted time-slice transfer. -/
-theorem one_link_conditional_density_floor [DecidableEq E] [MeasurableSpace G]
-    (μ : MeasureTheory.Measure G) [MeasureTheory.IsProbabilityMeasure μ]
-    (β : ℝ) (hβ : 0 ≤ β) (hV : 0 < finrank ℂ V)
-    (a : I → Bool) (U : E → G) (e : E)
-    (hw : MeasureTheory.Integrable (fun g =>
-      Real.exp (-plaquetteAction π s t base loops β a (Function.update U e g))) μ)
-    (hZ : 0 < ∫ g, Real.exp (-plaquetteAction π s t base loops β a (Function.update U e g)) ∂μ)
-    (x : G) :
-    Real.exp (-(2 * β * (Finset.univ.filter (fun i => e ∈ (loops i).edges.map Prod.fst)).card))
-      ≤ Real.exp (-plaquetteAction π s t base loops β a (Function.update U e x)) /
-      (∫ g, Real.exp (-plaquetteAction π s t base loops β a (Function.update U e g)) ∂μ) := by
-  apply normalize_weight_floor μ _ _ hw hZ
-  intro g h
-  have hsame : ∀ j, j ≠ e → (Function.update U e g) j = (Function.update U e h) j := by
-    intro j hj
-    simp [Function.update_of_ne hj]
-  have hosc := (abs_le.mp (one_link_action_difference π s t base loops β hβ hV a
-    (Function.update U e g) (Function.update U e h) e hsame)).2
-  rw [← Real.exp_add]
-  apply Real.exp_le_exp.mpr
-  linarith
-
-
-open MeasureTheory in
-/-- On compact link group, continuity supplies both analytic prerequisites
-of the one-link conditional density floor. No coercivity axiom is added. -/
-theorem compact_one_link_conditional_density_floor [DecidableEq E]
-    [TopologicalSpace G] [IsTopologicalGroup G] [CompactSpace G]
-    [MeasurableSpace G] [BorelSpace G]
-    (μ : MeasureTheory.Measure G) [MeasureTheory.IsProbabilityMeasure μ]
-    (hπ : ∀ x : V, Continuous (fun g => π g x))
-    (β : ℝ) (hβ : 0 ≤ β) (hV : 0 < finrank ℂ V)
-    (a : I → Bool) (U : E → G) (e : E) (x : G) :
-    Real.exp (-(2 * β * (Finset.univ.filter (fun i => e ∈ (loops i).edges.map Prod.fst)).card))
-      ≤ Real.exp (-plaquetteAction π s t base loops β a (Function.update U e x)) /
-      (∫ g, Real.exp (-plaquetteAction π s t base loops β a (Function.update U e g)) ∂μ) := by
-  have hu : Continuous (fun g : G => Function.update U e g) := continuous_const.update e continuous_id
-  have hS := (action_continuous π s t base loops β hπ a).comp hu
-  have hw : Continuous (fun g : G =>
-      Real.exp (-plaquetteAction π s t base loops β a (Function.update U e g))) := hS.neg.rexp
-  have hi := hw.integrable_of_hasCompactSupport (μ := μ) (HasCompactSupport.of_compactSpace _)
-  exact one_link_conditional_density_floor π s t base loops μ β hβ hV a U e hi (integral_exp_pos hi) x
-
-
-/- Agreement on the positively oriented edges of a plaquette preserves its
-actual normalized Wilson trace, including reverse orientation. -/
-omit [Fintype I] in
-theorem trace_agree_on_path (U W : E → G) (k : I) (a : Bool)
-    (h : ∀ q ∈ (loops k).edges, U q.1 = W q.1) :
-    plaquetteTrace π s t base loops U k a = plaquetteTrace π s t base loops W k a := by
-  rw [plaquette_trace_eq, plaquette_trace_eq, holonomy_agree s t U W _ h]
-
-/-- Four-corner mixed Wilson action oscillation: only plaquettes touching
-both edited links contribute. This is the actual nearest interaction term
-needed to bound changes to a one-link conditional Gibbs law. -/
-theorem mixed_link_action_difference [DecidableEq E]
-    (β : ℝ) (hβ : 0 ≤ β) (hV : 0 < finrank ℂ V)
-    (a : I → Bool) (U : E → G) (i j : E) (g g' h h' : G) :
-    let S : G → G → ℝ := fun u v =>
-      plaquetteAction π s t base loops β a (Function.update (Function.update U i u) j v)
-    |(S g h - S g h') - (S g' h - S g' h')| ≤
-      4 * β * (Finset.univ.filter (fun k =>
-        i ∈ (loops k).edges.map Prod.fst ∧ j ∈ (loops k).edges.map Prod.fst)).card := by
-  classical
-  intro S
-  let D : Finset I := Finset.univ.filter (fun k =>
-    i ∈ (loops k).edges.map Prod.fst ∧ j ∈ (loops k).edges.map Prod.fst)
-  let U' : G → G → E → G := fun u v => Function.update (Function.update U i u) j v
-  let p : G → G → I → ℝ := fun u v k =>
-    1 - (finrank ℂ V : ℝ)⁻¹ * plaquetteTrace π s t base loops (U' u v) k (a k)
-  let f : I → ℝ := fun k => (p g h k - p g h' k) - (p g' h k - p g' h' k)
-  have sameI (k : I) (hi : i ∉ (loops k).edges.map Prod.fst) (u u' v : G) :
-      p u v k = p u' v k := by
-    have eq := trace_agree_on_path π s t base loops (U' u v) (U' u' v) k (a k) (by
-      intro q hq
-      have hqi : q.1 ≠ i := by
-        intro he
-        exact hi (List.mem_map.mpr ⟨q,hq,he⟩)
-      by_cases hqj : q.1 = j
-      · simp [U', hqj]
-      · simp [U', Function.update_of_ne hqj, Function.update_of_ne hqi])
-    simp only [p, eq]
-  have sameJ (k : I) (hj : j ∉ (loops k).edges.map Prod.fst) (u v v' : G) :
-      p u v k = p u v' k := by
-    have eq := trace_agree_on_path π s t base loops (U' u v) (U' u v') k (a k) (by
-      intro q hq
-      have hqj : q.1 ≠ j := by
-        intro he
-        exact hj (List.mem_map.mpr ⟨q,hq,he⟩)
-      simp [U', Function.update_of_ne hqj])
-    simp only [p, eq]
-  have hs : (∑ k : I, f k) = ∑ k ∈ D, f k := by
-    symm
-    apply Finset.sum_subset (Finset.subset_univ D)
-    intro k _ hk
-    by_cases hi : i ∈ (loops k).edges.map Prod.fst
-    · have hj : j ∉ (loops k).edges.map Prod.fst := by
-        intro hyes
-        exact hk (Finset.mem_filter.mpr ⟨Finset.mem_univ _, hi, hyes⟩)
-      simp [f, sameJ k hj g h h', sameJ k hj g' h h']
-    · simp [f, sameI k hi g g' h, sameI k hi g g' h']
-  have pb (u v : G) (k : I) : 0 ≤ p u v k ∧ p u v k ≤ 2 := by
-    have hh := abs_le.mp (plaquette_unit_bound π s t base loops (U' u v) k (a k) hV)
-    dsimp [p]
-    constructor <;> linarith
-  have fb (k : I) : |f k| ≤ 4 := by
-    obtain ⟨a₀,a₁⟩ := pb g h k
-    obtain ⟨b₀,b₁⟩ := pb g h' k
-    obtain ⟨c₀,c₁⟩ := pb g' h k
-    obtain ⟨d₀,d₁⟩ := pb g' h' k
-    apply abs_le.mpr
-    dsimp [f]
-    constructor <;> linarith
-  change |(β * ∑ k, p g h k - β * ∑ k, p g h' k) -
-    (β * ∑ k, p g' h k - β * ∑ k, p g' h' k)| ≤ 4 * β * D.card
-  rw [← mul_sub, ← mul_sub, ← mul_sub, ← Finset.sum_sub_distrib,
-    ← Finset.sum_sub_distrib, ← Finset.sum_sub_distrib]
-  change |β * ∑ k : I, f k| ≤ _
-  rw [hs, abs_mul, abs_of_nonneg hβ]
-  calc
-    _ ≤ β * ∑ k ∈ D, |f k| := mul_le_mul_of_nonneg_left (Finset.abs_sum_le_sum_abs _ _) hβ
-    _ ≤ β * ∑ _k ∈ D, (4 : ℝ) := mul_le_mul_of_nonneg_left (Finset.sum_le_sum fun k _ => fb k) hβ
-    _ = 4 * β * D.card := by simp; ring
-
-open MeasureTheory in
-/-- Integrating a joint pointwise cross-ratio inequality normalizes both
-conditional weights against the same reference probability. -/
-theorem normalized_cross_floor {Y : Type*} [MeasurableSpace Y] (μ : MeasureTheory.Measure Y)
-    [MeasureTheory.IsProbabilityMeasure μ] (w v : Y → ℝ) (c : ℝ)
-    (hw : Integrable w μ) (hv : Integrable v μ)
-    (hW : 0 < ∫ y, w y ∂μ) (hV : 0 < ∫ y, v y ∂μ)
-    (cross : ∀ x y, c * w x * v y ≤ v x * w y) (x : Y) :
-    c * (w x / (∫ y, w y ∂μ)) ≤ v x / (∫ y, v y ∂μ) := by
-  have hi := integral_mono (hv.const_mul (c * w x)) (hw.const_mul (v x)) (cross x)
-  rw [integral_const_mul, integral_const_mul] at hi
-  rw [← mul_div_assoc]
-  exact (div_le_div_iff₀ hW hV).mpr hi
-
-open MeasureTheory in
-/-- Actual nearest-interaction conditional density comparison: changing an
-exterior link j only changes the normalized Gibbs row on link i through
-the set of plaquette paths containing both links. This proof integrates
-the cross ratio instead of paying the entire cell action oscillation. -/
-theorem wilson_neighbor_conditional_comparison [DecidableEq E]
-    [TopologicalSpace G] [IsTopologicalGroup G] [CompactSpace G]
-    [MeasurableSpace G] [BorelSpace G]
-    (μ : MeasureTheory.Measure G) [MeasureTheory.IsProbabilityMeasure μ]
-    (hπ : ∀ x : V, Continuous (fun g => π g x))
-    (β : ℝ) (hβ : 0 ≤ β) (hV : 0 < finrank ℂ V)
-    (a : I → Bool) (U : E → G) (i j : E) (h h' x : G) :
-    let W : G → G → ℝ := fun g v =>
-      Real.exp (-plaquetteAction π s t base loops β a (Function.update (Function.update U i g) j v))
-    let c := Real.exp (-(4 * β * (Finset.univ.filter (fun k =>
-      i ∈ (loops k).edges.map Prod.fst ∧ j ∈ (loops k).edges.map Prod.fst)).card))
-    c * (W x h / (∫ g, W g h ∂μ)) ≤ W x h' / (∫ g, W g h' ∂μ) := by
-  intro W c
-  have wc (v : G) : Continuous (fun g => W g v) := by
-    have hu : Continuous (fun g : G => Function.update U i g) :=
-      continuous_const.update i continuous_id
-    have huv : Continuous (fun g : G => Function.update (Function.update U i g) j v) :=
-      hu.update j continuous_const
-    exact ((action_continuous π s t base loops β hπ a).comp huv).neg.rexp
-  have wi (v : G) : Integrable (fun g => W g v) μ :=
-    (wc v).integrable_of_hasCompactSupport (HasCompactSupport.of_compactSpace _)
-  have wp (v : G) : 0 < ∫ g, W g v ∂μ := integral_exp_pos (wi v)
-  apply normalized_cross_floor μ _ _ c (wi h) (wi h') (wp h) (wp h')
-  intro g g'
-  dsimp [W,c]
-  rw [← Real.exp_add, ← Real.exp_add, ← Real.exp_add]
-  apply Real.exp_le_exp.mpr
-  have he := (abs_le.mp (mixed_link_action_difference π s t base loops β hβ hV a U i j g g' h h')).1
-  linarith
-#print axioms normalized_cross_floor
-#print axioms wilson_neighbor_conditional_comparison
-
-#print axioms trace_agree_on_path
-#print axioms mixed_link_action_difference
-
-#print axioms compact_one_link_conditional_density_floor
-#print axioms one_link_conditional_density_floor
-#print axioms plaquette_unit_bound
-#print axioms holonomy_agree
-#print axioms one_link_action_difference
-#print axioms normalize_weight_floor
-#print axioms local_action_difference
-#print axioms local_boltzmann_comparison
-end
-end NeoWilsonLocalOscillation
-
-
-end MassGapArchive.M044
-
+/-! PORTABILITY ARCHIVE M042: source requires an external restored reference module unavailable in standard Mathlib. Entire prior source is retained below, inactive. Its previously proven local-reference statements are not removed from the research provenance or asserted as Mathlib-only theorems. -/
+-- /-! Archive M042: evidence/neo-research-frontiers/physical-ym/w3-soft-modes/NeoWilsonW3Atoms.lean
+-- Original Git blob 9da088a6cb2f2ef900758b5f95a209c1fe2e6e82. Redundant imports lifted; source statements/proofs preserved.
+-- Standalone source is mathematical research or curriculum, not a physical mass-gap certificate. -/
+-- namespace MassGapArchive.M042
+-- 
+-- /-!
+-- Author: Uncle Ted.
+-- Representative exact conditional W3 lesson forms. The actual physical
+-- stationary cell approximate tensorization is not asserted.
+-- -/
+-- open MeasureTheory ProbabilityTheory Finset
+-- open scoped ENNReal BigOperators
+-- noncomputable section
+-- namespace NeoWilsonW3Atoms
+-- 
+-- section ActualCell
+-- variable {X I : Type*} {exterior : MeasurableSpace X} [ambient : MeasurableSpace X] [Fintype I]
+-- variable {μ : Measure X} [IsProbabilityMeasure μ]
+-- variable (C : YM.Variance.Cells μ I)
+-- 
+-- omit [Fintype I] [IsProbabilityMeasure μ] in
+-- theorem actual_cell_law (i : I) (A : Set X) :
+--     C.law i A = (μ (C.cell i))⁻¹ * μ (C.cell i ∩ A) := by
+--   exact ProbabilityTheory.cond_apply (C.meas i) μ A
+-- 
+-- omit [Fintype I] in
+-- theorem actual_cell_support (i : I) : C.law i (C.cell i) = 1 := by
+--   unfold YM.Variance.Cells.law
+--   exact ProbabilityTheory.cond_apply_self (C.pos i).ne' (measure_ne_top _ _)
+-- 
+-- omit [Fintype I] in
+-- 
+-- theorem actual_cell_total_variance (hle : exterior ≤ ambient)
+--     (i : I) (f : X → ℝ) (hf : MemLp f 2 (C.law i)) :
+--     YM.Variance.variance (C.law i) f =
+--       (∫ x, YM.Variance.conditionalVariance (C.law i) exterior f x ∂C.law i) +
+--       YM.Variance.variance (C.law i) ((C.law i)[f | exterior]) := by
+--   exact YM.Variance.total_variance hle hf
+-- 
+-- end ActualCell
+-- 
+-- /-- Finite two-sample representative of the actual conditional-fiber identity. -/
+-- theorem binary_fiber_variance (p q u v : ℝ) (h : p+q=1) :
+--     p*u^2+q*v^2-(p*u+q*v)^2 = p*q*(u-v)^2 := by
+--   rw [show q=1-p by linarith]
+--   ring
+-- 
+-- /-- Bayes normalization cancellation with explicit positive conditional masses. -/
+-- theorem conditioning_ratio_cancel (c d n : ℝ) (hc : 0<c) (hd : 0<d) :
+--     (n/c)/(d/c) = n/d := by
+--   field_simp
+-- 
+-- section MeasureOrder
+-- variable {X : Type*} [MeasurableSpace X]
+-- variable (m ν : Measure X)
+-- 
+-- /-- A nonnegative actual residual integrand can be transported by genuine
+--     measure domination; no model-specific density bound is assumed proved. -/
+-- theorem residual_integral_upper (g : X → ℝ) {b : ℝ} (hb : 0 ≤ b)
+--     (hdom : m ≤ ENNReal.ofReal b • ν)
+--     (hgn : 0 ≤ᵐ[ENNReal.ofReal b • ν] g)
+--     (hg : Integrable g (ENNReal.ofReal b • ν)) :
+--     (∫ x,g x ∂m) ≤ b*(∫ x,g x ∂ν) := by
+--   have h := integral_mono_measure hdom hgn hg
+--   rw [integral_smul_measure, ENNReal.toReal_ofReal hb, smul_eq_mul] at h
+--   exact h
+-- end MeasureOrder
+-- 
+-- /-- Correct direction to transport AT through two-sided conditional
+--     density comparison after the individual residual infima are bounded. -/
+-- theorem atomization_constant_compare {J : Type*} [Fintype J]
+--     (Rn Rm : J → ℝ) {Vn Vm a b c : ℝ}
+--     (ha : 0<a) (hb : 0≤b) (hc : 0≤c)
+--     (hv : Vm ≤ b*Vn) (hAT : Vn ≤ c*(∑ j,Rn j))
+--     (hres : ∀ j, a*Rn j ≤ Rm j) :
+--     Vm ≤ (b/a*c)*(∑ j,Rm j) := by
+--   have hs : a*(∑ j,Rn j) ≤ ∑ j,Rm j := by
+--     rw [Finset.mul_sum]
+--     exact Finset.sum_le_sum fun j _ => hres j
+--   have hquot : (∑ j,Rn j) ≤ (∑ j,Rm j)/a := by
+--     apply (le_div_iff₀ ha).2
+--     simpa [mul_comm] using hs
+--   calc
+--     _ ≤ b*Vn := hv
+--     _ ≤ b*(c*(∑ j,Rn j)) := mul_le_mul_of_nonneg_left hAT hb
+--     _ ≤ b*(c*((∑ j,Rm j)/a)) := mul_le_mul_of_nonneg_left (mul_le_mul_of_nonneg_left hquot hc) hb
+--     _ = _ := by ring
+-- 
+-- /-- Actual conditional projection sweep norm contraction and telescoping
+--     implies this scalar closure; contraction itself remains a physical input. -/
+-- theorem block_residual_sweep_closure {J : Type*} [Fintype J]
+--     (r : J → ℝ) {N ρ : ℝ} (hN : 0≤N) (hρ : ρ<1)
+--     (ht : (1-ρ)*N ≤ ∑ j,r j) :
+--     (1-ρ)^2*N^2 ≤ (Fintype.card J : ℝ)*(∑ j,(r j)^2) := by
+--   have hz : 0≤(1-ρ)*N := mul_nonneg (by linarith) hN
+--   have hs := pow_le_pow_left₀ hz ht 2
+--   have hcs := Finset.sum_mul_sq_le_sq_mul_sq Finset.univ (fun _ : J => (1:ℝ)) r
+--   simp only [one_mul,one_pow,Finset.sum_const,Finset.card_univ,nsmul_eq_mul,mul_one] at hcs
+--   rw [mul_pow] at hs
+--   exact hs.trans hcs
+-- 
+-- theorem uniform_sweep_constant {l L ρ R : ℝ}
+--     (hl : 0≤l) (hL : l≤L) (hρ : ρ≤R) (hR : R<1) :
+--     l/(1-ρ)^2 ≤ L/(1-R)^2 := by
+--   have hden : 0<(1-R)^2 := sq_pos_of_pos (by linarith)
+--   have hd : (1-R)^2 ≤ (1-ρ)^2 := by
+--     apply pow_le_pow_left₀ (by linarith)
+--     linarith
+--   exact (div_le_div_of_nonneg_left hl hden hd).trans
+--     (div_le_div_of_nonneg_right hL hden.le)
+-- 
+-- /-- Exact arithmetic for the full-support correlated-bit obstruction:
+--     variance 4(1-δ), sum of the two conditional residuals 8δ(1-δ).
+--     This is not a Wilson example. -/
+-- theorem correlated_bit_AT_ratio (δ : ℝ) (hδ : 0<δ) (hδ1 : δ<1) :
+--     (4*(1-δ))/(8*δ*(1-δ)) = 1/(2*δ) := by
+--   have h : 1-δ ≠ 0 := by linarith
+--   field_simp
+--   norm_num
+-- 
+-- #print axioms actual_cell_law
+-- #print axioms actual_cell_support
+-- #print axioms actual_cell_total_variance
+-- #print axioms binary_fiber_variance
+-- #print axioms conditioning_ratio_cancel
+-- #print axioms residual_integral_upper
+-- #print axioms atomization_constant_compare
+-- #print axioms block_residual_sweep_closure
+-- #print axioms uniform_sweep_constant
+-- #print axioms correlated_bit_AT_ratio
+-- end NeoWilsonW3Atoms
+-- 
+-- 
+-- end
+-- end MassGapArchive.M042
+-- 
+/-! PORTABILITY ARCHIVE M043: source requires an external restored reference module unavailable in standard Mathlib. Entire prior source is retained below, inactive. Its previously proven local-reference statements are not removed from the research provenance or asserted as Mathlib-only theorems. -/
+-- /-! Archive M043: evidence/neo-research-frontiers/physical-ym/wilson-coupling/NeoWilsonLocalOscillationCompact.lean
+-- Original Git blob 7a2dc200dd90a35a1331c40de058153d725ad5e1. Redundant imports lifted; source statements/proofs preserved.
+-- Standalone source is mathematical research or curriculum, not a physical mass-gap certificate. -/
+-- namespace MassGapArchive.M043
+-- 
+-- /-! Author: Uncle Ted.
+-- Local Wilson action oscillation at a given lattice. Not a continuum gap.
+-- The set D of affected plaquettes must be proved bounded for the actual lattice
+-- update; the exact effective matching-scale action may contain additional terms. -/
+-- open Module YM.Blocking YM.Wilson
+-- open scoped BigOperators
+-- namespace NeoWilsonLocalOscillation
+-- noncomputable section
+-- variable {G V X E I : Type*} [Group G] [NormedAddCommGroup V] [InnerProductSpace ℂ V]
+--     [FiniteDimensional ℂ V] [Fintype I]
+--     (π : G →* (V ≃ₗᵢ[ℂ] V)) (s t : E → X)
+--     (base : I → X) (loops : ∀ i : I, Path (bothDirections s t) (base i) (base i))
+-- 
+-- omit [Fintype I] in
+-- theorem plaquette_unit_bound (U : E → G) (i : I) (rev : Bool)
+--     (hV : 0 < finrank ℂ V) :
+--     |(finrank ℂ V : ℝ)⁻¹ * YM.Wilson.plaquetteTrace π s t base loops U i rev| ≤ 1 := by
+--   have hp : (0 : ℝ) < finrank ℂ V := by exact_mod_cast hV
+--   rw [YM.Wilson.plaquette_trace_eq, abs_mul, abs_of_nonneg (inv_nonneg.mpr hp.le)]
+--   calc
+--     _ ≤ (finrank ℂ V : ℝ)⁻¹ * (finrank ℂ V : ℝ) :=
+--       mul_le_mul_of_nonneg_left (YM.Wilson.character_real_bound π _) (inv_nonneg.mpr hp.le)
+--     _ = 1 := inv_mul_cancel₀ hp.ne'
+-- 
+-- theorem local_action_difference
+--     (β : ℝ) (hβ : 0 ≤ β) (hV : 0 < finrank ℂ V)
+--     (a : I → Bool) (U W : E → G) (D : Finset I)
+--     (outside : ∀ i, i ∉ D →
+--       YM.Wilson.plaquetteTrace π s t base loops U i (a i) =
+--       YM.Wilson.plaquetteTrace π s t base loops W i (a i)) :
+--     |YM.Wilson.plaquetteAction π s t base loops β a U -
+--       YM.Wilson.plaquetteAction π s t base loops β a W| ≤ 2 * β * D.card := by
+--   classical
+--   let f : I → ℝ := fun i =>
+--     (1 - (finrank ℂ V : ℝ)⁻¹ * YM.Wilson.plaquetteTrace π s t base loops U i (a i)) -
+--     (1 - (finrank ℂ V : ℝ)⁻¹ * YM.Wilson.plaquetteTrace π s t base loops W i (a i))
+--   have hs : (∑ i : I, f i) = ∑ i ∈ D, f i := by
+--     symm
+--     apply Finset.sum_subset (Finset.subset_univ D)
+--     intro i _ hi
+--     simp [f, outside i hi]
+--   have hb (i : I) : |f i| ≤ 2 := by
+--     have h1 := abs_le.mp (plaquette_unit_bound π s t base loops U i (a i) hV)
+--     have h2 := abs_le.mp (plaquette_unit_bound π s t base loops W i (a i) hV)
+--     apply abs_le.mpr
+--     dsimp [f]
+--     constructor <;> linarith
+--   unfold YM.Wilson.plaquetteAction
+--   rw [← mul_sub, ← Finset.sum_sub_distrib]
+--   change |β * ∑ i : I, f i| ≤ _
+--   rw [hs, abs_mul, abs_of_nonneg hβ]
+--   calc
+--     _ ≤ β * ∑ i ∈ D, |f i| := mul_le_mul_of_nonneg_left (Finset.abs_sum_le_sum_abs _ _) hβ
+--     _ ≤ β * ∑ _i ∈ D, (2 : ℝ) := mul_le_mul_of_nonneg_left (Finset.sum_le_sum fun i _ => hb i) hβ
+--     _ = 2 * β * D.card := by simp; ring
+-- 
+-- theorem local_boltzmann_comparison
+--     (β : ℝ) (hβ : 0 ≤ β) (hV : 0 < finrank ℂ V)
+--     (a : I → Bool) (U W : E → G) (D : Finset I)
+--     (outside : ∀ i, i ∉ D →
+--       YM.Wilson.plaquetteTrace π s t base loops U i (a i) =
+--       YM.Wilson.plaquetteTrace π s t base loops W i (a i)) :
+--     Real.exp (-(2 * β * D.card)) * Real.exp (-YM.Wilson.plaquetteAction π s t base loops β a W)
+--       ≤ Real.exp (-YM.Wilson.plaquetteAction π s t base loops β a U) := by
+--   have h := (abs_le.mp (local_action_difference π s t base loops β hβ hV a U W D outside)).2
+--   rw [← Real.exp_add]
+--   apply Real.exp_le_exp.mpr
+--   linarith
+-- 
+-- 
+-- /-- Actual holonomy agrees on an unchanged closed link path. -/
+-- theorem holonomy_agree (U W : E → G) (l : List (E × Bool))
+--     (h : ∀ e ∈ l, U e.1 = W e.1) :
+--     holonomy (linkConfiguration s t U).val l =
+--       holonomy (linkConfiguration s t W).val l := by
+--   induction l with
+--   | nil => rfl
+--   | cons e l ih =>
+--     rw [holonomy_cons, holonomy_cons, ih (fun j hj => h j (List.mem_cons_of_mem _ hj))]
+--     have he := h e (by simp)
+--     congr 1
+--     change (if e.2 then (U e.1)⁻¹ else U e.1) = (if e.2 then (W e.1)⁻¹ else W e.1)
+--     rw [he]
+-- 
+-- /-- A one-link change only affects loops actually containing that link.
+-- The theorem does not assume trace equality. -/
+-- theorem one_link_action_difference [DecidableEq E]
+--     (β : ℝ) (hβ : 0 ≤ β) (hV : 0 < finrank ℂ V)
+--     (a : I → Bool) (U W : E → G) (e : E)
+--     (h : ∀ j, j ≠ e → U j = W j) :
+--     |plaquetteAction π s t base loops β a U -
+--       plaquetteAction π s t base loops β a W| ≤
+--       2 * β * (Finset.univ.filter (fun i => e ∈ (loops i).edges.map Prod.fst)).card := by
+--   classical
+--   apply local_action_difference π s t base loops β hβ hV a U W
+--   intro i hi
+--   have hnot : e ∉ (loops i).edges.map Prod.fst := by simpa using hi
+--   rw [plaquette_trace_eq, plaquette_trace_eq]
+--   rw [holonomy_agree s t U W (loops i).edges]
+--   intro j hj
+--   apply h j.1
+--   intro he
+--   apply hnot
+--   exact List.mem_map.mpr ⟨j, hj, he⟩
+-- 
+-- open MeasureTheory in
+-- /-- If every pair of weights in a conditional cell has the local ratio
+-- bound, normalization against a probability reference gives an actual
+-- density floor. Integrability is an explicit analytic requirement. -/
+-- theorem normalize_weight_floor {Y : Type*} [MeasurableSpace Y] (μ : MeasureTheory.Measure Y)
+--     [MeasureTheory.IsProbabilityMeasure μ]
+--     (w : Y → ℝ) (c : ℝ)
+--     (hw : MeasureTheory.Integrable w μ)
+--     (hZ : 0 < ∫ y, w y ∂μ)
+--     (hpair : ∀ x y, c * w y ≤ w x) (x : Y) :
+--     c ≤ w x / (∫ y, w y ∂μ) := by
+--   apply (le_div_iff₀ hZ).mpr
+--   have hi : (∫ y, c * w y ∂μ) ≤ ∫ _y, w x ∂μ :=
+--     integral_mono (hw.const_mul c) (integrable_const _) (hpair x)
+--   simpa [integral_const_mul] using hi
+-- 
+-- 
+-- open MeasureTheory in
+-- /-- The normalized Wilson conditional density of one updated link has a
+-- local uniform Haar floor on compact normalized Haar if its weight is
+-- integrable and the normalizer positive.  This is the Gibbs conditional,
+-- not the physical vacuum-weighted time-slice transfer. -/
+-- theorem one_link_conditional_density_floor [DecidableEq E] [MeasurableSpace G]
+--     (μ : MeasureTheory.Measure G) [MeasureTheory.IsProbabilityMeasure μ]
+--     (β : ℝ) (hβ : 0 ≤ β) (hV : 0 < finrank ℂ V)
+--     (a : I → Bool) (U : E → G) (e : E)
+--     (hw : MeasureTheory.Integrable (fun g =>
+--       Real.exp (-plaquetteAction π s t base loops β a (Function.update U e g))) μ)
+--     (hZ : 0 < ∫ g, Real.exp (-plaquetteAction π s t base loops β a (Function.update U e g)) ∂μ)
+--     (x : G) :
+--     Real.exp (-(2 * β * (Finset.univ.filter (fun i => e ∈ (loops i).edges.map Prod.fst)).card))
+--       ≤ Real.exp (-plaquetteAction π s t base loops β a (Function.update U e x)) /
+--       (∫ g, Real.exp (-plaquetteAction π s t base loops β a (Function.update U e g)) ∂μ) := by
+--   apply normalize_weight_floor μ _ _ hw hZ
+--   intro g h
+--   have hsame : ∀ j, j ≠ e → (Function.update U e g) j = (Function.update U e h) j := by
+--     intro j hj
+--     simp [Function.update_of_ne hj]
+--   have hosc := (abs_le.mp (one_link_action_difference π s t base loops β hβ hV a
+--     (Function.update U e g) (Function.update U e h) e hsame)).2
+--   rw [← Real.exp_add]
+--   apply Real.exp_le_exp.mpr
+--   linarith
+-- 
+-- 
+-- open MeasureTheory in
+-- /-- On compact link group, continuity supplies both analytic prerequisites
+-- of the one-link conditional density floor. No coercivity axiom is added. -/
+-- theorem compact_one_link_conditional_density_floor [DecidableEq E]
+--     [TopologicalSpace G] [IsTopologicalGroup G] [CompactSpace G]
+--     [MeasurableSpace G] [BorelSpace G]
+--     (μ : MeasureTheory.Measure G) [MeasureTheory.IsProbabilityMeasure μ]
+--     (hπ : ∀ x : V, Continuous (fun g => π g x))
+--     (β : ℝ) (hβ : 0 ≤ β) (hV : 0 < finrank ℂ V)
+--     (a : I → Bool) (U : E → G) (e : E) (x : G) :
+--     Real.exp (-(2 * β * (Finset.univ.filter (fun i => e ∈ (loops i).edges.map Prod.fst)).card))
+--       ≤ Real.exp (-plaquetteAction π s t base loops β a (Function.update U e x)) /
+--       (∫ g, Real.exp (-plaquetteAction π s t base loops β a (Function.update U e g)) ∂μ) := by
+--   have hu : Continuous (fun g : G => Function.update U e g) := continuous_const.update e continuous_id
+--   have hS := (action_continuous π s t base loops β hπ a).comp hu
+--   have hw : Continuous (fun g : G =>
+--       Real.exp (-plaquetteAction π s t base loops β a (Function.update U e g))) := hS.neg.rexp
+--   have hi := hw.integrable_of_hasCompactSupport (μ := μ) (HasCompactSupport.of_compactSpace _)
+--   exact one_link_conditional_density_floor π s t base loops μ β hβ hV a U e hi (integral_exp_pos hi) x
+-- 
+-- #print axioms compact_one_link_conditional_density_floor
+-- #print axioms one_link_conditional_density_floor
+-- #print axioms plaquette_unit_bound
+-- #print axioms holonomy_agree
+-- #print axioms one_link_action_difference
+-- #print axioms normalize_weight_floor
+-- #print axioms local_action_difference
+-- #print axioms local_boltzmann_comparison
+-- end
+-- end NeoWilsonLocalOscillation
+-- 
+-- 
+-- end MassGapArchive.M043
+-- 
+/-! PORTABILITY ARCHIVE M044: source requires an external restored reference module unavailable in standard Mathlib. Entire prior source is retained below, inactive. Its previously proven local-reference statements are not removed from the research provenance or asserted as Mathlib-only theorems. -/
+-- /-! Archive M044: evidence/neo-research-frontiers/physical-ym/wilson-coupling/NeoWilsonMixedInfluence.lean
+-- Original Git blob 9d433282fda4a53b75e368d2665817b30c95ea6d. Redundant imports lifted; source statements/proofs preserved.
+-- Standalone source is mathematical research or curriculum, not a physical mass-gap certificate. -/
+-- namespace MassGapArchive.M044
+-- 
+-- /-! Author: Uncle Ted.
+-- Local Wilson action oscillation at a given lattice. Not a continuum gap.
+-- The set D of affected plaquettes must be proved bounded for the actual lattice
+-- update; the exact effective matching-scale action may contain additional terms. -/
+-- open Module YM.Blocking YM.Wilson
+-- open scoped BigOperators
+-- namespace NeoWilsonLocalOscillation
+-- noncomputable section
+-- variable {G V X E I : Type*} [Group G] [NormedAddCommGroup V] [InnerProductSpace ℂ V]
+--     [FiniteDimensional ℂ V] [Fintype I]
+--     (π : G →* (V ≃ₗᵢ[ℂ] V)) (s t : E → X)
+--     (base : I → X) (loops : ∀ i : I, Path (bothDirections s t) (base i) (base i))
+-- 
+-- omit [Fintype I] in
+-- theorem plaquette_unit_bound (U : E → G) (i : I) (rev : Bool)
+--     (hV : 0 < finrank ℂ V) :
+--     |(finrank ℂ V : ℝ)⁻¹ * YM.Wilson.plaquetteTrace π s t base loops U i rev| ≤ 1 := by
+--   have hp : (0 : ℝ) < finrank ℂ V := by exact_mod_cast hV
+--   rw [YM.Wilson.plaquette_trace_eq, abs_mul, abs_of_nonneg (inv_nonneg.mpr hp.le)]
+--   calc
+--     _ ≤ (finrank ℂ V : ℝ)⁻¹ * (finrank ℂ V : ℝ) :=
+--       mul_le_mul_of_nonneg_left (YM.Wilson.character_real_bound π _) (inv_nonneg.mpr hp.le)
+--     _ = 1 := inv_mul_cancel₀ hp.ne'
+-- 
+-- theorem local_action_difference
+--     (β : ℝ) (hβ : 0 ≤ β) (hV : 0 < finrank ℂ V)
+--     (a : I → Bool) (U W : E → G) (D : Finset I)
+--     (outside : ∀ i, i ∉ D →
+--       YM.Wilson.plaquetteTrace π s t base loops U i (a i) =
+--       YM.Wilson.plaquetteTrace π s t base loops W i (a i)) :
+--     |YM.Wilson.plaquetteAction π s t base loops β a U -
+--       YM.Wilson.plaquetteAction π s t base loops β a W| ≤ 2 * β * D.card := by
+--   classical
+--   let f : I → ℝ := fun i =>
+--     (1 - (finrank ℂ V : ℝ)⁻¹ * YM.Wilson.plaquetteTrace π s t base loops U i (a i)) -
+--     (1 - (finrank ℂ V : ℝ)⁻¹ * YM.Wilson.plaquetteTrace π s t base loops W i (a i))
+--   have hs : (∑ i : I, f i) = ∑ i ∈ D, f i := by
+--     symm
+--     apply Finset.sum_subset (Finset.subset_univ D)
+--     intro i _ hi
+--     simp [f, outside i hi]
+--   have hb (i : I) : |f i| ≤ 2 := by
+--     have h1 := abs_le.mp (plaquette_unit_bound π s t base loops U i (a i) hV)
+--     have h2 := abs_le.mp (plaquette_unit_bound π s t base loops W i (a i) hV)
+--     apply abs_le.mpr
+--     dsimp [f]
+--     constructor <;> linarith
+--   unfold YM.Wilson.plaquetteAction
+--   rw [← mul_sub, ← Finset.sum_sub_distrib]
+--   change |β * ∑ i : I, f i| ≤ _
+--   rw [hs, abs_mul, abs_of_nonneg hβ]
+--   calc
+--     _ ≤ β * ∑ i ∈ D, |f i| := mul_le_mul_of_nonneg_left (Finset.abs_sum_le_sum_abs _ _) hβ
+--     _ ≤ β * ∑ _i ∈ D, (2 : ℝ) := mul_le_mul_of_nonneg_left (Finset.sum_le_sum fun i _ => hb i) hβ
+--     _ = 2 * β * D.card := by simp; ring
+-- 
+-- theorem local_boltzmann_comparison
+--     (β : ℝ) (hβ : 0 ≤ β) (hV : 0 < finrank ℂ V)
+--     (a : I → Bool) (U W : E → G) (D : Finset I)
+--     (outside : ∀ i, i ∉ D →
+--       YM.Wilson.plaquetteTrace π s t base loops U i (a i) =
+--       YM.Wilson.plaquetteTrace π s t base loops W i (a i)) :
+--     Real.exp (-(2 * β * D.card)) * Real.exp (-YM.Wilson.plaquetteAction π s t base loops β a W)
+--       ≤ Real.exp (-YM.Wilson.plaquetteAction π s t base loops β a U) := by
+--   have h := (abs_le.mp (local_action_difference π s t base loops β hβ hV a U W D outside)).2
+--   rw [← Real.exp_add]
+--   apply Real.exp_le_exp.mpr
+--   linarith
+-- 
+-- 
+-- /-- Actual holonomy agrees on an unchanged closed link path. -/
+-- theorem holonomy_agree (U W : E → G) (l : List (E × Bool))
+--     (h : ∀ e ∈ l, U e.1 = W e.1) :
+--     holonomy (linkConfiguration s t U).val l =
+--       holonomy (linkConfiguration s t W).val l := by
+--   induction l with
+--   | nil => rfl
+--   | cons e l ih =>
+--     rw [holonomy_cons, holonomy_cons, ih (fun j hj => h j (List.mem_cons_of_mem _ hj))]
+--     have he := h e (by simp)
+--     congr 1
+--     change (if e.2 then (U e.1)⁻¹ else U e.1) = (if e.2 then (W e.1)⁻¹ else W e.1)
+--     rw [he]
+-- 
+-- /-- A one-link change only affects loops actually containing that link.
+-- The theorem does not assume trace equality. -/
+-- theorem one_link_action_difference [DecidableEq E]
+--     (β : ℝ) (hβ : 0 ≤ β) (hV : 0 < finrank ℂ V)
+--     (a : I → Bool) (U W : E → G) (e : E)
+--     (h : ∀ j, j ≠ e → U j = W j) :
+--     |plaquetteAction π s t base loops β a U -
+--       plaquetteAction π s t base loops β a W| ≤
+--       2 * β * (Finset.univ.filter (fun i => e ∈ (loops i).edges.map Prod.fst)).card := by
+--   classical
+--   apply local_action_difference π s t base loops β hβ hV a U W
+--   intro i hi
+--   have hnot : e ∉ (loops i).edges.map Prod.fst := by simpa using hi
+--   rw [plaquette_trace_eq, plaquette_trace_eq]
+--   rw [holonomy_agree s t U W (loops i).edges]
+--   intro j hj
+--   apply h j.1
+--   intro he
+--   apply hnot
+--   exact List.mem_map.mpr ⟨j, hj, he⟩
+-- 
+-- open MeasureTheory in
+-- /-- If every pair of weights in a conditional cell has the local ratio
+-- bound, normalization against a probability reference gives an actual
+-- density floor. Integrability is an explicit analytic requirement. -/
+-- theorem normalize_weight_floor {Y : Type*} [MeasurableSpace Y] (μ : MeasureTheory.Measure Y)
+--     [MeasureTheory.IsProbabilityMeasure μ]
+--     (w : Y → ℝ) (c : ℝ)
+--     (hw : MeasureTheory.Integrable w μ)
+--     (hZ : 0 < ∫ y, w y ∂μ)
+--     (hpair : ∀ x y, c * w y ≤ w x) (x : Y) :
+--     c ≤ w x / (∫ y, w y ∂μ) := by
+--   apply (le_div_iff₀ hZ).mpr
+--   have hi : (∫ y, c * w y ∂μ) ≤ ∫ _y, w x ∂μ :=
+--     integral_mono (hw.const_mul c) (integrable_const _) (hpair x)
+--   simpa [integral_const_mul] using hi
+-- 
+-- 
+-- open MeasureTheory in
+-- /-- The normalized Wilson conditional density of one updated link has a
+-- local uniform Haar floor on compact normalized Haar if its weight is
+-- integrable and the normalizer positive.  This is the Gibbs conditional,
+-- not the physical vacuum-weighted time-slice transfer. -/
+-- theorem one_link_conditional_density_floor [DecidableEq E] [MeasurableSpace G]
+--     (μ : MeasureTheory.Measure G) [MeasureTheory.IsProbabilityMeasure μ]
+--     (β : ℝ) (hβ : 0 ≤ β) (hV : 0 < finrank ℂ V)
+--     (a : I → Bool) (U : E → G) (e : E)
+--     (hw : MeasureTheory.Integrable (fun g =>
+--       Real.exp (-plaquetteAction π s t base loops β a (Function.update U e g))) μ)
+--     (hZ : 0 < ∫ g, Real.exp (-plaquetteAction π s t base loops β a (Function.update U e g)) ∂μ)
+--     (x : G) :
+--     Real.exp (-(2 * β * (Finset.univ.filter (fun i => e ∈ (loops i).edges.map Prod.fst)).card))
+--       ≤ Real.exp (-plaquetteAction π s t base loops β a (Function.update U e x)) /
+--       (∫ g, Real.exp (-plaquetteAction π s t base loops β a (Function.update U e g)) ∂μ) := by
+--   apply normalize_weight_floor μ _ _ hw hZ
+--   intro g h
+--   have hsame : ∀ j, j ≠ e → (Function.update U e g) j = (Function.update U e h) j := by
+--     intro j hj
+--     simp [Function.update_of_ne hj]
+--   have hosc := (abs_le.mp (one_link_action_difference π s t base loops β hβ hV a
+--     (Function.update U e g) (Function.update U e h) e hsame)).2
+--   rw [← Real.exp_add]
+--   apply Real.exp_le_exp.mpr
+--   linarith
+-- 
+-- 
+-- open MeasureTheory in
+-- /-- On compact link group, continuity supplies both analytic prerequisites
+-- of the one-link conditional density floor. No coercivity axiom is added. -/
+-- theorem compact_one_link_conditional_density_floor [DecidableEq E]
+--     [TopologicalSpace G] [IsTopologicalGroup G] [CompactSpace G]
+--     [MeasurableSpace G] [BorelSpace G]
+--     (μ : MeasureTheory.Measure G) [MeasureTheory.IsProbabilityMeasure μ]
+--     (hπ : ∀ x : V, Continuous (fun g => π g x))
+--     (β : ℝ) (hβ : 0 ≤ β) (hV : 0 < finrank ℂ V)
+--     (a : I → Bool) (U : E → G) (e : E) (x : G) :
+--     Real.exp (-(2 * β * (Finset.univ.filter (fun i => e ∈ (loops i).edges.map Prod.fst)).card))
+--       ≤ Real.exp (-plaquetteAction π s t base loops β a (Function.update U e x)) /
+--       (∫ g, Real.exp (-plaquetteAction π s t base loops β a (Function.update U e g)) ∂μ) := by
+--   have hu : Continuous (fun g : G => Function.update U e g) := continuous_const.update e continuous_id
+--   have hS := (action_continuous π s t base loops β hπ a).comp hu
+--   have hw : Continuous (fun g : G =>
+--       Real.exp (-plaquetteAction π s t base loops β a (Function.update U e g))) := hS.neg.rexp
+--   have hi := hw.integrable_of_hasCompactSupport (μ := μ) (HasCompactSupport.of_compactSpace _)
+--   exact one_link_conditional_density_floor π s t base loops μ β hβ hV a U e hi (integral_exp_pos hi) x
+-- 
+-- 
+-- /- Agreement on the positively oriented edges of a plaquette preserves its
+-- actual normalized Wilson trace, including reverse orientation. -/
+-- omit [Fintype I] in
+-- theorem trace_agree_on_path (U W : E → G) (k : I) (a : Bool)
+--     (h : ∀ q ∈ (loops k).edges, U q.1 = W q.1) :
+--     plaquetteTrace π s t base loops U k a = plaquetteTrace π s t base loops W k a := by
+--   rw [plaquette_trace_eq, plaquette_trace_eq, holonomy_agree s t U W _ h]
+-- 
+-- /-- Four-corner mixed Wilson action oscillation: only plaquettes touching
+-- both edited links contribute. This is the actual nearest interaction term
+-- needed to bound changes to a one-link conditional Gibbs law. -/
+-- theorem mixed_link_action_difference [DecidableEq E]
+--     (β : ℝ) (hβ : 0 ≤ β) (hV : 0 < finrank ℂ V)
+--     (a : I → Bool) (U : E → G) (i j : E) (g g' h h' : G) :
+--     let S : G → G → ℝ := fun u v =>
+--       plaquetteAction π s t base loops β a (Function.update (Function.update U i u) j v)
+--     |(S g h - S g h') - (S g' h - S g' h')| ≤
+--       4 * β * (Finset.univ.filter (fun k =>
+--         i ∈ (loops k).edges.map Prod.fst ∧ j ∈ (loops k).edges.map Prod.fst)).card := by
+--   classical
+--   intro S
+--   let D : Finset I := Finset.univ.filter (fun k =>
+--     i ∈ (loops k).edges.map Prod.fst ∧ j ∈ (loops k).edges.map Prod.fst)
+--   let U' : G → G → E → G := fun u v => Function.update (Function.update U i u) j v
+--   let p : G → G → I → ℝ := fun u v k =>
+--     1 - (finrank ℂ V : ℝ)⁻¹ * plaquetteTrace π s t base loops (U' u v) k (a k)
+--   let f : I → ℝ := fun k => (p g h k - p g h' k) - (p g' h k - p g' h' k)
+--   have sameI (k : I) (hi : i ∉ (loops k).edges.map Prod.fst) (u u' v : G) :
+--       p u v k = p u' v k := by
+--     have eq := trace_agree_on_path π s t base loops (U' u v) (U' u' v) k (a k) (by
+--       intro q hq
+--       have hqi : q.1 ≠ i := by
+--         intro he
+--         exact hi (List.mem_map.mpr ⟨q,hq,he⟩)
+--       by_cases hqj : q.1 = j
+--       · simp [U', hqj]
+--       · simp [U', Function.update_of_ne hqj, Function.update_of_ne hqi])
+--     simp only [p, eq]
+--   have sameJ (k : I) (hj : j ∉ (loops k).edges.map Prod.fst) (u v v' : G) :
+--       p u v k = p u v' k := by
+--     have eq := trace_agree_on_path π s t base loops (U' u v) (U' u v') k (a k) (by
+--       intro q hq
+--       have hqj : q.1 ≠ j := by
+--         intro he
+--         exact hj (List.mem_map.mpr ⟨q,hq,he⟩)
+--       simp [U', Function.update_of_ne hqj])
+--     simp only [p, eq]
+--   have hs : (∑ k : I, f k) = ∑ k ∈ D, f k := by
+--     symm
+--     apply Finset.sum_subset (Finset.subset_univ D)
+--     intro k _ hk
+--     by_cases hi : i ∈ (loops k).edges.map Prod.fst
+--     · have hj : j ∉ (loops k).edges.map Prod.fst := by
+--         intro hyes
+--         exact hk (Finset.mem_filter.mpr ⟨Finset.mem_univ _, hi, hyes⟩)
+--       simp [f, sameJ k hj g h h', sameJ k hj g' h h']
+--     · simp [f, sameI k hi g g' h, sameI k hi g g' h']
+--   have pb (u v : G) (k : I) : 0 ≤ p u v k ∧ p u v k ≤ 2 := by
+--     have hh := abs_le.mp (plaquette_unit_bound π s t base loops (U' u v) k (a k) hV)
+--     dsimp [p]
+--     constructor <;> linarith
+--   have fb (k : I) : |f k| ≤ 4 := by
+--     obtain ⟨a₀,a₁⟩ := pb g h k
+--     obtain ⟨b₀,b₁⟩ := pb g h' k
+--     obtain ⟨c₀,c₁⟩ := pb g' h k
+--     obtain ⟨d₀,d₁⟩ := pb g' h' k
+--     apply abs_le.mpr
+--     dsimp [f]
+--     constructor <;> linarith
+--   change |(β * ∑ k, p g h k - β * ∑ k, p g h' k) -
+--     (β * ∑ k, p g' h k - β * ∑ k, p g' h' k)| ≤ 4 * β * D.card
+--   rw [← mul_sub, ← mul_sub, ← mul_sub, ← Finset.sum_sub_distrib,
+--     ← Finset.sum_sub_distrib, ← Finset.sum_sub_distrib]
+--   change |β * ∑ k : I, f k| ≤ _
+--   rw [hs, abs_mul, abs_of_nonneg hβ]
+--   calc
+--     _ ≤ β * ∑ k ∈ D, |f k| := mul_le_mul_of_nonneg_left (Finset.abs_sum_le_sum_abs _ _) hβ
+--     _ ≤ β * ∑ _k ∈ D, (4 : ℝ) := mul_le_mul_of_nonneg_left (Finset.sum_le_sum fun k _ => fb k) hβ
+--     _ = 4 * β * D.card := by simp; ring
+-- 
+-- open MeasureTheory in
+-- /-- Integrating a joint pointwise cross-ratio inequality normalizes both
+-- conditional weights against the same reference probability. -/
+-- theorem normalized_cross_floor {Y : Type*} [MeasurableSpace Y] (μ : MeasureTheory.Measure Y)
+--     [MeasureTheory.IsProbabilityMeasure μ] (w v : Y → ℝ) (c : ℝ)
+--     (hw : Integrable w μ) (hv : Integrable v μ)
+--     (hW : 0 < ∫ y, w y ∂μ) (hV : 0 < ∫ y, v y ∂μ)
+--     (cross : ∀ x y, c * w x * v y ≤ v x * w y) (x : Y) :
+--     c * (w x / (∫ y, w y ∂μ)) ≤ v x / (∫ y, v y ∂μ) := by
+--   have hi := integral_mono (hv.const_mul (c * w x)) (hw.const_mul (v x)) (cross x)
+--   rw [integral_const_mul, integral_const_mul] at hi
+--   rw [← mul_div_assoc]
+--   exact (div_le_div_iff₀ hW hV).mpr hi
+-- 
+-- open MeasureTheory in
+-- /-- Actual nearest-interaction conditional density comparison: changing an
+-- exterior link j only changes the normalized Gibbs row on link i through
+-- the set of plaquette paths containing both links. This proof integrates
+-- the cross ratio instead of paying the entire cell action oscillation. -/
+-- theorem wilson_neighbor_conditional_comparison [DecidableEq E]
+--     [TopologicalSpace G] [IsTopologicalGroup G] [CompactSpace G]
+--     [MeasurableSpace G] [BorelSpace G]
+--     (μ : MeasureTheory.Measure G) [MeasureTheory.IsProbabilityMeasure μ]
+--     (hπ : ∀ x : V, Continuous (fun g => π g x))
+--     (β : ℝ) (hβ : 0 ≤ β) (hV : 0 < finrank ℂ V)
+--     (a : I → Bool) (U : E → G) (i j : E) (h h' x : G) :
+--     let W : G → G → ℝ := fun g v =>
+--       Real.exp (-plaquetteAction π s t base loops β a (Function.update (Function.update U i g) j v))
+--     let c := Real.exp (-(4 * β * (Finset.univ.filter (fun k =>
+--       i ∈ (loops k).edges.map Prod.fst ∧ j ∈ (loops k).edges.map Prod.fst)).card))
+--     c * (W x h / (∫ g, W g h ∂μ)) ≤ W x h' / (∫ g, W g h' ∂μ) := by
+--   intro W c
+--   have wc (v : G) : Continuous (fun g => W g v) := by
+--     have hu : Continuous (fun g : G => Function.update U i g) :=
+--       continuous_const.update i continuous_id
+--     have huv : Continuous (fun g : G => Function.update (Function.update U i g) j v) :=
+--       hu.update j continuous_const
+--     exact ((action_continuous π s t base loops β hπ a).comp huv).neg.rexp
+--   have wi (v : G) : Integrable (fun g => W g v) μ :=
+--     (wc v).integrable_of_hasCompactSupport (HasCompactSupport.of_compactSpace _)
+--   have wp (v : G) : 0 < ∫ g, W g v ∂μ := integral_exp_pos (wi v)
+--   apply normalized_cross_floor μ _ _ c (wi h) (wi h') (wp h) (wp h')
+--   intro g g'
+--   dsimp [W,c]
+--   rw [← Real.exp_add, ← Real.exp_add, ← Real.exp_add]
+--   apply Real.exp_le_exp.mpr
+--   have he := (abs_le.mp (mixed_link_action_difference π s t base loops β hβ hV a U i j g g' h h')).1
+--   linarith
+-- #print axioms normalized_cross_floor
+-- #print axioms wilson_neighbor_conditional_comparison
+-- 
+-- #print axioms trace_agree_on_path
+-- #print axioms mixed_link_action_difference
+-- 
+-- #print axioms compact_one_link_conditional_density_floor
+-- #print axioms one_link_conditional_density_floor
+-- #print axioms plaquette_unit_bound
+-- #print axioms holonomy_agree
+-- #print axioms one_link_action_difference
+-- #print axioms normalize_weight_floor
+-- #print axioms local_action_difference
+-- #print axioms local_boltzmann_comparison
+-- end
+-- end NeoWilsonLocalOscillation
+-- 
+-- 
+-- end MassGapArchive.M044
+-- 
 /-! Archive M045: evidence/neo-research-frontiers/physical-ym/wilson-coupling/NeoYMSpectralCurriculum.lean
 Original Git blob 697238d218ba528acd3011e40d94f4bc9e767aa1. Redundant imports lifted; source statements/proofs preserved.
 Standalone source is mathematical research or curriculum, not a physical mass-gap certificate. -/
@@ -5249,670 +5255,671 @@ end YangMillsToySpectralBridge
 
 end MassGapArchive.M055
 
-/-! Archive M056: evidence/neo-wilson-backward-20-million-v1/dispatch_worker_1.lean
-Original Git blob ce21a5142b73e4c54077c5f388c11e65dc6ef787. Redundant imports lifted; source statements/proofs preserved.
-Standalone source is mathematical research or curriculum, not a physical mass-gap certificate. -/
-namespace MassGapArchive.M056
-
-/-! Author: Uncle Ted.
-Structural training templates. These are local algebra and finite-sum
-building blocks, not held-out exam questions or a physical Wilson estimate. -/
-open scoped BigOperators
-namespace YMTransfer.Training
-
--- ORDER_SPLIT_MIN + LINEAR_ARITH
-theorem reciprocal_floor (v u L : ℝ)
-    (hvu : v ≤ L*u) (huv : u ≤ L*v) :
-    u+v ≤ (1+L)*min u v := by
-  by_cases huv' : u ≤ v
-  · rw [min_eq_left huv']
-    nlinarith
-  · rw [min_eq_right (le_of_not_ge huv')]
-    nlinarith
-
--- FINITE_SUM_MONOTONE + SUM_ADD + SCALAR_FACTOR
-theorem restricted_mass_floor {Z : Type*} [Fintype Z]
-    (L s : ℝ) (v u : Z → ℝ)
-    (hstay₂ : s ≤ ∑ z, v z)
-    (hstay₁ : s ≤ ∑ z, u z)
-    (hratio₂ : ∀ z, v z ≤ L*u z)
-    (hratio₁ : ∀ z, u z ≤ L*v z) :
-    2*s ≤ (1+L)*(∑ z, min (u z) (v z)) := by
-  calc
-    _ ≤ (∑ z, u z)+(∑ z, v z) := by linarith
-    _ = ∑ z, (u z + v z) := by rw [Finset.sum_add_distrib]
-    _ ≤ ∑ z, (1+L)*min (u z) (v z) :=
-      Finset.sum_le_sum fun z _ => reciprocal_floor (v z) (u z) L (hratio₂ z) (hratio₁ z)
-    _ = _ := by rw [Finset.mul_sum]
-
--- ZERO_MASS + SINGLE_LE_SUM
-theorem zero_loading {Z : Type*} [Fintype Z]
-    (z : Z) (m : Z → ℝ)
-    (hs : (∑ j, m j) = 0) (hm : ∀ j, 0 ≤ m j) :
-    m z = 0 := by
-  have h : m z ≤ ∑ j, m j :=
-    Finset.single_le_sum (fun j _ => hm j) (Finset.mem_univ z)
-  rw [hs] at h
-  exact le_antisymm h (hm z)
-
--- POSITIVE_DENOMINATORS + CROSS_PRODUCT + NONNEG_MULTIPLIER
-theorem ratio_payload_bound (cap mass α total payload : ℝ)
-    (hmass : 0 ≤ mass) (hcap : 0 ≤ cap)
-    (hα : 0 < α) (hαtotal : α ≤ total)
-    (hp : payload ≤ cap) :
-    mass*(payload/total) ≤ mass*(cap/α) := by
-  have htotal : 0 < total := hα.trans_le hαtotal
-  have hcross : payload*α ≤ cap*total :=
-    (mul_le_mul_of_nonneg_right hp hα.le).trans
-      (mul_le_mul_of_nonneg_left hαtotal hcap)
-  exact mul_le_mul_of_nonneg_left ((div_le_div_iff₀ htotal hα).2 hcross) hmass
-
--- FINITE_SUM_MONOTONE + NONNEG_MULTIPLIER + SCALAR_FACTOR
-theorem edge_weight_budget {E : Type*} [Fintype E]
-    (load weight budget : E → ℝ) (C : ℝ)
-    (hw : ∀ e, 0 ≤ weight e)
-    (hcap : ∀ e, load e ≤ C * budget e) :
-    (∑ e, weight e * load e) ≤ C*(∑ e, weight e * budget e) := by
-  calc
-    _ ≤ ∑ e, weight e*(C*budget e) :=
-      Finset.sum_le_sum fun e _ => mul_le_mul_of_nonneg_left (hcap e) (hw e)
-    _ = _ := by
-      rw [Finset.mul_sum]
-      apply Finset.sum_congr rfl
-      intro e _
-      ring
-
--- FINITE_SUM_MONOTONE + SQUARE_NONNEG + LINEAR_ARITH
-theorem weighted_midpoint_budget {Z : Type*} [Fintype Z]
-    (right mid left weight : Z → ℝ)
-    (hw : ∀ z, 0 ≤ weight z) :
-    (∑ z, weight z*(left z-right z)^2) ≤
-      2*(∑ z, weight z*((left z-mid z)^2+(mid z-right z)^2)) := by
-  calc
-    _ ≤ ∑ z, weight z*(2*((left z-mid z)^2+(mid z-right z)^2)) := by
-      apply Finset.sum_le_sum
-      intro z _
-      apply mul_le_mul_of_nonneg_left _ (hw z)
-      nlinarith [sq_nonneg (left z+right z-2*mid z)]
-    _ = _ := by
-      rw [Finset.mul_sum]
-      apply Finset.sum_congr rfl
-      intro z _
-      ring
-
-end YMTransfer.Training
-
-
-/-! Author: Uncle Ted.
-Spectral/correlation curriculum: exact nonnegative finite spectral mixtures.
-These lemmas are not the Wilson correlation estimate or a Yang–Mills gap.
-Only autocovariance/positive spectral weights are used; cancellation in
-signed cross-correlations cannot justify a spectral lower edge. -/
-open Filter Topology
-open scoped BigOperators
-namespace NeoYMSpectralCurriculum
-
-/-- A positive spectral coefficient cannot hide a slower geometric rate
-behind an arbitrary finite prefactor, provided the bound holds for all n. -/
-theorem one_mode_rate {w eig r C : ℝ} (hw : 0 < w) (hr : 0 ≤ r)
-    (h : ∀ n : ℕ, w * eig^n ≤ C * r^n) : eig ≤ r := by
-  by_contra! hlt
-  have heig : 0 < eig := hr.trans_lt hlt
-  have hratio : r / eig < 1 := (div_lt_one heig).mpr hlt
-  have hlim := tendsto_pow_atTop_nhds_zero_of_lt_one (div_nonneg hr heig.le) hratio
-  have hlimC : Tendsto (fun n : ℕ => C * (r / eig)^n) atTop (𝓝 0) := by
-    simpa using tendsto_const_nhds.mul hlim
-  have hlo (n : ℕ) : w ≤ C * (r / eig)^n := by
-    rw [div_pow, ← mul_div_assoc]
-    exact (le_div_iff₀ (pow_pos heig n)).mpr (h n)
-  exact hw.not_ge (le_of_tendsto_of_tendsto tendsto_const_nhds hlimC (Eventually.of_forall hlo))
-
-theorem one_mode_eventual_rate {w eig r C : ℝ} (hw : 0 < w) (hr : 0 ≤ r)
-    (h : ∀ᶠ n : ℕ in atTop, w * eig^n ≤ C * r^n) : eig ≤ r := by
-  by_contra! hlt
-  have heig : 0 < eig := hr.trans_lt hlt
-  have hratio : r / eig < 1 := (div_lt_one heig).mpr hlt
-  have hlim := tendsto_pow_atTop_nhds_zero_of_lt_one (div_nonneg hr heig.le) hratio
-  have hlimC : Tendsto (fun n : ℕ => C * (r / eig)^n) atTop (𝓝 0) := by
-    simpa using tendsto_const_nhds.mul hlim
-  have hlo : ∀ᶠ n : ℕ in atTop, w ≤ C * (r / eig)^n := by
-    filter_upwards [h] with n hn
-    rw [div_pow, ← mul_div_assoc]
-    exact (le_div_iff₀ (pow_pos heig n)).mpr hn
-  exact hw.not_ge (le_of_tendsto_of_tendsto tendsto_const_nhds hlimC hlo)
-
-/-- Every positive-weight eigencomponent inherits a common covariance
-decay envelope; no assumption that every eigencomponent has positive weight. -/
-theorem finite_power_mixture_rate {I : Type*} [Fintype I]
-    (w eig : I → ℝ) (r C : ℝ) (hw : ∀ i, 0 ≤ w i)
-    (heig : ∀ i, 0 ≤ eig i) (hr : 0 ≤ r)
-    (h : ∀ n : ℕ, (∑ i, w i * (eig i)^n) ≤ C * r^n) :
-    ∀ i, 0 < w i → eig i ≤ r := by
-  classical
-  intro i hi
-  apply one_mode_rate hi hr
-  intro n
-  exact (Finset.single_le_sum (f := fun j => w j * (eig j)^n)
-    (fun j _ => mul_nonneg (hw j) (pow_nonneg (heig j) _))
-    (Finset.mem_univ i)).trans (h n)
-
-/-- Converse: total spectral weight is a valid prefactor. -/
-theorem finite_power_mixture_envelope {I : Type*} [Fintype I]
-    (w eig : I → ℝ) (r : ℝ) (hw : ∀ i, 0 ≤ w i)
-    (heig : ∀ i, 0 ≤ eig i) (_hr : 0 ≤ r)
-    (h : ∀ i, 0 < w i → eig i ≤ r) (n : ℕ) :
-    (∑ i, w i * (eig i)^n) ≤ (∑ i, w i) * r^n := by
-  classical
-  rw [Finset.sum_mul]
-  apply Finset.sum_le_sum
-  intro i _
-  by_cases hz : w i = 0
-  · simp [hz]
-  · exact mul_le_mul_of_nonneg_left
-      (pow_le_pow_left₀ (heig i) (h i (lt_of_le_of_ne (hw i) (Ne.symm hz))) n) (hw i)
-
-/-- Equivalent finite transfer spectral criterion, exact all-time decay. -/
-theorem finite_power_mixture_iff {I : Type*} [Fintype I]
-    (w eig : I → ℝ) (r : ℝ) (hw : ∀ i, 0 ≤ w i)
-    (heig : ∀ i, 0 ≤ eig i) (hr : 0 ≤ r) :
-    (∃ C : ℝ, ∀ n : ℕ, (∑ i, w i * (eig i)^n) ≤ C * r^n) ↔
-    (∀ i, 0 < w i → eig i ≤ r) := by
-  constructor
-  · rintro ⟨C, h⟩
-    exact finite_power_mixture_rate w eig r C hw heig hr h
-  · intro h
-    exact ⟨∑ i, w i, finite_power_mixture_envelope w eig r hw heig hr h⟩
-
-/-- Euclidean physical-time 2na autocovariances and nonnegative spectral
-weights: a common exponential mass rate excludes all visible lower energies. -/
-theorem finite_energy_covariance_iff {I : Type*} [Fintype I]
-    (w E : I → ℝ) (a m : ℝ) (ha : 0 < a) (hw : ∀ i, 0 ≤ w i) :
-    (∃ C : ℝ, ∀ n : ℕ,
-      (∑ i, w i * Real.exp ((n:ℝ) * (-(2*a*E i)))) ≤
-        C * Real.exp ((n:ℝ) * (-(2*a*m)))) ↔
-    (∀ i, 0 < w i → m ≤ E i) := by
-  simp only [Real.exp_natCast_mul]
-  rw [finite_power_mixture_iff w (fun i => Real.exp (-(2*a*E i)))
-    (Real.exp (-(2*a*m))) hw (fun _ => (Real.exp_pos _).le) (Real.exp_pos _).le]
-  constructor
-  · intro h i hi
-    have he := Real.exp_le_exp.mp (h i hi)
-    by_contra! hn
-    have hh := mul_pos (show 0 < 2*a by positivity) (sub_pos.mpr hn)
-    nlinarith
-  · intro h i hi
-    apply Real.exp_le_exp.mpr
-    have hh := mul_nonneg (show 0 ≤ 2*a by positivity) (sub_nonneg.mpr (h i hi))
-    nlinarith
-
-end NeoYMSpectralCurriculum
-
-
-/-!
-Author: Uncle Ted.
-Actual archived Wilson reference Doob row and projected-cell escape formula.
-The missing physical lower bound is left explicit; these are conditional
-deductions on the original kernel, not a synthetic replacement.
--/
-open MeasureTheory ProbabilityTheory Set Filter
-open scoped ProbabilityTheory ENNReal BigOperators
-noncomputable section
-namespace NeoWilsonDoobEscape
-
-section Projected
-variable {X I : Type*} [MeasurableSpace X] [Fintype I] [DecidableEq I]
-variable {π : Measure X} [IsProbabilityMeasure π]
-variable (C : YM.Variance.Cells π I) (K : Kernel X X) [IsMarkovKernel K]
-
-/-- Actual set of configurations belonging to selected matching cells. -/
-def cellUnion (G : Finset I) : Set X := C.label ⁻¹' (G : Set I)
-
-omit [Fintype I] [DecidableEq I] [IsProbabilityMeasure π] in
-theorem cellUnion_measurable (G : Finset I) : MeasurableSet (cellUnion C G) := by
-  unfold cellUnion
-  rw [C.label_preimage]
-  exact G.measurableSet_biUnion fun i _ => C.meas i
-
-omit [Fintype I] [DecidableEq I] in
-/-- Exact archive projected mass-flow formula with no division by a point mass. -/
-theorem projected_row_mass (i : I) (G : Finset I) :
-    C.mass i * (∑ j ∈ G, C.projected K i j) =
-      (π ⊗ₘ K).real (C.cell i ×ˢ cellUnion C G) := by
-  have h := C.union_flow K ({i} : Finset I) G
-  simp only [Finset.coe_singleton, C.label_fiber, Finset.sum_singleton, ← Finset.mul_sum] at h
-  exact h.symm
-
-omit [Fintype I] [DecidableEq I] in
-/-- Disintegrate the true edge law over the positive-mass conditioning cell. -/
-theorem projected_row_disintegration (i : I) (G : Finset I) :
-    (∑ j ∈ G, C.projected K i j) =
-      (∫⁻ x in C.cell i, K x (cellUnion C G) ∂π).toReal / C.mass i := by
-  have h := projected_row_mass C K i G
-  unfold Measure.real at h
-  rw [Measure.compProd_apply_prod (C.meas i) (cellUnion_measurable C G)] at h
-  apply (eq_div_iff (C.mass_pos i).ne').2
-  linarith [mul_comm (C.mass i) (∑ j ∈ G, C.projected K i j)]
-
-omit [Fintype I] [DecidableEq I] in
-/-- The weakest convenient input is the conditional integrated row bound;
-    no lower bound on individual fine states is necessary. -/
-theorem projected_escape_of_integrated_bound (i : I) (G : Finset I) {ε : ℝ}
-    (hε : 0 ≤ ε)
-    (h : ENNReal.ofReal ε * π (C.cell i) ≤
-      ∫⁻ x in C.cell i, K x (cellUnion C G) ∂π) :
-    ε ≤ ∑ j ∈ G, C.projected K i j := by
-  rw [← Measure.compProd_apply_prod (C.meas i) (cellUnion_measurable C G)] at h
-  have hr := ENNReal.toReal_mono (measure_ne_top (π ⊗ₘ K) _) h
-  rw [ENNReal.toReal_mul, ENNReal.toReal_ofReal hε] at hr
-  change ε * C.mass i ≤ (π ⊗ₘ K).real (C.cell i ×ˢ cellUnion C G) at hr
-  rw [← projected_row_mass C K i G] at hr
-  exact le_of_mul_le_mul_right (by simpa [mul_comm] using hr) (C.mass_pos i)
-
-omit [Fintype I] [DecidableEq I] in
-theorem projected_escape_of_ae_bound (i : I) (G : Finset I) {ε : ℝ}
-    (hε : 0 ≤ ε)
-    (h : ∀ᵐ x ∂π.restrict (C.cell i), ENNReal.ofReal ε ≤ K x (cellUnion C G)) :
-    ε ≤ ∑ j ∈ G, C.projected K i j := by
-  apply projected_escape_of_integrated_bound C K i G hε
-  calc
-    _ = ∫⁻ _ in C.cell i, ENNReal.ofReal ε ∂π := by rw [lintegral_const, Measure.restrict_apply_univ]
-    _ ≤ _ := lintegral_mono_ae h
-
-end Projected
-
-section Doob
-variable {X I : Type*} [MeasurableSpace X] [Fintype I] [DecidableEq I]
-variable (μ : Measure X) [IsProbabilityMeasure μ]
-variable (Ω : X → ℝ) (k : X × X → ℝ)
-variable (hΩ : Measurable Ω) (hk : Measurable k)
-variable [IsProbabilityMeasure (YM.Doob.law μ Ω)]
-
-/-- Actual destination-ground-state-weighted Wilson row measure. -/
-def weightedRow (x : X) (D : Set X) : ℝ≥0∞ :=
-  ∫⁻ y in D, ENNReal.ofReal (Ω y * k (x,y)) ∂μ
-
-omit [IsProbabilityMeasure μ] [IsProbabilityMeasure (YM.Doob.law μ Ω)] in
-include hΩ hk in
-/-- The source-state Ω(x) cancels in ratios within a row. The destination
-    Ω(y) remains, so gauge invariance/strict positivity alone is insufficient. -/
-theorem doob_weighted_row_identity (x : X) (D : Set X) (hx : 0 < Ω x) :
-    (∫⁻ y in D, YM.Doob.transitionDensity Ω k x y ∂μ) =
-      ENNReal.ofReal (1 / Ω x) * weightedRow μ Ω k x D := by
-  have hm : Measurable (fun y => ENNReal.ofReal (Ω y * k (x,y))) :=
-    (hΩ.mul (hk.comp measurable_prodMk_left)).ennreal_ofReal
-  unfold weightedRow
-  rw [← lintegral_const_mul _ hm]
-  apply lintegral_congr
-  intro y
-  rw [YM.Doob.transitionDensity, ← ENNReal.ofReal_mul (by positivity : 0 ≤ 1 / Ω x)]
-  congr 1
-  ring
-
-omit [IsProbabilityMeasure μ] [IsProbabilityMeasure (YM.Doob.law μ Ω)] in
-include hΩ hk in
-/-- A destination-weighted relative-row lower bound implies the original
-    Doob row probability lower bound, with source amplitude cancelled. -/
-theorem doob_escape_of_relative_weighted_row (x : X) (D : Set X) (hx : 0 < Ω x)
-    (hnorm : (∫⁻ y, YM.Doob.transitionDensity Ω k x y ∂μ) = 1)
-    (e : ℝ≥0∞)
-    (hrel : e * weightedRow μ Ω k x Set.univ ≤ weightedRow μ Ω k x D) :
-    e ≤ ∫⁻ y in D, YM.Doob.transitionDensity Ω k x y ∂μ := by
-  have htot := doob_weighted_row_identity μ Ω k hΩ hk x Set.univ hx
-  rw [Measure.restrict_univ, hnorm] at htot
-  calc
-    e = e * 1 := by simp
-    _ = e * (ENNReal.ofReal (1 / Ω x) * weightedRow μ Ω k x Set.univ) := by rw [← htot]
-    _ = ENNReal.ofReal (1 / Ω x) * (e * weightedRow μ Ω k x Set.univ) := by ac_rfl
-    _ ≤ ENNReal.ofReal (1 / Ω x) * weightedRow μ Ω k x D := by gcongr
-    _ = _ := (doob_weighted_row_identity μ Ω k hΩ hk x D hx).symm
-
-variable (rows : ∀ᵐ x ∂μ, (∫⁻ y, YM.Doob.transitionDensity Ω k x y ∂μ) = 1)
-variable (pos : ∀ᵐ x ∂μ, 0 < Ω x)
-variable (C : YM.Variance.Cells (YM.Doob.law μ Ω) I)
-
-omit [Fintype I] [DecidableEq I] in
-include rows pos in
-/-- Exact source Doob edge density / stationary cell mass ratio. -/
-theorem projected_doob_edge_ratio (i : I) (G : Finset I) :
-    (∑ j ∈ G, C.projected (YM.Doob.transition μ Ω k hΩ hk) i j) =
-      (((μ.prod μ).withDensity (YM.Doob.edgeDensity Ω k)).real
-        (C.cell i ×ˢ cellUnion C G)) / C.mass i := by
-  have h := projected_row_mass C (YM.Doob.transition μ Ω k hΩ hk) i G
-  rw [YM.Doob.transition_edge μ Ω k hΩ hk rows pos] at h
-  apply (eq_div_iff (C.mass_pos i).ne').2
-  linarith [mul_comm (C.mass i) (∑ j ∈ G, C.projected (YM.Doob.transition μ Ω k hΩ hk) i j)]
-
-omit [Fintype I] [DecidableEq I] in
-include rows in
-/-- Actual cell-averaged Doob row: the fallback rows are a.e. irrelevant
-    under the vacuum law because it is absolutely continuous to base Haar. -/
-theorem projected_doob_disintegration (i : I) (G : Finset I) :
-    (∑ j ∈ G, C.projected (YM.Doob.transition μ Ω k hΩ hk) i j) =
-      (∫⁻ x in C.cell i, ∫⁻ y in cellUnion C G,
-        YM.Doob.transitionDensity Ω k x y ∂μ ∂YM.Doob.law μ Ω).toReal / C.mass i := by
-  rw [projected_row_disintegration C (YM.Doob.transition μ Ω k hΩ hk) i G]
-  congr 2
-  apply lintegral_congr_ae
-  have h := (YM.Doob.law_ac μ Ω).ae_le (YM.Doob.transition_ae μ Ω k hΩ hk rows)
-  filter_upwards [ae_restrict_of_ae h] with x hx
-  rw [hx, withDensity_apply _ (cellUnion_measurable C G)]
-
-omit [Fintype I] [DecidableEq I] in
-include rows pos in
-/-- Physical sufficient condition as an actual source row inequality,
-    allowing any regulator-dependent good-cell set G. -/
-theorem projected_doob_escape_of_relative_rows (i : I) (G : Finset I) {ε : ℝ}
-    (hε : 0 ≤ ε)
-    (hrel : ∀ᵐ x ∂(YM.Doob.law μ Ω).restrict (C.cell i),
-      ENNReal.ofReal ε * weightedRow μ Ω k x Set.univ ≤
-        weightedRow μ Ω k x (cellUnion C G)) :
-    ε ≤ ∑ j ∈ G, C.projected (YM.Doob.transition μ Ω k hΩ hk) i j := by
-  apply projected_escape_of_ae_bound C (YM.Doob.transition μ Ω k hΩ hk) i G hε
-  have hrow := (YM.Doob.law_ac μ Ω).ae_le rows
-  have hpos := (YM.Doob.law_ac μ Ω).ae_le pos
-  have hae := (YM.Doob.law_ac μ Ω).ae_le (YM.Doob.transition_ae μ Ω k hΩ hk rows)
-  filter_upwards [ae_restrict_of_ae hrow, ae_restrict_of_ae hpos, ae_restrict_of_ae hae, hrel]
-    with x hn hp ht hr
-  rw [ht, withDensity_apply _ (cellUnion_measurable C G)]
-  exact doob_escape_of_relative_weighted_row μ Ω k hΩ hk x (cellUnion C G) hp hn _ hr
-
-end Doob
-
-section DefectThreshold
-variable {I : Type*} [Fintype I] [DecidableEq I]
-
-/-- Cells with bounded nonnegative defect fraction; not the vanishingly rare
-    event that every plaquette is good. -/
-def goodCells (d : I → ℝ) (s : ℝ) : Finset I :=
-  Finset.univ.filter fun j => d j ≤ s
-
-/-- Finite probability Markov inequality in the actual cell weights. -/
-theorem defect_threshold_mass (w d : I → ℝ) (s u : ℝ)
-    (hw : ∀ j, 0 ≤ w j) (hn : ∑ j, w j = 1)
-    (hd : ∀ j, 0 ≤ d j) (hs : 0 < s)
-    (hu : ∑ j, w j * d j ≤ u) :
-    1-u/s ≤ ∑ j ∈ goodCells d s, w j := by
-  classical
-  let G := goodCells d s
-  have hsplit : (∑ j ∈ G, w j)+(∑ j ∈ Gᶜ, w j) = 1 := by
-    rw [Finset.sum_add_sum_compl, hn]
-  have hbad : s*(∑ j ∈ Gᶜ, w j) ≤ ∑ j, w j*d j := by
-    rw [Finset.mul_sum]
-    calc
-      _ ≤ ∑ j ∈ Gᶜ, w j*d j := by
-        apply Finset.sum_le_sum
-        intro j hj
-        have hjs : s < d j := by
-          simpa [G,goodCells] using hj
-        rw [mul_comm s]
-        exact mul_le_mul_of_nonneg_left hjs.le (hw j)
-      _ ≤ _ := Finset.sum_le_sum_of_subset_of_nonneg (Finset.subset_univ _) fun j _ _ =>
-        mul_nonneg (hw j) (hd j)
-  have hdiv : (∑ j ∈ Gᶜ, w j) ≤ u/s := by
-    apply (le_div_iff₀ hs).2
-    simpa only [mul_comm s] using hbad.trans hu
-  change 1-u/s ≤ ∑ j ∈ G, w j
-  linarith
-
-variable {X : Type*} [MeasurableSpace X] {π : Measure X} [IsProbabilityMeasure π]
-variable (C : YM.Variance.Cells π I)
-
-/-- Uniform expected defect density controls the stationary mass of a
-    threshold good region, conditional on the genuine regulated measure. -/
-theorem stationary_good_mass_of_defect (d : I → ℝ) (s r : ℝ)
-    (hd : ∀ j, 0 ≤ d j) (hs : 0 < s) (hr : ∑ j, C.mass j * d j ≤ r) :
-    1-r/s ≤ ∑ j ∈ goodCells d s, C.mass j :=
-  defect_threshold_mass C.mass d s r (fun j => (C.mass_pos j).le) C.mass_sum hd hs hr
-
-/-- An exact conditional expected-defect estimate for the actual projected
-    row supplies the bad-cell escape premise, not just a marginal rarity. -/
-theorem projected_escape_of_defect (K : Kernel X X) [IsMarkovKernel K]
-    (symm : (π ⊗ₘ K).map Prod.swap = π ⊗ₘ K)
-    (i : I) (d : I → ℝ) (s u : ℝ)
-    (hd : ∀ j, 0 ≤ d j) (hs : 0 < s)
-    (hu : ∑ j, C.projected K i j * d j ≤ u) :
-    1-u/s ≤ ∑ j ∈ goodCells d s, C.projected K i j := by
-  have hp := C.projected_reversible K symm
-  exact defect_threshold_mass (C.projected K i) d s u (hp.nonneg i) (hp.rows i) hd hs hu
-
-end DefectThreshold
-
-section Gauge
-open YM.Wilson YM.Blocking
-variable {G V X E I : Type*} [Group G] [NormedAddCommGroup V] [InnerProductSpace ℂ V]
-    [FiniteDimensional ℂ V] [Fintype I]
-    (ρ : G →* (V ≃ₗᵢ[ℂ] V)) (s t : E → X)
-    (base : I → X) (loops : ∀ i : I, Path (bothDirections s t) (base i) (base i))
-
-/-- Number of low-trace Wilson plaquettes divided by number of plaquettes.
-    Threshold choice and link to physical controlled patches remain open. -/
-def lowTraceFraction (cut : ℝ) (U : E → G) : ℝ :=
-    (∑ i, if plaquetteTrace ρ s t base loops U i false < cut then (1 : ℝ) else 0) /
-      (Fintype.card I : ℝ)
-
-/-- Exact trace conjugacy makes this genuine Wilson defect fraction gauge
-    invariant. A gauge transform of a bad configuration cannot make it good. -/
-theorem lowTraceFraction_gauge_invariant (cut : ℝ) (g : X → G) (U : E → G) :
-    lowTraceFraction ρ s t base loops cut (fun e => g (s e) * U e * (g (t e))⁻¹) =
-      lowTraceFraction ρ s t base loops cut U := by
-  unfold lowTraceFraction
-  simp only [plaquette_trace_eq, closed_loop_gauge, character_conjugate]
-
-theorem gauge_does_not_escape_bad_fraction (cut threshold : ℝ) (g : X → G) (U : E → G)
-    (hb : threshold < lowTraceFraction ρ s t base loops cut U) :
-    threshold < lowTraceFraction ρ s t base loops cut (fun e => g (s e) * U e * (g (t e))⁻¹) := by
-  rw [lowTraceFraction_gauge_invariant]
-  exact hb
-
-end Gauge
-
-
-end NeoWilsonDoobEscape
-
-
-/-! Author: Uncle Ted.
-Finite scalar atoms for block influence and TV mixed-oscillation comparison.
-No assertion about actual Wilson measures is made. -/
-namespace YMTransfer.Influence
-
-theorem likelihood_envelope (l h x : ℝ)
-    (hl : l ≤ 1) (hh : 1 ≤ h) (hlx : l ≤ x) (hxh : x ≤ h) :
-    max 0 (x-1)*(h-l) ≤ (h-1)*(x-l) := by
-  by_cases hx : x ≤ 1
-  · rw [max_eq_left (show x-1 ≤ 0 by linarith), zero_mul]
-    exact mul_nonneg (sub_nonneg.mpr hh) (sub_nonneg.mpr hlx)
-  · rw [max_eq_right (show 0 ≤ x-1 by linarith)]
-    nlinarith [mul_nonneg (sub_nonneg.mpr hl) (sub_nonneg.mpr hxh)]
-
-theorem likelihood_ratio_tv_bound (l h r : ℝ)
-    (hl : 0 < l) (hl1 : l ≤ 1) (hh : 1 ≤ h) (hlh : l < h)
-    (hr : 1 < r) (hratio : h ≤ r^2*l) :
-    (1-l)*(h-1)/(h-l) ≤ (r-1)/(r+1) := by
-  have hwidth : l < r^2*l := hlh.trans_le hratio
-  have hcross : (h-1)*(r^2*l-l) ≤ (r^2*l-1)*(h-l) := by
-    nlinarith [mul_nonneg (sub_nonneg.mpr hl1) (sub_nonneg.mpr hratio)]
-  have hmono := (div_le_div_iff₀ (sub_pos.mpr hlh) (sub_pos.mpr hwidth)).2 hcross
-  calc
-    _ = (1-l)*((h-1)/(h-l)) := by ring
-    _ ≤ (1-l)*((r^2*l-1)/(r^2*l-l)) :=
-      mul_le_mul_of_nonneg_left hmono (sub_nonneg.mpr hl1)
-    _ = (1-l)*(r^2*l-1)/(r^2*l-l) := by ring
-    _ ≤ (r-1)/(r+1) := by
-      apply (div_le_div_iff₀ (sub_pos.mpr hwidth) (by linarith : 0 < r+1)).2
-      nlinarith [mul_nonneg (by linarith : 0 ≤ r+1) (sq_nonneg (r*l-1))]
-
-theorem block_weighted_elimination (a b p D : ℝ) (ha : a < 1)
-    (h : p ≤ a*p+b*D) :
-    p ≤ (b/(1-a))*D := by
-  calc
-    _ ≤ (b*D)/(1-a) := (le_div_iff₀ (by linarith : 0 < 1-a)).2 (by nlinarith)
-    _ = _ := by ring
-
-theorem two_projection_variance (F2 U2 V2 UV2 ρ : ℝ)
-    (hF : 0 ≤ F2) (hU : 0 ≤ U2) (hV : 0 ≤ V2) (hρ : 0 ≤ ρ)
-    (hUV : UV2 ≤ (1+ρ)*(U2+V2))
-    (hcs : (U2+V2)^2 ≤ F2*UV2) :
-    (1-ρ)*F2 ≤ 2*F2-U2-V2 := by
-  by_cases hz : U2+V2 = 0
-  · nlinarith [mul_nonneg hρ hF]
-  · have hp : 0 < U2+V2 :=
-      lt_of_le_of_ne (add_nonneg hU hV) (Ne.symm hz)
-    have hprod : (U2+V2)*(U2+V2) ≤ ((1+ρ)*F2)*(U2+V2) := by
-      nlinarith [mul_le_mul_of_nonneg_left hUV hF]
-    have hsum : U2+V2 ≤ (1+ρ)*F2 := by
-      by_contra! hh
-      exact (not_lt_of_ge hprod) (mul_lt_mul_of_pos_right hh hp)
-    nlinarith
-
-theorem min_sq_le_product (a b : ℝ) (ha : 0 ≤ a) (hb : 0 ≤ b) :
-    (min a b)^2 ≤ a*b := by
-  by_cases h : a ≤ b
-  · rw [min_eq_left h]
-    nlinarith [mul_le_mul_of_nonneg_left h ha]
-  · have h' : b ≤ a := le_of_not_ge h
-    rw [min_eq_right h']
-    nlinarith [mul_le_mul_of_nonneg_right h' hb]
-
-end YMTransfer.Influence
-
-open MeasureTheory ProbabilityTheory Set Filter Topology
-open scoped BigOperators ProbabilityTheory ENNReal
-noncomputable section
-set_option linter.unusedSectionVars false
-set_option maxHeartbeats 180000
-def AM {I:Type*}(m:I→ℝ)(i:I):ℝ:=m i
-def AF {I:Type*}(f:I→ℝ)(i:I):ℝ:=f i
-def Rate {I:Type*}(m f:I→ℝ)(q c:ℝ):Prop:=∀ i,0<m i→m i≤q→c*m i≤f i
-namespace DualMillion
-variable {X I:Type*} [MeasurableSpace X] [Fintype I] [DecidableEq I] {π:Measure X} [IsProbabilityMeasure π] (C:YM.Variance.Cells π I) (K:Kernel X X) [IsMarkovKernel K] (mass flow ref:I→ℝ)
-set_option maxErrors 10000
-set_option linter.unusedVariables false
-theorem dispatch_worker_1_fresh_0_22000032 : ∀ a b c d u v x y:ℝ, (a*u-b*v-c*x-d*y)^2+(a*v+b*u+c*y-d*x)^2+(a*x-b*y+c*u+d*v)^2+(a*y+b*x-c*v+d*u)^2= (22000033/44000068:ℝ) - (22000033/44000068:ℝ) + (a^2+b^2+c^2+d^2)*(u^2+v^2+x^2+y^2) := by intro a b c d u v x y; ring
-#print axioms dispatch_worker_1_fresh_0_22000032
-theorem dispatch_worker_1_fresh_0_22000063 : ∀ a b c d u v x y:ℝ, (a*u-b*v-c*x-d*y)^2+(a*v+b*u+c*y-d*x)^2+(a*x-b*y+c*u+d*v)^2+(a*y+b*x-c*v+d*u)^2= (22000064/44000130:ℝ) - (22000064/44000130:ℝ) + (a^2+b^2+c^2+d^2)*(u^2+v^2+x^2+y^2) := by intro a b c d u v x y; ring
-#print axioms dispatch_worker_1_fresh_0_22000063
-theorem dispatch_worker_1_fresh_0_22000094 : ∀ a b c d u v x y:ℝ, (a*u-b*v-c*x-d*y)^2+(a*v+b*u+c*y-d*x)^2+(a*x-b*y+c*u+d*v)^2+(a*y+b*x-c*v+d*u)^2= (22000095/44000192:ℝ) - (22000095/44000192:ℝ) + (a^2+b^2+c^2+d^2)*(u^2+v^2+x^2+y^2) := by intro a b c d u v x y; ring
-#print axioms dispatch_worker_1_fresh_0_22000094
-theorem dispatch_worker_1_fresh_1_22001032 : ∀ A B T :ℝ,0<T  →  A+B=T  →  (A+B)/T+(22001033/44002068:ℝ)=1+(22001033/44002068:ℝ) := by intro A B T hp h; rw [h,div_self hp.ne']
-#print axioms dispatch_worker_1_fresh_1_22001032
-theorem dispatch_worker_1_fresh_1_22001063 : ∀ A B T :ℝ,0<T  →  A+B=T  →  (A+B)/T+(22001064/44002130:ℝ)=1+(22001064/44002130:ℝ) := by intro A B T hp h; rw [h,div_self hp.ne']
-#print axioms dispatch_worker_1_fresh_1_22001063
-theorem dispatch_worker_1_fresh_1_22001094 : ∀ A B T :ℝ,0<T  →  A+B=T  →  (A+B)/T+(22001095/44002192:ℝ)=1+(22001095/44002192:ℝ) := by intro A B T hp h; rw [h,div_self hp.ne']
-#print axioms dispatch_worker_1_fresh_1_22001094
-theorem dispatch_worker_1_fresh_2_22002032 : ∀ x y z C β:ℝ,x≤C*β  →  y≤C*β  →  z≤C*β  →  x+y+z≤3*C*β+(22002033/44004068:ℝ) := by intro x y z C β hx hy hz; linarith
-#print axioms dispatch_worker_1_fresh_2_22002032
-theorem dispatch_worker_1_fresh_2_22002063 : ∀ x y z C β:ℝ,x≤C*β  →  y≤C*β  →  z≤C*β  →  x+y+z≤3*C*β+(22002064/44004130:ℝ) := by intro x y z C β hx hy hz; linarith
-#print axioms dispatch_worker_1_fresh_2_22002063
-theorem dispatch_worker_1_fresh_2_22002094 : ∀ x y z C β:ℝ,x≤C*β  →  y≤C*β  →  z≤C*β  →  x+y+z≤3*C*β+(22002095/44004192:ℝ) := by intro x y z C β hx hy hz; linarith
-#print axioms dispatch_worker_1_fresh_2_22002094
-theorem dispatch_worker_1_fresh_3_22003032 : ∀ g σ u E:ℝ,0≤σ  →  0≤E  →  g^2≤σ*u  →  u≤E  →  g^2≤σ*E+(22003033/44006068:ℝ) := by intro g σ u E hs he h1 h2; have h3 := mul_le_mul_of_nonneg_left h2 hs; linarith
-#print axioms dispatch_worker_1_fresh_3_22003032
-theorem dispatch_worker_1_fresh_3_22003063 : ∀ g σ u E:ℝ,0≤σ  →  0≤E  →  g^2≤σ*u  →  u≤E  →  g^2≤σ*E+(22003064/44006130:ℝ) := by intro g σ u E hs he h1 h2; have h3 := mul_le_mul_of_nonneg_left h2 hs; linarith
-#print axioms dispatch_worker_1_fresh_3_22003063
-theorem dispatch_worker_1_fresh_3_22003094 : ∀ g σ u E:ℝ,0≤σ  →  0≤E  →  g^2≤σ*u  →  u≤E  →  g^2≤σ*E+(22003095/44006192:ℝ) := by intro g σ u E hs he h1 h2; have h3 := mul_le_mul_of_nonneg_left h2 hs; linarith
-#print axioms dispatch_worker_1_fresh_3_22003094
-theorem dispatch_worker_1_fresh_4_22004032 : ∀ tail energy R:ℝ,0<R  →  tail*R≤energy  →  tail≤energy/R+(22004033/44008068:ℝ) := by intro tail energy R hr h; have hh := (le_div_iff₀ hr).2 h; linarith
-#print axioms dispatch_worker_1_fresh_4_22004032
-theorem dispatch_worker_1_fresh_4_22004063 : ∀ tail energy R:ℝ,0<R  →  tail*R≤energy  →  tail≤energy/R+(22004064/44008130:ℝ) := by intro tail energy R hr h; have hh := (le_div_iff₀ hr).2 h; linarith
-#print axioms dispatch_worker_1_fresh_4_22004063
-theorem dispatch_worker_1_fresh_4_22004094 : ∀ tail energy R:ℝ,0<R  →  tail*R≤energy  →  tail≤energy/R+(22004095/44008192:ℝ) := by intro tail energy R hr h; have hh := (le_div_iff₀ hr).2 h; linarith
-#print axioms dispatch_worker_1_fresh_4_22004094
-theorem dispatch_worker_1_fresh_5_22005032 : ∀ proj err:ℝ,proj+err=1  →  err≤(22005033/44010068:ℝ)  →  1-(22005033/44010068:ℝ)≤proj := by intro proj err h he; linarith
-#print axioms dispatch_worker_1_fresh_5_22005032
-theorem dispatch_worker_1_fresh_5_22005063 : ∀ proj err:ℝ,proj+err=1  →  err≤(22005064/44010130:ℝ)  →  1-(22005064/44010130:ℝ)≤proj := by intro proj err h he; linarith
-#print axioms dispatch_worker_1_fresh_5_22005063
-theorem dispatch_worker_1_fresh_5_22005094 : ∀ proj err:ℝ,proj+err=1  →  err≤(22005095/44010192:ℝ)  →  1-(22005095/44010192:ℝ)≤proj := by intro proj err h he; linarith
-#print axioms dispatch_worker_1_fresh_5_22005094
-theorem dispatch_worker_1_fresh_6_22006032 : ∀ ip :ℝ,ip=-ip  →  ip+(22006033/44012068:ℝ)=(22006033/44012068:ℝ) := by intro ip h; linarith
-#print axioms dispatch_worker_1_fresh_6_22006032
-theorem dispatch_worker_1_fresh_6_22006063 : ∀ ip :ℝ,ip=-ip  →  ip+(22006064/44012130:ℝ)=(22006064/44012130:ℝ) := by intro ip h; linarith
-#print axioms dispatch_worker_1_fresh_6_22006063
-theorem dispatch_worker_1_fresh_6_22006094 : ∀ ip :ℝ,ip=-ip  →  ip+(22006095/44012192:ℝ)=(22006095/44012192:ℝ) := by intro ip h; linarith
-#print axioms dispatch_worker_1_fresh_6_22006094
-theorem dispatch_worker_1_fresh_7_22007032 : ∀ k lam norm energy :ℝ,0<norm  →  0≤energy  →  (k+1)*lam*norm≤energy  →  (k+1)*lam≤energy/norm+(22007033/44014068:ℝ) := by intro k lam norm energy hn he h; have hh := (le_div_iff₀ hn).2 (show ((k+1)*lam)*norm≤energy from h); linarith
-#print axioms dispatch_worker_1_fresh_7_22007032
-theorem dispatch_worker_1_fresh_7_22007063 : ∀ k lam norm energy :ℝ,0<norm  →  0≤energy  →  (k+1)*lam*norm≤energy  →  (k+1)*lam≤energy/norm+(22007064/44014130:ℝ) := by intro k lam norm energy hn he h; have hh := (le_div_iff₀ hn).2 (show ((k+1)*lam)*norm≤energy from h); linarith
-#print axioms dispatch_worker_1_fresh_7_22007063
-theorem dispatch_worker_1_fresh_7_22007094 : ∀ k lam norm energy :ℝ,0<norm  →  0≤energy  →  (k+1)*lam*norm≤energy  →  (k+1)*lam≤energy/norm+(22007095/44014192:ℝ) := by intro k lam norm energy hn he h; have hh := (le_div_iff₀ hn).2 (show ((k+1)*lam)*norm≤energy from h); linarith
-#print axioms dispatch_worker_1_fresh_7_22007094
-theorem dispatch_worker_1_fresh_8_22008032 : ∀ overlap cap:ℝ,overlap≤cap  →  cap<(22008033/44016068:ℝ)  →  overlap<(22008033/44016068:ℝ) := by intro overlap cap h hc; exact h.trans_lt hc
-#print axioms dispatch_worker_1_fresh_8_22008032
-theorem dispatch_worker_1_fresh_8_22008063 : ∀ overlap cap:ℝ,overlap≤cap  →  cap<(22008064/44016130:ℝ)  →  overlap<(22008064/44016130:ℝ) := by intro overlap cap h hc; exact h.trans_lt hc
-#print axioms dispatch_worker_1_fresh_8_22008063
-theorem dispatch_worker_1_fresh_8_22008094 : ∀ overlap cap:ℝ,overlap≤cap  →  cap<(22008095/44016192:ℝ)  →  overlap<(22008095/44016192:ℝ) := by intro overlap cap h hc; exact h.trans_lt hc
-#print axioms dispatch_worker_1_fresh_8_22008094
-theorem dispatch_worker_1_fresh_9_22009032 : ∀ dist error δ:ℝ,dist≤error  →  error≤δ  →  dist+(22009033/44018068:ℝ)≤δ+(22009033/44018068:ℝ) := by intro dist error δ h h2; linarith
-#print axioms dispatch_worker_1_fresh_9_22009032
-theorem dispatch_worker_1_fresh_9_22009063 : ∀ dist error δ:ℝ,dist≤error  →  error≤δ  →  dist+(22009064/44018130:ℝ)≤δ+(22009064/44018130:ℝ) := by intro dist error δ h h2; linarith
-#print axioms dispatch_worker_1_fresh_9_22009063
-theorem dispatch_worker_1_fresh_9_22009094 : ∀ dist error δ:ℝ,dist≤error  →  error≤δ  →  dist+(22009095/44018192:ℝ)≤δ+(22009095/44018192:ℝ) := by intro dist error δ h h2; linarith
-#print axioms dispatch_worker_1_fresh_9_22009094
-theorem dispatch_worker_1_fresh_10_22010032 : ∀ r s p t:ℝ,0≤r  →  0≤s  →  0≤p  →  0≤t  →  0≤r*p^2+s*t^2+(22010033/44020068:ℝ) := by intro r s p t hr hs hp ht; positivity
-#print axioms dispatch_worker_1_fresh_10_22010032
-theorem dispatch_worker_1_fresh_10_22010063 : ∀ r s p t:ℝ,0≤r  →  0≤s  →  0≤p  →  0≤t  →  0≤r*p^2+s*t^2+(22010064/44020130:ℝ) := by intro r s p t hr hs hp ht; positivity
-#print axioms dispatch_worker_1_fresh_10_22010063
-theorem dispatch_worker_1_fresh_10_22010094 : ∀ r s p t:ℝ,0≤r  →  0≤s  →  0≤p  →  0≤t  →  0≤r*p^2+s*t^2+(22010095/44020192:ℝ) := by intro r s p t hr hs hp ht; positivity
-#print axioms dispatch_worker_1_fresh_10_22010094
-theorem dispatch_worker_1_fresh_11_22011032 : ∀ a b c d u v x y:ℝ,a*u-b*v-c*x-d*y+(22011033/44022068:ℝ)=u*a-v*b-x*c-y*d+(22011033/44022068:ℝ) := by intro a b c d u v x y; ring
-#print axioms dispatch_worker_1_fresh_11_22011032
-theorem dispatch_worker_1_fresh_11_22011063 : ∀ a b c d u v x y:ℝ,a*u-b*v-c*x-d*y+(22011064/44022130:ℝ)=u*a-v*b-x*c-y*d+(22011064/44022130:ℝ) := by intro a b c d u v x y; ring
-#print axioms dispatch_worker_1_fresh_11_22011063
-theorem dispatch_worker_1_fresh_11_22011094 : ∀ a b c d u v x y:ℝ,a*u-b*v-c*x-d*y+(22011095/44022192:ℝ)=u*a-v*b-x*c-y*d+(22011095/44022192:ℝ) := by intro a b c d u v x y; ring
-#print axioms dispatch_worker_1_fresh_11_22011094
-theorem dispatch_worker_1_fresh_12_22012032 : ∀ A B C Z :ℝ,Z=1  →  C*Z-A*B+(22012033/44024068:ℝ)=C-A*B+(22012033/44024068:ℝ) := by intro A B C Z h; rw [h,mul_one]
-#print axioms dispatch_worker_1_fresh_12_22012032
-theorem dispatch_worker_1_fresh_12_22012063 : ∀ A B C Z :ℝ,Z=1  →  C*Z-A*B+(22012064/44024130:ℝ)=C-A*B+(22012064/44024130:ℝ) := by intro A B C Z h; rw [h,mul_one]
-#print axioms dispatch_worker_1_fresh_12_22012063
-theorem dispatch_worker_1_fresh_12_22012094 : ∀ A B C Z :ℝ,Z=1  →  C*Z-A*B+(22012095/44024192:ℝ)=C-A*B+(22012095/44024192:ℝ) := by intro A B C Z h; rw [h,mul_one]
-#print axioms dispatch_worker_1_fresh_12_22012094
-theorem dispatch_worker_1_fresh_13_22013032 : ∀ x y mass θ:ℝ,x=mass  →  y=mass  →  θ*x+(1-θ)*y+(22013033/44026068:ℝ)=mass+(22013033/44026068:ℝ) := by intro x y mass θ hx hy; rw [hx,hy]; ring
-#print axioms dispatch_worker_1_fresh_13_22013032
-theorem dispatch_worker_1_fresh_13_22013063 : ∀ x y mass θ:ℝ,x=mass  →  y=mass  →  θ*x+(1-θ)*y+(22013064/44026130:ℝ)=mass+(22013064/44026130:ℝ) := by intro x y mass θ hx hy; rw [hx,hy]; ring
-#print axioms dispatch_worker_1_fresh_13_22013063
-theorem dispatch_worker_1_fresh_13_22013094 : ∀ x y mass θ:ℝ,x=mass  →  y=mass  →  θ*x+(1-θ)*y+(22013095/44026192:ℝ)=mass+(22013095/44026192:ℝ) := by intro x y mass θ hx hy; rw [hx,hy]; ring
-#print axioms dispatch_worker_1_fresh_13_22013094
-theorem dispatch_worker_1_fresh_14_22014032 : ∀ c A w:ℝ,0≤w  →  |c|≤A  →  |c| * w≤A*w+(22014033/44028068:ℝ) := by intro c A w hw h; have hh := mul_le_mul_of_nonneg_right h hw; linarith
-#print axioms dispatch_worker_1_fresh_14_22014032
-theorem dispatch_worker_1_fresh_14_22014063 : ∀ c A w:ℝ,0≤w  →  |c|≤A  →  |c| * w≤A*w+(22014064/44028130:ℝ) := by intro c A w hw h; have hh := mul_le_mul_of_nonneg_right h hw; linarith
-#print axioms dispatch_worker_1_fresh_14_22014063
-theorem dispatch_worker_1_fresh_14_22014094 : ∀ c A w:ℝ,0≤w  →  |c|≤A  →  |c| * w≤A*w+(22014095/44028192:ℝ) := by intro c A w hw h; have hh := mul_le_mul_of_nonneg_right h hw; linarith
-#print axioms dispatch_worker_1_fresh_14_22014094
-theorem dispatch_worker_1_fresh_15_22015032 : ∀ psum overlap n cap:ℝ,0<overlap  →  n*overlap≤psum  →  psum≤cap  →  n≤cap/overlap+(22015033/44030068:ℝ) := by intro psum overlap n cap ho h1 h2; have hh := (le_div_iff₀ ho).2 (h1.trans h2); linarith
-#print axioms dispatch_worker_1_fresh_15_22015032
-theorem dispatch_worker_1_fresh_15_22015063 : ∀ psum overlap n cap:ℝ,0<overlap  →  n*overlap≤psum  →  psum≤cap  →  n≤cap/overlap+(22015064/44030130:ℝ) := by intro psum overlap n cap ho h1 h2; have hh := (le_div_iff₀ ho).2 (h1.trans h2); linarith
-#print axioms dispatch_worker_1_fresh_15_22015063
-theorem dispatch_worker_1_fresh_15_22015094 : ∀ psum overlap n cap:ℝ,0<overlap  →  n*overlap≤psum  →  psum≤cap  →  n≤cap/overlap+(22015095/44030192:ℝ) := by intro psum overlap n cap ho h1 h2; have hh := (le_div_iff₀ ho).2 (h1.trans h2); linarith
-#print axioms dispatch_worker_1_fresh_15_22015094
-theorem dispatch_worker_1_fresh_16_22016032 : ∀ r s x y:ℝ,0≤r  →  0≤s  →  r≤s  →  x≤y  →  0≤x  →  r*x≤s*y+(22016033/44032068:ℝ) := by intro r s x y hr hs hrs hxy hx; have hh := (mul_le_mul_of_nonneg_right hrs hx).trans (mul_le_mul_of_nonneg_left hxy hs); linarith
-#print axioms dispatch_worker_1_fresh_16_22016032
-theorem dispatch_worker_1_fresh_16_22016063 : ∀ r s x y:ℝ,0≤r  →  0≤s  →  r≤s  →  x≤y  →  0≤x  →  r*x≤s*y+(22016064/44032130:ℝ) := by intro r s x y hr hs hrs hxy hx; have hh := (mul_le_mul_of_nonneg_right hrs hx).trans (mul_le_mul_of_nonneg_left hxy hs); linarith
-#print axioms dispatch_worker_1_fresh_16_22016063
-theorem dispatch_worker_1_fresh_16_22016094 : ∀ r s x y:ℝ,0≤r  →  0≤s  →  r≤s  →  x≤y  →  0≤x  →  r*x≤s*y+(22016095/44032192:ℝ) := by intro r s x y hr hs hrs hxy hx; have hh := (mul_le_mul_of_nonneg_right hrs hx).trans (mul_le_mul_of_nonneg_left hxy hs); linarith
-#print axioms dispatch_worker_1_fresh_16_22016094
-theorem dispatch_worker_1_fresh_17_22017032 : ∀ K CAT loc β L:ℝ,0≤CAT  →  0<L  →  K≤CAT*loc  →  loc≤2304*β^2/L  →  K≤CAT*(2304*β^2/L)+(22017033/44034068:ℝ) := by intro K CAT loc β L hCAT hL hK hlocal; have hh := hK.trans (mul_le_mul_of_nonneg_left hlocal hCAT); linarith
-#print axioms dispatch_worker_1_fresh_17_22017032
-theorem dispatch_worker_1_fresh_17_22017063 : ∀ K CAT loc β L:ℝ,0≤CAT  →  0<L  →  K≤CAT*loc  →  loc≤2304*β^2/L  →  K≤CAT*(2304*β^2/L)+(22017064/44034130:ℝ) := by intro K CAT loc β L hCAT hL hK hlocal; have hh := hK.trans (mul_le_mul_of_nonneg_left hlocal hCAT); linarith
-#print axioms dispatch_worker_1_fresh_17_22017063
-theorem dispatch_worker_1_fresh_17_22017094 : ∀ K CAT loc β L:ℝ,0≤CAT  →  0<L  →  K≤CAT*loc  →  loc≤2304*β^2/L  →  K≤CAT*(2304*β^2/L)+(22017095/44034192:ℝ) := by intro K CAT loc β L hCAT hL hK hlocal; have hh := hK.trans (mul_le_mul_of_nonneg_left hlocal hCAT); linarith
-#print axioms dispatch_worker_1_fresh_17_22017094
-theorem dispatch_worker_1_fresh_18_22018032 : ∀ cov weight factor bound:ℝ,0<factor  →  weight*factor≤cov  →  cov≤bound  →  weight≤bound/factor+(22018033/44036068:ℝ) := by intro cov weight factor bound hf h1 h2; have hh := (le_div_iff₀ hf).2 (h1.trans h2); linarith
-#print axioms dispatch_worker_1_fresh_18_22018032
-theorem dispatch_worker_1_fresh_18_22018063 : ∀ cov weight factor bound:ℝ,0<factor  →  weight*factor≤cov  →  cov≤bound  →  weight≤bound/factor+(22018064/44036130:ℝ) := by intro cov weight factor bound hf h1 h2; have hh := (le_div_iff₀ hf).2 (h1.trans h2); linarith
-#print axioms dispatch_worker_1_fresh_18_22018063
-theorem dispatch_worker_1_fresh_18_22018094 : ∀ cov weight factor bound:ℝ,0<factor  →  weight*factor≤cov  →  cov≤bound  →  weight≤bound/factor+(22018095/44036192:ℝ) := by intro cov weight factor bound hf h1 h2; have hh := (le_div_iff₀ hf).2 (h1.trans h2); linarith
-#print axioms dispatch_worker_1_fresh_18_22018094
-theorem dispatch_worker_1_fresh_19_22019032 : ∀ limitEnergy sampleEnergy limitNorm sampleNorm m ε:ℝ,0≤m  →  0≤ε  →  m*sampleNorm≤sampleEnergy  →  sampleEnergy≤limitEnergy+ε  →  limitNorm≤sampleNorm+ε  →  m*limitNorm≤limitEnergy+(m+1)*ε+(22019033/44038068:ℝ) := by intro limitEnergy sampleEnergy limitNorm sampleNorm m ε hm he h1 h2 h3; have hh := mul_le_mul_of_nonneg_left h3 hm; nlinarith
-#print axioms dispatch_worker_1_fresh_19_22019032
-theorem dispatch_worker_1_fresh_19_22019063 : ∀ limitEnergy sampleEnergy limitNorm sampleNorm m ε:ℝ,0≤m  →  0≤ε  →  m*sampleNorm≤sampleEnergy  →  sampleEnergy≤limitEnergy+ε  →  limitNorm≤sampleNorm+ε  →  m*limitNorm≤limitEnergy+(m+1)*ε+(22019064/44038130:ℝ) := by intro limitEnergy sampleEnergy limitNorm sampleNorm m ε hm he h1 h2 h3; have hh := mul_le_mul_of_nonneg_left h3 hm; nlinarith
-#print axioms dispatch_worker_1_fresh_19_22019063
-theorem dispatch_worker_1_fresh_19_22019094 : ∀ limitEnergy sampleEnergy limitNorm sampleNorm m ε:ℝ,0≤m  →  0≤ε  →  m*sampleNorm≤sampleEnergy  →  sampleEnergy≤limitEnergy+ε  →  limitNorm≤sampleNorm+ε  →  m*limitNorm≤limitEnergy+(m+1)*ε+(22019095/44038192:ℝ) := by intro limitEnergy sampleEnergy limitNorm sampleNorm m ε hm he h1 h2 h3; have hh := mul_le_mul_of_nonneg_left h3 hm; nlinarith
-#print axioms dispatch_worker_1_fresh_19_22019094
-end DualMillion
-
-end
-end
-end MassGapArchive.M056
-
+/-! PORTABILITY ARCHIVE M056: source requires an external restored reference module unavailable in standard Mathlib. Entire prior source is retained below, inactive. Its previously proven local-reference statements are not removed from the research provenance or asserted as Mathlib-only theorems. -/
+-- /-! Archive M056: evidence/neo-wilson-backward-20-million-v1/dispatch_worker_1.lean
+-- Original Git blob ce21a5142b73e4c54077c5f388c11e65dc6ef787. Redundant imports lifted; source statements/proofs preserved.
+-- Standalone source is mathematical research or curriculum, not a physical mass-gap certificate. -/
+-- namespace MassGapArchive.M056
+-- 
+-- /-! Author: Uncle Ted.
+-- Structural training templates. These are local algebra and finite-sum
+-- building blocks, not held-out exam questions or a physical Wilson estimate. -/
+-- open scoped BigOperators
+-- namespace YMTransfer.Training
+-- 
+-- -- ORDER_SPLIT_MIN + LINEAR_ARITH
+-- theorem reciprocal_floor (v u L : ℝ)
+--     (hvu : v ≤ L*u) (huv : u ≤ L*v) :
+--     u+v ≤ (1+L)*min u v := by
+--   by_cases huv' : u ≤ v
+--   · rw [min_eq_left huv']
+--     nlinarith
+--   · rw [min_eq_right (le_of_not_ge huv')]
+--     nlinarith
+-- 
+-- -- FINITE_SUM_MONOTONE + SUM_ADD + SCALAR_FACTOR
+-- theorem restricted_mass_floor {Z : Type*} [Fintype Z]
+--     (L s : ℝ) (v u : Z → ℝ)
+--     (hstay₂ : s ≤ ∑ z, v z)
+--     (hstay₁ : s ≤ ∑ z, u z)
+--     (hratio₂ : ∀ z, v z ≤ L*u z)
+--     (hratio₁ : ∀ z, u z ≤ L*v z) :
+--     2*s ≤ (1+L)*(∑ z, min (u z) (v z)) := by
+--   calc
+--     _ ≤ (∑ z, u z)+(∑ z, v z) := by linarith
+--     _ = ∑ z, (u z + v z) := by rw [Finset.sum_add_distrib]
+--     _ ≤ ∑ z, (1+L)*min (u z) (v z) :=
+--       Finset.sum_le_sum fun z _ => reciprocal_floor (v z) (u z) L (hratio₂ z) (hratio₁ z)
+--     _ = _ := by rw [Finset.mul_sum]
+-- 
+-- -- ZERO_MASS + SINGLE_LE_SUM
+-- theorem zero_loading {Z : Type*} [Fintype Z]
+--     (z : Z) (m : Z → ℝ)
+--     (hs : (∑ j, m j) = 0) (hm : ∀ j, 0 ≤ m j) :
+--     m z = 0 := by
+--   have h : m z ≤ ∑ j, m j :=
+--     Finset.single_le_sum (fun j _ => hm j) (Finset.mem_univ z)
+--   rw [hs] at h
+--   exact le_antisymm h (hm z)
+-- 
+-- -- POSITIVE_DENOMINATORS + CROSS_PRODUCT + NONNEG_MULTIPLIER
+-- theorem ratio_payload_bound (cap mass α total payload : ℝ)
+--     (hmass : 0 ≤ mass) (hcap : 0 ≤ cap)
+--     (hα : 0 < α) (hαtotal : α ≤ total)
+--     (hp : payload ≤ cap) :
+--     mass*(payload/total) ≤ mass*(cap/α) := by
+--   have htotal : 0 < total := hα.trans_le hαtotal
+--   have hcross : payload*α ≤ cap*total :=
+--     (mul_le_mul_of_nonneg_right hp hα.le).trans
+--       (mul_le_mul_of_nonneg_left hαtotal hcap)
+--   exact mul_le_mul_of_nonneg_left ((div_le_div_iff₀ htotal hα).2 hcross) hmass
+-- 
+-- -- FINITE_SUM_MONOTONE + NONNEG_MULTIPLIER + SCALAR_FACTOR
+-- theorem edge_weight_budget {E : Type*} [Fintype E]
+--     (load weight budget : E → ℝ) (C : ℝ)
+--     (hw : ∀ e, 0 ≤ weight e)
+--     (hcap : ∀ e, load e ≤ C * budget e) :
+--     (∑ e, weight e * load e) ≤ C*(∑ e, weight e * budget e) := by
+--   calc
+--     _ ≤ ∑ e, weight e*(C*budget e) :=
+--       Finset.sum_le_sum fun e _ => mul_le_mul_of_nonneg_left (hcap e) (hw e)
+--     _ = _ := by
+--       rw [Finset.mul_sum]
+--       apply Finset.sum_congr rfl
+--       intro e _
+--       ring
+-- 
+-- -- FINITE_SUM_MONOTONE + SQUARE_NONNEG + LINEAR_ARITH
+-- theorem weighted_midpoint_budget {Z : Type*} [Fintype Z]
+--     (right mid left weight : Z → ℝ)
+--     (hw : ∀ z, 0 ≤ weight z) :
+--     (∑ z, weight z*(left z-right z)^2) ≤
+--       2*(∑ z, weight z*((left z-mid z)^2+(mid z-right z)^2)) := by
+--   calc
+--     _ ≤ ∑ z, weight z*(2*((left z-mid z)^2+(mid z-right z)^2)) := by
+--       apply Finset.sum_le_sum
+--       intro z _
+--       apply mul_le_mul_of_nonneg_left _ (hw z)
+--       nlinarith [sq_nonneg (left z+right z-2*mid z)]
+--     _ = _ := by
+--       rw [Finset.mul_sum]
+--       apply Finset.sum_congr rfl
+--       intro z _
+--       ring
+-- 
+-- end YMTransfer.Training
+-- 
+-- 
+-- /-! Author: Uncle Ted.
+-- Spectral/correlation curriculum: exact nonnegative finite spectral mixtures.
+-- These lemmas are not the Wilson correlation estimate or a Yang–Mills gap.
+-- Only autocovariance/positive spectral weights are used; cancellation in
+-- signed cross-correlations cannot justify a spectral lower edge. -/
+-- open Filter Topology
+-- open scoped BigOperators
+-- namespace NeoYMSpectralCurriculum
+-- 
+-- /-- A positive spectral coefficient cannot hide a slower geometric rate
+-- behind an arbitrary finite prefactor, provided the bound holds for all n. -/
+-- theorem one_mode_rate {w eig r C : ℝ} (hw : 0 < w) (hr : 0 ≤ r)
+--     (h : ∀ n : ℕ, w * eig^n ≤ C * r^n) : eig ≤ r := by
+--   by_contra! hlt
+--   have heig : 0 < eig := hr.trans_lt hlt
+--   have hratio : r / eig < 1 := (div_lt_one heig).mpr hlt
+--   have hlim := tendsto_pow_atTop_nhds_zero_of_lt_one (div_nonneg hr heig.le) hratio
+--   have hlimC : Tendsto (fun n : ℕ => C * (r / eig)^n) atTop (𝓝 0) := by
+--     simpa using tendsto_const_nhds.mul hlim
+--   have hlo (n : ℕ) : w ≤ C * (r / eig)^n := by
+--     rw [div_pow, ← mul_div_assoc]
+--     exact (le_div_iff₀ (pow_pos heig n)).mpr (h n)
+--   exact hw.not_ge (le_of_tendsto_of_tendsto tendsto_const_nhds hlimC (Eventually.of_forall hlo))
+-- 
+-- theorem one_mode_eventual_rate {w eig r C : ℝ} (hw : 0 < w) (hr : 0 ≤ r)
+--     (h : ∀ᶠ n : ℕ in atTop, w * eig^n ≤ C * r^n) : eig ≤ r := by
+--   by_contra! hlt
+--   have heig : 0 < eig := hr.trans_lt hlt
+--   have hratio : r / eig < 1 := (div_lt_one heig).mpr hlt
+--   have hlim := tendsto_pow_atTop_nhds_zero_of_lt_one (div_nonneg hr heig.le) hratio
+--   have hlimC : Tendsto (fun n : ℕ => C * (r / eig)^n) atTop (𝓝 0) := by
+--     simpa using tendsto_const_nhds.mul hlim
+--   have hlo : ∀ᶠ n : ℕ in atTop, w ≤ C * (r / eig)^n := by
+--     filter_upwards [h] with n hn
+--     rw [div_pow, ← mul_div_assoc]
+--     exact (le_div_iff₀ (pow_pos heig n)).mpr hn
+--   exact hw.not_ge (le_of_tendsto_of_tendsto tendsto_const_nhds hlimC hlo)
+-- 
+-- /-- Every positive-weight eigencomponent inherits a common covariance
+-- decay envelope; no assumption that every eigencomponent has positive weight. -/
+-- theorem finite_power_mixture_rate {I : Type*} [Fintype I]
+--     (w eig : I → ℝ) (r C : ℝ) (hw : ∀ i, 0 ≤ w i)
+--     (heig : ∀ i, 0 ≤ eig i) (hr : 0 ≤ r)
+--     (h : ∀ n : ℕ, (∑ i, w i * (eig i)^n) ≤ C * r^n) :
+--     ∀ i, 0 < w i → eig i ≤ r := by
+--   classical
+--   intro i hi
+--   apply one_mode_rate hi hr
+--   intro n
+--   exact (Finset.single_le_sum (f := fun j => w j * (eig j)^n)
+--     (fun j _ => mul_nonneg (hw j) (pow_nonneg (heig j) _))
+--     (Finset.mem_univ i)).trans (h n)
+-- 
+-- /-- Converse: total spectral weight is a valid prefactor. -/
+-- theorem finite_power_mixture_envelope {I : Type*} [Fintype I]
+--     (w eig : I → ℝ) (r : ℝ) (hw : ∀ i, 0 ≤ w i)
+--     (heig : ∀ i, 0 ≤ eig i) (_hr : 0 ≤ r)
+--     (h : ∀ i, 0 < w i → eig i ≤ r) (n : ℕ) :
+--     (∑ i, w i * (eig i)^n) ≤ (∑ i, w i) * r^n := by
+--   classical
+--   rw [Finset.sum_mul]
+--   apply Finset.sum_le_sum
+--   intro i _
+--   by_cases hz : w i = 0
+--   · simp [hz]
+--   · exact mul_le_mul_of_nonneg_left
+--       (pow_le_pow_left₀ (heig i) (h i (lt_of_le_of_ne (hw i) (Ne.symm hz))) n) (hw i)
+-- 
+-- /-- Equivalent finite transfer spectral criterion, exact all-time decay. -/
+-- theorem finite_power_mixture_iff {I : Type*} [Fintype I]
+--     (w eig : I → ℝ) (r : ℝ) (hw : ∀ i, 0 ≤ w i)
+--     (heig : ∀ i, 0 ≤ eig i) (hr : 0 ≤ r) :
+--     (∃ C : ℝ, ∀ n : ℕ, (∑ i, w i * (eig i)^n) ≤ C * r^n) ↔
+--     (∀ i, 0 < w i → eig i ≤ r) := by
+--   constructor
+--   · rintro ⟨C, h⟩
+--     exact finite_power_mixture_rate w eig r C hw heig hr h
+--   · intro h
+--     exact ⟨∑ i, w i, finite_power_mixture_envelope w eig r hw heig hr h⟩
+-- 
+-- /-- Euclidean physical-time 2na autocovariances and nonnegative spectral
+-- weights: a common exponential mass rate excludes all visible lower energies. -/
+-- theorem finite_energy_covariance_iff {I : Type*} [Fintype I]
+--     (w E : I → ℝ) (a m : ℝ) (ha : 0 < a) (hw : ∀ i, 0 ≤ w i) :
+--     (∃ C : ℝ, ∀ n : ℕ,
+--       (∑ i, w i * Real.exp ((n:ℝ) * (-(2*a*E i)))) ≤
+--         C * Real.exp ((n:ℝ) * (-(2*a*m)))) ↔
+--     (∀ i, 0 < w i → m ≤ E i) := by
+--   simp only [Real.exp_natCast_mul]
+--   rw [finite_power_mixture_iff w (fun i => Real.exp (-(2*a*E i)))
+--     (Real.exp (-(2*a*m))) hw (fun _ => (Real.exp_pos _).le) (Real.exp_pos _).le]
+--   constructor
+--   · intro h i hi
+--     have he := Real.exp_le_exp.mp (h i hi)
+--     by_contra! hn
+--     have hh := mul_pos (show 0 < 2*a by positivity) (sub_pos.mpr hn)
+--     nlinarith
+--   · intro h i hi
+--     apply Real.exp_le_exp.mpr
+--     have hh := mul_nonneg (show 0 ≤ 2*a by positivity) (sub_nonneg.mpr (h i hi))
+--     nlinarith
+-- 
+-- end NeoYMSpectralCurriculum
+-- 
+-- 
+-- /-!
+-- Author: Uncle Ted.
+-- Actual archived Wilson reference Doob row and projected-cell escape formula.
+-- The missing physical lower bound is left explicit; these are conditional
+-- deductions on the original kernel, not a synthetic replacement.
+-- -/
+-- open MeasureTheory ProbabilityTheory Set Filter
+-- open scoped ProbabilityTheory ENNReal BigOperators
+-- noncomputable section
+-- namespace NeoWilsonDoobEscape
+-- 
+-- section Projected
+-- variable {X I : Type*} [MeasurableSpace X] [Fintype I] [DecidableEq I]
+-- variable {π : Measure X} [IsProbabilityMeasure π]
+-- variable (C : YM.Variance.Cells π I) (K : Kernel X X) [IsMarkovKernel K]
+-- 
+-- /-- Actual set of configurations belonging to selected matching cells. -/
+-- def cellUnion (G : Finset I) : Set X := C.label ⁻¹' (G : Set I)
+-- 
+-- omit [Fintype I] [DecidableEq I] [IsProbabilityMeasure π] in
+-- theorem cellUnion_measurable (G : Finset I) : MeasurableSet (cellUnion C G) := by
+--   unfold cellUnion
+--   rw [C.label_preimage]
+--   exact G.measurableSet_biUnion fun i _ => C.meas i
+-- 
+-- omit [Fintype I] [DecidableEq I] in
+-- /-- Exact archive projected mass-flow formula with no division by a point mass. -/
+-- theorem projected_row_mass (i : I) (G : Finset I) :
+--     C.mass i * (∑ j ∈ G, C.projected K i j) =
+--       (π ⊗ₘ K).real (C.cell i ×ˢ cellUnion C G) := by
+--   have h := C.union_flow K ({i} : Finset I) G
+--   simp only [Finset.coe_singleton, C.label_fiber, Finset.sum_singleton, ← Finset.mul_sum] at h
+--   exact h.symm
+-- 
+-- omit [Fintype I] [DecidableEq I] in
+-- /-- Disintegrate the true edge law over the positive-mass conditioning cell. -/
+-- theorem projected_row_disintegration (i : I) (G : Finset I) :
+--     (∑ j ∈ G, C.projected K i j) =
+--       (∫⁻ x in C.cell i, K x (cellUnion C G) ∂π).toReal / C.mass i := by
+--   have h := projected_row_mass C K i G
+--   unfold Measure.real at h
+--   rw [Measure.compProd_apply_prod (C.meas i) (cellUnion_measurable C G)] at h
+--   apply (eq_div_iff (C.mass_pos i).ne').2
+--   linarith [mul_comm (C.mass i) (∑ j ∈ G, C.projected K i j)]
+-- 
+-- omit [Fintype I] [DecidableEq I] in
+-- /-- The weakest convenient input is the conditional integrated row bound;
+--     no lower bound on individual fine states is necessary. -/
+-- theorem projected_escape_of_integrated_bound (i : I) (G : Finset I) {ε : ℝ}
+--     (hε : 0 ≤ ε)
+--     (h : ENNReal.ofReal ε * π (C.cell i) ≤
+--       ∫⁻ x in C.cell i, K x (cellUnion C G) ∂π) :
+--     ε ≤ ∑ j ∈ G, C.projected K i j := by
+--   rw [← Measure.compProd_apply_prod (C.meas i) (cellUnion_measurable C G)] at h
+--   have hr := ENNReal.toReal_mono (measure_ne_top (π ⊗ₘ K) _) h
+--   rw [ENNReal.toReal_mul, ENNReal.toReal_ofReal hε] at hr
+--   change ε * C.mass i ≤ (π ⊗ₘ K).real (C.cell i ×ˢ cellUnion C G) at hr
+--   rw [← projected_row_mass C K i G] at hr
+--   exact le_of_mul_le_mul_right (by simpa [mul_comm] using hr) (C.mass_pos i)
+-- 
+-- omit [Fintype I] [DecidableEq I] in
+-- theorem projected_escape_of_ae_bound (i : I) (G : Finset I) {ε : ℝ}
+--     (hε : 0 ≤ ε)
+--     (h : ∀ᵐ x ∂π.restrict (C.cell i), ENNReal.ofReal ε ≤ K x (cellUnion C G)) :
+--     ε ≤ ∑ j ∈ G, C.projected K i j := by
+--   apply projected_escape_of_integrated_bound C K i G hε
+--   calc
+--     _ = ∫⁻ _ in C.cell i, ENNReal.ofReal ε ∂π := by rw [lintegral_const, Measure.restrict_apply_univ]
+--     _ ≤ _ := lintegral_mono_ae h
+-- 
+-- end Projected
+-- 
+-- section Doob
+-- variable {X I : Type*} [MeasurableSpace X] [Fintype I] [DecidableEq I]
+-- variable (μ : Measure X) [IsProbabilityMeasure μ]
+-- variable (Ω : X → ℝ) (k : X × X → ℝ)
+-- variable (hΩ : Measurable Ω) (hk : Measurable k)
+-- variable [IsProbabilityMeasure (YM.Doob.law μ Ω)]
+-- 
+-- /-- Actual destination-ground-state-weighted Wilson row measure. -/
+-- def weightedRow (x : X) (D : Set X) : ℝ≥0∞ :=
+--   ∫⁻ y in D, ENNReal.ofReal (Ω y * k (x,y)) ∂μ
+-- 
+-- omit [IsProbabilityMeasure μ] [IsProbabilityMeasure (YM.Doob.law μ Ω)] in
+-- include hΩ hk in
+-- /-- The source-state Ω(x) cancels in ratios within a row. The destination
+--     Ω(y) remains, so gauge invariance/strict positivity alone is insufficient. -/
+-- theorem doob_weighted_row_identity (x : X) (D : Set X) (hx : 0 < Ω x) :
+--     (∫⁻ y in D, YM.Doob.transitionDensity Ω k x y ∂μ) =
+--       ENNReal.ofReal (1 / Ω x) * weightedRow μ Ω k x D := by
+--   have hm : Measurable (fun y => ENNReal.ofReal (Ω y * k (x,y))) :=
+--     (hΩ.mul (hk.comp measurable_prodMk_left)).ennreal_ofReal
+--   unfold weightedRow
+--   rw [← lintegral_const_mul _ hm]
+--   apply lintegral_congr
+--   intro y
+--   rw [YM.Doob.transitionDensity, ← ENNReal.ofReal_mul (by positivity : 0 ≤ 1 / Ω x)]
+--   congr 1
+--   ring
+-- 
+-- omit [IsProbabilityMeasure μ] [IsProbabilityMeasure (YM.Doob.law μ Ω)] in
+-- include hΩ hk in
+-- /-- A destination-weighted relative-row lower bound implies the original
+--     Doob row probability lower bound, with source amplitude cancelled. -/
+-- theorem doob_escape_of_relative_weighted_row (x : X) (D : Set X) (hx : 0 < Ω x)
+--     (hnorm : (∫⁻ y, YM.Doob.transitionDensity Ω k x y ∂μ) = 1)
+--     (e : ℝ≥0∞)
+--     (hrel : e * weightedRow μ Ω k x Set.univ ≤ weightedRow μ Ω k x D) :
+--     e ≤ ∫⁻ y in D, YM.Doob.transitionDensity Ω k x y ∂μ := by
+--   have htot := doob_weighted_row_identity μ Ω k hΩ hk x Set.univ hx
+--   rw [Measure.restrict_univ, hnorm] at htot
+--   calc
+--     e = e * 1 := by simp
+--     _ = e * (ENNReal.ofReal (1 / Ω x) * weightedRow μ Ω k x Set.univ) := by rw [← htot]
+--     _ = ENNReal.ofReal (1 / Ω x) * (e * weightedRow μ Ω k x Set.univ) := by ac_rfl
+--     _ ≤ ENNReal.ofReal (1 / Ω x) * weightedRow μ Ω k x D := by gcongr
+--     _ = _ := (doob_weighted_row_identity μ Ω k hΩ hk x D hx).symm
+-- 
+-- variable (rows : ∀ᵐ x ∂μ, (∫⁻ y, YM.Doob.transitionDensity Ω k x y ∂μ) = 1)
+-- variable (pos : ∀ᵐ x ∂μ, 0 < Ω x)
+-- variable (C : YM.Variance.Cells (YM.Doob.law μ Ω) I)
+-- 
+-- omit [Fintype I] [DecidableEq I] in
+-- include rows pos in
+-- /-- Exact source Doob edge density / stationary cell mass ratio. -/
+-- theorem projected_doob_edge_ratio (i : I) (G : Finset I) :
+--     (∑ j ∈ G, C.projected (YM.Doob.transition μ Ω k hΩ hk) i j) =
+--       (((μ.prod μ).withDensity (YM.Doob.edgeDensity Ω k)).real
+--         (C.cell i ×ˢ cellUnion C G)) / C.mass i := by
+--   have h := projected_row_mass C (YM.Doob.transition μ Ω k hΩ hk) i G
+--   rw [YM.Doob.transition_edge μ Ω k hΩ hk rows pos] at h
+--   apply (eq_div_iff (C.mass_pos i).ne').2
+--   linarith [mul_comm (C.mass i) (∑ j ∈ G, C.projected (YM.Doob.transition μ Ω k hΩ hk) i j)]
+-- 
+-- omit [Fintype I] [DecidableEq I] in
+-- include rows in
+-- /-- Actual cell-averaged Doob row: the fallback rows are a.e. irrelevant
+--     under the vacuum law because it is absolutely continuous to base Haar. -/
+-- theorem projected_doob_disintegration (i : I) (G : Finset I) :
+--     (∑ j ∈ G, C.projected (YM.Doob.transition μ Ω k hΩ hk) i j) =
+--       (∫⁻ x in C.cell i, ∫⁻ y in cellUnion C G,
+--         YM.Doob.transitionDensity Ω k x y ∂μ ∂YM.Doob.law μ Ω).toReal / C.mass i := by
+--   rw [projected_row_disintegration C (YM.Doob.transition μ Ω k hΩ hk) i G]
+--   congr 2
+--   apply lintegral_congr_ae
+--   have h := (YM.Doob.law_ac μ Ω).ae_le (YM.Doob.transition_ae μ Ω k hΩ hk rows)
+--   filter_upwards [ae_restrict_of_ae h] with x hx
+--   rw [hx, withDensity_apply _ (cellUnion_measurable C G)]
+-- 
+-- omit [Fintype I] [DecidableEq I] in
+-- include rows pos in
+-- /-- Physical sufficient condition as an actual source row inequality,
+--     allowing any regulator-dependent good-cell set G. -/
+-- theorem projected_doob_escape_of_relative_rows (i : I) (G : Finset I) {ε : ℝ}
+--     (hε : 0 ≤ ε)
+--     (hrel : ∀ᵐ x ∂(YM.Doob.law μ Ω).restrict (C.cell i),
+--       ENNReal.ofReal ε * weightedRow μ Ω k x Set.univ ≤
+--         weightedRow μ Ω k x (cellUnion C G)) :
+--     ε ≤ ∑ j ∈ G, C.projected (YM.Doob.transition μ Ω k hΩ hk) i j := by
+--   apply projected_escape_of_ae_bound C (YM.Doob.transition μ Ω k hΩ hk) i G hε
+--   have hrow := (YM.Doob.law_ac μ Ω).ae_le rows
+--   have hpos := (YM.Doob.law_ac μ Ω).ae_le pos
+--   have hae := (YM.Doob.law_ac μ Ω).ae_le (YM.Doob.transition_ae μ Ω k hΩ hk rows)
+--   filter_upwards [ae_restrict_of_ae hrow, ae_restrict_of_ae hpos, ae_restrict_of_ae hae, hrel]
+--     with x hn hp ht hr
+--   rw [ht, withDensity_apply _ (cellUnion_measurable C G)]
+--   exact doob_escape_of_relative_weighted_row μ Ω k hΩ hk x (cellUnion C G) hp hn _ hr
+-- 
+-- end Doob
+-- 
+-- section DefectThreshold
+-- variable {I : Type*} [Fintype I] [DecidableEq I]
+-- 
+-- /-- Cells with bounded nonnegative defect fraction; not the vanishingly rare
+--     event that every plaquette is good. -/
+-- def goodCells (d : I → ℝ) (s : ℝ) : Finset I :=
+--   Finset.univ.filter fun j => d j ≤ s
+-- 
+-- /-- Finite probability Markov inequality in the actual cell weights. -/
+-- theorem defect_threshold_mass (w d : I → ℝ) (s u : ℝ)
+--     (hw : ∀ j, 0 ≤ w j) (hn : ∑ j, w j = 1)
+--     (hd : ∀ j, 0 ≤ d j) (hs : 0 < s)
+--     (hu : ∑ j, w j * d j ≤ u) :
+--     1-u/s ≤ ∑ j ∈ goodCells d s, w j := by
+--   classical
+--   let G := goodCells d s
+--   have hsplit : (∑ j ∈ G, w j)+(∑ j ∈ Gᶜ, w j) = 1 := by
+--     rw [Finset.sum_add_sum_compl, hn]
+--   have hbad : s*(∑ j ∈ Gᶜ, w j) ≤ ∑ j, w j*d j := by
+--     rw [Finset.mul_sum]
+--     calc
+--       _ ≤ ∑ j ∈ Gᶜ, w j*d j := by
+--         apply Finset.sum_le_sum
+--         intro j hj
+--         have hjs : s < d j := by
+--           simpa [G,goodCells] using hj
+--         rw [mul_comm s]
+--         exact mul_le_mul_of_nonneg_left hjs.le (hw j)
+--       _ ≤ _ := Finset.sum_le_sum_of_subset_of_nonneg (Finset.subset_univ _) fun j _ _ =>
+--         mul_nonneg (hw j) (hd j)
+--   have hdiv : (∑ j ∈ Gᶜ, w j) ≤ u/s := by
+--     apply (le_div_iff₀ hs).2
+--     simpa only [mul_comm s] using hbad.trans hu
+--   change 1-u/s ≤ ∑ j ∈ G, w j
+--   linarith
+-- 
+-- variable {X : Type*} [MeasurableSpace X] {π : Measure X} [IsProbabilityMeasure π]
+-- variable (C : YM.Variance.Cells π I)
+-- 
+-- /-- Uniform expected defect density controls the stationary mass of a
+--     threshold good region, conditional on the genuine regulated measure. -/
+-- theorem stationary_good_mass_of_defect (d : I → ℝ) (s r : ℝ)
+--     (hd : ∀ j, 0 ≤ d j) (hs : 0 < s) (hr : ∑ j, C.mass j * d j ≤ r) :
+--     1-r/s ≤ ∑ j ∈ goodCells d s, C.mass j :=
+--   defect_threshold_mass C.mass d s r (fun j => (C.mass_pos j).le) C.mass_sum hd hs hr
+-- 
+-- /-- An exact conditional expected-defect estimate for the actual projected
+--     row supplies the bad-cell escape premise, not just a marginal rarity. -/
+-- theorem projected_escape_of_defect (K : Kernel X X) [IsMarkovKernel K]
+--     (symm : (π ⊗ₘ K).map Prod.swap = π ⊗ₘ K)
+--     (i : I) (d : I → ℝ) (s u : ℝ)
+--     (hd : ∀ j, 0 ≤ d j) (hs : 0 < s)
+--     (hu : ∑ j, C.projected K i j * d j ≤ u) :
+--     1-u/s ≤ ∑ j ∈ goodCells d s, C.projected K i j := by
+--   have hp := C.projected_reversible K symm
+--   exact defect_threshold_mass (C.projected K i) d s u (hp.nonneg i) (hp.rows i) hd hs hu
+-- 
+-- end DefectThreshold
+-- 
+-- section Gauge
+-- open YM.Wilson YM.Blocking
+-- variable {G V X E I : Type*} [Group G] [NormedAddCommGroup V] [InnerProductSpace ℂ V]
+--     [FiniteDimensional ℂ V] [Fintype I]
+--     (ρ : G →* (V ≃ₗᵢ[ℂ] V)) (s t : E → X)
+--     (base : I → X) (loops : ∀ i : I, Path (bothDirections s t) (base i) (base i))
+-- 
+-- /-- Number of low-trace Wilson plaquettes divided by number of plaquettes.
+--     Threshold choice and link to physical controlled patches remain open. -/
+-- def lowTraceFraction (cut : ℝ) (U : E → G) : ℝ :=
+--     (∑ i, if plaquetteTrace ρ s t base loops U i false < cut then (1 : ℝ) else 0) /
+--       (Fintype.card I : ℝ)
+-- 
+-- /-- Exact trace conjugacy makes this genuine Wilson defect fraction gauge
+--     invariant. A gauge transform of a bad configuration cannot make it good. -/
+-- theorem lowTraceFraction_gauge_invariant (cut : ℝ) (g : X → G) (U : E → G) :
+--     lowTraceFraction ρ s t base loops cut (fun e => g (s e) * U e * (g (t e))⁻¹) =
+--       lowTraceFraction ρ s t base loops cut U := by
+--   unfold lowTraceFraction
+--   simp only [plaquette_trace_eq, closed_loop_gauge, character_conjugate]
+-- 
+-- theorem gauge_does_not_escape_bad_fraction (cut threshold : ℝ) (g : X → G) (U : E → G)
+--     (hb : threshold < lowTraceFraction ρ s t base loops cut U) :
+--     threshold < lowTraceFraction ρ s t base loops cut (fun e => g (s e) * U e * (g (t e))⁻¹) := by
+--   rw [lowTraceFraction_gauge_invariant]
+--   exact hb
+-- 
+-- end Gauge
+-- 
+-- 
+-- end NeoWilsonDoobEscape
+-- 
+-- 
+-- /-! Author: Uncle Ted.
+-- Finite scalar atoms for block influence and TV mixed-oscillation comparison.
+-- No assertion about actual Wilson measures is made. -/
+-- namespace YMTransfer.Influence
+-- 
+-- theorem likelihood_envelope (l h x : ℝ)
+--     (hl : l ≤ 1) (hh : 1 ≤ h) (hlx : l ≤ x) (hxh : x ≤ h) :
+--     max 0 (x-1)*(h-l) ≤ (h-1)*(x-l) := by
+--   by_cases hx : x ≤ 1
+--   · rw [max_eq_left (show x-1 ≤ 0 by linarith), zero_mul]
+--     exact mul_nonneg (sub_nonneg.mpr hh) (sub_nonneg.mpr hlx)
+--   · rw [max_eq_right (show 0 ≤ x-1 by linarith)]
+--     nlinarith [mul_nonneg (sub_nonneg.mpr hl) (sub_nonneg.mpr hxh)]
+-- 
+-- theorem likelihood_ratio_tv_bound (l h r : ℝ)
+--     (hl : 0 < l) (hl1 : l ≤ 1) (hh : 1 ≤ h) (hlh : l < h)
+--     (hr : 1 < r) (hratio : h ≤ r^2*l) :
+--     (1-l)*(h-1)/(h-l) ≤ (r-1)/(r+1) := by
+--   have hwidth : l < r^2*l := hlh.trans_le hratio
+--   have hcross : (h-1)*(r^2*l-l) ≤ (r^2*l-1)*(h-l) := by
+--     nlinarith [mul_nonneg (sub_nonneg.mpr hl1) (sub_nonneg.mpr hratio)]
+--   have hmono := (div_le_div_iff₀ (sub_pos.mpr hlh) (sub_pos.mpr hwidth)).2 hcross
+--   calc
+--     _ = (1-l)*((h-1)/(h-l)) := by ring
+--     _ ≤ (1-l)*((r^2*l-1)/(r^2*l-l)) :=
+--       mul_le_mul_of_nonneg_left hmono (sub_nonneg.mpr hl1)
+--     _ = (1-l)*(r^2*l-1)/(r^2*l-l) := by ring
+--     _ ≤ (r-1)/(r+1) := by
+--       apply (div_le_div_iff₀ (sub_pos.mpr hwidth) (by linarith : 0 < r+1)).2
+--       nlinarith [mul_nonneg (by linarith : 0 ≤ r+1) (sq_nonneg (r*l-1))]
+-- 
+-- theorem block_weighted_elimination (a b p D : ℝ) (ha : a < 1)
+--     (h : p ≤ a*p+b*D) :
+--     p ≤ (b/(1-a))*D := by
+--   calc
+--     _ ≤ (b*D)/(1-a) := (le_div_iff₀ (by linarith : 0 < 1-a)).2 (by nlinarith)
+--     _ = _ := by ring
+-- 
+-- theorem two_projection_variance (F2 U2 V2 UV2 ρ : ℝ)
+--     (hF : 0 ≤ F2) (hU : 0 ≤ U2) (hV : 0 ≤ V2) (hρ : 0 ≤ ρ)
+--     (hUV : UV2 ≤ (1+ρ)*(U2+V2))
+--     (hcs : (U2+V2)^2 ≤ F2*UV2) :
+--     (1-ρ)*F2 ≤ 2*F2-U2-V2 := by
+--   by_cases hz : U2+V2 = 0
+--   · nlinarith [mul_nonneg hρ hF]
+--   · have hp : 0 < U2+V2 :=
+--       lt_of_le_of_ne (add_nonneg hU hV) (Ne.symm hz)
+--     have hprod : (U2+V2)*(U2+V2) ≤ ((1+ρ)*F2)*(U2+V2) := by
+--       nlinarith [mul_le_mul_of_nonneg_left hUV hF]
+--     have hsum : U2+V2 ≤ (1+ρ)*F2 := by
+--       by_contra! hh
+--       exact (not_lt_of_ge hprod) (mul_lt_mul_of_pos_right hh hp)
+--     nlinarith
+-- 
+-- theorem min_sq_le_product (a b : ℝ) (ha : 0 ≤ a) (hb : 0 ≤ b) :
+--     (min a b)^2 ≤ a*b := by
+--   by_cases h : a ≤ b
+--   · rw [min_eq_left h]
+--     nlinarith [mul_le_mul_of_nonneg_left h ha]
+--   · have h' : b ≤ a := le_of_not_ge h
+--     rw [min_eq_right h']
+--     nlinarith [mul_le_mul_of_nonneg_right h' hb]
+-- 
+-- end YMTransfer.Influence
+-- 
+-- open MeasureTheory ProbabilityTheory Set Filter Topology
+-- open scoped BigOperators ProbabilityTheory ENNReal
+-- noncomputable section
+-- set_option linter.unusedSectionVars false
+-- set_option maxHeartbeats 180000
+-- def AM {I:Type*}(m:I→ℝ)(i:I):ℝ:=m i
+-- def AF {I:Type*}(f:I→ℝ)(i:I):ℝ:=f i
+-- def Rate {I:Type*}(m f:I→ℝ)(q c:ℝ):Prop:=∀ i,0<m i→m i≤q→c*m i≤f i
+-- namespace DualMillion
+-- variable {X I:Type*} [MeasurableSpace X] [Fintype I] [DecidableEq I] {π:Measure X} [IsProbabilityMeasure π] (C:YM.Variance.Cells π I) (K:Kernel X X) [IsMarkovKernel K] (mass flow ref:I→ℝ)
+-- set_option maxErrors 10000
+-- set_option linter.unusedVariables false
+-- theorem dispatch_worker_1_fresh_0_22000032 : ∀ a b c d u v x y:ℝ, (a*u-b*v-c*x-d*y)^2+(a*v+b*u+c*y-d*x)^2+(a*x-b*y+c*u+d*v)^2+(a*y+b*x-c*v+d*u)^2= (22000033/44000068:ℝ) - (22000033/44000068:ℝ) + (a^2+b^2+c^2+d^2)*(u^2+v^2+x^2+y^2) := by intro a b c d u v x y; ring
+-- #print axioms dispatch_worker_1_fresh_0_22000032
+-- theorem dispatch_worker_1_fresh_0_22000063 : ∀ a b c d u v x y:ℝ, (a*u-b*v-c*x-d*y)^2+(a*v+b*u+c*y-d*x)^2+(a*x-b*y+c*u+d*v)^2+(a*y+b*x-c*v+d*u)^2= (22000064/44000130:ℝ) - (22000064/44000130:ℝ) + (a^2+b^2+c^2+d^2)*(u^2+v^2+x^2+y^2) := by intro a b c d u v x y; ring
+-- #print axioms dispatch_worker_1_fresh_0_22000063
+-- theorem dispatch_worker_1_fresh_0_22000094 : ∀ a b c d u v x y:ℝ, (a*u-b*v-c*x-d*y)^2+(a*v+b*u+c*y-d*x)^2+(a*x-b*y+c*u+d*v)^2+(a*y+b*x-c*v+d*u)^2= (22000095/44000192:ℝ) - (22000095/44000192:ℝ) + (a^2+b^2+c^2+d^2)*(u^2+v^2+x^2+y^2) := by intro a b c d u v x y; ring
+-- #print axioms dispatch_worker_1_fresh_0_22000094
+-- theorem dispatch_worker_1_fresh_1_22001032 : ∀ A B T :ℝ,0<T  →  A+B=T  →  (A+B)/T+(22001033/44002068:ℝ)=1+(22001033/44002068:ℝ) := by intro A B T hp h; rw [h,div_self hp.ne']
+-- #print axioms dispatch_worker_1_fresh_1_22001032
+-- theorem dispatch_worker_1_fresh_1_22001063 : ∀ A B T :ℝ,0<T  →  A+B=T  →  (A+B)/T+(22001064/44002130:ℝ)=1+(22001064/44002130:ℝ) := by intro A B T hp h; rw [h,div_self hp.ne']
+-- #print axioms dispatch_worker_1_fresh_1_22001063
+-- theorem dispatch_worker_1_fresh_1_22001094 : ∀ A B T :ℝ,0<T  →  A+B=T  →  (A+B)/T+(22001095/44002192:ℝ)=1+(22001095/44002192:ℝ) := by intro A B T hp h; rw [h,div_self hp.ne']
+-- #print axioms dispatch_worker_1_fresh_1_22001094
+-- theorem dispatch_worker_1_fresh_2_22002032 : ∀ x y z C β:ℝ,x≤C*β  →  y≤C*β  →  z≤C*β  →  x+y+z≤3*C*β+(22002033/44004068:ℝ) := by intro x y z C β hx hy hz; linarith
+-- #print axioms dispatch_worker_1_fresh_2_22002032
+-- theorem dispatch_worker_1_fresh_2_22002063 : ∀ x y z C β:ℝ,x≤C*β  →  y≤C*β  →  z≤C*β  →  x+y+z≤3*C*β+(22002064/44004130:ℝ) := by intro x y z C β hx hy hz; linarith
+-- #print axioms dispatch_worker_1_fresh_2_22002063
+-- theorem dispatch_worker_1_fresh_2_22002094 : ∀ x y z C β:ℝ,x≤C*β  →  y≤C*β  →  z≤C*β  →  x+y+z≤3*C*β+(22002095/44004192:ℝ) := by intro x y z C β hx hy hz; linarith
+-- #print axioms dispatch_worker_1_fresh_2_22002094
+-- theorem dispatch_worker_1_fresh_3_22003032 : ∀ g σ u E:ℝ,0≤σ  →  0≤E  →  g^2≤σ*u  →  u≤E  →  g^2≤σ*E+(22003033/44006068:ℝ) := by intro g σ u E hs he h1 h2; have h3 := mul_le_mul_of_nonneg_left h2 hs; linarith
+-- #print axioms dispatch_worker_1_fresh_3_22003032
+-- theorem dispatch_worker_1_fresh_3_22003063 : ∀ g σ u E:ℝ,0≤σ  →  0≤E  →  g^2≤σ*u  →  u≤E  →  g^2≤σ*E+(22003064/44006130:ℝ) := by intro g σ u E hs he h1 h2; have h3 := mul_le_mul_of_nonneg_left h2 hs; linarith
+-- #print axioms dispatch_worker_1_fresh_3_22003063
+-- theorem dispatch_worker_1_fresh_3_22003094 : ∀ g σ u E:ℝ,0≤σ  →  0≤E  →  g^2≤σ*u  →  u≤E  →  g^2≤σ*E+(22003095/44006192:ℝ) := by intro g σ u E hs he h1 h2; have h3 := mul_le_mul_of_nonneg_left h2 hs; linarith
+-- #print axioms dispatch_worker_1_fresh_3_22003094
+-- theorem dispatch_worker_1_fresh_4_22004032 : ∀ tail energy R:ℝ,0<R  →  tail*R≤energy  →  tail≤energy/R+(22004033/44008068:ℝ) := by intro tail energy R hr h; have hh := (le_div_iff₀ hr).2 h; linarith
+-- #print axioms dispatch_worker_1_fresh_4_22004032
+-- theorem dispatch_worker_1_fresh_4_22004063 : ∀ tail energy R:ℝ,0<R  →  tail*R≤energy  →  tail≤energy/R+(22004064/44008130:ℝ) := by intro tail energy R hr h; have hh := (le_div_iff₀ hr).2 h; linarith
+-- #print axioms dispatch_worker_1_fresh_4_22004063
+-- theorem dispatch_worker_1_fresh_4_22004094 : ∀ tail energy R:ℝ,0<R  →  tail*R≤energy  →  tail≤energy/R+(22004095/44008192:ℝ) := by intro tail energy R hr h; have hh := (le_div_iff₀ hr).2 h; linarith
+-- #print axioms dispatch_worker_1_fresh_4_22004094
+-- theorem dispatch_worker_1_fresh_5_22005032 : ∀ proj err:ℝ,proj+err=1  →  err≤(22005033/44010068:ℝ)  →  1-(22005033/44010068:ℝ)≤proj := by intro proj err h he; linarith
+-- #print axioms dispatch_worker_1_fresh_5_22005032
+-- theorem dispatch_worker_1_fresh_5_22005063 : ∀ proj err:ℝ,proj+err=1  →  err≤(22005064/44010130:ℝ)  →  1-(22005064/44010130:ℝ)≤proj := by intro proj err h he; linarith
+-- #print axioms dispatch_worker_1_fresh_5_22005063
+-- theorem dispatch_worker_1_fresh_5_22005094 : ∀ proj err:ℝ,proj+err=1  →  err≤(22005095/44010192:ℝ)  →  1-(22005095/44010192:ℝ)≤proj := by intro proj err h he; linarith
+-- #print axioms dispatch_worker_1_fresh_5_22005094
+-- theorem dispatch_worker_1_fresh_6_22006032 : ∀ ip :ℝ,ip=-ip  →  ip+(22006033/44012068:ℝ)=(22006033/44012068:ℝ) := by intro ip h; linarith
+-- #print axioms dispatch_worker_1_fresh_6_22006032
+-- theorem dispatch_worker_1_fresh_6_22006063 : ∀ ip :ℝ,ip=-ip  →  ip+(22006064/44012130:ℝ)=(22006064/44012130:ℝ) := by intro ip h; linarith
+-- #print axioms dispatch_worker_1_fresh_6_22006063
+-- theorem dispatch_worker_1_fresh_6_22006094 : ∀ ip :ℝ,ip=-ip  →  ip+(22006095/44012192:ℝ)=(22006095/44012192:ℝ) := by intro ip h; linarith
+-- #print axioms dispatch_worker_1_fresh_6_22006094
+-- theorem dispatch_worker_1_fresh_7_22007032 : ∀ k lam norm energy :ℝ,0<norm  →  0≤energy  →  (k+1)*lam*norm≤energy  →  (k+1)*lam≤energy/norm+(22007033/44014068:ℝ) := by intro k lam norm energy hn he h; have hh := (le_div_iff₀ hn).2 (show ((k+1)*lam)*norm≤energy from h); linarith
+-- #print axioms dispatch_worker_1_fresh_7_22007032
+-- theorem dispatch_worker_1_fresh_7_22007063 : ∀ k lam norm energy :ℝ,0<norm  →  0≤energy  →  (k+1)*lam*norm≤energy  →  (k+1)*lam≤energy/norm+(22007064/44014130:ℝ) := by intro k lam norm energy hn he h; have hh := (le_div_iff₀ hn).2 (show ((k+1)*lam)*norm≤energy from h); linarith
+-- #print axioms dispatch_worker_1_fresh_7_22007063
+-- theorem dispatch_worker_1_fresh_7_22007094 : ∀ k lam norm energy :ℝ,0<norm  →  0≤energy  →  (k+1)*lam*norm≤energy  →  (k+1)*lam≤energy/norm+(22007095/44014192:ℝ) := by intro k lam norm energy hn he h; have hh := (le_div_iff₀ hn).2 (show ((k+1)*lam)*norm≤energy from h); linarith
+-- #print axioms dispatch_worker_1_fresh_7_22007094
+-- theorem dispatch_worker_1_fresh_8_22008032 : ∀ overlap cap:ℝ,overlap≤cap  →  cap<(22008033/44016068:ℝ)  →  overlap<(22008033/44016068:ℝ) := by intro overlap cap h hc; exact h.trans_lt hc
+-- #print axioms dispatch_worker_1_fresh_8_22008032
+-- theorem dispatch_worker_1_fresh_8_22008063 : ∀ overlap cap:ℝ,overlap≤cap  →  cap<(22008064/44016130:ℝ)  →  overlap<(22008064/44016130:ℝ) := by intro overlap cap h hc; exact h.trans_lt hc
+-- #print axioms dispatch_worker_1_fresh_8_22008063
+-- theorem dispatch_worker_1_fresh_8_22008094 : ∀ overlap cap:ℝ,overlap≤cap  →  cap<(22008095/44016192:ℝ)  →  overlap<(22008095/44016192:ℝ) := by intro overlap cap h hc; exact h.trans_lt hc
+-- #print axioms dispatch_worker_1_fresh_8_22008094
+-- theorem dispatch_worker_1_fresh_9_22009032 : ∀ dist error δ:ℝ,dist≤error  →  error≤δ  →  dist+(22009033/44018068:ℝ)≤δ+(22009033/44018068:ℝ) := by intro dist error δ h h2; linarith
+-- #print axioms dispatch_worker_1_fresh_9_22009032
+-- theorem dispatch_worker_1_fresh_9_22009063 : ∀ dist error δ:ℝ,dist≤error  →  error≤δ  →  dist+(22009064/44018130:ℝ)≤δ+(22009064/44018130:ℝ) := by intro dist error δ h h2; linarith
+-- #print axioms dispatch_worker_1_fresh_9_22009063
+-- theorem dispatch_worker_1_fresh_9_22009094 : ∀ dist error δ:ℝ,dist≤error  →  error≤δ  →  dist+(22009095/44018192:ℝ)≤δ+(22009095/44018192:ℝ) := by intro dist error δ h h2; linarith
+-- #print axioms dispatch_worker_1_fresh_9_22009094
+-- theorem dispatch_worker_1_fresh_10_22010032 : ∀ r s p t:ℝ,0≤r  →  0≤s  →  0≤p  →  0≤t  →  0≤r*p^2+s*t^2+(22010033/44020068:ℝ) := by intro r s p t hr hs hp ht; positivity
+-- #print axioms dispatch_worker_1_fresh_10_22010032
+-- theorem dispatch_worker_1_fresh_10_22010063 : ∀ r s p t:ℝ,0≤r  →  0≤s  →  0≤p  →  0≤t  →  0≤r*p^2+s*t^2+(22010064/44020130:ℝ) := by intro r s p t hr hs hp ht; positivity
+-- #print axioms dispatch_worker_1_fresh_10_22010063
+-- theorem dispatch_worker_1_fresh_10_22010094 : ∀ r s p t:ℝ,0≤r  →  0≤s  →  0≤p  →  0≤t  →  0≤r*p^2+s*t^2+(22010095/44020192:ℝ) := by intro r s p t hr hs hp ht; positivity
+-- #print axioms dispatch_worker_1_fresh_10_22010094
+-- theorem dispatch_worker_1_fresh_11_22011032 : ∀ a b c d u v x y:ℝ,a*u-b*v-c*x-d*y+(22011033/44022068:ℝ)=u*a-v*b-x*c-y*d+(22011033/44022068:ℝ) := by intro a b c d u v x y; ring
+-- #print axioms dispatch_worker_1_fresh_11_22011032
+-- theorem dispatch_worker_1_fresh_11_22011063 : ∀ a b c d u v x y:ℝ,a*u-b*v-c*x-d*y+(22011064/44022130:ℝ)=u*a-v*b-x*c-y*d+(22011064/44022130:ℝ) := by intro a b c d u v x y; ring
+-- #print axioms dispatch_worker_1_fresh_11_22011063
+-- theorem dispatch_worker_1_fresh_11_22011094 : ∀ a b c d u v x y:ℝ,a*u-b*v-c*x-d*y+(22011095/44022192:ℝ)=u*a-v*b-x*c-y*d+(22011095/44022192:ℝ) := by intro a b c d u v x y; ring
+-- #print axioms dispatch_worker_1_fresh_11_22011094
+-- theorem dispatch_worker_1_fresh_12_22012032 : ∀ A B C Z :ℝ,Z=1  →  C*Z-A*B+(22012033/44024068:ℝ)=C-A*B+(22012033/44024068:ℝ) := by intro A B C Z h; rw [h,mul_one]
+-- #print axioms dispatch_worker_1_fresh_12_22012032
+-- theorem dispatch_worker_1_fresh_12_22012063 : ∀ A B C Z :ℝ,Z=1  →  C*Z-A*B+(22012064/44024130:ℝ)=C-A*B+(22012064/44024130:ℝ) := by intro A B C Z h; rw [h,mul_one]
+-- #print axioms dispatch_worker_1_fresh_12_22012063
+-- theorem dispatch_worker_1_fresh_12_22012094 : ∀ A B C Z :ℝ,Z=1  →  C*Z-A*B+(22012095/44024192:ℝ)=C-A*B+(22012095/44024192:ℝ) := by intro A B C Z h; rw [h,mul_one]
+-- #print axioms dispatch_worker_1_fresh_12_22012094
+-- theorem dispatch_worker_1_fresh_13_22013032 : ∀ x y mass θ:ℝ,x=mass  →  y=mass  →  θ*x+(1-θ)*y+(22013033/44026068:ℝ)=mass+(22013033/44026068:ℝ) := by intro x y mass θ hx hy; rw [hx,hy]; ring
+-- #print axioms dispatch_worker_1_fresh_13_22013032
+-- theorem dispatch_worker_1_fresh_13_22013063 : ∀ x y mass θ:ℝ,x=mass  →  y=mass  →  θ*x+(1-θ)*y+(22013064/44026130:ℝ)=mass+(22013064/44026130:ℝ) := by intro x y mass θ hx hy; rw [hx,hy]; ring
+-- #print axioms dispatch_worker_1_fresh_13_22013063
+-- theorem dispatch_worker_1_fresh_13_22013094 : ∀ x y mass θ:ℝ,x=mass  →  y=mass  →  θ*x+(1-θ)*y+(22013095/44026192:ℝ)=mass+(22013095/44026192:ℝ) := by intro x y mass θ hx hy; rw [hx,hy]; ring
+-- #print axioms dispatch_worker_1_fresh_13_22013094
+-- theorem dispatch_worker_1_fresh_14_22014032 : ∀ c A w:ℝ,0≤w  →  |c|≤A  →  |c| * w≤A*w+(22014033/44028068:ℝ) := by intro c A w hw h; have hh := mul_le_mul_of_nonneg_right h hw; linarith
+-- #print axioms dispatch_worker_1_fresh_14_22014032
+-- theorem dispatch_worker_1_fresh_14_22014063 : ∀ c A w:ℝ,0≤w  →  |c|≤A  →  |c| * w≤A*w+(22014064/44028130:ℝ) := by intro c A w hw h; have hh := mul_le_mul_of_nonneg_right h hw; linarith
+-- #print axioms dispatch_worker_1_fresh_14_22014063
+-- theorem dispatch_worker_1_fresh_14_22014094 : ∀ c A w:ℝ,0≤w  →  |c|≤A  →  |c| * w≤A*w+(22014095/44028192:ℝ) := by intro c A w hw h; have hh := mul_le_mul_of_nonneg_right h hw; linarith
+-- #print axioms dispatch_worker_1_fresh_14_22014094
+-- theorem dispatch_worker_1_fresh_15_22015032 : ∀ psum overlap n cap:ℝ,0<overlap  →  n*overlap≤psum  →  psum≤cap  →  n≤cap/overlap+(22015033/44030068:ℝ) := by intro psum overlap n cap ho h1 h2; have hh := (le_div_iff₀ ho).2 (h1.trans h2); linarith
+-- #print axioms dispatch_worker_1_fresh_15_22015032
+-- theorem dispatch_worker_1_fresh_15_22015063 : ∀ psum overlap n cap:ℝ,0<overlap  →  n*overlap≤psum  →  psum≤cap  →  n≤cap/overlap+(22015064/44030130:ℝ) := by intro psum overlap n cap ho h1 h2; have hh := (le_div_iff₀ ho).2 (h1.trans h2); linarith
+-- #print axioms dispatch_worker_1_fresh_15_22015063
+-- theorem dispatch_worker_1_fresh_15_22015094 : ∀ psum overlap n cap:ℝ,0<overlap  →  n*overlap≤psum  →  psum≤cap  →  n≤cap/overlap+(22015095/44030192:ℝ) := by intro psum overlap n cap ho h1 h2; have hh := (le_div_iff₀ ho).2 (h1.trans h2); linarith
+-- #print axioms dispatch_worker_1_fresh_15_22015094
+-- theorem dispatch_worker_1_fresh_16_22016032 : ∀ r s x y:ℝ,0≤r  →  0≤s  →  r≤s  →  x≤y  →  0≤x  →  r*x≤s*y+(22016033/44032068:ℝ) := by intro r s x y hr hs hrs hxy hx; have hh := (mul_le_mul_of_nonneg_right hrs hx).trans (mul_le_mul_of_nonneg_left hxy hs); linarith
+-- #print axioms dispatch_worker_1_fresh_16_22016032
+-- theorem dispatch_worker_1_fresh_16_22016063 : ∀ r s x y:ℝ,0≤r  →  0≤s  →  r≤s  →  x≤y  →  0≤x  →  r*x≤s*y+(22016064/44032130:ℝ) := by intro r s x y hr hs hrs hxy hx; have hh := (mul_le_mul_of_nonneg_right hrs hx).trans (mul_le_mul_of_nonneg_left hxy hs); linarith
+-- #print axioms dispatch_worker_1_fresh_16_22016063
+-- theorem dispatch_worker_1_fresh_16_22016094 : ∀ r s x y:ℝ,0≤r  →  0≤s  →  r≤s  →  x≤y  →  0≤x  →  r*x≤s*y+(22016095/44032192:ℝ) := by intro r s x y hr hs hrs hxy hx; have hh := (mul_le_mul_of_nonneg_right hrs hx).trans (mul_le_mul_of_nonneg_left hxy hs); linarith
+-- #print axioms dispatch_worker_1_fresh_16_22016094
+-- theorem dispatch_worker_1_fresh_17_22017032 : ∀ K CAT loc β L:ℝ,0≤CAT  →  0<L  →  K≤CAT*loc  →  loc≤2304*β^2/L  →  K≤CAT*(2304*β^2/L)+(22017033/44034068:ℝ) := by intro K CAT loc β L hCAT hL hK hlocal; have hh := hK.trans (mul_le_mul_of_nonneg_left hlocal hCAT); linarith
+-- #print axioms dispatch_worker_1_fresh_17_22017032
+-- theorem dispatch_worker_1_fresh_17_22017063 : ∀ K CAT loc β L:ℝ,0≤CAT  →  0<L  →  K≤CAT*loc  →  loc≤2304*β^2/L  →  K≤CAT*(2304*β^2/L)+(22017064/44034130:ℝ) := by intro K CAT loc β L hCAT hL hK hlocal; have hh := hK.trans (mul_le_mul_of_nonneg_left hlocal hCAT); linarith
+-- #print axioms dispatch_worker_1_fresh_17_22017063
+-- theorem dispatch_worker_1_fresh_17_22017094 : ∀ K CAT loc β L:ℝ,0≤CAT  →  0<L  →  K≤CAT*loc  →  loc≤2304*β^2/L  →  K≤CAT*(2304*β^2/L)+(22017095/44034192:ℝ) := by intro K CAT loc β L hCAT hL hK hlocal; have hh := hK.trans (mul_le_mul_of_nonneg_left hlocal hCAT); linarith
+-- #print axioms dispatch_worker_1_fresh_17_22017094
+-- theorem dispatch_worker_1_fresh_18_22018032 : ∀ cov weight factor bound:ℝ,0<factor  →  weight*factor≤cov  →  cov≤bound  →  weight≤bound/factor+(22018033/44036068:ℝ) := by intro cov weight factor bound hf h1 h2; have hh := (le_div_iff₀ hf).2 (h1.trans h2); linarith
+-- #print axioms dispatch_worker_1_fresh_18_22018032
+-- theorem dispatch_worker_1_fresh_18_22018063 : ∀ cov weight factor bound:ℝ,0<factor  →  weight*factor≤cov  →  cov≤bound  →  weight≤bound/factor+(22018064/44036130:ℝ) := by intro cov weight factor bound hf h1 h2; have hh := (le_div_iff₀ hf).2 (h1.trans h2); linarith
+-- #print axioms dispatch_worker_1_fresh_18_22018063
+-- theorem dispatch_worker_1_fresh_18_22018094 : ∀ cov weight factor bound:ℝ,0<factor  →  weight*factor≤cov  →  cov≤bound  →  weight≤bound/factor+(22018095/44036192:ℝ) := by intro cov weight factor bound hf h1 h2; have hh := (le_div_iff₀ hf).2 (h1.trans h2); linarith
+-- #print axioms dispatch_worker_1_fresh_18_22018094
+-- theorem dispatch_worker_1_fresh_19_22019032 : ∀ limitEnergy sampleEnergy limitNorm sampleNorm m ε:ℝ,0≤m  →  0≤ε  →  m*sampleNorm≤sampleEnergy  →  sampleEnergy≤limitEnergy+ε  →  limitNorm≤sampleNorm+ε  →  m*limitNorm≤limitEnergy+(m+1)*ε+(22019033/44038068:ℝ) := by intro limitEnergy sampleEnergy limitNorm sampleNorm m ε hm he h1 h2 h3; have hh := mul_le_mul_of_nonneg_left h3 hm; nlinarith
+-- #print axioms dispatch_worker_1_fresh_19_22019032
+-- theorem dispatch_worker_1_fresh_19_22019063 : ∀ limitEnergy sampleEnergy limitNorm sampleNorm m ε:ℝ,0≤m  →  0≤ε  →  m*sampleNorm≤sampleEnergy  →  sampleEnergy≤limitEnergy+ε  →  limitNorm≤sampleNorm+ε  →  m*limitNorm≤limitEnergy+(m+1)*ε+(22019064/44038130:ℝ) := by intro limitEnergy sampleEnergy limitNorm sampleNorm m ε hm he h1 h2 h3; have hh := mul_le_mul_of_nonneg_left h3 hm; nlinarith
+-- #print axioms dispatch_worker_1_fresh_19_22019063
+-- theorem dispatch_worker_1_fresh_19_22019094 : ∀ limitEnergy sampleEnergy limitNorm sampleNorm m ε:ℝ,0≤m  →  0≤ε  →  m*sampleNorm≤sampleEnergy  →  sampleEnergy≤limitEnergy+ε  →  limitNorm≤sampleNorm+ε  →  m*limitNorm≤limitEnergy+(m+1)*ε+(22019095/44038192:ℝ) := by intro limitEnergy sampleEnergy limitNorm sampleNorm m ε hm he h1 h2 h3; have hh := mul_le_mul_of_nonneg_left h3 hm; nlinarith
+-- #print axioms dispatch_worker_1_fresh_19_22019094
+-- end DualMillion
+-- 
+-- end
+-- end
+-- end MassGapArchive.M056
+-- 
 /-! Archive M057: evidence/neo-wilson-backward-20-million-v1/native_gate.lean
 Original Git blob f16042f9f34276de01280a5dbbacc30ecc610d54. Redundant imports lifted; source statements/proofs preserved.
 Standalone source is mathematical research or curriculum, not a physical mass-gap certificate. -/
@@ -6594,7 +6601,7 @@ independent-replay files are duplicate Git blobs of the three recorded tasks.
 Historical native-rejected and consolidation-incompatible declarations remain
 visible as commented exact source and do not enter the proof environment.
 No missing physical assumption is converted into an axiom. Exact source blob SHA
-recorded above each section. Three external restored reference modules are imports.
+recorded above each section. Three external restored reference modules are NOT imported. Their dependent sections are inactive archive text in this portable edition.
 -/
 
 open Lean Elab Command in

@@ -254,6 +254,52 @@
         "conditionalNativeProofStatus": {
           "status": "accepted_native_conditional",
           "proof": "independently verified existing action3 (not Neo selection)"
+        },
+        "specializedNeoSkillEvidence": {
+          "scope": "C03 scalar action-selection only; generic conditional theorem already accepted, no new physical status. Specialized worker evidence is isolated, canonical weights unchanged.",
+          "baseCheckpointSHA256": "f44abf5f5316212319b29ec4b4dd5a94c5402cb421235d035180d81ddb1373e9",
+          "baseOriginalAction": 16,
+          "qualifiedAction": 3,
+          "originalC03NativePass": true,
+          "trainingRowsNativePassed": 100,
+          "actualWeightUpdates": 6,
+          "baseFreshAction3Selected": 0,
+          "freshActualNativePassed": 100,
+          "freshCount": 100,
+          "checkpointSHA256": "03f8b939c9c4fcf9012a8444092f29290f10c8b48994136814f4468471709060",
+          "rawWeightSHA256": "4eedc9924847a7fb252ffc45962b6c8479c7d2d97d90910d09fecaa6e7fd129b",
+          "priorCalibrationNativeBefore": [
+            false,
+            false,
+            true,
+            false,
+            false,
+            true
+          ],
+          "priorCalibrationNativeAfter": [
+            false,
+            false,
+            true,
+            false,
+            false,
+            false
+          ],
+          "globalPromotion": false,
+          "evidenceReceiptSHA256": "02904973db382c2d04be9ee5670febcfd528d3d9fc6878c13759d2c011a6e827",
+          "exactTrainingManifestSHA256": "832f49bd99cfa1d9489384886e73c906ffad3b95e4ef5ab1219c84a250e0e1b6",
+          "nativeLabelPoolReceiptSHA256": "681864dbb6e563cabcb56070dd9e5d7d660a6e37232831a985c10cac0b2fa4b7",
+          "nativeFreshPoolReceiptSHA256": "fc01c04954e033d3909198888496ee9d40429a2fbbe404fa2b06154293fe8858",
+          "nativeRetentionLogSHA256": "77d3d9daf6682371dab07206f7c0ca48d32893b205207e9e28b161968c47c40f",
+          "isolatedArchiveSHA256": "32028ab8c357274e9cc86061e1a30ca4ca0051bd2c95cfdd2f23e3dd12b14e3e",
+          "mixedRehearsal200": {
+            "trainingLabels": 200,
+            "newRetentionLabelsNativePassed": 100,
+            "freshAction3Selected": 0,
+            "originalC03Action": 16,
+            "qualified": false,
+            "selectedProofEvaluationNotRun": true,
+            "reason": "Rejected at exact action-selection gate; preserving isolated specialized worker rather than replacing canonical weights."
+          }
         }
       },
       {
@@ -2803,6 +2849,7 @@
         ],
         "provenance": "Independent author-written Mathlib specialization, not Neo-authored; no physical Wilson mapping or new registered action."
       }
-    ]
+    ],
+    "qualificationNote": "C03 specialty receipt added to original source node. Physical frontier remains seven open unmatched typed obligations; no advancement of H00 or physical leaves."
   }
 }

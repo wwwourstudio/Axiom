@@ -1,0 +1,68 @@
+Real.continuous_exp : Continuous Real.exp
+Continuous.prodMk_left.{u, v} {X : Type u} {Y : Type v} [TopologicalSpace X] [TopologicalSpace Y] (y : Y) :
+  Continuous fun x => (x, y)
+'AxiomWilsonStationaryCandidate.transferExp_continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C04NeoVerifiedComposeProjectionToolAuditExpectedType.lean:84:8: warning: declaration uses `sorry`
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C04NeoVerifiedComposeProjectionToolAuditExpectedType.lean:85:2: warning: Unused tactic linter: `verified_compose Continuous.comp' using
+  AxiomWilsonStationaryCandidate.stepWeight_continuous,Continuous.prodMk_left` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'AxiomWilsonStationaryCandidate.transferStep_parameter_continuous' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C04NeoVerifiedComposeProjectionToolAuditExpectedType.lean:90:2: error: Application type mismatch: The argument
+  Continuous.prodMk_left ?m.23
+has type
+  Continuous fun x => (x, ?m.23)
+but is expected to have type
+  Continuous Real.exp
+in the application
+  Continuous.comp' (Continuous.prodMk_left ?m.23)
+'AxiomWilsonStationaryCandidate.transferStep_parameter_continuous_reversed' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C04NeoVerifiedComposeProjectionToolAuditExpectedType.lean:93:8: warning: declaration uses `sorry`
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C04NeoVerifiedComposeProjectionToolAuditExpectedType.lean:94:2: warning: Unused tactic linter: `verified_compose Continuous.comp using
+  AxiomWilsonStationaryCandidate.stepWeight_continuous,Continuous.prodMk_left` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'AxiomWilsonStationaryCandidate.transferStep_parameter_continuous_comp' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C04NeoVerifiedComposeProjectionToolAuditExpectedType.lean:98:2: error: Application type mismatch: The argument
+  Continuous.prodMk_left ?m.23
+has type
+  Continuous fun x => (x, ?m.23)
+but is expected to have type
+  Continuous Real.exp
+in the application
+  Continuous.comp (Continuous.prodMk_left ?m.23)
+'AxiomWilsonStationaryCandidate.transferStep_parameter_continuous_comp_reversed' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+'AxiomNativeCompositionFixture.positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C04NeoVerifiedComposeProjectionToolAuditExpectedType.lean:109:42: error: typeclass instance problem is stuck
+  TopologicalSpace ?m.12
+
+Note: Lean will not try to resolve this typeclass instance problem because the type argument to `TopologicalSpace` is a metavariable. This argument must be fully determined before Lean will try to resolve the typeclass.
+
+Hint: Adding type annotations and supplying implicit arguments to functions can give Lean more information for typeclass resolution. For example, if you have a variable `x` that you intend to be a `Nat`, but Lean reports it as having an unresolved type like `?m`, replacing `x` with `(x : Nat)` can get typeclass resolution un-stuck.
+'AxiomNativeCompositionFixture.negative' depends on axioms: [sorryAx]
+cumulative profiling times:
+	attribute application 0.0203ms
+	declTypeLinter 0.332ms
+	elaboration 0.626ms
+	fix level params 0.0292ms
+	instantiate metavars 0.00954ms
+	interpretation 0.0386ms
+	let-to-have transformation 0.0251ms
+	process pre-definitions 0.288ms
+	share common exprs 0.17ms
+	tactic execution 15.8ms
+	tacticAnalysis 0.243ms
+	type checking 1.78ms
+	typeclass inference 6.56ms

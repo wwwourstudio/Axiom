@@ -1,0 +1,45 @@
+abs_le.{u_1} {G : Type u_1} [AddCommGroup G] [LinearOrder G] [IsOrderedAddMonoid G] {a b : G} : |a| ≤ b ↔ -b ≤ a ∧ a ≤ b
+Continuous.comp'.{u_1, u_2, u_3} {X : Type u_1} {Y : Type u_2} {Z : Type u_3} [TopologicalSpace X] [TopologicalSpace Y]
+  [TopologicalSpace Z] {f : X → Y} {g : Y → Z} (hg : Continuous g) (hf : Continuous f) : Continuous fun x => g (f x)
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C04NeoPointwiseDeepStructuralDiagnostics.lean:55:2: error: diagnostic only: 1 residual goals, rollback
+k : Fin 3 → ℕ
+β : ℝ
+hβ : 0 ≤ β
+x : Omega k × Omega k
+a : TemporalSlice k
+⊢ -1 ≤ stepWeight k β x.1 a x.2 ∧ stepWeight k β x.1 a x.2 ≤ 1
+'AxiomWilsonStationaryCandidate.transferStep_norm_le_one' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C04NeoPointwiseDeepStructuralDiagnostics.lean:60:2: error: diagnostic only: 2 residual goals, rollback
+case hg
+k : Fin 3 → ℕ
+β : ℝ
+a : TemporalSlice k
+⊢ Continuous Real.exp
+---
+case hf
+k : Fin 3 → ℕ
+β : ℝ
+a : TemporalSlice k
+⊢ Continuous fun x => -β * (sliceAction k x.1 / 2 + stepAction k x.1 a x.2 + sliceAction k x.2 / 2)
+'AxiomWilsonStationaryCandidate.transferStep_parameter_continuous' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+cumulative profiling times:
+	attribute application 0.0165ms
+	congr simp thm 0.581ms
+	declTypeLinter 0.188ms
+	elaboration 0.749ms
+	fix level params 0.0299ms
+	instantiate metavars 0.00962ms
+	interpretation 0.165ms
+	let-to-have transformation 0.0185ms
+	process pre-definitions 0.245ms
+	share common exprs 0.134ms
+	simp 13.4ms
+	tactic execution 32.1ms
+	type checking 0.784ms
+	typeclass inference 6.76ms

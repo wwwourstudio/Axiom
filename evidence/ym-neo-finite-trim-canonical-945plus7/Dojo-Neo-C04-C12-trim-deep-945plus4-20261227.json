@@ -1,0 +1,560 @@
+{
+  "scope": "actual recorded native residuals; finite trim validity from exact prior source definition and pinned class theorems",
+  "canonicalRoot": "6c871e4c2fceee1bb2afc84d58a809e5e7f75800",
+  "device": "Device(gpu, 0)",
+  "checkpointModelSHA": "ceb9b50b5e59f14df5a2c7c6c96741db2e0eb4f3c65b4a7fef83a234d5e0be69",
+  "neoHeadsSHA": "d6d49848c573438edfbc6aaf28c2e3c6011b17ad170bfb3416c423596ee7c299",
+  "notes": [
+    {
+      "id": "stepWeight_bounds",
+      "verified": true,
+      "decision": "retain",
+      "latent": [
+        0.45313990116119385,
+        0.7279546856880188,
+        0.053495943546295166,
+        0.5463376045227051
+      ]
+    },
+    {
+      "id": "transferFloor_pos",
+      "verified": true,
+      "decision": "retain",
+      "latent": [
+        0.45313990116119385,
+        0.7279546856880188,
+        0.053495943546295166,
+        0.5463376045227051
+      ]
+    },
+    {
+      "id": "And.intro",
+      "verified": true,
+      "decision": "retain",
+      "latent": [
+        0.45313990116119385,
+        0.7279546856880188,
+        0.053495943546295166,
+        0.5463376045227051
+      ]
+    },
+    {
+      "id": "And.left",
+      "verified": true,
+      "decision": "retain",
+      "latent": [
+        0.45313990116119385,
+        0.7279546856880188,
+        0.053495943546295166,
+        0.5463376045227051
+      ]
+    },
+    {
+      "id": "And.right",
+      "verified": true,
+      "decision": "retain",
+      "latent": [
+        0.45313990116119385,
+        0.7279546856880188,
+        0.053495943546295166,
+        0.5463376045227051
+      ]
+    },
+    {
+      "id": "le_trans",
+      "verified": true,
+      "decision": "retain",
+      "latent": [
+        0.45313990116119385,
+        0.7279546856880188,
+        0.053495943546295166,
+        0.5463376045227051
+      ]
+    },
+    {
+      "id": "le_of_lt",
+      "verified": true,
+      "decision": "retain",
+      "latent": [
+        0.45313990116119385,
+        0.7279546856880188,
+        0.053495943546295166,
+        0.5463376045227051
+      ]
+    },
+    {
+      "id": "transferStep_abs_bounds",
+      "verified": false,
+      "decision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.03106267750263214,
+        0.528281569480896
+      ]
+    },
+    {
+      "id": "Real.continuous_exp",
+      "verified": true,
+      "decision": "retain",
+      "latent": [
+        0.45313990116119385,
+        0.7279546856880188,
+        0.053495943546295166,
+        0.5463376045227051
+      ]
+    },
+    {
+      "id": "transferExp_continuous",
+      "verified": false,
+      "decision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.03106267750263214,
+        0.528281569480896
+      ]
+    },
+    {
+      "id": "sliceAction_continuous",
+      "verified": true,
+      "decision": "retain",
+      "latent": [
+        0.45313990116119385,
+        0.7279546856880188,
+        0.053495943546295166,
+        0.5463376045227051
+      ]
+    },
+    {
+      "id": "stepAction_continuous",
+      "verified": true,
+      "decision": "retain",
+      "latent": [
+        0.45313990116119385,
+        0.7279546856880188,
+        0.053495943546295166,
+        0.5463376045227051
+      ]
+    },
+    {
+      "id": "Continuous.comp'",
+      "verified": true,
+      "decision": "retain",
+      "latent": [
+        0.45313990116119385,
+        0.7279546856880188,
+        0.053495943546295166,
+        0.5463376045227051
+      ]
+    },
+    {
+      "id": "Continuous.prodMk_left",
+      "verified": true,
+      "decision": "retain",
+      "latent": [
+        0.45313990116119385,
+        0.7279546856880188,
+        0.053495943546295166,
+        0.5463376045227051
+      ]
+    },
+    {
+      "id": "Continuous.mul",
+      "verified": true,
+      "decision": "retain",
+      "latent": [
+        0.45313990116119385,
+        0.7279546856880188,
+        0.053495943546295166,
+        0.5463376045227051
+      ]
+    },
+    {
+      "id": "Continuous.add",
+      "verified": true,
+      "decision": "retain",
+      "latent": [
+        0.45313990116119385,
+        0.7279546856880188,
+        0.053495943546295166,
+        0.5463376045227051
+      ]
+    },
+    {
+      "id": "Continuous.div_const",
+      "verified": true,
+      "decision": "retain",
+      "latent": [
+        0.45313990116119385,
+        0.7279546856880188,
+        0.053495943546295166,
+        0.5463376045227051
+      ]
+    },
+    {
+      "id": "continuous_const",
+      "verified": true,
+      "decision": "retain",
+      "latent": [
+        0.45313990116119385,
+        0.7279546856880188,
+        0.053495943546295166,
+        0.5463376045227051
+      ]
+    },
+    {
+      "id": "continuous_fst",
+      "verified": true,
+      "decision": "retain",
+      "latent": [
+        0.45313990116119385,
+        0.7279546856880188,
+        0.053495943546295166,
+        0.5463376045227051
+      ]
+    },
+    {
+      "id": "continuous_snd",
+      "verified": true,
+      "decision": "retain",
+      "latent": [
+        0.45313990116119385,
+        0.7279546856880188,
+        0.053495943546295166,
+        0.5463376045227051
+      ]
+    },
+    {
+      "id": "transferWeightedAction_continuous",
+      "verified": false,
+      "decision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.03106267750263214,
+        0.528281569480896
+      ]
+    },
+    {
+      "id": "finiteWilsonMeasure_probability",
+      "verified": true,
+      "decision": "retain",
+      "latent": [
+        0.45313990116119385,
+        0.7279546856880188,
+        0.053495943546295166,
+        0.5463376045227051
+      ]
+    },
+    {
+      "id": "mu",
+      "verified": true,
+      "decision": "retain",
+      "latent": [
+        0.45313990116119385,
+        0.7279546856880188,
+        0.053495943546295166,
+        0.5463376045227051
+      ]
+    },
+    {
+      "id": "finiteMu_probability",
+      "verified": false,
+      "decision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.03106267750263214,
+        0.528281569480896
+      ]
+    },
+    {
+      "id": "rawSigma_le",
+      "verified": true,
+      "decision": "retain",
+      "latent": [
+        0.45313990116119385,
+        0.7279546856880188,
+        0.053495943546295166,
+        0.5463376045227051
+      ]
+    },
+    {
+      "id": "isFiniteMeasure_trim",
+      "verified": true,
+      "decision": "retain",
+      "latent": [
+        0.45313990116119385,
+        0.7279546856880188,
+        0.053495943546295166,
+        0.5463376045227051
+      ]
+    },
+    {
+      "id": "IsFiniteMeasure.toSigmaFinite",
+      "verified": true,
+      "decision": "retain",
+      "latent": [
+        0.45313990116119385,
+        0.7279546856880188,
+        0.053495943546295166,
+        0.5463376045227051
+      ]
+    },
+    {
+      "id": "IsZeroOrProbabilityMeasure.toIsFiniteMeasure",
+      "verified": true,
+      "decision": "retain",
+      "latent": [
+        0.45313990116119385,
+        0.7279546856880188,
+        0.053495943546295166,
+        0.5463376045227051
+      ]
+    },
+    {
+      "id": "rawSigmaTrim_sigmaFinite",
+      "verified": false,
+      "decision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.03106267750263214,
+        0.528281569480896
+      ]
+    }
+  ],
+  "actualNeoProposals": [
+    {
+      "id": "transferStep_abs_bounds",
+      "goal": "theorem transferStep_abs_bounds (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) (h\u03b2 : 0 \u2264 \u03b2) (x : Omega k \u00d7 Omega k) (a : TemporalSlice k) : -1 \u2264 stepWeight k \u03b2 x.1 a x.2 \u2227 stepWeight k \u03b2 x.1 a x.2 \u2264 1",
+      "proposal": {
+        "status": "proposal",
+        "tactic": "grind",
+        "verified": false
+      },
+      "rankedSavedActions": [
+        [
+          "grind",
+          4.927167307747893
+        ],
+        [
+          "exact?",
+          -1.0471891044348736
+        ],
+        [
+          "simp",
+          -1.1270866618373996
+        ],
+        [
+          "intros; omega",
+          -1.1565325892460625
+        ],
+        [
+          "simp_all; omega",
+          -1.1581151309880124
+        ],
+        [
+          "decide",
+          -1.1698240224895913
+        ],
+        [
+          "rfl",
+          -1.1780223147656155
+        ]
+      ],
+      "deterministicVerifiedPremises": [
+        "stepWeight_bounds",
+        "transferFloor_pos",
+        "And.intro",
+        "And.left",
+        "And.right",
+        "le_trans",
+        "le_of_lt"
+      ]
+    },
+    {
+      "id": "transferExp_continuous",
+      "goal": "theorem transferExp_continuous : Continuous Real.exp",
+      "proposal": {
+        "status": "proposal",
+        "tactic": "grind",
+        "verified": false
+      },
+      "rankedSavedActions": [
+        [
+          "grind",
+          4.204277654624778
+        ],
+        [
+          "simp",
+          -0.9433512322886447
+        ],
+        [
+          "decide",
+          -1.093413261387681
+        ],
+        [
+          "rfl",
+          -1.2316334003412615
+        ],
+        [
+          "intros; omega",
+          -1.2467640917289036
+        ],
+        [
+          "simp_all; omega",
+          -1.2527382234849718
+        ],
+        [
+          "exact?",
+          -2.0748871040585595
+        ]
+      ],
+      "deterministicVerifiedPremises": [
+        "Real.continuous_exp"
+      ]
+    },
+    {
+      "id": "transferWeightedAction_continuous",
+      "goal": "theorem transferWeightedAction_continuous (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) (a : TemporalSlice k) : Continuous fun x : Omega k \u00d7 Omega k => -\u03b2 * (sliceAction k x.1 / 2 + stepAction k x.1 a x.2 + sliceAction k x.2 / 2)",
+      "proposal": {
+        "status": "proposal",
+        "tactic": "grind",
+        "verified": false
+      },
+      "rankedSavedActions": [
+        [
+          "grind",
+          4.785693255192666
+        ],
+        [
+          "simp",
+          -1.0736133667447554
+        ],
+        [
+          "decide",
+          -1.3291650136233173
+        ],
+        [
+          "rfl",
+          -1.3662241032942584
+        ],
+        [
+          "intros; omega",
+          -1.373772881173159
+        ],
+        [
+          "simp_all; omega",
+          -1.3797568664488997
+        ],
+        [
+          "exact?",
+          -2.242492124511309
+        ]
+      ],
+      "deterministicVerifiedPremises": [
+        "sliceAction_continuous",
+        "stepAction_continuous",
+        "Continuous.comp'",
+        "Continuous.prodMk_left",
+        "Continuous.mul",
+        "Continuous.add",
+        "Continuous.div_const",
+        "continuous_const",
+        "continuous_fst",
+        "continuous_snd"
+      ]
+    },
+    {
+      "id": "finiteMu_probability",
+      "goal": "theorem finiteMu_probability (k : Fin 3 \u2192 Nat) (t : Nat) (\u03b2 : \u211d) (h\u03b2 : 0 \u2264 \u03b2) : IsProbabilityMeasure (mu k t \u03b2)",
+      "proposal": {
+        "status": "proposal",
+        "tactic": "grind",
+        "verified": false
+      },
+      "rankedSavedActions": [
+        [
+          "grind",
+          4.7820272172604845
+        ],
+        [
+          "simp",
+          -1.0864728746218315
+        ],
+        [
+          "simp_all; omega",
+          -1.3189485810455308
+        ],
+        [
+          "intros; omega",
+          -1.3284066602614215
+        ],
+        [
+          "decide",
+          -1.340079599020409
+        ],
+        [
+          "rfl",
+          -1.3402666846478
+        ],
+        [
+          "exact?",
+          -1.8535176557196045
+        ]
+      ],
+      "deterministicVerifiedPremises": [
+        "finiteWilsonMeasure_probability",
+        "mu"
+      ]
+    },
+    {
+      "id": "rawSigmaTrim_sigmaFinite",
+      "goal": "theorem rawSigmaTrim_sigmaFinite (k : Fin 3 \u2192 Nat) (t : Nat) (\u03b2 : \u211d) (h\u03b2 : 0 \u2264 \u03b2) (E : Finset (FiniteRawLink k t)) : @SigmaFinite (Config k t) (rawSigma k t E) (@Measure.trim (Config k t) (rawSigma k t E) (inferInstance : MeasurableSpace (Config k t)) (mu k t \u03b2) (rawSigma_le k t E))",
+      "proposal": {
+        "status": "proposal",
+        "tactic": "grind",
+        "verified": false
+      },
+      "rankedSavedActions": [
+        [
+          "grind",
+          4.778712017223262
+        ],
+        [
+          "exact?",
+          -0.9538509153464381
+        ],
+        [
+          "simp",
+          -1.0835139057655983
+        ],
+        [
+          "simp_all; omega",
+          -1.086785003259171
+        ],
+        [
+          "rfl",
+          -1.1034211776851433
+        ],
+        [
+          "intros; omega",
+          -1.111637328054974
+        ],
+        [
+          "decide",
+          -1.2726343323043658
+        ]
+      ],
+      "deterministicVerifiedPremises": [
+        "finiteWilsonMeasure_probability",
+        "rawSigma_le",
+        "isFiniteMeasure_trim",
+        "IsFiniteMeasure.toSigmaFinite",
+        "IsZeroOrProbabilityMeasure.toIsFiniteMeasure"
+      ]
+    }
+  ]
+}

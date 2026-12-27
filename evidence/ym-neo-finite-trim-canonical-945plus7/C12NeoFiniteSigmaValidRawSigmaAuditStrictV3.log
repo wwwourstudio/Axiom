@@ -1,0 +1,31 @@
+'AxiomFiniteNeutralSourceTyping.finiteSigmaValid_rawSigma' depends on axioms: [propext, Classical.choice, Quot.sound]
+theorem AxiomFiniteNeutralSourceTyping.finiteSigmaValid_rawSigma : ∀ (k : Fin 3 → ℕ) (t : ℕ) (β : ℝ),
+  0 ≤ β → ∀ (E : Finset (FiniteRawLink k t)), finiteSigmaValid k t β (rawSigma k t E) :=
+fun (k : Fin 3 → ℕ) (t : ℕ) (β : ℝ) (hβ : 0 ≤ β) (E : Finset (FiniteRawLink k t)) =>
+  Exists.intro (rawSigma_le k t E) (rawSigmaTrim_sigmaFinite k t β hβ E)
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoFiniteSigmaValidRawSigmaAuditStrictV3.lean:77:31: warning: Variable name `h` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _h
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'AxiomNativeExistsFixture.positive' does not depend on any axioms
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoFiniteSigmaValidRawSigmaAuditStrictV3.lean:82:2: error: verified_exists: dependent proof mismatch
+'AxiomNativeExistsFixture.negative' depends on axioms: [sorryAx]
+cumulative profiling times:
+	attribute application 0.00558ms
+	declTypeLinter 0.709ms
+	elaboration 22.6ms
+	fix level params 0.00942ms
+	instantiate metavars 0.00271ms
+	interpretation 0.0519ms
+	let-to-have transformation 0.00329ms
+	linting 7.28ms
+	parsing 0.317ms
+	process pre-definitions 0.0905ms
+	share common exprs 0.0523ms
+	stateful linting 0.0387ms
+	tactic execution 2.85ms
+	tacticAnalysis 1.81ms
+	type checking 0.612ms
+	typeclass inference 0.685ms

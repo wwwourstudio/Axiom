@@ -1,0 +1,43 @@
+'AxiomFiniteNeutralSourceTyping.finiteSigmaValid_rawSigma' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoFiniteSigmaValidRawSigmaAudit.lean:47:40: error: invalid `grind` theorem, failed to find a usable pattern using different modifiers
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoFiniteSigmaValidRawSigmaAudit.lean:52:2: error: retained instance: missing exact named binder s
+'AxiomFiniteNeutralSourceTyping.finiteSigmaValid_rawSigma' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+theorem AxiomFiniteNeutralSourceTyping.finiteSigmaValid_rawSigma : ∀ (k : Fin 3 → ℕ) (t : ℕ) (β : ℝ),
+  0 ≤ β → ∀ (E : Finset (FiniteRawLink k t)), finiteSigmaValid k t β (rawSigma k t E) :=
+fun (k : Fin 3 → ℕ) (t : ℕ) (β : ℝ) (hβ : 0 ≤ β) (E : Finset (FiniteRawLink k t)) => sorry
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoFiniteSigmaValidRawSigmaAudit.lean:63:2: error: AppBuilder for `mkAppM`, result contains metavariables
+  Exists.intro (Nat.zero_le n)
+'AxiomNativeExistsFixture.positive' depends on axioms: [sorryAx]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoFiniteSigmaValidRawSigmaAudit.lean:67:2: error: AppBuilder for `mkAppM`, result contains metavariables
+  Exists.intro (Nat.zero_le n)
+'AxiomNativeExistsFixture.negative' depends on axioms: [sorryAx]
+cumulative profiling times:
+	attribute application 0.0183ms
+	compilation (IR) 1.26ms
+	compilation (LCNF base) 4.69ms
+	compilation (LCNF impure) 0.228ms
+	compilation (LCNF mono) 0.667ms
+	congr simp thm 0.282ms
+	declTypeLinter 1.17ms
+	do element elaborator 1ms
+	elaboration 108ms
+	fix level params 0.0208ms
+	instantiate metavars 0.00804ms
+	interpretation 0.333ms
+	let-to-have transformation 0.011ms
+	linting 8.57ms
+	parsing 2ms
+	process pre-definitions 0.293ms
+	share common exprs 0.11ms
+	simp 4.98ms
+	stateful linting 0.0625ms
+	tactic execution 53.2ms
+	tacticAnalysis 0.118ms
+	type checking 0.302ms
+	typeclass inference 3.72ms

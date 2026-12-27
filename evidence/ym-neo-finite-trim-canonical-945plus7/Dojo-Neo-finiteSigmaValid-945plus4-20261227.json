@@ -1,0 +1,110 @@
+{
+  "scope": "exact prior V4 finiteSigmaValid existential under actual finite Wilson law, not physical C12",
+  "canonicalRoot": "6c871e4c2fceee1bb2afc84d58a809e5e7f75800",
+  "device": "Device(gpu, 0)",
+  "checkpointModelSHA": "ceb9b50b5e59f14df5a2c7c6c96741db2e0eb4f3c65b4a7fef83a234d5e0be69",
+  "neoHeadsSHA": "d6d49848c573438edfbc6aaf28c2e3c6011b17ad170bfb3416c423596ee7c299",
+  "notes": [
+    {
+      "id": "finiteSigmaValid",
+      "verified": true,
+      "decision": "retain",
+      "latent": [
+        0.45313990116119385,
+        0.7279546856880188,
+        0.053495943546295166,
+        0.5463376045227051
+      ]
+    },
+    {
+      "id": "rawSigma_le",
+      "verified": true,
+      "decision": "retain",
+      "latent": [
+        0.45313990116119385,
+        0.7279546856880188,
+        0.053495943546295166,
+        0.5463376045227051
+      ]
+    },
+    {
+      "id": "rawSigmaTrim_sigmaFinite",
+      "verified": true,
+      "decision": "retain",
+      "latent": [
+        0.45313990116119385,
+        0.7279546856880188,
+        0.053495943546295166,
+        0.5463376045227051
+      ]
+    },
+    {
+      "id": "finiteMu_probability",
+      "verified": true,
+      "decision": "retain",
+      "latent": [
+        0.45313990116119385,
+        0.7279546856880188,
+        0.053495943546295166,
+        0.5463376045227051
+      ]
+    },
+    {
+      "id": "finiteSigmaValid_rawSigma",
+      "verified": false,
+      "decision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.03106267750263214,
+        0.528281569480896
+      ]
+    }
+  ],
+  "actualNeoProposals": [
+    {
+      "id": "finiteSigmaValid_rawSigma",
+      "goal": "theorem finiteSigmaValid_rawSigma (k : Fin 3 \u2192 Nat) (t : Nat) (\u03b2 : \u211d) (h\u03b2 : 0 \u2264 \u03b2) (E : Finset (FiniteRawLink k t)) : finiteSigmaValid k t \u03b2 (rawSigma k t E)",
+      "proposal": {
+        "status": "proposal",
+        "tactic": "grind",
+        "verified": false
+      },
+      "rankedSavedActions": [
+        [
+          "grind",
+          4.696598698221594
+        ],
+        [
+          "simp",
+          -1.0576945839364649
+        ],
+        [
+          "intros; omega",
+          -1.2435596672238738
+        ],
+        [
+          "simp_all; omega",
+          -1.2530596437352943
+        ],
+        [
+          "rfl",
+          -1.2647765531287491
+        ],
+        [
+          "decide",
+          -1.4006782196315624
+        ],
+        [
+          "exact?",
+          -1.667981748466549
+        ]
+      ],
+      "deterministicVerifiedPremises": [
+        "finiteSigmaValid",
+        "rawSigma_le",
+        "rawSigmaTrim_sigmaFinite"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoFiniteSigmaValidRawSigmaAuditStrict.lean:7:3: error: unknown tactic
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoFiniteSigmaValidRawSigmaAuditStrict.lean:8:14: error(lean.unknownIdentifier): Unknown constant `finiteSigmaValid_rawSigma`
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoFiniteSigmaValidRawSigmaAuditStrict.lean:12:7: error(lean.unknownIdentifier): Unknown constant `finiteSigmaValid_rawSigma`
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoFiniteSigmaValidRawSigmaAuditStrict.lean:13:0: error: Invalid `end`: There is no current scope to end
+
+Note: Scopes are introduced using `namespace` and `section`
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoFiniteSigmaValidRawSigmaAuditStrict.lean:14:0: error: Invalid `end`: There is no current scope to end
+
+Note: Scopes are introduced using `namespace` and `section`
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoFiniteSigmaValidRawSigmaAuditStrict.lean:18:3: error: unknown tactic
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoFiniteSigmaValidRawSigmaAuditStrict.lean:17:50: error: unsolved goals
+n : ℕ
+⊢ ∃ (_ : 0 ≤ n), True
+'AxiomNativeExistsFixture.positive' depends on axioms: [sorryAx]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoFiniteSigmaValidRawSigmaAuditStrict.lean:22:3: error: unknown tactic
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoFiniteSigmaValidRawSigmaAuditStrict.lean:21:51: error: unsolved goals
+n : ℕ
+⊢ ∃ (_ : 0 ≤ n), False
+'AxiomNativeExistsFixture.negative' depends on axioms: [sorryAx]

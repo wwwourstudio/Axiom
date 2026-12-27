@@ -1,0 +1,187 @@
+{
+  "scope": "actual observed absolute-value residual and exact existing continuous composition goal; proof diagnosis only",
+  "canonicalAudit": 945,
+  "device": "Device(gpu, 0)",
+  "modelSha": "ceb9b50b5e59f14df5a2c7c6c96741db2e0eb4f3c65b4a7fef83a234d5e0be69",
+  "headsSha": "d6d49848c573438edfbc6aaf28c2e3c6011b17ad170bfb3416c423596ee7c299",
+  "notes": [
+    {
+      "id": "abs_le",
+      "verified": true,
+      "decision": "retain",
+      "latent": [
+        0.45313990116119385,
+        0.7279546856880188,
+        0.053495943546295166,
+        0.5463376045227051
+      ]
+    },
+    {
+      "id": "stepWeight_bounds",
+      "verified": true,
+      "decision": "retain",
+      "latent": [
+        0.45313990116119385,
+        0.7279546856880188,
+        0.053495943546295166,
+        0.5463376045227051
+      ]
+    },
+    {
+      "id": "transferFloor_pos",
+      "verified": true,
+      "decision": "retain",
+      "latent": [
+        0.45313990116119385,
+        0.7279546856880188,
+        0.053495943546295166,
+        0.5463376045227051
+      ]
+    },
+    {
+      "id": "transferStep_abs_le_one",
+      "verified": false,
+      "decision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.03106267750263214,
+        0.528281569480896
+      ]
+    },
+    {
+      "id": "Continuous.comp'",
+      "verified": true,
+      "decision": "retain",
+      "latent": [
+        0.45313990116119385,
+        0.7279546856880188,
+        0.053495943546295166,
+        0.5463376045227051
+      ]
+    },
+    {
+      "id": "stepWeight_continuous",
+      "verified": true,
+      "decision": "retain",
+      "latent": [
+        0.45313990116119385,
+        0.7279546856880188,
+        0.053495943546295166,
+        0.5463376045227051
+      ]
+    },
+    {
+      "id": "Continuous.prodMk_left",
+      "verified": true,
+      "decision": "retain",
+      "latent": [
+        0.45313990116119385,
+        0.7279546856880188,
+        0.053495943546295166,
+        0.5463376045227051
+      ]
+    },
+    {
+      "id": "transferStep_parameter_continuous",
+      "verified": false,
+      "decision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.03106267750263214,
+        0.528281569480896
+      ]
+    }
+  ],
+  "actualNeoProposals": [
+    {
+      "id": "transferStep_abs_le_one",
+      "goal": "theorem transferStep_abs_le_one (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) (h\u03b2 : 0 \u2264 \u03b2) (x : Omega k \u00d7 Omega k) (a : TemporalSlice k) : |stepWeight k \u03b2 x.1 a x.2| \u2264 (1 : \u211d)",
+      "proposal": {
+        "status": "proposal",
+        "tactic": "grind",
+        "verified": false
+      },
+      "rankedSavedActions": [
+        [
+          "grind",
+          4.893172884531193
+        ],
+        [
+          "simp",
+          -1.1077167481078656
+        ],
+        [
+          "intros; omega",
+          -1.1725977850378226
+        ],
+        [
+          "decide",
+          -1.1729410322769027
+        ],
+        [
+          "simp_all; omega",
+          -1.1835379917614062
+        ],
+        [
+          "exact?",
+          -1.193003527218227
+        ],
+        [
+          "rfl",
+          -1.2044480922102412
+        ]
+      ],
+      "deterministicVerifiedPremises": [
+        "abs_le",
+        "stepWeight_bounds",
+        "transferFloor_pos"
+      ]
+    },
+    {
+      "id": "transferStep_parameter_continuous",
+      "goal": "theorem transferStep_parameter_continuous (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) (a : TemporalSlice k) : Continuous fun x : Omega k \u00d7 Omega k => stepWeight k \u03b2 x.1 a x.2",
+      "proposal": {
+        "status": "proposal",
+        "tactic": "grind",
+        "verified": false
+      },
+      "rankedSavedActions": [
+        [
+          "grind",
+          4.699272175665939
+        ],
+        [
+          "simp",
+          -1.0670001422397146
+        ],
+        [
+          "decide",
+          -1.1683942921801347
+        ],
+        [
+          "intros; omega",
+          -1.1885352168823686
+        ],
+        [
+          "rfl",
+          -1.19673684148379
+        ],
+        [
+          "simp_all; omega",
+          -1.19891139916804
+        ],
+        [
+          "exact?",
+          -1.4243896694078542
+        ]
+      ],
+      "deterministicVerifiedPremises": [
+        "Continuous.comp'",
+        "stepWeight_continuous",
+        "Continuous.prodMk_left"
+      ]
+    }
+  ]
+}

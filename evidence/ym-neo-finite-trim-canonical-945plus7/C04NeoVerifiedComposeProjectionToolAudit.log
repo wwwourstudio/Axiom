@@ -1,0 +1,55 @@
+Real.continuous_exp : Continuous Real.exp
+Continuous.prodMk_left.{u, v} {X : Type u} {Y : Type v} [TopologicalSpace X] [TopologicalSpace Y] (y : Y) :
+  Continuous fun x => (x, y)
+'AxiomWilsonStationaryCandidate.transferExp_continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C04NeoVerifiedComposeProjectionToolAudit.lean:81:2: error(lean.unknownIdentifier): Unknown constant `stepWeight_continuous`
+'AxiomWilsonStationaryCandidate.transferStep_parameter_continuous' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C04NeoVerifiedComposeProjectionToolAudit.lean:86:2: error(lean.unknownIdentifier): Unknown constant `stepWeight_continuous`
+'AxiomWilsonStationaryCandidate.transferStep_parameter_continuous_reversed' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C04NeoVerifiedComposeProjectionToolAudit.lean:90:2: error(lean.unknownIdentifier): Unknown constant `stepWeight_continuous`
+'AxiomWilsonStationaryCandidate.transferStep_parameter_continuous_comp' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C04NeoVerifiedComposeProjectionToolAudit.lean:94:2: error(lean.unknownIdentifier): Unknown constant `stepWeight_continuous`
+'AxiomWilsonStationaryCandidate.transferStep_parameter_continuous_comp_reversed' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C04NeoVerifiedComposeProjectionToolAudit.lean:101:2: error: Application type mismatch: The argument
+  continuous_id
+has type
+  Continuous.{?u.6, ?u.6} id
+but is expected to have type
+  Continuous.{?u.7, ?u.5} ?f
+in the application
+  Continuous.comp' continuous_id continuous_id
+'AxiomNativeCompositionFixture.positive' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C04NeoVerifiedComposeProjectionToolAudit.lean:105:2: error: Application type mismatch: The argument
+  continuous_id
+has type
+  Continuous.{?u.3, ?u.3} id
+but is expected to have type
+  Continuous.{?u.4, ?u.2} ?f
+in the application
+  Continuous.comp' continuous_id continuous_id
+'AxiomNativeCompositionFixture.negative' depends on axioms: [sorryAx]
+cumulative profiling times:
+	attribute application 0.0259ms
+	declTypeLinter 0.309ms
+	elaboration 1.03ms
+	fix level params 0.0318ms
+	instantiate metavars 0.0106ms
+	let-to-have transformation 0.0267ms
+	process pre-definitions 0.271ms
+	share common exprs 0.171ms
+	tactic execution 6.39ms
+	tacticAnalysis 0.118ms
+	type checking 1.3ms
+	typeclass inference 1.65ms

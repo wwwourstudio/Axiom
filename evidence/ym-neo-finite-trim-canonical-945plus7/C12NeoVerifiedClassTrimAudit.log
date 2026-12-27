@@ -1,0 +1,25 @@
+'AxiomFiniteNeutralSourceTyping.finiteMu_probability' depends on axioms: [propext, Classical.choice, Quot.sound]
+typeclass inference of MeasureTheory.SigmaFinite took 135ms
+'AxiomFiniteNeutralSourceTyping.rawSigmaTrim_sigmaFinite' depends on axioms: [propext, Classical.choice, Quot.sound]
+theorem AxiomFiniteNeutralSourceTyping.rawSigmaTrim_sigmaFinite : ∀ (k : Fin 3 → ℕ) (t : ℕ) (β : ℝ),
+  0 ≤ β → ∀ (E : Finset (FiniteRawLink k t)), SigmaFinite ((mu k t β).trim ⋯) :=
+fun k t β hβ E [IsProbabilityMeasure (mu k t β)] => IsFiniteMeasure.toSigmaFinite ((mu k t β).trim (rawSigma_le k t E))
+'AxiomNativeClassFixture.positive' does not depend on any axioms
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoVerifiedClassTrimAudit.lean:72:2: error: failed to synthesize
+  Fact q
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+'AxiomNativeClassFixture.negative' depends on axioms: [sorryAx]
+cumulative profiling times:
+	attribute application 0.00921ms
+	declTypeLinter 0.13ms
+	elaboration 0.187ms
+	fix level params 0.00971ms
+	instantiate metavars 0.00417ms
+	let-to-have transformation 0.00721ms
+	process pre-definitions 0.5ms
+	share common exprs 0.0496ms
+	tactic execution 2.83ms
+	tacticAnalysis 0.116ms
+	type checking 0.302ms
+	typeclass inference 168ms

@@ -1,0 +1,42 @@
+theorem AxiomFiniteNeutralSourceTyping.rawSigmaTrim_sigmaFinite : ∀
+  (k : Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → Nat) (t : Nat) (β : Real),
+  @LE.le Real Real.instLE (@OfNat.ofNat Real (nat_lit 0) (@Zero.toOfNat0 Real Real.instZero)) β →
+    ∀ (E : Finset (MassGapArchive.ConstructedDomain.FiniteRawLink k t)),
+      @MeasureTheory.SigmaFinite (AxiomFiniteNeutralSourceTyping.Config k t)
+        (AxiomFiniteNeutralSourceTyping.rawSigma k t E)
+        (@MeasureTheory.Measure.trim (AxiomFiniteNeutralSourceTyping.Config k t)
+          (AxiomFiniteNeutralSourceTyping.rawSigma k t E)
+          (@inferInstance (MeasurableSpace (AxiomFiniteNeutralSourceTyping.Config k t))
+            (@MeasurableSpace.pi (MassGapArchive.ConstructedDomain.FiniteRawLink k t)
+              (fun a => AxiomWilsonStationaryCandidate.SU2) fun a =>
+              AxiomFiniteNeutralSourceTyping.instMeasurableSpaceSU2_c12NeoFiniteTrimAcceptedPrerequisites))
+          (AxiomFiniteNeutralSourceTyping.mu k t β) ⋯) :=
+fun k t β hβ E =>
+  @MeasureTheory.IsFiniteMeasure.toSigmaFinite (AxiomFiniteNeutralSourceTyping.Config k t)
+    (AxiomFiniteNeutralSourceTyping.rawSigma k t E)
+    (@MeasureTheory.Measure.trim (AxiomFiniteNeutralSourceTyping.Config k t)
+      (AxiomFiniteNeutralSourceTyping.rawSigma k t E)
+      (@inferInstance (MeasurableSpace (AxiomFiniteNeutralSourceTyping.Config k t))
+        (@MeasurableSpace.pi (MassGapArchive.ConstructedDomain.FiniteRawLink k t)
+          (fun a => AxiomWilsonStationaryCandidate.SU2) fun a =>
+          AxiomFiniteNeutralSourceTyping.instMeasurableSpaceSU2_c12NeoFiniteTrimAcceptedPrerequisites))
+      (AxiomFiniteNeutralSourceTyping.mu k t β) (AxiomFiniteNeutralSourceTyping.rawSigma_le k t E))
+    (@MeasureTheory.isFiniteMeasure_trim (AxiomFiniteNeutralSourceTyping.Config k t)
+      (AxiomFiniteNeutralSourceTyping.rawSigma k t E)
+      (@inferInstance (MeasurableSpace (AxiomFiniteNeutralSourceTyping.Config k t))
+        (@MeasurableSpace.pi (MassGapArchive.ConstructedDomain.FiniteRawLink k t)
+          (fun a => AxiomWilsonStationaryCandidate.SU2) fun a =>
+          AxiomFiniteNeutralSourceTyping.instMeasurableSpaceSU2_c12NeoFiniteTrimAcceptedPrerequisites))
+      (AxiomFiniteNeutralSourceTyping.mu k t β) (AxiomFiniteNeutralSourceTyping.rawSigma_le k t E)
+      (@MeasureTheory.IsZeroOrProbabilityMeasure.toIsFiniteMeasure (AxiomFiniteNeutralSourceTyping.Config k t)
+        (@inferInstance (MeasurableSpace (AxiomFiniteNeutralSourceTyping.Config k t))
+          (@MeasurableSpace.pi (MassGapArchive.ConstructedDomain.FiniteRawLink k t)
+            (fun a => AxiomWilsonStationaryCandidate.SU2) fun a =>
+            AxiomFiniteNeutralSourceTyping.instMeasurableSpaceSU2_c12NeoFiniteTrimAcceptedPrerequisites))
+        (AxiomFiniteNeutralSourceTyping.mu k t β)
+        (@MeasureTheory.instIsZeroOrProbabilityMeasureOfIsProbabilityMeasure (AxiomFiniteNeutralSourceTyping.Config k t)
+          (@inferInstance (MeasurableSpace (AxiomFiniteNeutralSourceTyping.Config k t))
+            (@MeasurableSpace.pi (MassGapArchive.ConstructedDomain.FiniteRawLink k t)
+              (fun a => AxiomWilsonStationaryCandidate.SU2) fun a =>
+              AxiomFiniteNeutralSourceTyping.instMeasurableSpaceSU2_c12NeoFiniteTrimAcceptedPrerequisites))
+          (AxiomFiniteNeutralSourceTyping.mu k t β) (AxiomFiniteNeutralSourceTyping.finiteMu_probability k t β hβ))))

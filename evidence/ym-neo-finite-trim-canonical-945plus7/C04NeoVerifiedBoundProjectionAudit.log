@@ -1,0 +1,37 @@
+'AxiomWilsonStationaryCandidate.stepWeight_upper_projection' depends on axioms: [propext, Classical.choice, Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C04NeoVerifiedBoundProjectionAudit.lean:56:2: error: (deterministic) timeout at `whnf`, maximum number of heartbeats (100000) has been reached
+
+Note: Use `set_option maxHeartbeats <num>` to set the limit.
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+'AxiomWilsonStationaryCandidate.stepWeight_upper_projection_other' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+'AxiomWilsonStationaryCandidate.stepWeight_lower_projection' depends on axioms: [propext, Classical.choice, Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C04NeoVerifiedBoundProjectionAudit.lean:64:2: error: (deterministic) timeout at `whnf`, maximum number of heartbeats (100000) has been reached
+
+Note: Use `set_option maxHeartbeats <num>` to set the limit.
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+'AxiomWilsonStationaryCandidate.stepWeight_lower_projection_other' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C04NeoVerifiedBoundProjectionAudit.lean:71:2: error: Tactic `assumption` failed: The metavariable below has already been assigned
+
+Note: This likely indicates an internal error in this tactic or a prior one
+
+case a
+p q : Prop
+hp : p
+hq : q
+⊢ Prop
+'AxiomNativeProjectionFixture.positive' depends on axioms: [sorryAx]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C04NeoVerifiedBoundProjectionAudit.lean:75:2: error: Tactic `assumption` failed
+
+case right
+p q : Prop
+hp : p
+⊢ q
+'AxiomNativeProjectionFixture.negative' depends on axioms: [sorryAx]

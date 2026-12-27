@@ -1,0 +1,47 @@
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C04NeoKernelContinuityDiagnosticApplyRender.lean:37:2: error: diagnostic only: 5 residual goals, transaction rolled back
+case hF_meas
+k : Fin 3 → ℕ
+β : ℝ
+hβ : 0 ≤ β
+⊢ ∀ (x : Omega k × Omega k), AEStronglyMeasurable (fun a => stepWeight k β x.1 a x.2) (temporalHaar k)
+---
+case h_bound
+k : Fin 3 → ℕ
+β : ℝ
+hβ : 0 ≤ β
+⊢ ∀ (x : Omega k × Omega k), ∀ᵐ (a : TemporalSlice k) ∂temporalHaar k, ‖stepWeight k β x.1 a x.2‖ ≤ ?bound a
+---
+case bound_integrable
+k : Fin 3 → ℕ
+β : ℝ
+hβ : 0 ≤ β
+⊢ Integrable ?bound (temporalHaar k)
+---
+case h_cont
+k : Fin 3 → ℕ
+β : ℝ
+hβ : 0 ≤ β
+⊢ ∀ᵐ (a : TemporalSlice k) ∂temporalHaar k, Continuous fun x => stepWeight k β x.1 a x.2
+---
+case bound
+k : Fin 3 → ℕ
+β : ℝ
+hβ : 0 ≤ β
+⊢ TemporalSlice k → ℝ
+'AxiomWilsonStationaryCandidate.transferKernel_continuous' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+cumulative profiling times:
+	attribute application 0.0125ms
+	declTypeLinter 0.152ms
+	elaboration 1.62ms
+	fix level params 0.0198ms
+	instantiate metavars 0.00683ms
+	interpretation 2.39ms
+	let-to-have transformation 0.0186ms
+	process pre-definitions 0.907ms
+	share common exprs 0.135ms
+	tactic execution 78.8ms
+	type checking 0.742ms
+	typeclass inference 108ms

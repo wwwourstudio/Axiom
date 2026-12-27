@@ -1,0 +1,32 @@
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoRawRestrictDiagnosticApply.lean:26:2: error: Tactic `apply` failed: could not unify the conclusion of 'measurable_pi_iff'
+  ∀ [inst : (a : ?δ) → MeasurableSpace (?X a)] {g : ?α → (a : ?δ) → ?X a},
+    Measurable g ↔ ∀ (a : ?δ), Measurable fun x => g x a
+with the goal
+  Measurable fun u l => u ↑l
+
+Note: The full type of 'measurable_pi_iff' is
+  ∀ {α : Type ?u.19} {δ : Type ?u.18} {X : δ → Type ?u.17} [inst : MeasurableSpace α]
+    [inst_1 : (a : δ) → MeasurableSpace (X a)] {g : α → (a : δ) → X a},
+    Measurable g ↔ ∀ (a : δ), Measurable fun x => g x a
+
+k : Fin 3 → ℕ
+t : ℕ
+E : Finset (FiniteRawLink k t)
+⊢ Measurable fun u l => u ↑l
+'AxiomFiniteNeutralSourceTyping.rawRestrict_measurable' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+cumulative profiling times:
+	attribute application 0.025ms
+	declTypeLinter 1.47ms
+	elaboration 4.76ms
+	fix level params 0.0147ms
+	instantiate metavars 0.00496ms
+	interpretation 0.639ms
+	let-to-have transformation 0.0107ms
+	process pre-definitions 0.13ms
+	share common exprs 0.102ms
+	tactic execution 18.8ms
+	type checking 0.271ms
+	typeclass inference 6.35ms

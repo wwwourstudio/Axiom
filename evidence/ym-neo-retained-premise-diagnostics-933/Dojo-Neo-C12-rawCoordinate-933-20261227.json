@@ -1,0 +1,91 @@
+{
+  "canonicalAudit": 933,
+  "cacheSha256": "d5250d634bc89ed199fd8beb119daef7edf3f71df1ff09f484aa27eb7fb07944",
+  "device": "Device(gpu, 0)",
+  "notes": [
+    {
+      "id": "measurable_pi_apply",
+      "verified": true,
+      "scope": "Actual existing Mathlib theorem",
+      "dojoDecision": "retain",
+      "latent": [
+        0.45313990116119385,
+        0.7279546856880188,
+        0.053495943546295166,
+        0.5463376045227051
+      ]
+    },
+    {
+      "id": "rawSigma_le_of_rawRestrict_measurable",
+      "verified": true,
+      "scope": "Actual cached Neo conditional theorem passed, not canonical combined",
+      "dojoDecision": "retain",
+      "latent": [
+        0.45313990116119385,
+        0.7279546856880188,
+        0.053495943546295166,
+        0.5463376045227051
+      ]
+    },
+    {
+      "id": "rawRestrict_coordinate_measurable",
+      "verified": false,
+      "goal": "theorem rawRestrict_coordinate_measurable (k : Fin 3 → Nat) (t : Nat) (E : Finset (FiniteRawLink k t)) (l : {l // l ∈ E}) : Measurable (fun u : Config k t => u l.1)",
+      "premises": [
+        "measurable_pi_apply"
+      ],
+      "dojoDecision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.03106267750263214,
+        0.528281569480896
+      ]
+    }
+  ],
+  "actualNeoProposals": [
+    {
+      "id": "rawRestrict_coordinate_measurable",
+      "goal": "theorem rawRestrict_coordinate_measurable (k : Fin 3 → Nat) (t : Nat) (E : Finset (FiniteRawLink k t)) (l : {l // l ∈ E}) : Measurable (fun u : Config k t => u l.1)",
+      "proposal": {
+        "status": "proposal",
+        "tactic": "grind",
+        "verified": false
+      },
+      "rankedSavedActions": [
+        [
+          "grind",
+          4.66425515078169
+        ],
+        [
+          "simp",
+          -1.0498010715076396
+        ],
+        [
+          "simp_all; omega",
+          -1.211480023011901
+        ],
+        [
+          "rfl",
+          -1.2186768938625963
+        ],
+        [
+          "intros; omega",
+          -1.2372369274109891
+        ],
+        [
+          "decide",
+          -1.443627063501613
+        ],
+        [
+          "exact?",
+          -1.554573984846824
+        ]
+      ],
+      "deterministicVerifiedPremises": [
+        "measurable_pi_apply"
+      ],
+      "eligibleTool": "verified_premise native applyConst transaction only for exact Dojo-retained name; previous grind registration of this theorem was invalid; separate deterministic reuse, not model top"
+    }
+  ]
+}

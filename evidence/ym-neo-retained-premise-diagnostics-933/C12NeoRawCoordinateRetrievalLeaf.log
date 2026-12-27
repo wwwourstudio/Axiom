@@ -1,0 +1,16 @@
+'AxiomFiniteNeutralSourceTyping.rawRestrict_coordinate_measurable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+cumulative profiling times:
+	attribute application 0.0276ms
+	declTypeLinter 2.17ms
+	elaboration 4.84ms
+	fix level params 0.0125ms
+	instantiate metavars 0.0103ms
+	let-to-have transformation 0.0105ms
+	process pre-definitions 0.127ms
+	share common exprs 0.0455ms
+	tactic execution 36ms
+	tacticAnalysis 13.8ms
+	type checking 0.978ms
+	typeclass inference 3.86ms

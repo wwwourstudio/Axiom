@@ -1,0 +1,222 @@
+{
+  "checkpoint": "ceb9b50b5e59f14df5a2c7c6c96741db2e0eb4f3c65b4a7fef83a234d5e0be69",
+  "neoHeadsSHA256": "d6d49848c573438edfbc6aaf28c2e3c6011b17ad170bfb3416c423596ee7c299",
+  "device": "Device(gpu, 0)",
+  "canonicalRootAudits": 817,
+  "parentFailures": 2,
+  "notes": [
+    {
+      "id": "finiteSiteLinkSide_reflect",
+      "verified": true,
+      "dojoDecision": "retain",
+      "latent": [
+        0.45313990116119385,
+        0.7279546856880188,
+        0.053495943546295166,
+        0.5463376045227051
+      ]
+    },
+    {
+      "id": "finiteSiteNegativeIndex_side",
+      "verified": true,
+      "dojoDecision": "retain",
+      "latent": [
+        0.45313990116119385,
+        0.7279546856880188,
+        0.053495943546295166,
+        0.5463376045227051
+      ]
+    },
+    {
+      "id": "finiteSiteCoordinates_haar_preserving",
+      "verified": true,
+      "dojoDecision": "retain",
+      "latent": [
+        0.45313990116119385,
+        0.7279546856880188,
+        0.053495943546295166,
+        0.5463376045227051
+      ]
+    },
+    {
+      "id": "finiteSiteWilsonMeasure_reflection",
+      "verified": true,
+      "dojoDecision": "retain",
+      "latent": [
+        0.45313990116119385,
+        0.7279546856880188,
+        0.053495943546295166,
+        0.5463376045227051
+      ]
+    },
+    {
+      "id": "FIN-C03.site.mirror-positive.subtype",
+      "goal": "theorem finiteSitePositiveIndex_side (k : Fin 3 → Nat) (t : Nat) (l : FiniteSitePositiveIndex k t) : finiteSiteLinkSide k t l.1.1 = .positive",
+      "deps": [
+        "finiteSitePositiveIndex definition"
+      ],
+      "verified": false,
+      "dojoDecision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.03106267750263214,
+        0.528281569480896
+      ]
+    },
+    {
+      "id": "FIN-C03.site.mirror-positive.raw",
+      "goal": "theorem finiteSiteMirror_of_positive (k : Fin 3 → Nat) (t : Nat) (l : FiniteRawLink k t) (h : finiteSiteLinkSide k t l = .positive) : finiteSiteLinkSide k t (finiteReflectRawLink k t (finiteTimeReflectSite t) l) = .negative",
+      "deps": [
+        "finiteSiteLinkSide_reflect"
+      ],
+      "verified": false,
+      "dojoDecision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.03106267750263214,
+        0.528281569480896
+      ]
+    },
+    {
+      "id": "FIN-C03.site.mirror-negative.raw",
+      "goal": "theorem finiteSiteMirror_of_negative (k : Fin 3 → Nat) (t : Nat) (l : FiniteRawLink k t) (h : finiteSiteLinkSide k t l = .negative) : finiteSiteLinkSide k t (finiteReflectRawLink k t (finiteTimeReflectSite t) l) = .positive",
+      "deps": [
+        "finiteSiteLinkSide_reflect",
+        "finiteSiteNegativeIndex_side"
+      ],
+      "verified": false,
+      "dojoDecision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.03106267750263214,
+        0.528281569480896
+      ]
+    }
+  ],
+  "actualNeoProposals": [
+    {
+      "instance": "Neo-child-1",
+      "id": "FIN-C03.site.mirror-positive.subtype",
+      "goal": "theorem finiteSitePositiveIndex_side (k : Fin 3 → Nat) (t : Nat) (l : FiniteSitePositiveIndex k t) : finiteSiteLinkSide k t l.1.1 = .positive",
+      "proposal": {
+        "status": "proposal",
+        "tactic": "grind",
+        "verified": false
+      },
+      "rankedSavedActions": [
+        [
+          "grind",
+          4.559915797337144
+        ],
+        [
+          "simp",
+          -1.0237065175811015
+        ],
+        [
+          "simp_all; omega",
+          -1.2445813890164388
+        ],
+        [
+          "rfl",
+          -1.2471289116991406
+        ],
+        [
+          "intros; omega",
+          -1.254360840171747
+        ],
+        [
+          "decide",
+          -1.2580262512245552
+        ],
+        [
+          "exact?",
+          -1.6605188167485188
+        ]
+      ]
+    },
+    {
+      "instance": "Neo-child-2",
+      "id": "FIN-C03.site.mirror-positive.raw",
+      "goal": "theorem finiteSiteMirror_of_positive (k : Fin 3 → Nat) (t : Nat) (l : FiniteRawLink k t) (h : finiteSiteLinkSide k t l = .positive) : finiteSiteLinkSide k t (finiteReflectRawLink k t (finiteTimeReflectSite t) l) = .negative",
+      "proposal": {
+        "status": "proposal",
+        "tactic": "grind",
+        "verified": false
+      },
+      "rankedSavedActions": [
+        [
+          "grind",
+          4.623123170195938
+        ],
+        [
+          "simp",
+          -1.0048249479608602
+        ],
+        [
+          "intros; omega",
+          -1.2293830486719122
+        ],
+        [
+          "rfl",
+          -1.2324615311955738
+        ],
+        [
+          "simp_all; omega",
+          -1.2359959291106923
+        ],
+        [
+          "decide",
+          -1.277898908755414
+        ],
+        [
+          "exact?",
+          -1.6825222356611178
+        ]
+      ]
+    },
+    {
+      "instance": "Neo-child-3",
+      "id": "FIN-C03.site.mirror-negative.raw",
+      "goal": "theorem finiteSiteMirror_of_negative (k : Fin 3 → Nat) (t : Nat) (l : FiniteRawLink k t) (h : finiteSiteLinkSide k t l = .negative) : finiteSiteLinkSide k t (finiteReflectRawLink k t (finiteTimeReflectSite t) l) = .positive",
+      "proposal": {
+        "status": "proposal",
+        "tactic": "grind",
+        "verified": false
+      },
+      "rankedSavedActions": [
+        [
+          "grind",
+          4.671527462598167
+        ],
+        [
+          "simp",
+          -1.0135364209964906
+        ],
+        [
+          "intros; omega",
+          -1.2120307934840797
+        ],
+        [
+          "rfl",
+          -1.2189256484646025
+        ],
+        [
+          "simp_all; omega",
+          -1.2208699295059002
+        ],
+        [
+          "decide",
+          -1.2806730272364626
+        ],
+        [
+          "exact?",
+          -1.5873647213507671
+        ]
+      ]
+    }
+  ],
+  "qualification": "Three child statements supplied by failure-led graph, actual Dojo note requests and Neo tactic scores from saved weights; proposed not verified. No proof authored by assistant."
+}

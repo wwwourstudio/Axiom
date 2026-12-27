@@ -3255,31 +3255,31 @@
   },
   "finiteSU2NativeBinding": {
     "scope": "Concrete finite SU2 C01/C02 prefix, C03 RP01/RP02a/b/c actual site action/weight, RP03.site links/support/action, RP02d.site actual compact Haar inversion and site Wilson probability reflection, and exact three-factor site product Haar reindexing. Mirrored half index equivalence/Haar, actual split density and conditional-square positivity remain open; link-specific probability reflection/character expansion/positivity, transfer/gap/continuum unresolved. Historical assistant-authored in-flight source completed before stop; no new Neo proof claim.",
-    "baseRootGitBlob": "a805c9ca9830568b09b5725554adbb38a4a21e05",
-    "rootGitBlob": "f34e3b2ee467a85753945c84bd4e077906c3e904",
-    "rootSHA256": "749acd0e675903525ce9e0bcd386907718d841cc824be828e1c974e924b111a7",
-    "rootBytes": 530176,
-    "rootLines": 8919,
+    "baseRootGitBlob": "f34e3b2ee467a85753945c84bd4e077906c3e904",
+    "rootGitBlob": "d2abd5605d5ef5c11046a888a1c1f64fa8c2c1d7",
+    "rootSHA256": "532e6dda6c1050834e6551c5e2c560aaf70f0758d410bd4188238128dcfccb32",
+    "rootBytes": 530556,
+    "rootLines": 8929,
     "nativeLean": "4.37.0-rc2 (arm64-apple-darwin24.6.0)",
     "leanCommit": "97c12b4b3a30da846df0acb6ea9bedffa21428ea",
     "mathlibCommit": "0c200c9b54fe785fbaeea52be8f47c60245788bc",
     "nativeExit": 0,
     "nativeErrors": 0,
     "nativeWarnings": 0,
-    "finalArchiveTheoremsAxiomAudited": 817,
+    "finalArchiveTheoremsAxiomAudited": 819,
     "allowedAxioms": [
       "propext",
       "Classical.choice",
       "Quot.sound"
     ],
     "nativeLog": {
-      "path": "evidence/ym-native-root-finite-su2-c03-site-haar/full-native.log",
-      "gitBlob": "02f6effb7f496e2d75c5fcca5cd34d556dd2b05d",
-      "sha256": "9446615709eb17992f43906df47a44de9e2744b66c3e4580cbec919212ee79a0",
+      "path": "evidence/ym-neo-site-mirror-children-817/full-native-c03-neo-child1.log",
+      "gitBlob": "aec4f76cc878232952263369b3d8f2a07713ae20",
+      "sha256": "ab874dfb07d6fb8d178af555a72895e25fa6810d4ffbc5617c68c37e83904030",
       "exitReceipt": 0
     },
-    "newExplicitTheorems": 12,
-    "newDefinitions": 1,
+    "newExplicitTheorems": 1,
+    "newDefinitions": 0,
     "actualPhysicalProofsClosed": 0,
     "nodes": [
       {
@@ -3728,19 +3728,22 @@
       },
       {
         "id": "FIN-C03.RP03.site.mirror.positive",
-        "status": "open_native_analytic_candidate",
+        "status": "blocked_native_analytic_candidate",
         "deps": [
           "FIN-C03.RP03.site.links",
-          "FIN-C03.RP03.site.haar"
+          "FIN-C03.RP03.site.haar",
+          "FIN-C03.RP03.site.mirror.positive.subtype",
+          "FIN-C03.RP03.site.mirror.positive.raw"
         ],
         "statement": "∀ (k : Fin 3 → Nat) (t : Nat) (l : FiniteSitePositiveIndex k t), finiteSiteLinkSide k t (finiteReflectRawLink k t (finiteTimeReflectSite t) l.1.1) = .negative"
       },
       {
         "id": "FIN-C03.RP03.site.mirror.negative",
-        "status": "open_native_analytic_candidate",
+        "status": "blocked_native_analytic_candidate",
         "deps": [
           "FIN-C03.RP03.site.links",
-          "FIN-C03.RP03.site.haar"
+          "FIN-C03.RP03.site.haar",
+          "FIN-C03.RP03.site.mirror.negative.raw"
         ],
         "statement": "∀ (k : Fin 3 → Nat) (t : Nat) (l : FiniteSiteNegativeIndex k t), finiteSiteLinkSide k t (finiteReflectRawLink k t (finiteTimeReflectSite t) l.1.1) = .positive"
       },
@@ -3869,6 +3872,36 @@
           "FIN-C03"
         ],
         "claim": "RP12: actual physical finite-lattice transfer operator and vacuum, independent further construction."
+      },
+      {
+        "id": "FIN-C03.RP03.site.mirror.positive.subtype",
+        "status": "native_verified",
+        "deps": [
+          "FIN-C03.RP03.site.haar"
+        ],
+        "statement": "∀ (k : Fin 3 → Nat) (t : Nat) (l : FiniteSitePositiveIndex k t), finiteSiteLinkSide k t l.1.1 = .positive",
+        "declarations": [
+          "AxiomWilsonStationaryCandidate.finiteSitePositiveIndex_side"
+        ],
+        "provenance": "Actual saved Neo-selected grind, native isolated and full canonical accepted."
+      },
+      {
+        "id": "FIN-C03.RP03.site.mirror.positive.raw",
+        "status": "open_native_attempt_rejected",
+        "deps": [
+          "FIN-C03.RP03.site.links"
+        ],
+        "statement": "∀ (k : Fin 3 → Nat) (t : Nat) (l : FiniteRawLink k t), finiteSiteLinkSide k t l = .positive → finiteSiteLinkSide k t (finiteReflectRawLink k t (finiteTimeReflectSite t) l) = .negative",
+        "provenance": "Actual saved Neo-selected grind failed; no deeper diagnostic emitted."
+      },
+      {
+        "id": "FIN-C03.RP03.site.mirror.negative.raw",
+        "status": "open_native_attempt_rejected",
+        "deps": [
+          "FIN-C03.RP03.site.links"
+        ],
+        "statement": "∀ (k : Fin 3 → Nat) (t : Nat) (l : FiniteRawLink k t), finiteSiteLinkSide k t l = .negative → finiteSiteLinkSide k t (finiteReflectRawLink k t (finiteTimeReflectSite t) l) = .positive",
+        "provenance": "Actual saved Neo-selected grind failed; no deeper diagnostic emitted."
       }
     ],
     "failureDrivenGraph": {
@@ -3947,7 +3980,7 @@
       "nativeLogSHA256": "32a0764b0ff3a64156d8073523091e7296dc08c724675beffa8dbd2812c6011e"
     },
     "priorScopedFailureCandidate": "4ff3e0574718b21f7f031381c9b07588aa074f14",
-    "nextReady": "FIN-C03.RP03.site.mirror.positive",
+    "nextReady": "FIN-C03.RP03.site.mirror.positive.raw",
     "C03ReflectionCandidate": {
       "source": "def3401bf0d50c02f3704b1e42e7afa8954c9227/evidence/ym-independent-dependency-graphs/FINITE-SU2-REFLECTION-POSITIVITY-C03-CANDIDATE.md",
       "scope": "RP02d.site and site product Haar verified (pre-STOP accepted historical candidate); actual mirror index/half Haar/density/conditional square open. No claimed Neo authorship or semantic learned graph generation.",
@@ -4410,7 +4443,7 @@
       "modelSha256": "ceb9b50b5e59f14df5a2c7c6c96741db2e0eb4f3c65b4a7fef83a234d5e0be69",
       "scope": "Exact separate owner-root actual MLX GPU retain/request/omit inference on reduced proof-led 786-root site graph. It selected ready RP02d; no semantic edge/statement generation or proof. The simplified site-only C03 dependency in projection does not replace full canonical site+link C03 graph."
     },
-    "newAbbreviations": 4,
+    "newAbbreviations": 0,
     "failureDrivenRP02dSite": {
       "scope": "Historical assistant-authored mathematical proof attempts dispatched before owner STOP; all integrated exact native accepted in-flight leaves; no Neo-authorship claim or new proof after STOP.",
       "events": [
@@ -4457,6 +4490,40 @@
           "next": "FIN-C03.RP03.site.mirror.positive"
         }
       ]
+    },
+    "previousSiteHaarRoot": {
+      "commit": "47b47420b0c6cd7d3eb5d9bb3728abd0e56abf5c",
+      "rootGitBlob": "f34e3b2ee467a85753945c84bd4e077906c3e904",
+      "rootSHA256": "749acd0e675903525ce9e0bcd386907718d841cc824be828e1c974e924b111a7",
+      "finalArchiveTheoremsAxiomAudited": 817,
+      "nativeLog": {
+        "path": "evidence/ym-native-root-finite-su2-c03-site-haar/full-native.log",
+        "gitBlob": "02f6effb7f496e2d75c5fcca5cd34d556dd2b05d",
+        "sha256": "9446615709eb17992f43906df47a44de9e2744b66c3e4580cbec919212ee79a0",
+        "exitReceipt": 0
+      }
+    },
+    "actualNeoChildAttempt": {
+      "scope": "Actual frozen Dojo note requests and actual Neo action-ranking on proof-led children; only positive subtype accepted. No manually repaired tactic, no C03 closure.",
+      "receipt": "evidence/ym-neo-site-mirror-children-817/Dojo-Neo-site-mirror-children-817-20261227.json",
+      "receiptSHA256": "bda1b891d7776c58ed37040cf61eabd8edabad37edfdc2f565d73335910d95ba",
+      "nativeExit": [
+        0,
+        1,
+        1
+      ],
+      "grindMilliseconds": [
+        6.94,
+        9.79,
+        5.46
+      ],
+      "wallSeconds": [
+        20.08,
+        21.55,
+        19.09
+      ],
+      "evidence": "evidence/ym-neo-site-mirror-children-817",
+      "fullAuditCount": 819
     }
   }
 }

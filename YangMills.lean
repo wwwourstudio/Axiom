@@ -8916,4 +8916,14 @@ theorem finiteSiteCoordinates_haar_preserving (k : Fin 3 → Nat) (t : Nat) :
 end
 end AxiomWilsonStationaryCandidate
 
+
+namespace AxiomWilsonStationaryCandidate
+open MassGapArchive.ConstructedDomain
+set_option maxHeartbeats 100000 in
+set_option profiler true in
+theorem finiteSitePositiveIndex_side (k : Fin 3 → Nat) (t : Nat) (l : FiniteSitePositiveIndex k t) : finiteSiteLinkSide k t l.1.1 = .positive := by
+  grind
+#print axioms finiteSitePositiveIndex_side
+end AxiomWilsonStationaryCandidate
+
 #massgapAuditAll

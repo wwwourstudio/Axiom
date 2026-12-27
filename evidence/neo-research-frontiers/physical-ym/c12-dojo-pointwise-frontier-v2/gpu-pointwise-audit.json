@@ -1,0 +1,155 @@
+{
+  "actualGPUReceiptBlob": "cd9688532deefa3393dee3a7afb6702435342131",
+  "scope": "Independent actual saved Dojo/Neo scores recomputed on separately typed native subgoals after real diagnostic; not the same strings as full printed states. No training, candidate native checks or proof credit.",
+  "dojoNoteDecisionsReplayed": 18,
+  "dojoMaxAbsDifference": 3.826396810513444e-8,
+  "neoGoalsReplayed": 3,
+  "neoMaxAbsDifference": 8.881784197001252e-16,
+  "acceptedNotes": 15,
+  "requested": [
+    {
+      "id": "transferStep_norm_le_one",
+      "goal": "theorem transferStep_norm_le_one (k : Fin 3 → Nat) (β : ℝ) (hβ : 0 ≤ β) (x : Omega k × Omega k) (a : TemporalSlice k) : ‖stepWeight k β x.1 a x.2‖ ≤ (1 : ℝ)",
+      "retainedPremises": [
+        "stepWeight_bounds",
+        "transferFloor_pos",
+        "Real.norm_eq_abs",
+        "Real.norm_of_nonneg",
+        "abs_of_nonneg",
+        "le_trans",
+        "le_of_lt"
+      ],
+      "proposal": {
+        "status": "proposal",
+        "tactic": "grind",
+        "verified": false
+      },
+      "ranked": [
+        [
+          "grind",
+          4.886583053542745
+        ],
+        [
+          "simp",
+          -1.1100978752409574
+        ],
+        [
+          "intros; omega",
+          -1.1811055463156006
+        ],
+        [
+          "simp_all; omega",
+          -1.1907553250584717
+        ],
+        [
+          "rfl",
+          -1.2119601837837766
+        ],
+        [
+          "exact?",
+          -1.2161896498274842
+        ],
+        [
+          "decide",
+          -1.2414293702207477
+        ]
+      ],
+      "rawPremiseSubsetCandidateUpperBound": 261,
+      "scope": "syntactic upper before known invalidity/no-progress; no count of actual new tested/verified proof routes"
+    },
+    {
+      "id": "transferStep_parameter_continuous",
+      "goal": "theorem transferStep_parameter_continuous (k : Fin 3 → Nat) (β : ℝ) (a : TemporalSlice k) : Continuous fun x : Omega k × Omega k => stepWeight k β x.1 a x.2",
+      "retainedPremises": [
+        "stepWeight_continuous",
+        "Continuous.comp'",
+        "Continuous.prodMk_left",
+        "Continuous.prodMk",
+        "continuous_id",
+        "continuous_const"
+      ],
+      "proposal": {
+        "status": "proposal",
+        "tactic": "grind",
+        "verified": false
+      },
+      "ranked": [
+        [
+          "grind",
+          4.699272175665939
+        ],
+        [
+          "simp",
+          -1.0670001422397146
+        ],
+        [
+          "decide",
+          -1.1683942921801347
+        ],
+        [
+          "intros; omega",
+          -1.1885352168823686
+        ],
+        [
+          "rfl",
+          -1.19673684148379
+        ],
+        [
+          "simp_all; omega",
+          -1.19891139916804
+        ],
+        [
+          "exact?",
+          -1.4243896694078542
+        ]
+      ],
+      "rawPremiseSubsetCandidateUpperBound": 133,
+      "scope": "syntactic upper before known invalidity/no-progress; no count of actual new tested/verified proof routes"
+    },
+    {
+      "id": "rawSigma_le",
+      "goal": "theorem rawSigma_le (k : Fin 3 → Nat) (t : Nat) (E : Finset (FiniteRawLink k t)) : rawSigma k t E ≤ (inferInstance : MeasurableSpace (Config k t))",
+      "retainedPremises": [
+        "rawSigma_le_of_rawRestrict_measurable",
+        "rawRestrict_measurable"
+      ],
+      "proposal": {
+        "status": "proposal",
+        "tactic": "grind",
+        "verified": false
+      },
+      "ranked": [
+        [
+          "grind",
+          4.711978741594266
+        ],
+        [
+          "simp",
+          -1.051861462635078
+        ],
+        [
+          "simp_all; omega",
+          -1.1560293032789781
+        ],
+        [
+          "rfl",
+          -1.1645404396532744
+        ],
+        [
+          "intros; omega",
+          -1.171755613415317
+        ],
+        [
+          "exact?",
+          -1.2803280266877797
+        ],
+        [
+          "decide",
+          -1.393855867949321
+        ]
+      ],
+      "rawPremiseSubsetCandidateUpperBound": 13,
+      "scope": "syntactic upper before known invalidity/no-progress; no count of actual new tested/verified proof routes"
+    }
+  ]
+}

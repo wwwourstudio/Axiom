@@ -1,0 +1,685 @@
+{
+  "scope": "Two actual native structural diagnostic states obtained by generic goal.intros + focused.applyConst Filter.Eventually.of_forall. Rollback intentionally produced sorryAx/diagnostic error, not a proof, no new assumptions. Exact residual state text scored by actual frozen seven-action Neo. Continuation order deterministic brute-force from prior exact registry; all queued, not natively checked in this receipt. Typed apply candidates deterministic exhaustive retained-theorem match, not model-designed proof.",
+  "sourceBlob": "a71472a2bca4f1f25c4255c1431b12b62a48ed04",
+  "logBlob": "2ec5838ba89b92d325fb3ff3e96899350e5dc346",
+  "retainedPremisesSource": "40cfd11e6f11eae9d91dbf121ae4b533b3e0f197",
+  "previousRegistryBlob": "97b7b4054e98ba1d124ebb8432cc7879a6a67235",
+  "headSHA": "d6d49848c573438edfbc6aaf28c2e3c6011b17ad170bfb3416c423596ee7c299",
+  "states": [
+    {
+      "id": "transferStep_aeNorm_le_one",
+      "actualLogLine": 38,
+      "actualResidual": "k : Fin 3 → ℕ\nβ : ℝ\nhβ : 0 ≤ β\nx✝ : Omega k × Omega k\n⊢ ∀ (x : TemporalSlice k), ‖stepWeight k β x✝.1 x x✝.2‖ ≤ 1",
+      "rankedSavedActions": [
+        {
+          "action": "grind",
+          "score": 4.433673936641162
+        },
+        {
+          "action": "simp",
+          "score": -1.0334572098327208
+        },
+        {
+          "action": "decide",
+          "score": -1.1871494936928781
+        },
+        {
+          "action": "rfl",
+          "score": -1.317007824421593
+        },
+        {
+          "action": "intros; omega",
+          "score": -1.3226011183957707
+        },
+        {
+          "action": "simp_all; omega",
+          "score": -1.3286866192816835
+        },
+        {
+          "action": "exact?",
+          "score": -2.012686328920496
+        }
+      ],
+      "continuations": [
+        {
+          "prefix": {
+            "kind": "verified_native_structural_apply",
+            "operation": "goal.intros then focused.applyConst",
+            "premise": "Filter.Eventually.of_forall",
+            "diagnosticOnlyOriginal": true
+          },
+          "continuation": "grind [stepWeight_bounds, transferFloor_pos]",
+          "modelLabel": "grind",
+          "modelScore": 4.433673936641162,
+          "verifiedPremises": [
+            "stepWeight_bounds",
+            "transferFloor_pos"
+          ],
+          "sourceAttempt": "transferStep_aeNorm_le_one_try000",
+          "status": "queued_not_native_checked_on_this_residual"
+        },
+        {
+          "prefix": {
+            "kind": "verified_native_structural_apply",
+            "operation": "goal.intros then focused.applyConst",
+            "premise": "Filter.Eventually.of_forall",
+            "diagnosticOnlyOriginal": true
+          },
+          "continuation": "grind [stepWeight_bounds, Filter.Eventually.of_forall]",
+          "modelLabel": "grind",
+          "modelScore": 4.433673936641162,
+          "verifiedPremises": [
+            "stepWeight_bounds",
+            "Filter.Eventually.of_forall"
+          ],
+          "sourceAttempt": "transferStep_aeNorm_le_one_try001",
+          "status": "queued_not_native_checked_on_this_residual"
+        },
+        {
+          "prefix": {
+            "kind": "verified_native_structural_apply",
+            "operation": "goal.intros then focused.applyConst",
+            "premise": "Filter.Eventually.of_forall",
+            "diagnosticOnlyOriginal": true
+          },
+          "continuation": "grind [transferFloor_pos, Filter.Eventually.of_forall]",
+          "modelLabel": "grind",
+          "modelScore": 4.433673936641162,
+          "verifiedPremises": [
+            "transferFloor_pos",
+            "Filter.Eventually.of_forall"
+          ],
+          "sourceAttempt": "transferStep_aeNorm_le_one_try002",
+          "status": "queued_not_native_checked_on_this_residual"
+        },
+        {
+          "prefix": {
+            "kind": "verified_native_structural_apply",
+            "operation": "goal.intros then focused.applyConst",
+            "premise": "Filter.Eventually.of_forall",
+            "diagnosticOnlyOriginal": true
+          },
+          "continuation": "grind [stepWeight_bounds]",
+          "modelLabel": "grind",
+          "modelScore": 4.433673936641162,
+          "verifiedPremises": [
+            "stepWeight_bounds"
+          ],
+          "sourceAttempt": "transferStep_aeNorm_le_one_try003",
+          "status": "queued_not_native_checked_on_this_residual"
+        },
+        {
+          "prefix": {
+            "kind": "verified_native_structural_apply",
+            "operation": "goal.intros then focused.applyConst",
+            "premise": "Filter.Eventually.of_forall",
+            "diagnosticOnlyOriginal": true
+          },
+          "continuation": "grind [transferFloor_pos]",
+          "modelLabel": "grind",
+          "modelScore": 4.433673936641162,
+          "verifiedPremises": [
+            "transferFloor_pos"
+          ],
+          "sourceAttempt": "transferStep_aeNorm_le_one_try004",
+          "status": "queued_not_native_checked_on_this_residual"
+        },
+        {
+          "prefix": {
+            "kind": "verified_native_structural_apply",
+            "operation": "goal.intros then focused.applyConst",
+            "premise": "Filter.Eventually.of_forall",
+            "diagnosticOnlyOriginal": true
+          },
+          "continuation": "grind [Filter.Eventually.of_forall]",
+          "modelLabel": "grind",
+          "modelScore": 4.433673936641162,
+          "verifiedPremises": [
+            "Filter.Eventually.of_forall"
+          ],
+          "sourceAttempt": "transferStep_aeNorm_le_one_try005",
+          "status": "queued_not_native_checked_on_this_residual"
+        },
+        {
+          "prefix": {
+            "kind": "verified_native_structural_apply",
+            "operation": "goal.intros then focused.applyConst",
+            "premise": "Filter.Eventually.of_forall",
+            "diagnosticOnlyOriginal": true
+          },
+          "continuation": "grind",
+          "modelLabel": "grind",
+          "modelScore": 4.433673936641162,
+          "verifiedPremises": [],
+          "sourceAttempt": "transferStep_aeNorm_le_one_try006",
+          "status": "queued_not_native_checked_on_this_residual"
+        },
+        {
+          "prefix": {
+            "kind": "verified_native_structural_apply",
+            "operation": "goal.intros then focused.applyConst",
+            "premise": "Filter.Eventually.of_forall",
+            "diagnosticOnlyOriginal": true
+          },
+          "continuation": "simp [stepWeight_bounds, transferFloor_pos, Filter.Eventually.of_forall]",
+          "modelLabel": "simp",
+          "modelScore": -1.0334572098327208,
+          "verifiedPremises": [
+            "stepWeight_bounds",
+            "transferFloor_pos",
+            "Filter.Eventually.of_forall"
+          ],
+          "sourceAttempt": "transferStep_aeNorm_le_one_try007",
+          "status": "queued_not_native_checked_on_this_residual"
+        },
+        {
+          "prefix": {
+            "kind": "verified_native_structural_apply",
+            "operation": "goal.intros then focused.applyConst",
+            "premise": "Filter.Eventually.of_forall",
+            "diagnosticOnlyOriginal": true
+          },
+          "continuation": "simp [stepWeight_bounds, transferFloor_pos]",
+          "modelLabel": "simp",
+          "modelScore": -1.0334572098327208,
+          "verifiedPremises": [
+            "stepWeight_bounds",
+            "transferFloor_pos"
+          ],
+          "sourceAttempt": "transferStep_aeNorm_le_one_try008",
+          "status": "queued_not_native_checked_on_this_residual"
+        },
+        {
+          "prefix": {
+            "kind": "verified_native_structural_apply",
+            "operation": "goal.intros then focused.applyConst",
+            "premise": "Filter.Eventually.of_forall",
+            "diagnosticOnlyOriginal": true
+          },
+          "continuation": "simp [stepWeight_bounds, Filter.Eventually.of_forall]",
+          "modelLabel": "simp",
+          "modelScore": -1.0334572098327208,
+          "verifiedPremises": [
+            "stepWeight_bounds",
+            "Filter.Eventually.of_forall"
+          ],
+          "sourceAttempt": "transferStep_aeNorm_le_one_try009",
+          "status": "queued_not_native_checked_on_this_residual"
+        },
+        {
+          "prefix": {
+            "kind": "verified_native_structural_apply",
+            "operation": "goal.intros then focused.applyConst",
+            "premise": "Filter.Eventually.of_forall",
+            "diagnosticOnlyOriginal": true
+          },
+          "continuation": "simp [transferFloor_pos, Filter.Eventually.of_forall]",
+          "modelLabel": "simp",
+          "modelScore": -1.0334572098327208,
+          "verifiedPremises": [
+            "transferFloor_pos",
+            "Filter.Eventually.of_forall"
+          ],
+          "sourceAttempt": "transferStep_aeNorm_le_one_try010",
+          "status": "queued_not_native_checked_on_this_residual"
+        },
+        {
+          "prefix": {
+            "kind": "verified_native_structural_apply",
+            "operation": "goal.intros then focused.applyConst",
+            "premise": "Filter.Eventually.of_forall",
+            "diagnosticOnlyOriginal": true
+          },
+          "continuation": "simp [stepWeight_bounds]",
+          "modelLabel": "simp",
+          "modelScore": -1.0334572098327208,
+          "verifiedPremises": [
+            "stepWeight_bounds"
+          ],
+          "sourceAttempt": "transferStep_aeNorm_le_one_try011",
+          "status": "queued_not_native_checked_on_this_residual"
+        },
+        {
+          "prefix": {
+            "kind": "verified_native_structural_apply",
+            "operation": "goal.intros then focused.applyConst",
+            "premise": "Filter.Eventually.of_forall",
+            "diagnosticOnlyOriginal": true
+          },
+          "continuation": "simp [transferFloor_pos]",
+          "modelLabel": "simp",
+          "modelScore": -1.0334572098327208,
+          "verifiedPremises": [
+            "transferFloor_pos"
+          ],
+          "sourceAttempt": "transferStep_aeNorm_le_one_try012",
+          "status": "queued_not_native_checked_on_this_residual"
+        },
+        {
+          "prefix": {
+            "kind": "verified_native_structural_apply",
+            "operation": "goal.intros then focused.applyConst",
+            "premise": "Filter.Eventually.of_forall",
+            "diagnosticOnlyOriginal": true
+          },
+          "continuation": "simp [Filter.Eventually.of_forall]",
+          "modelLabel": "simp",
+          "modelScore": -1.0334572098327208,
+          "verifiedPremises": [
+            "Filter.Eventually.of_forall"
+          ],
+          "sourceAttempt": "transferStep_aeNorm_le_one_try013",
+          "status": "queued_not_native_checked_on_this_residual"
+        },
+        {
+          "prefix": {
+            "kind": "verified_native_structural_apply",
+            "operation": "goal.intros then focused.applyConst",
+            "premise": "Filter.Eventually.of_forall",
+            "diagnosticOnlyOriginal": true
+          },
+          "continuation": "simp",
+          "modelLabel": "simp",
+          "modelScore": -1.0334572098327208,
+          "verifiedPremises": [],
+          "sourceAttempt": "transferStep_aeNorm_le_one_try014",
+          "status": "queued_not_native_checked_on_this_residual"
+        },
+        {
+          "prefix": {
+            "kind": "verified_native_structural_apply",
+            "operation": "goal.intros then focused.applyConst",
+            "premise": "Filter.Eventually.of_forall",
+            "diagnosticOnlyOriginal": true
+          },
+          "continuation": "decide",
+          "modelLabel": "decide",
+          "modelScore": -1.1871494936928781,
+          "verifiedPremises": [],
+          "sourceAttempt": "transferStep_aeNorm_le_one_try016",
+          "status": "queued_not_native_checked_on_this_residual"
+        },
+        {
+          "prefix": {
+            "kind": "verified_native_structural_apply",
+            "operation": "goal.intros then focused.applyConst",
+            "premise": "Filter.Eventually.of_forall",
+            "diagnosticOnlyOriginal": true
+          },
+          "continuation": "rfl",
+          "modelLabel": "rfl",
+          "modelScore": -1.317007824421593,
+          "verifiedPremises": [],
+          "sourceAttempt": "transferStep_aeNorm_le_one_try019",
+          "status": "queued_not_native_checked_on_this_residual"
+        },
+        {
+          "prefix": {
+            "kind": "verified_native_structural_apply",
+            "operation": "goal.intros then focused.applyConst",
+            "premise": "Filter.Eventually.of_forall",
+            "diagnosticOnlyOriginal": true
+          },
+          "continuation": "intros; omega",
+          "modelLabel": "intros; omega",
+          "modelScore": -1.3226011183957707,
+          "verifiedPremises": [],
+          "sourceAttempt": "transferStep_aeNorm_le_one_try017",
+          "status": "queued_not_native_checked_on_this_residual"
+        },
+        {
+          "prefix": {
+            "kind": "verified_native_structural_apply",
+            "operation": "goal.intros then focused.applyConst",
+            "premise": "Filter.Eventually.of_forall",
+            "diagnosticOnlyOriginal": true
+          },
+          "continuation": "simp_all; omega",
+          "modelLabel": "simp_all; omega",
+          "modelScore": -1.3286866192816835,
+          "verifiedPremises": [],
+          "sourceAttempt": "transferStep_aeNorm_le_one_try018",
+          "status": "queued_not_native_checked_on_this_residual"
+        },
+        {
+          "prefix": {
+            "kind": "verified_native_structural_apply",
+            "operation": "goal.intros then focused.applyConst",
+            "premise": "Filter.Eventually.of_forall",
+            "diagnosticOnlyOriginal": true
+          },
+          "continuation": "exact?",
+          "modelLabel": "exact?",
+          "modelScore": -2.012686328920496,
+          "verifiedPremises": [],
+          "sourceAttempt": "transferStep_aeNorm_le_one_try015",
+          "status": "queued_not_native_checked_on_this_residual"
+        }
+      ],
+      "typedApply": [
+        {
+          "kind": "deterministic_typed_retrieval_not_learned_action",
+          "operation": "intro remaining binders; try applyConst exact retained theorem",
+          "premise": "stepWeight_bounds",
+          "status": "queued_native_type_match_only_no_claim"
+        },
+        {
+          "kind": "deterministic_typed_retrieval_not_learned_action",
+          "operation": "intro remaining binders; try applyConst exact retained theorem",
+          "premise": "transferFloor_pos",
+          "status": "queued_native_type_match_only_no_claim"
+        }
+      ]
+    },
+    {
+      "id": "transferStep_aeContinuous",
+      "actualLogLine": 43,
+      "actualResidual": "k : Fin 3 → ℕ\nβ : ℝ\n⊢ ∀ (x : TemporalSlice k), Continuous fun x_1 => stepWeight k β x_1.1 x x_1.2",
+      "rankedSavedActions": [
+        {
+          "action": "grind",
+          "score": 4.29235804412936
+        },
+        {
+          "action": "simp",
+          "score": -1.000125209183975
+        },
+        {
+          "action": "decide",
+          "score": -1.0735661807131909
+        },
+        {
+          "action": "rfl",
+          "score": -1.1849276056927147
+        },
+        {
+          "action": "simp_all; omega",
+          "score": -1.19653164432272
+        },
+        {
+          "action": "intros; omega",
+          "score": -1.1985960585830473
+        },
+        {
+          "action": "exact?",
+          "score": -1.5525368745784625
+        }
+      ],
+      "continuations": [
+        {
+          "prefix": {
+            "kind": "verified_native_structural_apply",
+            "operation": "goal.intros then focused.applyConst",
+            "premise": "Filter.Eventually.of_forall",
+            "diagnosticOnlyOriginal": true
+          },
+          "continuation": "grind [Filter.Eventually.of_forall]",
+          "modelLabel": "grind",
+          "modelScore": 4.29235804412936,
+          "verifiedPremises": [
+            "Filter.Eventually.of_forall"
+          ],
+          "sourceAttempt": "transferStep_aeContinuous_try000",
+          "status": "queued_not_native_checked_on_this_residual"
+        },
+        {
+          "prefix": {
+            "kind": "verified_native_structural_apply",
+            "operation": "goal.intros then focused.applyConst",
+            "premise": "Filter.Eventually.of_forall",
+            "diagnosticOnlyOriginal": true
+          },
+          "continuation": "grind [Continuous.comp]",
+          "modelLabel": "grind",
+          "modelScore": 4.29235804412936,
+          "verifiedPremises": [
+            "Continuous.comp"
+          ],
+          "sourceAttempt": "transferStep_aeContinuous_try001",
+          "status": "queued_not_native_checked_on_this_residual"
+        },
+        {
+          "prefix": {
+            "kind": "verified_native_structural_apply",
+            "operation": "goal.intros then focused.applyConst",
+            "premise": "Filter.Eventually.of_forall",
+            "diagnosticOnlyOriginal": true
+          },
+          "continuation": "grind",
+          "modelLabel": "grind",
+          "modelScore": 4.29235804412936,
+          "verifiedPremises": [],
+          "sourceAttempt": "transferStep_aeContinuous_try002",
+          "status": "queued_not_native_checked_on_this_residual"
+        },
+        {
+          "prefix": {
+            "kind": "verified_native_structural_apply",
+            "operation": "goal.intros then focused.applyConst",
+            "premise": "Filter.Eventually.of_forall",
+            "diagnosticOnlyOriginal": true
+          },
+          "continuation": "simp [stepWeight_continuous, Filter.Eventually.of_forall, Continuous.comp]",
+          "modelLabel": "simp",
+          "modelScore": -1.000125209183975,
+          "verifiedPremises": [
+            "stepWeight_continuous",
+            "Filter.Eventually.of_forall",
+            "Continuous.comp"
+          ],
+          "sourceAttempt": "transferStep_aeContinuous_try003",
+          "status": "queued_not_native_checked_on_this_residual"
+        },
+        {
+          "prefix": {
+            "kind": "verified_native_structural_apply",
+            "operation": "goal.intros then focused.applyConst",
+            "premise": "Filter.Eventually.of_forall",
+            "diagnosticOnlyOriginal": true
+          },
+          "continuation": "simp [stepWeight_continuous, Filter.Eventually.of_forall]",
+          "modelLabel": "simp",
+          "modelScore": -1.000125209183975,
+          "verifiedPremises": [
+            "stepWeight_continuous",
+            "Filter.Eventually.of_forall"
+          ],
+          "sourceAttempt": "transferStep_aeContinuous_try004",
+          "status": "queued_not_native_checked_on_this_residual"
+        },
+        {
+          "prefix": {
+            "kind": "verified_native_structural_apply",
+            "operation": "goal.intros then focused.applyConst",
+            "premise": "Filter.Eventually.of_forall",
+            "diagnosticOnlyOriginal": true
+          },
+          "continuation": "simp [stepWeight_continuous, Continuous.comp]",
+          "modelLabel": "simp",
+          "modelScore": -1.000125209183975,
+          "verifiedPremises": [
+            "stepWeight_continuous",
+            "Continuous.comp"
+          ],
+          "sourceAttempt": "transferStep_aeContinuous_try005",
+          "status": "queued_not_native_checked_on_this_residual"
+        },
+        {
+          "prefix": {
+            "kind": "verified_native_structural_apply",
+            "operation": "goal.intros then focused.applyConst",
+            "premise": "Filter.Eventually.of_forall",
+            "diagnosticOnlyOriginal": true
+          },
+          "continuation": "simp [Filter.Eventually.of_forall, Continuous.comp]",
+          "modelLabel": "simp",
+          "modelScore": -1.000125209183975,
+          "verifiedPremises": [
+            "Filter.Eventually.of_forall",
+            "Continuous.comp"
+          ],
+          "sourceAttempt": "transferStep_aeContinuous_try006",
+          "status": "queued_not_native_checked_on_this_residual"
+        },
+        {
+          "prefix": {
+            "kind": "verified_native_structural_apply",
+            "operation": "goal.intros then focused.applyConst",
+            "premise": "Filter.Eventually.of_forall",
+            "diagnosticOnlyOriginal": true
+          },
+          "continuation": "simp [stepWeight_continuous]",
+          "modelLabel": "simp",
+          "modelScore": -1.000125209183975,
+          "verifiedPremises": [
+            "stepWeight_continuous"
+          ],
+          "sourceAttempt": "transferStep_aeContinuous_try007",
+          "status": "queued_not_native_checked_on_this_residual"
+        },
+        {
+          "prefix": {
+            "kind": "verified_native_structural_apply",
+            "operation": "goal.intros then focused.applyConst",
+            "premise": "Filter.Eventually.of_forall",
+            "diagnosticOnlyOriginal": true
+          },
+          "continuation": "simp [Filter.Eventually.of_forall]",
+          "modelLabel": "simp",
+          "modelScore": -1.000125209183975,
+          "verifiedPremises": [
+            "Filter.Eventually.of_forall"
+          ],
+          "sourceAttempt": "transferStep_aeContinuous_try008",
+          "status": "queued_not_native_checked_on_this_residual"
+        },
+        {
+          "prefix": {
+            "kind": "verified_native_structural_apply",
+            "operation": "goal.intros then focused.applyConst",
+            "premise": "Filter.Eventually.of_forall",
+            "diagnosticOnlyOriginal": true
+          },
+          "continuation": "simp [Continuous.comp]",
+          "modelLabel": "simp",
+          "modelScore": -1.000125209183975,
+          "verifiedPremises": [
+            "Continuous.comp"
+          ],
+          "sourceAttempt": "transferStep_aeContinuous_try009",
+          "status": "queued_not_native_checked_on_this_residual"
+        },
+        {
+          "prefix": {
+            "kind": "verified_native_structural_apply",
+            "operation": "goal.intros then focused.applyConst",
+            "premise": "Filter.Eventually.of_forall",
+            "diagnosticOnlyOriginal": true
+          },
+          "continuation": "simp",
+          "modelLabel": "simp",
+          "modelScore": -1.000125209183975,
+          "verifiedPremises": [],
+          "sourceAttempt": "transferStep_aeContinuous_try010",
+          "status": "queued_not_native_checked_on_this_residual"
+        },
+        {
+          "prefix": {
+            "kind": "verified_native_structural_apply",
+            "operation": "goal.intros then focused.applyConst",
+            "premise": "Filter.Eventually.of_forall",
+            "diagnosticOnlyOriginal": true
+          },
+          "continuation": "decide",
+          "modelLabel": "decide",
+          "modelScore": -1.0735661807131909,
+          "verifiedPremises": [],
+          "sourceAttempt": "transferStep_aeContinuous_try011",
+          "status": "queued_not_native_checked_on_this_residual"
+        },
+        {
+          "prefix": {
+            "kind": "verified_native_structural_apply",
+            "operation": "goal.intros then focused.applyConst",
+            "premise": "Filter.Eventually.of_forall",
+            "diagnosticOnlyOriginal": true
+          },
+          "continuation": "rfl",
+          "modelLabel": "rfl",
+          "modelScore": -1.1849276056927147,
+          "verifiedPremises": [],
+          "sourceAttempt": "transferStep_aeContinuous_try013",
+          "status": "queued_not_native_checked_on_this_residual"
+        },
+        {
+          "prefix": {
+            "kind": "verified_native_structural_apply",
+            "operation": "goal.intros then focused.applyConst",
+            "premise": "Filter.Eventually.of_forall",
+            "diagnosticOnlyOriginal": true
+          },
+          "continuation": "simp_all; omega",
+          "modelLabel": "simp_all; omega",
+          "modelScore": -1.19653164432272,
+          "verifiedPremises": [],
+          "sourceAttempt": "transferStep_aeContinuous_try014",
+          "status": "queued_not_native_checked_on_this_residual"
+        },
+        {
+          "prefix": {
+            "kind": "verified_native_structural_apply",
+            "operation": "goal.intros then focused.applyConst",
+            "premise": "Filter.Eventually.of_forall",
+            "diagnosticOnlyOriginal": true
+          },
+          "continuation": "intros; omega",
+          "modelLabel": "intros; omega",
+          "modelScore": -1.1985960585830473,
+          "verifiedPremises": [],
+          "sourceAttempt": "transferStep_aeContinuous_try012",
+          "status": "queued_not_native_checked_on_this_residual"
+        },
+        {
+          "prefix": {
+            "kind": "verified_native_structural_apply",
+            "operation": "goal.intros then focused.applyConst",
+            "premise": "Filter.Eventually.of_forall",
+            "diagnosticOnlyOriginal": true
+          },
+          "continuation": "exact?",
+          "modelLabel": "exact?",
+          "modelScore": -1.5525368745784625,
+          "verifiedPremises": [],
+          "sourceAttempt": "transferStep_aeContinuous_try015",
+          "status": "queued_not_native_checked_on_this_residual"
+        }
+      ],
+      "typedApply": [
+        {
+          "kind": "deterministic_typed_retrieval_not_learned_action",
+          "operation": "intro remaining binders; try applyConst exact retained theorem",
+          "premise": "stepWeight_continuous",
+          "status": "queued_native_type_match_only_no_claim"
+        },
+        {
+          "kind": "deterministic_typed_retrieval_not_learned_action",
+          "operation": "intro remaining binders; try applyConst exact retained theorem",
+          "premise": "Continuous.comp",
+          "status": "queued_native_type_match_only_no_claim"
+        }
+      ]
+    }
+  ],
+  "summary": {
+    "newRealResidualStates": 2,
+    "rawRankedActionPairs": 14,
+    "priorPremiseConfiguredContinuations": 36,
+    "typedApplyCandidates": 4,
+    "nativeCompilesFromThisReceipt": 0
+  },
+  "retiredRawRestrict": {
+    "sourceBlob": "8e1b2cda79a39429982099c192a3c83e3016bf09",
+    "logBlob": "eb8ad2b9710b619431b1086e5e06f00323632bae",
+    "scope": "Native accepted exact finite restriction measurability via generic Iff.mpr plus prior coordinate lemma; positive fixture accepted, negative proved impossible by Eq.refl and rejected. RawSigma/C12 physical gap not closed."
+  }
+}

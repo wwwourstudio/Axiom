@@ -1,0 +1,233 @@
+{
+  "scope": "Read-only independent 20-continuation attempt registry/source/native-log consistency audit, no new native compilation",
+  "sourceBlob": "e916a165322bcb8dd2d21c9766c52aa5eaffdbb7",
+  "logBlob": "a41888ddd8463aa0ca7b5f3a4e1a3ea88f97839f",
+  "registryBlob": "9f8a51c3d025952092798826af7913ae89983c11",
+  "attempts": 20,
+  "exactSequenceMatch": true,
+  "nativeAccepted": 0,
+  "nativeRejectedWithSorryAx": 20,
+  "isolationFailureInLog": false,
+  "actualAttempts": [
+    {
+      "id": "transferStep_aeNorm_le_one_partial000",
+      "prefix": "simp",
+      "continuation": "grind [stepWeight_bounds, transferFloor_pos]",
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "id": "transferStep_aeNorm_le_one_partial001",
+      "prefix": "simp",
+      "continuation": "grind [stepWeight_bounds, Filter.Eventually.of_forall]",
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "id": "transferStep_aeNorm_le_one_partial002",
+      "prefix": "simp",
+      "continuation": "grind [transferFloor_pos, Filter.Eventually.of_forall]",
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "id": "transferStep_aeNorm_le_one_partial003",
+      "prefix": "simp",
+      "continuation": "grind [stepWeight_bounds]",
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "id": "transferStep_aeNorm_le_one_partial004",
+      "prefix": "simp",
+      "continuation": "grind [transferFloor_pos]",
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "id": "transferStep_aeNorm_le_one_partial005",
+      "prefix": "simp",
+      "continuation": "grind [Filter.Eventually.of_forall]",
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "id": "transferStep_aeNorm_le_one_partial006",
+      "prefix": "simp",
+      "continuation": "grind",
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "id": "transferStep_aeNorm_le_one_partial007",
+      "prefix": "simp",
+      "continuation": "simp [stepWeight_bounds, transferFloor_pos, Filter.Eventually.of_forall]",
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "id": "transferStep_aeNorm_le_one_partial008",
+      "prefix": "simp",
+      "continuation": "simp [stepWeight_bounds, transferFloor_pos]",
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "id": "transferStep_aeNorm_le_one_partial009",
+      "prefix": "simp",
+      "continuation": "simp [stepWeight_bounds, Filter.Eventually.of_forall]",
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "id": "transferStep_aeNorm_le_one_partial010",
+      "prefix": "simp",
+      "continuation": "simp [transferFloor_pos, Filter.Eventually.of_forall]",
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "id": "transferStep_aeNorm_le_one_partial011",
+      "prefix": "simp",
+      "continuation": "simp [stepWeight_bounds]",
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "id": "transferStep_aeNorm_le_one_partial012",
+      "prefix": "simp",
+      "continuation": "simp [transferFloor_pos]",
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "id": "transferStep_aeNorm_le_one_partial013",
+      "prefix": "simp",
+      "continuation": "simp [Filter.Eventually.of_forall]",
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "id": "transferStep_aeNorm_le_one_partial014",
+      "prefix": "simp",
+      "continuation": "simp",
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "id": "transferStep_aeNorm_le_one_partial015",
+      "prefix": "simp",
+      "continuation": "decide",
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "id": "transferStep_aeNorm_le_one_partial016",
+      "prefix": "simp",
+      "continuation": "rfl",
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "id": "transferStep_aeNorm_le_one_partial017",
+      "prefix": "simp",
+      "continuation": "intros; omega",
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "id": "transferStep_aeNorm_le_one_partial018",
+      "prefix": "simp",
+      "continuation": "simp_all; omega",
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "id": "transferStep_aeNorm_le_one_partial019",
+      "prefix": "simp",
+      "continuation": "exact?",
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    }
+  ]
+}

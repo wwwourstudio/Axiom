@@ -1,0 +1,195 @@
+{
+  "sourcePairs": 28,
+  "n": 581,
+  "status": {
+    "native-accepted": 54,
+    "native-rejected": 522,
+    "diagnostic-only": 4,
+    "unknown-no-audit": 1
+  },
+  "proper": 548,
+  "uniqueGoals": 28,
+  "pairs": 529,
+  "labels": {
+    "native-accepted": 26,
+    "native-rejected": 501,
+    "mixed-context-outcomes": 2
+  },
+  "generic": 56,
+  "genericD": 39,
+  "perGroup": {
+    "C12-raw-measure-trim": {
+      "pairs": 11,
+      "accepted": 8,
+      "rejected": 3,
+      "mixed": 0,
+      "generic": 6,
+      "acceptedGeneric": 6,
+      "goals": 8,
+      "acceptedGoals": 8
+    },
+    "C04-transfer-continuity-bound": {
+      "pairs": 213,
+      "accepted": 3,
+      "rejected": 210,
+      "mixed": 0,
+      "generic": 13,
+      "acceptedGeneric": 3,
+      "goals": 5,
+      "acceptedGoals": 3
+    },
+    "C12-preferred-source-trace": {
+      "pairs": 192,
+      "accepted": 10,
+      "rejected": 182,
+      "mixed": 0,
+      "generic": 13,
+      "acceptedGeneric": 8,
+      "goals": 9,
+      "acceptedGoals": 9
+    },
+    "C12-retained-component-energy": {
+      "pairs": 113,
+      "accepted": 5,
+      "rejected": 106,
+      "mixed": 2,
+      "generic": 7,
+      "acceptedGeneric": 4,
+      "goals": 6,
+      "acceptedGoals": 5
+    }
+  },
+  "genericLabels": {
+    "verified_premise": {
+      "pairs": 2,
+      "accepted": 2,
+      "rejected": 0,
+      "mixed": 0
+    },
+    "verified_iff_mpr": {
+      "pairs": 2,
+      "accepted": 2,
+      "rejected": 0,
+      "mixed": 0
+    },
+    "verified_chain": {
+      "pairs": 1,
+      "accepted": 1,
+      "rejected": 0,
+      "mixed": 0
+    },
+    "verified_project_right": {
+      "pairs": 2,
+      "accepted": 1,
+      "rejected": 1,
+      "mixed": 0
+    },
+    "verified_project_left": {
+      "pairs": 2,
+      "accepted": 1,
+      "rejected": 1,
+      "mixed": 0
+    },
+    "verified_compose": {
+      "pairs": 8,
+      "accepted": 0,
+      "rejected": 8,
+      "mixed": 0
+    },
+    "verified_class_via": {
+      "pairs": 2,
+      "accepted": 1,
+      "rejected": 0,
+      "mixed": 1
+    },
+    "verified_exists": {
+      "pairs": 2,
+      "accepted": 1,
+      "rejected": 0,
+      "mixed": 1
+    },
+    "verified_two_premises": {
+      "pairs": 8,
+      "accepted": 3,
+      "rejected": 5,
+      "mixed": 0
+    },
+    "verified_one_premise": {
+      "pairs": 1,
+      "accepted": 1,
+      "rejected": 0,
+      "mixed": 0
+    },
+    "verified_two_under_class": {
+      "pairs": 1,
+      "accepted": 1,
+      "rejected": 0,
+      "mixed": 0
+    },
+    "verified_premise_local": {
+      "pairs": 2,
+      "accepted": 2,
+      "rejected": 0,
+      "mixed": 0
+    },
+    "verified_chain_local": {
+      "pairs": 3,
+      "accepted": 3,
+      "rejected": 0,
+      "mixed": 0
+    },
+    "verified_fixed_sum_cases": {
+      "pairs": 2,
+      "accepted": 1,
+      "rejected": 1,
+      "mixed": 0
+    },
+    "verified_class_rule_via": {
+      "pairs": 1,
+      "accepted": 1,
+      "rejected": 0,
+      "mixed": 0
+    }
+  },
+  "groupCount": 2,
+  "mixed": [
+    [
+      "theorem _ (k : Fin 3 → Nat) (t : Nat) (β : ℝ) (hβ : 0 ≤ β) (m : Masks k t) : @SigmaFinite (Config k t) (energyFiberSigma k t m) (@Measure.trim (Config k t) (energyFiberSigma k t m) (inferInstance : MeasurableSpace (Config k t)) (mu k t β) (energyFiberSigma_le k t m))",
+      "verified_class_via AxiomFiniteNeutralSourceTyping.finiteMu_probability",
+      [
+        "C12NeoComponentEnergyFiberAcceptedCandidate:energyFiberSigmaTrim_sigmaFinite:120",
+        "C12NeoComponentEnergyFiberAcceptedCandidate2:energyFiberSigmaTrim_sigmaFinite:143"
+      ]
+    ],
+    [
+      "theorem _ (k : Fin 3 → Nat) (t : Nat) (β : ℝ) (hβ : 0 ≤ β) (m : Masks k t) : finiteSigmaValid k t β (energyFiberSigma k t m)",
+      "verified_exists AxiomFiniteNeutralSourceTyping.energyFiberSigma_le via AxiomFiniteNeutralSourceTyping.energyFiberSigmaTrim_sigmaFinite",
+      [
+        "C12NeoComponentEnergyFiberAcceptedCandidate:finiteSigmaValid_energyFiberSigma:124",
+        "C12NeoComponentEnergyFiberAcceptedCandidate2:finiteSigmaValid_energyFiberSigma:147",
+        "C12NeoComponentEnergyFiberClassRuleAudit:finiteSigmaValid_energyFiberSigma:177"
+      ]
+    ]
+  ],
+  "sourceRoot": "fa8a453d2fc4b60eebed9679005cd04230125d95",
+  "nativeLean": "4.37.0-rc2",
+  "mathlib": "0c200c9b54fe785fbaeea52be8f47c60245788bc",
+  "historicSevenHead": "d6d49848c573438edfbc6aaf28c2e3c6011b17ad170bfb3416c423596ee7c299",
+  "qualification": {
+    "physicalProofClaim": false,
+    "learnedNewActions": 0,
+    "trainingPerformed": false,
+    "reason": "Only two conservative independent dependency groups; same generic labels sparse, selection/precondition explicitly authored, repeated/mixed-context outcomes; no valid family-disjoint train/dev/test with hard negatives. Existing seven-action weights cannot represent these exact generic actions."
+  },
+  "countsControlRows": 28,
+  "oldBertrand": {
+    "blob": "626ac1c177f993706dfe79962cb73474b6306444",
+    "mode": "reference-assisted reconstruction of lost proofs, not independent Neo exam",
+    "events": 20,
+    "nodes": 14,
+    "accepted": 14,
+    "rejected": 6,
+    "timeout": 5,
+    "compatibleGenericActions": 0
+  }
+}

@@ -1,0 +1,1128 @@
+{
+  "controls": [
+    {
+      "id": "C12NeoRawRestrictIffRetrievalAuditSyntaxOnly:unrelatedPositive:55",
+      "family": "qualification-controls-excluded",
+      "fixture": true,
+      "diagnostic": false,
+      "decl": "unrelatedPositive",
+      "namespace": "AxiomFiniteNeutralSourceRetrievalFixture",
+      "goal": "theorem _ (a : Nat) : Nat.succ a = Nat.succ a",
+      "action": "verified_iff_mpr Nat.succ_inj via Eq.refl",
+      "line": 55,
+      "endLine": 56,
+      "imports": [
+        "import C12FiniteNeutralSourceTypingV4",
+        "import C03NeoRawExistingRetrieval",
+        "import Lean.Meta.Tactic.LibrarySearch"
+      ],
+      "sourceBlob": "8e1b2cda79a39429982099c192a3c83e3016bf09",
+      "logBlob": "eb8ad2b9710b619431b1086e5e06f00323632bae",
+      "ref": "b03e98d69e575de3a7509291c7a77cde42b16e58",
+      "path": "evidence/ym-neo-pointwise-raw-typing-945/C12NeoRawRestrictIffRetrievalAuditSyntaxOnly.lean",
+      "logPath": "evidence/ym-neo-pointwise-raw-typing-945/C12NeoRawRestrictIffRetrievalAuditSyntaxOnly.log",
+      "audit": {
+        "qualified": "AxiomFiniteNeutralSourceRetrievalFixture.unrelatedPositive",
+        "axioms": [
+          "propext"
+        ],
+        "logLine": 5
+      },
+      "errors": [],
+      "status": "native-accepted"
+    },
+    {
+      "id": "C12NeoRawRestrictIffRetrievalAuditSyntaxOnly:unrelatedNegative:59",
+      "family": "qualification-controls-excluded",
+      "fixture": true,
+      "diagnostic": false,
+      "decl": "unrelatedNegative",
+      "namespace": "AxiomFiniteNeutralSourceRetrievalFixture",
+      "goal": "theorem _ (a b : Nat) : Nat.succ a = Nat.succ b",
+      "action": "verified_iff_mpr Nat.succ_inj via Eq.refl",
+      "line": 59,
+      "endLine": 60,
+      "imports": [
+        "import C12FiniteNeutralSourceTypingV4",
+        "import C03NeoRawExistingRetrieval",
+        "import Lean.Meta.Tactic.LibrarySearch"
+      ],
+      "sourceBlob": "8e1b2cda79a39429982099c192a3c83e3016bf09",
+      "logBlob": "eb8ad2b9710b619431b1086e5e06f00323632bae",
+      "ref": "b03e98d69e575de3a7509291c7a77cde42b16e58",
+      "path": "evidence/ym-neo-pointwise-raw-typing-945/C12NeoRawRestrictIffRetrievalAuditSyntaxOnly.lean",
+      "logPath": "evidence/ym-neo-pointwise-raw-typing-945/C12NeoRawRestrictIffRetrievalAuditSyntaxOnly.log",
+      "audit": {
+        "qualified": "AxiomFiniteNeutralSourceRetrievalFixture.unrelatedNegative",
+        "axioms": [
+          "sorryAx"
+        ],
+        "logLine": 16
+      },
+      "errors": [
+        {
+          "line": 60,
+          "col": 2,
+          "message": "Tactic `apply` failed: could not unify the conclusion of 'Eq.refl'"
+        }
+      ],
+      "status": "native-rejected"
+    },
+    {
+      "id": "C12NeoRawSigmaParentChainAudit:unrelatedPositive:39",
+      "family": "qualification-controls-excluded",
+      "fixture": true,
+      "diagnostic": false,
+      "decl": "unrelatedPositive",
+      "namespace": "AxiomFiniteNeutralSourceChainFixture",
+      "goal": "theorem _ (a : Nat) : a = a",
+      "action": "verified_chain Nat.succ.inj via Eq.refl",
+      "line": 39,
+      "endLine": 40,
+      "imports": [
+        "import C12NeoRawSigmaAcceptedPrerequisites"
+      ],
+      "sourceBlob": "651225cb0e896c1aeb180c0c68a640056a915455",
+      "logBlob": "ce1df41820e4be8715eaceefa5ce6edcc09166e9",
+      "ref": "003fa3ae5b0a6d972beabea0c876a75c4250cb1d",
+      "path": "evidence/ym-neo-pointwise-200-rawSigma-chain-945/C12NeoRawSigmaParentChainAudit.lean",
+      "logPath": "evidence/ym-neo-pointwise-200-rawSigma-chain-945/C12NeoRawSigmaParentChainAudit.log",
+      "audit": {
+        "qualified": "AxiomFiniteNeutralSourceChainFixture.unrelatedPositive",
+        "axioms": [],
+        "logLine": 16
+      },
+      "errors": [],
+      "status": "native-accepted"
+    },
+    {
+      "id": "C12NeoRawSigmaParentChainAudit:unrelatedNegative:43",
+      "family": "qualification-controls-excluded",
+      "fixture": true,
+      "diagnostic": false,
+      "decl": "unrelatedNegative",
+      "namespace": "AxiomFiniteNeutralSourceChainFixture",
+      "goal": "theorem _ (a b : Nat) : a = b",
+      "action": "verified_chain Nat.succ.inj via Eq.refl",
+      "line": 43,
+      "endLine": 44,
+      "imports": [
+        "import C12NeoRawSigmaAcceptedPrerequisites"
+      ],
+      "sourceBlob": "651225cb0e896c1aeb180c0c68a640056a915455",
+      "logBlob": "ce1df41820e4be8715eaceefa5ce6edcc09166e9",
+      "ref": "003fa3ae5b0a6d972beabea0c876a75c4250cb1d",
+      "path": "evidence/ym-neo-pointwise-200-rawSigma-chain-945/C12NeoRawSigmaParentChainAudit.lean",
+      "logPath": "evidence/ym-neo-pointwise-200-rawSigma-chain-945/C12NeoRawSigmaParentChainAudit.log",
+      "audit": {
+        "qualified": "AxiomFiniteNeutralSourceChainFixture.unrelatedNegative",
+        "axioms": [
+          "sorryAx"
+        ],
+        "logLine": 27
+      },
+      "errors": [
+        {
+          "line": 44,
+          "col": 2,
+          "message": "Tactic `apply` failed: could not unify the conclusion of 'Eq.refl'"
+        }
+      ],
+      "status": "native-rejected"
+    },
+    {
+      "id": "C04NeoVerifiedBoundProjectionAudit:positive:70",
+      "family": "qualification-controls-excluded",
+      "fixture": true,
+      "diagnostic": false,
+      "decl": "positive",
+      "namespace": "AxiomNativeProjectionFixture",
+      "goal": "theorem _ (p q : Prop) (hp : p) (hq : q) : q",
+      "action": "verified_project_right And.intro",
+      "line": 70,
+      "endLine": 71,
+      "imports": [
+        "import C04NeoKernelContinuityContext"
+      ],
+      "sourceBlob": "7f94b2abf5e9e6859f6c205c92a0633cb9a4a60c",
+      "logBlob": "6551582423b69240c433d3dc8e9d263aa81fbdd5",
+      "ref": "09701f30e6ba1ef71890ffae812f328e5567d2c0",
+      "path": "evidence/ym-neo-finite-trim-canonical-945plus7/C04NeoVerifiedBoundProjectionAudit.lean",
+      "logPath": "evidence/ym-neo-finite-trim-canonical-945plus7/C04NeoVerifiedBoundProjectionAudit.log",
+      "audit": {
+        "qualified": "AxiomNativeProjectionFixture.positive",
+        "axioms": [
+          "sorryAx"
+        ],
+        "logLine": 30
+      },
+      "errors": [
+        {
+          "line": 71,
+          "col": 2,
+          "message": "Tactic `assumption` failed: The metavariable below has already been assigned"
+        }
+      ],
+      "status": "native-rejected"
+    },
+    {
+      "id": "C04NeoVerifiedBoundProjectionAudit:negative:74",
+      "family": "qualification-controls-excluded",
+      "fixture": true,
+      "diagnostic": false,
+      "decl": "negative",
+      "namespace": "AxiomNativeProjectionFixture",
+      "goal": "theorem _ (p q : Prop) (hp : p) : q",
+      "action": "verified_project_right And.intro",
+      "line": 74,
+      "endLine": 75,
+      "imports": [
+        "import C04NeoKernelContinuityContext"
+      ],
+      "sourceBlob": "7f94b2abf5e9e6859f6c205c92a0633cb9a4a60c",
+      "logBlob": "6551582423b69240c433d3dc8e9d263aa81fbdd5",
+      "ref": "09701f30e6ba1ef71890ffae812f328e5567d2c0",
+      "path": "evidence/ym-neo-finite-trim-canonical-945plus7/C04NeoVerifiedBoundProjectionAudit.lean",
+      "logPath": "evidence/ym-neo-finite-trim-canonical-945plus7/C04NeoVerifiedBoundProjectionAudit.log",
+      "audit": {
+        "qualified": "AxiomNativeProjectionFixture.negative",
+        "axioms": [
+          "sorryAx"
+        ],
+        "logLine": 37
+      },
+      "errors": [
+        {
+          "line": 75,
+          "col": 2,
+          "message": "Tactic `assumption` failed"
+        }
+      ],
+      "status": "native-rejected"
+    },
+    {
+      "id": "C04NeoVerifiedComposeProjectionToolAudit:positive:100",
+      "family": "qualification-controls-excluded",
+      "fixture": true,
+      "diagnostic": false,
+      "decl": "positive",
+      "namespace": "AxiomNativeCompositionFixture",
+      "goal": "theorem _ : Continuous (fun x : ℝ => x)",
+      "action": "verified_compose Continuous.comp' using continuous_id, continuous_id",
+      "line": 100,
+      "endLine": 101,
+      "imports": [
+        "import C04NeoKernelContinuityContext",
+        "import C03NeoRawExistingRetrieval"
+      ],
+      "sourceBlob": "13747e7b62ed4ba9e04bbcaaea6b906c04837ab1",
+      "logBlob": "e4bdea2f6621630bcff623ee3a2d9e14b4130157",
+      "ref": "09701f30e6ba1ef71890ffae812f328e5567d2c0",
+      "path": "evidence/ym-neo-finite-trim-canonical-945plus7/C04NeoVerifiedComposeProjectionToolAudit.lean",
+      "logPath": "evidence/ym-neo-finite-trim-canonical-945plus7/C04NeoVerifiedComposeProjectionToolAudit.log",
+      "audit": {
+        "qualified": "AxiomNativeCompositionFixture.positive",
+        "axioms": [
+          "propext",
+          "sorryAx",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "logLine": 33
+      },
+      "errors": [
+        {
+          "line": 101,
+          "col": 2,
+          "message": "Application type mismatch: The argument"
+        }
+      ],
+      "status": "native-rejected"
+    },
+    {
+      "id": "C04NeoVerifiedComposeProjectionToolAudit:negative:104",
+      "family": "qualification-controls-excluded",
+      "fixture": true,
+      "diagnostic": false,
+      "decl": "negative",
+      "namespace": "AxiomNativeCompositionFixture",
+      "goal": "theorem _ : False",
+      "action": "verified_compose Continuous.comp' using continuous_id, continuous_id",
+      "line": 104,
+      "endLine": 105,
+      "imports": [
+        "import C04NeoKernelContinuityContext",
+        "import C03NeoRawExistingRetrieval"
+      ],
+      "sourceBlob": "13747e7b62ed4ba9e04bbcaaea6b906c04837ab1",
+      "logBlob": "e4bdea2f6621630bcff623ee3a2d9e14b4130157",
+      "ref": "09701f30e6ba1ef71890ffae812f328e5567d2c0",
+      "path": "evidence/ym-neo-finite-trim-canonical-945plus7/C04NeoVerifiedComposeProjectionToolAudit.lean",
+      "logPath": "evidence/ym-neo-finite-trim-canonical-945plus7/C04NeoVerifiedComposeProjectionToolAudit.log",
+      "audit": {
+        "qualified": "AxiomNativeCompositionFixture.negative",
+        "axioms": [
+          "sorryAx"
+        ],
+        "logLine": 42
+      },
+      "errors": [
+        {
+          "line": 105,
+          "col": 2,
+          "message": "Application type mismatch: The argument"
+        }
+      ],
+      "status": "native-rejected"
+    },
+    {
+      "id": "C04NeoVerifiedComposeProjectionToolAuditExpectedType:positive:104",
+      "family": "qualification-controls-excluded",
+      "fixture": true,
+      "diagnostic": false,
+      "decl": "positive",
+      "namespace": "AxiomNativeCompositionFixture",
+      "goal": "theorem _ : Continuous (fun x : ℝ => x)",
+      "action": "verified_compose Continuous.comp' using continuous_id, continuous_id",
+      "line": 104,
+      "endLine": 105,
+      "imports": [
+        "import C04NeoKernelContinuityContext",
+        "import C03NeoRawExistingRetrieval"
+      ],
+      "sourceBlob": "2bd883f5cd385da9d0aae0c7e4c5daad4fdacf7e",
+      "logBlob": "7ee438103be1b0a61615eeae469c3f518763dd37",
+      "ref": "09701f30e6ba1ef71890ffae812f328e5567d2c0",
+      "path": "evidence/ym-neo-finite-trim-canonical-945plus7/C04NeoVerifiedComposeProjectionToolAuditExpectedType.lean",
+      "logPath": "evidence/ym-neo-finite-trim-canonical-945plus7/C04NeoVerifiedComposeProjectionToolAuditExpectedType.log",
+      "audit": {
+        "qualified": "AxiomNativeCompositionFixture.positive",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "logLine": 47
+      },
+      "errors": [],
+      "status": "native-accepted"
+    },
+    {
+      "id": "C04NeoVerifiedComposeProjectionToolAuditExpectedType:negative:108",
+      "family": "qualification-controls-excluded",
+      "fixture": true,
+      "diagnostic": false,
+      "decl": "negative",
+      "namespace": "AxiomNativeCompositionFixture",
+      "goal": "theorem _ : False",
+      "action": "verified_compose Continuous.comp' using continuous_id, continuous_id",
+      "line": 108,
+      "endLine": 109,
+      "imports": [
+        "import C04NeoKernelContinuityContext",
+        "import C03NeoRawExistingRetrieval"
+      ],
+      "sourceBlob": "2bd883f5cd385da9d0aae0c7e4c5daad4fdacf7e",
+      "logBlob": "7ee438103be1b0a61615eeae469c3f518763dd37",
+      "ref": "09701f30e6ba1ef71890ffae812f328e5567d2c0",
+      "path": "evidence/ym-neo-finite-trim-canonical-945plus7/C04NeoVerifiedComposeProjectionToolAuditExpectedType.lean",
+      "logPath": "evidence/ym-neo-finite-trim-canonical-945plus7/C04NeoVerifiedComposeProjectionToolAuditExpectedType.log",
+      "audit": {
+        "qualified": "AxiomNativeCompositionFixture.negative",
+        "axioms": [
+          "sorryAx"
+        ],
+        "logLine": 54
+      },
+      "errors": [
+        {
+          "line": 109,
+          "col": 42,
+          "message": "typeclass instance problem is stuck"
+        }
+      ],
+      "status": "native-rejected"
+    },
+    {
+      "id": "C12NeoVerifiedClassTrimAudit:positive:67",
+      "family": "qualification-controls-excluded",
+      "fixture": true,
+      "diagnostic": false,
+      "decl": "positive",
+      "namespace": "AxiomNativeClassFixture",
+      "goal": "theorem _ (p : Prop) (hp : p) : Fact p",
+      "action": "verified_class_via Fact.mk",
+      "line": 67,
+      "endLine": 68,
+      "imports": [
+        "import C12NeoMinimalRawSigmaStandaloneBeta",
+        "import Mathlib.MeasureTheory.Measure.Trim"
+      ],
+      "sourceBlob": "07f3bd48a384abb9275143463ba1f8e969c10f01",
+      "logBlob": "8854358d7fd3504e849dc07660c9d8d49962a485",
+      "ref": "09701f30e6ba1ef71890ffae812f328e5567d2c0",
+      "path": "evidence/ym-neo-finite-trim-canonical-945plus7/C12NeoVerifiedClassTrimAudit.lean",
+      "logPath": "evidence/ym-neo-finite-trim-canonical-945plus7/C12NeoVerifiedClassTrimAudit.log",
+      "audit": {
+        "qualified": "AxiomNativeClassFixture.positive",
+        "axioms": [],
+        "logLine": 7
+      },
+      "errors": [],
+      "status": "native-accepted"
+    },
+    {
+      "id": "C12NeoVerifiedClassTrimAudit:negative:71",
+      "family": "qualification-controls-excluded",
+      "fixture": true,
+      "diagnostic": false,
+      "decl": "negative",
+      "namespace": "AxiomNativeClassFixture",
+      "goal": "theorem _ (p q : Prop) (hp : p) : Fact q",
+      "action": "verified_class_via Fact.mk",
+      "line": 71,
+      "endLine": 72,
+      "imports": [
+        "import C12NeoMinimalRawSigmaStandaloneBeta",
+        "import Mathlib.MeasureTheory.Measure.Trim"
+      ],
+      "sourceBlob": "07f3bd48a384abb9275143463ba1f8e969c10f01",
+      "logBlob": "8854358d7fd3504e849dc07660c9d8d49962a485",
+      "ref": "09701f30e6ba1ef71890ffae812f328e5567d2c0",
+      "path": "evidence/ym-neo-finite-trim-canonical-945plus7/C12NeoVerifiedClassTrimAudit.lean",
+      "logPath": "evidence/ym-neo-finite-trim-canonical-945plus7/C12NeoVerifiedClassTrimAudit.log",
+      "audit": {
+        "qualified": "AxiomNativeClassFixture.negative",
+        "axioms": [
+          "sorryAx"
+        ],
+        "logLine": 12
+      },
+      "errors": [
+        {
+          "line": 72,
+          "col": 2,
+          "message": "failed to synthesize"
+        }
+      ],
+      "status": "native-rejected"
+    },
+    {
+      "id": "C12NeoFiniteSigmaValidRawSigmaAuditStrictV3:positive:77",
+      "family": "qualification-controls-excluded",
+      "fixture": true,
+      "diagnostic": false,
+      "decl": "positive",
+      "namespace": "AxiomNativeExistsFixture",
+      "goal": "theorem _ (n : Nat) : ∃ h : 0 ≤ n, True",
+      "action": "verified_exists Nat.zero_le via True.intro",
+      "line": 77,
+      "endLine": 78,
+      "imports": [
+        "import C12NeoFiniteTrimAcceptedPrerequisites"
+      ],
+      "sourceBlob": "14be1a61a11a3eb59d7eb4e932289730c082dc07",
+      "logBlob": "17b2d276862989f1de312616c0019cafa032deaf",
+      "ref": "09701f30e6ba1ef71890ffae812f328e5567d2c0",
+      "path": "evidence/ym-neo-finite-trim-canonical-945plus7/C12NeoFiniteSigmaValidRawSigmaAuditStrictV3.lean",
+      "logPath": "evidence/ym-neo-finite-trim-canonical-945plus7/C12NeoFiniteSigmaValidRawSigmaAuditStrictV3.log",
+      "audit": {
+        "qualified": "AxiomNativeExistsFixture.positive",
+        "axioms": [],
+        "logLine": 12
+      },
+      "errors": [],
+      "status": "native-accepted"
+    },
+    {
+      "id": "C12NeoFiniteSigmaValidRawSigmaAuditStrictV3:negative:81",
+      "family": "qualification-controls-excluded",
+      "fixture": true,
+      "diagnostic": false,
+      "decl": "negative",
+      "namespace": "AxiomNativeExistsFixture",
+      "goal": "theorem _ (n : Nat) : ∃ h : 0 ≤ n, False",
+      "action": "verified_exists Nat.zero_le via True.intro",
+      "line": 81,
+      "endLine": 82,
+      "imports": [
+        "import C12NeoFiniteTrimAcceptedPrerequisites"
+      ],
+      "sourceBlob": "14be1a61a11a3eb59d7eb4e932289730c082dc07",
+      "logBlob": "17b2d276862989f1de312616c0019cafa032deaf",
+      "ref": "09701f30e6ba1ef71890ffae812f328e5567d2c0",
+      "path": "evidence/ym-neo-finite-trim-canonical-945plus7/C12NeoFiniteSigmaValidRawSigmaAuditStrictV3.lean",
+      "logPath": "evidence/ym-neo-finite-trim-canonical-945plus7/C12NeoFiniteSigmaValidRawSigmaAuditStrictV3.log",
+      "audit": {
+        "qualified": "AxiomNativeExistsFixture.negative",
+        "axioms": [
+          "sorryAx"
+        ],
+        "logLine": 14
+      },
+      "errors": [
+        {
+          "line": 82,
+          "col": 2,
+          "message": "verified_exists: dependent proof mismatch"
+        }
+      ],
+      "status": "native-rejected"
+    },
+    {
+      "id": "C12NeoSourceEnergyStructuralAudit:positive:87",
+      "family": "qualification-controls-excluded",
+      "fixture": true,
+      "diagnostic": false,
+      "decl": "positive",
+      "namespace": "AxiomNativeTwoPremiseFixture",
+      "goal": "theorem _ : Continuous (fun x : ℝ => x + x)",
+      "action": "verified_two_premises Continuous.add using continuous_id, continuous_id",
+      "line": 87,
+      "endLine": 88,
+      "imports": [
+        "import C12NeoSourceEnergyPrerequisites",
+        "import Lean.Meta.Tactic.LibrarySearch"
+      ],
+      "sourceBlob": "64f3659238f7e95734026f721a3f5e95436964b7",
+      "logBlob": "d84e1faea1fac24f0707f9890140e8570b2b35ac",
+      "ref": "6b3dd87d97c6f2b4848081e4b06f7b3acd1b07d7",
+      "path": "evidence/ym-neo-preferred-source-canonical-945plus17/C12NeoSourceEnergyStructuralAudit.lean",
+      "logPath": "evidence/ym-neo-preferred-source-canonical-945plus17/C12NeoSourceEnergyStructuralAudit.log",
+      "audit": {
+        "qualified": "AxiomNativeTwoPremiseFixture.positive",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "logLine": 42
+      },
+      "errors": [],
+      "status": "native-accepted"
+    },
+    {
+      "id": "C12NeoSourceEnergyStructuralAudit:negative:91",
+      "family": "qualification-controls-excluded",
+      "fixture": true,
+      "diagnostic": false,
+      "decl": "negative",
+      "namespace": "AxiomNativeTwoPremiseFixture",
+      "goal": "theorem _ : False",
+      "action": "verified_two_premises Continuous.add using continuous_id, continuous_id",
+      "line": 91,
+      "endLine": 92,
+      "imports": [
+        "import C12NeoSourceEnergyPrerequisites",
+        "import Lean.Meta.Tactic.LibrarySearch"
+      ],
+      "sourceBlob": "64f3659238f7e95734026f721a3f5e95436964b7",
+      "logBlob": "d84e1faea1fac24f0707f9890140e8570b2b35ac",
+      "ref": "6b3dd87d97c6f2b4848081e4b06f7b3acd1b07d7",
+      "path": "evidence/ym-neo-preferred-source-canonical-945plus17/C12NeoSourceEnergyStructuralAudit.lean",
+      "logPath": "evidence/ym-neo-preferred-source-canonical-945plus17/C12NeoSourceEnergyStructuralAudit.log",
+      "audit": {
+        "qualified": "AxiomNativeTwoPremiseFixture.negative",
+        "axioms": [
+          "sorryAx"
+        ],
+        "logLine": 53
+      },
+      "errors": [
+        {
+          "line": 92,
+          "col": 2,
+          "message": "Tactic `apply` failed: could not unify the conclusion of 'Continuous.add'"
+        }
+      ],
+      "status": "native-rejected"
+    },
+    {
+      "id": "C12NeoPreferredExpIntegrableAudit:positive:105",
+      "family": "qualification-controls-excluded",
+      "fixture": true,
+      "diagnostic": false,
+      "decl": "positive",
+      "namespace": "AxiomNativeInstanceTwoFixture",
+      "goal": "theorem _ (p : Prop) (hp : p) : p ∧ True",
+      "action": "verified_two_under_class Fact.mk apply And.intro using Fact.out, True.intro",
+      "line": 105,
+      "endLine": 106,
+      "imports": [
+        "import C12NeoPreferredTraceNextAccepted",
+        "import Mathlib.MeasureTheory.Function.LocallyIntegrable"
+      ],
+      "sourceBlob": "3aa28ce74af3bad5661d8facb6ca80fe26c2fc39",
+      "logBlob": "bbf66b13af391f9d8e69491669caab3f64aa28be",
+      "ref": "6b3dd87d97c6f2b4848081e4b06f7b3acd1b07d7",
+      "path": "evidence/ym-neo-preferred-source-canonical-945plus17/C12NeoPreferredExpIntegrableAudit.lean",
+      "logPath": "evidence/ym-neo-preferred-source-canonical-945plus17/C12NeoPreferredExpIntegrableAudit.log",
+      "audit": {
+        "qualified": "AxiomNativeInstanceTwoFixture.positive",
+        "axioms": [],
+        "logLine": 524
+      },
+      "errors": [],
+      "status": "native-accepted"
+    },
+    {
+      "id": "C12NeoPreferredExpIntegrableAudit:negative:109",
+      "family": "qualification-controls-excluded",
+      "fixture": true,
+      "diagnostic": false,
+      "decl": "negative",
+      "namespace": "AxiomNativeInstanceTwoFixture",
+      "goal": "theorem _ (p q : Prop) (hp : p) : q ∧ True",
+      "action": "verified_two_under_class Fact.mk apply And.intro using Fact.out, True.intro",
+      "line": 109,
+      "endLine": 110,
+      "imports": [
+        "import C12NeoPreferredTraceNextAccepted",
+        "import Mathlib.MeasureTheory.Function.LocallyIntegrable"
+      ],
+      "sourceBlob": "3aa28ce74af3bad5661d8facb6ca80fe26c2fc39",
+      "logBlob": "bbf66b13af391f9d8e69491669caab3f64aa28be",
+      "ref": "6b3dd87d97c6f2b4848081e4b06f7b3acd1b07d7",
+      "path": "evidence/ym-neo-preferred-source-canonical-945plus17/C12NeoPreferredExpIntegrableAudit.lean",
+      "logPath": "evidence/ym-neo-preferred-source-canonical-945plus17/C12NeoPreferredExpIntegrableAudit.log",
+      "audit": {
+        "qualified": "AxiomNativeInstanceTwoFixture.negative",
+        "axioms": [
+          "sorryAx"
+        ],
+        "logLine": 529
+      },
+      "errors": [
+        {
+          "line": 110,
+          "col": 2,
+          "message": "failed to synthesize"
+        }
+      ],
+      "status": "native-rejected"
+    },
+    {
+      "id": "C12NeoComponentEnergyFixedSumQualified:positive:72",
+      "family": "qualification-controls-excluded",
+      "fixture": true,
+      "diagnostic": false,
+      "decl": "positive",
+      "namespace": "AxiomFixedSumCaseFixture",
+      "goal": "theorem _ : Continuous (fun a : ℝ => ∑ i : Fin 2, if i = 0 then a else 0)",
+      "action": "verified_fixed_sum_cases continuous_finsetSum count 1 using continuous_id, continuous_const",
+      "line": 72,
+      "endLine": 73,
+      "imports": [
+        "import C12NeoPreferredProofBoundsAccepted",
+        "import Mathlib.Tactic.SplitIfs"
+      ],
+      "sourceBlob": "c2e528055a4abb4b42dde994a441dc41643a2916",
+      "logBlob": "104da54e9d7c1416862a24ebbc4084515d915bd7",
+      "ref": "fa8a453d2fc4b60eebed9679005cd04230125d95",
+      "path": "evidence/ym-neo-energy-fiber-canonical-945plus23/C12NeoComponentEnergyFixedSumQualified.lean",
+      "logPath": "evidence/ym-neo-energy-fiber-canonical-945plus23/C12NeoComponentEnergyFixedSumQualified.log",
+      "audit": {
+        "qualified": "AxiomFixedSumCaseFixture.positive",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "logLine": 20
+      },
+      "errors": [],
+      "status": "native-accepted"
+    },
+    {
+      "id": "C12NeoComponentEnergyFixedSumQualified:negative:76",
+      "family": "qualification-controls-excluded",
+      "fixture": true,
+      "diagnostic": false,
+      "decl": "negative",
+      "namespace": "AxiomFixedSumCaseFixture",
+      "goal": "theorem _ : False",
+      "action": "verified_fixed_sum_cases continuous_finsetSum count 1 using continuous_id, continuous_const",
+      "line": 76,
+      "endLine": 77,
+      "imports": [
+        "import C12NeoPreferredProofBoundsAccepted",
+        "import Mathlib.Tactic.SplitIfs"
+      ],
+      "sourceBlob": "c2e528055a4abb4b42dde994a441dc41643a2916",
+      "logBlob": "104da54e9d7c1416862a24ebbc4084515d915bd7",
+      "ref": "fa8a453d2fc4b60eebed9679005cd04230125d95",
+      "path": "evidence/ym-neo-energy-fiber-canonical-945plus23/C12NeoComponentEnergyFixedSumQualified.lean",
+      "logPath": "evidence/ym-neo-energy-fiber-canonical-945plus23/C12NeoComponentEnergyFixedSumQualified.log",
+      "audit": {
+        "qualified": "AxiomFixedSumCaseFixture.negative",
+        "axioms": [
+          "sorryAx"
+        ],
+        "logLine": 32
+      },
+      "errors": [
+        {
+          "line": 77,
+          "col": 2,
+          "message": "Tactic `apply` failed: could not unify the conclusion of 'continuous_finsetSum'"
+        }
+      ],
+      "status": "native-rejected"
+    },
+    {
+      "id": "C12NeoComponentEnergyFixedSumQualifiedDiagnostic:positive:74",
+      "family": "qualification-controls-excluded",
+      "fixture": true,
+      "diagnostic": false,
+      "decl": "positive",
+      "namespace": "AxiomFixedSumCaseFixture",
+      "goal": "theorem _ : Continuous (fun a : ℝ => ∑ i : Fin 2, if i = 0 then a else 0)",
+      "action": "verified_fixed_sum_cases continuous_finsetSum count 1 using continuous_id, continuous_const",
+      "line": 74,
+      "endLine": 75,
+      "imports": [
+        "import C12NeoPreferredProofBoundsAccepted",
+        "import Mathlib.Tactic.SplitIfs"
+      ],
+      "sourceBlob": "e0bb9b7e90ab40af34633e17b24e6b54bd030675",
+      "logBlob": "cd0791cf66f669c23a4f924cb13611049dc11ad6",
+      "ref": "fa8a453d2fc4b60eebed9679005cd04230125d95",
+      "path": "evidence/ym-neo-energy-fiber-canonical-945plus23/C12NeoComponentEnergyFixedSumQualifiedDiagnostic.lean",
+      "logPath": "evidence/ym-neo-energy-fiber-canonical-945plus23/C12NeoComponentEnergyFixedSumQualifiedDiagnostic.log",
+      "audit": {
+        "qualified": "AxiomFixedSumCaseFixture.positive",
+        "axioms": [
+          "propext",
+          "sorryAx",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "logLine": 11
+      },
+      "errors": [
+        {
+          "line": 75,
+          "col": 2,
+          "message": "Tactic `«tacticVerified_fixed_sum_cases_Count_Using_,_»` has not been implemented"
+        }
+      ],
+      "status": "native-rejected"
+    },
+    {
+      "id": "C12NeoComponentEnergyFixedSumQualifiedDiagnostic:negative:78",
+      "family": "qualification-controls-excluded",
+      "fixture": true,
+      "diagnostic": false,
+      "decl": "negative",
+      "namespace": "AxiomFixedSumCaseFixture",
+      "goal": "theorem _ : False",
+      "action": "verified_fixed_sum_cases continuous_finsetSum count 1 using continuous_id, continuous_const",
+      "line": 78,
+      "endLine": 79,
+      "imports": [
+        "import C12NeoPreferredProofBoundsAccepted",
+        "import Mathlib.Tactic.SplitIfs"
+      ],
+      "sourceBlob": "e0bb9b7e90ab40af34633e17b24e6b54bd030675",
+      "logBlob": "cd0791cf66f669c23a4f924cb13611049dc11ad6",
+      "ref": "fa8a453d2fc4b60eebed9679005cd04230125d95",
+      "path": "evidence/ym-neo-energy-fiber-canonical-945plus23/C12NeoComponentEnergyFixedSumQualifiedDiagnostic.lean",
+      "logPath": "evidence/ym-neo-energy-fiber-canonical-945plus23/C12NeoComponentEnergyFixedSumQualifiedDiagnostic.log",
+      "audit": {
+        "qualified": "AxiomFixedSumCaseFixture.negative",
+        "axioms": [
+          "sorryAx"
+        ],
+        "logLine": 13
+      },
+      "errors": [
+        {
+          "line": 79,
+          "col": 2,
+          "message": "Tactic `«tacticVerified_fixed_sum_cases_Count_Using_,_»` has not been implemented"
+        }
+      ],
+      "status": "native-rejected"
+    },
+    {
+      "id": "C12NeoComponentEnergyFixedSumQualifiedDiagnostic2:positive:74",
+      "family": "qualification-controls-excluded",
+      "fixture": true,
+      "diagnostic": false,
+      "decl": "positive",
+      "namespace": "AxiomFixedSumCaseFixture",
+      "goal": "theorem _ : Continuous (fun a : ℝ => ∑ i : Fin 2, if i = 0 then a else 0)",
+      "action": "verified_fixed_sum_cases continuous_finsetSum count 1 using continuous_id, continuous_const",
+      "line": 74,
+      "endLine": 75,
+      "imports": [
+        "import C12NeoPreferredProofBoundsAccepted",
+        "import Mathlib.Tactic.SplitIfs"
+      ],
+      "sourceBlob": "a8d472c6a39d0b77cb34a76e4723df1203583392",
+      "logBlob": "aa11c7634a91628919bba7bbbb3289165d253581",
+      "ref": "fa8a453d2fc4b60eebed9679005cd04230125d95",
+      "path": "evidence/ym-neo-energy-fiber-canonical-945plus23/C12NeoComponentEnergyFixedSumQualifiedDiagnostic2.lean",
+      "logPath": "evidence/ym-neo-energy-fiber-canonical-945plus23/C12NeoComponentEnergyFixedSumQualifiedDiagnostic2.log",
+      "audit": {
+        "qualified": "AxiomFixedSumCaseFixture.positive",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "logLine": 60
+      },
+      "errors": [],
+      "status": "native-accepted"
+    },
+    {
+      "id": "C12NeoComponentEnergyFixedSumQualifiedDiagnostic2:negative:78",
+      "family": "qualification-controls-excluded",
+      "fixture": true,
+      "diagnostic": false,
+      "decl": "negative",
+      "namespace": "AxiomFixedSumCaseFixture",
+      "goal": "theorem _ : False",
+      "action": "verified_fixed_sum_cases continuous_finsetSum count 1 using continuous_id, continuous_const",
+      "line": 78,
+      "endLine": 79,
+      "imports": [
+        "import C12NeoPreferredProofBoundsAccepted",
+        "import Mathlib.Tactic.SplitIfs"
+      ],
+      "sourceBlob": "a8d472c6a39d0b77cb34a76e4723df1203583392",
+      "logBlob": "aa11c7634a91628919bba7bbbb3289165d253581",
+      "ref": "fa8a453d2fc4b60eebed9679005cd04230125d95",
+      "path": "evidence/ym-neo-energy-fiber-canonical-945plus23/C12NeoComponentEnergyFixedSumQualifiedDiagnostic2.lean",
+      "logPath": "evidence/ym-neo-energy-fiber-canonical-945plus23/C12NeoComponentEnergyFixedSumQualifiedDiagnostic2.log",
+      "audit": {
+        "qualified": "AxiomFixedSumCaseFixture.negative",
+        "axioms": [
+          "sorryAx"
+        ],
+        "logLine": 72
+      },
+      "errors": [
+        {
+          "line": 79,
+          "col": 2,
+          "message": "Tactic `apply` failed: could not unify the conclusion of 'continuous_finsetSum'"
+        }
+      ],
+      "status": "native-rejected"
+    },
+    {
+      "id": "C12NeoComponentEnergyFixedSumQualifiedExact:positive:74",
+      "family": "qualification-controls-excluded",
+      "fixture": true,
+      "diagnostic": false,
+      "decl": "positive",
+      "namespace": "AxiomFixedSumCaseFixture",
+      "goal": "theorem _ : Continuous (fun a : ℝ => ∑ i : Fin 2, if i = 0 then a else 0)",
+      "action": "verified_fixed_sum_cases continuous_finsetSum count 1 using continuous_id, continuous_const",
+      "line": 74,
+      "endLine": 75,
+      "imports": [
+        "import C12NeoPreferredProofBoundsAccepted",
+        "import Mathlib.Tactic.SplitIfs"
+      ],
+      "sourceBlob": "f186387d66b06234720a1f06bfcae3a4bec6e505",
+      "logBlob": "d886214df5e7a9e54173b375dee6c11cd85a3cbb",
+      "ref": "fa8a453d2fc4b60eebed9679005cd04230125d95",
+      "path": "evidence/ym-neo-energy-fiber-canonical-945plus23/C12NeoComponentEnergyFixedSumQualifiedExact.lean",
+      "logPath": "evidence/ym-neo-energy-fiber-canonical-945plus23/C12NeoComponentEnergyFixedSumQualifiedExact.log",
+      "audit": {
+        "qualified": "AxiomFixedSumCaseFixture.positive",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "logLine": 61
+      },
+      "errors": [],
+      "status": "native-accepted"
+    },
+    {
+      "id": "C12NeoComponentEnergyFixedSumQualifiedExact:negative:78",
+      "family": "qualification-controls-excluded",
+      "fixture": true,
+      "diagnostic": false,
+      "decl": "negative",
+      "namespace": "AxiomFixedSumCaseFixture",
+      "goal": "theorem _ : False",
+      "action": "verified_fixed_sum_cases continuous_finsetSum count 1 using continuous_id, continuous_const",
+      "line": 78,
+      "endLine": 79,
+      "imports": [
+        "import C12NeoPreferredProofBoundsAccepted",
+        "import Mathlib.Tactic.SplitIfs"
+      ],
+      "sourceBlob": "f186387d66b06234720a1f06bfcae3a4bec6e505",
+      "logBlob": "d886214df5e7a9e54173b375dee6c11cd85a3cbb",
+      "ref": "fa8a453d2fc4b60eebed9679005cd04230125d95",
+      "path": "evidence/ym-neo-energy-fiber-canonical-945plus23/C12NeoComponentEnergyFixedSumQualifiedExact.lean",
+      "logPath": "evidence/ym-neo-energy-fiber-canonical-945plus23/C12NeoComponentEnergyFixedSumQualifiedExact.log",
+      "audit": {
+        "qualified": "AxiomFixedSumCaseFixture.negative",
+        "axioms": [
+          "sorryAx"
+        ],
+        "logLine": 73
+      },
+      "errors": [
+        {
+          "line": 79,
+          "col": 2,
+          "message": "Tactic `apply` failed: could not unify the conclusion of 'continuous_finsetSum'"
+        }
+      ],
+      "status": "native-rejected"
+    },
+    {
+      "id": "C12NeoComponentEnergyFiberClassRuleAudit:positive:207",
+      "family": "qualification-controls-excluded",
+      "fixture": true,
+      "diagnostic": false,
+      "decl": "positive",
+      "namespace": "AxiomNativeClassRuleFixture",
+      "goal": "theorem _ (p : Prop) (hp : p) : p",
+      "action": "verified_class_rule_via Fact.out using Fact.mk",
+      "line": 207,
+      "endLine": 208,
+      "imports": [
+        "import C12NeoPreferredProofBoundsAccepted",
+        "import Mathlib.Tactic.SplitIfs"
+      ],
+      "sourceBlob": "5a04a01813e8b2b908a3b6899243a3ff60a2bd21",
+      "logBlob": "57af017efe67c4e84aa018d5faa8bb1a53c6d7ba",
+      "ref": "fa8a453d2fc4b60eebed9679005cd04230125d95",
+      "path": "evidence/ym-neo-energy-fiber-canonical-945plus23/C12NeoComponentEnergyFiberClassRuleAudit.lean",
+      "logPath": "evidence/ym-neo-energy-fiber-canonical-945plus23/C12NeoComponentEnergyFiberClassRuleAudit.log",
+      "audit": {
+        "qualified": "AxiomNativeClassRuleFixture.positive",
+        "axioms": [],
+        "logLine": 117
+      },
+      "errors": [],
+      "status": "native-accepted"
+    },
+    {
+      "id": "C12NeoComponentEnergyFiberClassRuleAudit:negative:213",
+      "family": "qualification-controls-excluded",
+      "fixture": true,
+      "diagnostic": false,
+      "decl": "negative",
+      "namespace": "AxiomNativeClassRuleFixture",
+      "goal": "theorem _ (p q : Prop) (hp : p) : q",
+      "action": "verified_class_rule_via Fact.out using Fact.mk",
+      "line": 213,
+      "endLine": 214,
+      "imports": [
+        "import C12NeoPreferredProofBoundsAccepted",
+        "import Mathlib.Tactic.SplitIfs"
+      ],
+      "sourceBlob": "5a04a01813e8b2b908a3b6899243a3ff60a2bd21",
+      "logBlob": "57af017efe67c4e84aa018d5faa8bb1a53c6d7ba",
+      "ref": "fa8a453d2fc4b60eebed9679005cd04230125d95",
+      "path": "evidence/ym-neo-energy-fiber-canonical-945plus23/C12NeoComponentEnergyFiberClassRuleAudit.lean",
+      "logPath": "evidence/ym-neo-energy-fiber-canonical-945plus23/C12NeoComponentEnergyFiberClassRuleAudit.log",
+      "audit": {
+        "qualified": "AxiomNativeClassRuleFixture.negative",
+        "axioms": [
+          "sorryAx"
+        ],
+        "logLine": 118
+      },
+      "errors": [
+        {
+          "line": 214,
+          "col": 2,
+          "message": "failed to synthesize"
+        }
+      ],
+      "status": "native-rejected"
+    }
+  ],
+  "diagnostics": [
+    {
+      "id": "C12NeoSourceEnergyStructuralAudit:preferredTrace_abs_le_one:76",
+      "family": "C12-preferred-source-trace",
+      "fixture": false,
+      "diagnostic": true,
+      "decl": "preferredTrace_abs_le_one",
+      "namespace": "AxiomFiniteNeutralSourceTyping",
+      "goal": "theorem _ (k : Fin 3 → Nat) (t : Nat) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d ≠ e) (u : Config k t) : |preferredTrace k t x d e hde u| ≤ (1 : ℝ)",
+      "action": "inspect_retained_iff_mpr abs_le",
+      "line": 76,
+      "endLine": 77,
+      "imports": [
+        "import C12NeoSourceEnergyPrerequisites",
+        "import Lean.Meta.Tactic.LibrarySearch"
+      ],
+      "sourceBlob": "64f3659238f7e95734026f721a3f5e95436964b7",
+      "logBlob": "d84e1faea1fac24f0707f9890140e8570b2b35ac",
+      "ref": "6b3dd87d97c6f2b4848081e4b06f7b3acd1b07d7",
+      "path": "evidence/ym-neo-preferred-source-canonical-945plus17/C12NeoSourceEnergyStructuralAudit.lean",
+      "logPath": "evidence/ym-neo-preferred-source-canonical-945plus17/C12NeoSourceEnergyStructuralAudit.log",
+      "audit": {
+        "qualified": "AxiomFiniteNeutralSourceTyping.preferredTrace_abs_le_one",
+        "axioms": [
+          "propext",
+          "sorryAx",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "logLine": 20
+      },
+      "errors": [
+        {
+          "line": 77,
+          "col": 2,
+          "message": "diagnostic only: 1 residual goals, rollback"
+        }
+      ],
+      "status": "diagnostic-only"
+    },
+    {
+      "id": "C12NeoSourceEnergyStructuralAudit:componentEnergy_continuous:80",
+      "family": "C12-retained-component-energy",
+      "fixture": false,
+      "diagnostic": true,
+      "decl": "componentEnergy_continuous",
+      "namespace": "AxiomFiniteNeutralSourceTyping",
+      "goal": "theorem _ (k : Fin 3 → Nat) (t : Nat) (m : Masks k t) : Continuous (componentEnergy k t m)",
+      "action": "inspect_retained continuous_finsetSum",
+      "line": 80,
+      "endLine": 81,
+      "imports": [
+        "import C12NeoSourceEnergyPrerequisites",
+        "import Lean.Meta.Tactic.LibrarySearch"
+      ],
+      "sourceBlob": "64f3659238f7e95734026f721a3f5e95436964b7",
+      "logBlob": "d84e1faea1fac24f0707f9890140e8570b2b35ac",
+      "ref": "6b3dd87d97c6f2b4848081e4b06f7b3acd1b07d7",
+      "path": "evidence/ym-neo-preferred-source-canonical-945plus17/C12NeoSourceEnergyStructuralAudit.lean",
+      "logPath": "evidence/ym-neo-preferred-source-canonical-945plus17/C12NeoSourceEnergyStructuralAudit.log",
+      "audit": {
+        "qualified": "AxiomFiniteNeutralSourceTyping.componentEnergy_continuous",
+        "axioms": [
+          "propext",
+          "sorryAx",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "logLine": 38
+      },
+      "errors": [
+        {
+          "line": 81,
+          "col": 2,
+          "message": "diagnostic only: 1 residual goals, rollback"
+        }
+      ],
+      "status": "diagnostic-only"
+    },
+    {
+      "id": "C12NeoPreferredProofSerializationAndBoundsAudit:preferredTrace_defect_bounds_top:96",
+      "family": "C12-preferred-source-trace",
+      "fixture": false,
+      "diagnostic": false,
+      "decl": "preferredTrace_defect_bounds_top",
+      "namespace": "AxiomFiniteNeutralSourceTyping",
+      "goal": "theorem _ (k : Fin 3 → Nat) (t : Nat) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d ≠ e) (u : Config k t) : 0 ≤ finitePlaquetteDefect k t u x d e hde ∧ finitePlaquetteDefect k t u x d e hde ≤ 2",
+      "action": "grind [su2_trace_defect_bounded, finitePlaquetteDefect]",
+      "line": 96,
+      "endLine": 97,
+      "imports": [
+        "import C12NeoPreferredExpIntegrabilityAccepted",
+        "import Lean.Meta.Tactic.LibrarySearch"
+      ],
+      "sourceBlob": "9aafda4953c200ee34827c2782c7bab91da240bb",
+      "logBlob": "f338910182993ca5476e93f877084d54b3414bbb",
+      "ref": "6b3dd87d97c6f2b4848081e4b06f7b3acd1b07d7",
+      "path": "evidence/ym-neo-preferred-source-canonical-945plus17/C12NeoPreferredProofSerializationAndBoundsAudit.lean",
+      "logPath": "evidence/ym-neo-preferred-source-canonical-945plus17/C12NeoPreferredProofSerializationAndBoundsAudit.log",
+      "errors": [],
+      "status": "unknown-no-audit"
+    },
+    {
+      "id": "C12NeoComponentEnergyAtomicDiagnostic:componentEnergy_continuous_atomicDiagnostic:36",
+      "family": "C12-retained-component-energy",
+      "fixture": false,
+      "diagnostic": true,
+      "decl": "componentEnergy_continuous_atomicDiagnostic",
+      "namespace": "AxiomFiniteNeutralSourceTyping",
+      "goal": "theorem _ (k : Fin 3 → Nat) (t : Nat) (m : Masks k t) : Continuous (componentEnergy k t m)",
+      "action": "inspect_repeated_sum continuous_finsetSum count 3",
+      "line": 36,
+      "endLine": 37,
+      "imports": [
+        "import C12NeoPreferredProofBoundsAccepted"
+      ],
+      "sourceBlob": "41ab0d22c1c0b3653ea5c81635fb74721df856a5",
+      "logBlob": "bea826e6949b69801e96cc096d0a095236a81e08",
+      "ref": "fa8a453d2fc4b60eebed9679005cd04230125d95",
+      "path": "evidence/ym-neo-energy-fiber-canonical-945plus23/C12NeoComponentEnergyAtomicDiagnostic.lean",
+      "logPath": "evidence/ym-neo-energy-fiber-canonical-945plus23/C12NeoComponentEnergyAtomicDiagnostic.log",
+      "audit": {
+        "qualified": "AxiomFiniteNeutralSourceTyping.componentEnergy_continuous_atomicDiagnostic",
+        "axioms": [
+          "propext",
+          "sorryAx",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "logLine": 20
+      },
+      "errors": [
+        {
+          "line": 37,
+          "col": 2,
+          "message": "diagnostic only; rollback; native residual:"
+        }
+      ],
+      "status": "diagnostic-only"
+    },
+    {
+      "id": "C12NeoComponentEnergyFixedCaseDiagnostic:componentEnergy_continuous_atomicDiagnostic:41",
+      "family": "C12-retained-component-energy",
+      "fixture": false,
+      "diagnostic": true,
+      "decl": "componentEnergy_continuous_atomicDiagnostic",
+      "namespace": "AxiomFiniteNeutralSourceTyping",
+      "goal": "theorem _ (k : Fin 3 → Nat) (t : Nat) (m : Masks k t) : Continuous (componentEnergy k t m)",
+      "action": "inspect_repeated_sum continuous_finsetSum count 3",
+      "line": 41,
+      "endLine": 42,
+      "imports": [
+        "import C12NeoPreferredProofBoundsAccepted",
+        "import Mathlib.Tactic.SplitIfs"
+      ],
+      "sourceBlob": "b954e0f90faaff4fa2ec9c9e3f6a9f3c9caf88c7",
+      "logBlob": "2b32ea7746e20cb4bd719824865e133f329354a3",
+      "ref": "fa8a453d2fc4b60eebed9679005cd04230125d95",
+      "path": "evidence/ym-neo-energy-fiber-canonical-945plus23/C12NeoComponentEnergyFixedCaseDiagnostic.lean",
+      "logPath": "evidence/ym-neo-energy-fiber-canonical-945plus23/C12NeoComponentEnergyFixedCaseDiagnostic.log",
+      "audit": {
+        "qualified": "AxiomFiniteNeutralSourceTyping.componentEnergy_continuous_atomicDiagnostic",
+        "axioms": [
+          "propext",
+          "sorryAx",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "logLine": 31
+      },
+      "errors": [
+        {
+          "line": 42,
+          "col": 2,
+          "message": "diagnostic only; rollback; 2 native residuals:"
+        }
+      ],
+      "status": "diagnostic-only"
+    }
+  ]
+}

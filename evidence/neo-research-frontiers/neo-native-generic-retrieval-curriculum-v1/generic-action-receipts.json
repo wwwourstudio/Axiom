@@ -1,0 +1,2328 @@
+{
+  "pairs": [
+    {
+      "key": "[\"theorem _ (k : Fin 3 → Nat) (t : Nat) (E : Finset (FiniteRawLink k t)) (l : {l // l ∈ E}) : Measurable (fun u : Config k t => u l.1)\",\"verified_premise measurable_pi_apply\"]",
+      "goal": "theorem _ (k : Fin 3 → Nat) (t : Nat) (E : Finset (FiniteRawLink k t)) (l : {l // l ∈ E}) : Measurable (fun u : Config k t => u l.1)",
+      "action": "verified_premise measurable_pi_apply",
+      "family": "C12-raw-measure-trim",
+      "splitGroup": "C12-dependency-chain",
+      "label": "native-accepted",
+      "receipts": [
+        "C12NeoRawRestrictIffRetrievalAuditSyntaxOnly:rawRestrict_coordinate_measurable:12",
+        "C12NeoRawSigmaAcceptedPrerequisites:rawRestrict_coordinate_measurable:12"
+      ]
+    },
+    {
+      "key": "[\"theorem _ (k : Fin 3 → Nat) (t : Nat) (E : Finset (FiniteRawLink k t)) : Measurable (fun u : Config k t => fun l : {l // l ∈ E} => u l.1)\",\"verified_iff_mpr measurable_pi_iff via AxiomFiniteNeutralSourceTyping.rawRestrict_coordinate_measurable\"]",
+      "goal": "theorem _ (k : Fin 3 → Nat) (t : Nat) (E : Finset (FiniteRawLink k t)) : Measurable (fun u : Config k t => fun l : {l // l ∈ E} => u l.1)",
+      "action": "verified_iff_mpr measurable_pi_iff via AxiomFiniteNeutralSourceTyping.rawRestrict_coordinate_measurable",
+      "family": "C12-raw-measure-trim",
+      "splitGroup": "C12-dependency-chain",
+      "label": "native-accepted",
+      "receipts": [
+        "C12NeoRawRestrictIffRetrievalAuditSyntaxOnly:rawRestrict_measurable:48",
+        "C12NeoRawSigmaAcceptedPrerequisites:rawRestrict_measurable:48"
+      ]
+    },
+    {
+      "key": "[\"theorem _ (k : Fin 3 → Nat) (t : Nat) (E : Finset (FiniteRawLink k t)) : rawSigma k t E ≤ (inferInstance : MeasurableSpace (Config k t))\",\"verified_chain AxiomFiniteNeutralSourceTyping.rawSigma_le_of_rawRestrict_measurable via AxiomFiniteNeutralSourceTyping.rawRestrict_measurable\"]",
+      "goal": "theorem _ (k : Fin 3 → Nat) (t : Nat) (E : Finset (FiniteRawLink k t)) : rawSigma k t E ≤ (inferInstance : MeasurableSpace (Config k t))",
+      "action": "verified_chain AxiomFiniteNeutralSourceTyping.rawSigma_le_of_rawRestrict_measurable via AxiomFiniteNeutralSourceTyping.rawRestrict_measurable",
+      "family": "C12-raw-measure-trim",
+      "splitGroup": "C12-dependency-chain",
+      "label": "native-accepted",
+      "receipts": [
+        "C12NeoRawSigmaParentChainAudit:rawSigma_le:28"
+      ]
+    },
+    {
+      "key": "[\"theorem _ (k : Fin 3 → Nat) (β : ℝ) (hβ : 0 ≤ β) (x : Omega k × Omega k) (a : TemporalSlice k) : stepWeight k β x.1 a x.2 ≤ 1\",\"verified_project_right AxiomWilsonStationaryCandidate.stepWeight_bounds\"]",
+      "goal": "theorem _ (k : Fin 3 → Nat) (β : ℝ) (hβ : 0 ≤ β) (x : Omega k × Omega k) (a : TemporalSlice k) : stepWeight k β x.1 a x.2 ≤ 1",
+      "action": "verified_project_right AxiomWilsonStationaryCandidate.stepWeight_bounds",
+      "family": "C04-transfer-continuity-bound",
+      "splitGroup": "C04-transfer-chain",
+      "label": "native-accepted",
+      "receipts": [
+        "C04NeoVerifiedBoundProjectionAudit:stepWeight_upper_projection:51"
+      ]
+    },
+    {
+      "key": "[\"theorem _ (k : Fin 3 → Nat) (β : ℝ) (hβ : 0 ≤ β) (x : Omega k × Omega k) (a : TemporalSlice k) : stepWeight k β x.1 a x.2 ≤ 1\",\"verified_project_left AxiomWilsonStationaryCandidate.stepWeight_bounds\"]",
+      "goal": "theorem _ (k : Fin 3 → Nat) (β : ℝ) (hβ : 0 ≤ β) (x : Omega k × Omega k) (a : TemporalSlice k) : stepWeight k β x.1 a x.2 ≤ 1",
+      "action": "verified_project_left AxiomWilsonStationaryCandidate.stepWeight_bounds",
+      "family": "C04-transfer-continuity-bound",
+      "splitGroup": "C04-transfer-chain",
+      "label": "native-rejected",
+      "receipts": [
+        "C04NeoVerifiedBoundProjectionAudit:stepWeight_upper_projection_other:55"
+      ]
+    },
+    {
+      "key": "[\"theorem _ (k : Fin 3 → Nat) (β : ℝ) (hβ : 0 ≤ β) (x : Omega k × Omega k) (a : TemporalSlice k) : transferFloor k β ≤ stepWeight k β x.1 a x.2\",\"verified_project_left AxiomWilsonStationaryCandidate.stepWeight_bounds\"]",
+      "goal": "theorem _ (k : Fin 3 → Nat) (β : ℝ) (hβ : 0 ≤ β) (x : Omega k × Omega k) (a : TemporalSlice k) : transferFloor k β ≤ stepWeight k β x.1 a x.2",
+      "action": "verified_project_left AxiomWilsonStationaryCandidate.stepWeight_bounds",
+      "family": "C04-transfer-continuity-bound",
+      "splitGroup": "C04-transfer-chain",
+      "label": "native-accepted",
+      "receipts": [
+        "C04NeoVerifiedBoundProjectionAudit:stepWeight_lower_projection:59"
+      ]
+    },
+    {
+      "key": "[\"theorem _ (k : Fin 3 → Nat) (β : ℝ) (hβ : 0 ≤ β) (x : Omega k × Omega k) (a : TemporalSlice k) : transferFloor k β ≤ stepWeight k β x.1 a x.2\",\"verified_project_right AxiomWilsonStationaryCandidate.stepWeight_bounds\"]",
+      "goal": "theorem _ (k : Fin 3 → Nat) (β : ℝ) (hβ : 0 ≤ β) (x : Omega k × Omega k) (a : TemporalSlice k) : transferFloor k β ≤ stepWeight k β x.1 a x.2",
+      "action": "verified_project_right AxiomWilsonStationaryCandidate.stepWeight_bounds",
+      "family": "C04-transfer-continuity-bound",
+      "splitGroup": "C04-transfer-chain",
+      "label": "native-rejected",
+      "receipts": [
+        "C04NeoVerifiedBoundProjectionAudit:stepWeight_lower_projection_other:63"
+      ]
+    },
+    {
+      "key": "[\"theorem _ : Continuous Real.exp\",\"verified_premise Real.continuous_exp\"]",
+      "goal": "theorem _ : Continuous Real.exp",
+      "action": "verified_premise Real.continuous_exp",
+      "family": "C04-transfer-continuity-bound",
+      "splitGroup": "C04-transfer-chain",
+      "label": "native-accepted",
+      "receipts": [
+        "C04NeoVerifiedComposeProjectionToolAudit:transferExp_continuous:75",
+        "C04NeoVerifiedComposeProjectionToolAuditExpectedType:transferExp_continuous:79"
+      ]
+    },
+    {
+      "key": "[\"theorem _ (k : Fin 3 → Nat) (β : ℝ) (a : TemporalSlice k) : Continuous fun x : Omega k × Omega k => stepWeight k β x.1 a x.2\",\"verified_compose Continuous.comp' using stepWeight_continuous, Continuous.prodMk_left\"]",
+      "goal": "theorem _ (k : Fin 3 → Nat) (β : ℝ) (a : TemporalSlice k) : Continuous fun x : Omega k × Omega k => stepWeight k β x.1 a x.2",
+      "action": "verified_compose Continuous.comp' using stepWeight_continuous, Continuous.prodMk_left",
+      "family": "C04-transfer-continuity-bound",
+      "splitGroup": "C04-transfer-chain",
+      "label": "native-rejected",
+      "receipts": [
+        "C04NeoVerifiedComposeProjectionToolAudit:transferStep_parameter_continuous:80"
+      ]
+    },
+    {
+      "key": "[\"theorem _ (k : Fin 3 → Nat) (β : ℝ) (a : TemporalSlice k) : Continuous fun x : Omega k × Omega k => stepWeight k β x.1 a x.2\",\"verified_compose Continuous.comp' using Continuous.prodMk_left, stepWeight_continuous\"]",
+      "goal": "theorem _ (k : Fin 3 → Nat) (β : ℝ) (a : TemporalSlice k) : Continuous fun x : Omega k × Omega k => stepWeight k β x.1 a x.2",
+      "action": "verified_compose Continuous.comp' using Continuous.prodMk_left, stepWeight_continuous",
+      "family": "C04-transfer-continuity-bound",
+      "splitGroup": "C04-transfer-chain",
+      "label": "native-rejected",
+      "receipts": [
+        "C04NeoVerifiedComposeProjectionToolAudit:transferStep_parameter_continuous_reversed:85"
+      ]
+    },
+    {
+      "key": "[\"theorem _ (k : Fin 3 → Nat) (β : ℝ) (a : TemporalSlice k) : Continuous fun x : Omega k × Omega k => stepWeight k β x.1 a x.2\",\"verified_compose Continuous.comp using stepWeight_continuous, Continuous.prodMk_left\"]",
+      "goal": "theorem _ (k : Fin 3 → Nat) (β : ℝ) (a : TemporalSlice k) : Continuous fun x : Omega k × Omega k => stepWeight k β x.1 a x.2",
+      "action": "verified_compose Continuous.comp using stepWeight_continuous, Continuous.prodMk_left",
+      "family": "C04-transfer-continuity-bound",
+      "splitGroup": "C04-transfer-chain",
+      "label": "native-rejected",
+      "receipts": [
+        "C04NeoVerifiedComposeProjectionToolAudit:transferStep_parameter_continuous_comp:89"
+      ]
+    },
+    {
+      "key": "[\"theorem _ (k : Fin 3 → Nat) (β : ℝ) (a : TemporalSlice k) : Continuous fun x : Omega k × Omega k => stepWeight k β x.1 a x.2\",\"verified_compose Continuous.comp using Continuous.prodMk_left, stepWeight_continuous\"]",
+      "goal": "theorem _ (k : Fin 3 → Nat) (β : ℝ) (a : TemporalSlice k) : Continuous fun x : Omega k × Omega k => stepWeight k β x.1 a x.2",
+      "action": "verified_compose Continuous.comp using Continuous.prodMk_left, stepWeight_continuous",
+      "family": "C04-transfer-continuity-bound",
+      "splitGroup": "C04-transfer-chain",
+      "label": "native-rejected",
+      "receipts": [
+        "C04NeoVerifiedComposeProjectionToolAudit:transferStep_parameter_continuous_comp_reversed:93"
+      ]
+    },
+    {
+      "key": "[\"theorem _ (k : Fin 3 → Nat) (β : ℝ) (a : TemporalSlice k) : Continuous fun x : Omega k × Omega k => stepWeight k β x.1 a x.2\",\"verified_compose Continuous.comp' using AxiomWilsonStationaryCandidate.stepWeight_continuous, Continuous.prodMk_left\"]",
+      "goal": "theorem _ (k : Fin 3 → Nat) (β : ℝ) (a : TemporalSlice k) : Continuous fun x : Omega k × Omega k => stepWeight k β x.1 a x.2",
+      "action": "verified_compose Continuous.comp' using AxiomWilsonStationaryCandidate.stepWeight_continuous, Continuous.prodMk_left",
+      "family": "C04-transfer-continuity-bound",
+      "splitGroup": "C04-transfer-chain",
+      "label": "native-rejected",
+      "receipts": [
+        "C04NeoVerifiedComposeProjectionToolAuditExpectedType:transferStep_parameter_continuous:84"
+      ]
+    },
+    {
+      "key": "[\"theorem _ (k : Fin 3 → Nat) (β : ℝ) (a : TemporalSlice k) : Continuous fun x : Omega k × Omega k => stepWeight k β x.1 a x.2\",\"verified_compose Continuous.comp' using Continuous.prodMk_left, AxiomWilsonStationaryCandidate.stepWeight_continuous\"]",
+      "goal": "theorem _ (k : Fin 3 → Nat) (β : ℝ) (a : TemporalSlice k) : Continuous fun x : Omega k × Omega k => stepWeight k β x.1 a x.2",
+      "action": "verified_compose Continuous.comp' using Continuous.prodMk_left, AxiomWilsonStationaryCandidate.stepWeight_continuous",
+      "family": "C04-transfer-continuity-bound",
+      "splitGroup": "C04-transfer-chain",
+      "label": "native-rejected",
+      "receipts": [
+        "C04NeoVerifiedComposeProjectionToolAuditExpectedType:transferStep_parameter_continuous_reversed:89"
+      ]
+    },
+    {
+      "key": "[\"theorem _ (k : Fin 3 → Nat) (β : ℝ) (a : TemporalSlice k) : Continuous fun x : Omega k × Omega k => stepWeight k β x.1 a x.2\",\"verified_compose Continuous.comp using AxiomWilsonStationaryCandidate.stepWeight_continuous, Continuous.prodMk_left\"]",
+      "goal": "theorem _ (k : Fin 3 → Nat) (β : ℝ) (a : TemporalSlice k) : Continuous fun x : Omega k × Omega k => stepWeight k β x.1 a x.2",
+      "action": "verified_compose Continuous.comp using AxiomWilsonStationaryCandidate.stepWeight_continuous, Continuous.prodMk_left",
+      "family": "C04-transfer-continuity-bound",
+      "splitGroup": "C04-transfer-chain",
+      "label": "native-rejected",
+      "receipts": [
+        "C04NeoVerifiedComposeProjectionToolAuditExpectedType:transferStep_parameter_continuous_comp:93"
+      ]
+    },
+    {
+      "key": "[\"theorem _ (k : Fin 3 → Nat) (β : ℝ) (a : TemporalSlice k) : Continuous fun x : Omega k × Omega k => stepWeight k β x.1 a x.2\",\"verified_compose Continuous.comp using Continuous.prodMk_left, AxiomWilsonStationaryCandidate.stepWeight_continuous\"]",
+      "goal": "theorem _ (k : Fin 3 → Nat) (β : ℝ) (a : TemporalSlice k) : Continuous fun x : Omega k × Omega k => stepWeight k β x.1 a x.2",
+      "action": "verified_compose Continuous.comp using Continuous.prodMk_left, AxiomWilsonStationaryCandidate.stepWeight_continuous",
+      "family": "C04-transfer-continuity-bound",
+      "splitGroup": "C04-transfer-chain",
+      "label": "native-rejected",
+      "receipts": [
+        "C04NeoVerifiedComposeProjectionToolAuditExpectedType:transferStep_parameter_continuous_comp_reversed:97"
+      ]
+    },
+    {
+      "key": "[\"theorem _ (k : Fin 3 → Nat) (t : Nat) (β : ℝ) (hβ : 0 ≤ β) (E : Finset (FiniteRawLink k t)) : @SigmaFinite (Config k t) (rawSigma k t E) (@Measure.trim (Config k t) (rawSigma k t E) (inferInstance : MeasurableSpace (Config k t)) (mu k t β) (rawSigma_le k t E))\",\"verified_class_via AxiomFiniteNeutralSourceTyping.finiteMu_probability\"]",
+      "goal": "theorem _ (k : Fin 3 → Nat) (t : Nat) (β : ℝ) (hβ : 0 ≤ β) (E : Finset (FiniteRawLink k t)) : @SigmaFinite (Config k t) (rawSigma k t E) (@Measure.trim (Config k t) (rawSigma k t E) (inferInstance : MeasurableSpace (Config k t)) (mu k t β) (rawSigma_le k t E))",
+      "action": "verified_class_via AxiomFiniteNeutralSourceTyping.finiteMu_probability",
+      "family": "C12-raw-measure-trim",
+      "splitGroup": "C12-dependency-chain",
+      "label": "native-accepted",
+      "receipts": [
+        "C12NeoVerifiedClassTrimAudit:rawSigmaTrim_sigmaFinite:59",
+        "C12NeoFiniteTrimAcceptedPrerequisites:rawSigmaTrim_sigmaFinite:59"
+      ]
+    },
+    {
+      "key": "[\"theorem _ (k : Fin 3 → Nat) (t : Nat) (β : ℝ) (hβ : 0 ≤ β) (E : Finset (FiniteRawLink k t)) : finiteSigmaValid k t β (rawSigma k t E)\",\"verified_exists AxiomFiniteNeutralSourceTyping.rawSigma_le via AxiomFiniteNeutralSourceTyping.rawSigmaTrim_sigmaFinite\"]",
+      "goal": "theorem _ (k : Fin 3 → Nat) (t : Nat) (β : ℝ) (hβ : 0 ≤ β) (E : Finset (FiniteRawLink k t)) : finiteSigmaValid k t β (rawSigma k t E)",
+      "action": "verified_exists AxiomFiniteNeutralSourceTyping.rawSigma_le via AxiomFiniteNeutralSourceTyping.rawSigmaTrim_sigmaFinite",
+      "family": "C12-raw-measure-trim",
+      "splitGroup": "C12-dependency-chain",
+      "label": "native-accepted",
+      "receipts": [
+        "C12NeoFiniteSigmaValidRawSigmaAuditStrictV3:finiteSigmaValid_rawSigma:66"
+      ]
+    },
+    {
+      "key": "[\"theorem _ (k : Fin 3 → Nat) (t : Nat) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d ≠ e) : Continuous (preferredTrace k t x d e hde)\",\"verified_two_premises Continuous.sub using continuous_const, AxiomWilsonStationaryCandidate.finitePlaquetteDefect_continuous\"]",
+      "goal": "theorem _ (k : Fin 3 → Nat) (t : Nat) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d ≠ e) : Continuous (preferredTrace k t x d e hde)",
+      "action": "verified_two_premises Continuous.sub using continuous_const, AxiomWilsonStationaryCandidate.finitePlaquetteDefect_continuous",
+      "family": "C12-preferred-source-trace",
+      "splitGroup": "C12-dependency-chain",
+      "label": "native-rejected",
+      "receipts": [
+        "C12NeoSourceEnergyStructuralAudit:preferredTrace_continuous:68"
+      ]
+    },
+    {
+      "key": "[\"theorem _ (k : Fin 3 → Nat) (t : Nat) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d ≠ e) : Continuous (preferredTrace k t x d e hde)\",\"verified_two_premises Continuous.sub using AxiomWilsonStationaryCandidate.finitePlaquetteDefect_continuous, continuous_const\"]",
+      "goal": "theorem _ (k : Fin 3 → Nat) (t : Nat) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d ≠ e) : Continuous (preferredTrace k t x d e hde)",
+      "action": "verified_two_premises Continuous.sub using AxiomWilsonStationaryCandidate.finitePlaquetteDefect_continuous, continuous_const",
+      "family": "C12-preferred-source-trace",
+      "splitGroup": "C12-dependency-chain",
+      "label": "native-rejected",
+      "receipts": [
+        "C12NeoSourceEnergyStructuralAudit:preferredTrace_continuous_reversed:72"
+      ]
+    },
+    {
+      "key": "[\"theorem _ (k : Fin 3 → Nat) (t : Nat) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d ≠ e) : Measurable (preferredTrace k t x d e hde)\",\"verified_one_premise Continuous.measurable via AxiomFiniteNeutralSourceTyping.preferredTrace_continuous\"]",
+      "goal": "theorem _ (k : Fin 3 → Nat) (t : Nat) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d ≠ e) : Measurable (preferredTrace k t x d e hde)",
+      "action": "verified_one_premise Continuous.measurable via AxiomFiniteNeutralSourceTyping.preferredTrace_continuous",
+      "family": "C12-preferred-source-trace",
+      "splitGroup": "C12-dependency-chain",
+      "label": "native-accepted",
+      "receipts": [
+        "C12NeoPreferredTraceNextAudit:preferredTrace_measurable:53"
+      ]
+    },
+    {
+      "key": "[\"theorem _ (k : Fin 3 → Nat) (t : Nat) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d ≠ e) (h : ℝ) : Continuous (fun u : Config k t => h * preferredTrace k t x d e hde u)\",\"verified_two_premises Continuous.mul using continuous_const, AxiomFiniteNeutralSourceTyping.preferredTrace_continuous\"]",
+      "goal": "theorem _ (k : Fin 3 → Nat) (t : Nat) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d ≠ e) (h : ℝ) : Continuous (fun u : Config k t => h * preferredTrace k t x d e hde u)",
+      "action": "verified_two_premises Continuous.mul using continuous_const, AxiomFiniteNeutralSourceTyping.preferredTrace_continuous",
+      "family": "C12-preferred-source-trace",
+      "splitGroup": "C12-dependency-chain",
+      "label": "native-accepted",
+      "receipts": [
+        "C12NeoPreferredTraceNextAudit:preferredTraceScaled_continuous:57"
+      ]
+    },
+    {
+      "key": "[\"theorem _ (k : Fin 3 → Nat) (t : Nat) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d ≠ e) (h : ℝ) : Continuous (fun u : Config k t => h * preferredTrace k t x d e hde u)\",\"verified_two_premises Continuous.mul using AxiomFiniteNeutralSourceTyping.preferredTrace_continuous, continuous_const\"]",
+      "goal": "theorem _ (k : Fin 3 → Nat) (t : Nat) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d ≠ e) (h : ℝ) : Continuous (fun u : Config k t => h * preferredTrace k t x d e hde u)",
+      "action": "verified_two_premises Continuous.mul using AxiomFiniteNeutralSourceTyping.preferredTrace_continuous, continuous_const",
+      "family": "C12-preferred-source-trace",
+      "splitGroup": "C12-dependency-chain",
+      "label": "native-rejected",
+      "receipts": [
+        "C12NeoPreferredTraceNextAudit:preferredTraceScaled_continuous_reversed:62"
+      ]
+    },
+    {
+      "key": "[\"theorem _ (k : Fin 3 → Nat) (t : Nat) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d ≠ e) : Continuous (preferredTrace k t x d e hde)\",\"verified_two_premises Continuous.sub using continuous_const, MassGapArchive.ConstructedDomain.finitePlaquetteDefect_continuous\"]",
+      "goal": "theorem _ (k : Fin 3 → Nat) (t : Nat) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d ≠ e) : Continuous (preferredTrace k t x d e hde)",
+      "action": "verified_two_premises Continuous.sub using continuous_const, MassGapArchive.ConstructedDomain.finitePlaquetteDefect_continuous",
+      "family": "C12-preferred-source-trace",
+      "splitGroup": "C12-dependency-chain",
+      "label": "native-accepted",
+      "receipts": [
+        "C12NeoPreferredTraceStructuralQualified:preferredTrace_continuous:68"
+      ]
+    },
+    {
+      "key": "[\"theorem _ (k : Fin 3 → Nat) (t : Nat) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d ≠ e) : Continuous (preferredTrace k t x d e hde)\",\"verified_two_premises Continuous.sub using MassGapArchive.ConstructedDomain.finitePlaquetteDefect_continuous, continuous_const\"]",
+      "goal": "theorem _ (k : Fin 3 → Nat) (t : Nat) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d ≠ e) : Continuous (preferredTrace k t x d e hde)",
+      "action": "verified_two_premises Continuous.sub using MassGapArchive.ConstructedDomain.finitePlaquetteDefect_continuous, continuous_const",
+      "family": "C12-preferred-source-trace",
+      "splitGroup": "C12-dependency-chain",
+      "label": "native-rejected",
+      "receipts": [
+        "C12NeoPreferredTraceStructuralQualified:preferredTrace_continuous_reversed:72"
+      ]
+    },
+    {
+      "key": "[\"theorem _ (k : Fin 3 → Nat) (t : Nat) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d ≠ e) (h : ℝ) : Continuous (fun u : Config k t => Real.exp (h * preferredTrace k t x d e hde u))\",\"verified_two_premises Continuous.comp' using Real.continuous_exp, AxiomFiniteNeutralSourceTyping.preferredTraceScaled_continuous\"]",
+      "goal": "theorem _ (k : Fin 3 → Nat) (t : Nat) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d ≠ e) (h : ℝ) : Continuous (fun u : Config k t => Real.exp (h * preferredTrace k t x d e hde u))",
+      "action": "verified_two_premises Continuous.comp' using Real.continuous_exp, AxiomFiniteNeutralSourceTyping.preferredTraceScaled_continuous",
+      "family": "C12-preferred-source-trace",
+      "splitGroup": "C12-dependency-chain",
+      "label": "native-accepted",
+      "receipts": [
+        "C12NeoPreferredTraceExpContinuityAudit:preferredTraceExp_continuous:30",
+        "C12NeoPreferredExpIntegrableAudit:preferredTraceExp_continuous:76"
+      ]
+    },
+    {
+      "key": "[\"theorem _ (k : Fin 3 → Nat) (t : Nat) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d ≠ e) (h : ℝ) : Continuous (fun u : Config k t => Real.exp (h * preferredTrace k t x d e hde u))\",\"verified_two_premises Continuous.comp' using AxiomFiniteNeutralSourceTyping.preferredTraceScaled_continuous, Real.continuous_exp\"]",
+      "goal": "theorem _ (k : Fin 3 → Nat) (t : Nat) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d ≠ e) (h : ℝ) : Continuous (fun u : Config k t => Real.exp (h * preferredTrace k t x d e hde u))",
+      "action": "verified_two_premises Continuous.comp' using AxiomFiniteNeutralSourceTyping.preferredTraceScaled_continuous, Real.continuous_exp",
+      "family": "C12-preferred-source-trace",
+      "splitGroup": "C12-dependency-chain",
+      "label": "native-rejected",
+      "receipts": [
+        "C12NeoPreferredTraceExpContinuityAudit:preferredTraceExp_continuous_reversed:38"
+      ]
+    },
+    {
+      "key": "[\"theorem _ (k : Fin 3 → Nat) (t : Nat) (β h : ℝ) (hβ : 0 ≤ β) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d ≠ e) : Integrable (fun u : Config k t => Real.exp (h * preferredTrace k t x d e hde u)) (mu k t β)\",\"verified_two_under_class AxiomFiniteNeutralSourceTyping.finiteMu_probability apply Continuous.integrable_of_hasCompactSupport using AxiomFiniteNeutralSourceTyping.preferredTraceExp_continuous, HasCompactSupport.of_compactSpace\"]",
+      "goal": "theorem _ (k : Fin 3 → Nat) (t : Nat) (β h : ℝ) (hβ : 0 ≤ β) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d ≠ e) : Integrable (fun u : Config k t => Real.exp (h * preferredTrace k t x d e hde u)) (mu k t β)",
+      "action": "verified_two_under_class AxiomFiniteNeutralSourceTyping.finiteMu_probability apply Continuous.integrable_of_hasCompactSupport using AxiomFiniteNeutralSourceTyping.preferredTraceExp_continuous, HasCompactSupport.of_compactSpace",
+      "family": "C12-preferred-source-trace",
+      "splitGroup": "C12-dependency-chain",
+      "label": "native-accepted",
+      "receipts": [
+        "C12NeoPreferredExpIntegrableAudit:preferredTraceExp_integrable:94"
+      ]
+    },
+    {
+      "key": "[\"theorem _ (k : Fin 3 → Nat) (t : Nat) (β : ℝ) (hβ : 0 ≤ β) (x : FiniteOrigin k t) (d : FiniteDirection) : finiteSigmaValid k t β (rawSigma k t (sourceComplement k t x d))\",\"verified_premise_local AxiomFiniteNeutralSourceTyping.finiteSigmaValid_rawSigma\"]",
+      "goal": "theorem _ (k : Fin 3 → Nat) (t : Nat) (β : ℝ) (hβ : 0 ≤ β) (x : FiniteOrigin k t) (d : FiniteDirection) : finiteSigmaValid k t β (rawSigma k t (sourceComplement k t x d))",
+      "action": "verified_premise_local AxiomFiniteNeutralSourceTyping.finiteSigmaValid_rawSigma",
+      "family": "C12-raw-measure-trim",
+      "splitGroup": "C12-dependency-chain",
+      "label": "native-accepted",
+      "receipts": [
+        "C12NeoPreferredProofSerializationAndBoundsAudit:finiteSigmaValid_sourceComplement:88"
+      ]
+    },
+    {
+      "key": "[\"theorem _ (k : Fin 3 → Nat) (t : Nat) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d ≠ e) (u : Config k t) : 0 ≤ finitePlaquetteDefect k t u x d e hde ∧ finitePlaquetteDefect k t u x d e hde ≤ 2\",\"verified_premise_local AxiomWilsonStationaryCandidate.su2_trace_defect_bounded\"]",
+      "goal": "theorem _ (k : Fin 3 → Nat) (t : Nat) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d ≠ e) (u : Config k t) : 0 ≤ finitePlaquetteDefect k t u x d e hde ∧ finitePlaquetteDefect k t u x d e hde ≤ 2",
+      "action": "verified_premise_local AxiomWilsonStationaryCandidate.su2_trace_defect_bounded",
+      "family": "C12-preferred-source-trace",
+      "splitGroup": "C12-dependency-chain",
+      "label": "native-accepted",
+      "receipts": [
+        "C12NeoPreferredProofSerializationAndBoundsAudit:preferredTrace_defect_bounds:100"
+      ]
+    },
+    {
+      "key": "[\"theorem _ (k : Fin 3 → Nat) (t : Nat) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d ≠ e) (u : Config k t) : -1 ≤ preferredTrace k t x d e hde u ∧ preferredTrace k t x d e hde u ≤ 1\",\"verified_chain_local AxiomFiniteNeutralSourceTyping.preferredTrace_abs_bounds_of_defect_bounds via AxiomFiniteNeutralSourceTyping.preferredTrace_defect_bounds\"]",
+      "goal": "theorem _ (k : Fin 3 → Nat) (t : Nat) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d ≠ e) (u : Config k t) : -1 ≤ preferredTrace k t x d e hde u ∧ preferredTrace k t x d e hde u ≤ 1",
+      "action": "verified_chain_local AxiomFiniteNeutralSourceTyping.preferredTrace_abs_bounds_of_defect_bounds via AxiomFiniteNeutralSourceTyping.preferredTrace_defect_bounds",
+      "family": "C12-preferred-source-trace",
+      "splitGroup": "C12-dependency-chain",
+      "label": "native-accepted",
+      "receipts": [
+        "C12NeoPreferredProofSerializationAndBoundsAudit:preferredTrace_abs_bounds:106"
+      ]
+    },
+    {
+      "key": "[\"theorem _ (k : Fin 3 → Nat) (t : Nat) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d ≠ e) (u : Config k t) : |preferredTrace k t x d e hde u| ≤ (1 : ℝ)\",\"verified_iff_mpr abs_le via AxiomFiniteNeutralSourceTyping.preferredTrace_abs_bounds\"]",
+      "goal": "theorem _ (k : Fin 3 → Nat) (t : Nat) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d ≠ e) (u : Config k t) : |preferredTrace k t x d e hde u| ≤ (1 : ℝ)",
+      "action": "verified_iff_mpr abs_le via AxiomFiniteNeutralSourceTyping.preferredTrace_abs_bounds",
+      "family": "C12-preferred-source-trace",
+      "splitGroup": "C12-dependency-chain",
+      "label": "native-accepted",
+      "receipts": [
+        "C12NeoPreferredProofSerializationAndBoundsAudit:preferredTrace_abs_le_one:109"
+      ]
+    },
+    {
+      "key": "[\"theorem _ (k : Fin 3 → Nat) (t : Nat) (m : Masks k t) : Continuous (componentEnergy k t m)\",\"verified_fixed_sum_cases continuous_finsetSum count 3 using preferredTrace_continuous, continuous_const\"]",
+      "goal": "theorem _ (k : Fin 3 → Nat) (t : Nat) (m : Masks k t) : Continuous (componentEnergy k t m)",
+      "action": "verified_fixed_sum_cases continuous_finsetSum count 3 using preferredTrace_continuous, continuous_const",
+      "family": "C12-retained-component-energy",
+      "splitGroup": "C12-dependency-chain",
+      "label": "native-rejected",
+      "receipts": [
+        "C12NeoComponentEnergyFixedSumQualified:componentEnergy_continuous:63",
+        "C12NeoComponentEnergyFixedSumQualifiedDiagnostic:componentEnergy_continuous:65",
+        "C12NeoComponentEnergyFixedSumQualifiedDiagnostic2:componentEnergy_continuous:65"
+      ]
+    },
+    {
+      "key": "[\"theorem _ (k : Fin 3 → Nat) (t : Nat) (m : Masks k t) : Continuous (componentEnergy k t m)\",\"verified_fixed_sum_cases continuous_finsetSum count 3 using AxiomFiniteNeutralSourceTyping.preferredTrace_continuous, continuous_const\"]",
+      "goal": "theorem _ (k : Fin 3 → Nat) (t : Nat) (m : Masks k t) : Continuous (componentEnergy k t m)",
+      "action": "verified_fixed_sum_cases continuous_finsetSum count 3 using AxiomFiniteNeutralSourceTyping.preferredTrace_continuous, continuous_const",
+      "family": "C12-retained-component-energy",
+      "splitGroup": "C12-dependency-chain",
+      "label": "native-accepted",
+      "receipts": [
+        "C12NeoComponentEnergyFixedSumQualifiedExact:componentEnergy_continuous:65",
+        "C12NeoComponentEnergyFiberAcceptedCandidate:componentEnergy_continuous:108",
+        "C12NeoComponentEnergyFiberAcceptedCandidate2:componentEnergy_continuous:131",
+        "C12NeoComponentEnergyFiberClassRuleAudit:componentEnergy_continuous:161"
+      ]
+    },
+    {
+      "key": "[\"theorem _ (k : Fin 3 → Nat) (t : Nat) (m : Masks k t) : Measurable (componentEnergy k t m)\",\"verified_chain_local Continuous.measurable via AxiomFiniteNeutralSourceTyping.componentEnergy_continuous\"]",
+      "goal": "theorem _ (k : Fin 3 → Nat) (t : Nat) (m : Masks k t) : Measurable (componentEnergy k t m)",
+      "action": "verified_chain_local Continuous.measurable via AxiomFiniteNeutralSourceTyping.componentEnergy_continuous",
+      "family": "C12-retained-component-energy",
+      "splitGroup": "C12-dependency-chain",
+      "label": "native-accepted",
+      "receipts": [
+        "C12NeoComponentEnergyFiberAcceptedCandidate:componentEnergy_measurable:112",
+        "C12NeoComponentEnergyFiberAcceptedCandidate2:componentEnergy_measurable:135",
+        "C12NeoComponentEnergyFiberClassRuleAudit:componentEnergy_measurable:165"
+      ]
+    },
+    {
+      "key": "[\"theorem _ (k : Fin 3 → Nat) (t : Nat) (m : Masks k t) : energyFiberSigma k t m ≤ (inferInstance : MeasurableSpace (Config k t))\",\"verified_chain_local AxiomFiniteNeutralSourceTyping.energyFiberSigma_le_of_measurable via AxiomFiniteNeutralSourceTyping.componentEnergy_measurable\"]",
+      "goal": "theorem _ (k : Fin 3 → Nat) (t : Nat) (m : Masks k t) : energyFiberSigma k t m ≤ (inferInstance : MeasurableSpace (Config k t))",
+      "action": "verified_chain_local AxiomFiniteNeutralSourceTyping.energyFiberSigma_le_of_measurable via AxiomFiniteNeutralSourceTyping.componentEnergy_measurable",
+      "family": "C12-retained-component-energy",
+      "splitGroup": "C12-dependency-chain",
+      "label": "native-accepted",
+      "receipts": [
+        "C12NeoComponentEnergyFiberAcceptedCandidate:energyFiberSigma_le:116",
+        "C12NeoComponentEnergyFiberAcceptedCandidate2:energyFiberSigma_le:139",
+        "C12NeoComponentEnergyFiberClassRuleAudit:energyFiberSigma_le:169"
+      ]
+    },
+    {
+      "key": "[\"theorem _ (k : Fin 3 → Nat) (t : Nat) (β : ℝ) (hβ : 0 ≤ β) (m : Masks k t) : @SigmaFinite (Config k t) (energyFiberSigma k t m) (@Measure.trim (Config k t) (energyFiberSigma k t m) (inferInstance : MeasurableSpace (Config k t)) (mu k t β) (energyFiberSigma_le k t m))\",\"verified_class_via AxiomFiniteNeutralSourceTyping.finiteMu_probability\"]",
+      "goal": "theorem _ (k : Fin 3 → Nat) (t : Nat) (β : ℝ) (hβ : 0 ≤ β) (m : Masks k t) : @SigmaFinite (Config k t) (energyFiberSigma k t m) (@Measure.trim (Config k t) (energyFiberSigma k t m) (inferInstance : MeasurableSpace (Config k t)) (mu k t β) (energyFiberSigma_le k t m))",
+      "action": "verified_class_via AxiomFiniteNeutralSourceTyping.finiteMu_probability",
+      "family": "C12-retained-component-energy",
+      "splitGroup": "C12-dependency-chain",
+      "label": "mixed-context-outcomes",
+      "receipts": [
+        "C12NeoComponentEnergyFiberAcceptedCandidate:energyFiberSigmaTrim_sigmaFinite:120",
+        "C12NeoComponentEnergyFiberAcceptedCandidate2:energyFiberSigmaTrim_sigmaFinite:143"
+      ]
+    },
+    {
+      "key": "[\"theorem _ (k : Fin 3 → Nat) (t : Nat) (β : ℝ) (hβ : 0 ≤ β) (m : Masks k t) : finiteSigmaValid k t β (energyFiberSigma k t m)\",\"verified_exists AxiomFiniteNeutralSourceTyping.energyFiberSigma_le via AxiomFiniteNeutralSourceTyping.energyFiberSigmaTrim_sigmaFinite\"]",
+      "goal": "theorem _ (k : Fin 3 → Nat) (t : Nat) (β : ℝ) (hβ : 0 ≤ β) (m : Masks k t) : finiteSigmaValid k t β (energyFiberSigma k t m)",
+      "action": "verified_exists AxiomFiniteNeutralSourceTyping.energyFiberSigma_le via AxiomFiniteNeutralSourceTyping.energyFiberSigmaTrim_sigmaFinite",
+      "family": "C12-retained-component-energy",
+      "splitGroup": "C12-dependency-chain",
+      "label": "mixed-context-outcomes",
+      "receipts": [
+        "C12NeoComponentEnergyFiberAcceptedCandidate:finiteSigmaValid_energyFiberSigma:124",
+        "C12NeoComponentEnergyFiberAcceptedCandidate2:finiteSigmaValid_energyFiberSigma:147",
+        "C12NeoComponentEnergyFiberClassRuleAudit:finiteSigmaValid_energyFiberSigma:177"
+      ]
+    },
+    {
+      "key": "[\"theorem _ (k : Fin 3 → Nat) (t : Nat) (β : ℝ) (hβ : 0 ≤ β) (m : Masks k t) : @SigmaFinite (Config k t) (energyFiberSigma k t m) (@Measure.trim (Config k t) (energyFiberSigma k t m) (inferInstance : MeasurableSpace (Config k t)) (mu k t β) (energyFiberSigma_le k t m))\",\"verified_class_rule_via MeasureTheory.IsFiniteMeasure.toSigmaFinite using AxiomFiniteNeutralSourceTyping.finiteMu_probability\"]",
+      "goal": "theorem _ (k : Fin 3 → Nat) (t : Nat) (β : ℝ) (hβ : 0 ≤ β) (m : Masks k t) : @SigmaFinite (Config k t) (energyFiberSigma k t m) (@Measure.trim (Config k t) (energyFiberSigma k t m) (inferInstance : MeasurableSpace (Config k t)) (mu k t β) (energyFiberSigma_le k t m))",
+      "action": "verified_class_rule_via MeasureTheory.IsFiniteMeasure.toSigmaFinite using AxiomFiniteNeutralSourceTyping.finiteMu_probability",
+      "family": "C12-retained-component-energy",
+      "splitGroup": "C12-dependency-chain",
+      "label": "native-accepted",
+      "receipts": [
+        "C12NeoComponentEnergyFiberClassRuleAudit:energyFiberSigmaTrim_sigmaFinite:173"
+      ]
+    }
+  ],
+  "originalAttempts": [
+    {
+      "id": "C12NeoRawRestrictIffRetrievalAuditSyntaxOnly:rawRestrict_coordinate_measurable:12",
+      "family": "C12-raw-measure-trim",
+      "fixture": false,
+      "diagnostic": false,
+      "decl": "rawRestrict_coordinate_measurable",
+      "namespace": "AxiomFiniteNeutralSourceTyping",
+      "goal": "theorem _ (k : Fin 3 → Nat) (t : Nat) (E : Finset (FiniteRawLink k t)) (l : {l // l ∈ E}) : Measurable (fun u : Config k t => u l.1)",
+      "action": "verified_premise measurable_pi_apply",
+      "line": 12,
+      "endLine": 13,
+      "imports": [
+        "import C12FiniteNeutralSourceTypingV4",
+        "import C03NeoRawExistingRetrieval",
+        "import Lean.Meta.Tactic.LibrarySearch"
+      ],
+      "sourceBlob": "8e1b2cda79a39429982099c192a3c83e3016bf09",
+      "logBlob": "eb8ad2b9710b619431b1086e5e06f00323632bae",
+      "ref": "b03e98d69e575de3a7509291c7a77cde42b16e58",
+      "path": "evidence/ym-neo-pointwise-raw-typing-945/C12NeoRawRestrictIffRetrievalAuditSyntaxOnly.lean",
+      "logPath": "evidence/ym-neo-pointwise-raw-typing-945/C12NeoRawRestrictIffRetrievalAuditSyntaxOnly.log",
+      "audit": {
+        "qualified": "AxiomFiniteNeutralSourceTyping.rawRestrict_coordinate_measurable",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "logLine": 1
+      },
+      "errors": [],
+      "status": "native-accepted"
+    },
+    {
+      "id": "C12NeoRawRestrictIffRetrievalAuditSyntaxOnly:rawRestrict_measurable:48",
+      "family": "C12-raw-measure-trim",
+      "fixture": false,
+      "diagnostic": false,
+      "decl": "rawRestrict_measurable",
+      "namespace": "AxiomFiniteNeutralSourceTyping",
+      "goal": "theorem _ (k : Fin 3 → Nat) (t : Nat) (E : Finset (FiniteRawLink k t)) : Measurable (fun u : Config k t => fun l : {l // l ∈ E} => u l.1)",
+      "action": "verified_iff_mpr measurable_pi_iff via AxiomFiniteNeutralSourceTyping.rawRestrict_coordinate_measurable",
+      "line": 48,
+      "endLine": 49,
+      "imports": [
+        "import C12FiniteNeutralSourceTypingV4",
+        "import C03NeoRawExistingRetrieval",
+        "import Lean.Meta.Tactic.LibrarySearch"
+      ],
+      "sourceBlob": "8e1b2cda79a39429982099c192a3c83e3016bf09",
+      "logBlob": "eb8ad2b9710b619431b1086e5e06f00323632bae",
+      "ref": "b03e98d69e575de3a7509291c7a77cde42b16e58",
+      "path": "evidence/ym-neo-pointwise-raw-typing-945/C12NeoRawRestrictIffRetrievalAuditSyntaxOnly.lean",
+      "logPath": "evidence/ym-neo-pointwise-raw-typing-945/C12NeoRawRestrictIffRetrievalAuditSyntaxOnly.log",
+      "audit": {
+        "qualified": "AxiomFiniteNeutralSourceTyping.rawRestrict_measurable",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "logLine": 4
+      },
+      "errors": [],
+      "status": "native-accepted"
+    },
+    {
+      "id": "C12NeoRawSigmaAcceptedPrerequisites:rawRestrict_coordinate_measurable:12",
+      "family": "C12-raw-measure-trim",
+      "fixture": false,
+      "diagnostic": false,
+      "decl": "rawRestrict_coordinate_measurable",
+      "namespace": "AxiomFiniteNeutralSourceTyping",
+      "goal": "theorem _ (k : Fin 3 → Nat) (t : Nat) (E : Finset (FiniteRawLink k t)) (l : {l // l ∈ E}) : Measurable (fun u : Config k t => u l.1)",
+      "action": "verified_premise measurable_pi_apply",
+      "line": 12,
+      "endLine": 13,
+      "imports": [
+        "import C12FiniteNeutralSourceTypingV4",
+        "import C03NeoRawExistingRetrieval",
+        "import Lean.Meta.Tactic.LibrarySearch"
+      ],
+      "sourceBlob": "8ff0ac62cdfbf7702dc9d82d4b8ce6469302e303",
+      "logBlob": "ab7b9744d92706fbcfced91d81064e1927ec29ff",
+      "ref": "003fa3ae5b0a6d972beabea0c876a75c4250cb1d",
+      "path": "evidence/ym-neo-pointwise-200-rawSigma-chain-945/C12NeoRawSigmaAcceptedPrerequisites.lean",
+      "logPath": "evidence/ym-neo-pointwise-200-rawSigma-chain-945/C12NeoRawSigmaAcceptedPrerequisites.log",
+      "audit": {
+        "qualified": "AxiomFiniteNeutralSourceTyping.rawRestrict_coordinate_measurable",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "logLine": 1
+      },
+      "errors": [],
+      "status": "native-accepted"
+    },
+    {
+      "id": "C12NeoRawSigmaAcceptedPrerequisites:rawRestrict_measurable:48",
+      "family": "C12-raw-measure-trim",
+      "fixture": false,
+      "diagnostic": false,
+      "decl": "rawRestrict_measurable",
+      "namespace": "AxiomFiniteNeutralSourceTyping",
+      "goal": "theorem _ (k : Fin 3 → Nat) (t : Nat) (E : Finset (FiniteRawLink k t)) : Measurable (fun u : Config k t => fun l : {l // l ∈ E} => u l.1)",
+      "action": "verified_iff_mpr measurable_pi_iff via AxiomFiniteNeutralSourceTyping.rawRestrict_coordinate_measurable",
+      "line": 48,
+      "endLine": 49,
+      "imports": [
+        "import C12FiniteNeutralSourceTypingV4",
+        "import C03NeoRawExistingRetrieval",
+        "import Lean.Meta.Tactic.LibrarySearch"
+      ],
+      "sourceBlob": "8ff0ac62cdfbf7702dc9d82d4b8ce6469302e303",
+      "logBlob": "ab7b9744d92706fbcfced91d81064e1927ec29ff",
+      "ref": "003fa3ae5b0a6d972beabea0c876a75c4250cb1d",
+      "path": "evidence/ym-neo-pointwise-200-rawSigma-chain-945/C12NeoRawSigmaAcceptedPrerequisites.lean",
+      "logPath": "evidence/ym-neo-pointwise-200-rawSigma-chain-945/C12NeoRawSigmaAcceptedPrerequisites.log",
+      "audit": {
+        "qualified": "AxiomFiniteNeutralSourceTyping.rawRestrict_measurable",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "logLine": 4
+      },
+      "errors": [],
+      "status": "native-accepted"
+    },
+    {
+      "id": "C12NeoRawSigmaParentChainAudit:rawSigma_le:28",
+      "family": "C12-raw-measure-trim",
+      "fixture": false,
+      "diagnostic": false,
+      "decl": "rawSigma_le",
+      "namespace": "AxiomFiniteNeutralSourceTyping",
+      "goal": "theorem _ (k : Fin 3 → Nat) (t : Nat) (E : Finset (FiniteRawLink k t)) : rawSigma k t E ≤ (inferInstance : MeasurableSpace (Config k t))",
+      "action": "verified_chain AxiomFiniteNeutralSourceTyping.rawSigma_le_of_rawRestrict_measurable via AxiomFiniteNeutralSourceTyping.rawRestrict_measurable",
+      "line": 28,
+      "endLine": 29,
+      "imports": [
+        "import C12NeoRawSigmaAcceptedPrerequisites"
+      ],
+      "sourceBlob": "651225cb0e896c1aeb180c0c68a640056a915455",
+      "logBlob": "ce1df41820e4be8715eaceefa5ce6edcc09166e9",
+      "ref": "003fa3ae5b0a6d972beabea0c876a75c4250cb1d",
+      "path": "evidence/ym-neo-pointwise-200-rawSigma-chain-945/C12NeoRawSigmaParentChainAudit.lean",
+      "logPath": "evidence/ym-neo-pointwise-200-rawSigma-chain-945/C12NeoRawSigmaParentChainAudit.log",
+      "audit": {
+        "qualified": "AxiomFiniteNeutralSourceTyping.rawSigma_le",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "logLine": 1
+      },
+      "errors": [],
+      "status": "native-accepted"
+    },
+    {
+      "id": "C04NeoVerifiedBoundProjectionAudit:stepWeight_upper_projection:51",
+      "family": "C04-transfer-continuity-bound",
+      "fixture": false,
+      "diagnostic": false,
+      "decl": "stepWeight_upper_projection",
+      "namespace": "AxiomWilsonStationaryCandidate",
+      "goal": "theorem _ (k : Fin 3 → Nat) (β : ℝ) (hβ : 0 ≤ β) (x : Omega k × Omega k) (a : TemporalSlice k) : stepWeight k β x.1 a x.2 ≤ 1",
+      "action": "verified_project_right AxiomWilsonStationaryCandidate.stepWeight_bounds",
+      "line": 51,
+      "endLine": 52,
+      "imports": [
+        "import C04NeoKernelContinuityContext"
+      ],
+      "sourceBlob": "7f94b2abf5e9e6859f6c205c92a0633cb9a4a60c",
+      "logBlob": "6551582423b69240c433d3dc8e9d263aa81fbdd5",
+      "ref": "09701f30e6ba1ef71890ffae812f328e5567d2c0",
+      "path": "evidence/ym-neo-finite-trim-canonical-945plus7/C04NeoVerifiedBoundProjectionAudit.lean",
+      "logPath": "evidence/ym-neo-finite-trim-canonical-945plus7/C04NeoVerifiedBoundProjectionAudit.log",
+      "audit": {
+        "qualified": "AxiomWilsonStationaryCandidate.stepWeight_upper_projection",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "logLine": 1
+      },
+      "errors": [],
+      "status": "native-accepted"
+    },
+    {
+      "id": "C04NeoVerifiedBoundProjectionAudit:stepWeight_upper_projection_other:55",
+      "family": "C04-transfer-continuity-bound",
+      "fixture": false,
+      "diagnostic": false,
+      "decl": "stepWeight_upper_projection_other",
+      "namespace": "AxiomWilsonStationaryCandidate",
+      "goal": "theorem _ (k : Fin 3 → Nat) (β : ℝ) (hβ : 0 ≤ β) (x : Omega k × Omega k) (a : TemporalSlice k) : stepWeight k β x.1 a x.2 ≤ 1",
+      "action": "verified_project_left AxiomWilsonStationaryCandidate.stepWeight_bounds",
+      "line": 55,
+      "endLine": 56,
+      "imports": [
+        "import C04NeoKernelContinuityContext"
+      ],
+      "sourceBlob": "7f94b2abf5e9e6859f6c205c92a0633cb9a4a60c",
+      "logBlob": "6551582423b69240c433d3dc8e9d263aa81fbdd5",
+      "ref": "09701f30e6ba1ef71890ffae812f328e5567d2c0",
+      "path": "evidence/ym-neo-finite-trim-canonical-945plus7/C04NeoVerifiedBoundProjectionAudit.lean",
+      "logPath": "evidence/ym-neo-finite-trim-canonical-945plus7/C04NeoVerifiedBoundProjectionAudit.log",
+      "audit": {
+        "qualified": "AxiomWilsonStationaryCandidate.stepWeight_upper_projection_other",
+        "axioms": [
+          "propext",
+          "sorryAx",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "logLine": 7
+      },
+      "errors": [
+        {
+          "line": 56,
+          "col": 2,
+          "message": "(deterministic) timeout at `whnf`, maximum number of heartbeats (100000) has been reached"
+        }
+      ],
+      "status": "native-rejected"
+    },
+    {
+      "id": "C04NeoVerifiedBoundProjectionAudit:stepWeight_lower_projection:59",
+      "family": "C04-transfer-continuity-bound",
+      "fixture": false,
+      "diagnostic": false,
+      "decl": "stepWeight_lower_projection",
+      "namespace": "AxiomWilsonStationaryCandidate",
+      "goal": "theorem _ (k : Fin 3 → Nat) (β : ℝ) (hβ : 0 ≤ β) (x : Omega k × Omega k) (a : TemporalSlice k) : transferFloor k β ≤ stepWeight k β x.1 a x.2",
+      "action": "verified_project_left AxiomWilsonStationaryCandidate.stepWeight_bounds",
+      "line": 59,
+      "endLine": 60,
+      "imports": [
+        "import C04NeoKernelContinuityContext"
+      ],
+      "sourceBlob": "7f94b2abf5e9e6859f6c205c92a0633cb9a4a60c",
+      "logBlob": "6551582423b69240c433d3dc8e9d263aa81fbdd5",
+      "ref": "09701f30e6ba1ef71890ffae812f328e5567d2c0",
+      "path": "evidence/ym-neo-finite-trim-canonical-945plus7/C04NeoVerifiedBoundProjectionAudit.lean",
+      "logPath": "evidence/ym-neo-finite-trim-canonical-945plus7/C04NeoVerifiedBoundProjectionAudit.log",
+      "audit": {
+        "qualified": "AxiomWilsonStationaryCandidate.stepWeight_lower_projection",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "logLine": 11
+      },
+      "errors": [],
+      "status": "native-accepted"
+    },
+    {
+      "id": "C04NeoVerifiedBoundProjectionAudit:stepWeight_lower_projection_other:63",
+      "family": "C04-transfer-continuity-bound",
+      "fixture": false,
+      "diagnostic": false,
+      "decl": "stepWeight_lower_projection_other",
+      "namespace": "AxiomWilsonStationaryCandidate",
+      "goal": "theorem _ (k : Fin 3 → Nat) (β : ℝ) (hβ : 0 ≤ β) (x : Omega k × Omega k) (a : TemporalSlice k) : transferFloor k β ≤ stepWeight k β x.1 a x.2",
+      "action": "verified_project_right AxiomWilsonStationaryCandidate.stepWeight_bounds",
+      "line": 63,
+      "endLine": 64,
+      "imports": [
+        "import C04NeoKernelContinuityContext"
+      ],
+      "sourceBlob": "7f94b2abf5e9e6859f6c205c92a0633cb9a4a60c",
+      "logBlob": "6551582423b69240c433d3dc8e9d263aa81fbdd5",
+      "ref": "09701f30e6ba1ef71890ffae812f328e5567d2c0",
+      "path": "evidence/ym-neo-finite-trim-canonical-945plus7/C04NeoVerifiedBoundProjectionAudit.lean",
+      "logPath": "evidence/ym-neo-finite-trim-canonical-945plus7/C04NeoVerifiedBoundProjectionAudit.log",
+      "audit": {
+        "qualified": "AxiomWilsonStationaryCandidate.stepWeight_lower_projection_other",
+        "axioms": [
+          "propext",
+          "sorryAx",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "logLine": 17
+      },
+      "errors": [
+        {
+          "line": 64,
+          "col": 2,
+          "message": "(deterministic) timeout at `whnf`, maximum number of heartbeats (100000) has been reached"
+        }
+      ],
+      "status": "native-rejected"
+    },
+    {
+      "id": "C04NeoVerifiedComposeProjectionToolAudit:transferExp_continuous:75",
+      "family": "C04-transfer-continuity-bound",
+      "fixture": false,
+      "diagnostic": false,
+      "decl": "transferExp_continuous",
+      "namespace": "AxiomWilsonStationaryCandidate",
+      "goal": "theorem _ : Continuous Real.exp",
+      "action": "verified_premise Real.continuous_exp",
+      "line": 75,
+      "endLine": 76,
+      "imports": [
+        "import C04NeoKernelContinuityContext",
+        "import C03NeoRawExistingRetrieval"
+      ],
+      "sourceBlob": "13747e7b62ed4ba9e04bbcaaea6b906c04837ab1",
+      "logBlob": "e4bdea2f6621630bcff623ee3a2d9e14b4130157",
+      "ref": "09701f30e6ba1ef71890ffae812f328e5567d2c0",
+      "path": "evidence/ym-neo-finite-trim-canonical-945plus7/C04NeoVerifiedComposeProjectionToolAudit.lean",
+      "logPath": "evidence/ym-neo-finite-trim-canonical-945plus7/C04NeoVerifiedComposeProjectionToolAudit.log",
+      "audit": {
+        "qualified": "AxiomWilsonStationaryCandidate.transferExp_continuous",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "logLine": 4
+      },
+      "errors": [],
+      "status": "native-accepted"
+    },
+    {
+      "id": "C04NeoVerifiedComposeProjectionToolAudit:transferStep_parameter_continuous:80",
+      "family": "C04-transfer-continuity-bound",
+      "fixture": false,
+      "diagnostic": false,
+      "decl": "transferStep_parameter_continuous",
+      "namespace": "AxiomWilsonStationaryCandidate",
+      "goal": "theorem _ (k : Fin 3 → Nat) (β : ℝ) (a : TemporalSlice k) : Continuous fun x : Omega k × Omega k => stepWeight k β x.1 a x.2",
+      "action": "verified_compose Continuous.comp' using stepWeight_continuous, Continuous.prodMk_left",
+      "line": 80,
+      "endLine": 81,
+      "imports": [
+        "import C04NeoKernelContinuityContext",
+        "import C03NeoRawExistingRetrieval"
+      ],
+      "sourceBlob": "13747e7b62ed4ba9e04bbcaaea6b906c04837ab1",
+      "logBlob": "e4bdea2f6621630bcff623ee3a2d9e14b4130157",
+      "ref": "09701f30e6ba1ef71890ffae812f328e5567d2c0",
+      "path": "evidence/ym-neo-finite-trim-canonical-945plus7/C04NeoVerifiedComposeProjectionToolAudit.lean",
+      "logPath": "evidence/ym-neo-finite-trim-canonical-945plus7/C04NeoVerifiedComposeProjectionToolAudit.log",
+      "audit": {
+        "qualified": "AxiomWilsonStationaryCandidate.transferStep_parameter_continuous",
+        "axioms": [
+          "propext",
+          "sorryAx",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "logLine": 6
+      },
+      "errors": [],
+      "status": "native-rejected"
+    },
+    {
+      "id": "C04NeoVerifiedComposeProjectionToolAudit:transferStep_parameter_continuous_reversed:85",
+      "family": "C04-transfer-continuity-bound",
+      "fixture": false,
+      "diagnostic": false,
+      "decl": "transferStep_parameter_continuous_reversed",
+      "namespace": "AxiomWilsonStationaryCandidate",
+      "goal": "theorem _ (k : Fin 3 → Nat) (β : ℝ) (a : TemporalSlice k) : Continuous fun x : Omega k × Omega k => stepWeight k β x.1 a x.2",
+      "action": "verified_compose Continuous.comp' using Continuous.prodMk_left, stepWeight_continuous",
+      "line": 85,
+      "endLine": 86,
+      "imports": [
+        "import C04NeoKernelContinuityContext",
+        "import C03NeoRawExistingRetrieval"
+      ],
+      "sourceBlob": "13747e7b62ed4ba9e04bbcaaea6b906c04837ab1",
+      "logBlob": "e4bdea2f6621630bcff623ee3a2d9e14b4130157",
+      "ref": "09701f30e6ba1ef71890ffae812f328e5567d2c0",
+      "path": "evidence/ym-neo-finite-trim-canonical-945plus7/C04NeoVerifiedComposeProjectionToolAudit.lean",
+      "logPath": "evidence/ym-neo-finite-trim-canonical-945plus7/C04NeoVerifiedComposeProjectionToolAudit.log",
+      "audit": {
+        "qualified": "AxiomWilsonStationaryCandidate.transferStep_parameter_continuous_reversed",
+        "axioms": [
+          "propext",
+          "sorryAx",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "logLine": 11
+      },
+      "errors": [],
+      "status": "native-rejected"
+    },
+    {
+      "id": "C04NeoVerifiedComposeProjectionToolAudit:transferStep_parameter_continuous_comp:89",
+      "family": "C04-transfer-continuity-bound",
+      "fixture": false,
+      "diagnostic": false,
+      "decl": "transferStep_parameter_continuous_comp",
+      "namespace": "AxiomWilsonStationaryCandidate",
+      "goal": "theorem _ (k : Fin 3 → Nat) (β : ℝ) (a : TemporalSlice k) : Continuous fun x : Omega k × Omega k => stepWeight k β x.1 a x.2",
+      "action": "verified_compose Continuous.comp using stepWeight_continuous, Continuous.prodMk_left",
+      "line": 89,
+      "endLine": 90,
+      "imports": [
+        "import C04NeoKernelContinuityContext",
+        "import C03NeoRawExistingRetrieval"
+      ],
+      "sourceBlob": "13747e7b62ed4ba9e04bbcaaea6b906c04837ab1",
+      "logBlob": "e4bdea2f6621630bcff623ee3a2d9e14b4130157",
+      "ref": "09701f30e6ba1ef71890ffae812f328e5567d2c0",
+      "path": "evidence/ym-neo-finite-trim-canonical-945plus7/C04NeoVerifiedComposeProjectionToolAudit.lean",
+      "logPath": "evidence/ym-neo-finite-trim-canonical-945plus7/C04NeoVerifiedComposeProjectionToolAudit.log",
+      "audit": {
+        "qualified": "AxiomWilsonStationaryCandidate.transferStep_parameter_continuous_comp",
+        "axioms": [
+          "propext",
+          "sorryAx",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "logLine": 16
+      },
+      "errors": [],
+      "status": "native-rejected"
+    },
+    {
+      "id": "C04NeoVerifiedComposeProjectionToolAudit:transferStep_parameter_continuous_comp_reversed:93",
+      "family": "C04-transfer-continuity-bound",
+      "fixture": false,
+      "diagnostic": false,
+      "decl": "transferStep_parameter_continuous_comp_reversed",
+      "namespace": "AxiomWilsonStationaryCandidate",
+      "goal": "theorem _ (k : Fin 3 → Nat) (β : ℝ) (a : TemporalSlice k) : Continuous fun x : Omega k × Omega k => stepWeight k β x.1 a x.2",
+      "action": "verified_compose Continuous.comp using Continuous.prodMk_left, stepWeight_continuous",
+      "line": 93,
+      "endLine": 94,
+      "imports": [
+        "import C04NeoKernelContinuityContext",
+        "import C03NeoRawExistingRetrieval"
+      ],
+      "sourceBlob": "13747e7b62ed4ba9e04bbcaaea6b906c04837ab1",
+      "logBlob": "e4bdea2f6621630bcff623ee3a2d9e14b4130157",
+      "ref": "09701f30e6ba1ef71890ffae812f328e5567d2c0",
+      "path": "evidence/ym-neo-finite-trim-canonical-945plus7/C04NeoVerifiedComposeProjectionToolAudit.lean",
+      "logPath": "evidence/ym-neo-finite-trim-canonical-945plus7/C04NeoVerifiedComposeProjectionToolAudit.log",
+      "audit": {
+        "qualified": "AxiomWilsonStationaryCandidate.transferStep_parameter_continuous_comp_reversed",
+        "axioms": [
+          "propext",
+          "sorryAx",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "logLine": 21
+      },
+      "errors": [],
+      "status": "native-rejected"
+    },
+    {
+      "id": "C04NeoVerifiedComposeProjectionToolAuditExpectedType:transferExp_continuous:79",
+      "family": "C04-transfer-continuity-bound",
+      "fixture": false,
+      "diagnostic": false,
+      "decl": "transferExp_continuous",
+      "namespace": "AxiomWilsonStationaryCandidate",
+      "goal": "theorem _ : Continuous Real.exp",
+      "action": "verified_premise Real.continuous_exp",
+      "line": 79,
+      "endLine": 80,
+      "imports": [
+        "import C04NeoKernelContinuityContext",
+        "import C03NeoRawExistingRetrieval"
+      ],
+      "sourceBlob": "2bd883f5cd385da9d0aae0c7e4c5daad4fdacf7e",
+      "logBlob": "7ee438103be1b0a61615eeae469c3f518763dd37",
+      "ref": "09701f30e6ba1ef71890ffae812f328e5567d2c0",
+      "path": "evidence/ym-neo-finite-trim-canonical-945plus7/C04NeoVerifiedComposeProjectionToolAuditExpectedType.lean",
+      "logPath": "evidence/ym-neo-finite-trim-canonical-945plus7/C04NeoVerifiedComposeProjectionToolAuditExpectedType.log",
+      "audit": {
+        "qualified": "AxiomWilsonStationaryCandidate.transferExp_continuous",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "logLine": 4
+      },
+      "errors": [],
+      "status": "native-accepted"
+    },
+    {
+      "id": "C04NeoVerifiedComposeProjectionToolAuditExpectedType:transferStep_parameter_continuous:84",
+      "family": "C04-transfer-continuity-bound",
+      "fixture": false,
+      "diagnostic": false,
+      "decl": "transferStep_parameter_continuous",
+      "namespace": "AxiomWilsonStationaryCandidate",
+      "goal": "theorem _ (k : Fin 3 → Nat) (β : ℝ) (a : TemporalSlice k) : Continuous fun x : Omega k × Omega k => stepWeight k β x.1 a x.2",
+      "action": "verified_compose Continuous.comp' using AxiomWilsonStationaryCandidate.stepWeight_continuous, Continuous.prodMk_left",
+      "line": 84,
+      "endLine": 85,
+      "imports": [
+        "import C04NeoKernelContinuityContext",
+        "import C03NeoRawExistingRetrieval"
+      ],
+      "sourceBlob": "2bd883f5cd385da9d0aae0c7e4c5daad4fdacf7e",
+      "logBlob": "7ee438103be1b0a61615eeae469c3f518763dd37",
+      "ref": "09701f30e6ba1ef71890ffae812f328e5567d2c0",
+      "path": "evidence/ym-neo-finite-trim-canonical-945plus7/C04NeoVerifiedComposeProjectionToolAuditExpectedType.lean",
+      "logPath": "evidence/ym-neo-finite-trim-canonical-945plus7/C04NeoVerifiedComposeProjectionToolAuditExpectedType.log",
+      "audit": {
+        "qualified": "AxiomWilsonStationaryCandidate.transferStep_parameter_continuous",
+        "axioms": [
+          "propext",
+          "sorryAx",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "logLine": 10
+      },
+      "errors": [],
+      "status": "native-rejected"
+    },
+    {
+      "id": "C04NeoVerifiedComposeProjectionToolAuditExpectedType:transferStep_parameter_continuous_reversed:89",
+      "family": "C04-transfer-continuity-bound",
+      "fixture": false,
+      "diagnostic": false,
+      "decl": "transferStep_parameter_continuous_reversed",
+      "namespace": "AxiomWilsonStationaryCandidate",
+      "goal": "theorem _ (k : Fin 3 → Nat) (β : ℝ) (a : TemporalSlice k) : Continuous fun x : Omega k × Omega k => stepWeight k β x.1 a x.2",
+      "action": "verified_compose Continuous.comp' using Continuous.prodMk_left, AxiomWilsonStationaryCandidate.stepWeight_continuous",
+      "line": 89,
+      "endLine": 90,
+      "imports": [
+        "import C04NeoKernelContinuityContext",
+        "import C03NeoRawExistingRetrieval"
+      ],
+      "sourceBlob": "2bd883f5cd385da9d0aae0c7e4c5daad4fdacf7e",
+      "logBlob": "7ee438103be1b0a61615eeae469c3f518763dd37",
+      "ref": "09701f30e6ba1ef71890ffae812f328e5567d2c0",
+      "path": "evidence/ym-neo-finite-trim-canonical-945plus7/C04NeoVerifiedComposeProjectionToolAuditExpectedType.lean",
+      "logPath": "evidence/ym-neo-finite-trim-canonical-945plus7/C04NeoVerifiedComposeProjectionToolAuditExpectedType.log",
+      "audit": {
+        "qualified": "AxiomWilsonStationaryCandidate.transferStep_parameter_continuous_reversed",
+        "axioms": [
+          "propext",
+          "sorryAx",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "logLine": 22
+      },
+      "errors": [
+        {
+          "line": 90,
+          "col": 2,
+          "message": "Application type mismatch: The argument"
+        }
+      ],
+      "status": "native-rejected"
+    },
+    {
+      "id": "C04NeoVerifiedComposeProjectionToolAuditExpectedType:transferStep_parameter_continuous_comp:93",
+      "family": "C04-transfer-continuity-bound",
+      "fixture": false,
+      "diagnostic": false,
+      "decl": "transferStep_parameter_continuous_comp",
+      "namespace": "AxiomWilsonStationaryCandidate",
+      "goal": "theorem _ (k : Fin 3 → Nat) (β : ℝ) (a : TemporalSlice k) : Continuous fun x : Omega k × Omega k => stepWeight k β x.1 a x.2",
+      "action": "verified_compose Continuous.comp using AxiomWilsonStationaryCandidate.stepWeight_continuous, Continuous.prodMk_left",
+      "line": 93,
+      "endLine": 94,
+      "imports": [
+        "import C04NeoKernelContinuityContext",
+        "import C03NeoRawExistingRetrieval"
+      ],
+      "sourceBlob": "2bd883f5cd385da9d0aae0c7e4c5daad4fdacf7e",
+      "logBlob": "7ee438103be1b0a61615eeae469c3f518763dd37",
+      "ref": "09701f30e6ba1ef71890ffae812f328e5567d2c0",
+      "path": "evidence/ym-neo-finite-trim-canonical-945plus7/C04NeoVerifiedComposeProjectionToolAuditExpectedType.lean",
+      "logPath": "evidence/ym-neo-finite-trim-canonical-945plus7/C04NeoVerifiedComposeProjectionToolAuditExpectedType.log",
+      "audit": {
+        "qualified": "AxiomWilsonStationaryCandidate.transferStep_parameter_continuous_comp",
+        "axioms": [
+          "propext",
+          "sorryAx",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "logLine": 31
+      },
+      "errors": [],
+      "status": "native-rejected"
+    },
+    {
+      "id": "C04NeoVerifiedComposeProjectionToolAuditExpectedType:transferStep_parameter_continuous_comp_reversed:97",
+      "family": "C04-transfer-continuity-bound",
+      "fixture": false,
+      "diagnostic": false,
+      "decl": "transferStep_parameter_continuous_comp_reversed",
+      "namespace": "AxiomWilsonStationaryCandidate",
+      "goal": "theorem _ (k : Fin 3 → Nat) (β : ℝ) (a : TemporalSlice k) : Continuous fun x : Omega k × Omega k => stepWeight k β x.1 a x.2",
+      "action": "verified_compose Continuous.comp using Continuous.prodMk_left, AxiomWilsonStationaryCandidate.stepWeight_continuous",
+      "line": 97,
+      "endLine": 98,
+      "imports": [
+        "import C04NeoKernelContinuityContext",
+        "import C03NeoRawExistingRetrieval"
+      ],
+      "sourceBlob": "2bd883f5cd385da9d0aae0c7e4c5daad4fdacf7e",
+      "logBlob": "7ee438103be1b0a61615eeae469c3f518763dd37",
+      "ref": "09701f30e6ba1ef71890ffae812f328e5567d2c0",
+      "path": "evidence/ym-neo-finite-trim-canonical-945plus7/C04NeoVerifiedComposeProjectionToolAuditExpectedType.lean",
+      "logPath": "evidence/ym-neo-finite-trim-canonical-945plus7/C04NeoVerifiedComposeProjectionToolAuditExpectedType.log",
+      "audit": {
+        "qualified": "AxiomWilsonStationaryCandidate.transferStep_parameter_continuous_comp_reversed",
+        "axioms": [
+          "propext",
+          "sorryAx",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "logLine": 43
+      },
+      "errors": [
+        {
+          "line": 98,
+          "col": 2,
+          "message": "Application type mismatch: The argument"
+        }
+      ],
+      "status": "native-rejected"
+    },
+    {
+      "id": "C12NeoVerifiedClassTrimAudit:rawSigmaTrim_sigmaFinite:59",
+      "family": "C12-raw-measure-trim",
+      "fixture": false,
+      "diagnostic": false,
+      "decl": "rawSigmaTrim_sigmaFinite",
+      "namespace": "AxiomFiniteNeutralSourceTyping",
+      "goal": "theorem _ (k : Fin 3 → Nat) (t : Nat) (β : ℝ) (hβ : 0 ≤ β) (E : Finset (FiniteRawLink k t)) : @SigmaFinite (Config k t) (rawSigma k t E) (@Measure.trim (Config k t) (rawSigma k t E) (inferInstance : MeasurableSpace (Config k t)) (mu k t β) (rawSigma_le k t E))",
+      "action": "verified_class_via AxiomFiniteNeutralSourceTyping.finiteMu_probability",
+      "line": 59,
+      "endLine": 60,
+      "imports": [
+        "import C12NeoMinimalRawSigmaStandaloneBeta",
+        "import Mathlib.MeasureTheory.Measure.Trim"
+      ],
+      "sourceBlob": "07f3bd48a384abb9275143463ba1f8e969c10f01",
+      "logBlob": "8854358d7fd3504e849dc07660c9d8d49962a485",
+      "ref": "09701f30e6ba1ef71890ffae812f328e5567d2c0",
+      "path": "evidence/ym-neo-finite-trim-canonical-945plus7/C12NeoVerifiedClassTrimAudit.lean",
+      "logPath": "evidence/ym-neo-finite-trim-canonical-945plus7/C12NeoVerifiedClassTrimAudit.log",
+      "audit": {
+        "qualified": "AxiomFiniteNeutralSourceTyping.rawSigmaTrim_sigmaFinite",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "logLine": 3
+      },
+      "errors": [],
+      "status": "native-accepted"
+    },
+    {
+      "id": "C12NeoFiniteSigmaValidRawSigmaAuditStrictV3:finiteSigmaValid_rawSigma:66",
+      "family": "C12-raw-measure-trim",
+      "fixture": false,
+      "diagnostic": false,
+      "decl": "finiteSigmaValid_rawSigma",
+      "namespace": "AxiomFiniteNeutralSourceTyping",
+      "goal": "theorem _ (k : Fin 3 → Nat) (t : Nat) (β : ℝ) (hβ : 0 ≤ β) (E : Finset (FiniteRawLink k t)) : finiteSigmaValid k t β (rawSigma k t E)",
+      "action": "verified_exists AxiomFiniteNeutralSourceTyping.rawSigma_le via AxiomFiniteNeutralSourceTyping.rawSigmaTrim_sigmaFinite",
+      "line": 66,
+      "endLine": 67,
+      "imports": [
+        "import C12NeoFiniteTrimAcceptedPrerequisites"
+      ],
+      "sourceBlob": "14be1a61a11a3eb59d7eb4e932289730c082dc07",
+      "logBlob": "17b2d276862989f1de312616c0019cafa032deaf",
+      "ref": "09701f30e6ba1ef71890ffae812f328e5567d2c0",
+      "path": "evidence/ym-neo-finite-trim-canonical-945plus7/C12NeoFiniteSigmaValidRawSigmaAuditStrictV3.lean",
+      "logPath": "evidence/ym-neo-finite-trim-canonical-945plus7/C12NeoFiniteSigmaValidRawSigmaAuditStrictV3.log",
+      "audit": {
+        "qualified": "AxiomFiniteNeutralSourceTyping.finiteSigmaValid_rawSigma",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "logLine": 1
+      },
+      "errors": [],
+      "status": "native-accepted"
+    },
+    {
+      "id": "C12NeoFiniteTrimAcceptedPrerequisites:rawSigmaTrim_sigmaFinite:59",
+      "family": "C12-raw-measure-trim",
+      "fixture": false,
+      "diagnostic": false,
+      "decl": "rawSigmaTrim_sigmaFinite",
+      "namespace": "AxiomFiniteNeutralSourceTyping",
+      "goal": "theorem _ (k : Fin 3 → Nat) (t : Nat) (β : ℝ) (hβ : 0 ≤ β) (E : Finset (FiniteRawLink k t)) : @SigmaFinite (Config k t) (rawSigma k t E) (@Measure.trim (Config k t) (rawSigma k t E) (inferInstance : MeasurableSpace (Config k t)) (mu k t β) (rawSigma_le k t E))",
+      "action": "verified_class_via AxiomFiniteNeutralSourceTyping.finiteMu_probability",
+      "line": 59,
+      "endLine": 60,
+      "imports": [
+        "import C12NeoMinimalRawSigmaStandaloneBeta",
+        "import Mathlib.MeasureTheory.Measure.Trim"
+      ],
+      "sourceBlob": "a5d996cf3444be8c31ab51e27f878b8248e0b2bc",
+      "logBlob": "d1c765e58c052d48d2f72d8df5ec1243d15971c2",
+      "ref": "09701f30e6ba1ef71890ffae812f328e5567d2c0",
+      "path": "evidence/ym-neo-finite-trim-canonical-945plus7/C12NeoFiniteTrimAcceptedPrerequisites.lean",
+      "logPath": "evidence/ym-neo-finite-trim-canonical-945plus7/C12NeoFiniteTrimAcceptedPrerequisites.log",
+      "audit": {
+        "qualified": "AxiomFiniteNeutralSourceTyping.rawSigmaTrim_sigmaFinite",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "logLine": 3
+      },
+      "errors": [],
+      "status": "native-accepted"
+    },
+    {
+      "id": "C12NeoSourceEnergyStructuralAudit:preferredTrace_continuous:68",
+      "family": "C12-preferred-source-trace",
+      "fixture": false,
+      "diagnostic": false,
+      "decl": "preferredTrace_continuous",
+      "namespace": "AxiomFiniteNeutralSourceTyping",
+      "goal": "theorem _ (k : Fin 3 → Nat) (t : Nat) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d ≠ e) : Continuous (preferredTrace k t x d e hde)",
+      "action": "verified_two_premises Continuous.sub using continuous_const, AxiomWilsonStationaryCandidate.finitePlaquetteDefect_continuous",
+      "line": 68,
+      "endLine": 69,
+      "imports": [
+        "import C12NeoSourceEnergyPrerequisites",
+        "import Lean.Meta.Tactic.LibrarySearch"
+      ],
+      "sourceBlob": "64f3659238f7e95734026f721a3f5e95436964b7",
+      "logBlob": "d84e1faea1fac24f0707f9890140e8570b2b35ac",
+      "ref": "6b3dd87d97c6f2b4848081e4b06f7b3acd1b07d7",
+      "path": "evidence/ym-neo-preferred-source-canonical-945plus17/C12NeoSourceEnergyStructuralAudit.lean",
+      "logPath": "evidence/ym-neo-preferred-source-canonical-945plus17/C12NeoSourceEnergyStructuralAudit.log",
+      "audit": {
+        "qualified": "AxiomFiniteNeutralSourceTyping.preferredTrace_continuous",
+        "axioms": [
+          "propext",
+          "sorryAx",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "logLine": 3
+      },
+      "errors": [],
+      "status": "native-rejected"
+    },
+    {
+      "id": "C12NeoSourceEnergyStructuralAudit:preferredTrace_continuous_reversed:72",
+      "family": "C12-preferred-source-trace",
+      "fixture": false,
+      "diagnostic": false,
+      "decl": "preferredTrace_continuous_reversed",
+      "namespace": "AxiomFiniteNeutralSourceTyping",
+      "goal": "theorem _ (k : Fin 3 → Nat) (t : Nat) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d ≠ e) : Continuous (preferredTrace k t x d e hde)",
+      "action": "verified_two_premises Continuous.sub using AxiomWilsonStationaryCandidate.finitePlaquetteDefect_continuous, continuous_const",
+      "line": 72,
+      "endLine": 73,
+      "imports": [
+        "import C12NeoSourceEnergyPrerequisites",
+        "import Lean.Meta.Tactic.LibrarySearch"
+      ],
+      "sourceBlob": "64f3659238f7e95734026f721a3f5e95436964b7",
+      "logBlob": "d84e1faea1fac24f0707f9890140e8570b2b35ac",
+      "ref": "6b3dd87d97c6f2b4848081e4b06f7b3acd1b07d7",
+      "path": "evidence/ym-neo-preferred-source-canonical-945plus17/C12NeoSourceEnergyStructuralAudit.lean",
+      "logPath": "evidence/ym-neo-preferred-source-canonical-945plus17/C12NeoSourceEnergyStructuralAudit.log",
+      "audit": {
+        "qualified": "AxiomFiniteNeutralSourceTyping.preferredTrace_continuous_reversed",
+        "axioms": [
+          "propext",
+          "sorryAx",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "logLine": 8
+      },
+      "errors": [],
+      "status": "native-rejected"
+    },
+    {
+      "id": "C12NeoPreferredTraceNextAudit:preferredTrace_measurable:53",
+      "family": "C12-preferred-source-trace",
+      "fixture": false,
+      "diagnostic": false,
+      "decl": "preferredTrace_measurable",
+      "namespace": "AxiomFiniteNeutralSourceTyping",
+      "goal": "theorem _ (k : Fin 3 → Nat) (t : Nat) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d ≠ e) : Measurable (preferredTrace k t x d e hde)",
+      "action": "verified_one_premise Continuous.measurable via AxiomFiniteNeutralSourceTyping.preferredTrace_continuous",
+      "line": 53,
+      "endLine": 54,
+      "imports": [
+        "import C12NeoSourceEnergyAcceptedPrerequisites"
+      ],
+      "sourceBlob": "a864d4d2740977b2cfb0596158530a02f160dc4f",
+      "logBlob": "a273f7499651fb77769cba0668085e5703624869",
+      "ref": "6b3dd87d97c6f2b4848081e4b06f7b3acd1b07d7",
+      "path": "evidence/ym-neo-preferred-source-canonical-945plus17/C12NeoPreferredTraceNextAudit.lean",
+      "logPath": "evidence/ym-neo-preferred-source-canonical-945plus17/C12NeoPreferredTraceNextAudit.log",
+      "audit": {
+        "qualified": "AxiomFiniteNeutralSourceTyping.preferredTrace_measurable",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "logLine": 9
+      },
+      "errors": [],
+      "status": "native-accepted"
+    },
+    {
+      "id": "C12NeoPreferredTraceNextAudit:preferredTraceScaled_continuous:57",
+      "family": "C12-preferred-source-trace",
+      "fixture": false,
+      "diagnostic": false,
+      "decl": "preferredTraceScaled_continuous",
+      "namespace": "AxiomFiniteNeutralSourceTyping",
+      "goal": "theorem _ (k : Fin 3 → Nat) (t : Nat) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d ≠ e) (h : ℝ) : Continuous (fun u : Config k t => h * preferredTrace k t x d e hde u)",
+      "action": "verified_two_premises Continuous.mul using continuous_const, AxiomFiniteNeutralSourceTyping.preferredTrace_continuous",
+      "line": 57,
+      "endLine": 58,
+      "imports": [
+        "import C12NeoSourceEnergyAcceptedPrerequisites"
+      ],
+      "sourceBlob": "a864d4d2740977b2cfb0596158530a02f160dc4f",
+      "logBlob": "a273f7499651fb77769cba0668085e5703624869",
+      "ref": "6b3dd87d97c6f2b4848081e4b06f7b3acd1b07d7",
+      "path": "evidence/ym-neo-preferred-source-canonical-945plus17/C12NeoPreferredTraceNextAudit.lean",
+      "logPath": "evidence/ym-neo-preferred-source-canonical-945plus17/C12NeoPreferredTraceNextAudit.log",
+      "audit": {
+        "qualified": "AxiomFiniteNeutralSourceTyping.preferredTraceScaled_continuous",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "logLine": 10
+      },
+      "errors": [],
+      "status": "native-accepted"
+    },
+    {
+      "id": "C12NeoPreferredTraceNextAudit:preferredTraceScaled_continuous_reversed:62",
+      "family": "C12-preferred-source-trace",
+      "fixture": false,
+      "diagnostic": false,
+      "decl": "preferredTraceScaled_continuous_reversed",
+      "namespace": "AxiomFiniteNeutralSourceTyping",
+      "goal": "theorem _ (k : Fin 3 → Nat) (t : Nat) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d ≠ e) (h : ℝ) : Continuous (fun u : Config k t => h * preferredTrace k t x d e hde u)",
+      "action": "verified_two_premises Continuous.mul using AxiomFiniteNeutralSourceTyping.preferredTrace_continuous, continuous_const",
+      "line": 62,
+      "endLine": 63,
+      "imports": [
+        "import C12NeoSourceEnergyAcceptedPrerequisites"
+      ],
+      "sourceBlob": "a864d4d2740977b2cfb0596158530a02f160dc4f",
+      "logBlob": "a273f7499651fb77769cba0668085e5703624869",
+      "ref": "6b3dd87d97c6f2b4848081e4b06f7b3acd1b07d7",
+      "path": "evidence/ym-neo-preferred-source-canonical-945plus17/C12NeoPreferredTraceNextAudit.lean",
+      "logPath": "evidence/ym-neo-preferred-source-canonical-945plus17/C12NeoPreferredTraceNextAudit.log",
+      "audit": {
+        "qualified": "AxiomFiniteNeutralSourceTyping.preferredTraceScaled_continuous_reversed",
+        "axioms": [
+          "propext",
+          "sorryAx",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "logLine": 13
+      },
+      "errors": [
+        {
+          "line": 63,
+          "col": 2,
+          "message": "Tactic `apply` failed: could not unify the conclusion of 'preferredTrace_continuous'"
+        }
+      ],
+      "status": "native-rejected"
+    },
+    {
+      "id": "C12NeoPreferredTraceStructuralQualified:preferredTrace_continuous:68",
+      "family": "C12-preferred-source-trace",
+      "fixture": false,
+      "diagnostic": false,
+      "decl": "preferredTrace_continuous",
+      "namespace": "AxiomFiniteNeutralSourceTyping",
+      "goal": "theorem _ (k : Fin 3 → Nat) (t : Nat) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d ≠ e) : Continuous (preferredTrace k t x d e hde)",
+      "action": "verified_two_premises Continuous.sub using continuous_const, MassGapArchive.ConstructedDomain.finitePlaquetteDefect_continuous",
+      "line": 68,
+      "endLine": 69,
+      "imports": [
+        "import C12NeoSourceEnergyPrerequisites",
+        "import Lean.Meta.Tactic.LibrarySearch"
+      ],
+      "sourceBlob": "31b25fe536f0c47ea1fcc72dcdc502a7a63d84ab",
+      "logBlob": "5f275b9d45aa0093be26ac8fc5cd70e0b0a7b29d",
+      "ref": "6b3dd87d97c6f2b4848081e4b06f7b3acd1b07d7",
+      "path": "evidence/ym-neo-preferred-source-canonical-945plus17/C12NeoPreferredTraceStructuralQualified.lean",
+      "logPath": "evidence/ym-neo-preferred-source-canonical-945plus17/C12NeoPreferredTraceStructuralQualified.log",
+      "audit": {
+        "qualified": "AxiomFiniteNeutralSourceTyping.preferredTrace_continuous",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "logLine": 2
+      },
+      "errors": [],
+      "status": "native-accepted"
+    },
+    {
+      "id": "C12NeoPreferredTraceStructuralQualified:preferredTrace_continuous_reversed:72",
+      "family": "C12-preferred-source-trace",
+      "fixture": false,
+      "diagnostic": false,
+      "decl": "preferredTrace_continuous_reversed",
+      "namespace": "AxiomFiniteNeutralSourceTyping",
+      "goal": "theorem _ (k : Fin 3 → Nat) (t : Nat) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d ≠ e) : Continuous (preferredTrace k t x d e hde)",
+      "action": "verified_two_premises Continuous.sub using MassGapArchive.ConstructedDomain.finitePlaquetteDefect_continuous, continuous_const",
+      "line": 72,
+      "endLine": 73,
+      "imports": [
+        "import C12NeoSourceEnergyPrerequisites",
+        "import Lean.Meta.Tactic.LibrarySearch"
+      ],
+      "sourceBlob": "31b25fe536f0c47ea1fcc72dcdc502a7a63d84ab",
+      "logBlob": "5f275b9d45aa0093be26ac8fc5cd70e0b0a7b29d",
+      "ref": "6b3dd87d97c6f2b4848081e4b06f7b3acd1b07d7",
+      "path": "evidence/ym-neo-preferred-source-canonical-945plus17/C12NeoPreferredTraceStructuralQualified.lean",
+      "logPath": "evidence/ym-neo-preferred-source-canonical-945plus17/C12NeoPreferredTraceStructuralQualified.log",
+      "audit": {
+        "qualified": "AxiomFiniteNeutralSourceTyping.preferredTrace_continuous_reversed",
+        "axioms": [
+          "propext",
+          "sorryAx",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "logLine": 19
+      },
+      "errors": [
+        {
+          "line": 73,
+          "col": 2,
+          "message": "Tactic `apply` failed: could not unify the conclusion of 'finitePlaquetteDefect_continuous'"
+        }
+      ],
+      "status": "native-rejected"
+    },
+    {
+      "id": "C12NeoPreferredTraceExpContinuityAudit:preferredTraceExp_continuous:30",
+      "family": "C12-preferred-source-trace",
+      "fixture": false,
+      "diagnostic": false,
+      "decl": "preferredTraceExp_continuous",
+      "namespace": "AxiomFiniteNeutralSourceTyping",
+      "goal": "theorem _ (k : Fin 3 → Nat) (t : Nat) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d ≠ e) (h : ℝ) : Continuous (fun u : Config k t => Real.exp (h * preferredTrace k t x d e hde u))",
+      "action": "verified_two_premises Continuous.comp' using Real.continuous_exp, AxiomFiniteNeutralSourceTyping.preferredTraceScaled_continuous",
+      "line": 30,
+      "endLine": 31,
+      "imports": [
+        "import C12NeoPreferredTraceNextAccepted"
+      ],
+      "sourceBlob": "e5b33a145f1b25522dd55af1704048a44e2564f7",
+      "logBlob": "25d9e1c4bea41864ce0e5517e837d4ced5b0ebf8",
+      "ref": "6b3dd87d97c6f2b4848081e4b06f7b3acd1b07d7",
+      "path": "evidence/ym-neo-preferred-source-canonical-945plus17/C12NeoPreferredTraceExpContinuityAudit.lean",
+      "logPath": "evidence/ym-neo-preferred-source-canonical-945plus17/C12NeoPreferredTraceExpContinuityAudit.log",
+      "audit": {
+        "qualified": "AxiomFiniteNeutralSourceTyping.preferredTraceExp_continuous",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "logLine": 6
+      },
+      "errors": [],
+      "status": "native-accepted"
+    },
+    {
+      "id": "C12NeoPreferredTraceExpContinuityAudit:preferredTraceExp_continuous_reversed:38",
+      "family": "C12-preferred-source-trace",
+      "fixture": false,
+      "diagnostic": false,
+      "decl": "preferredTraceExp_continuous_reversed",
+      "namespace": "AxiomFiniteNeutralSourceTyping",
+      "goal": "theorem _ (k : Fin 3 → Nat) (t : Nat) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d ≠ e) (h : ℝ) : Continuous (fun u : Config k t => Real.exp (h * preferredTrace k t x d e hde u))",
+      "action": "verified_two_premises Continuous.comp' using AxiomFiniteNeutralSourceTyping.preferredTraceScaled_continuous, Real.continuous_exp",
+      "line": 38,
+      "endLine": 39,
+      "imports": [
+        "import C12NeoPreferredTraceNextAccepted"
+      ],
+      "sourceBlob": "e5b33a145f1b25522dd55af1704048a44e2564f7",
+      "logBlob": "25d9e1c4bea41864ce0e5517e837d4ced5b0ebf8",
+      "ref": "6b3dd87d97c6f2b4848081e4b06f7b3acd1b07d7",
+      "path": "evidence/ym-neo-preferred-source-canonical-945plus17/C12NeoPreferredTraceExpContinuityAudit.lean",
+      "logPath": "evidence/ym-neo-preferred-source-canonical-945plus17/C12NeoPreferredTraceExpContinuityAudit.log",
+      "audit": {
+        "qualified": "AxiomFiniteNeutralSourceTyping.preferredTraceExp_continuous_reversed",
+        "axioms": [
+          "propext",
+          "sorryAx",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "logLine": 12
+      },
+      "errors": [
+        {
+          "line": 39,
+          "col": 2,
+          "message": "Tactic `apply` failed: could not unify the conclusion of 'preferredTraceScaled_continuous'"
+        }
+      ],
+      "status": "native-rejected"
+    },
+    {
+      "id": "C12NeoPreferredExpIntegrableAudit:preferredTraceExp_continuous:76",
+      "family": "C12-preferred-source-trace",
+      "fixture": false,
+      "diagnostic": false,
+      "decl": "preferredTraceExp_continuous",
+      "namespace": "AxiomFiniteNeutralSourceTyping",
+      "goal": "theorem _ (k : Fin 3 → Nat) (t : Nat) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d ≠ e) (h : ℝ) : Continuous (fun u : Config k t => Real.exp (h * preferredTrace k t x d e hde u))",
+      "action": "verified_two_premises Continuous.comp' using Real.continuous_exp, AxiomFiniteNeutralSourceTyping.preferredTraceScaled_continuous",
+      "line": 76,
+      "endLine": 77,
+      "imports": [
+        "import C12NeoPreferredTraceNextAccepted",
+        "import Mathlib.MeasureTheory.Function.LocallyIntegrable"
+      ],
+      "sourceBlob": "3aa28ce74af3bad5661d8facb6ca80fe26c2fc39",
+      "logBlob": "bbf66b13af391f9d8e69491669caab3f64aa28be",
+      "ref": "6b3dd87d97c6f2b4848081e4b06f7b3acd1b07d7",
+      "path": "evidence/ym-neo-preferred-source-canonical-945plus17/C12NeoPreferredExpIntegrableAudit.lean",
+      "logPath": "evidence/ym-neo-preferred-source-canonical-945plus17/C12NeoPreferredExpIntegrableAudit.log",
+      "audit": {
+        "qualified": "AxiomFiniteNeutralSourceTyping.preferredTraceExp_continuous",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "logLine": 1
+      },
+      "errors": [],
+      "status": "native-accepted"
+    },
+    {
+      "id": "C12NeoPreferredExpIntegrableAudit:preferredTraceExp_integrable:94",
+      "family": "C12-preferred-source-trace",
+      "fixture": false,
+      "diagnostic": false,
+      "decl": "preferredTraceExp_integrable",
+      "namespace": "AxiomFiniteNeutralSourceTyping",
+      "goal": "theorem _ (k : Fin 3 → Nat) (t : Nat) (β h : ℝ) (hβ : 0 ≤ β) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d ≠ e) : Integrable (fun u : Config k t => Real.exp (h * preferredTrace k t x d e hde u)) (mu k t β)",
+      "action": "verified_two_under_class AxiomFiniteNeutralSourceTyping.finiteMu_probability apply Continuous.integrable_of_hasCompactSupport using AxiomFiniteNeutralSourceTyping.preferredTraceExp_continuous, HasCompactSupport.of_compactSpace",
+      "line": 94,
+      "endLine": 95,
+      "imports": [
+        "import C12NeoPreferredTraceNextAccepted",
+        "import Mathlib.MeasureTheory.Function.LocallyIntegrable"
+      ],
+      "sourceBlob": "3aa28ce74af3bad5661d8facb6ca80fe26c2fc39",
+      "logBlob": "bbf66b13af391f9d8e69491669caab3f64aa28be",
+      "ref": "6b3dd87d97c6f2b4848081e4b06f7b3acd1b07d7",
+      "path": "evidence/ym-neo-preferred-source-canonical-945plus17/C12NeoPreferredExpIntegrableAudit.lean",
+      "logPath": "evidence/ym-neo-preferred-source-canonical-945plus17/C12NeoPreferredExpIntegrableAudit.log",
+      "audit": {
+        "qualified": "AxiomFiniteNeutralSourceTyping.preferredTraceExp_integrable",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "logLine": 17
+      },
+      "errors": [],
+      "status": "native-accepted"
+    },
+    {
+      "id": "C12NeoPreferredProofSerializationAndBoundsAudit:finiteSigmaValid_sourceComplement:88",
+      "family": "C12-raw-measure-trim",
+      "fixture": false,
+      "diagnostic": false,
+      "decl": "finiteSigmaValid_sourceComplement",
+      "namespace": "AxiomFiniteNeutralSourceTyping",
+      "goal": "theorem _ (k : Fin 3 → Nat) (t : Nat) (β : ℝ) (hβ : 0 ≤ β) (x : FiniteOrigin k t) (d : FiniteDirection) : finiteSigmaValid k t β (rawSigma k t (sourceComplement k t x d))",
+      "action": "verified_premise_local AxiomFiniteNeutralSourceTyping.finiteSigmaValid_rawSigma",
+      "line": 88,
+      "endLine": 89,
+      "imports": [
+        "import C12NeoPreferredExpIntegrabilityAccepted",
+        "import Lean.Meta.Tactic.LibrarySearch"
+      ],
+      "sourceBlob": "9aafda4953c200ee34827c2782c7bab91da240bb",
+      "logBlob": "f338910182993ca5476e93f877084d54b3414bbb",
+      "ref": "6b3dd87d97c6f2b4848081e4b06f7b3acd1b07d7",
+      "path": "evidence/ym-neo-preferred-source-canonical-945plus17/C12NeoPreferredProofSerializationAndBoundsAudit.lean",
+      "logPath": "evidence/ym-neo-preferred-source-canonical-945plus17/C12NeoPreferredProofSerializationAndBoundsAudit.log",
+      "audit": {
+        "qualified": "AxiomFiniteNeutralSourceTyping.finiteSigmaValid_sourceComplement",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "logLine": 12
+      },
+      "errors": [],
+      "status": "native-accepted"
+    },
+    {
+      "id": "C12NeoPreferredProofSerializationAndBoundsAudit:preferredTrace_defect_bounds:100",
+      "family": "C12-preferred-source-trace",
+      "fixture": false,
+      "diagnostic": false,
+      "decl": "preferredTrace_defect_bounds",
+      "namespace": "AxiomFiniteNeutralSourceTyping",
+      "goal": "theorem _ (k : Fin 3 → Nat) (t : Nat) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d ≠ e) (u : Config k t) : 0 ≤ finitePlaquetteDefect k t u x d e hde ∧ finitePlaquetteDefect k t u x d e hde ≤ 2",
+      "action": "verified_premise_local AxiomWilsonStationaryCandidate.su2_trace_defect_bounded",
+      "line": 100,
+      "endLine": 101,
+      "imports": [
+        "import C12NeoPreferredExpIntegrabilityAccepted",
+        "import Lean.Meta.Tactic.LibrarySearch"
+      ],
+      "sourceBlob": "9aafda4953c200ee34827c2782c7bab91da240bb",
+      "logBlob": "f338910182993ca5476e93f877084d54b3414bbb",
+      "ref": "6b3dd87d97c6f2b4848081e4b06f7b3acd1b07d7",
+      "path": "evidence/ym-neo-preferred-source-canonical-945plus17/C12NeoPreferredProofSerializationAndBoundsAudit.lean",
+      "logPath": "evidence/ym-neo-preferred-source-canonical-945plus17/C12NeoPreferredProofSerializationAndBoundsAudit.log",
+      "audit": {
+        "qualified": "AxiomFiniteNeutralSourceTyping.preferredTrace_defect_bounds",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "logLine": 21
+      },
+      "errors": [],
+      "status": "native-accepted"
+    },
+    {
+      "id": "C12NeoPreferredProofSerializationAndBoundsAudit:preferredTrace_abs_bounds:106",
+      "family": "C12-preferred-source-trace",
+      "fixture": false,
+      "diagnostic": false,
+      "decl": "preferredTrace_abs_bounds",
+      "namespace": "AxiomFiniteNeutralSourceTyping",
+      "goal": "theorem _ (k : Fin 3 → Nat) (t : Nat) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d ≠ e) (u : Config k t) : -1 ≤ preferredTrace k t x d e hde u ∧ preferredTrace k t x d e hde u ≤ 1",
+      "action": "verified_chain_local AxiomFiniteNeutralSourceTyping.preferredTrace_abs_bounds_of_defect_bounds via AxiomFiniteNeutralSourceTyping.preferredTrace_defect_bounds",
+      "line": 106,
+      "endLine": 107,
+      "imports": [
+        "import C12NeoPreferredExpIntegrabilityAccepted",
+        "import Lean.Meta.Tactic.LibrarySearch"
+      ],
+      "sourceBlob": "9aafda4953c200ee34827c2782c7bab91da240bb",
+      "logBlob": "f338910182993ca5476e93f877084d54b3414bbb",
+      "ref": "6b3dd87d97c6f2b4848081e4b06f7b3acd1b07d7",
+      "path": "evidence/ym-neo-preferred-source-canonical-945plus17/C12NeoPreferredProofSerializationAndBoundsAudit.lean",
+      "logPath": "evidence/ym-neo-preferred-source-canonical-945plus17/C12NeoPreferredProofSerializationAndBoundsAudit.log",
+      "audit": {
+        "qualified": "AxiomFiniteNeutralSourceTyping.preferredTrace_abs_bounds",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "logLine": 26
+      },
+      "errors": [],
+      "status": "native-accepted"
+    },
+    {
+      "id": "C12NeoPreferredProofSerializationAndBoundsAudit:preferredTrace_abs_le_one:109",
+      "family": "C12-preferred-source-trace",
+      "fixture": false,
+      "diagnostic": false,
+      "decl": "preferredTrace_abs_le_one",
+      "namespace": "AxiomFiniteNeutralSourceTyping",
+      "goal": "theorem _ (k : Fin 3 → Nat) (t : Nat) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d ≠ e) (u : Config k t) : |preferredTrace k t x d e hde u| ≤ (1 : ℝ)",
+      "action": "verified_iff_mpr abs_le via AxiomFiniteNeutralSourceTyping.preferredTrace_abs_bounds",
+      "line": 109,
+      "endLine": 110,
+      "imports": [
+        "import C12NeoPreferredExpIntegrabilityAccepted",
+        "import Lean.Meta.Tactic.LibrarySearch"
+      ],
+      "sourceBlob": "9aafda4953c200ee34827c2782c7bab91da240bb",
+      "logBlob": "f338910182993ca5476e93f877084d54b3414bbb",
+      "ref": "6b3dd87d97c6f2b4848081e4b06f7b3acd1b07d7",
+      "path": "evidence/ym-neo-preferred-source-canonical-945plus17/C12NeoPreferredProofSerializationAndBoundsAudit.lean",
+      "logPath": "evidence/ym-neo-preferred-source-canonical-945plus17/C12NeoPreferredProofSerializationAndBoundsAudit.log",
+      "audit": {
+        "qualified": "AxiomFiniteNeutralSourceTyping.preferredTrace_abs_le_one",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "logLine": 27
+      },
+      "errors": [],
+      "status": "native-accepted"
+    },
+    {
+      "id": "C12NeoComponentEnergyFixedSumQualified:componentEnergy_continuous:63",
+      "family": "C12-retained-component-energy",
+      "fixture": false,
+      "diagnostic": false,
+      "decl": "componentEnergy_continuous",
+      "namespace": "AxiomFiniteNeutralSourceTyping",
+      "goal": "theorem _ (k : Fin 3 → Nat) (t : Nat) (m : Masks k t) : Continuous (componentEnergy k t m)",
+      "action": "verified_fixed_sum_cases continuous_finsetSum count 3 using preferredTrace_continuous, continuous_const",
+      "line": 63,
+      "endLine": 64,
+      "imports": [
+        "import C12NeoPreferredProofBoundsAccepted",
+        "import Mathlib.Tactic.SplitIfs"
+      ],
+      "sourceBlob": "c2e528055a4abb4b42dde994a441dc41643a2916",
+      "logBlob": "104da54e9d7c1416862a24ebbc4084515d915bd7",
+      "ref": "fa8a453d2fc4b60eebed9679005cd04230125d95",
+      "path": "evidence/ym-neo-energy-fiber-canonical-945plus23/C12NeoComponentEnergyFixedSumQualified.lean",
+      "logPath": "evidence/ym-neo-energy-fiber-canonical-945plus23/C12NeoComponentEnergyFixedSumQualified.log",
+      "audit": {
+        "qualified": "AxiomFiniteNeutralSourceTyping.componentEnergy_continuous",
+        "axioms": [
+          "propext",
+          "sorryAx",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "logLine": 2
+      },
+      "errors": [
+        {
+          "line": 64,
+          "col": 2,
+          "message": "no retained exact premise closes this native branch"
+        }
+      ],
+      "status": "native-rejected"
+    },
+    {
+      "id": "C12NeoComponentEnergyFixedSumQualifiedDiagnostic:componentEnergy_continuous:65",
+      "family": "C12-retained-component-energy",
+      "fixture": false,
+      "diagnostic": false,
+      "decl": "componentEnergy_continuous",
+      "namespace": "AxiomFiniteNeutralSourceTyping",
+      "goal": "theorem _ (k : Fin 3 → Nat) (t : Nat) (m : Masks k t) : Continuous (componentEnergy k t m)",
+      "action": "verified_fixed_sum_cases continuous_finsetSum count 3 using preferredTrace_continuous, continuous_const",
+      "line": 65,
+      "endLine": 66,
+      "imports": [
+        "import C12NeoPreferredProofBoundsAccepted",
+        "import Mathlib.Tactic.SplitIfs"
+      ],
+      "sourceBlob": "e0bb9b7e90ab40af34633e17b24e6b54bd030675",
+      "logBlob": "cd0791cf66f669c23a4f924cb13611049dc11ad6",
+      "ref": "fa8a453d2fc4b60eebed9679005cd04230125d95",
+      "path": "evidence/ym-neo-energy-fiber-canonical-945plus23/C12NeoComponentEnergyFixedSumQualifiedDiagnostic.lean",
+      "logPath": "evidence/ym-neo-energy-fiber-canonical-945plus23/C12NeoComponentEnergyFixedSumQualifiedDiagnostic.log",
+      "audit": {
+        "qualified": "AxiomFiniteNeutralSourceTyping.componentEnergy_continuous",
+        "axioms": [
+          "propext",
+          "sorryAx",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "logLine": 6
+      },
+      "errors": [
+        {
+          "line": 66,
+          "col": 2,
+          "message": "Tactic `«tacticVerified_fixed_sum_cases_Count_Using_,_»` has not been implemented"
+        }
+      ],
+      "status": "native-rejected"
+    },
+    {
+      "id": "C12NeoComponentEnergyFixedSumQualifiedDiagnostic2:componentEnergy_continuous:65",
+      "family": "C12-retained-component-energy",
+      "fixture": false,
+      "diagnostic": false,
+      "decl": "componentEnergy_continuous",
+      "namespace": "AxiomFiniteNeutralSourceTyping",
+      "goal": "theorem _ (k : Fin 3 → Nat) (t : Nat) (m : Masks k t) : Continuous (componentEnergy k t m)",
+      "action": "verified_fixed_sum_cases continuous_finsetSum count 3 using preferredTrace_continuous, continuous_const",
+      "line": 65,
+      "endLine": 66,
+      "imports": [
+        "import C12NeoPreferredProofBoundsAccepted",
+        "import Mathlib.Tactic.SplitIfs"
+      ],
+      "sourceBlob": "a8d472c6a39d0b77cb34a76e4723df1203583392",
+      "logBlob": "aa11c7634a91628919bba7bbbb3289165d253581",
+      "ref": "fa8a453d2fc4b60eebed9679005cd04230125d95",
+      "path": "evidence/ym-neo-energy-fiber-canonical-945plus23/C12NeoComponentEnergyFixedSumQualifiedDiagnostic2.lean",
+      "logPath": "evidence/ym-neo-energy-fiber-canonical-945plus23/C12NeoComponentEnergyFixedSumQualifiedDiagnostic2.log",
+      "audit": {
+        "qualified": "AxiomFiniteNeutralSourceTyping.componentEnergy_continuous",
+        "axioms": [
+          "propext",
+          "sorryAx",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "logLine": 42
+      },
+      "errors": [
+        {
+          "line": 66,
+          "col": 2,
+          "message": "no retained exact premise closes this native branch:"
+        }
+      ],
+      "status": "native-rejected"
+    },
+    {
+      "id": "C12NeoComponentEnergyFixedSumQualifiedExact:componentEnergy_continuous:65",
+      "family": "C12-retained-component-energy",
+      "fixture": false,
+      "diagnostic": false,
+      "decl": "componentEnergy_continuous",
+      "namespace": "AxiomFiniteNeutralSourceTyping",
+      "goal": "theorem _ (k : Fin 3 → Nat) (t : Nat) (m : Masks k t) : Continuous (componentEnergy k t m)",
+      "action": "verified_fixed_sum_cases continuous_finsetSum count 3 using AxiomFiniteNeutralSourceTyping.preferredTrace_continuous, continuous_const",
+      "line": 65,
+      "endLine": 66,
+      "imports": [
+        "import C12NeoPreferredProofBoundsAccepted",
+        "import Mathlib.Tactic.SplitIfs"
+      ],
+      "sourceBlob": "f186387d66b06234720a1f06bfcae3a4bec6e505",
+      "logBlob": "d886214df5e7a9e54173b375dee6c11cd85a3cbb",
+      "ref": "fa8a453d2fc4b60eebed9679005cd04230125d95",
+      "path": "evidence/ym-neo-energy-fiber-canonical-945plus23/C12NeoComponentEnergyFixedSumQualifiedExact.lean",
+      "logPath": "evidence/ym-neo-energy-fiber-canonical-945plus23/C12NeoComponentEnergyFixedSumQualifiedExact.log",
+      "audit": {
+        "qualified": "AxiomFiniteNeutralSourceTyping.componentEnergy_continuous",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "logLine": 46
+      },
+      "errors": [],
+      "status": "native-accepted"
+    },
+    {
+      "id": "C12NeoComponentEnergyFiberAcceptedCandidate:componentEnergy_continuous:108",
+      "family": "C12-retained-component-energy",
+      "fixture": false,
+      "diagnostic": false,
+      "decl": "componentEnergy_continuous",
+      "namespace": "AxiomFiniteNeutralSourceTyping",
+      "goal": "theorem _ (k : Fin 3 → Nat) (t : Nat) (m : Masks k t) : Continuous (componentEnergy k t m)",
+      "action": "verified_fixed_sum_cases continuous_finsetSum count 3 using AxiomFiniteNeutralSourceTyping.preferredTrace_continuous, continuous_const",
+      "line": 108,
+      "endLine": 109,
+      "imports": [
+        "import C12NeoPreferredProofBoundsAccepted",
+        "import Mathlib.Tactic.SplitIfs"
+      ],
+      "sourceBlob": "a7835854c5f291489f902ad45aeaa1602b354fe3",
+      "logBlob": "152cbeb6af0a7ba69b60643673304dc8144cc5e2",
+      "ref": "fa8a453d2fc4b60eebed9679005cd04230125d95",
+      "path": "evidence/ym-neo-energy-fiber-canonical-945plus23/C12NeoComponentEnergyFiberAcceptedCandidate.lean",
+      "logPath": "evidence/ym-neo-energy-fiber-canonical-945plus23/C12NeoComponentEnergyFiberAcceptedCandidate.log",
+      "audit": {
+        "qualified": "AxiomFiniteNeutralSourceTyping.componentEnergy_continuous",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "logLine": 46
+      },
+      "errors": [],
+      "status": "native-accepted"
+    },
+    {
+      "id": "C12NeoComponentEnergyFiberAcceptedCandidate:componentEnergy_measurable:112",
+      "family": "C12-retained-component-energy",
+      "fixture": false,
+      "diagnostic": false,
+      "decl": "componentEnergy_measurable",
+      "namespace": "AxiomFiniteNeutralSourceTyping",
+      "goal": "theorem _ (k : Fin 3 → Nat) (t : Nat) (m : Masks k t) : Measurable (componentEnergy k t m)",
+      "action": "verified_chain_local Continuous.measurable via AxiomFiniteNeutralSourceTyping.componentEnergy_continuous",
+      "line": 112,
+      "endLine": 113,
+      "imports": [
+        "import C12NeoPreferredProofBoundsAccepted",
+        "import Mathlib.Tactic.SplitIfs"
+      ],
+      "sourceBlob": "a7835854c5f291489f902ad45aeaa1602b354fe3",
+      "logBlob": "152cbeb6af0a7ba69b60643673304dc8144cc5e2",
+      "ref": "fa8a453d2fc4b60eebed9679005cd04230125d95",
+      "path": "evidence/ym-neo-energy-fiber-canonical-945plus23/C12NeoComponentEnergyFiberAcceptedCandidate.lean",
+      "logPath": "evidence/ym-neo-energy-fiber-canonical-945plus23/C12NeoComponentEnergyFiberAcceptedCandidate.log",
+      "audit": {
+        "qualified": "AxiomFiniteNeutralSourceTyping.componentEnergy_measurable",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "logLine": 47
+      },
+      "errors": [],
+      "status": "native-accepted"
+    },
+    {
+      "id": "C12NeoComponentEnergyFiberAcceptedCandidate:energyFiberSigma_le:116",
+      "family": "C12-retained-component-energy",
+      "fixture": false,
+      "diagnostic": false,
+      "decl": "energyFiberSigma_le",
+      "namespace": "AxiomFiniteNeutralSourceTyping",
+      "goal": "theorem _ (k : Fin 3 → Nat) (t : Nat) (m : Masks k t) : energyFiberSigma k t m ≤ (inferInstance : MeasurableSpace (Config k t))",
+      "action": "verified_chain_local AxiomFiniteNeutralSourceTyping.energyFiberSigma_le_of_measurable via AxiomFiniteNeutralSourceTyping.componentEnergy_measurable",
+      "line": 116,
+      "endLine": 117,
+      "imports": [
+        "import C12NeoPreferredProofBoundsAccepted",
+        "import Mathlib.Tactic.SplitIfs"
+      ],
+      "sourceBlob": "a7835854c5f291489f902ad45aeaa1602b354fe3",
+      "logBlob": "152cbeb6af0a7ba69b60643673304dc8144cc5e2",
+      "ref": "fa8a453d2fc4b60eebed9679005cd04230125d95",
+      "path": "evidence/ym-neo-energy-fiber-canonical-945plus23/C12NeoComponentEnergyFiberAcceptedCandidate.lean",
+      "logPath": "evidence/ym-neo-energy-fiber-canonical-945plus23/C12NeoComponentEnergyFiberAcceptedCandidate.log",
+      "audit": {
+        "qualified": "AxiomFiniteNeutralSourceTyping.energyFiberSigma_le",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "logLine": 48
+      },
+      "errors": [],
+      "status": "native-accepted"
+    },
+    {
+      "id": "C12NeoComponentEnergyFiberAcceptedCandidate:energyFiberSigmaTrim_sigmaFinite:120",
+      "family": "C12-retained-component-energy",
+      "fixture": false,
+      "diagnostic": false,
+      "decl": "energyFiberSigmaTrim_sigmaFinite",
+      "namespace": "AxiomFiniteNeutralSourceTyping",
+      "goal": "theorem _ (k : Fin 3 → Nat) (t : Nat) (β : ℝ) (hβ : 0 ≤ β) (m : Masks k t) : @SigmaFinite (Config k t) (energyFiberSigma k t m) (@Measure.trim (Config k t) (energyFiberSigma k t m) (inferInstance : MeasurableSpace (Config k t)) (mu k t β) (energyFiberSigma_le k t m))",
+      "action": "verified_class_via AxiomFiniteNeutralSourceTyping.finiteMu_probability",
+      "line": 120,
+      "endLine": 121,
+      "imports": [
+        "import C12NeoPreferredProofBoundsAccepted",
+        "import Mathlib.Tactic.SplitIfs"
+      ],
+      "sourceBlob": "a7835854c5f291489f902ad45aeaa1602b354fe3",
+      "logBlob": "152cbeb6af0a7ba69b60643673304dc8144cc5e2",
+      "ref": "fa8a453d2fc4b60eebed9679005cd04230125d95",
+      "path": "evidence/ym-neo-energy-fiber-canonical-945plus23/C12NeoComponentEnergyFiberAcceptedCandidate.lean",
+      "logPath": "evidence/ym-neo-energy-fiber-canonical-945plus23/C12NeoComponentEnergyFiberAcceptedCandidate.log",
+      "audit": {
+        "qualified": "AxiomFiniteNeutralSourceTyping.energyFiberSigmaTrim_sigmaFinite",
+        "axioms": [
+          "propext",
+          "sorryAx",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "logLine": 57
+      },
+      "errors": [
+        {
+          "line": 121,
+          "col": 3,
+          "message": "unknown tactic"
+        },
+        {
+          "line": 120,
+          "col": 302,
+          "message": "unsolved goals"
+        }
+      ],
+      "status": "native-rejected"
+    },
+    {
+      "id": "C12NeoComponentEnergyFiberAcceptedCandidate:finiteSigmaValid_energyFiberSigma:124",
+      "family": "C12-retained-component-energy",
+      "fixture": false,
+      "diagnostic": false,
+      "decl": "finiteSigmaValid_energyFiberSigma",
+      "namespace": "AxiomFiniteNeutralSourceTyping",
+      "goal": "theorem _ (k : Fin 3 → Nat) (t : Nat) (β : ℝ) (hβ : 0 ≤ β) (m : Masks k t) : finiteSigmaValid k t β (energyFiberSigma k t m)",
+      "action": "verified_exists AxiomFiniteNeutralSourceTyping.energyFiberSigma_le via AxiomFiniteNeutralSourceTyping.energyFiberSigmaTrim_sigmaFinite",
+      "line": 124,
+      "endLine": 125,
+      "imports": [
+        "import C12NeoPreferredProofBoundsAccepted",
+        "import Mathlib.Tactic.SplitIfs"
+      ],
+      "sourceBlob": "a7835854c5f291489f902ad45aeaa1602b354fe3",
+      "logBlob": "152cbeb6af0a7ba69b60643673304dc8144cc5e2",
+      "ref": "fa8a453d2fc4b60eebed9679005cd04230125d95",
+      "path": "evidence/ym-neo-energy-fiber-canonical-945plus23/C12NeoComponentEnergyFiberAcceptedCandidate.lean",
+      "logPath": "evidence/ym-neo-energy-fiber-canonical-945plus23/C12NeoComponentEnergyFiberAcceptedCandidate.log",
+      "audit": {
+        "qualified": "AxiomFiniteNeutralSourceTyping.finiteSigmaValid_energyFiberSigma",
+        "axioms": [
+          "propext",
+          "sorryAx",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "logLine": 61
+      },
+      "errors": [],
+      "status": "native-rejected"
+    },
+    {
+      "id": "C12NeoComponentEnergyFiberAcceptedCandidate2:componentEnergy_continuous:131",
+      "family": "C12-retained-component-energy",
+      "fixture": false,
+      "diagnostic": false,
+      "decl": "componentEnergy_continuous",
+      "namespace": "AxiomFiniteNeutralSourceTyping",
+      "goal": "theorem _ (k : Fin 3 → Nat) (t : Nat) (m : Masks k t) : Continuous (componentEnergy k t m)",
+      "action": "verified_fixed_sum_cases continuous_finsetSum count 3 using AxiomFiniteNeutralSourceTyping.preferredTrace_continuous, continuous_const",
+      "line": 131,
+      "endLine": 132,
+      "imports": [
+        "import C12NeoPreferredProofBoundsAccepted",
+        "import Mathlib.Tactic.SplitIfs"
+      ],
+      "sourceBlob": "f7452a3dc4614b7869b89ba7ec595f0dd5593b04",
+      "logBlob": "a4cb153cc01e7d8aea53528d64b3b80ac8b27a0b",
+      "ref": "fa8a453d2fc4b60eebed9679005cd04230125d95",
+      "path": "evidence/ym-neo-energy-fiber-canonical-945plus23/C12NeoComponentEnergyFiberAcceptedCandidate2.lean",
+      "logPath": "evidence/ym-neo-energy-fiber-canonical-945plus23/C12NeoComponentEnergyFiberAcceptedCandidate2.log",
+      "audit": {
+        "qualified": "AxiomFiniteNeutralSourceTyping.componentEnergy_continuous",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "logLine": 46
+      },
+      "errors": [],
+      "status": "native-accepted"
+    },
+    {
+      "id": "C12NeoComponentEnergyFiberAcceptedCandidate2:componentEnergy_measurable:135",
+      "family": "C12-retained-component-energy",
+      "fixture": false,
+      "diagnostic": false,
+      "decl": "componentEnergy_measurable",
+      "namespace": "AxiomFiniteNeutralSourceTyping",
+      "goal": "theorem _ (k : Fin 3 → Nat) (t : Nat) (m : Masks k t) : Measurable (componentEnergy k t m)",
+      "action": "verified_chain_local Continuous.measurable via AxiomFiniteNeutralSourceTyping.componentEnergy_continuous",
+      "line": 135,
+      "endLine": 136,
+      "imports": [
+        "import C12NeoPreferredProofBoundsAccepted",
+        "import Mathlib.Tactic.SplitIfs"
+      ],
+      "sourceBlob": "f7452a3dc4614b7869b89ba7ec595f0dd5593b04",
+      "logBlob": "a4cb153cc01e7d8aea53528d64b3b80ac8b27a0b",
+      "ref": "fa8a453d2fc4b60eebed9679005cd04230125d95",
+      "path": "evidence/ym-neo-energy-fiber-canonical-945plus23/C12NeoComponentEnergyFiberAcceptedCandidate2.lean",
+      "logPath": "evidence/ym-neo-energy-fiber-canonical-945plus23/C12NeoComponentEnergyFiberAcceptedCandidate2.log",
+      "audit": {
+        "qualified": "AxiomFiniteNeutralSourceTyping.componentEnergy_measurable",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "logLine": 47
+      },
+      "errors": [],
+      "status": "native-accepted"
+    },
+    {
+      "id": "C12NeoComponentEnergyFiberAcceptedCandidate2:energyFiberSigma_le:139",
+      "family": "C12-retained-component-energy",
+      "fixture": false,
+      "diagnostic": false,
+      "decl": "energyFiberSigma_le",
+      "namespace": "AxiomFiniteNeutralSourceTyping",
+      "goal": "theorem _ (k : Fin 3 → Nat) (t : Nat) (m : Masks k t) : energyFiberSigma k t m ≤ (inferInstance : MeasurableSpace (Config k t))",
+      "action": "verified_chain_local AxiomFiniteNeutralSourceTyping.energyFiberSigma_le_of_measurable via AxiomFiniteNeutralSourceTyping.componentEnergy_measurable",
+      "line": 139,
+      "endLine": 140,
+      "imports": [
+        "import C12NeoPreferredProofBoundsAccepted",
+        "import Mathlib.Tactic.SplitIfs"
+      ],
+      "sourceBlob": "f7452a3dc4614b7869b89ba7ec595f0dd5593b04",
+      "logBlob": "a4cb153cc01e7d8aea53528d64b3b80ac8b27a0b",
+      "ref": "fa8a453d2fc4b60eebed9679005cd04230125d95",
+      "path": "evidence/ym-neo-energy-fiber-canonical-945plus23/C12NeoComponentEnergyFiberAcceptedCandidate2.lean",
+      "logPath": "evidence/ym-neo-energy-fiber-canonical-945plus23/C12NeoComponentEnergyFiberAcceptedCandidate2.log",
+      "audit": {
+        "qualified": "AxiomFiniteNeutralSourceTyping.energyFiberSigma_le",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "logLine": 48
+      },
+      "errors": [],
+      "status": "native-accepted"
+    },
+    {
+      "id": "C12NeoComponentEnergyFiberAcceptedCandidate2:energyFiberSigmaTrim_sigmaFinite:143",
+      "family": "C12-retained-component-energy",
+      "fixture": false,
+      "diagnostic": false,
+      "decl": "energyFiberSigmaTrim_sigmaFinite",
+      "namespace": "AxiomFiniteNeutralSourceTyping",
+      "goal": "theorem _ (k : Fin 3 → Nat) (t : Nat) (β : ℝ) (hβ : 0 ≤ β) (m : Masks k t) : @SigmaFinite (Config k t) (energyFiberSigma k t m) (@Measure.trim (Config k t) (energyFiberSigma k t m) (inferInstance : MeasurableSpace (Config k t)) (mu k t β) (energyFiberSigma_le k t m))",
+      "action": "verified_class_via AxiomFiniteNeutralSourceTyping.finiteMu_probability",
+      "line": 143,
+      "endLine": 144,
+      "imports": [
+        "import C12NeoPreferredProofBoundsAccepted",
+        "import Mathlib.Tactic.SplitIfs"
+      ],
+      "sourceBlob": "f7452a3dc4614b7869b89ba7ec595f0dd5593b04",
+      "logBlob": "a4cb153cc01e7d8aea53528d64b3b80ac8b27a0b",
+      "ref": "fa8a453d2fc4b60eebed9679005cd04230125d95",
+      "path": "evidence/ym-neo-energy-fiber-canonical-945plus23/C12NeoComponentEnergyFiberAcceptedCandidate2.lean",
+      "logPath": "evidence/ym-neo-energy-fiber-canonical-945plus23/C12NeoComponentEnergyFiberAcceptedCandidate2.log",
+      "audit": {
+        "qualified": "AxiomFiniteNeutralSourceTyping.energyFiberSigmaTrim_sigmaFinite",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "logLine": 49
+      },
+      "errors": [],
+      "status": "native-accepted"
+    },
+    {
+      "id": "C12NeoComponentEnergyFiberAcceptedCandidate2:finiteSigmaValid_energyFiberSigma:147",
+      "family": "C12-retained-component-energy",
+      "fixture": false,
+      "diagnostic": false,
+      "decl": "finiteSigmaValid_energyFiberSigma",
+      "namespace": "AxiomFiniteNeutralSourceTyping",
+      "goal": "theorem _ (k : Fin 3 → Nat) (t : Nat) (β : ℝ) (hβ : 0 ≤ β) (m : Masks k t) : finiteSigmaValid k t β (energyFiberSigma k t m)",
+      "action": "verified_exists AxiomFiniteNeutralSourceTyping.energyFiberSigma_le via AxiomFiniteNeutralSourceTyping.energyFiberSigmaTrim_sigmaFinite",
+      "line": 147,
+      "endLine": 148,
+      "imports": [
+        "import C12NeoPreferredProofBoundsAccepted",
+        "import Mathlib.Tactic.SplitIfs"
+      ],
+      "sourceBlob": "f7452a3dc4614b7869b89ba7ec595f0dd5593b04",
+      "logBlob": "a4cb153cc01e7d8aea53528d64b3b80ac8b27a0b",
+      "ref": "fa8a453d2fc4b60eebed9679005cd04230125d95",
+      "path": "evidence/ym-neo-energy-fiber-canonical-945plus23/C12NeoComponentEnergyFiberAcceptedCandidate2.lean",
+      "logPath": "evidence/ym-neo-energy-fiber-canonical-945plus23/C12NeoComponentEnergyFiberAcceptedCandidate2.log",
+      "audit": {
+        "qualified": "AxiomFiniteNeutralSourceTyping.finiteSigmaValid_energyFiberSigma",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "logLine": 52
+      },
+      "errors": [],
+      "status": "native-accepted"
+    },
+    {
+      "id": "C12NeoComponentEnergyFiberClassRuleAudit:componentEnergy_continuous:161",
+      "family": "C12-retained-component-energy",
+      "fixture": false,
+      "diagnostic": false,
+      "decl": "componentEnergy_continuous",
+      "namespace": "AxiomFiniteNeutralSourceTyping",
+      "goal": "theorem _ (k : Fin 3 → Nat) (t : Nat) (m : Masks k t) : Continuous (componentEnergy k t m)",
+      "action": "verified_fixed_sum_cases continuous_finsetSum count 3 using AxiomFiniteNeutralSourceTyping.preferredTrace_continuous, continuous_const",
+      "line": 161,
+      "endLine": 162,
+      "imports": [
+        "import C12NeoPreferredProofBoundsAccepted",
+        "import Mathlib.Tactic.SplitIfs"
+      ],
+      "sourceBlob": "5a04a01813e8b2b908a3b6899243a3ff60a2bd21",
+      "logBlob": "57af017efe67c4e84aa018d5faa8bb1a53c6d7ba",
+      "ref": "fa8a453d2fc4b60eebed9679005cd04230125d95",
+      "path": "evidence/ym-neo-energy-fiber-canonical-945plus23/C12NeoComponentEnergyFiberClassRuleAudit.lean",
+      "logPath": "evidence/ym-neo-energy-fiber-canonical-945plus23/C12NeoComponentEnergyFiberClassRuleAudit.log",
+      "audit": {
+        "qualified": "AxiomFiniteNeutralSourceTyping.componentEnergy_continuous",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "logLine": 46
+      },
+      "errors": [],
+      "status": "native-accepted"
+    },
+    {
+      "id": "C12NeoComponentEnergyFiberClassRuleAudit:componentEnergy_measurable:165",
+      "family": "C12-retained-component-energy",
+      "fixture": false,
+      "diagnostic": false,
+      "decl": "componentEnergy_measurable",
+      "namespace": "AxiomFiniteNeutralSourceTyping",
+      "goal": "theorem _ (k : Fin 3 → Nat) (t : Nat) (m : Masks k t) : Measurable (componentEnergy k t m)",
+      "action": "verified_chain_local Continuous.measurable via AxiomFiniteNeutralSourceTyping.componentEnergy_continuous",
+      "line": 165,
+      "endLine": 166,
+      "imports": [
+        "import C12NeoPreferredProofBoundsAccepted",
+        "import Mathlib.Tactic.SplitIfs"
+      ],
+      "sourceBlob": "5a04a01813e8b2b908a3b6899243a3ff60a2bd21",
+      "logBlob": "57af017efe67c4e84aa018d5faa8bb1a53c6d7ba",
+      "ref": "fa8a453d2fc4b60eebed9679005cd04230125d95",
+      "path": "evidence/ym-neo-energy-fiber-canonical-945plus23/C12NeoComponentEnergyFiberClassRuleAudit.lean",
+      "logPath": "evidence/ym-neo-energy-fiber-canonical-945plus23/C12NeoComponentEnergyFiberClassRuleAudit.log",
+      "audit": {
+        "qualified": "AxiomFiniteNeutralSourceTyping.componentEnergy_measurable",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "logLine": 47
+      },
+      "errors": [],
+      "status": "native-accepted"
+    },
+    {
+      "id": "C12NeoComponentEnergyFiberClassRuleAudit:energyFiberSigma_le:169",
+      "family": "C12-retained-component-energy",
+      "fixture": false,
+      "diagnostic": false,
+      "decl": "energyFiberSigma_le",
+      "namespace": "AxiomFiniteNeutralSourceTyping",
+      "goal": "theorem _ (k : Fin 3 → Nat) (t : Nat) (m : Masks k t) : energyFiberSigma k t m ≤ (inferInstance : MeasurableSpace (Config k t))",
+      "action": "verified_chain_local AxiomFiniteNeutralSourceTyping.energyFiberSigma_le_of_measurable via AxiomFiniteNeutralSourceTyping.componentEnergy_measurable",
+      "line": 169,
+      "endLine": 170,
+      "imports": [
+        "import C12NeoPreferredProofBoundsAccepted",
+        "import Mathlib.Tactic.SplitIfs"
+      ],
+      "sourceBlob": "5a04a01813e8b2b908a3b6899243a3ff60a2bd21",
+      "logBlob": "57af017efe67c4e84aa018d5faa8bb1a53c6d7ba",
+      "ref": "fa8a453d2fc4b60eebed9679005cd04230125d95",
+      "path": "evidence/ym-neo-energy-fiber-canonical-945plus23/C12NeoComponentEnergyFiberClassRuleAudit.lean",
+      "logPath": "evidence/ym-neo-energy-fiber-canonical-945plus23/C12NeoComponentEnergyFiberClassRuleAudit.log",
+      "audit": {
+        "qualified": "AxiomFiniteNeutralSourceTyping.energyFiberSigma_le",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "logLine": 48
+      },
+      "errors": [],
+      "status": "native-accepted"
+    },
+    {
+      "id": "C12NeoComponentEnergyFiberClassRuleAudit:energyFiberSigmaTrim_sigmaFinite:173",
+      "family": "C12-retained-component-energy",
+      "fixture": false,
+      "diagnostic": false,
+      "decl": "energyFiberSigmaTrim_sigmaFinite",
+      "namespace": "AxiomFiniteNeutralSourceTyping",
+      "goal": "theorem _ (k : Fin 3 → Nat) (t : Nat) (β : ℝ) (hβ : 0 ≤ β) (m : Masks k t) : @SigmaFinite (Config k t) (energyFiberSigma k t m) (@Measure.trim (Config k t) (energyFiberSigma k t m) (inferInstance : MeasurableSpace (Config k t)) (mu k t β) (energyFiberSigma_le k t m))",
+      "action": "verified_class_rule_via MeasureTheory.IsFiniteMeasure.toSigmaFinite using AxiomFiniteNeutralSourceTyping.finiteMu_probability",
+      "line": 173,
+      "endLine": 174,
+      "imports": [
+        "import C12NeoPreferredProofBoundsAccepted",
+        "import Mathlib.Tactic.SplitIfs"
+      ],
+      "sourceBlob": "5a04a01813e8b2b908a3b6899243a3ff60a2bd21",
+      "logBlob": "57af017efe67c4e84aa018d5faa8bb1a53c6d7ba",
+      "ref": "fa8a453d2fc4b60eebed9679005cd04230125d95",
+      "path": "evidence/ym-neo-energy-fiber-canonical-945plus23/C12NeoComponentEnergyFiberClassRuleAudit.lean",
+      "logPath": "evidence/ym-neo-energy-fiber-canonical-945plus23/C12NeoComponentEnergyFiberClassRuleAudit.log",
+      "audit": {
+        "qualified": "AxiomFiniteNeutralSourceTyping.energyFiberSigmaTrim_sigmaFinite",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "logLine": 49
+      },
+      "errors": [],
+      "status": "native-accepted"
+    },
+    {
+      "id": "C12NeoComponentEnergyFiberClassRuleAudit:finiteSigmaValid_energyFiberSigma:177",
+      "family": "C12-retained-component-energy",
+      "fixture": false,
+      "diagnostic": false,
+      "decl": "finiteSigmaValid_energyFiberSigma",
+      "namespace": "AxiomFiniteNeutralSourceTyping",
+      "goal": "theorem _ (k : Fin 3 → Nat) (t : Nat) (β : ℝ) (hβ : 0 ≤ β) (m : Masks k t) : finiteSigmaValid k t β (energyFiberSigma k t m)",
+      "action": "verified_exists AxiomFiniteNeutralSourceTyping.energyFiberSigma_le via AxiomFiniteNeutralSourceTyping.energyFiberSigmaTrim_sigmaFinite",
+      "line": 177,
+      "endLine": 178,
+      "imports": [
+        "import C12NeoPreferredProofBoundsAccepted",
+        "import Mathlib.Tactic.SplitIfs"
+      ],
+      "sourceBlob": "5a04a01813e8b2b908a3b6899243a3ff60a2bd21",
+      "logBlob": "57af017efe67c4e84aa018d5faa8bb1a53c6d7ba",
+      "ref": "fa8a453d2fc4b60eebed9679005cd04230125d95",
+      "path": "evidence/ym-neo-energy-fiber-canonical-945plus23/C12NeoComponentEnergyFiberClassRuleAudit.lean",
+      "logPath": "evidence/ym-neo-energy-fiber-canonical-945plus23/C12NeoComponentEnergyFiberClassRuleAudit.log",
+      "audit": {
+        "qualified": "AxiomFiniteNeutralSourceTyping.finiteSigmaValid_energyFiberSigma",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "logLine": 52
+      },
+      "errors": [],
+      "status": "native-accepted"
+    }
+  ]
+}

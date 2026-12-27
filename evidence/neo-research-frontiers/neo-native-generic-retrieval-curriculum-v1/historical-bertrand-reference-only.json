@@ -1,0 +1,312 @@
+{
+  "blob": "626ac1c177f993706dfe79962cb73474b6306444",
+  "events": [
+    {
+      "node": "Q24positive",
+      "goal": "∀ n : ℕ, 2 < n → 0 < n",
+      "dependencies": [],
+      "route": "route-0",
+      "body": "intros; omega",
+      "verified": false,
+      "timeout": true,
+      "axioms": null,
+      "sourceHash": null
+    },
+    {
+      "node": "Q24lower",
+      "goal": "∀ n : ℕ, 512 ≤ n → 4^n < n * n.centralBinom",
+      "dependencies": [],
+      "route": "route-0",
+      "body": "intro n hn; exact Nat.four_pow_lt_mul_centralBinom n (by omega)",
+      "verified": false,
+      "timeout": true,
+      "axioms": null,
+      "sourceHash": null
+    },
+    {
+      "node": "Q24partition",
+      "goal": "∀ n : ℕ, (∏ p ∈ ((Finset.range (2*n/3+1)).filter Nat.Prime), (fun p : ℕ => p ^ (Nat.centralBinom n).factorization p) p) = (∏ p ∈ (((Finset.range (2*n/3+1)).filter Nat.Prime).filter (fun p => p ≤ Nat.sqrt (2*n))), (fun p : ℕ => p ^ (Nat.centralBinom n).factorization p) p) * (∏ p ∈ (((Finset.range (2*n/3+1)).filter Nat.Prime).filter (fun p => ¬ p ≤ Nat.sqrt (2*n))), (fun p : ℕ => p ^ (Nat.centralBinom n).factorization p) p)",
+      "dependencies": [],
+      "route": "route-0",
+      "body": "intro n; symm; exact Finset.prod_filter_mul_prod_filter_not _ _ _",
+      "verified": true,
+      "timeout": false,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "sourceHash": "b54873152257c7dc0977db903bd88f98551494b57b43c61cccf8914726359332"
+    },
+    {
+      "node": "Q24noFactor",
+      "goal": "∀ n p : ℕ, ¬ p.Prime → p ^ (n.centralBinom).factorization p = 1",
+      "dependencies": [],
+      "route": "route-0",
+      "body": "intro n p hp; rw [Nat.factorization_eq_zero_of_not_prime n.centralBinom hp, Nat.pow_zero]",
+      "verified": true,
+      "timeout": false,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "sourceHash": "720fbda643f8d7dc4f215a1b31da8058a64b367bc11e7526a45852292459800f"
+    },
+    {
+      "node": "Q24smallPoint",
+      "goal": "∀ n p : ℕ, 0 < n → p ^ n.centralBinom.factorization p ≤ 2*n",
+      "dependencies": [],
+      "route": "route-0",
+      "body": "intro n p hn; exact pow_factorization_choose_le (mul_pos two_pos hn)",
+      "verified": true,
+      "timeout": false,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "sourceHash": "3efdfed74614e1e1ea7005195f2f98b56fb236a79a1b7672b6e2ed216baeccfb"
+    },
+    {
+      "node": "Q24count",
+      "goal": "∀ n : ℕ, (((Finset.range (2*n/3+1)).filter Nat.Prime).filter (fun p => p ≤ Nat.sqrt (2*n))).card ≤ Nat.sqrt (2*n)",
+      "dependencies": [],
+      "route": "route-0",
+      "body": "intro n\n  have h : #(Finset.Icc 1 (Nat.sqrt (2*n))) = Nat.sqrt (2*n) := by rw [Nat.card_Icc, Nat.add_sub_cancel]\n  refine (Finset.card_le_card fun x hx => ?_).trans h.le\n  obtain ⟨h1, h2⟩ := Finset.mem_filter.1 hx\n  exact Finset.mem_Icc.mpr ⟨(Finset.mem_filter.1 h1).2.one_lt.le, h2⟩",
+      "verified": true,
+      "timeout": false,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "sourceHash": "8f5c9a43595590fe5816c9890986d3557579eddf2a9eedcaf82fa8f36807c7f6"
+    },
+    {
+      "node": "Q24largePoint",
+      "goal": "∀ n p : ℕ, p.Prime → Nat.sqrt (2*n) < p → p ^ n.centralBinom.factorization p ≤ p",
+      "dependencies": [],
+      "route": "route-0",
+      "body": "intro n p hp hs\n  refine (pow_right_mono₀ hp.one_lt.le ?_).trans (pow_one p).le\n  exact Nat.factorization_choose_le_one (sqrt_lt'.mp hs)",
+      "verified": false,
+      "timeout": true,
+      "axioms": null,
+      "sourceHash": null
+    },
+    {
+      "node": "Q24range",
+      "goal": "∀ n : ℕ, 2 < n → (∀ p : ℕ, p.Prime → n < p → 2*n < p) → n.centralBinom = (∏ p ∈ (Finset.range (2*n/3+1)), (fun p : ℕ => p ^ (Nat.centralBinom n).factorization p) p)",
+      "dependencies": [
+        "Q24noFactor"
+      ],
+      "route": "route-0",
+      "body": "intro n n_large no_prime\n  refine (Eq.trans ?_ n.prod_pow_factorization_centralBinom).symm\n  apply Finset.prod_subset\n  · grw [Nat.div_le_self]\n  intro x hx h2x\n  rw [Finset.mem_range, Nat.lt_succ_iff] at hx h2x\n  rw [not_le, div_lt_iff_lt_mul three_pos, mul_comm x] at h2x\n  obtain h | h : ¬ x.Prime ∨ x ≤ n := by simpa [imp_iff_not_or, hx.not_gt] using no_prime x\n  · exact neo_Q24noFactor n x h\n  · rw [factorization_centralBinom_of_two_mul_self_lt_three_mul n_large h h2x, Nat.pow_zero]",
+      "verified": false,
+      "timeout": true,
+      "axioms": null,
+      "sourceHash": null
+    },
+    {
+      "node": "Q24filter",
+      "goal": "∀ n : ℕ, (∏ p ∈ ((Finset.range (2*n/3+1)).filter Nat.Prime), (fun p : ℕ => p ^ (Nat.centralBinom n).factorization p) p) = (∏ p ∈ (Finset.range (2*n/3+1)), (fun p : ℕ => p ^ (Nat.centralBinom n).factorization p) p)",
+      "dependencies": [
+        "Q24noFactor"
+      ],
+      "route": "route-0",
+      "body": "intro n\n  refine Finset.prod_filter_of_ne fun p _ h => ?_\n  contrapose h\n  exact neo_Q24noFactor n p h",
+      "verified": true,
+      "timeout": false,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "sourceHash": "5403d48f6ceeae50da53f6d9fb974eb3b7d402a942ce60e9f71005b8893bce3c"
+    },
+    {
+      "node": "Q24positive",
+      "goal": "∀ n : ℕ, 2 < n → 0 < n",
+      "dependencies": [],
+      "route": "route-0",
+      "body": "intros; omega",
+      "verified": true,
+      "timeout": false,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "sourceHash": "64085fd3cd2ec4a28ec8eabd12eed1c8b5f238b13b6f7d4b859df44b49853f86"
+    },
+    {
+      "node": "Q24lower",
+      "goal": "∀ n : ℕ, 512 ≤ n → 4^n < n * n.centralBinom",
+      "dependencies": [],
+      "route": "route-0",
+      "body": "intro n hn; exact Nat.four_pow_lt_mul_centralBinom n (by omega)",
+      "verified": true,
+      "timeout": false,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "sourceHash": "1fbdca524bded778dbaa4ddb9c97c192afbbda723295154a84a39ddf3908d4f6"
+    },
+    {
+      "node": "Q24largePoint",
+      "goal": "∀ n p : ℕ, p.Prime → Nat.sqrt (2*n) < p → p ^ n.centralBinom.factorization p ≤ p",
+      "dependencies": [],
+      "route": "route-0",
+      "body": "intro n p hp hs\n  refine (pow_right_mono₀ hp.one_lt.le ?_).trans (pow_one p).le\n  exact Nat.factorization_choose_le_one (sqrt_lt'.mp hs)",
+      "verified": true,
+      "timeout": false,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "sourceHash": "9ed14aae06ad12c71fa1eb47267e7eb5a11c9d4240195dc81adeb08f71bdd2da"
+    },
+    {
+      "node": "Q24range",
+      "goal": "∀ n : ℕ, 2 < n → (∀ p : ℕ, p.Prime → n < p → 2*n < p) → n.centralBinom = (∏ p ∈ (Finset.range (2*n/3+1)), (fun p : ℕ => p ^ (Nat.centralBinom n).factorization p) p)",
+      "dependencies": [
+        "Q24noFactor"
+      ],
+      "route": "route-0",
+      "body": "intro n n_large no_prime\n  refine (Eq.trans ?_ n.prod_pow_factorization_centralBinom).symm\n  apply Finset.prod_subset\n  · grw [Nat.div_le_self]\n  intro x hx h2x\n  rw [Finset.mem_range, Nat.lt_succ_iff] at hx h2x\n  rw [not_le, div_lt_iff_lt_mul three_pos, mul_comm x] at h2x\n  obtain h | h : ¬ x.Prime ∨ x ≤ n := by simpa [imp_iff_not_or, hx.not_gt] using no_prime x\n  · exact neo_Q24noFactor n x h\n  · rw [factorization_centralBinom_of_two_mul_self_lt_three_mul n_large h h2x, Nat.pow_zero]",
+      "verified": true,
+      "timeout": false,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "sourceHash": "f55d50711dd496422f2d8132833680e2b47e40cacd1964312a79da8b3ad1c5f9"
+    },
+    {
+      "node": "Q24largeProduct",
+      "goal": "∀ n : ℕ, (∏ p ∈ (((Finset.range (2*n/3+1)).filter Nat.Prime).filter (fun p => ¬ p ≤ Nat.sqrt (2*n))), (fun p : ℕ => p ^ (Nat.centralBinom n).factorization p) p) ≤ 4^(2*n/3)",
+      "dependencies": [
+        "Q24largePoint"
+      ],
+      "route": "route-0",
+      "body": "intro n\n  refine le_trans ?_ (primorial_le_four_pow (2*n/3))\n  refine (Finset.prod_le_prod fun p hp => (?_ : p ^ n.centralBinom.factorization p ≤ p)).trans ?_\n  · obtain ⟨h1, h2⟩ := Finset.mem_filter.1 hp\n    exact neo_Q24largePoint n p (Finset.mem_filter.1 h1).2 (not_le.1 h2)\n  refine Finset.prod_le_prod_of_subset_of_one_le (Finset.filter_subset _ _) ?_\n  exact fun p hp _ => (Finset.mem_filter.1 hp).2.one_lt.le",
+      "verified": true,
+      "timeout": false,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "sourceHash": "f3f87d585a0a83fd22b417c628170f4ccfb73c360f774b45385ecc9450da9e76"
+    },
+    {
+      "node": "Q24smallProduct",
+      "goal": "∀ n : ℕ, 2 < n → (∏ p ∈ (((Finset.range (2*n/3+1)).filter Nat.Prime).filter (fun p => p ≤ Nat.sqrt (2*n))), (fun p : ℕ => p ^ (Nat.centralBinom n).factorization p) p) ≤ (2*n)^Nat.sqrt (2*n)",
+      "dependencies": [
+        "Q24positive",
+        "Q24smallPoint",
+        "Q24count"
+      ],
+      "route": "route-0",
+      "body": "intro n hn\n  refine (Finset.prod_le_prod fun p _ => neo_Q24smallPoint n p (neo_Q24positive n hn)).trans ?_\n  rw [Finset.prod_const]\n  exact pow_right_mono₀ (by omega : 1 ≤ 2*n) (neo_Q24count n)",
+      "verified": true,
+      "timeout": false,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "sourceHash": "2c628d780807a40cd189467eeb0147f2bf2058f5d42ca14472d4f401ee23d89a"
+    },
+    {
+      "node": "Q24upper",
+      "goal": "∀ n : ℕ, 2 < n → (∀ p : ℕ, p.Prime → n < p → 2*n < p) → n.centralBinom ≤ (2*n)^Nat.sqrt (2*n) * 4^(2*n/3)",
+      "dependencies": [
+        "Q24range",
+        "Q24filter",
+        "Q24partition",
+        "Q24smallProduct",
+        "Q24largeProduct"
+      ],
+      "route": "route-0",
+      "body": "intro n hn hprime\n  rw [neo_Q24range n hn hprime, ← neo_Q24filter n, neo_Q24partition n]\n  exact Nat.mul_le_mul (neo_Q24smallProduct n hn) (neo_Q24largeProduct n)",
+      "verified": true,
+      "timeout": false,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "sourceHash": "a42f43f2792651923c7b14e30217b8215ad37ce9cb71f0887e20223b5660fa07"
+    },
+    {
+      "node": "Q24large",
+      "goal": "∀ n : ℕ, 512 ≤ n → ∃ p : ℕ, p.Prime ∧ n < p ∧ p ≤ 2*n",
+      "dependencies": [
+        "Q24upper",
+        "Q24lower"
+      ],
+      "route": "route-0",
+      "body": "intro n hn\n  have hlow := neo_Q24lower n hn\n  by_contra h\n  push_neg at h\n  have hup := neo_Q24upper n (by omega) (fun p hp hnp => h p hp hnp)\n  have hmul := Nat.mul_le_mul_left n hup\n  rw [← Nat.mul_assoc] at hmul\n  exact (not_lt_of_ge (hmul.trans (neo_Q22 n hn))) hlow",
+      "verified": true,
+      "timeout": false,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "sourceHash": "9d4899cc98ff4125a9d4b775893f63fb35c4710281f097d92ba4b550d3924a77"
+    },
+    {
+      "node": "Q24",
+      "goal": "∀ n : ℕ, n ≠ 0 → ∃ p : ℕ, p.Prime ∧ n < p ∧ p ≤ 2*n",
+      "dependencies": [
+        "Q24large"
+      ],
+      "route": "route-0",
+      "body": "intro n hn; by_cases h : 512 ≤ n; · exact neo_Q24large n h; · exact neo_Q23 n hn (by omega)",
+      "verified": false,
+      "timeout": false,
+      "axioms": [
+        "propext",
+        "sorryAx"
+      ],
+      "sourceHash": "599b92c011bdbb8ab6d4db98632710e58edd821b38acacd925eb3868d6bdac37"
+    },
+    {
+      "node": "Q24",
+      "goal": "∀ n : ℕ, n ≠ 0 → ∃ p : ℕ, p.Prime ∧ n < p ∧ p ≤ 2*n",
+      "dependencies": [
+        "Q24large"
+      ],
+      "route": "route-0",
+      "body": "intro n hn\n  by_cases h : 512 ≤ n\n  · exact neo_Q24large n h\n  · exact neo_Q23 n hn (by omega)",
+      "verified": false,
+      "timeout": true,
+      "axioms": null,
+      "sourceHash": null
+    },
+    {
+      "node": "Q24",
+      "goal": "∀ n : ℕ, n ≠ 0 → ∃ p : ℕ, p.Prime ∧ n < p ∧ p ≤ 2*n",
+      "dependencies": [
+        "Q24large"
+      ],
+      "route": "route-1",
+      "body": "intro n hn\n  rcases lt_or_ge n 512 with h | h\n  · exact neo_Q23 n hn h\n  · exact neo_Q24large n h",
+      "verified": true,
+      "timeout": false,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "sourceHash": "6a8b51ed1a70e6a54f47a2c94046c07e8afa4bca3185081da53f64e67803787d"
+    }
+  ],
+  "scope": "reference-assisted reconstruction of lost proofs, not independent Neo exam"
+}

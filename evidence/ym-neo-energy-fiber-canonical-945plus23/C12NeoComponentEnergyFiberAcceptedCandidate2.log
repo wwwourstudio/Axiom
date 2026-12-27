@@ -1,0 +1,348 @@
+NATIVE_BRANCH
+case pos
+k : Fin 3 → ℕ
+t : ℕ
+m : Masks k t
+i✝² : FiniteOrigin k t
+a✝² : i✝² ∈ Finset.univ
+i✝¹ : FiniteDirection
+a✝¹ : i✝¹ ∈ Finset.univ
+i✝ : FiniteDirection
+a✝ : i✝ ∈ Finset.univ
+h✝¹ : finiteDirectionRank i✝¹ < finiteDirectionRank i✝
+h✝ : (∀ l ∈ finitePlaquette k t i✝² i✝¹ i✝ ⋯, l.1 ∈ m.E) ∧ ∃ l ∈ finitePlaquette k t i✝² i✝¹ i✝ ⋯, l.1 ∈ m.Q
+⊢ Continuous fun a => 1 - finitePlaquetteDefect k t a i✝² i✝¹ i✝ ⋯
+RETAINED_LEAF AxiomFiniteNeutralSourceTyping.preferredTrace_continuous
+NATIVE_BRANCH
+case neg
+k : Fin 3 → ℕ
+t : ℕ
+m : Masks k t
+i✝² : FiniteOrigin k t
+a✝² : i✝² ∈ Finset.univ
+i✝¹ : FiniteDirection
+a✝¹ : i✝¹ ∈ Finset.univ
+i✝ : FiniteDirection
+a✝ : i✝ ∈ Finset.univ
+h✝¹ : finiteDirectionRank i✝¹ < finiteDirectionRank i✝
+h✝ : ¬((∀ l ∈ finitePlaquette k t i✝² i✝¹ i✝ ⋯, l.1 ∈ m.E) ∧ ∃ l ∈ finitePlaquette k t i✝² i✝¹ i✝ ⋯, l.1 ∈ m.Q)
+⊢ Continuous fun a => 0
+RETAINED_LEAF continuous_const
+NATIVE_BRANCH
+case neg
+k : Fin 3 → ℕ
+t : ℕ
+m : Masks k t
+i✝² : FiniteOrigin k t
+a✝² : i✝² ∈ Finset.univ
+i✝¹ : FiniteDirection
+a✝¹ : i✝¹ ∈ Finset.univ
+i✝ : FiniteDirection
+a✝ : i✝ ∈ Finset.univ
+h✝ : ¬finiteDirectionRank i✝¹ < finiteDirectionRank i✝
+⊢ Continuous fun a => 0
+RETAINED_LEAF continuous_const
+tactic execution of tacticVerified_fixed_sum_cases_Count_Using_,_ took 2.04s
+'AxiomFiniteNeutralSourceTyping.componentEnergy_continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomFiniteNeutralSourceTyping.componentEnergy_measurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomFiniteNeutralSourceTyping.energyFiberSigma_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomFiniteNeutralSourceTyping.energyFiberSigmaTrim_sigmaFinite' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AxiomFiniteNeutralSourceTyping.finiteSigmaValid_energyFiberSigma' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+theorem AxiomFiniteNeutralSourceTyping.componentEnergy_continuous : ∀ (k : Fin 3 → ℕ) (t : ℕ) (m : Masks k t),
+  Continuous (componentEnergy k t m) :=
+fun (k : Fin 3 → ℕ) (t : ℕ) (m : Masks k t) =>
+  continuous_finsetSum Finset.univ fun (i : FiniteOrigin k t) (a : i ∈ Finset.univ) =>
+    continuous_finsetSum Finset.univ fun (i_1 : FiniteDirection) (a : i_1 ∈ Finset.univ) =>
+      continuous_finsetSum Finset.univ fun (i_2 : FiniteDirection) (a : i_2 ∈ Finset.univ) =>
+        if h : finiteDirectionRank i_1 < finiteDirectionRank i_2 then
+          Eq.mpr (id (congrArg Continuous (funext fun (a : Config k t) => dite_eq_left h)))
+            (id
+              (if h_1 :
+                  (∀ l ∈ finitePlaquette k t i i_1 i_2 (componentEnergy._proof_1 i_1 i_2 h), l.1 ∈ m.E) ∧
+                    ∃ l ∈ finitePlaquette k t i i_1 i_2 (componentEnergy._proof_1 i_1 i_2 h), l.1 ∈ m.Q then
+                Eq.mpr (id (congrArg Continuous (funext fun (a : Config k t) => ite_eq_left h_1)))
+                  (preferredTrace_continuous k t i i_1 i_2 (componentEnergy._proof_1 i_1 i_2 h))
+              else
+                Eq.mpr (id (congrArg Continuous (funext fun (a : Config k t) => ite_eq_right h_1))) continuous_const))
+        else Eq.mpr (id (congrArg Continuous (funext fun (a : Config k t) => dite_eq_right h))) continuous_const
+theorem AxiomFiniteNeutralSourceTyping.componentEnergy_measurable : ∀ (k : Fin 3 → ℕ) (t : ℕ) (m : Masks k t),
+  Measurable (componentEnergy k t m) :=
+fun (k : Fin 3 → ℕ) (t : ℕ) (m : Masks k t) => Continuous.measurable (componentEnergy_continuous k t m)
+theorem AxiomFiniteNeutralSourceTyping.energyFiberSigma_le : ∀ (k : Fin 3 → ℕ) (t : ℕ) (m : Masks k t),
+  energyFiberSigma k t m ≤ inferInstance :=
+fun (k : Fin 3 → ℕ) (t : ℕ) (m : Masks k t) =>
+  energyFiberSigma_le_of_measurable k t m (componentEnergy_measurable k t m)
+theorem AxiomFiniteNeutralSourceTyping.energyFiberSigmaTrim_sigmaFinite : ∀
+  (k : Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → Nat) (t : Nat) (β : Real),
+  @LE.le Real Real.instLE (@OfNat.ofNat Real (nat_lit 0) (@Zero.toOfNat0 Real Real.instZero)) β →
+    ∀ (m : Masks k t),
+      @SigmaFinite (Config k t) (energyFiberSigma k t m)
+        (@Measure.trim (Config k t) (energyFiberSigma k t m)
+          (@inferInstance (MeasurableSpace (Config k t))
+            (@MeasurableSpace.pi (FiniteRawLink k t) (fun (a : FiniteRawLink k t) => SU2) fun (a : FiniteRawLink k t) =>
+              instMeasurableSpaceSU2_c12NeoComponentEnergyFiberAcceptedCandidate2))
+          (mu k t β) ⋯) :=
+fun (k : Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → Nat) (t : Nat) (β : Real)
+    (hβ : @LE.le Real Real.instLE (@OfNat.ofNat Real (nat_lit 0) (@Zero.toOfNat0 Real Real.instZero)) β)
+    (m : Masks k t) =>
+  @sigmaFinite_of_locallyFinite (Config k t) (energyFiberSigma k t m)
+    (@Measure.trim (Config k t) (energyFiberSigma k t m)
+      (@inferInstance (MeasurableSpace (Config k t))
+        (@MeasurableSpace.pi (FiniteRawLink k t) (fun (a : FiniteRawLink k t) => SU2) fun (a : FiniteRawLink k t) =>
+          instMeasurableSpaceSU2_c12NeoComponentEnergyFiberAcceptedCandidate2))
+      (mu k t β) (energyFiberSigma_le k t m))
+    (@Pi.topologicalSpace (FiniteRawLink k t) (fun (a : FiniteRawLink k t) => SU2) fun (i : FiniteRawLink k t) =>
+      @instTopologicalSpaceSubtype
+        (Matrix (Fin (@OfNat.ofNat Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+          (Fin (@OfNat.ofNat Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))) Complex)
+        (fun
+            (x :
+              Matrix (Fin (@OfNat.ofNat Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+                (Fin (@OfNat.ofNat Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))) Complex) =>
+          @Membership.mem
+            (Matrix (Fin (@OfNat.ofNat Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+              (Fin (@OfNat.ofNat Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))) Complex)
+            (@Submonoid
+              (Matrix (Fin (@OfNat.ofNat Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+                (Fin (@OfNat.ofNat Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))) Complex)
+              (@MulZeroOneClass.toMulOneClass
+                (Matrix (Fin (@OfNat.ofNat Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+                  (Fin (@OfNat.ofNat Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))) Complex)
+                (@instMulZeroOneClassOfSemiring
+                  (Matrix (Fin (@OfNat.ofNat Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+                    (Fin (@OfNat.ofNat Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))) Complex)
+                  (@Matrix.semiring (Fin (@OfNat.ofNat Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))) Complex
+                    (@CommSemiring.toSemiring Complex (@CommRing.toCommSemiring Complex Complex.commRing))
+                    (Fin.fintype (@OfNat.ofNat Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+                    (instDecidableEqFin (@OfNat.ofNat Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))))))
+            (@SetLike.instMembership
+              (@Submonoid
+                (Matrix (Fin (@OfNat.ofNat Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+                  (Fin (@OfNat.ofNat Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))) Complex)
+                (@MulZeroOneClass.toMulOneClass
+                  (Matrix (Fin (@OfNat.ofNat Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+                    (Fin (@OfNat.ofNat Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))) Complex)
+                  (@instMulZeroOneClassOfSemiring
+                    (Matrix (Fin (@OfNat.ofNat Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+                      (Fin (@OfNat.ofNat Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))) Complex)
+                    (@Matrix.semiring (Fin (@OfNat.ofNat Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))) Complex
+                      (@CommSemiring.toSemiring Complex (@CommRing.toCommSemiring Complex Complex.commRing))
+                      (Fin.fintype (@OfNat.ofNat Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+                      (instDecidableEqFin (@OfNat.ofNat Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))))))
+              (Matrix (Fin (@OfNat.ofNat Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+                (Fin (@OfNat.ofNat Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))) Complex)
+              (@Submonoid.instSetLike
+                (Matrix (Fin (@OfNat.ofNat Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+                  (Fin (@OfNat.ofNat Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))) Complex)
+                (@MulZeroOneClass.toMulOneClass
+                  (Matrix (Fin (@OfNat.ofNat Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+                    (Fin (@OfNat.ofNat Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))) Complex)
+                  (@instMulZeroOneClassOfSemiring
+                    (Matrix (Fin (@OfNat.ofNat Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+                      (Fin (@OfNat.ofNat Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))) Complex)
+                    (@Matrix.semiring (Fin (@OfNat.ofNat Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))) Complex
+                      (@CommSemiring.toSemiring Complex (@CommRing.toCommSemiring Complex Complex.commRing))
+                      (Fin.fintype (@OfNat.ofNat Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+                      (instDecidableEqFin (@OfNat.ofNat Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))))))))
+            (@Matrix.specialUnitaryGroup (Fin (@OfNat.ofNat Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+              (instDecidableEqFin (@OfNat.ofNat Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+              (Fin.fintype (@OfNat.ofNat Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))) Complex Complex.commRing
+              Complex.instStarRing)
+            x)
+        (@instTopologicalSpaceMatrix (Fin (@OfNat.ofNat Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+          (Fin (@OfNat.ofNat Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))) Complex
+          (@UniformSpace.toTopologicalSpace Complex
+            (@PseudoMetricSpace.toUniformSpace Complex
+              (@SeminormedRing.toPseudoMetricSpace Complex
+                (@SeminormedCommRing.toSeminormedRing Complex
+                  (@NormedCommRing.toSeminormedCommRing Complex
+                    (@CommCStarAlgebra.toNormedCommRing Complex instCommCStarAlgebraComplex))))))))
+    (@instSecondCountableTopologyForallOfCountable (FiniteRawLink k t) (fun (a : FiniteRawLink k t) => SU2)
+      (@instCountableProd (FiniteOrigin k t) FiniteDirection
+        (@instCountableProd (FiniteTime t) (SpatialSite k) (@instCountableFin (finiteTimePeriod t))
+          (@instCountableForallOfFinite (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))
+            (fun (i : Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))) => Fin (period k i))
+            (@Finite.of_fintype (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))
+              (Fin.fintype (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))))
+            fun (a : Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))) => @instCountableFin (period k a)))
+        (@instCountableSum (Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))) Unit
+          (@instCountableFin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))) instCountablePUnit))
+      (fun (i : FiniteRawLink k t) =>
+        @instTopologicalSpaceSubtype
+          (Matrix (Fin (@OfNat.ofNat Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+            (Fin (@OfNat.ofNat Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))) Complex)
+          (fun
+              (x :
+                Matrix (Fin (@OfNat.ofNat Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+                  (Fin (@OfNat.ofNat Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))) Complex) =>
+            @Membership.mem
+              (Matrix (Fin (@OfNat.ofNat Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+                (Fin (@OfNat.ofNat Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))) Complex)
+              (@Submonoid
+                (Matrix (Fin (@OfNat.ofNat Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+                  (Fin (@OfNat.ofNat Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))) Complex)
+                (@MulZeroOneClass.toMulOneClass
+                  (Matrix (Fin (@OfNat.ofNat Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+                    (Fin (@OfNat.ofNat Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))) Complex)
+                  (@instMulZeroOneClassOfSemiring
+                    (Matrix (Fin (@OfNat.ofNat Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+                      (Fin (@OfNat.ofNat Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))) Complex)
+                    (@Matrix.semiring (Fin (@OfNat.ofNat Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))) Complex
+                      (@CommSemiring.toSemiring Complex (@CommRing.toCommSemiring Complex Complex.commRing))
+                      (Fin.fintype (@OfNat.ofNat Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+                      (instDecidableEqFin (@OfNat.ofNat Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))))))
+              (@SetLike.instMembership
+                (@Submonoid
+                  (Matrix (Fin (@OfNat.ofNat Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+                    (Fin (@OfNat.ofNat Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))) Complex)
+                  (@MulZeroOneClass.toMulOneClass
+                    (Matrix (Fin (@OfNat.ofNat Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+                      (Fin (@OfNat.ofNat Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))) Complex)
+                    (@instMulZeroOneClassOfSemiring
+                      (Matrix (Fin (@OfNat.ofNat Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+                        (Fin (@OfNat.ofNat Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))) Complex)
+                      (@Matrix.semiring (Fin (@OfNat.ofNat Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))) Complex
+                        (@CommSemiring.toSemiring Complex (@CommRing.toCommSemiring Complex Complex.commRing))
+                        (Fin.fintype (@OfNat.ofNat Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+                        (instDecidableEqFin (@OfNat.ofNat Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))))))
+                (Matrix (Fin (@OfNat.ofNat Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+                  (Fin (@OfNat.ofNat Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))) Complex)
+                (@Submonoid.instSetLike
+                  (Matrix (Fin (@OfNat.ofNat Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+                    (Fin (@OfNat.ofNat Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))) Complex)
+                  (@MulZeroOneClass.toMulOneClass
+                    (Matrix (Fin (@OfNat.ofNat Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+                      (Fin (@OfNat.ofNat Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))) Complex)
+                    (@instMulZeroOneClassOfSemiring
+                      (Matrix (Fin (@OfNat.ofNat Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+                        (Fin (@OfNat.ofNat Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))) Complex)
+                      (@Matrix.semiring (Fin (@OfNat.ofNat Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))) Complex
+                        (@CommSemiring.toSemiring Complex (@CommRing.toCommSemiring Complex Complex.commRing))
+                        (Fin.fintype (@OfNat.ofNat Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+                        (instDecidableEqFin (@OfNat.ofNat Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))))))))
+              (@Matrix.specialUnitaryGroup (Fin (@OfNat.ofNat Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+                (instDecidableEqFin (@OfNat.ofNat Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+                (Fin.fintype (@OfNat.ofNat Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))) Complex Complex.commRing
+                Complex.instStarRing)
+              x)
+          (@instTopologicalSpaceMatrix (Fin (@OfNat.ofNat Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+            (Fin (@OfNat.ofNat Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))) Complex
+            (@UniformSpace.toTopologicalSpace Complex
+              (@PseudoMetricSpace.toUniformSpace Complex
+                (@SeminormedRing.toPseudoMetricSpace Complex
+                  (@SeminormedCommRing.toSeminormedRing Complex
+                    (@NormedCommRing.toSeminormedCommRing Complex
+                      (@CommCStarAlgebra.toNormedCommRing Complex instCommCStarAlgebraComplex))))))))
+      fun (a : FiniteRawLink k t) => instSecondCountableTopologySU2_c12NeoComponentEnergyFiberAcceptedCandidate2)
+    (@IsFiniteMeasure.toIsLocallyFiniteMeasure (Config k t) (energyFiberSigma k t m)
+      (@Pi.topologicalSpace (FiniteRawLink k t) (fun (a : FiniteRawLink k t) => SU2) fun (i : FiniteRawLink k t) =>
+        @instTopologicalSpaceSubtype
+          (Matrix (Fin (@OfNat.ofNat Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+            (Fin (@OfNat.ofNat Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))) Complex)
+          (fun
+              (x :
+                Matrix (Fin (@OfNat.ofNat Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+                  (Fin (@OfNat.ofNat Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))) Complex) =>
+            @Membership.mem
+              (Matrix (Fin (@OfNat.ofNat Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+                (Fin (@OfNat.ofNat Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))) Complex)
+              (@Submonoid
+                (Matrix (Fin (@OfNat.ofNat Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+                  (Fin (@OfNat.ofNat Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))) Complex)
+                (@MulZeroOneClass.toMulOneClass
+                  (Matrix (Fin (@OfNat.ofNat Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+                    (Fin (@OfNat.ofNat Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))) Complex)
+                  (@instMulZeroOneClassOfSemiring
+                    (Matrix (Fin (@OfNat.ofNat Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+                      (Fin (@OfNat.ofNat Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))) Complex)
+                    (@Matrix.semiring (Fin (@OfNat.ofNat Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))) Complex
+                      (@CommSemiring.toSemiring Complex (@CommRing.toCommSemiring Complex Complex.commRing))
+                      (Fin.fintype (@OfNat.ofNat Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+                      (instDecidableEqFin (@OfNat.ofNat Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))))))
+              (@SetLike.instMembership
+                (@Submonoid
+                  (Matrix (Fin (@OfNat.ofNat Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+                    (Fin (@OfNat.ofNat Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))) Complex)
+                  (@MulZeroOneClass.toMulOneClass
+                    (Matrix (Fin (@OfNat.ofNat Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+                      (Fin (@OfNat.ofNat Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))) Complex)
+                    (@instMulZeroOneClassOfSemiring
+                      (Matrix (Fin (@OfNat.ofNat Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+                        (Fin (@OfNat.ofNat Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))) Complex)
+                      (@Matrix.semiring (Fin (@OfNat.ofNat Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))) Complex
+                        (@CommSemiring.toSemiring Complex (@CommRing.toCommSemiring Complex Complex.commRing))
+                        (Fin.fintype (@OfNat.ofNat Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+                        (instDecidableEqFin (@OfNat.ofNat Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))))))
+                (Matrix (Fin (@OfNat.ofNat Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+                  (Fin (@OfNat.ofNat Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))) Complex)
+                (@Submonoid.instSetLike
+                  (Matrix (Fin (@OfNat.ofNat Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+                    (Fin (@OfNat.ofNat Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))) Complex)
+                  (@MulZeroOneClass.toMulOneClass
+                    (Matrix (Fin (@OfNat.ofNat Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+                      (Fin (@OfNat.ofNat Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))) Complex)
+                    (@instMulZeroOneClassOfSemiring
+                      (Matrix (Fin (@OfNat.ofNat Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+                        (Fin (@OfNat.ofNat Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))) Complex)
+                      (@Matrix.semiring (Fin (@OfNat.ofNat Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))) Complex
+                        (@CommSemiring.toSemiring Complex (@CommRing.toCommSemiring Complex Complex.commRing))
+                        (Fin.fintype (@OfNat.ofNat Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+                        (instDecidableEqFin (@OfNat.ofNat Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))))))))
+              (@Matrix.specialUnitaryGroup (Fin (@OfNat.ofNat Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+                (instDecidableEqFin (@OfNat.ofNat Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+                (Fin.fintype (@OfNat.ofNat Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))) Complex Complex.commRing
+                Complex.instStarRing)
+              x)
+          (@instTopologicalSpaceMatrix (Fin (@OfNat.ofNat Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+            (Fin (@OfNat.ofNat Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))) Complex
+            (@UniformSpace.toTopologicalSpace Complex
+              (@PseudoMetricSpace.toUniformSpace Complex
+                (@SeminormedRing.toPseudoMetricSpace Complex
+                  (@SeminormedCommRing.toSeminormedRing Complex
+                    (@NormedCommRing.toSeminormedCommRing Complex
+                      (@CommCStarAlgebra.toNormedCommRing Complex instCommCStarAlgebraComplex))))))))
+      (@Measure.trim (Config k t) (energyFiberSigma k t m)
+        (@inferInstance (MeasurableSpace (Config k t))
+          (@MeasurableSpace.pi (FiniteRawLink k t) (fun (a : FiniteRawLink k t) => SU2) fun (a : FiniteRawLink k t) =>
+            instMeasurableSpaceSU2_c12NeoComponentEnergyFiberAcceptedCandidate2))
+        (mu k t β) (energyFiberSigma_le k t m))
+      (@isFiniteMeasure_trim (Config k t) (energyFiberSigma k t m)
+        (@inferInstance (MeasurableSpace (Config k t))
+          (@MeasurableSpace.pi (FiniteRawLink k t) (fun (a : FiniteRawLink k t) => SU2) fun (a : FiniteRawLink k t) =>
+            instMeasurableSpaceSU2_c12NeoComponentEnergyFiberAcceptedCandidate2))
+        (mu k t β) (energyFiberSigma_le k t m)
+        (@IsZeroOrProbabilityMeasure.toIsFiniteMeasure (Config k t)
+          (@inferInstance (MeasurableSpace (Config k t))
+            (@MeasurableSpace.pi (FiniteRawLink k t) (fun (a : FiniteRawLink k t) => SU2) fun (a : FiniteRawLink k t) =>
+              instMeasurableSpaceSU2_c12NeoComponentEnergyFiberAcceptedCandidate2))
+          (mu k t β)
+          (@instIsZeroOrProbabilityMeasureOfIsProbabilityMeasure (Config k t)
+            (@inferInstance (MeasurableSpace (Config k t))
+              (@MeasurableSpace.pi (FiniteRawLink k t) (fun (a : FiniteRawLink k t) => SU2)
+                fun (a : FiniteRawLink k t) => instMeasurableSpaceSU2_c12NeoComponentEnergyFiberAcceptedCandidate2))
+            (mu k t β) (finiteMu_probability k t β hβ)))))
+theorem AxiomFiniteNeutralSourceTyping.finiteSigmaValid_energyFiberSigma : ∀ (k : Fin 3 → ℕ) (t : ℕ) (β : ℝ),
+  0 ≤ β → ∀ (m : Masks k t), finiteSigmaValid k t β (energyFiberSigma k t m) :=
+fun (k : Fin 3 → ℕ) (t : ℕ) (β : ℝ) (hβ : 0 ≤ β) (m : Masks k t) =>
+  Exists.intro (energyFiberSigma_le k t m) (energyFiberSigmaTrim_sigmaFinite k t β hβ m)
+cumulative profiling times:
+	attribute application 0.00833ms
+	congr simp thm 1.67ms
+	declTypeLinter 0.141ms
+	dsimp 0.545ms
+	elaboration 0.326ms
+	fix level params 0.0433ms
+	instantiate metavars 0.0978ms
+	interpretation 0.42ms
+	let-to-have transformation 0.0102ms
+	process pre-definitions 0.527ms
+	share common exprs 0.255ms
+	simp 12.2ms
+	tactic execution 2.05s
+	tacticAnalysis 1.05ms
+	type checking 1.51ms
+	typeclass inference 43.9ms

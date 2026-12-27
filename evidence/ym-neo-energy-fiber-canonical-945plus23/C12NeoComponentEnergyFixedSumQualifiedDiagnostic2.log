@@ -1,0 +1,88 @@
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoComponentEnergyFixedSumQualifiedDiagnostic2.lean:66:2: error: no retained exact premise closes this native branch:
+case pos
+k : Fin 3 → ℕ
+t : ℕ
+m : Masks k t
+i✝² : FiniteOrigin k t
+a✝² : i✝² ∈ Finset.univ
+i✝¹ : FiniteDirection
+a✝¹ : i✝¹ ∈ Finset.univ
+i✝ : FiniteDirection
+a✝ : i✝ ∈ Finset.univ
+h✝¹ : finiteDirectionRank i✝¹ < finiteDirectionRank i✝
+h✝ : (∀ l ∈ finitePlaquette k t i✝² i✝¹ i✝ ⋯, l.1 ∈ m.E) ∧ ∃ l ∈ finitePlaquette k t i✝² i✝¹ i✝ ⋯, l.1 ∈ m.Q
+⊢ Continuous fun a => 1 - finitePlaquetteDefect k t a i✝² i✝¹ i✝ ⋯
+Unknown constant `preferredTrace_continuous`
+---
+Tactic `apply` failed: could not unify the conclusion of 'continuous_const'
+  Continuous fun x => ?y
+with the goal
+  Continuous fun a => 1 - MassGapArchive.ConstructedDomain.finitePlaquetteDefect k t a i✝² i✝¹ i✝ ⋯
+
+Note: The full type of 'continuous_const' is
+  ∀ {X : Type ?u.25} {Y : Type ?u.24} [inst : TopologicalSpace X] [inst_1 : TopologicalSpace Y] {y : Y},
+    Continuous fun x => y
+
+case pos
+k : Fin 3 → ℕ
+t : ℕ
+m : AxiomFiniteNeutralSourceTyping.Masks k t
+i✝² : MassGapArchive.ConstructedDomain.FiniteOrigin k t
+a✝² : i✝² ∈ Finset.univ
+i✝¹ : MassGapArchive.ConstructedDomain.FiniteDirection
+a✝¹ : i✝¹ ∈ Finset.univ
+i✝ : MassGapArchive.ConstructedDomain.FiniteDirection
+a✝ : i✝ ∈ Finset.univ
+h✝¹ : MassGapArchive.ConstructedDomain.finiteDirectionRank i✝¹ < MassGapArchive.ConstructedDomain.finiteDirectionRank i✝
+h✝ :
+  (∀ l ∈ MassGapArchive.ConstructedDomain.finitePlaquette k t i✝² i✝¹ i✝ ⋯, l.1 ∈ m.E) ∧
+    ∃ l ∈ MassGapArchive.ConstructedDomain.finitePlaquette k t i✝² i✝¹ i✝ ⋯, l.1 ∈ m.Q
+⊢ Continuous fun a => 1 - MassGapArchive.ConstructedDomain.finitePlaquetteDefect k t a i✝² i✝¹ i✝ ⋯
+tactic execution of tacticVerified_fixed_sum_cases_Count_Using_,_ took 140ms
+'AxiomFiniteNeutralSourceTyping.componentEnergy_continuous' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+NATIVE_BRANCH
+case pos
+i✝ : Fin 2
+a✝ : i✝ ∈ Finset.univ
+h✝ : i✝ = 0
+⊢ Continuous fun a => a
+RETAINED_LEAF continuous_id
+NATIVE_BRANCH
+case neg
+i✝ : Fin 2
+a✝ : i✝ ∈ Finset.univ
+h✝ : ¬i✝ = 0
+⊢ Continuous fun a => 0
+RETAINED_LEAF continuous_const
+'AxiomFixedSumCaseFixture.positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoComponentEnergyFixedSumQualifiedDiagnostic2.lean:79:2: error: Tactic `apply` failed: could not unify the conclusion of 'continuous_finsetSum'
+  Continuous fun a => ∑ i ∈ ?s, ?f i a
+with the goal
+  False
+
+Note: The full type of 'continuous_finsetSum' is
+  ∀ {ι : Type ?u.4} {M : Type ?u.3} {X : Type ?u.2} [inst : TopologicalSpace X] [inst_1 : TopologicalSpace M]
+    [inst_2 : AddCommMonoid M] [ContinuousAdd M] {f : ι → X → M} (s : Finset ι),
+    (∀ i ∈ s, Continuous (f i)) → Continuous fun a => ∑ i ∈ s, f i a
+
+⊢ False
+'AxiomFixedSumCaseFixture.negative' depends on axioms: [sorryAx]
+cumulative profiling times:
+	attribute application 0.00779ms
+	congr simp thm 2.25ms
+	declTypeLinter 0.163ms
+	dsimp 0.524ms
+	elaboration 0.26ms
+	fix level params 0.0133ms
+	instantiate metavars 0.00279ms
+	interpretation 0.198ms
+	let-to-have transformation 0.00967ms
+	process pre-definitions 0.289ms
+	share common exprs 0.0767ms
+	simp 14ms
+	tactic execution 156ms
+	type checking 0.495ms
+	typeclass inference 41ms

@@ -3264,12 +3264,12 @@
     }
   },
   "finiteSU2NativeBinding": {
-    "scope": "Actual finite SU2 C01/C02, site reflection positivity, generic orientation-reversing reflection Haar and finite Wilson measure invariance including link, exact time-slice Wilson action and temporal integrations, actual gauge-invariant symmetric strictly positive pointwise kernel and bounded self-adjoint L² integral operator norm≤1 native verified. Operator PSD/compactness/normalized vacuum/strict gap and link-plane reflection positivity not established; full C03/C04/C12 and continuum unresolved. New transfer and link invariance proof supplied by owner, not Neo or newly discovered mathematics. Two additional finite transfer-kernel continuity prerequisites (actual AE measurability and constant-one integrability) are native-verified via saved Neo ranked simp alternatives and verified-premise registration. Full kernel continuity, compactness, PSD, vacuum, gap and C12 remain unresolved. Actual finite raw coordinate sigma typing now native: Config, mu (the actual finite Wilson measure), rawSigma comap and four explicitly audited theorem proofs in AxiomFiniteNeutralSourceTyping. Existing terminal macro covers 945 prior archive/stationary declarations and excludes the new namespace; no 949 terminal claim. No conditional expectation or physical C12 proof. Actual β≥0 finite Wilson normalization alias, raw selected sigma trim SigmaFinite, and exact V4 finiteSigmaValid rawSigma existential now native verified; energy-fiber sigma inclusion, source integrability and actual all-time v78 attenuation remain open. 945 previous namespace macro plus 7 explicit finite-typing theorem checks; no 952 terminal claim. Actual finite preferredTrace continuous, measurable and |trace|≤1; exp(h trace) continuous/integrable for any real h and β≥0 on exact Wilson measure; sourceComplement raw sigma valid. 945 terminal +17 separate explicit checks. Neutral mark, component energy/fiber, conditional expectations and physical C12 remain open.",
-    "baseRootGitBlob": "8328382505ebdd47f719f10d333b5d0d6f3b403f",
-    "rootGitBlob": "3460b71aaa1ed53ff976add61a61eb6794fa7be7",
-    "rootSHA256": "3a240fe3cebe61cdd7d4212e0defac2f2fb24b9dba7fcafdfac44e5edddac1ed",
-    "rootBytes": 596231,
-    "rootLines": 10074,
+    "scope": "Actual finite SU2 C01/C02, site reflection positivity, generic orientation-reversing reflection Haar and finite Wilson measure invariance including link, exact time-slice Wilson action and temporal integrations, actual gauge-invariant symmetric strictly positive pointwise kernel and bounded self-adjoint L² integral operator norm≤1 native verified. Operator PSD/compactness/normalized vacuum/strict gap and link-plane reflection positivity not established; full C03/C04/C12 and continuum unresolved. New transfer and link invariance proof supplied by owner, not Neo or newly discovered mathematics. Two additional finite transfer-kernel continuity prerequisites (actual AE measurability and constant-one integrability) are native-verified via saved Neo ranked simp alternatives and verified-premise registration. Full kernel continuity, compactness, PSD, vacuum, gap and C12 remain unresolved. Actual finite raw coordinate sigma typing now native: Config, mu (the actual finite Wilson measure), rawSigma comap and four explicitly audited theorem proofs in AxiomFiniteNeutralSourceTyping. Existing terminal macro covers 945 prior archive/stationary declarations and excludes the new namespace; no 949 terminal claim. No conditional expectation or physical C12 proof. Actual β≥0 finite Wilson normalization alias, raw selected sigma trim SigmaFinite, and exact V4 finiteSigmaValid rawSigma existential now native verified; energy-fiber sigma inclusion, source integrability and actual all-time v78 attenuation remain open. 945 previous namespace macro plus 7 explicit finite-typing theorem checks; no 952 terminal claim. Actual finite preferredTrace continuous, measurable and |trace|≤1; exp(h trace) continuous/integrable for any real h and β≥0 on exact Wilson measure; sourceComplement raw sigma valid. 945 terminal +17 separate explicit checks. Neutral mark, component energy/fiber, conditional expectations and physical C12 remain open. Actual V4 Masks, componentEnergy (sum true fully retained canonical plaquette traces meeting Q) and energyFiberSigma (raw E\\Q joined with energy comap) native verified continuity, measurability, inclusion and σ-finite trim at β≥0. 945 terminal plus 23 separate explicit finite-typing checks. Actual finite mark/source/projected integrability and geometry/physical stationary C12 remain open.",
+    "baseRootGitBlob": "3460b71aaa1ed53ff976add61a61eb6794fa7be7",
+    "rootGitBlob": "e549112b40425a26dfceccf9d3f9f2e25f48817d",
+    "rootSHA256": "3afbc094587430199d3f5bb5a3c42fd472c3648f33e0c602f1af44cd87ca0c56",
+    "rootBytes": 602590,
+    "rootLines": 10183,
     "nativeLean": "4.37.0-rc2 (arm64-apple-darwin24.6.0)",
     "leanCommit": "97c12b4b3a30da846df0acb6ea9bedffa21428ea",
     "mathlibCommit": "0c200c9b54fe785fbaeea52be8f47c60245788bc",
@@ -3283,13 +3283,13 @@
       "Quot.sound"
     ],
     "nativeLog": {
-      "path": "evidence/ym-neo-preferred-source-canonical-945plus17/YangMillsNeoPreferredSourceAdditiveCandidate.log",
-      "gitBlob": "ba5a2b160b0bf4a9fd7abdfc41861b93ebe5d578",
-      "sha256": "2a2b6a1f37eb3ba78277b36d9697f678cbe5a8471407abacf377ec598c5b1185",
+      "path": "evidence/ym-neo-energy-fiber-canonical-945plus23/YangMillsNeoEnergyFiberAdditiveCandidate.log",
+      "gitBlob": "3de895430bf2a1682f0ff43e716200bba46ac23d",
+      "sha256": "927a42a75cb6c5298fe352c220b0fe4bf5a1abdfeb288c9d79a7cc3108bb01e9",
       "exitReceipt": 0
     },
-    "newExplicitTheorems": 10,
-    "newDefinitions": 2,
+    "newExplicitTheorems": 6,
+    "newDefinitions": 3,
     "actualPhysicalProofsClosed": 0,
     "nodes": [
       {
@@ -4144,9 +4144,10 @@
           "FIN-C12.typing.rawSigma",
           "FIN-C12.typing.rawSigmaValid",
           "FIN-C12.typing.preferredExp",
-          "FIN-C12.typing.sourceComplement"
+          "FIN-C12.typing.sourceComplement",
+          "FIN-C12.typing.energyFiberValid"
         ],
-        "claim": "Actual selected raw sigma and source-complement sigma valid and exponential trace factors integrable. Actual componentEnergy and energyFiberSigma inclusion/trim, neutral mark/source/projected integrability and true shell geometry remain open. No condExp definitions canonical yet.",
+        "claim": "Actual selected raw, source-complement and energy-fiber sigma fields valid; preferred exponential integrability and component-energy measurability proved. Neutral mark/source/projected integrability and actual shell geometry remain open. No condExp definitions canonical yet.",
         "declarations": []
       },
       {
@@ -4237,6 +4238,49 @@
         "declarations": [
           "AxiomFiniteNeutralSourceTyping.sourceComplement",
           "AxiomFiniteNeutralSourceTyping.finiteSigmaValid_sourceComplement"
+        ]
+      },
+      {
+        "id": "FIN-C12.typing.componentEnergy",
+        "status": "native_verified",
+        "deps": [
+          "FIN-C12.typing.preferredTrace",
+          "FIN-C12.typing.rawConfig"
+        ],
+        "claim": "Exact V4 masks (B,Q subsets E, Q nonempty) and actual finite retained canonical plaquette trace energy continuous/measurable; no physical geometry hypothesis proved.",
+        "declarations": [
+          "AxiomFiniteNeutralSourceTyping.Masks",
+          "AxiomFiniteNeutralSourceTyping.componentEnergy",
+          "AxiomFiniteNeutralSourceTyping.componentEnergy_continuous",
+          "AxiomFiniteNeutralSourceTyping.componentEnergy_measurable"
+        ]
+      },
+      {
+        "id": "FIN-C12.typing.energyFiberSigma",
+        "status": "native_verified",
+        "deps": [
+          "FIN-C12.typing.rawSigma",
+          "FIN-C12.typing.componentEnergy"
+        ],
+        "claim": "Actual raw E\\Q joined with component energy comap lies below ambient sigma; conditional and unconditional inclusion.",
+        "declarations": [
+          "AxiomFiniteNeutralSourceTyping.energyFiberSigma",
+          "AxiomFiniteNeutralSourceTyping.energyFiberSigma_le_of_measurable",
+          "AxiomFiniteNeutralSourceTyping.energyFiberSigma_le"
+        ]
+      },
+      {
+        "id": "FIN-C12.typing.energyFiberValid",
+        "status": "native_verified",
+        "deps": [
+          "FIN-C12.typing.energyFiberSigma",
+          "FIN-C12.typing.finiteMu",
+          "FIN-C12.typing.rawSigmaValid"
+        ],
+        "claim": "Actual finite β≥0 trim sigma-finite, exact V4 finiteSigmaValid energyFiberSigma existential witness.",
+        "declarations": [
+          "AxiomFiniteNeutralSourceTyping.energyFiberSigmaTrim_sigmaFinite",
+          "AxiomFiniteNeutralSourceTyping.finiteSigmaValid_energyFiberSigma"
         ]
       }
     ],
@@ -5044,7 +5088,7 @@
         "exitReceipt": 0
       }
     },
-    "additionalExplicitTheoremAxiomAudited": 17,
+    "additionalExplicitTheoremAxiomAudited": 23,
     "actualNeoFiniteRawTypingReplay": {
       "rootAuditScope": "945 terminal existing namespace checks; four new explicit checks",
       "blockBlob": "d9cff79dc3a2b101a8cf5f8e533f44cfb8b05e42",
@@ -5116,6 +5160,35 @@
         "preferredTrace_abs_le_one"
       ],
       "provenance": "Actual saved Neo ranked grind for measurability and conditional arithmetic; deterministic native retained-premise retrieval for continuity, exp, actual probability witnessed integrability, complement and defect/abs bounds. Exact compiler proof terms serializing typed native lambda and actual finiteMu_probability witness; source and byte preservation independently reviewed. 180 source-energy distinct attempts included conditional fiber relation only; 105 next trace attempts included two distinct accepted proofs, 100 bound conjunction failures. No new training or model-authored proof claim.",
+      "physicalClaim": false
+    },
+    "previousNeoPreferredSourceRoot": {
+      "commit": "6b3dd87d97c6f2b4848081e4b06f7b3acd1b07d7",
+      "rootGitBlob": "3460b71aaa1ed53ff976add61a61eb6794fa7be7",
+      "rootSHA256": "3a240fe3cebe61cdd7d4212e0defac2f2fb24b9dba7fcafdfac44e5edddac1ed",
+      "finalArchiveTheoremsAxiomAudited": 945,
+      "additionalExplicitTheoremAxiomAudited": 17,
+      "nativeLog": {
+        "path": "evidence/ym-neo-preferred-source-canonical-945plus17/YangMillsNeoPreferredSourceAdditiveCandidate.log",
+        "gitBlob": "ba5a2b160b0bf4a9fd7abdfc41861b93ebe5d578",
+        "sha256": "2a2b6a1f37eb3ba78277b36d9697f678cbe5a8471407abacf377ec598c5b1185",
+        "exitReceipt": 0
+      }
+    },
+    "actualNeoEnergyFiberReplay": {
+      "scope": "Actual finite measure and exact V4 component/fiber only, not physical C12.",
+      "evidence": "evidence/ym-neo-energy-fiber-canonical-945plus23/",
+      "blockGitBlob": "d38e29c085cff48378bd8d8cf749b3e29384215d",
+      "blockSHA256": "767bc6f796e103cd08d3d7a6ed07a104569c4e33459ee681f23f3c54dfaaebd0",
+      "actualSix": [
+        "componentEnergy_continuous",
+        "componentEnergy_measurable",
+        "energyFiberSigma_le_of_measurable",
+        "energyFiberSigma_le",
+        "energyFiberSigmaTrim_sigmaFinite",
+        "finiteSigmaValid_energyFiberSigma"
+      ],
+      "provenance": "Earlier saved Neo grind conditional sigma inclusion. Actual native diagnostic triple continuous_finsetSum and fixed geometry case split, deterministic retained preferredTrace_continuous and continuous_const exact branch closure, independent positive/negative controls; native measurability and unconditional inclusion retrieval; actual proved finiteMu probability witness and native finite-class conversion, existential constructor with exact trim. Original wider class synthesis accepted separately; compact direct native IsFiniteMeasure.toSigmaFinite term selected mechanically. Exact generated auxiliary proof body beta-substituted, unused binders alpha only, native standalone and byte/source review clean. No learned tactic generation or training.",
       "physicalClaim": false
     }
   }

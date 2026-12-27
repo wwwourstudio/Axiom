@@ -1,0 +1,6 @@
+import C12NeoComponentEnergyFiberAcceptedCandidate2
+open AxiomFiniteNeutralSourceTyping
+set_option pp.beta true in
+set_option pp.coercions.types true in
+set_option pp.funBinderTypes true in
+#print AxiomFiniteNeutralSourceTyping.componentEnergy._proof_1

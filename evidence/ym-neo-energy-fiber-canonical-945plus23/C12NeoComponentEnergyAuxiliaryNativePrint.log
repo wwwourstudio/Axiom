@@ -1,0 +1,12 @@
+theorem AxiomFiniteNeutralSourceTyping.componentEnergy._proof_1 : ∀
+  (d e : MassGapArchive.ConstructedDomain.FiniteDirection),
+  MassGapArchive.ConstructedDomain.finiteDirectionRank d < MassGapArchive.ConstructedDomain.finiteDirectionRank e →
+    d = e → False :=
+fun (d e : MassGapArchive.ConstructedDomain.FiniteDirection)
+    (h :
+      MassGapArchive.ConstructedDomain.finiteDirectionRank d < MassGapArchive.ConstructedDomain.finiteDirectionRank e)
+    (he : d = e) =>
+  Nat.ne_of_lt h (congrArg MassGapArchive.ConstructedDomain.finiteDirectionRank he)
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoComponentEnergyAuxiliaryNativePrint.lean:6:7: warning: `AxiomFiniteNeutralSourceTyping.componentEnergy._proof_1` refers to an auto-generated auxiliary declaration. These are not stable across refactors; consider using a different approach.
+
+Note: This linter can be disabled with `set_option linter.auxLemma false`

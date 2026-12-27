@@ -1,0 +1,139 @@
+NATIVE_BRANCH
+case pos
+k : Fin 3 → ℕ
+t : ℕ
+m : Masks k t
+i✝² : FiniteOrigin k t
+a✝² : i✝² ∈ Finset.univ
+i✝¹ : FiniteDirection
+a✝¹ : i✝¹ ∈ Finset.univ
+i✝ : FiniteDirection
+a✝ : i✝ ∈ Finset.univ
+h✝¹ : finiteDirectionRank i✝¹ < finiteDirectionRank i✝
+h✝ : (∀ l ∈ finitePlaquette k t i✝² i✝¹ i✝ ⋯, l.1 ∈ m.E) ∧ ∃ l ∈ finitePlaquette k t i✝² i✝¹ i✝ ⋯, l.1 ∈ m.Q
+⊢ Continuous fun a => 1 - finitePlaquetteDefect k t a i✝² i✝¹ i✝ ⋯
+RETAINED_LEAF AxiomFiniteNeutralSourceTyping.preferredTrace_continuous
+NATIVE_BRANCH
+case neg
+k : Fin 3 → ℕ
+t : ℕ
+m : Masks k t
+i✝² : FiniteOrigin k t
+a✝² : i✝² ∈ Finset.univ
+i✝¹ : FiniteDirection
+a✝¹ : i✝¹ ∈ Finset.univ
+i✝ : FiniteDirection
+a✝ : i✝ ∈ Finset.univ
+h✝¹ : finiteDirectionRank i✝¹ < finiteDirectionRank i✝
+h✝ : ¬((∀ l ∈ finitePlaquette k t i✝² i✝¹ i✝ ⋯, l.1 ∈ m.E) ∧ ∃ l ∈ finitePlaquette k t i✝² i✝¹ i✝ ⋯, l.1 ∈ m.Q)
+⊢ Continuous fun a => 0
+RETAINED_LEAF continuous_const
+NATIVE_BRANCH
+case neg
+k : Fin 3 → ℕ
+t : ℕ
+m : Masks k t
+i✝² : FiniteOrigin k t
+a✝² : i✝² ∈ Finset.univ
+i✝¹ : FiniteDirection
+a✝¹ : i✝¹ ∈ Finset.univ
+i✝ : FiniteDirection
+a✝ : i✝ ∈ Finset.univ
+h✝ : ¬finiteDirectionRank i✝¹ < finiteDirectionRank i✝
+⊢ Continuous fun a => 0
+RETAINED_LEAF continuous_const
+tactic execution of tacticVerified_fixed_sum_cases_Count_Using_,_ took 2.03s
+'AxiomFiniteNeutralSourceTyping.componentEnergy_continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomFiniteNeutralSourceTyping.componentEnergy_measurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomFiniteNeutralSourceTyping.energyFiberSigma_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomFiniteNeutralSourceTyping.energyFiberSigmaTrim_sigmaFinite' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AxiomFiniteNeutralSourceTyping.finiteSigmaValid_energyFiberSigma' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+theorem AxiomFiniteNeutralSourceTyping.componentEnergy_continuous : ∀ (k : Fin 3 → ℕ) (t : ℕ) (m : Masks k t),
+  Continuous (componentEnergy k t m) :=
+fun (k : Fin 3 → ℕ) (t : ℕ) (m : Masks k t) =>
+  continuous_finsetSum Finset.univ fun (i : FiniteOrigin k t) (a : i ∈ Finset.univ) =>
+    continuous_finsetSum Finset.univ fun (i_1 : FiniteDirection) (a : i_1 ∈ Finset.univ) =>
+      continuous_finsetSum Finset.univ fun (i_2 : FiniteDirection) (a : i_2 ∈ Finset.univ) =>
+        if h : finiteDirectionRank i_1 < finiteDirectionRank i_2 then
+          Eq.mpr (id (congrArg Continuous (funext fun (a : Config k t) => dite_eq_left h)))
+            (id
+              (if h_1 :
+                  (∀ l ∈ finitePlaquette k t i i_1 i_2 (componentEnergy._proof_1 i_1 i_2 h), l.1 ∈ m.E) ∧
+                    ∃ l ∈ finitePlaquette k t i i_1 i_2 (componentEnergy._proof_1 i_1 i_2 h), l.1 ∈ m.Q then
+                Eq.mpr (id (congrArg Continuous (funext fun (a : Config k t) => ite_eq_left h_1)))
+                  (preferredTrace_continuous k t i i_1 i_2 (componentEnergy._proof_1 i_1 i_2 h))
+              else
+                Eq.mpr (id (congrArg Continuous (funext fun (a : Config k t) => ite_eq_right h_1))) continuous_const))
+        else Eq.mpr (id (congrArg Continuous (funext fun (a : Config k t) => dite_eq_right h))) continuous_const
+theorem AxiomFiniteNeutralSourceTyping.componentEnergy_measurable : ∀ (k : Fin 3 → ℕ) (t : ℕ) (m : Masks k t),
+  Measurable (componentEnergy k t m) :=
+fun (k : Fin 3 → ℕ) (t : ℕ) (m : Masks k t) => Continuous.measurable (componentEnergy_continuous k t m)
+theorem AxiomFiniteNeutralSourceTyping.energyFiberSigma_le : ∀ (k : Fin 3 → ℕ) (t : ℕ) (m : Masks k t),
+  energyFiberSigma k t m ≤ inferInstance :=
+fun (k : Fin 3 → ℕ) (t : ℕ) (m : Masks k t) =>
+  energyFiberSigma_le_of_measurable k t m (componentEnergy_measurable k t m)
+theorem AxiomFiniteNeutralSourceTyping.energyFiberSigmaTrim_sigmaFinite : ∀
+  (k : Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → Nat) (t : Nat) (β : Real),
+  @LE.le Real Real.instLE (@OfNat.ofNat Real (nat_lit 0) (@Zero.toOfNat0 Real Real.instZero)) β →
+    ∀ (m : Masks k t),
+      @SigmaFinite (Config k t) (energyFiberSigma k t m)
+        (@Measure.trim (Config k t) (energyFiberSigma k t m)
+          (@inferInstance (MeasurableSpace (Config k t))
+            (@MeasurableSpace.pi (FiniteRawLink k t) (fun (a : FiniteRawLink k t) => SU2) fun (a : FiniteRawLink k t) =>
+              instMeasurableSpaceSU2_c12NeoComponentEnergyFiberClassRuleAudit))
+          (mu k t β) ⋯) :=
+fun (k : Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → Nat) (t : Nat) (β : Real)
+    (hβ : @LE.le Real Real.instLE (@OfNat.ofNat Real (nat_lit 0) (@Zero.toOfNat0 Real Real.instZero)) β)
+    (m : Masks k t) =>
+  @IsFiniteMeasure.toSigmaFinite (Config k t) (energyFiberSigma k t m)
+    (@Measure.trim (Config k t) (energyFiberSigma k t m)
+      (@inferInstance (MeasurableSpace (Config k t))
+        (@MeasurableSpace.pi (FiniteRawLink k t) (fun (a : FiniteRawLink k t) => SU2) fun (a : FiniteRawLink k t) =>
+          instMeasurableSpaceSU2_c12NeoComponentEnergyFiberClassRuleAudit))
+      (mu k t β) (energyFiberSigma_le k t m))
+    (@isFiniteMeasure_trim (Config k t) (energyFiberSigma k t m)
+      (@inferInstance (MeasurableSpace (Config k t))
+        (@MeasurableSpace.pi (FiniteRawLink k t) (fun (a : FiniteRawLink k t) => SU2) fun (a : FiniteRawLink k t) =>
+          instMeasurableSpaceSU2_c12NeoComponentEnergyFiberClassRuleAudit))
+      (mu k t β) (energyFiberSigma_le k t m)
+      (@IsZeroOrProbabilityMeasure.toIsFiniteMeasure (Config k t)
+        (@inferInstance (MeasurableSpace (Config k t))
+          (@MeasurableSpace.pi (FiniteRawLink k t) (fun (a : FiniteRawLink k t) => SU2) fun (a : FiniteRawLink k t) =>
+            instMeasurableSpaceSU2_c12NeoComponentEnergyFiberClassRuleAudit))
+        (mu k t β)
+        (@instIsZeroOrProbabilityMeasureOfIsProbabilityMeasure (Config k t)
+          (@inferInstance (MeasurableSpace (Config k t))
+            (@MeasurableSpace.pi (FiniteRawLink k t) (fun (a : FiniteRawLink k t) => SU2) fun (a : FiniteRawLink k t) =>
+              instMeasurableSpaceSU2_c12NeoComponentEnergyFiberClassRuleAudit))
+          (mu k t β) (finiteMu_probability k t β hβ))))
+theorem AxiomFiniteNeutralSourceTyping.finiteSigmaValid_energyFiberSigma : ∀ (k : Fin 3 → ℕ) (t : ℕ) (β : ℝ),
+  0 ≤ β → ∀ (m : Masks k t), finiteSigmaValid k t β (energyFiberSigma k t m) :=
+fun (k : Fin 3 → ℕ) (t : ℕ) (β : ℝ) (hβ : 0 ≤ β) (m : Masks k t) =>
+  Exists.intro (energyFiberSigma_le k t m) (energyFiberSigmaTrim_sigmaFinite k t β hβ m)
+'AxiomNativeClassRuleFixture.positive' does not depend on any axioms
+'AxiomNativeClassRuleFixture.negative' depends on axioms: [sorryAx]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoComponentEnergyFiberClassRuleAudit.lean:214:2: error: failed to synthesize
+  Fact q
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+cumulative profiling times:
+	attribute application 0.00742ms
+	congr simp thm 1.49ms
+	declTypeLinter 0.158ms
+	dsimp 0.525ms
+	elaboration 0.318ms
+	fix level params 0.0421ms
+	instantiate metavars 0.103ms
+	interpretation 0.389ms
+	let-to-have transformation 0.0102ms
+	process pre-definitions 0.526ms
+	share common exprs 0.253ms
+	simp 11.5ms
+	tactic execution 2.03s
+	tacticAnalysis 1.96ms
+	type checking 1.8ms
+	typeclass inference 32.8ms

@@ -1,0 +1,85 @@
+'AxiomFiniteNeutralSourceTyping.preferredTrace_continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomFiniteNeutralSourceTyping.preferredTrace_measurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomFiniteNeutralSourceTyping.preferredTraceScaled_continuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AxiomFiniteNeutralSourceTyping.preferredTraceExp_continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomFiniteNeutralSourceTyping.preferredTraceExp_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomFiniteNeutralSourceTyping.finiteSigmaValid_sourceComplement' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AxiomFiniteNeutralSourceTyping.preferredTrace_defect_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomFiniteNeutralSourceTyping.preferredTrace_abs_bounds_of_defect_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AxiomFiniteNeutralSourceTyping.preferredTrace_abs_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomFiniteNeutralSourceTyping.preferredTrace_abs_le_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomFiniteNeutralSourceTyping.energyFiberSigma_le_of_measurable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoEnergyFiberStandaloneRoundtrip.lean:163:63: warning: Variable name `a` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _a
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoEnergyFiberStandaloneRoundtrip.lean:164:66: warning: Variable name `a` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _a
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoEnergyFiberStandaloneRoundtrip.lean:165:68: warning: Variable name `a` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _a
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoEnergyFiberStandaloneRoundtrip.lean:167:55: warning: Variable name `a` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _a
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoEnergyFiberStandaloneRoundtrip.lean:172:61: warning: Variable name `a` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _a
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoEnergyFiberStandaloneRoundtrip.lean:175:61: warning: Variable name `a` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _a
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoEnergyFiberStandaloneRoundtrip.lean:176:58: warning: Variable name `a` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _a
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoEnergyFiberStandaloneRoundtrip.lean:170:56: warning: `componentEnergy._proof_1` refers to an auto-generated auxiliary declaration. These are not stable across refactors; consider using a different approach.
+
+Note: This linter can be disabled with `set_option linter.auxLemma false`
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoEnergyFiberStandaloneRoundtrip.lean:171:57: warning: `componentEnergy._proof_1` refers to an auto-generated auxiliary declaration. These are not stable across refactors; consider using a different approach.
+
+Note: This linter can be disabled with `set_option linter.auxLemma false`
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoEnergyFiberStandaloneRoundtrip.lean:173:60: warning: `componentEnergy._proof_1` refers to an auto-generated auxiliary declaration. These are not stable across refactors; consider using a different approach.
+
+Note: This linter can be disabled with `set_option linter.auxLemma false`
+'AxiomFiniteNeutralSourceTyping.componentEnergy_continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomFiniteNeutralSourceTyping.componentEnergy_measurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoEnergyFiberStandaloneRoundtrip.lean:185:27: error: type class instance expected
+  ?m.2
+'AxiomFiniteNeutralSourceTyping.energyFiberSigma_le' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoEnergyFiberStandaloneRoundtrip.lean:190:8: warning: declaration uses `sorry`
+'AxiomFiniteNeutralSourceTyping.energyFiberSigmaTrim_sigmaFinite' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoEnergyFiberStandaloneRoundtrip.lean:215:8: warning: declaration uses `sorry`
+'AxiomFiniteNeutralSourceTyping.finiteSigmaValid_energyFiberSigma' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]

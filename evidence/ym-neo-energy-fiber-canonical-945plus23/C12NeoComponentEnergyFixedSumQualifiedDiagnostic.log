@@ -1,0 +1,25 @@
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoComponentEnergyFixedSumQualifiedDiagnostic.lean:41:39: error(lean.synthInstanceFailed): failed to synthesize instance of type class
+  ToString MessageData
+
+Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoComponentEnergyFixedSumQualifiedDiagnostic.lean:66:2: error: Tactic `«tacticVerified_fixed_sum_cases_Count_Using_,_»` has not been implemented
+'AxiomFiniteNeutralSourceTyping.componentEnergy_continuous' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoComponentEnergyFixedSumQualifiedDiagnostic.lean:75:2: error: Tactic `«tacticVerified_fixed_sum_cases_Count_Using_,_»` has not been implemented
+'AxiomFixedSumCaseFixture.positive' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoComponentEnergyFixedSumQualifiedDiagnostic.lean:79:2: error: Tactic `«tacticVerified_fixed_sum_cases_Count_Using_,_»` has not been implemented
+'AxiomFixedSumCaseFixture.negative' depends on axioms: [sorryAx]
+cumulative profiling times:
+	attribute application 0.00554ms
+	declTypeLinter 0.957ms
+	elaboration 0.18ms
+	fix level params 0.0123ms
+	instantiate metavars 0.00217ms
+	let-to-have transformation 0.00812ms
+	process pre-definitions 0.0765ms
+	share common exprs 0.0728ms
+	tactic execution 0.0433ms
+	type checking 0.513ms
+	typeclass inference 0.696ms

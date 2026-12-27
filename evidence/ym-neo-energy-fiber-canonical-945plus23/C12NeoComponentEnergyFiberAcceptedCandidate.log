@@ -1,0 +1,132 @@
+NATIVE_BRANCH
+case pos
+k : Fin 3 → ℕ
+t : ℕ
+m : Masks k t
+i✝² : FiniteOrigin k t
+a✝² : i✝² ∈ Finset.univ
+i✝¹ : FiniteDirection
+a✝¹ : i✝¹ ∈ Finset.univ
+i✝ : FiniteDirection
+a✝ : i✝ ∈ Finset.univ
+h✝¹ : finiteDirectionRank i✝¹ < finiteDirectionRank i✝
+h✝ : (∀ l ∈ finitePlaquette k t i✝² i✝¹ i✝ ⋯, l.1 ∈ m.E) ∧ ∃ l ∈ finitePlaquette k t i✝² i✝¹ i✝ ⋯, l.1 ∈ m.Q
+⊢ Continuous fun a => 1 - finitePlaquetteDefect k t a i✝² i✝¹ i✝ ⋯
+RETAINED_LEAF AxiomFiniteNeutralSourceTyping.preferredTrace_continuous
+NATIVE_BRANCH
+case neg
+k : Fin 3 → ℕ
+t : ℕ
+m : Masks k t
+i✝² : FiniteOrigin k t
+a✝² : i✝² ∈ Finset.univ
+i✝¹ : FiniteDirection
+a✝¹ : i✝¹ ∈ Finset.univ
+i✝ : FiniteDirection
+a✝ : i✝ ∈ Finset.univ
+h✝¹ : finiteDirectionRank i✝¹ < finiteDirectionRank i✝
+h✝ : ¬((∀ l ∈ finitePlaquette k t i✝² i✝¹ i✝ ⋯, l.1 ∈ m.E) ∧ ∃ l ∈ finitePlaquette k t i✝² i✝¹ i✝ ⋯, l.1 ∈ m.Q)
+⊢ Continuous fun a => 0
+RETAINED_LEAF continuous_const
+NATIVE_BRANCH
+case neg
+k : Fin 3 → ℕ
+t : ℕ
+m : Masks k t
+i✝² : FiniteOrigin k t
+a✝² : i✝² ∈ Finset.univ
+i✝¹ : FiniteDirection
+a✝¹ : i✝¹ ∈ Finset.univ
+i✝ : FiniteDirection
+a✝ : i✝ ∈ Finset.univ
+h✝ : ¬finiteDirectionRank i✝¹ < finiteDirectionRank i✝
+⊢ Continuous fun a => 0
+RETAINED_LEAF continuous_const
+tactic execution of tacticVerified_fixed_sum_cases_Count_Using_,_ took 2.03s
+'AxiomFiniteNeutralSourceTyping.componentEnergy_continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomFiniteNeutralSourceTyping.componentEnergy_measurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomFiniteNeutralSourceTyping.energyFiberSigma_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoComponentEnergyFiberAcceptedCandidate.lean:121:3: error: unknown tactic
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoComponentEnergyFiberAcceptedCandidate.lean:120:302: error: unsolved goals
+k : Fin 3 → ℕ
+t : ℕ
+β : ℝ
+hβ : 0 ≤ β
+m : Masks k t
+⊢ SigmaFinite ((mu k t β).trim ⋯)
+'AxiomFiniteNeutralSourceTyping.energyFiberSigmaTrim_sigmaFinite' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+'AxiomFiniteNeutralSourceTyping.finiteSigmaValid_energyFiberSigma' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+theorem AxiomFiniteNeutralSourceTyping.componentEnergy_continuous : ∀ (k : Fin 3 → ℕ) (t : ℕ) (m : Masks k t),
+  Continuous (componentEnergy k t m) :=
+fun (k : Fin 3 → ℕ) (t : ℕ) (m : Masks k t) =>
+  continuous_finsetSum Finset.univ fun (i : FiniteOrigin k t) (a : i ∈ Finset.univ) =>
+    continuous_finsetSum Finset.univ fun (i_1 : FiniteDirection) (a : i_1 ∈ Finset.univ) =>
+      continuous_finsetSum Finset.univ fun (i_2 : FiniteDirection) (a : i_2 ∈ Finset.univ) =>
+        if h : finiteDirectionRank i_1 < finiteDirectionRank i_2 then
+          Eq.mpr (id (congrArg Continuous (funext fun (a : Config k t) => dite_eq_left h)))
+            (id
+              (if h_1 :
+                  (∀ l ∈ finitePlaquette k t i i_1 i_2 (componentEnergy._proof_1 i_1 i_2 h), l.1 ∈ m.E) ∧
+                    ∃ l ∈ finitePlaquette k t i i_1 i_2 (componentEnergy._proof_1 i_1 i_2 h), l.1 ∈ m.Q then
+                Eq.mpr (id (congrArg Continuous (funext fun (a : Config k t) => ite_eq_left h_1)))
+                  (preferredTrace_continuous k t i i_1 i_2 (componentEnergy._proof_1 i_1 i_2 h))
+              else
+                Eq.mpr (id (congrArg Continuous (funext fun (a : Config k t) => ite_eq_right h_1))) continuous_const))
+        else Eq.mpr (id (congrArg Continuous (funext fun (a : Config k t) => dite_eq_right h))) continuous_const
+theorem AxiomFiniteNeutralSourceTyping.componentEnergy_measurable : ∀ (k : Fin 3 → ℕ) (t : ℕ) (m : Masks k t),
+  Measurable (componentEnergy k t m) :=
+fun (k : Fin 3 → ℕ) (t : ℕ) (m : Masks k t) => Continuous.measurable (componentEnergy_continuous k t m)
+theorem AxiomFiniteNeutralSourceTyping.energyFiberSigma_le : ∀ (k : Fin 3 → ℕ) (t : ℕ) (m : Masks k t),
+  energyFiberSigma k t m ≤ inferInstance :=
+fun (k : Fin 3 → ℕ) (t : ℕ) (m : Masks k t) =>
+  energyFiberSigma_le_of_measurable k t m (componentEnergy_measurable k t m)
+theorem AxiomFiniteNeutralSourceTyping.energyFiberSigmaTrim_sigmaFinite : ∀
+  (k : Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → Nat) (t : Nat) (β : Real),
+  @LE.le Real Real.instLE (@OfNat.ofNat Real (nat_lit 0) (@Zero.toOfNat0 Real Real.instZero)) β →
+    ∀ (m : Masks k t),
+      @SigmaFinite (Config k t) (energyFiberSigma k t m)
+        (@Measure.trim (Config k t) (energyFiberSigma k t m)
+          (@inferInstance (MeasurableSpace (Config k t))
+            (@MeasurableSpace.pi (FiniteRawLink k t) (fun (a : FiniteRawLink k t) => SU2) fun (a : FiniteRawLink k t) =>
+              instMeasurableSpaceSU2_c12NeoComponentEnergyFiberAcceptedCandidate))
+          (mu k t β) ⋯) :=
+fun (k : Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → Nat) (t : Nat) (β : Real)
+    (hβ : @LE.le Real Real.instLE (@OfNat.ofNat Real (nat_lit 0) (@Zero.toOfNat0 Real Real.instZero)) β)
+    (m : Masks k t) =>
+  sorryAx
+    (∀ (tag : Name),
+      @SigmaFinite (Config k t) (energyFiberSigma k t m)
+        (@Measure.trim (Config k t) (energyFiberSigma k t m)
+          (@inferInstance (MeasurableSpace (Config k t))
+            (@MeasurableSpace.pi (FiniteRawLink k t) (fun (a : FiniteRawLink k t) => SU2) fun (a : FiniteRawLink k t) =>
+              instMeasurableSpaceSU2_c12NeoComponentEnergyFiberAcceptedCandidate))
+          (mu k t β) (energyFiberSigma_le k t m)))
+    true
+    `C12NeoComponentEnergyFiberAcceptedCandidate.120.302.121.20.302.20._sorry._@.C12NeoComponentEnergyFiberAcceptedCandidate.208481448._hygCtx._hyg.69
+theorem AxiomFiniteNeutralSourceTyping.finiteSigmaValid_energyFiberSigma : ∀ (k : Fin 3 → ℕ) (t : ℕ) (β : ℝ),
+  0 ≤ β → ∀ (m : Masks k t), finiteSigmaValid k t β (energyFiberSigma k t m) :=
+fun (k : Fin 3 → ℕ) (t : ℕ) (β : ℝ) (hβ : 0 ≤ β) (m : Masks k t) =>
+  Exists.intro (energyFiberSigma_le k t m) (energyFiberSigmaTrim_sigmaFinite k t β hβ m)
+cumulative profiling times:
+	attribute application 0.00808ms
+	congr simp thm 1.68ms
+	declTypeLinter 0.175ms
+	dsimp 0.537ms
+	elaboration 0.326ms
+	fix level params 0.0436ms
+	instantiate metavars 0.1ms
+	interpretation 0.468ms
+	let-to-have transformation 0.0101ms
+	process pre-definitions 0.578ms
+	share common exprs 0.26ms
+	simp 11.8ms
+	tactic execution 2.03s
+	tacticAnalysis 1.68ms
+	type checking 1.58ms
+	typeclass inference 31.1ms

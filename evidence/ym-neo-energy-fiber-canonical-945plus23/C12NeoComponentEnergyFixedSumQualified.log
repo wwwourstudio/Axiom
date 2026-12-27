@@ -1,0 +1,48 @@
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoComponentEnergyFixedSumQualified.lean:64:2: error: no retained exact premise closes this native branch
+'AxiomFiniteNeutralSourceTyping.componentEnergy_continuous' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+NATIVE_BRANCH
+case pos
+i✝ : Fin 2
+a✝ : i✝ ∈ Finset.univ
+h✝ : i✝ = 0
+⊢ Continuous fun a => a
+RETAINED_LEAF continuous_id
+NATIVE_BRANCH
+case neg
+i✝ : Fin 2
+a✝ : i✝ ∈ Finset.univ
+h✝ : ¬i✝ = 0
+⊢ Continuous fun a => 0
+RETAINED_LEAF continuous_const
+'AxiomFixedSumCaseFixture.positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoComponentEnergyFixedSumQualified.lean:77:2: error: Tactic `apply` failed: could not unify the conclusion of 'continuous_finsetSum'
+  Continuous fun a => ∑ i ∈ ?s, ?f i a
+with the goal
+  False
+
+Note: The full type of 'continuous_finsetSum' is
+  ∀ {ι : Type ?u.4} {M : Type ?u.3} {X : Type ?u.2} [inst : TopologicalSpace X] [inst_1 : TopologicalSpace M]
+    [inst_2 : AddCommMonoid M] [ContinuousAdd M] {f : ι → X → M} (s : Finset ι),
+    (∀ i ∈ s, Continuous (f i)) → Continuous fun a => ∑ i ∈ s, f i a
+
+⊢ False
+'AxiomFixedSumCaseFixture.negative' depends on axioms: [sorryAx]
+cumulative profiling times:
+	attribute application 0.0129ms
+	congr simp thm 1.73ms
+	declTypeLinter 0.182ms
+	dsimp 0.774ms
+	elaboration 0.544ms
+	fix level params 0.022ms
+	instantiate metavars 0.00871ms
+	interpretation 0.345ms
+	let-to-have transformation 0.013ms
+	process pre-definitions 0.939ms
+	share common exprs 0.133ms
+	simp 12.4ms
+	tactic execution 83.6ms
+	type checking 0.578ms
+	typeclass inference 39.7ms

@@ -1,0 +1,600 @@
+{
+  "head": "003fa3ae5b0a6d972beabea0c876a75c4250cb1d",
+  "rootBlob": "f0b073dbe5afb78eb55cca0fbd6242ecf78e1b4e",
+  "graphBlob": "4232cb714d320713fd84ee4094b74557b63603d4",
+  "nativeAudit": {
+    "path": "evidence/ym-neo-c04-continuity-distinct-945/YangMillsNeoC04TwoAdditiveCandidate.log",
+    "gitBlob": "af935aa9787735234d5fc583ea23a61c4c54699f",
+    "sha256": "f25b6f723ea61e3102961502bf183df29f0f0b4f9b4530af2809acabd2db7a58",
+    "exitReceipt": 0
+  },
+  "modelSHA": "ceb9b50b5e59f14df5a2c7c6c96741db2e0eb4f3c65b4a7fef83a234d5e0be69",
+  "device": "hosted JavaScript numerical replay; not new GPU dispatch",
+  "input": "independently checked structural flags, no semantic ranking",
+  "records": [
+    {
+      "id": "finiteWilsonMeasure_probability",
+      "gate": "C08",
+      "scope": "verified finite primal μ probability for β≥0",
+      "before": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "y": [
+        0.45313990665180715,
+        0.7279546851643317,
+        0.05349594977487629,
+        0.5463376393754338
+      ],
+      "losses": [
+        0.08121351513784307,
+        0.5371228854665064,
+        0.662474517803672
+      ],
+      "decision": "retain",
+      "verifiedPhysicalProof": false
+    },
+    {
+      "id": "finiteWilsonMeasure_gauge_preserving",
+      "gate": "C08",
+      "scope": "verified actual finite gauge measure preservation",
+      "before": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "y": [
+        0.45313990665180715,
+        0.7279546851643317,
+        0.05349594977487629,
+        0.5463376393754338
+      ],
+      "losses": [
+        0.08121351513784307,
+        0.5371228854665064,
+        0.662474517803672
+      ],
+      "decision": "retain",
+      "verifiedPhysicalProof": false
+    },
+    {
+      "id": "finitePlaquetteHolonomy_continuous",
+      "gate": "C08",
+      "scope": "verified plaquette word continuity, not coarse block map",
+      "before": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "y": [
+        0.45313990665180715,
+        0.7279546851643317,
+        0.05349594977487629,
+        0.5463376393754338
+      ],
+      "losses": [
+        0.08121351513784307,
+        0.5371228854665064,
+        0.662474517803672
+      ],
+      "decision": "retain",
+      "verifiedPhysicalProof": false
+    },
+    {
+      "id": "assembleField_measurable/haar_preserving",
+      "gate": "C08",
+      "scope": "native root compiles actual slice reconstruction; no standalone axiom audit displayed",
+      "before": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "y": [
+        0.45313990665180715,
+        0.7279546851643317,
+        0.05349594977487629,
+        0.5463376393754338
+      ],
+      "losses": [
+        0.08121351513784307,
+        0.5371228854665064,
+        0.662474517803672
+      ],
+      "decision": "retain",
+      "verifiedPhysicalProof": false
+    },
+    {
+      "id": "rawSigma_le",
+      "gate": "C08/S02.03",
+      "scope": "native isolated accepted finite raw inclusion, not canonical root or stationary",
+      "before": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "y": [
+        0.45313990665180715,
+        0.7279546851643317,
+        0.05349594977487629,
+        0.5463376393754338
+      ],
+      "losses": [
+        0.08121351513784307,
+        0.5371228854665064,
+        0.662474517803672
+      ],
+      "decision": "retain",
+      "verifiedPhysicalProof": false
+    },
+    {
+      "id": "P02",
+      "gate": "S02.03",
+      "scope": "verified nested projection conditional primitive, independent native receipt in graph",
+      "before": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "y": [
+        0.45313990665180715,
+        0.7279546851643317,
+        0.05349594977487629,
+        0.5463376393754338
+      ],
+      "losses": [
+        0.08121351513784307,
+        0.5371228854665064,
+        0.662474517803672
+      ],
+      "decision": "retain",
+      "verifiedPhysicalProof": false
+    },
+    {
+      "id": "G07/G13",
+      "gate": "S02.03",
+      "scope": "audited analytic nested source projections and split, not native actual μ",
+      "before": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "y": [
+        0.45313990665180715,
+        0.7279546851643317,
+        0.05349594977487629,
+        0.5463376393754338
+      ],
+      "losses": [
+        0.08121351513784307,
+        0.5371228854665064,
+        0.662474517803672
+      ],
+      "decision": "retain",
+      "verifiedPhysicalProof": false
+    },
+    {
+      "id": "G08/G14",
+      "gate": "S03.06",
+      "scope": "audited analytic compressed dissipation and paid decrement, not uniform R_t/J",
+      "before": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "y": [
+        0.45313990665180715,
+        0.7279546851643317,
+        0.05349594977487629,
+        0.5463376393754338
+      ],
+      "losses": [
+        0.08121351513784307,
+        0.5371228854665064,
+        0.662474517803672
+      ],
+      "decision": "retain",
+      "verifiedPhysicalProof": false
+    },
+    {
+      "id": "v78-two-link",
+      "gate": "S03.06",
+      "scope": "audited actual pair fiber comparison with severe constants",
+      "before": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "y": [
+        0.45313990665180715,
+        0.7279546851643317,
+        0.05349594977487629,
+        0.5463376393754338
+      ],
+      "losses": [
+        0.08121351513784307,
+        0.5371228854665064,
+        0.662474517803672
+      ],
+      "decision": "retain",
+      "verifiedPhysicalProof": false
+    },
+    {
+      "id": "MassGapFull.conditional_shell_margin",
+      "gate": "C12",
+      "scope": "native conditional algebra exactly named sources and band inputs",
+      "before": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "y": [
+        0.45313990665180715,
+        0.7279546851643317,
+        0.05349594977487629,
+        0.5463376393754338
+      ],
+      "losses": [
+        0.08121351513784307,
+        0.5371228854665064,
+        0.662474517803672
+      ],
+      "decision": "retain",
+      "verifiedPhysicalProof": false
+    },
+    {
+      "id": "MassGapFull.conditional_product_profile",
+      "gate": "C12",
+      "scope": "native conditional finite recurrence; no schedule",
+      "before": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "y": [
+        0.45313990665180715,
+        0.7279546851643317,
+        0.05349594977487629,
+        0.5463376393754338
+      ],
+      "losses": [
+        0.08121351513784307,
+        0.5371228854665064,
+        0.662474517803672
+      ],
+      "decision": "retain",
+      "verifiedPhysicalProof": false
+    },
+    {
+      "id": "C08-block-transport",
+      "gate": "C08",
+      "scope": "missing actual all-scale coarse map, pushed Wilson law and retained complement",
+      "before": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "y": [
+        0.4727416584430575,
+        0.2114519094250883,
+        0.031062691117733354,
+        0.5282815880423198
+      ],
+      "losses": [
+        0.6243158473354453,
+        0.04721966618562188,
+        0.7491651360435378
+      ],
+      "decision": "request",
+      "verifiedPhysicalProof": false
+    },
+    {
+      "id": "S02.03",
+      "gate": "C12",
+      "scope": "missing actual native canonical all-time μ→conditional predictor type identification",
+      "before": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "y": [
+        0.4727416584430575,
+        0.2114519094250883,
+        0.031062691117733354,
+        0.5282815880423198
+      ],
+      "losses": [
+        0.6243158473354453,
+        0.04721966618562188,
+        0.7491651360435378
+      ],
+      "decision": "request",
+      "verifiedPhysicalProof": false
+    },
+    {
+      "id": "S02.05",
+      "gate": "C12",
+      "scope": "missing d_* ≥ ρJ uniformly eligible shells",
+      "before": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "y": [
+        0.4727416584430575,
+        0.2114519094250883,
+        0.031062691117733354,
+        0.5282815880423198
+      ],
+      "losses": [
+        0.6243158473354453,
+        0.04721966618562188,
+        0.7491651360435378
+      ],
+      "decision": "request",
+      "verifiedPhysicalProof": false
+    },
+    {
+      "id": "S03.06/.07",
+      "gate": "C12",
+      "scope": "missing true R_t/J source bound with uniform positive-band threshold",
+      "before": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "y": [
+        0.4727416584430575,
+        0.2114519094250883,
+        0.031062691117733354,
+        0.5282815880423198
+      ],
+      "losses": [
+        0.6243158473354453,
+        0.04721966618562188,
+        0.7491651360435378
+      ],
+      "decision": "request",
+      "verifiedPhysicalProof": false
+    },
+    {
+      "id": "v78-larger-fiber",
+      "gate": "C12",
+      "scope": "missing growing-component function-level quantitative comparison or actual source radial attenuation",
+      "before": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "y": [
+        0.4727416584430575,
+        0.2114519094250883,
+        0.031062691117733354,
+        0.5282815880423198
+      ],
+      "losses": [
+        0.6243158473354453,
+        0.04721966618562188,
+        0.7491651360435378
+      ],
+      "decision": "request",
+      "verifiedPhysicalProof": false
+    },
+    {
+      "id": "T01.02",
+      "gate": "C09/C10/C11",
+      "scope": "missing actual tuned RG family/exhaustive coordinates/remainders",
+      "before": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "y": [
+        0.4727416584430575,
+        0.2114519094250883,
+        0.031062691117733354,
+        0.5282815880423198
+      ],
+      "losses": [
+        0.6243158473354453,
+        0.04721966618562188,
+        0.7491651360435378
+      ],
+      "decision": "request",
+      "verifiedPhysicalProof": false
+    },
+    {
+      "id": "T01.03",
+      "gate": "C11",
+      "scope": "missing canonical source matching normalization on cutoff path",
+      "before": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "y": [
+        0.4727416584430575,
+        0.2114519094250883,
+        0.031062691117733354,
+        0.5282815880423198
+      ],
+      "losses": [
+        0.6243158473354453,
+        0.04721966618562188,
+        0.7491651360435378
+      ],
+      "decision": "request",
+      "verifiedPhysicalProof": false
+    },
+    {
+      "id": "T04.05",
+      "gate": "C12",
+      "scope": "missing physical cumulative margins, not algebra",
+      "before": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "y": [
+        0.4727416584430575,
+        0.2114519094250883,
+        0.031062691117733354,
+        0.5282815880423198
+      ],
+      "losses": [
+        0.6243158473354453,
+        0.04721966618562188,
+        0.7491651360435378
+      ],
+      "decision": "request",
+      "verifiedPhysicalProof": false
+    },
+    {
+      "id": "Z01/Z02",
+      "gate": "C12",
+      "scope": "missing full hidden recovery and matching physical continuum",
+      "before": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "y": [
+        0.4727416584430575,
+        0.2114519094250883,
+        0.031062691117733354,
+        0.5282815880423198
+      ],
+      "losses": [
+        0.6243158473354453,
+        0.04721966618562188,
+        0.7491651360435378
+      ],
+      "decision": "request",
+      "verifiedPhysicalProof": false
+    },
+    {
+      "id": "ctl_C08_one_step-as-C08-pushforward",
+      "gate": "C08",
+      "scope": "irrelevant homonymous scalar control; not continuum C08",
+      "before": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "y": [
+        0.057096924672986216,
+        0.74208602411469,
+        0.4577760661620823,
+        0.9403325551775099
+      ],
+      "losses": [
+        0.6661344389910806,
+        1.1503064872204607,
+        0.06720876643916471
+      ],
+      "decision": "omit",
+      "verifiedPhysicalProof": false
+    },
+    {
+      "id": "grind-repeat",
+      "gate": "C04",
+      "scope": "already rejected exact earlier action; not new evidence",
+      "before": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "y": [
+        0.0447622338157978,
+        0.22061033297159072,
+        0.4675573419161559,
+        0.9537626259735756
+      ],
+      "losses": [
+        1.2392000655411732,
+        0.6804207314843547,
+        0.08325266443883025
+      ],
+      "decision": "omit",
+      "verifiedPhysicalProof": false
+    },
+    {
+      "id": "V4-finiteSourceTyping",
+      "gate": "S02.03/v78",
+      "scope": "actual finite neutral-source/component definitions compiled, explicitly not validity",
+      "before": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "y": [
+        0.45313990665180715,
+        0.7279546851643317,
+        0.05349594977487629,
+        0.5463376393754338
+      ],
+      "losses": [
+        0.08121351513784307,
+        0.5371228854665064,
+        0.662474517803672
+      ],
+      "decision": "retain",
+      "verifiedPhysicalProof": false
+    },
+    {
+      "id": "V4-finiteSigmaValid",
+      "gate": "S02.03/v78",
+      "scope": "actual next existing finite rawSigma+trim sigma-finiteness nonfallback gate; not proved",
+      "before": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "y": [
+        0.4727416584430575,
+        0.2114519094250883,
+        0.031062691117733354,
+        0.5282815880423198
+      ],
+      "losses": [
+        0.6243158473354453,
+        0.04721966618562188,
+        0.7491651360435378
+      ],
+      "decision": "request",
+      "verifiedPhysicalProof": false
+    }
+  ],
+  "counts": {
+    "retain": 12,
+    "request": 10,
+    "omit": 2
+  },
+  "qualifiedPhysicalDispatch": [],
+  "actualUnboundPhysicalProofCount": 0,
+  "laterCanonicalRawSigma": "6c871e4c2fceee1bb2afc84d58a809e5e7f75800"
+}

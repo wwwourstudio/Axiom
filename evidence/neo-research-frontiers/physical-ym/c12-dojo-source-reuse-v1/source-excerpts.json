@@ -1,0 +1,162 @@
+{
+  "sourceRevision": "003fa3ae5b0a6d972beabea0c876a75c4250cb1d",
+  "rootBlob": "f0b073dbe5afb78eb55cca0fbd6242ecf78e1b4e",
+  "rootExcerpts": [
+    {
+      "start": 208,
+      "end": 253,
+      "source": "   Author explicitly references the supplied margin (unused in the original\n   weak inequality) for a warning-free proof; the statement is unchanged. -/\ntheorem ctl_C02_neo17 (V W Q b d R A E : ℝ)\n    (hV : V = W + Q) (hQ : 0 ≤ Q) (hd : 0 ≤ d)\n    (hmargin : d < b)\n    (h1 : b*V + (6601719 / 66017200000 : ℝ) ≤\n      R+d*W + (6601719 / 66017200000 : ℝ))\n    (h2 : R ≤ A*E) : (b-d)*V ≤ A*E := by\n  have hm : 0 < b-d := sub_pos.mpr hmargin\n  have hp := mul_nonneg hd hQ\n  nlinarith [hm]\n\n/-- Actual Neo worker C01 picked this finite-sum proof. Padded coordinates\nare only a conditional summation control, not the actual source lower. -/\ntheorem ctl_C01_class_sum (x y : Fin 684 → ℝ)\n    (h : ∀ i, x i ≤ y i) : (∑ i, x i) ≤ ∑ i, y i := by\n  exact Finset.sum_le_sum fun i _ => h i\n\n/-- C03: model top action failed; exhaustive existing action library found\naction 3 (linarith) native accepted. The premises remain explicit. -/\ntheorem ctl_C03_intermediate (D d0 eta J : ℝ)\n    (h1 : eta*J ≤ d0) (h2 : d0 ≤ D) : eta*J ≤ D := by\n  linarith\n\n/- C04–C10 are author-formalized algebraic bridges for the user's scaffold,\nnot learned Neo successes. Their actual source premises remain missing. -/\ntheorem ctl_C04_resolvent_scalar (lam t : ℝ)\n    (hl : 0 ≤ lam) (ht : 0 < t) (h : lam ≤ t) :\n    1 ≤ 2*t/(lam+t) := by\n  exact (le_div_iff₀ (by linarith : 0 < lam+t)).2 (by linarith)\n\ntheorem ctl_C05_mass_subtraction (D L rho eta J : ℝ)\n    (hD : rho*J ≤ D) (hL : L ≤ (rho-eta)*J) :\n    eta*J ≤ D-L := by\n  nlinarith\n\ntheorem ctl_C06_band_energy (t M E eta J : ℝ)\n    (ht : 0 ≤ t) (hM : eta*J ≤ M) (hE : t*M ≤ E) :\n    t*(eta*J) ≤ E := by\n  exact (mul_le_mul_of_nonneg_left hM ht).trans hE\n\ntheorem ctl_C07_paid_decrement (D d0 eps E t eta J : ℝ)\n    (hd0 : 0 ≤ d0) (heps : 0 ≤ eps)\n    (hD : d0+eps*E ≤ D) (hE : t*(eta*J) ≤ E) :\n    eps*(t*(eta*J)) ≤ D := by\n  have h := mul_le_mul_of_nonneg_left hE heps"
+    },
+    {
+      "start": 264,
+      "end": 385,
+      "source": "    ((1+d0)*(1+d1))*J2 ≤ J0 := by\n  calc\n    ((1+d0)*(1+d1))*J2 = (1+d0)*((1+d1)*J2) := by ring\n    _ ≤ (1+d0)*J1 := mul_le_mul_of_nonneg_left h1 (by linarith)\n    _ ≤ J0 := h0\n\ntheorem ctl_C10_outgoing_transfer (Jout Jgraph B : ℝ)\n    (h1 : Jout ≤ Jgraph) (h2 : Jgraph ≤ B) : Jout ≤ B :=\n  h1.trans h2\n\n/-- Actual physical interpretation is EXTERNAL to this numerical interface.\nJ = surviving exterior squared norm; d0 = intermediate exact zero-atom\ndecrement; dStar = remaining residual norm squared. T/K is actual compressed\nspectral first moment only after model identification. -/\nstructure ShellQuantities where\n  oldJ : ℝ\n  J : ℝ\n  midJ : ℝ\n  D : ℝ\n  d0 : ℝ\n  dStar : ℝ\n  epsilon : ℝ\n  K : ℕ\n  T : ℝ\n  spectralEnergy : ℝ\n\n/-- G07,G13,G14: exact analytical ledger identities as explicit proof\ninputs. Proofs of them for arbitrary numbers are not asserted. -/\nstructure ShellExactInputs (x : ShellQuantities) : Prop where\n  survival_nonneg : 0 ≤ x.J\n  zero_atom_nonneg : 0 ≤ x.d0\n  residual_nonneg : 0 ≤ x.dStar\n  epsilon_nonneg : 0 ≤ x.epsilon\n  nonempty_classes : 0 < x.K\n  class_coverage_cap : x.K ≤ 684\n  decrement : x.D = x.oldJ-x.J\n  intermediate : x.d0 = x.midJ-x.J\n  orthogonal_split : x.D = x.d0+x.dStar\n  normalized_energy : x.T/(x.K:ℝ) = x.spectralEnergy\n  paid_decrement : x.d0+x.epsilon*x.spectralEnergy ≤ x.D\n\n/-- S01 direct branch: actual positive intermediate fraction is OPEN. -/\ntheorem intermediate_source_branch (x : ShellQuantities)\n    (h : ShellExactInputs x) (eta : ℝ)\n    (actual_fraction : eta*x.J ≤ x.d0) : eta*x.J ≤ x.D := by\n  exact actual_fraction.trans (by linarith [h.orthogonal_split, h.residual_nonneg])\n\nstructure BandQuantities where\n  threshold : ℝ\n  rho : ℝ\n  eta : ℝ\n  lowMass : ℝ\n  positiveMass : ℝ\n  regularizedLowLoss : ℝ\n\n/-- Missing physical premises S02/S03/M01/M02 are explicitly named. S04/S06\nare positive spectral integration bridges requiring the actual spectral measure.\nNo positive-band lower is inferred merely from removal of an exact zero atom. -/\nstructure PositiveBandInputs (x : ShellQuantities) (a : BandQuantities) : Prop where\n  threshold_pos : 0 < a.threshold\n  fraction_pos : 0 < a.eta\n  epsilon_pos : 0 < x.epsilon\n  actual_source_mass_lower : a.rho*x.J ≤ x.dStar\n  actual_low_loss_upper : 2*a.regularizedLowLoss ≤ (a.rho-a.eta)*x.J\n  integrated_pointwise_kernel_bound : a.lowMass ≤ 2*a.regularizedLowLoss\n  positive_mass_split : x.dStar = a.lowMass+a.positiveMass\n  spectral_band_energy : a.threshold*a.positiveMass ≤ x.spectralEnergy\n\ntheorem conditional_positive_band_mass (x : ShellQuantities) (a : BandQuantities)\n    (h : PositiveBandInputs x a) : a.eta*x.J ≤ a.positiveMass := by\n  have hlo := h.integrated_pointwise_kernel_bound.trans h.actual_low_loss_upper\n  have hm := ctl_C05_mass_subtraction x.dStar a.lowMass a.rho a.eta x.J\n    h.actual_source_mass_lower hlo\n  linarith [h.positive_mass_split]\n\ntheorem conditional_positive_band_energy (x : ShellQuantities) (a : BandQuantities)\n    (h : PositiveBandInputs x a) :\n    a.threshold*(a.eta*x.J) ≤ x.spectralEnergy :=\n  ctl_C06_band_energy a.threshold a.positiveMass x.spectralEnergy a.eta x.J\n    (le_of_lt h.threshold_pos) (conditional_positive_band_mass x a h) h.spectral_band_energy\n\ndef relativeMargin (x : ShellQuantities) (a : BandQuantities) : ℝ :=\n  x.epsilon*(a.threshold*a.eta)\n\n/-- Conditional source-relative shell margin. The actual inequalities in\nPositiveBandInputs are not established by this implication. -/\ntheorem conditional_shell_margin (x : ShellQuantities) (a : BandQuantities)\n    (h : ShellExactInputs x) (hb : PositiveBandInputs x a) :\n    0 < relativeMargin x a ∧ relativeMargin x a*x.J ≤ x.D := by\n  constructor\n  · exact mul_pos hb.epsilon_pos (mul_pos hb.threshold_pos hb.fraction_pos)\n  · have hc := ctl_C07_paid_decrement x.D x.d0 x.epsilon x.spectralEnergy\n      a.threshold a.eta x.J h.zero_atom_nonneg h.epsilon_nonneg\n      h.paid_decrement (conditional_positive_band_energy x a hb)\n    simpa only [relativeMargin, mul_assoc] using hc\n\n/-- T02 algebra: if the source-relative bound has truly been supplied,\none obtains the step recurrence. Cutoff compatibility is not proved. -/\ntheorem conditional_shell_recurrence (x : ShellQuantities) (delta : ℝ)\n    (h : ShellExactInputs x) (hsource : delta*x.J ≤ x.D) :\n    (1+delta)*x.J ≤ x.oldJ :=\n  ctl_C08_one_step x.oldJ x.J x.D delta h.decrement hsource\n\n/-- T03 finite conditional iteration. No bound on the physical product is\nobtained without the actual rate schedule. -/\ntheorem conditional_product_profile (J delta : ℕ → ℝ)\n    (hd : ∀ n, 0 ≤ delta n)\n    (hstep : ∀ n, (1+delta n)*J (n+1) ≤ J n) :\n    ∀ n, (∏ i ∈ Finset.range n, (1+delta i))*J n ≤ J 0 := by\n  intro n\n  induction n with\n  | zero => simp\n  | succ n ih =>\n      have hp : 0 ≤ (∏ i ∈ Finset.range n, (1+delta i)) :=\n        Finset.prod_nonneg fun i _ => by linarith [hd i]\n      rw [Finset.prod_range_succ]\n      calc\n        ((∏ i ∈ Finset.range n, (1+delta i))*(1+delta n))*J (n+1) =\n          (∏ i ∈ Finset.range n, (1+delta i))*((1+delta n)*J (n+1)) := by ring\n        _ ≤ (∏ i ∈ Finset.range n, (1+delta i))*J n :=\n          mul_le_mul_of_nonneg_left (hstep n) hp\n        _ ≤ J 0 := ih"
+    },
+    {
+      "start": 422,
+      "end": 455,
+      "source": "\n/-- Core recovery/limit inequality (continuum ledger C48), mathematically\nconditional on BOTH actual cutoff bound and matching energy and\nvacuum-relative norm convergence. No reflection positivity or reconstruction\nis derived from these scalar sequences. -/\ntheorem form_lower_bound_limit {energy normSq : ℕ → ℝ} {e n m : ℝ}\n    (he : Tendsto energy atTop (𝓝 e))\n    (hn : Tendsto normSq atTop (𝓝 n))\n    (hcut : ∀ k, m*normSq k ≤ energy k) : m*n ≤ e := by\n  have hh : Tendsto (fun k => m*normSq k) atTop (𝓝 (m*n)) :=\n    tendsto_const_nhds.mul hn\n  exact le_of_tendsto_of_tendsto hh he (Eventually.of_forall hcut)\n\n/-- Comparison data only: actual continuum Hilbert space, physical Hamiltonian,\nform domain and vacuum must separately be constructed and identified. -/\nstructure FormComparison (State : Type*) where\n  cutoffEnergy : ℕ → State → ℝ\n  cutoffVacuumRelativeNormSq : ℕ → State → ℝ\n  limitEnergy : State → ℝ\n  limitVacuumRelativeNormSq : State → ℝ\n  mass : ℝ\n\nstructure FormComparisonInputs {State : Type*} (x : FormComparison State) : Prop where\n  mass_pos : 0 < x.mass\n  uniform_cutoff_form_bound : ∀ k v, x.mass*x.cutoffVacuumRelativeNormSq k v ≤ x.cutoffEnergy k v\n  actual_energy_recovery : ∀ v, Tendsto (fun k => x.cutoffEnergy k v) atTop (𝓝 (x.limitEnergy v))\n  actual_vacuum_relative_norm_recovery : ∀ v,\n    Tendsto (fun k => x.cutoffVacuumRelativeNormSq k v) atTop (𝓝 (x.limitVacuumRelativeNormSq v))\n\n/-- Conditional numerical continuum form bound, NOT a construction or\nproof of the Clay statement. The full physical model and all comparison\nhypotheses remain to be supplied. -/\ntheorem conditional_limit_form_gap {State : Type*} (x : FormComparison State)\n    (h : FormComparisonInputs x) :"
+    },
+    {
+      "start": 7644,
+      "end": 7653,
+      "source": "theorem finitePlaquetteHolonomy_continuous (k : Fin 3 → Nat) (t : Nat)\n    (x : FiniteOrigin k t) (d e : FiniteDirection) (h : d ≠ e) :\n    Continuous (fun u : FiniteRawLink k t → FiniteGaugeGroup =>\n      finitePlaquetteHolonomy k t u x d e h) :=\n  ((((continuous_const : Continuous (fun _ : FiniteRawLink k t → FiniteGaugeGroup =>\n       (1 : FiniteGaugeGroup))).mul\n       (continuous_apply (x, d))).mul\n       (continuous_apply (finiteNext k t x d, e))).mul\n       (continuous_apply (finiteNext k t x e, d)).inv).mul\n       (continuous_apply (x, e)).inv"
+    },
+    {
+      "start": 7797,
+      "end": 7812,
+      "source": "noncomputable def finiteWilsonMeasure (k : Fin 3 → Nat) (t : Nat) (β : ℝ) :\n    Measure (FiniteRawLink k t → SU2) :=\n  (finiteWilsonZ k t β)⁻¹ • (finiteProductHaar k t).withDensity (finiteWilsonWeight k t β)\ntheorem finiteWilsonMeasure_univ (k : Fin 3 → Nat) (t : Nat) (β : ℝ) (hβ : 0 ≤ β) :\n    finiteWilsonMeasure k t β Set.univ = 1 := by\n  rw [finiteWilsonMeasure, smul_apply, withDensity_apply _ MeasurableSet.univ,\n    Measure.restrict_univ]\n  change (finiteWilsonZ k t β)⁻¹ * finiteWilsonZ k t β = 1\n  exact ENNReal.inv_mul_cancel (ne_of_gt (finiteWilsonZ_pos k t β))\n    (ne_of_lt (finiteWilsonZ_lt_top k t β hβ))\n#print axioms finiteWilsonMeasure\n#print axioms finiteWilsonMeasure_univ\ntheorem finiteWilsonMeasure_probability (k : Fin 3 → Nat) (t : Nat) (β : ℝ) (hβ : 0 ≤ β) :\n    IsProbabilityMeasure (finiteWilsonMeasure k t β) :=\n  ⟨finiteWilsonMeasure_univ k t β hβ⟩\n#print axioms finiteWilsonMeasure_probability"
+    },
+    {
+      "start": 7986,
+      "end": 8003,
+      "source": "theorem finiteWilsonMeasure_gauge_preserving (k : Fin 3 → Nat) (t : Nat) (β : ℝ)\n    (G : FiniteOrigin k t → SU2) :\n    MeasurePreserving (finiteGaugeTransform k t G) (finiteWilsonMeasure k t β) (finiteWilsonMeasure k t β) := by\n  have hp := finiteProductHaar_gauge_preserving k t G\n  refine ⟨hp.measurable, ?_⟩\n  ext s hs\n  rw [Measure.map_apply hp.measurable hs]\n  simp only [finiteWilsonMeasure, smul_apply, withDensity_apply _ (hp.measurable hs),\n    withDensity_apply _ hs]\n  congr 1\n  simpa only [finiteWilsonWeight_gauge] using\n    hp.setLIntegral_comp_preimage hs (finiteWilsonWeight_measurable k t β)\n/-- Actual finite-period SU(2) specialization of continuum ledger C02. -/\ndef finiteSU2C02 : Prop :=\n  ∀ (k : Fin 3 → Nat) (t : Nat) (β : ℝ) (G : FiniteOrigin k t → SU2),\n    MeasurePreserving (finiteGaugeTransform k t G)\n      (finiteWilsonMeasure k t β) (finiteWilsonMeasure k t β)\ntheorem finiteSU2C02_verified : finiteSU2C02 := finiteWilsonMeasure_gauge_preserving"
+    },
+    {
+      "start": 9578,
+      "end": 9604,
+      "source": "theorem assembleField_measurable (k : Fin 3 → Nat) (t : Nat) : Measurable (assembleField k t) := by\n  refine Measurable.of_eval (fun l => ?_)\n  rcases l with ⟨⟨j, z⟩, i | v⟩\n  · exact (measurable_pi_apply (z, i)).comp ((measurable_pi_apply j).comp measurable_fst)\n  · exact (measurable_pi_apply z).comp ((measurable_pi_apply j).comp measurable_snd)\n\ntheorem assembleField_haar_preserving (k : Fin 3 → Nat) (t : Nat) :\n    MeasurePreserving (assembleField k t)\n      ((Measure.pi (fun _ : FiniteTime t => sliceHaar k)).prod\n        (Measure.pi (fun _ : FiniteTime t => temporalHaar k))) (finiteProductHaar k t) := by\n  refine ⟨assembleField_measurable k t, ?_⟩\n  unfold finiteProductHaar\n  symm\n  refine Measure.pi_eq (fun s hs => ?_)\n  rw [Measure.map_apply (assembleField_measurable k t) (MeasurableSet.univ_pi hs)]\n  have hp : assembleField k t ⁻¹' (Set.univ.pi s) =\n      (Set.univ.pi (fun j => Set.univ.pi (fun l : SpatialLink k => s ((j, l.1), .inl l.2)))) ×ˢ\n      (Set.univ.pi (fun j => Set.univ.pi (fun z : SpatialSite k => s ((j, z), .inr ())))) := by\n    ext q\n    simp only [Set.mem_preimage, Set.mem_univ_pi, Set.mem_prod]\n    constructor\n    · exact fun h => ⟨fun j l => h ((j, l.1), .inl l.2), fun j z => h ((j, z), .inr ())⟩\n    · rintro ⟨h1, h2⟩ ⟨⟨j, z⟩, i | v⟩\n      · exact h1 j (z, i)\n      · exact h2 j z\n  rw [hp, Measure.prod_prod]\n  simp only [Measure.pi_pi]"
+    }
+  ],
+  "auditLog": {
+    "path": "evidence/ym-neo-c04-continuity-distinct-945/YangMillsNeoC04TwoAdditiveCandidate.log",
+    "gitBlob": "af935aa9787735234d5fc583ea23a61c4c54699f",
+    "sha256": "f25b6f723ea61e3102961502bf183df29f0f0b4f9b4530af2809acabd2db7a58",
+    "exitReceipt": 0
+  },
+  "nativeExcerpts": [
+    {
+      "name": "ctl_C02_neo17",
+      "lines": [
+        "'MassGapFull.ctl_C02_neo17' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    },
+    {
+      "name": "conditional_positive_band_mass",
+      "lines": [
+        "'MassGapFull.conditional_positive_band_mass' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    },
+    {
+      "name": "conditional_positive_band_energy",
+      "lines": [
+        "'MassGapFull.conditional_positive_band_energy' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    },
+    {
+      "name": "conditional_shell_margin",
+      "lines": [
+        "'MassGapFull.conditional_shell_margin' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    },
+    {
+      "name": "conditional_shell_recurrence",
+      "lines": [
+        "'MassGapFull.conditional_shell_recurrence' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    },
+    {
+      "name": "conditional_product_profile",
+      "lines": [
+        "'MassGapFull.conditional_product_profile' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    },
+    {
+      "name": "form_lower_bound_limit",
+      "lines": [
+        "'MassGapFull.form_lower_bound_limit' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    },
+    {
+      "name": "finitePlaquetteHolonomy_continuous",
+      "lines": [
+        "'MassGapArchive.ConstructedDomain.finitePlaquetteHolonomy_continuous' depends on axioms: [propext,",
+        " Classical.choice,"
+      ]
+    },
+    {
+      "name": "finiteWilsonMeasure_probability",
+      "lines": [
+        "'AxiomWilsonStationaryCandidate.finiteWilsonMeasure_probability' depends on axioms: [propext,",
+        " Classical.choice,"
+      ]
+    },
+    {
+      "name": "finiteWilsonMeasure_gauge_preserving",
+      "lines": [
+        "'AxiomWilsonStationaryCandidate.finiteWilsonMeasure_gauge_preserving' depends on axioms: [propext,",
+        " Classical.choice,"
+      ]
+    },
+    {
+      "name": "assembleField_measurable",
+      "lines": null
+    },
+    {
+      "name": "assembleField_haar_preserving",
+      "lines": null
+    }
+  ],
+  "archivedActualNotes": [
+    {
+      "path": "evidence/ym-j18-transfer-comparison/TEACHER-COMPRESSED-NEAR-ZERO-CANONICAL-EXACT-KERNEL-INTERMEDIATE-DECREMENT.md",
+      "blob": "90cc5361294ae78ad76964b4ef6ebbdd3f0d3d05"
+    },
+    {
+      "path": "evidence/ym-j18-transfer-comparison/TEACHER-COMPRESSED-NEAR-ZERO-CANONICAL-SOURCE-KERNEL-EXACT.md",
+      "blob": "4d439b0340ca9dc6a5e6683fcdc5c206f3eea943"
+    },
+    {
+      "path": "evidence/ym-j18-transfer-comparison/TEACHER-TWO-LINK-ENERGY-FIBER-QUANTITATIVE-SOURCE-VARIANCE.md",
+      "blob": "7a98918e93d10b4a0180b9599849747947a66ab6"
+    }
+  ],
+  "sourceGraphP02": [
+    {
+      "id": "P02",
+      "referenceOnly": true,
+      "relatesTo": [
+        "H00.04",
+        "S02.03"
+      ],
+      "name": "AxiomPrimitiveReplay.nested_residual_projection_zero",
+      "statement": "For U≤V orthogonally complemented submodules, U.starProjection(x−V.starProjection x)=0.",
+      "sourceSHA256": "ade562326128d1ed2183816bc37580ca1b3d5d73c19886a6e73c299cd4d659e0",
+      "nativeLogSHA256": "f81e7f9b1628b7a255d04a4b193aa7bd2b118d834d763b53002ed920cbefda61",
+      "nativeLean": "4.37.0-rc2",
+      "exitCode": 0,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "provenance": "Independent author-written Mathlib specialization, not Neo-authored; no physical Wilson mapping or new registered action."
+    }
+  ],
+  "V4Archive": {
+    "ref": "145d73a20fdde62db4ccddc7ea30528fc9de2c70",
+    "path": "evidence/ym-c12-finite-neutral-source-typing-v78/C12FiniteNeutralSourceTypingV4.lean",
+    "blob": "c9a6fd7a9511ee7c26827e786c915471a29393ad",
+    "source": "import C03NeoMirrorIndexContext\nimport Mathlib.MeasureTheory.Function.ConditionalExpectation.Basic\nimport Mathlib.MeasureTheory.Integral.Prod\n\n/-!\nFinite periodic regulator typing bridge for the exact preferred-plaquette neutral source.\nDefinitions only; no source estimate, stationary limit, physical scale or mass-gap proof.\nThe arbitrary finite coordinate masks are explicit parameters, not assertions that they\nare the original-time v78 shell geometry. Conditional-expectation validity is a separate\nunproved obligation, since Mathlib condExp defaults to zero if its hypotheses fail.\n-/\nnamespace AxiomFiniteNeutralSourceTyping\nopen MeasureTheory TopologicalSpace MassGapArchive.ConstructedDomain\nopen AxiomWilsonStationaryCandidate\nopen scoped ENNReal\nnoncomputable section\nopen scoped Classical\nlocal instance : MeasurableSpace SU2 := borel SU2\nlocal instance : BorelSpace SU2 := ⟨rfl⟩\nabbrev Config (k : Fin 3 → Nat) (t : Nat) := FiniteRawLink k t → SU2\n\n/-- Actual finite normalized Wilson measure, not an all-time stationary measure. -/\ndef mu (k : Fin 3 → Nat) (t : Nat) (β : ℝ) : Measure (Config k t) :=\n  finiteWilsonMeasure k t β\n\n/-- The actual σ field generated by selected raw coordinates. -/\n@[instance_reducible] def rawSigma (k : Fin 3 → Nat) (t : Nat) (E : Finset (FiniteRawLink k t)) :\n    MeasurableSpace (Config k t) :=\n  MeasurableSpace.comap (fun u : Config k t => fun l : {l // l ∈ E} => u l.1) inferInstance\n\n/-- Raw finite coordinate conditional expectation, no independence assumption. -/\ndef project (k : Fin 3 → Nat) (t : Nat) (β : ℝ)\n    (E : Finset (FiniteRawLink k t)) (F : Config k t → ℝ) : Config k t → ℝ :=\n  MeasureTheory.condExp (rawSigma k t E) (mu k t β) F\n\n/-- Preferred positive plaquette at source link (x,d), transverse direction e.\n    This is its actual oriented trace, i.e. quaternion q_i · a_0. -/\ndef preferredTrace (k : Fin 3 → Nat) (t : Nat) (x : FiniteOrigin k t)\n    (d e : FiniteDirection) (hde : d ≠ e) (u : Config k t) : ℝ :=\n  1 - finitePlaquetteDefect k t u x d e hde\n\n/-- Complement of the actual source link. -/\ndef sourceComplement (k : Fin 3 → Nat) (t : Nat) (x : FiniteOrigin k t)\n    (d : FiniteDirection) : Finset (FiniteRawLink k t) :=\n  Finset.univ.erase (x,d)\n\n/-- Genuine finite-regulator neutral mark E_i exp(h A) E_i exp(-h A). -/\ndef neutralMark (k : Fin 3 → Nat) (t : Nat) (β h : ℝ) (x : FiniteOrigin k t)\n    (d e : FiniteDirection) (hde : d ≠ e) (u : Config k t) : ℝ :=\n  project k t β (sourceComplement k t x d) (fun v => Real.exp (h * preferredTrace k t x d e hde v)) u *\n  project k t β (sourceComplement k t x d) (fun v => Real.exp (-h * preferredTrace k t x d e hde v)) u\n\ndef neutralSource (k : Fin 3 → Nat) (t : Nat) (β h : ℝ) (x : FiniteOrigin k t)\n    (d e : FiniteDirection) (hde : d ≠ e) (u : Config k t) : ℝ :=\n  neutralMark k t β h x d e hde u -\n    ∫ v, neutralMark k t β h x d e hde v ∂mu k t β\n\n/-- Literal finite retained-pair hypotheses; no assertion of physical shell geometry. -/\nstructure Masks (k : Fin 3 → Nat) (t : Nat) where\n  E : Finset (FiniteRawLink k t)\n  B : Finset (FiniteRawLink k t)\n  Q : Finset (FiniteRawLink k t)\n  B_sub_E : B ⊆ E\n  Q_sub_E : Q ⊆ E\n  Q_nonempty : Q.Nonempty\n\ndef oldSource (k : Fin 3 → Nat) (t : Nat) (β h : ℝ) (x : FiniteOrigin k t)\n    (d e : FiniteDirection) (hde : d ≠ e) (m : Masks k t) : Config k t → ℝ :=\n  project k t β m.E (neutralSource k t β h x d e hde)\n\ndef newSource (k : Fin 3 → Nat) (t : Nat) (β h : ℝ) (x : FiniteOrigin k t)\n    (d e : FiniteDirection) (hde : d ≠ e) (m : Masks k t) : Config k t → ℝ :=\n  project k t β m.B (neutralSource k t β h x d e hde)\n\ndef survivingJ (k : Fin 3 → Nat) (t : Nat) (β h : ℝ) (x : FiniteOrigin k t)\n    (d e : FiniteDirection) (hde : d ≠ e) (m : Masks k t) : ℝ :=\n  ∫ u, (newSource k t β h x d e hde m u)^2 ∂mu k t β\n\ndef shellDifference (k : Fin 3 → Nat) (t : Nat) (β h : ℝ) (x : FiniteOrigin k t)\n    (d e : FiniteDirection) (hde : d ≠ e) (m : Masks k t) : ℝ :=\n  ∫ u, (oldSource k t β h x d e hde m u - newSource k t β h x d e hde m u)^2 ∂mu k t β\n\n/-- Sum actual retained plaquette traces whose raw support is contained in E and meets Q.\n    Each actual canonical increasing-direction plaquette counted once. -/\ndef componentEnergy (k : Fin 3 → Nat) (t : Nat) (m : Masks k t) (u : Config k t) : ℝ :=\n  ∑ x : FiniteOrigin k t, ∑ d : FiniteDirection, ∑ e : FiniteDirection,\n    if h : finiteDirectionRank d < finiteDirectionRank e then\n      let hde : d ≠ e := fun he => (Nat.ne_of_lt h) (congrArg finiteDirectionRank he)\n      if (∀ l ∈ finitePlaquette k t x d e hde, l.1 ∈ m.E) ∧\n          (∃ l ∈ finitePlaquette k t x d e hde, l.1 ∈ m.Q) then\n        1 - finitePlaquetteDefect k t u x d e hde\n      else 0\n    else 0\n\n/-- Actual fiber information: other old coordinates together with component energy. -/\n@[instance_reducible] def energyFiberSigma (k : Fin 3 → Nat) (t : Nat) (m : Masks k t) :\n    MeasurableSpace (Config k t) :=\n  rawSigma k t (m.E \\ m.Q) ⊔ MeasurableSpace.comap (componentEnergy k t m) inferInstance\n\ndef energyFiberProjection (k : Fin 3 → Nat) (t : Nat) (β h : ℝ) (x : FiniteOrigin k t)\n    (d e : FiniteDirection) (hde : d ≠ e) (m : Masks k t) : Config k t → ℝ :=\n  MeasureTheory.condExp (energyFiberSigma k t m) (mu k t β) (oldSource k t β h x d e hde m)\n\ndef energyFiberResidual (k : Fin 3 → Nat) (t : Nat) (β h : ℝ) (x : FiniteOrigin k t)\n    (d e : FiniteDirection) (hde : d ≠ e) (m : Masks k t) : ℝ :=\n  ∫ u, (oldSource k t β h x d e hde m u - energyFiberProjection k t β h x d e hde m u)^2 ∂mu k t β\n\n/-- Unproved finite-regulator relative residual target, not a physical uniform theorem. -/\ndef finiteRelativeFiberTarget (k : Fin 3 → Nat) (t : Nat) (β h η : ℝ)\n    (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d ≠ e) (m : Masks k t) : Prop :=\n  energyFiberResidual k t β h x d e hde m ≤ η * survivingJ k t β h x d e hde m\n\n/-- Actual retained-link adjacency, through a canonical plaquette entirely retained in E. -/\ndef retainedAdjacent (k : Fin 3 → Nat) (t : Nat) (m : Masks k t)\n    (a b : FiniteRawLink k t) : Prop :=\n  a ≠ b ∧ a ∈ m.E ∧ b ∈ m.E ∧\n    ∃ (y : FiniteOrigin k t) (d e : FiniteDirection) (hde : d ≠ e),\n      finiteDirectionRank d < finiteDirectionRank e ∧\n      (∀ l ∈ finitePlaquette k t y d e hde, l.1 ∈ m.E) ∧\n      (∃ s, (a,s) ∈ finitePlaquette k t y d e hde) ∧\n      (∃ s, (b,s) ∈ finitePlaquette k t y d e hde)\n\n/-- Concrete finite geometry obligations: free source, entire incident plaquette stencil\n    disjoint selected component, and induced selected-component connectedness.\n    This is not the all-original-time v78 matched shell geometry. -/\ndef finiteComponentGeometry (k : Fin 3 → Nat) (t : Nat)\n    (x : FiniteOrigin k t) (d : FiniteDirection) (m : Masks k t) : Prop :=\n  (x,d) ∉ m.E ∧\n  (∀ (y : FiniteOrigin k t) (a b : FiniteDirection) (hab : a ≠ b),\n    finiteDirectionRank a < finiteDirectionRank b →\n    (∃ s, ((x,d),s) ∈ finitePlaquette k t y a b hab) →\n    ∀ l ∈ finitePlaquette k t y a b hab, l.1 ∉ m.Q) ∧\n  (∀ a ∈ m.Q, ∀ b ∈ m.Q,\n    Relation.ReflTransGen (fun a b => a ∈ m.Q ∧ b ∈ m.Q ∧ retainedAdjacent k t m a b) a b)\n\n/-- Exact Mathlib conditional-expectation non-fallback conditions on a sigma field. -/\ndef finiteSigmaValid (k : Fin 3 → Nat) (t : Nat) (β : ℝ)\n    (s : MeasurableSpace (Config k t)) : Prop :=\n  let m0 : MeasurableSpace (Config k t) :=\n    @MeasurableSpace.pi (FiniteRawLink k t) (fun _ => SU2) (fun _ => borel SU2)\n  ∃ hs : s ≤ m0,\n    @SigmaFinite (Config k t) s (@Measure.trim (Config k t) s m0 (mu k t β) hs)\n\n/-- Explicit validation gates; none is introduced as an assumption or claimed proved here. -/\ndef finiteSourceValidity (k : Fin 3 → Nat) (t : Nat) (β h : ℝ) (x : FiniteOrigin k t)\n    (d e : FiniteDirection) (hde : d ≠ e) (m : Masks k t) : Prop :=\n  0 ≤ β ∧ IsProbabilityMeasure (mu k t β) ∧\n  finiteComponentGeometry k t x d m ∧\n  finiteSigmaValid k t β (rawSigma k t (sourceComplement k t x d)) ∧\n  finiteSigmaValid k t β (rawSigma k t m.E) ∧\n  finiteSigmaValid k t β (rawSigma k t m.B) ∧\n  finiteSigmaValid k t β (energyFiberSigma k t m) ∧\n  Measurable (preferredTrace k t x d e hde) ∧\n  Measurable (componentEnergy k t m) ∧\n  rawSigma k t (sourceComplement k t x d) ≤ (inferInstance : MeasurableSpace (Config k t)) ∧\n  rawSigma k t m.E ≤ (inferInstance : MeasurableSpace (Config k t)) ∧\n  rawSigma k t m.B ≤ (inferInstance : MeasurableSpace (Config k t)) ∧\n  energyFiberSigma k t m ≤ (inferInstance : MeasurableSpace (Config k t)) ∧\n  Integrable (fun u => Real.exp (h * preferredTrace k t x d e hde u)) (mu k t β) ∧\n  Integrable (fun u => Real.exp (-h * preferredTrace k t x d e hde u)) (mu k t β) ∧\n  Integrable (neutralMark k t β h x d e hde) (mu k t β) ∧\n  Integrable (neutralSource k t β h x d e hde) (mu k t β) ∧\n  Integrable (oldSource k t β h x d e hde m) (mu k t β) ∧\n  Integrable (fun u => (newSource k t β h x d e hde m u)^2) (mu k t β) ∧\n  Integrable (fun u => (oldSource k t β h x d e hde m u - energyFiberProjection k t β h x d e hde m u)^2) (mu k t β)\n\n#print axioms neutralSource\n#print axioms oldSource\n#print axioms survivingJ\n#print axioms componentEnergy\n#print axioms energyFiberResidual\n#print axioms finiteRelativeFiberTarget\n#print axioms finiteComponentGeometry\n#print axioms finiteSigmaValid\n#print axioms finiteSourceValidity\nend\nend AxiomFiniteNeutralSourceTyping\n"
+  }
+}

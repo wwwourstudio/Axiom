@@ -1,0 +1,73 @@
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoFiniteSourceValidityGeometryHeadExact.lean:117:2: error: no exact retained premise closes native conjunction leaf:
+case right
+k : Fin 3 → ℕ
+t : ℕ
+β h : ℝ
+hβ : 0 ≤ β
+x : FiniteOrigin k t
+d e : FiniteDirection
+hde : d ≠ e
+m : Masks k t
+hgeom : finiteComponentGeometry k t x d m
+⊢ IsProbabilityMeasure (mu k t β) ∧
+    finiteComponentGeometry k t x d m ∧
+      finiteSigmaValid k t β (rawSigma k t (sourceComplement k t x d)) ∧
+        finiteSigmaValid k t β (rawSigma k t m.E) ∧
+          finiteSigmaValid k t β (rawSigma k t m.B) ∧
+            finiteSigmaValid k t β (energyFiberSigma k t m) ∧
+              Measurable (preferredTrace k t x d e hde) ∧
+                Measurable (componentEnergy k t m) ∧
+                  rawSigma k t (sourceComplement k t x d) ≤ inferInstance ∧
+                    rawSigma k t m.E ≤ inferInstance ∧
+                      rawSigma k t m.B ≤ inferInstance ∧
+                        energyFiberSigma k t m ≤ inferInstance ∧
+                          Integrable (fun u => Real.exp (h * preferredTrace k t x d e hde u)) (mu k t β) ∧
+                            Integrable (fun u => Real.exp (-h * preferredTrace k t x d e hde u)) (mu k t β) ∧
+                              Integrable (neutralMark k t β h x d e hde) (mu k t β) ∧
+                                Integrable (neutralSource k t β h x d e hde) (mu k t β) ∧
+                                  Integrable (oldSource k t β h x d e hde m) (mu k t β) ∧
+                                    Integrable (fun u => newSource k t β h x d e hde m u ^ 2) (mu k t β) ∧
+                                      Integrable
+                                        (fun u =>
+                                          (oldSource k t β h x d e hde m u -
+                                              energyFiberProjection k t β h x d e hde m u) ^
+                                            2)
+                                        (mu k t β)
+'AxiomFiniteNeutralSourceTyping.finiteSourceValidity_of_geometry' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+theorem AxiomFiniteNeutralSourceTyping.finiteSourceValidity_of_geometry : ∀ (k : Fin 3 → ℕ) (t : ℕ) (β h : ℝ),
+  0 ≤ β →
+    ∀ (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d ≠ e) (m : Masks k t),
+      finiteComponentGeometry k t x d m → finiteSourceValidity k t β h x d e hde m :=
+fun (k : Fin 3 → ℕ) (t : ℕ) (β h : ℝ) (hβ : 0 ≤ β) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d ≠ e)
+    (m : Masks k t) (hgeom : finiteComponentGeometry k t x d m) =>
+  sorry
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoFiniteSourceValidityGeometryHeadExact.lean:127:2: error: no exact retained premise closes native conjunction leaf:
+case right
+p q r : Prop
+hp : p
+hq : q
+hr : r
+⊢ q ∧ r
+'AxiomNativeConjunctionFixture.positive' depends on axioms: [sorryAx]
+'AxiomNativeConjunctionFixture.negative' depends on axioms: [sorryAx]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoFiniteSourceValidityGeometryHeadExact.lean:131:2: error: no exact retained premise closes native conjunction leaf:
+case right
+p q : Prop
+hp : p
+⊢ q
+cumulative profiling times:
+	attribute application 0.022ms
+	declTypeLinter 0.148ms
+	elaboration 0.274ms
+	fix level params 0.00979ms
+	instantiate metavars 0.00417ms
+	interpretation 0.0614ms
+	let-to-have transformation 0.00696ms
+	process pre-definitions 0.107ms
+	share common exprs 0.0404ms
+	tactic execution 12.7ms
+	type checking 0.131ms
+	typeclass inference 0.235ms

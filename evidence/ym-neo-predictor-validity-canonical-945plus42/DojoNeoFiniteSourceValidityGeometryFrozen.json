@@ -1,0 +1,25 @@
+{
+  "id": "finiteSourceValidity_of_geometry",
+  "goal": "theorem finiteSourceValidity_of_geometry (k : Fin 3 → Nat) (t : Nat) (β h : ℝ) (hβ : 0 ≤ β) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d ≠ e) (m : Masks k t) (hgeom : finiteComponentGeometry k t x d m) : finiteSourceValidity k t β h x d e hde m",
+  "verifiedRetainedPremises": [
+    "finiteMu_probability",
+    "finiteSigmaValid_sourceComplement",
+    "finiteSigmaValid_rawSigma",
+    "finiteSigmaValid_energyFiberSigma",
+    "preferredTrace_measurable",
+    "componentEnergy_measurable",
+    "rawSigma_le",
+    "energyFiberSigma_le",
+    "preferredTraceExp_integrable",
+    "neutralMark_integrable",
+    "neutralSource_integrable",
+    "oldSource_integrable",
+    "newSource_squared_integrable",
+    "energyFiberDiff_squared_integrable"
+  ],
+  "explicitLocalHypotheses": [
+    "hβ : 0 ≤ β",
+    "hgeom : finiteComponentGeometry k t x d m"
+  ],
+  "scope": "literal existing V4 finite geometry as explicit hypothesis, all other actual finite source validity conjuncts discharged; no claim geometry existence, alltime or uniform estimate"
+}

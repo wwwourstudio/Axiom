@@ -3264,12 +3264,12 @@
     }
   },
   "finiteSU2NativeBinding": {
-    "scope": "Actual finite SU2 C01/C02, site reflection positivity, generic orientation-reversing reflection Haar and finite Wilson measure invariance including link, exact time-slice Wilson action and temporal integrations, actual gauge-invariant symmetric strictly positive pointwise kernel and bounded self-adjoint L² integral operator norm≤1 native verified. Operator PSD/compactness/normalized vacuum/strict gap and link-plane reflection positivity not established; full C03/C04/C12 and continuum unresolved. New transfer and link invariance proof supplied by owner, not Neo or newly discovered mathematics. Two additional finite transfer-kernel continuity prerequisites (actual AE measurability and constant-one integrability) are native-verified via saved Neo ranked simp alternatives and verified-premise registration. Full kernel continuity, compactness, PSD, vacuum, gap and C12 remain unresolved. Actual finite raw coordinate sigma typing now native: Config, mu (the actual finite Wilson measure), rawSigma comap and four explicitly audited theorem proofs in AxiomFiniteNeutralSourceTyping. Existing terminal macro covers 945 prior archive/stationary declarations and excludes the new namespace; no 949 terminal claim. No conditional expectation or physical C12 proof. Actual β≥0 finite Wilson normalization alias, raw selected sigma trim SigmaFinite, and exact V4 finiteSigmaValid rawSigma existential now native verified; energy-fiber sigma inclusion, source integrability and actual all-time v78 attenuation remain open. 945 previous namespace macro plus 7 explicit finite-typing theorem checks; no 952 terminal claim. Actual finite preferredTrace continuous, measurable and |trace|≤1; exp(h trace) continuous/integrable for any real h and β≥0 on exact Wilson measure; sourceComplement raw sigma valid. 945 terminal +17 separate explicit checks. Neutral mark, component energy/fiber, conditional expectations and physical C12 remain open. Actual V4 Masks, componentEnergy (sum true fully retained canonical plaquette traces meeting Q) and energyFiberSigma (raw E\\Q joined with energy comap) native verified continuity, measurability, inclusion and σ-finite trim at β≥0. 945 terminal plus 23 separate explicit finite-typing checks. Actual finite mark/source/projected integrability and geometry/physical stationary C12 remain open. Exact V4 project, neutralMark and centered neutralSource now native typed. Actual exponential trace L∞, conditional projection L∞ and product mark L∞ for all β as library properties (even fallback); nonfallback interpretation only β≥0 with separately native validated sigma and exp integrability. Mark integrability and centered-source L∞/L1 β≥0 using actual probability witness. 945 terminal plus 29 separate explicit finite-typing checks. Old/new/fiber projected moments, geometry, physical C12 remain open.",
-    "baseRootGitBlob": "e549112b40425a26dfceccf9d3f9f2e25f48817d",
-    "rootGitBlob": "cb54df8b60facb589b3c0b8ee5af6f8e37ccc4f6",
-    "rootSHA256": "d1b5d2db78f78e5593072fc14666b5799baf4bef898e014835e4908c7eb82242",
-    "rootBytes": 609175,
-    "rootLines": 10291,
+    "scope": "Actual finite SU2 C01/C02, site reflection positivity, generic orientation-reversing reflection Haar and finite Wilson measure invariance including link, exact time-slice Wilson action and temporal integrations, actual gauge-invariant symmetric strictly positive pointwise kernel and bounded self-adjoint L² integral operator norm≤1 native verified. Operator PSD/compactness/normalized vacuum/strict gap and link-plane reflection positivity not established; full C03/C04/C12 and continuum unresolved. New transfer and link invariance proof supplied by owner, not Neo or newly discovered mathematics. Two additional finite transfer-kernel continuity prerequisites (actual AE measurability and constant-one integrability) are native-verified via saved Neo ranked simp alternatives and verified-premise registration. Full kernel continuity, compactness, PSD, vacuum, gap and C12 remain unresolved. Actual finite raw coordinate sigma typing now native: Config, mu (the actual finite Wilson measure), rawSigma comap and four explicitly audited theorem proofs in AxiomFiniteNeutralSourceTyping. Existing terminal macro covers 945 prior archive/stationary declarations and excludes the new namespace; no 949 terminal claim. No conditional expectation or physical C12 proof. Actual β≥0 finite Wilson normalization alias, raw selected sigma trim SigmaFinite, and exact V4 finiteSigmaValid rawSigma existential now native verified; energy-fiber sigma inclusion, source integrability and actual all-time v78 attenuation remain open. 945 previous namespace macro plus 7 explicit finite-typing theorem checks; no 952 terminal claim. Actual finite preferredTrace continuous, measurable and |trace|≤1; exp(h trace) continuous/integrable for any real h and β≥0 on exact Wilson measure; sourceComplement raw sigma valid. 945 terminal +17 separate explicit checks. Neutral mark, component energy/fiber, conditional expectations and physical C12 remain open. Actual V4 Masks, componentEnergy (sum true fully retained canonical plaquette traces meeting Q) and energyFiberSigma (raw E\\Q joined with energy comap) native verified continuity, measurability, inclusion and σ-finite trim at β≥0. 945 terminal plus 23 separate explicit finite-typing checks. Actual finite mark/source/projected integrability and geometry/physical stationary C12 remain open. Exact V4 project, neutralMark and centered neutralSource now native typed. Actual exponential trace L∞, conditional projection L∞ and product mark L∞ for all β as library properties (even fallback); nonfallback interpretation only β≥0 with separately native validated sigma and exp integrability. Mark integrability and centered-source L∞/L1 β≥0 using actual probability witness. 945 terminal plus 29 separate explicit finite-typing checks. Old/new/fiber projected moments, geometry, physical C12 remain open. Exact V4 old/new/fiber projections and actual squared moments native verified for β≥0; exact finite source validity conjunction proven conditional on explicit finiteComponentGeometry (not asserted true). Actual finiteRelativeFiberTarget is a typed unproved predicate, no universal arbitrary masks/eta theorem. 945 terminal plus 42 explicit finite-typing checks. Matched original-time geometry, quantitative η/J,current/recent budgets, source physical v78/continuum C12 remain open.",
+    "baseRootGitBlob": "cb54df8b60facb589b3c0b8ee5af6f8e37ccc4f6",
+    "rootGitBlob": "3c30bbd827f70998d802b4e6cdba59e96eeaa6c3",
+    "rootSHA256": "03be734dcbede892a7a986254dd157b3764f201ca59df43fd521508c75b02d5c",
+    "rootBytes": 625363,
+    "rootLines": 10556,
     "nativeLean": "4.37.0-rc2 (arm64-apple-darwin24.6.0)",
     "leanCommit": "97c12b4b3a30da846df0acb6ea9bedffa21428ea",
     "mathlibCommit": "0c200c9b54fe785fbaeea52be8f47c60245788bc",
@@ -3283,13 +3283,13 @@
       "Quot.sound"
     ],
     "nativeLog": {
-      "path": "evidence/ym-neo-neutral-source-canonical-945plus29/YangMillsNeoNeutralSourceAdditiveCandidate.log",
-      "gitBlob": "68324e72bf9328a25e75f3e8d42ea8e6e7e61df0",
-      "sha256": "365e4a59c0a624387cddbb38e4964b4416f257bb63544910731d0bafd3076632",
+      "path": "evidence/ym-neo-predictor-validity-canonical-945plus42/YangMillsNeoSourcePredictorValidityAdditiveCandidate.log",
+      "gitBlob": "a3983d4fc7c40025575706a8f0e6ac8e50fd4ce5",
+      "sha256": "b438edd5be5bb3f83a7689495f8bc0c9c1fe35f27df114fa0191892a988668ca",
       "exitReceipt": 0
     },
-    "newExplicitTheorems": 6,
-    "newDefinitions": 3,
+    "newExplicitTheorems": 13,
+    "newDefinitions": 10,
     "actualPhysicalProofsClosed": 0,
     "nodes": [
       {
@@ -4139,25 +4139,30 @@
       },
       {
         "id": "FIN-C12.typing.condExpValidity",
-        "status": "open_native_analytic_candidate",
+        "status": "native_verified",
         "deps": [
           "FIN-C12.typing.rawSigma",
           "FIN-C12.typing.rawSigmaValid",
           "FIN-C12.typing.preferredExp",
           "FIN-C12.typing.sourceComplement",
           "FIN-C12.typing.energyFiberValid",
-          "FIN-C12.typing.neutralSource"
+          "FIN-C12.typing.neutralSource",
+          "FIN-C12.typing.squaredMoments"
         ],
-        "claim": "Actual selected raw/source complement/energy fiber sigma fields valid for β≥0, exponent/mark/source integrability and component-energy measurability proved. Actual old/new/fiber projected moments and concrete finite and physical shell geometry remain open. No physical estimate.",
-        "declarations": []
+        "claim": "Exact V4 finiteSourceValidity conjunction all actual finite gates discharged conditional only on explicit β≥0 and actual literal finiteComponentGeometry hypothesis. Geometry not asserted; no stationary/physical result.",
+        "declarations": [
+          "AxiomFiniteNeutralSourceTyping.finiteSourceValidity",
+          "AxiomFiniteNeutralSourceTyping.finiteSourceValidity_of_geometry"
+        ]
       },
       {
         "id": "FIN-C12.typing.physicalSource",
         "status": "blocked_native_analytic_candidate",
         "deps": [
-          "FIN-C12.typing.condExpValidity"
+          "FIN-C12.typing.condExpValidity",
+          "FIN-C12.typing.relativeFiniteTarget"
         ],
-        "claim": "Actual canonical local neutral source and physical alltime stationary source-relative bound, volume/cutoff/continuum matching remain open; finite sigma inclusion is only infrastructure.",
+        "claim": "Actual finite canonical neutral source, conditional projection moment and geometry-conditional validity now native; actual matched original-time stationary Wilson geometry, physical source-relative estimate and uniform cutoff/continuum matching still open.",
         "declarations": []
       },
       {
@@ -4335,6 +4340,71 @@
           "AxiomFiniteNeutralSourceTyping.neutralSource",
           "AxiomFiniteNeutralSourceTyping.neutralSource_memLp_top",
           "AxiomFiniteNeutralSourceTyping.neutralSource_integrable"
+        ]
+      },
+      {
+        "id": "FIN-C12.typing.projectedSources",
+        "status": "native_verified",
+        "deps": [
+          "FIN-C12.typing.neutralSource",
+          "FIN-C12.typing.energyFiberValid",
+          "FIN-C12.typing.rawSigmaValid"
+        ],
+        "claim": "Exact finite old/new/fiber conditional projections in L∞ and old integrable for β≥0, with actual finite probability and genuine sigma validity. No physical attenuation.",
+        "declarations": [
+          "AxiomFiniteNeutralSourceTyping.oldSource",
+          "AxiomFiniteNeutralSourceTyping.newSource",
+          "AxiomFiniteNeutralSourceTyping.energyFiberProjection",
+          "AxiomFiniteNeutralSourceTyping.oldSource_memLp_top",
+          "AxiomFiniteNeutralSourceTyping.newSource_memLp_top",
+          "AxiomFiniteNeutralSourceTyping.energyFiberProjection_memLp_top",
+          "AxiomFiniteNeutralSourceTyping.oldSource_integrable"
+        ]
+      },
+      {
+        "id": "FIN-C12.typing.squaredMoments",
+        "status": "native_verified",
+        "deps": [
+          "FIN-C12.typing.projectedSources",
+          "FIN-C12.typing.finiteMu"
+        ],
+        "claim": "Actual finite new predictor, old−fiber, old−new L²/squared integrable; survivingJ/shellDifference/energyFiberResidual genuine squared μ integrals. No relative bound.",
+        "declarations": [
+          "AxiomFiniteNeutralSourceTyping.survivingJ",
+          "AxiomFiniteNeutralSourceTyping.shellDifference",
+          "AxiomFiniteNeutralSourceTyping.energyFiberResidual",
+          "AxiomFiniteNeutralSourceTyping.newSource_memLp_two",
+          "AxiomFiniteNeutralSourceTyping.newSource_squared_integrable",
+          "AxiomFiniteNeutralSourceTyping.energyFiberDiff_memLp_top",
+          "AxiomFiniteNeutralSourceTyping.energyFiberDiff_memLp_two",
+          "AxiomFiniteNeutralSourceTyping.energyFiberDiff_squared_integrable",
+          "AxiomFiniteNeutralSourceTyping.shellDiff_memLp_top",
+          "AxiomFiniteNeutralSourceTyping.shellDiff_memLp_two",
+          "AxiomFiniteNeutralSourceTyping.shellDiff_squared_integrable"
+        ]
+      },
+      {
+        "id": "FIN-C12.typing.finiteGeometry",
+        "status": "open_native_analytic_candidate",
+        "deps": [
+          "FIN-C12.typing.componentEnergy"
+        ],
+        "claim": "Literal V4 retained adjacency and finiteComponentGeometry (free source, incident stencil disjoint selected Q and selected connectedness) defined, not proved for actual matched physical shell. Does not require actual alltime outgoing match or nonempty B.",
+        "declarations": [
+          "AxiomFiniteNeutralSourceTyping.retainedAdjacent",
+          "AxiomFiniteNeutralSourceTyping.finiteComponentGeometry"
+        ]
+      },
+      {
+        "id": "FIN-C12.typing.relativeFiniteTarget",
+        "status": "open_native_analytic_candidate",
+        "deps": [
+          "FIN-C12.typing.condExpValidity",
+          "FIN-C12.typing.squaredMoments"
+        ],
+        "claim": "Actual finiteRelativeFiberTarget predicate typed: energyFiberResidual ≤ η * survivingJ. Unproved; arbitrary η/masks not admissible theorem, J may zero. Need actual matched geometry, quantitative compatible source/current/recent budget and cutoff/physical mapping; actual larger-component function-level estimate or obstruction.",
+        "declarations": [
+          "AxiomFiniteNeutralSourceTyping.finiteRelativeFiberTarget"
         ]
       }
     ],
@@ -5142,7 +5212,7 @@
         "exitReceipt": 0
       }
     },
-    "additionalExplicitTheoremAxiomAudited": 29,
+    "additionalExplicitTheoremAxiomAudited": 42,
     "actualNeoFiniteRawTypingReplay": {
       "rootAuditScope": "945 terminal existing namespace checks; four new explicit checks",
       "blockBlob": "d9cff79dc3a2b101a8cf5f8e533f44cfb8b05e42",
@@ -5274,6 +5344,44 @@
       "actualGpuReceiptSHA": "51c12f34183b3a32552081fb993d2bdb78fb8607c10838aea2a526f22b4b0bd5",
       "actualFrozenRegistrySHA": "7548c8fd536bee97fa206dab882777bc93908b43784ee3ba899e5a522a3a268d",
       "provenance": "Saved GPU Dojo note selector requested six proof-led typed leaves, first ready; saved Neo ranked grind proposals rejected through native compatibility or goal (some later transitive failed context not independent). Deterministic retained native retrieval exact prior continuity/compact support, conditional L∞, delayed HolderTriple resolution with actual p=q=∞ from retained two source projections, actual finite probability witness integrability, centered subtraction. Unrelated positive/negative deferred-saturation controls. Exact three class lambda witnesses and centered type/constant defeq fold printed and native checked. Exact standalone and independent source/byte review, full audit.",
+      "physicalClaim": false
+    },
+    "previousNeoNeutralSourceRoot": {
+      "commit": "cb4f2102ca3c53b00879e1df34b74e580a582364",
+      "rootGitBlob": "cb54df8b60facb589b3c0b8ee5af6f8e37ccc4f6",
+      "rootSHA256": "d1b5d2db78f78e5593072fc14666b5799baf4bef898e014835e4908c7eb82242",
+      "finalArchiveTheoremsAxiomAudited": 945,
+      "additionalExplicitTheoremAxiomAudited": 29,
+      "nativeLog": {
+        "path": "evidence/ym-neo-neutral-source-canonical-945plus29/YangMillsNeoNeutralSourceAdditiveCandidate.log",
+        "gitBlob": "68324e72bf9328a25e75f3e8d42ea8e6e7e61df0",
+        "sha256": "365e4a59c0a624387cddbb38e4964b4416f257bb63544910731d0bafd3076632",
+        "exitReceipt": 0
+      }
+    },
+    "actualNeoPredictorValidityReplay": {
+      "scope": "Actual finite source projection moments and literal geometry-conditional validity, not quantitative estimate.",
+      "evidence": "evidence/ym-neo-predictor-validity-canonical-945plus42/",
+      "blockGitBlob": "beaec7521c3e87d484804480d4f7d64903496a66",
+      "blockSHA256": "8610fab2d5bc50586c738ecb2a34113035dd2617194a47804fa80c738001a2e4",
+      "actualThirteen": [
+        "oldSource_memLp_top",
+        "newSource_memLp_top",
+        "energyFiberProjection_memLp_top",
+        "oldSource_integrable",
+        "newSource_memLp_two",
+        "newSource_squared_integrable",
+        "energyFiberDiff_memLp_top",
+        "energyFiberDiff_memLp_two",
+        "energyFiberDiff_squared_integrable",
+        "shellDiff_memLp_top",
+        "shellDiff_memLp_two",
+        "shellDiff_squared_integrable",
+        "finiteSourceValidity_of_geometry"
+      ],
+      "actualGpuMomentsReceiptSHA": "89c66c986d748c251e57dc5d1ea51782181f8d20225b045c6ea8f1442ceb112c",
+      "actualGpuValidityReceiptSHA": "dc12b4c2a2be0dddf2ea9fe3537582eaa4b5f1de335dd339203d7d62abf138b7",
+      "provenance": "Actual saved GPU Dojo note selector and Neo action ranking on twelve moment leaves and geometry-conditional validity. Twelve isolated top grind attempts rejected; exact retained native class and premise retrieval accepted all twelve. Geometry top grind registration rejected; bounded conjunction retrieval local-first, actual outer And spine, head match, instantiated metavariables; failures and unrelated controls preserved. All twenty conjuncts closed, hβ/hgeom exact locals, 18 existing actual proof instances. Exact four native class lambda witnesses folded to defeq declared targets; exact native AST/byte review and standalone/full audit. No learned proof synthesis or new model training.",
       "physicalClaim": false
     }
   }

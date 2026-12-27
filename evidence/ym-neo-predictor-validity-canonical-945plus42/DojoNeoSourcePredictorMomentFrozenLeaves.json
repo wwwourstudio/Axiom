@@ -1,0 +1,150 @@
+[
+  [
+    "oldSource_memLp_top",
+    "theorem oldSource_memLp_top (k : Fin 3 → Nat) (t : Nat) (β h : ℝ) (hβ : 0 ≤ β) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d ≠ e) (m : Masks k t) : MemLp (oldSource k t β h x d e hde m) ∞ (mu k t β)",
+    [
+      "MemLp.condExp",
+      "le_top",
+      "neutralSource_memLp_top",
+      "finiteSigmaValid_rawSigma",
+      "neutralSource_integrable"
+    ],
+    []
+  ],
+  [
+    "newSource_memLp_top",
+    "theorem newSource_memLp_top (k : Fin 3 → Nat) (t : Nat) (β h : ℝ) (hβ : 0 ≤ β) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d ≠ e) (m : Masks k t) : MemLp (newSource k t β h x d e hde m) ∞ (mu k t β)",
+    [
+      "MemLp.condExp",
+      "le_top",
+      "neutralSource_memLp_top",
+      "finiteSigmaValid_rawSigma",
+      "neutralSource_integrable"
+    ],
+    []
+  ],
+  [
+    "energyFiberProjection_memLp_top",
+    "theorem energyFiberProjection_memLp_top (k : Fin 3 → Nat) (t : Nat) (β h : ℝ) (hβ : 0 ≤ β) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d ≠ e) (m : Masks k t) : MemLp (energyFiberProjection k t β h x d e hde m) ∞ (mu k t β)",
+    [
+      "MemLp.condExp",
+      "le_top",
+      "oldSource_memLp_top",
+      "finiteSigmaValid_energyFiberSigma"
+    ],
+    [
+      "oldSource_memLp_top"
+    ]
+  ],
+  [
+    "oldSource_integrable",
+    "theorem oldSource_integrable (k : Fin 3 → Nat) (t : Nat) (β h : ℝ) (hβ : 0 ≤ β) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d ≠ e) (m : Masks k t) : Integrable (oldSource k t β h x d e hde m) (mu k t β)",
+    [
+      "MemLp.integrable",
+      "le_top",
+      "oldSource_memLp_top",
+      "finiteMu_probability"
+    ],
+    [
+      "oldSource_memLp_top"
+    ]
+  ],
+  [
+    "newSource_memLp_two",
+    "theorem newSource_memLp_two (k : Fin 3 → Nat) (t : Nat) (β h : ℝ) (hβ : 0 ≤ β) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d ≠ e) (m : Masks k t) : MemLp (newSource k t β h x d e hde m) 2 (mu k t β)",
+    [
+      "MemLp.mono_exponent",
+      "newSource_memLp_top",
+      "le_top",
+      "finiteMu_probability"
+    ],
+    [
+      "newSource_memLp_top"
+    ]
+  ],
+  [
+    "newSource_squared_integrable",
+    "theorem newSource_squared_integrable (k : Fin 3 → Nat) (t : Nat) (β h : ℝ) (hβ : 0 ≤ β) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d ≠ e) (m : Masks k t) : Integrable (fun u : Config k t => (newSource k t β h x d e hde m u)^2) (mu k t β)",
+    [
+      "MemLp.integrable_sq",
+      "newSource_memLp_two"
+    ],
+    [
+      "newSource_memLp_two"
+    ]
+  ],
+  [
+    "energyFiberDiff_memLp_top",
+    "theorem energyFiberDiff_memLp_top (k : Fin 3 → Nat) (t : Nat) (β h : ℝ) (hβ : 0 ≤ β) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d ≠ e) (m : Masks k t) : MemLp (fun u : Config k t => oldSource k t β h x d e hde m u - energyFiberProjection k t β h x d e hde m u) ∞ (mu k t β)",
+    [
+      "MemLp.sub",
+      "oldSource_memLp_top",
+      "energyFiberProjection_memLp_top"
+    ],
+    [
+      "oldSource_memLp_top",
+      "energyFiberProjection_memLp_top"
+    ]
+  ],
+  [
+    "energyFiberDiff_memLp_two",
+    "theorem energyFiberDiff_memLp_two (k : Fin 3 → Nat) (t : Nat) (β h : ℝ) (hβ : 0 ≤ β) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d ≠ e) (m : Masks k t) : MemLp (fun u : Config k t => oldSource k t β h x d e hde m u - energyFiberProjection k t β h x d e hde m u) 2 (mu k t β)",
+    [
+      "MemLp.mono_exponent",
+      "energyFiberDiff_memLp_top",
+      "le_top",
+      "finiteMu_probability"
+    ],
+    [
+      "energyFiberDiff_memLp_top"
+    ]
+  ],
+  [
+    "energyFiberDiff_squared_integrable",
+    "theorem energyFiberDiff_squared_integrable (k : Fin 3 → Nat) (t : Nat) (β h : ℝ) (hβ : 0 ≤ β) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d ≠ e) (m : Masks k t) : Integrable (fun u : Config k t => (oldSource k t β h x d e hde m u - energyFiberProjection k t β h x d e hde m u)^2) (mu k t β)",
+    [
+      "MemLp.integrable_sq",
+      "energyFiberDiff_memLp_two"
+    ],
+    [
+      "energyFiberDiff_memLp_two"
+    ]
+  ],
+  [
+    "shellDiff_memLp_top",
+    "theorem shellDiff_memLp_top (k : Fin 3 → Nat) (t : Nat) (β h : ℝ) (hβ : 0 ≤ β) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d ≠ e) (m : Masks k t) : MemLp (fun u : Config k t => oldSource k t β h x d e hde m u - newSource k t β h x d e hde m u) ∞ (mu k t β)",
+    [
+      "MemLp.sub",
+      "oldSource_memLp_top",
+      "newSource_memLp_top"
+    ],
+    [
+      "oldSource_memLp_top",
+      "newSource_memLp_top"
+    ]
+  ],
+  [
+    "shellDiff_memLp_two",
+    "theorem shellDiff_memLp_two (k : Fin 3 → Nat) (t : Nat) (β h : ℝ) (hβ : 0 ≤ β) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d ≠ e) (m : Masks k t) : MemLp (fun u : Config k t => oldSource k t β h x d e hde m u - newSource k t β h x d e hde m u) 2 (mu k t β)",
+    [
+      "MemLp.mono_exponent",
+      "shellDiff_memLp_top",
+      "le_top",
+      "finiteMu_probability"
+    ],
+    [
+      "shellDiff_memLp_top"
+    ]
+  ],
+  [
+    "shellDiff_squared_integrable",
+    "theorem shellDiff_squared_integrable (k : Fin 3 → Nat) (t : Nat) (β h : ℝ) (hβ : 0 ≤ β) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d ≠ e) (m : Masks k t) : Integrable (fun u : Config k t => (oldSource k t β h x d e hde m u - newSource k t β h x d e hde m u)^2) (mu k t β)",
+    [
+      "MemLp.integrable_sq",
+      "shellDiff_memLp_two"
+    ],
+    [
+      "shellDiff_memLp_two"
+    ]
+  ]
+]

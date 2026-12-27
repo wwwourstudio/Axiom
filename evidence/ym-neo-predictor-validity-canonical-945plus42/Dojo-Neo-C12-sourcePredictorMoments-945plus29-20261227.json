@@ -1,0 +1,845 @@
+{
+  "scope": "actual read-only saved Dojo note selector and Neo tactic scores on frozen finite old/new/fiber predictor moment obligations; proof-led graph, no proof/physical estimate/training",
+  "canonicalRoot": "cb4f2102ca3c53b00879e1df34b74e580a582364",
+  "device": "Device(gpu, 0)",
+  "checkpointModelSHA": "ceb9b50b5e59f14df5a2c7c6c96741db2e0eb4f3c65b4a7fef83a234d5e0be69",
+  "neoHeadsSHA": "d6d49848c573438edfbc6aaf28c2e3c6011b17ad170bfb3416c423596ee7c299",
+  "frozenSHA256": "8617e12b18d903f876b756df6f2fde6c33d5c7e4ba0afef0f1b8c11cdd85f08e",
+  "notes": [
+    {
+      "id": "oldSource_memLp_top",
+      "verified": false,
+      "decision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.031062692403793335,
+        0.528281569480896
+      ]
+    },
+    {
+      "id": "MemLp.condExp",
+      "verified": true,
+      "decision": "retain",
+      "latent": [
+        0.45313990116119385,
+        0.727954626083374,
+        0.053495943546295166,
+        0.5463376045227051
+      ]
+    },
+    {
+      "id": "le_top",
+      "verified": true,
+      "decision": "retain",
+      "latent": [
+        0.45313990116119385,
+        0.727954626083374,
+        0.053495943546295166,
+        0.5463376045227051
+      ]
+    },
+    {
+      "id": "neutralSource_memLp_top",
+      "verified": true,
+      "decision": "retain",
+      "latent": [
+        0.45313990116119385,
+        0.727954626083374,
+        0.053495943546295166,
+        0.5463376045227051
+      ]
+    },
+    {
+      "id": "finiteSigmaValid_rawSigma",
+      "verified": true,
+      "decision": "retain",
+      "latent": [
+        0.45313990116119385,
+        0.727954626083374,
+        0.053495943546295166,
+        0.5463376045227051
+      ]
+    },
+    {
+      "id": "neutralSource_integrable",
+      "verified": true,
+      "decision": "retain",
+      "latent": [
+        0.45313990116119385,
+        0.727954626083374,
+        0.053495943546295166,
+        0.5463376045227051
+      ]
+    },
+    {
+      "id": "newSource_memLp_top",
+      "verified": false,
+      "decision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.031062692403793335,
+        0.528281569480896
+      ]
+    },
+    {
+      "id": "energyFiberProjection_memLp_top",
+      "verified": false,
+      "decision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.031062692403793335,
+        0.528281569480896
+      ]
+    },
+    {
+      "id": "finiteSigmaValid_energyFiberSigma",
+      "verified": true,
+      "decision": "retain",
+      "latent": [
+        0.45313990116119385,
+        0.727954626083374,
+        0.053495943546295166,
+        0.5463376045227051
+      ]
+    },
+    {
+      "id": "oldSource_integrable",
+      "verified": false,
+      "decision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.031062692403793335,
+        0.528281569480896
+      ]
+    },
+    {
+      "id": "MemLp.integrable",
+      "verified": true,
+      "decision": "retain",
+      "latent": [
+        0.45313990116119385,
+        0.727954626083374,
+        0.053495943546295166,
+        0.5463376045227051
+      ]
+    },
+    {
+      "id": "finiteMu_probability",
+      "verified": true,
+      "decision": "retain",
+      "latent": [
+        0.45313990116119385,
+        0.727954626083374,
+        0.053495943546295166,
+        0.5463376045227051
+      ]
+    },
+    {
+      "id": "newSource_memLp_two",
+      "verified": false,
+      "decision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.031062692403793335,
+        0.528281569480896
+      ]
+    },
+    {
+      "id": "MemLp.mono_exponent",
+      "verified": true,
+      "decision": "retain",
+      "latent": [
+        0.45313990116119385,
+        0.727954626083374,
+        0.053495943546295166,
+        0.5463376045227051
+      ]
+    },
+    {
+      "id": "newSource_squared_integrable",
+      "verified": false,
+      "decision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.031062692403793335,
+        0.528281569480896
+      ]
+    },
+    {
+      "id": "MemLp.integrable_sq",
+      "verified": true,
+      "decision": "retain",
+      "latent": [
+        0.45313990116119385,
+        0.727954626083374,
+        0.053495943546295166,
+        0.5463376045227051
+      ]
+    },
+    {
+      "id": "energyFiberDiff_memLp_top",
+      "verified": false,
+      "decision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.031062692403793335,
+        0.528281569480896
+      ]
+    },
+    {
+      "id": "MemLp.sub",
+      "verified": true,
+      "decision": "retain",
+      "latent": [
+        0.45313990116119385,
+        0.727954626083374,
+        0.053495943546295166,
+        0.5463376045227051
+      ]
+    },
+    {
+      "id": "energyFiberDiff_memLp_two",
+      "verified": false,
+      "decision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.031062692403793335,
+        0.528281569480896
+      ]
+    },
+    {
+      "id": "energyFiberDiff_squared_integrable",
+      "verified": false,
+      "decision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.031062692403793335,
+        0.528281569480896
+      ]
+    },
+    {
+      "id": "shellDiff_memLp_top",
+      "verified": false,
+      "decision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.031062692403793335,
+        0.528281569480896
+      ]
+    },
+    {
+      "id": "shellDiff_memLp_two",
+      "verified": false,
+      "decision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.031062692403793335,
+        0.528281569480896
+      ]
+    },
+    {
+      "id": "shellDiff_squared_integrable",
+      "verified": false,
+      "decision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.031062692403793335,
+        0.528281569480896
+      ]
+    }
+  ],
+  "actualNeoProposals": [
+    {
+      "id": "oldSource_memLp_top",
+      "goal": "theorem oldSource_memLp_top (k : Fin 3 → Nat) (t : Nat) (β h : ℝ) (hβ : 0 ≤ β) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d ≠ e) (m : Masks k t) : MemLp (oldSource k t β h x d e hde m) ∞ (mu k t β)",
+      "proposal": {
+        "status": "proposal",
+        "tactic": "grind",
+        "verified": false
+      },
+      "rankedSavedActions": [
+        [
+          "grind",
+          4.9438013652963075
+        ],
+        [
+          "simp",
+          -1.1214684441225509
+        ],
+        [
+          "intros; omega",
+          -1.1944158646256804
+        ],
+        [
+          "simp_all; omega",
+          -1.1958660059197692
+        ],
+        [
+          "exact?",
+          -1.2012594809044763
+        ],
+        [
+          "rfl",
+          -1.20578230791821
+        ],
+        [
+          "decide",
+          -1.4246730467200728
+        ]
+      ],
+      "prerequisites": [
+        "MemLp.condExp",
+        "le_top",
+        "neutralSource_memLp_top",
+        "finiteSigmaValid_rawSigma",
+        "neutralSource_integrable"
+      ],
+      "blockedBy": [],
+      "readyNow": true
+    },
+    {
+      "id": "newSource_memLp_top",
+      "goal": "theorem newSource_memLp_top (k : Fin 3 → Nat) (t : Nat) (β h : ℝ) (hβ : 0 ≤ β) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d ≠ e) (m : Masks k t) : MemLp (newSource k t β h x d e hde m) ∞ (mu k t β)",
+      "proposal": {
+        "status": "proposal",
+        "tactic": "grind",
+        "verified": false
+      },
+      "rankedSavedActions": [
+        [
+          "grind",
+          4.968175106815026
+        ],
+        [
+          "simp",
+          -1.1160124554919781
+        ],
+        [
+          "intros; omega",
+          -1.2039925642173683
+        ],
+        [
+          "simp_all; omega",
+          -1.2095274433026075
+        ],
+        [
+          "rfl",
+          -1.219585297353846
+        ],
+        [
+          "exact?",
+          -1.2857985025697318
+        ],
+        [
+          "decide",
+          -1.4120697585279416
+        ]
+      ],
+      "prerequisites": [
+        "MemLp.condExp",
+        "le_top",
+        "neutralSource_memLp_top",
+        "finiteSigmaValid_rawSigma",
+        "neutralSource_integrable"
+      ],
+      "blockedBy": [],
+      "readyNow": true
+    },
+    {
+      "id": "energyFiberProjection_memLp_top",
+      "goal": "theorem energyFiberProjection_memLp_top (k : Fin 3 → Nat) (t : Nat) (β h : ℝ) (hβ : 0 ≤ β) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d ≠ e) (m : Masks k t) : MemLp (energyFiberProjection k t β h x d e hde m) ∞ (mu k t β)",
+      "proposal": {
+        "status": "proposal",
+        "tactic": "grind",
+        "verified": false
+      },
+      "rankedSavedActions": [
+        [
+          "grind",
+          5.014144403634789
+        ],
+        [
+          "simp",
+          -1.1173281614109825
+        ],
+        [
+          "intros; omega",
+          -1.2282610676582992
+        ],
+        [
+          "rfl",
+          -1.2389085194267926
+        ],
+        [
+          "simp_all; omega",
+          -1.2405853387344663
+        ],
+        [
+          "decide",
+          -1.3746548510802068
+        ],
+        [
+          "exact?",
+          -1.3880154890931529
+        ]
+      ],
+      "prerequisites": [
+        "MemLp.condExp",
+        "le_top",
+        "oldSource_memLp_top",
+        "finiteSigmaValid_energyFiberSigma"
+      ],
+      "blockedBy": [
+        "oldSource_memLp_top"
+      ],
+      "readyNow": false
+    },
+    {
+      "id": "oldSource_integrable",
+      "goal": "theorem oldSource_integrable (k : Fin 3 → Nat) (t : Nat) (β h : ℝ) (hβ : 0 ≤ β) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d ≠ e) (m : Masks k t) : Integrable (oldSource k t β h x d e hde m) (mu k t β)",
+      "proposal": {
+        "status": "proposal",
+        "tactic": "grind",
+        "verified": false
+      },
+      "rankedSavedActions": [
+        [
+          "grind",
+          4.988025206337385
+        ],
+        [
+          "simp",
+          -1.1223763105460014
+        ],
+        [
+          "exact?",
+          -1.1484216847929778
+        ],
+        [
+          "simp_all; omega",
+          -1.1806398473718844
+        ],
+        [
+          "intros; omega",
+          -1.1886300036088908
+        ],
+        [
+          "rfl",
+          -1.1927458518281298
+        ],
+        [
+          "decide",
+          -1.3869337183130894
+        ]
+      ],
+      "prerequisites": [
+        "MemLp.integrable",
+        "le_top",
+        "oldSource_memLp_top",
+        "finiteMu_probability"
+      ],
+      "blockedBy": [
+        "oldSource_memLp_top"
+      ],
+      "readyNow": false
+    },
+    {
+      "id": "newSource_memLp_two",
+      "goal": "theorem newSource_memLp_two (k : Fin 3 → Nat) (t : Nat) (β h : ℝ) (hβ : 0 ≤ β) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d ≠ e) (m : Masks k t) : MemLp (newSource k t β h x d e hde m) 2 (mu k t β)",
+      "proposal": {
+        "status": "proposal",
+        "tactic": "grind",
+        "verified": false
+      },
+      "rankedSavedActions": [
+        [
+          "grind",
+          4.994317957725988
+        ],
+        [
+          "simp",
+          -1.121817647984812
+        ],
+        [
+          "exact?",
+          -1.185914785479071
+        ],
+        [
+          "intros; omega",
+          -1.186839307961897
+        ],
+        [
+          "simp_all; omega",
+          -1.1879495699572677
+        ],
+        [
+          "rfl",
+          -1.2029103586595429
+        ],
+        [
+          "decide",
+          -1.3934928140709224
+        ]
+      ],
+      "prerequisites": [
+        "MemLp.mono_exponent",
+        "newSource_memLp_top",
+        "le_top",
+        "finiteMu_probability"
+      ],
+      "blockedBy": [
+        "newSource_memLp_top"
+      ],
+      "readyNow": false
+    },
+    {
+      "id": "newSource_squared_integrable",
+      "goal": "theorem newSource_squared_integrable (k : Fin 3 → Nat) (t : Nat) (β h : ℝ) (hβ : 0 ≤ β) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d ≠ e) (m : Masks k t) : Integrable (fun u : Config k t => (newSource k t β h x d e hde m u)^2) (mu k t β)",
+      "proposal": {
+        "status": "proposal",
+        "tactic": "grind",
+        "verified": false
+      },
+      "rankedSavedActions": [
+        [
+          "grind",
+          5.016987636021679
+        ],
+        [
+          "exact?",
+          -1.0036788634041898
+        ],
+        [
+          "simp",
+          -1.1184146302308777
+        ],
+        [
+          "simp_all; omega",
+          -1.1389280396077768
+        ],
+        [
+          "intros; omega",
+          -1.1465962687692988
+        ],
+        [
+          "rfl",
+          -1.1517648749943354
+        ],
+        [
+          "decide",
+          -1.3098200667180662
+        ]
+      ],
+      "prerequisites": [
+        "MemLp.integrable_sq",
+        "newSource_memLp_two"
+      ],
+      "blockedBy": [
+        "newSource_memLp_two"
+      ],
+      "readyNow": false
+    },
+    {
+      "id": "energyFiberDiff_memLp_top",
+      "goal": "theorem energyFiberDiff_memLp_top (k : Fin 3 → Nat) (t : Nat) (β h : ℝ) (hβ : 0 ≤ β) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d ≠ e) (m : Masks k t) : MemLp (fun u : Config k t => oldSource k t β h x d e hde m u - energyFiberProjection k t β h x d e hde m u) ∞ (mu k t β)",
+      "proposal": {
+        "status": "proposal",
+        "tactic": "grind",
+        "verified": false
+      },
+      "rankedSavedActions": [
+        [
+          "grind",
+          5.047736982045709
+        ],
+        [
+          "exact?",
+          -1.1013674315496649
+        ],
+        [
+          "simp",
+          -1.1260288525214432
+        ],
+        [
+          "intros; omega",
+          -1.166628643407822
+        ],
+        [
+          "simp_all; omega",
+          -1.1778316916888487
+        ],
+        [
+          "rfl",
+          -1.1787935871943844
+        ],
+        [
+          "decide",
+          -1.3299368181624676
+        ]
+      ],
+      "prerequisites": [
+        "MemLp.sub",
+        "oldSource_memLp_top",
+        "energyFiberProjection_memLp_top"
+      ],
+      "blockedBy": [
+        "oldSource_memLp_top",
+        "energyFiberProjection_memLp_top"
+      ],
+      "readyNow": false
+    },
+    {
+      "id": "energyFiberDiff_memLp_two",
+      "goal": "theorem energyFiberDiff_memLp_two (k : Fin 3 → Nat) (t : Nat) (β h : ℝ) (hβ : 0 ≤ β) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d ≠ e) (m : Masks k t) : MemLp (fun u : Config k t => oldSource k t β h x d e hde m u - energyFiberProjection k t β h x d e hde m u) 2 (mu k t β)",
+      "proposal": {
+        "status": "proposal",
+        "tactic": "grind",
+        "verified": false
+      },
+      "rankedSavedActions": [
+        [
+          "grind",
+          5.065476318906252
+        ],
+        [
+          "exact?",
+          -1.027700646243372
+        ],
+        [
+          "simp",
+          -1.1300185481361704
+        ],
+        [
+          "intros; omega",
+          -1.15380946205821
+        ],
+        [
+          "simp_all; omega",
+          -1.161667973514254
+        ],
+        [
+          "rfl",
+          -1.166290366532056
+        ],
+        [
+          "decide",
+          -1.3156571490195683
+        ]
+      ],
+      "prerequisites": [
+        "MemLp.mono_exponent",
+        "energyFiberDiff_memLp_top",
+        "le_top",
+        "finiteMu_probability"
+      ],
+      "blockedBy": [
+        "energyFiberDiff_memLp_top"
+      ],
+      "readyNow": false
+    },
+    {
+      "id": "energyFiberDiff_squared_integrable",
+      "goal": "theorem energyFiberDiff_squared_integrable (k : Fin 3 → Nat) (t : Nat) (β h : ℝ) (hβ : 0 ≤ β) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d ≠ e) (m : Masks k t) : Integrable (fun u : Config k t => (oldSource k t β h x d e hde m u - energyFiberProjection k t β h x d e hde m u)^2) (mu k t β)",
+      "proposal": {
+        "status": "proposal",
+        "tactic": "grind",
+        "verified": false
+      },
+      "rankedSavedActions": [
+        [
+          "grind",
+          5.074150075045739
+        ],
+        [
+          "exact?",
+          -1.0695135878808393
+        ],
+        [
+          "simp",
+          -1.124141725968173
+        ],
+        [
+          "intros; omega",
+          -1.1612169517757809
+        ],
+        [
+          "simp_all; omega",
+          -1.164089751085176
+        ],
+        [
+          "rfl",
+          -1.1684025386730101
+        ],
+        [
+          "decide",
+          -1.3022568348893135
+        ]
+      ],
+      "prerequisites": [
+        "MemLp.integrable_sq",
+        "energyFiberDiff_memLp_two"
+      ],
+      "blockedBy": [
+        "energyFiberDiff_memLp_two"
+      ],
+      "readyNow": false
+    },
+    {
+      "id": "shellDiff_memLp_top",
+      "goal": "theorem shellDiff_memLp_top (k : Fin 3 → Nat) (t : Nat) (β h : ℝ) (hβ : 0 ≤ β) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d ≠ e) (m : Masks k t) : MemLp (fun u : Config k t => oldSource k t β h x d e hde m u - newSource k t β h x d e hde m u) ∞ (mu k t β)",
+      "proposal": {
+        "status": "proposal",
+        "tactic": "grind",
+        "verified": false
+      },
+      "rankedSavedActions": [
+        [
+          "grind",
+          5.0284584846419955
+        ],
+        [
+          "exact?",
+          -1.094680509877964
+        ],
+        [
+          "simp",
+          -1.1304706322027884
+        ],
+        [
+          "intros; omega",
+          -1.1672449711772037
+        ],
+        [
+          "simp_all; omega",
+          -1.1776405484282497
+        ],
+        [
+          "rfl",
+          -1.181666133586093
+        ],
+        [
+          "decide",
+          -1.3561573469960333
+        ]
+      ],
+      "prerequisites": [
+        "MemLp.sub",
+        "oldSource_memLp_top",
+        "newSource_memLp_top"
+      ],
+      "blockedBy": [
+        "oldSource_memLp_top",
+        "newSource_memLp_top"
+      ],
+      "readyNow": false
+    },
+    {
+      "id": "shellDiff_memLp_two",
+      "goal": "theorem shellDiff_memLp_two (k : Fin 3 → Nat) (t : Nat) (β h : ℝ) (hβ : 0 ≤ β) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d ≠ e) (m : Masks k t) : MemLp (fun u : Config k t => oldSource k t β h x d e hde m u - newSource k t β h x d e hde m u) 2 (mu k t β)",
+      "proposal": {
+        "status": "proposal",
+        "tactic": "grind",
+        "verified": false
+      },
+      "rankedSavedActions": [
+        [
+          "grind",
+          5.048691041195206
+        ],
+        [
+          "exact?",
+          -1.0142538196395412
+        ],
+        [
+          "simp",
+          -1.134982449566403
+        ],
+        [
+          "intros; omega",
+          -1.1533422525188035
+        ],
+        [
+          "simp_all; omega",
+          -1.1601263765995684
+        ],
+        [
+          "rfl",
+          -1.1681275136395088
+        ],
+        [
+          "decide",
+          -1.3408700777051954
+        ]
+      ],
+      "prerequisites": [
+        "MemLp.mono_exponent",
+        "shellDiff_memLp_top",
+        "le_top",
+        "finiteMu_probability"
+      ],
+      "blockedBy": [
+        "shellDiff_memLp_top"
+      ],
+      "readyNow": false
+    },
+    {
+      "id": "shellDiff_squared_integrable",
+      "goal": "theorem shellDiff_squared_integrable (k : Fin 3 → Nat) (t : Nat) (β h : ℝ) (hβ : 0 ≤ β) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d ≠ e) (m : Masks k t) : Integrable (fun u : Config k t => (oldSource k t β h x d e hde m u - newSource k t β h x d e hde m u)^2) (mu k t β)",
+      "proposal": {
+        "status": "proposal",
+        "tactic": "grind",
+        "verified": false
+      },
+      "rankedSavedActions": [
+        [
+          "grind",
+          5.055399761910009
+        ],
+        [
+          "exact?",
+          -1.0628655331078298
+        ],
+        [
+          "simp",
+          -1.1276314372112008
+        ],
+        [
+          "intros; omega",
+          -1.1614885037167784
+        ],
+        [
+          "simp_all; omega",
+          -1.162970931211085
+        ],
+        [
+          "rfl",
+          -1.170349160514827
+        ],
+        [
+          "decide",
+          -1.324247859423335
+        ]
+      ],
+      "prerequisites": [
+        "MemLp.integrable_sq",
+        "shellDiff_memLp_two"
+      ],
+      "blockedBy": [
+        "shellDiff_memLp_two"
+      ],
+      "readyNow": false
+    }
+  ]
+}

@@ -1,0 +1,163 @@
+'AxiomFiniteNeutralSourceTyping.oldSource_memLp_top' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoSourcePredictorMomentsAudit.lean:221:2: error: `grind` has failed, use `+verbose` to obtain diagnostic information
+'AxiomFiniteNeutralSourceTyping.oldSource_memLp_top' depends on axioms: [propext, Classical.choice, Quot.sound]
+theorem AxiomFiniteNeutralSourceTyping.oldSource_memLp_top : ∀ (k : Fin 3 → ℕ) (t : ℕ) (β h : ℝ),
+  0 ≤ β →
+    ∀ (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d ≠ e) (m : Masks k t),
+      MemLp (oldSource k t β h x d e hde m) ∞ (mu k t β) :=
+fun (k : Fin 3 → ℕ) (t : ℕ) (β h : ℝ) (hβ : 0 ≤ β) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d ≠ e)
+    (m : Masks k t) =>
+  MemLp.condExp le_top (neutralSource_memLp_top k t β h hβ x d e hde)
+'AxiomFiniteNeutralSourceTyping.newSource_memLp_top' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoSourcePredictorMomentsAudit.lean:237:2: error: `grind` has failed, use `+verbose` to obtain diagnostic information
+'AxiomFiniteNeutralSourceTyping.newSource_memLp_top' depends on axioms: [propext, Classical.choice, Quot.sound]
+theorem AxiomFiniteNeutralSourceTyping.newSource_memLp_top : ∀ (k : Fin 3 → ℕ) (t : ℕ) (β h : ℝ),
+  0 ≤ β →
+    ∀ (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d ≠ e) (m : Masks k t),
+      MemLp (newSource k t β h x d e hde m) ∞ (mu k t β) :=
+fun (k : Fin 3 → ℕ) (t : ℕ) (β h : ℝ) (hβ : 0 ≤ β) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d ≠ e)
+    (m : Masks k t) =>
+  MemLp.condExp le_top (neutralSource_memLp_top k t β h hβ x d e hde)
+'AxiomFiniteNeutralSourceTyping.energyFiberProjection_memLp_top' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoSourcePredictorMomentsAudit.lean:253:2: error: `grind` has failed, use `+verbose` to obtain diagnostic information
+'AxiomFiniteNeutralSourceTyping.energyFiberProjection_memLp_top' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+theorem AxiomFiniteNeutralSourceTyping.energyFiberProjection_memLp_top : ∀ (k : Fin 3 → ℕ) (t : ℕ) (β h : ℝ),
+  0 ≤ β →
+    ∀ (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d ≠ e) (m : Masks k t),
+      MemLp (energyFiberProjection k t β h x d e hde m) ∞ (mu k t β) :=
+fun (k : Fin 3 → ℕ) (t : ℕ) (β h : ℝ) (hβ : 0 ≤ β) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d ≠ e)
+    (m : Masks k t) =>
+  MemLp.condExp le_top (oldSource_memLp_top k t β h hβ x d e hde m)
+'AxiomFiniteNeutralSourceTyping.oldSource_integrable' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoSourcePredictorMomentsAudit.lean:269:2: error: `grind` has failed, use `+verbose` to obtain diagnostic information
+'AxiomFiniteNeutralSourceTyping.oldSource_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+theorem AxiomFiniteNeutralSourceTyping.oldSource_integrable : ∀ (k : Fin 3 → ℕ) (t : ℕ) (β h : ℝ),
+  0 ≤ β →
+    ∀ (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d ≠ e) (m : Masks k t),
+      Integrable (oldSource k t β h x d e hde m) (mu k t β) :=
+fun (k : Fin 3 → ℕ) (t : ℕ) (β h : ℝ) (hβ : 0 ≤ β) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d ≠ e)
+    (m : Masks k t) =>
+  MemLp.integrable le_top (oldSource_memLp_top k t β h hβ x d e hde m)
+'AxiomFiniteNeutralSourceTyping.newSource_memLp_two' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoSourcePredictorMomentsAudit.lean:285:2: error: `grind` has failed, use `+verbose` to obtain diagnostic information
+'AxiomFiniteNeutralSourceTyping.newSource_memLp_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+theorem AxiomFiniteNeutralSourceTyping.newSource_memLp_two : ∀ (k : Fin 3 → ℕ) (t : ℕ) (β h : ℝ),
+  0 ≤ β →
+    ∀ (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d ≠ e) (m : Masks k t),
+      MemLp (newSource k t β h x d e hde m) 2 (mu k t β) :=
+fun (k : Fin 3 → ℕ) (t : ℕ) (β h : ℝ) (hβ : 0 ≤ β) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d ≠ e)
+    (m : Masks k t) =>
+  MemLp.mono_exponent (newSource_memLp_top k t β h hβ x d e hde m) le_top
+'AxiomFiniteNeutralSourceTyping.newSource_squared_integrable' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoSourcePredictorMomentsAudit.lean:301:2: error: `grind` has failed, use `+verbose` to obtain diagnostic information
+'AxiomFiniteNeutralSourceTyping.newSource_squared_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+theorem AxiomFiniteNeutralSourceTyping.newSource_squared_integrable : ∀ (k : Fin 3 → ℕ) (t : ℕ) (β h : ℝ),
+  0 ≤ β →
+    ∀ (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d ≠ e) (m : Masks k t),
+      Integrable (fun (u : Config k t) => newSource k t β h x d e hde m u ^ 2) (mu k t β) :=
+fun (k : Fin 3 → ℕ) (t : ℕ) (β h : ℝ) (hβ : 0 ≤ β) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d ≠ e)
+    (m : Masks k t) =>
+  MemLp.integrable_sq (newSource_memLp_two k t β h hβ x d e hde m)
+'AxiomFiniteNeutralSourceTyping.energyFiberDiff_memLp_top' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoSourcePredictorMomentsAudit.lean:317:2: error: `grind` has failed, use `+verbose` to obtain diagnostic information
+'AxiomFiniteNeutralSourceTyping.energyFiberDiff_memLp_top' depends on axioms: [propext, Classical.choice, Quot.sound]
+theorem AxiomFiniteNeutralSourceTyping.energyFiberDiff_memLp_top : ∀ (k : Fin 3 → ℕ) (t : ℕ) (β h : ℝ),
+  0 ≤ β →
+    ∀ (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d ≠ e) (m : Masks k t),
+      MemLp (fun (u : Config k t) => oldSource k t β h x d e hde m u - energyFiberProjection k t β h x d e hde m u) ∞
+        (mu k t β) :=
+fun (k : Fin 3 → ℕ) (t : ℕ) (β h : ℝ) (hβ : 0 ≤ β) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d ≠ e)
+    (m : Masks k t) =>
+  MemLp.sub (oldSource_memLp_top k t β h hβ x d e hde m) (energyFiberProjection_memLp_top k t β h hβ x d e hde m)
+'AxiomFiniteNeutralSourceTyping.energyFiberDiff_memLp_two' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoSourcePredictorMomentsAudit.lean:333:30: error: invalid `grind` theorem, failed to find a usable pattern using different modifiers
+'AxiomFiniteNeutralSourceTyping.energyFiberDiff_memLp_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+theorem AxiomFiniteNeutralSourceTyping.energyFiberDiff_memLp_two : ∀ (k : Fin 3 → ℕ) (t : ℕ) (β h : ℝ),
+  0 ≤ β →
+    ∀ (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d ≠ e) (m : Masks k t),
+      MemLp (fun (u : Config k t) => oldSource k t β h x d e hde m u - energyFiberProjection k t β h x d e hde m u) 2
+        (mu k t β) :=
+fun (k : Fin 3 → ℕ) (t : ℕ) (β h : ℝ) (hβ : 0 ≤ β) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d ≠ e)
+    (m : Masks k t) =>
+  MemLp.mono_exponent (energyFiberDiff_memLp_top k t β h hβ x d e hde m) le_top
+'AxiomFiniteNeutralSourceTyping.energyFiberDiff_squared_integrable' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoSourcePredictorMomentsAudit.lean:349:30: error: invalid `grind` theorem, failed to find a usable pattern using different modifiers
+'AxiomFiniteNeutralSourceTyping.energyFiberDiff_squared_integrable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+theorem AxiomFiniteNeutralSourceTyping.energyFiberDiff_squared_integrable : ∀ (k : Fin 3 → ℕ) (t : ℕ) (β h : ℝ),
+  0 ≤ β →
+    ∀ (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d ≠ e) (m : Masks k t),
+      Integrable
+        (fun (u : Config k t) => (oldSource k t β h x d e hde m u - energyFiberProjection k t β h x d e hde m u) ^ 2)
+        (mu k t β) :=
+fun (k : Fin 3 → ℕ) (t : ℕ) (β h : ℝ) (hβ : 0 ≤ β) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d ≠ e)
+    (m : Masks k t) =>
+  MemLp.integrable_sq (energyFiberDiff_memLp_two k t β h hβ x d e hde m)
+'AxiomFiniteNeutralSourceTyping.shellDiff_memLp_top' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoSourcePredictorMomentsAudit.lean:365:2: error: `grind` has failed, use `+verbose` to obtain diagnostic information
+'AxiomFiniteNeutralSourceTyping.shellDiff_memLp_top' depends on axioms: [propext, Classical.choice, Quot.sound]
+theorem AxiomFiniteNeutralSourceTyping.shellDiff_memLp_top : ∀ (k : Fin 3 → ℕ) (t : ℕ) (β h : ℝ),
+  0 ≤ β →
+    ∀ (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d ≠ e) (m : Masks k t),
+      MemLp (fun (u : Config k t) => oldSource k t β h x d e hde m u - newSource k t β h x d e hde m u) ∞ (mu k t β) :=
+fun (k : Fin 3 → ℕ) (t : ℕ) (β h : ℝ) (hβ : 0 ≤ β) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d ≠ e)
+    (m : Masks k t) =>
+  MemLp.sub (oldSource_memLp_top k t β h hβ x d e hde m) (newSource_memLp_top k t β h hβ x d e hde m)
+'AxiomFiniteNeutralSourceTyping.shellDiff_memLp_two' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoSourcePredictorMomentsAudit.lean:381:30: error: invalid `grind` theorem, failed to find a usable pattern using different modifiers
+'AxiomFiniteNeutralSourceTyping.shellDiff_memLp_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+theorem AxiomFiniteNeutralSourceTyping.shellDiff_memLp_two : ∀ (k : Fin 3 → ℕ) (t : ℕ) (β h : ℝ),
+  0 ≤ β →
+    ∀ (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d ≠ e) (m : Masks k t),
+      MemLp (fun (u : Config k t) => oldSource k t β h x d e hde m u - newSource k t β h x d e hde m u) 2 (mu k t β) :=
+fun (k : Fin 3 → ℕ) (t : ℕ) (β h : ℝ) (hβ : 0 ≤ β) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d ≠ e)
+    (m : Masks k t) =>
+  MemLp.mono_exponent (shellDiff_memLp_top k t β h hβ x d e hde m) le_top
+'AxiomFiniteNeutralSourceTyping.shellDiff_squared_integrable' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoSourcePredictorMomentsAudit.lean:397:30: error: invalid `grind` theorem, failed to find a usable pattern using different modifiers
+'AxiomFiniteNeutralSourceTyping.shellDiff_squared_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+theorem AxiomFiniteNeutralSourceTyping.shellDiff_squared_integrable : ∀ (k : Fin 3 → ℕ) (t : ℕ) (β h : ℝ),
+  0 ≤ β →
+    ∀ (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d ≠ e) (m : Masks k t),
+      Integrable (fun (u : Config k t) => (oldSource k t β h x d e hde m u - newSource k t β h x d e hde m u) ^ 2)
+        (mu k t β) :=
+fun (k : Fin 3 → ℕ) (t : ℕ) (β h : ℝ) (hβ : 0 ≤ β) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d ≠ e)
+    (m : Masks k t) =>
+  MemLp.integrable_sq (shellDiff_memLp_two k t β h hβ x d e hde m)
+cumulative profiling times:
+	attribute application 0.0695ms
+	declTypeLinter 1.8ms
+	elaboration 2.65ms
+	fix level params 0.166ms
+	instantiate metavars 0.0605ms
+	let-to-have transformation 0.117ms
+	process pre-definitions 1.57ms
+	share common exprs 1.13ms
+	tactic execution 29.9ms
+	tacticAnalysis 2.65ms
+	type checking 16.7ms
+	typeclass inference 21.6ms

@@ -1,0 +1,54 @@
+RETAINED_LOCAL
+RETAINED_LEAF AxiomFiniteNeutralSourceTyping.finiteMu_probability
+RETAINED_LOCAL
+RETAINED_LEAF AxiomFiniteNeutralSourceTyping.finiteSigmaValid_sourceComplement
+RETAINED_LEAF AxiomFiniteNeutralSourceTyping.finiteSigmaValid_rawSigma
+RETAINED_LEAF AxiomFiniteNeutralSourceTyping.finiteSigmaValid_rawSigma
+RETAINED_LEAF AxiomFiniteNeutralSourceTyping.finiteSigmaValid_energyFiberSigma
+RETAINED_LEAF AxiomFiniteNeutralSourceTyping.preferredTrace_measurable
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoFiniteSourceValidityGeometryExact.lean:108:2: error: (deterministic) timeout at `whnf`, maximum number of heartbeats (200000) has been reached
+
+Note: Use `set_option maxHeartbeats <num>` to set the limit.
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+tactic execution of tacticVerified_conjunction_,, took 6.54s
+'AxiomFiniteNeutralSourceTyping.finiteSourceValidity_of_geometry' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+theorem AxiomFiniteNeutralSourceTyping.finiteSourceValidity_of_geometry : ∀ (k : Fin 3 → ℕ) (t : ℕ) (β h : ℝ),
+  0 ≤ β →
+    ∀ (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d ≠ e) (m : Masks k t),
+      finiteComponentGeometry k t x d m → finiteSourceValidity k t β h x d e hde m :=
+fun (k : Fin 3 → ℕ) (t : ℕ) (β h : ℝ) (hβ : 0 ≤ β) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d ≠ e)
+    (m : Masks k t) (hgeom : finiteComponentGeometry k t x d m) =>
+  ⟨hβ,
+    ⟨finiteMu_probability k t β hβ,
+      ⟨hgeom,
+        ⟨finiteSigmaValid_sourceComplement k t β hβ x d,
+          ⟨finiteSigmaValid_rawSigma k t β hβ m.E,
+            ⟨finiteSigmaValid_rawSigma k t β hβ m.B,
+              ⟨finiteSigmaValid_energyFiberSigma k t β hβ m,
+                ⟨preferredTrace_measurable k t x d e hde, ⟨sorry, sorry⟩⟩⟩⟩⟩⟩⟩⟩⟩
+RETAINED_LOCAL
+RETAINED_LOCAL
+RETAINED_LOCAL
+'AxiomNativeConjunctionFixture.positive' does not depend on any axioms
+'AxiomNativeConjunctionFixture.negative' depends on axioms: [sorryAx]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoFiniteSourceValidityGeometryExact.lean:122:2: error: no exact retained premise closes native conjunction leaf:
+case right
+p q : Prop
+hp : p
+⊢ q
+cumulative profiling times:
+	attribute application 0.00992ms
+	declTypeLinter 0.708ms
+	elaboration 0.418ms
+	fix level params 0.0269ms
+	instantiate metavars 0.00717ms
+	let-to-have transformation 0.00588ms
+	process pre-definitions 0.358ms
+	share common exprs 0.161ms
+	tactic execution 6.54s
+	type checking 0.614ms
+	typeclass inference 0.0884ms

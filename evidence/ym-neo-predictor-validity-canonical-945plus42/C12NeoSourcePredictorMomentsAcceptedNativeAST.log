@@ -1,0 +1,181 @@
+'AxiomFiniteNeutralSourceTyping.oldSource_memLp_top' depends on axioms: [propext, Classical.choice, Quot.sound]
+theorem AxiomFiniteNeutralSourceTyping.oldSource_memLp_top : ∀ (k : Fin 3 → ℕ) (t : ℕ) (β h : ℝ),
+  0 ≤ β →
+    ∀ (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d ≠ e) (m : Masks k t),
+      MemLp (oldSource k t β h x d e hde m) ∞ (mu k t β) :=
+fun (k : Fin 3 → ℕ) (t : ℕ) (β h : ℝ) (hβ : 0 ≤ β) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d ≠ e)
+    (m : Masks k t) =>
+  MemLp.condExp le_top (neutralSource_memLp_top k t β h hβ x d e hde)
+'AxiomFiniteNeutralSourceTyping.newSource_memLp_top' depends on axioms: [propext, Classical.choice, Quot.sound]
+theorem AxiomFiniteNeutralSourceTyping.newSource_memLp_top : ∀ (k : Fin 3 → ℕ) (t : ℕ) (β h : ℝ),
+  0 ≤ β →
+    ∀ (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d ≠ e) (m : Masks k t),
+      MemLp (newSource k t β h x d e hde m) ∞ (mu k t β) :=
+fun (k : Fin 3 → ℕ) (t : ℕ) (β h : ℝ) (hβ : 0 ≤ β) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d ≠ e)
+    (m : Masks k t) =>
+  MemLp.condExp le_top (neutralSource_memLp_top k t β h hβ x d e hde)
+'AxiomFiniteNeutralSourceTyping.energyFiberProjection_memLp_top' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+theorem AxiomFiniteNeutralSourceTyping.energyFiberProjection_memLp_top : ∀ (k : Fin 3 → ℕ) (t : ℕ) (β h : ℝ),
+  0 ≤ β →
+    ∀ (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d ≠ e) (m : Masks k t),
+      MemLp (energyFiberProjection k t β h x d e hde m) ∞ (mu k t β) :=
+fun (k : Fin 3 → ℕ) (t : ℕ) (β h : ℝ) (hβ : 0 ≤ β) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d ≠ e)
+    (m : Masks k t) =>
+  MemLp.condExp le_top (oldSource_memLp_top k t β h hβ x d e hde m)
+'AxiomFiniteNeutralSourceTyping.oldSource_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+theorem AxiomFiniteNeutralSourceTyping.oldSource_integrable : ∀ (k : Fin 3 → ℕ) (t : ℕ) (β h : ℝ),
+  0 ≤ β →
+    ∀ (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d ≠ e) (m : Masks k t),
+      Integrable (oldSource k t β h x d e hde m) (mu k t β) :=
+fun (k : Fin 3 → ℕ) (t : ℕ) (β h : ℝ) (hβ : 0 ≤ β) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d ≠ e)
+    (m : Masks k t) =>
+  MemLp.integrable le_top (oldSource_memLp_top k t β h hβ x d e hde m)
+'AxiomFiniteNeutralSourceTyping.newSource_memLp_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+theorem AxiomFiniteNeutralSourceTyping.newSource_memLp_two : ∀ (k : Fin 3 → ℕ) (t : ℕ) (β h : ℝ),
+  0 ≤ β →
+    ∀ (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d ≠ e) (m : Masks k t),
+      MemLp (newSource k t β h x d e hde m) 2 (mu k t β) :=
+fun (k : Fin 3 → ℕ) (t : ℕ) (β h : ℝ) (hβ : 0 ≤ β) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d ≠ e)
+    (m : Masks k t) =>
+  MemLp.mono_exponent (newSource_memLp_top k t β h hβ x d e hde m) le_top
+'AxiomFiniteNeutralSourceTyping.newSource_squared_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+theorem AxiomFiniteNeutralSourceTyping.newSource_squared_integrable : ∀ (k : Fin 3 → ℕ) (t : ℕ) (β h : ℝ),
+  0 ≤ β →
+    ∀ (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d ≠ e) (m : Masks k t),
+      Integrable (fun (u : Config k t) => newSource k t β h x d e hde m u ^ 2) (mu k t β) :=
+fun (k : Fin 3 → ℕ) (t : ℕ) (β h : ℝ) (hβ : 0 ≤ β) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d ≠ e)
+    (m : Masks k t) =>
+  MemLp.integrable_sq (newSource_memLp_two k t β h hβ x d e hde m)
+'AxiomFiniteNeutralSourceTyping.energyFiberDiff_memLp_top' depends on axioms: [propext, Classical.choice, Quot.sound]
+theorem AxiomFiniteNeutralSourceTyping.energyFiberDiff_memLp_top : ∀ (k : Fin 3 → ℕ) (t : ℕ) (β h : ℝ),
+  0 ≤ β →
+    ∀ (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d ≠ e) (m : Masks k t),
+      MemLp (fun (u : Config k t) => oldSource k t β h x d e hde m u - energyFiberProjection k t β h x d e hde m u) ∞
+        (mu k t β) :=
+fun (k : Fin 3 → ℕ) (t : ℕ) (β h : ℝ) (hβ : 0 ≤ β) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d ≠ e)
+    (m : Masks k t) =>
+  MemLp.sub (oldSource_memLp_top k t β h hβ x d e hde m) (energyFiberProjection_memLp_top k t β h hβ x d e hde m)
+'AxiomFiniteNeutralSourceTyping.energyFiberDiff_memLp_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+theorem AxiomFiniteNeutralSourceTyping.energyFiberDiff_memLp_two : ∀ (k : Fin 3 → ℕ) (t : ℕ) (β h : ℝ),
+  0 ≤ β →
+    ∀ (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d ≠ e) (m : Masks k t),
+      MemLp (fun (u : Config k t) => oldSource k t β h x d e hde m u - energyFiberProjection k t β h x d e hde m u) 2
+        (mu k t β) :=
+fun (k : Fin 3 → ℕ) (t : ℕ) (β h : ℝ) (hβ : 0 ≤ β) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d ≠ e)
+    (m : Masks k t) =>
+  MemLp.mono_exponent (energyFiberDiff_memLp_top k t β h hβ x d e hde m) le_top
+'AxiomFiniteNeutralSourceTyping.energyFiberDiff_squared_integrable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+theorem AxiomFiniteNeutralSourceTyping.energyFiberDiff_squared_integrable : ∀ (k : Fin 3 → ℕ) (t : ℕ) (β h : ℝ),
+  0 ≤ β →
+    ∀ (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d ≠ e) (m : Masks k t),
+      Integrable
+        (fun (u : Config k t) => (oldSource k t β h x d e hde m u - energyFiberProjection k t β h x d e hde m u) ^ 2)
+        (mu k t β) :=
+fun (k : Fin 3 → ℕ) (t : ℕ) (β h : ℝ) (hβ : 0 ≤ β) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d ≠ e)
+    (m : Masks k t) =>
+  MemLp.integrable_sq (energyFiberDiff_memLp_two k t β h hβ x d e hde m)
+'AxiomFiniteNeutralSourceTyping.shellDiff_memLp_top' depends on axioms: [propext, Classical.choice, Quot.sound]
+theorem AxiomFiniteNeutralSourceTyping.shellDiff_memLp_top : ∀ (k : Fin 3 → ℕ) (t : ℕ) (β h : ℝ),
+  0 ≤ β →
+    ∀ (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d ≠ e) (m : Masks k t),
+      MemLp (fun (u : Config k t) => oldSource k t β h x d e hde m u - newSource k t β h x d e hde m u) ∞ (mu k t β) :=
+fun (k : Fin 3 → ℕ) (t : ℕ) (β h : ℝ) (hβ : 0 ≤ β) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d ≠ e)
+    (m : Masks k t) =>
+  MemLp.sub (oldSource_memLp_top k t β h hβ x d e hde m) (newSource_memLp_top k t β h hβ x d e hde m)
+'AxiomFiniteNeutralSourceTyping.shellDiff_memLp_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+theorem AxiomFiniteNeutralSourceTyping.shellDiff_memLp_two : ∀ (k : Fin 3 → ℕ) (t : ℕ) (β h : ℝ),
+  0 ≤ β →
+    ∀ (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d ≠ e) (m : Masks k t),
+      MemLp (fun (u : Config k t) => oldSource k t β h x d e hde m u - newSource k t β h x d e hde m u) 2 (mu k t β) :=
+fun (k : Fin 3 → ℕ) (t : ℕ) (β h : ℝ) (hβ : 0 ≤ β) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d ≠ e)
+    (m : Masks k t) =>
+  MemLp.mono_exponent (shellDiff_memLp_top k t β h hβ x d e hde m) le_top
+'AxiomFiniteNeutralSourceTyping.shellDiff_squared_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+theorem AxiomFiniteNeutralSourceTyping.shellDiff_squared_integrable : ∀ (k : Fin 3 → ℕ) (t : ℕ) (β h : ℝ),
+  0 ≤ β →
+    ∀ (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d ≠ e) (m : Masks k t),
+      Integrable (fun (u : Config k t) => (oldSource k t β h x d e hde m u - newSource k t β h x d e hde m u) ^ 2)
+        (mu k t β) :=
+fun (k : Fin 3 → ℕ) (t : ℕ) (β h : ℝ) (hβ : 0 ≤ β) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d ≠ e)
+    (m : Masks k t) =>
+  MemLp.integrable_sq (shellDiff_memLp_two k t β h hβ x d e hde m)
+NATIVE_AST AxiomFiniteNeutralSourceTyping.oldSource_integrable
+NATIVE_FOLD_DEF_EQ PASS
+NATIVE_TYPE_BEGIN
+∀ [retainedInstance : MeasureTheory.IsProbabilityMeasure (AxiomFiniteNeutralSourceTyping.mu k t β)],
+  MeasureTheory.Integrable (AxiomFiniteNeutralSourceTyping.oldSource k t β h x d e hde m)
+    (AxiomFiniteNeutralSourceTyping.mu k t β)
+NATIVE_TYPE_END
+NATIVE_FN_BEGIN
+fun [MeasureTheory.IsProbabilityMeasure (AxiomFiniteNeutralSourceTyping.mu k t β)] =>
+  MeasureTheory.MemLp.integrable le_top (AxiomFiniteNeutralSourceTyping.oldSource_memLp_top k t β h hβ x d e hde m)
+NATIVE_FN_END
+NATIVE_ARG_BEGIN
+AxiomFiniteNeutralSourceTyping.finiteMu_probability k t β hβ
+NATIVE_ARG_END
+NATIVE_AST AxiomFiniteNeutralSourceTyping.newSource_memLp_two
+NATIVE_FOLD_DEF_EQ PASS
+NATIVE_TYPE_BEGIN
+∀ [retainedInstance : MeasureTheory.IsProbabilityMeasure (AxiomFiniteNeutralSourceTyping.mu k t β)],
+  MeasureTheory.MemLp (AxiomFiniteNeutralSourceTyping.newSource k t β h x d e hde m) 2
+    (AxiomFiniteNeutralSourceTyping.mu k t β)
+NATIVE_TYPE_END
+NATIVE_FN_BEGIN
+fun [MeasureTheory.IsProbabilityMeasure (AxiomFiniteNeutralSourceTyping.mu k t β)] =>
+  MeasureTheory.MemLp.mono_exponent (AxiomFiniteNeutralSourceTyping.newSource_memLp_top k t β h hβ x d e hde m) le_top
+NATIVE_FN_END
+NATIVE_ARG_BEGIN
+AxiomFiniteNeutralSourceTyping.finiteMu_probability k t β hβ
+NATIVE_ARG_END
+NATIVE_AST AxiomFiniteNeutralSourceTyping.energyFiberDiff_memLp_two
+NATIVE_FOLD_DEF_EQ PASS
+NATIVE_TYPE_BEGIN
+∀ [retainedInstance : MeasureTheory.IsProbabilityMeasure (AxiomFiniteNeutralSourceTyping.mu k t β)],
+  MeasureTheory.MemLp
+    (fun (u : AxiomFiniteNeutralSourceTyping.Config k t) =>
+      AxiomFiniteNeutralSourceTyping.oldSource k t β h x d e hde m u -
+        AxiomFiniteNeutralSourceTyping.energyFiberProjection k t β h x d e hde m u)
+    2 (AxiomFiniteNeutralSourceTyping.mu k t β)
+NATIVE_TYPE_END
+NATIVE_FN_BEGIN
+fun [MeasureTheory.IsProbabilityMeasure (AxiomFiniteNeutralSourceTyping.mu k t β)] =>
+  MeasureTheory.MemLp.mono_exponent (AxiomFiniteNeutralSourceTyping.energyFiberDiff_memLp_top k t β h hβ x d e hde m)
+    le_top
+NATIVE_FN_END
+NATIVE_ARG_BEGIN
+AxiomFiniteNeutralSourceTyping.finiteMu_probability k t β hβ
+NATIVE_ARG_END
+NATIVE_AST AxiomFiniteNeutralSourceTyping.shellDiff_memLp_two
+NATIVE_FOLD_DEF_EQ PASS
+NATIVE_TYPE_BEGIN
+∀ [retainedInstance : MeasureTheory.IsProbabilityMeasure (AxiomFiniteNeutralSourceTyping.mu k t β)],
+  MeasureTheory.MemLp
+    (fun (u : AxiomFiniteNeutralSourceTyping.Config k t) =>
+      AxiomFiniteNeutralSourceTyping.oldSource k t β h x d e hde m u -
+        AxiomFiniteNeutralSourceTyping.newSource k t β h x d e hde m u)
+    2 (AxiomFiniteNeutralSourceTyping.mu k t β)
+NATIVE_TYPE_END
+NATIVE_FN_BEGIN
+fun [MeasureTheory.IsProbabilityMeasure (AxiomFiniteNeutralSourceTyping.mu k t β)] =>
+  MeasureTheory.MemLp.mono_exponent (AxiomFiniteNeutralSourceTyping.shellDiff_memLp_top k t β h hβ x d e hde m) le_top
+NATIVE_FN_END
+NATIVE_ARG_BEGIN
+AxiomFiniteNeutralSourceTyping.finiteMu_probability k t β hβ
+NATIVE_ARG_END
+cumulative profiling times:
+	attribute application 0.1ms
+	declTypeLinter 2.2ms
+	elaboration 3.99ms
+	fix level params 0.165ms
+	instantiate metavars 0.0639ms
+	let-to-have transformation 0.11ms
+	process pre-definitions 1.58ms
+	share common exprs 1.14ms
+	tactic execution 34.8ms
+	tacticAnalysis 2.7ms
+	type checking 16.4ms
+	typeclass inference 25.2ms

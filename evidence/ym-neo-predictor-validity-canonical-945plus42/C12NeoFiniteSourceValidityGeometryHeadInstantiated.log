@@ -1,0 +1,72 @@
+RETAINED_LOCAL
+RETAINED_LEAF AxiomFiniteNeutralSourceTyping.finiteMu_probability
+RETAINED_LOCAL
+RETAINED_LEAF AxiomFiniteNeutralSourceTyping.finiteSigmaValid_sourceComplement
+RETAINED_LEAF AxiomFiniteNeutralSourceTyping.finiteSigmaValid_rawSigma
+RETAINED_LEAF AxiomFiniteNeutralSourceTyping.finiteSigmaValid_rawSigma
+RETAINED_LEAF AxiomFiniteNeutralSourceTyping.finiteSigmaValid_energyFiberSigma
+RETAINED_LEAF AxiomFiniteNeutralSourceTyping.preferredTrace_measurable
+RETAINED_LEAF AxiomFiniteNeutralSourceTyping.componentEnergy_measurable
+RETAINED_LEAF AxiomFiniteNeutralSourceTyping.rawSigma_le
+RETAINED_LEAF AxiomFiniteNeutralSourceTyping.rawSigma_le
+RETAINED_LEAF AxiomFiniteNeutralSourceTyping.rawSigma_le
+RETAINED_LEAF AxiomFiniteNeutralSourceTyping.energyFiberSigma_le
+RETAINED_LEAF AxiomFiniteNeutralSourceTyping.preferredTraceExp_integrable
+RETAINED_LEAF AxiomFiniteNeutralSourceTyping.preferredTraceExp_integrable
+RETAINED_LEAF AxiomFiniteNeutralSourceTyping.neutralMark_integrable
+RETAINED_LEAF AxiomFiniteNeutralSourceTyping.neutralSource_integrable
+RETAINED_LEAF AxiomFiniteNeutralSourceTyping.oldSource_integrable
+RETAINED_LEAF AxiomFiniteNeutralSourceTyping.newSource_squared_integrable
+RETAINED_LEAF AxiomFiniteNeutralSourceTyping.energyFiberDiff_squared_integrable
+'AxiomFiniteNeutralSourceTyping.finiteSourceValidity_of_geometry' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+theorem AxiomFiniteNeutralSourceTyping.finiteSourceValidity_of_geometry : ∀ (k : Fin 3 → ℕ) (t : ℕ) (β h : ℝ),
+  0 ≤ β →
+    ∀ (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d ≠ e) (m : Masks k t),
+      finiteComponentGeometry k t x d m → finiteSourceValidity k t β h x d e hde m :=
+fun (k : Fin 3 → ℕ) (t : ℕ) (β h : ℝ) (hβ : 0 ≤ β) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d ≠ e)
+    (m : Masks k t) (hgeom : finiteComponentGeometry k t x d m) =>
+  ⟨hβ,
+    ⟨finiteMu_probability k t β hβ,
+      ⟨hgeom,
+        ⟨finiteSigmaValid_sourceComplement k t β hβ x d,
+          ⟨finiteSigmaValid_rawSigma k t β hβ m.E,
+            ⟨finiteSigmaValid_rawSigma k t β hβ m.B,
+              ⟨finiteSigmaValid_energyFiberSigma k t β hβ m,
+                ⟨preferredTrace_measurable k t x d e hde,
+                  ⟨componentEnergy_measurable k t m,
+                    ⟨rawSigma_le k t (sourceComplement k t x d),
+                      ⟨rawSigma_le k t m.E,
+                        ⟨rawSigma_le k t m.B,
+                          ⟨energyFiberSigma_le k t m,
+                            ⟨preferredTraceExp_integrable k t β h hβ x d e hde,
+                              ⟨preferredTraceExp_integrable k t β (-h) hβ x d e hde,
+                                ⟨neutralMark_integrable k t β h hβ x d e hde,
+                                  ⟨neutralSource_integrable k t β h hβ x d e hde,
+                                    ⟨oldSource_integrable k t β h hβ x d e hde m,
+                                      ⟨newSource_squared_integrable k t β h hβ x d e hde m,
+                                        energyFiberDiff_squared_integrable k t β h hβ x d e hde m⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩
+RETAINED_LOCAL
+RETAINED_LOCAL
+RETAINED_LOCAL
+'AxiomNativeConjunctionFixture.positive' does not depend on any axioms
+'AxiomNativeConjunctionFixture.negative' depends on axioms: [sorryAx]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoFiniteSourceValidityGeometryHeadInstantiated.lean:131:2: error: no exact retained premise closes native conjunction leaf:
+case right
+p q : Prop
+hp : p
+⊢ q
+cumulative profiling times:
+	attribute application 0.00763ms
+	declTypeLinter 0.137ms
+	elaboration 0.246ms
+	fix level params 0.0189ms
+	instantiate metavars 0.00358ms
+	let-to-have transformation 0.00504ms
+	process pre-definitions 0.241ms
+	share common exprs 0.126ms
+	tactic execution 19.4ms
+	tacticAnalysis 1.44ms
+	type checking 0.711ms
+	typeclass inference 0.089ms

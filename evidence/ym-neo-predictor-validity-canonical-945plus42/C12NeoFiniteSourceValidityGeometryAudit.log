@@ -1,0 +1,51 @@
+'AxiomFiniteNeutralSourceTyping.finiteSourceValidity_of_geometry' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoFiniteSourceValidityGeometryAudit.lean:108:53: error: invalid `grind` theorem, failed to find a usable pattern using different modifiers
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoFiniteSourceValidityGeometryAudit.lean:115:2: error: no exact retained premise closes native conjunction leaf:
+case right.right.left.left
+k : Fin 3 → ℕ
+t : ℕ
+β h : ℝ
+hβ : 0 ≤ β
+x : FiniteOrigin k t
+d e : FiniteDirection
+hde : d ≠ e
+m : Masks k t
+hgeom : finiteComponentGeometry k t x d m
+⊢ (x, d) ∉ m.E
+'AxiomFiniteNeutralSourceTyping.finiteSourceValidity_of_geometry' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+theorem AxiomFiniteNeutralSourceTyping.finiteSourceValidity_of_geometry : ∀ (k : Fin 3 → ℕ) (t : ℕ) (β h : ℝ),
+  0 ≤ β →
+    ∀ (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d ≠ e) (m : Masks k t),
+      finiteComponentGeometry k t x d m → finiteSourceValidity k t β h x d e hde m :=
+fun (k : Fin 3 → ℕ) (t : ℕ) (β h : ℝ) (hβ : 0 ≤ β) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d ≠ e)
+    (m : Masks k t) (hgeom : finiteComponentGeometry k t x d m) =>
+  sorry
+RETAINED_LOCAL
+RETAINED_LOCAL
+RETAINED_LOCAL
+'AxiomNativeConjunctionFixture.positive' does not depend on any axioms
+'AxiomNativeConjunctionFixture.negative' depends on axioms: [sorryAx]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoFiniteSourceValidityGeometryAudit.lean:129:2: error: no exact retained premise closes native conjunction leaf:
+case right
+p q : Prop
+hp : p
+⊢ q
+cumulative profiling times:
+	attribute application 0.00712ms
+	declTypeLinter 0.105ms
+	elaboration 0.224ms
+	fix level params 0.00975ms
+	instantiate metavars 0.00409ms
+	interpretation 0.0317ms
+	let-to-have transformation 0.00629ms
+	process pre-definitions 0.127ms
+	share common exprs 0.0439ms
+	tactic execution 17.8ms
+	type checking 0.14ms
+	typeclass inference 0.167ms

@@ -1,0 +1,39 @@
+{"count": 100352, "updates": 98, "preupdate_accuracy": 1.0, "dev_native": 9, "dev_nll": 0.012956986054361637}
+{"count": 200704, "updates": 196, "preupdate_accuracy": 1.0, "dev_native": 9, "dev_nll": 0.011936880018864025}
+{"count": 300032, "updates": 293, "preupdate_accuracy": 1.0, "dev_native": 9, "dev_nll": 0.011074391399580281}
+{"count": 400384, "updates": 391, "preupdate_accuracy": 1.0, "dev_native": 9, "dev_nll": 0.010325491416197008}
+{"count": 500736, "updates": 489, "preupdate_accuracy": 1.0, "dev_native": 9, "dev_nll": 0.009672755366865954}
+{"count": 600064, "updates": 586, "preupdate_accuracy": 1.0, "dev_native": 9, "dev_nll": 0.00910721125803219}
+{"count": 700416, "updates": 684, "preupdate_accuracy": 1.0, "dev_native": 9, "dev_nll": 0.008601281339706666}
+{"count": 800768, "updates": 782, "preupdate_accuracy": 1.0, "dev_native": 9, "dev_nll": 0.008151452856933646}
+{"count": 900096, "updates": 879, "preupdate_accuracy": 1.0, "dev_native": 9, "dev_nll": 0.0077515530619494365}
+{"count": 1000000, "updates": 977, "preupdate_accuracy": 1.0, "dev_native": 9, "dev_nll": 0.007387630082937399}
+{
+  "author": "Uncle Ted.",
+  "model_sha256": "d6d49848c573438edfbc6aaf28c2e3c6011b17ad170bfb3416c423596ee7c299",
+  "runtime_sha256": "9aae69118804c7e2abf73c41befbd09232214cf7747491fd17bcfb4e83611a2f",
+  "curriculum_sha256": "801f0cfcc904f29ad30e2bc2f7172646013ecd6867bdfcfc8f865b17f46bdb58",
+  "candidate_sha256": "f5ede67ebb478c890713e8f77cc100de3ca45c8e43090319268a3f518c9214e8",
+  "scope": "Actual cloud CPU training of isolated shared 7-action adapter on independently native-labeled repeated practice goals; no 1M distinct proof questions or native compilations; no promotion.",
+  "total_logical_exposures": 1000000,
+  "actual_unique_train_goals": 24,
+  "repeated_exposures": 999976,
+  "unique_goals": 54,
+  "device": "cloud CPU / NumPy, 1 BLAS thread",
+  "negative_controls": "Known rejected actions only; model still emits unverified proposal, never automatic proof claim",
+  "batch": 1024,
+  "optimizer": "SGD marginal multi-label native acceptance probability + L2 anchor",
+  "lr": 0.04,
+  "anchor_reg": 0.001,
+  "updates": 977,
+  "actual_nonidentical_updates": 977,
+  "selected_dev_exposure": 1000000,
+  "changed_parameters": 455,
+  "changed_parameters_final": 455,
+  "seconds": 4.202829758999997,
+  "exposures_per_second": 237934.92892701316,
+  "preupdate_native_matrix_accuracy": 1.0,
+  "preupdate_marginal_nll": 0.00829776506436727
+}
+SUMMARY {"train": {"baseline": {"rows": 24, "fully_verified_rows": 24, "eligible": 24, "native_matrix_pass": 24, "selected_action_judged": 24, "selected_action_unknown": 0, "no_registered_success": 0, "mean_marginal_nll": 0.011735437394645712, "predictions": [6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6]}, "dev_selected": {"rows": 24, "fully_verified_rows": 24, "eligible": 24, "native_matrix_pass": 24, "selected_action_judged": 24, "selected_action_unknown": 0, "no_registered_success": 0, "mean_marginal_nll": 0.006103059956759637, "predictions": [6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6]}, "final_after_1m": {"rows": 24, "fully_verified_rows": 24, "eligible": 24, "native_matrix_pass": 24, "selected_action_judged": 24, "selected_action_unknown": 0, "no_registered_success": 0, "mean_marginal_nll": 0.006103059956759637, "predictions": [6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6]}, "fixed_best_practice": {"action": "grind", "matrix_pass": 24, "judged": 24}, "fixed_best_dev": {"action": "grind", "matrix_pass": 24, "judged": 24}}, "dev": {"baseline": {"rows": 9, "fully_verified_rows": 9, "eligible": 9, "native_matrix_pass": 9, "selected_action_judged": 9, "selected_action_unknown": 0, "no_registered_success": 0, "mean_marginal_nll": 0.014173176113796121, "predictions": [6, 6, 6, 6, 6, 6, 6, 6, 6]}, "dev_selected": {"rows": 9, "fully_verified_rows": 9, "eligible": 9, "native_matrix_pass": 9, "selected_action_judged": 9, "selected_action_unknown": 0, "no_registered_success": 0, "mean_marginal_nll": 0.007387630082937399, "predictions": [6, 6, 6, 6, 6, 6, 6, 6, 6]}, "final_after_1m": {"rows": 9, "fully_verified_rows": 9, "eligible": 9, "native_matrix_pass": 9, "selected_action_judged": 9, "selected_action_unknown": 0, "no_registered_success": 0, "mean_marginal_nll": 0.007387630082937399, "predictions": [6, 6, 6, 6, 6, 6, 6, 6, 6]}, "fixed_best_practice": {"action": "grind", "matrix_pass": 9, "judged": 9}, "fixed_best_dev": {"action": "grind", "matrix_pass": 9, "judged": 9}}, "test": {"baseline": {"rows": 15, "fully_verified_rows": 15, "eligible": 15, "native_matrix_pass": 15, "selected_action_judged": 15, "selected_action_unknown": 0, "no_registered_success": 0, "mean_marginal_nll": 0.015355667233627341, "predictions": [6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6]}, "dev_selected": {"rows": 15, "fully_verified_rows": 15, "eligible": 15, "native_matrix_pass": 15, "selected_action_judged": 15, "selected_action_unknown": 0, "no_registered_success": 0, "mean_marginal_nll": 0.008065555220925728, "predictions": [6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6]}, "final_after_1m": {"rows": 15, "fully_verified_rows": 15, "eligible": 15, "native_matrix_pass": 15, "selected_action_judged": 15, "selected_action_unknown": 0, "no_registered_success": 0, "mean_marginal_nll": 0.008065555220925728, "predictions": [6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6]}, "fixed_best_practice": {"action": "grind", "matrix_pass": 15, "judged": 15}, "fixed_best_dev": {"action": "grind", "matrix_pass": 15, "judged": 15}}, "negative": {"baseline": {"rows": 6, "fully_verified_rows": 6, "eligible": 0, "native_matrix_pass": 0, "selected_action_judged": 6, "selected_action_unknown": 0, "no_registered_success": 6, "mean_marginal_nll": null, "predictions": [6, 6, 6, 6, 6, 6]}, "dev_selected": {"rows": 6, "fully_verified_rows": 6, "eligible": 0, "native_matrix_pass": 0, "selected_action_judged": 6, "selected_action_unknown": 0, "no_registered_success": 6, "mean_marginal_nll": null, "predictions": [6, 6, 6, 6, 6, 6]}, "final_after_1m": {"rows": 6, "fully_verified_rows": 6, "eligible": 0, "native_matrix_pass": 0, "selected_action_judged": 6, "selected_action_unknown": 0, "no_registered_success": 6, "mean_marginal_nll": null, "predictions": [6, 6, 6, 6, 6, 6]}, "fixed_best_practice": {"action": "grind", "matrix_pass": 0, "judged": 6}, "fixed_best_dev": {"action": "grind", "matrix_pass": 0, "judged": 6}}}
+ARCHIVE REPLAY PASS 1000000

@@ -1,0 +1,11 @@
+{
+  "exact_instances_replayed": 1000000,
+  "exact_preupdate_action_and_scores": true,
+  "score_max_abs_difference": 0.0,
+  "rng_schedule_identical": true,
+  "all_updates": 977,
+  "final_adapter_bit_identical": true,
+  "dev_selected_adapter_bit_identical": true,
+  "selected_dev_exposure": 1000000,
+  "scope": "Independent exact numerical replay of original archived training computation, no additional unique goals/native proofs, no candidate promotion."
+}

@@ -1,0 +1,989 @@
+{
+  "author": "Uncle Ted.",
+  "model_sha256": "d6d49848c573438edfbc6aaf28c2e3c6011b17ad170bfb3416c423596ee7c299",
+  "runtime_sha256": "9aae69118804c7e2abf73c41befbd09232214cf7747491fd17bcfb4e83611a2f",
+  "curriculum_sha256": "801f0cfcc904f29ad30e2bc2f7172646013ecd6867bdfcfc8f865b17f46bdb58",
+  "candidate_sha256": "f5ede67ebb478c890713e8f77cc100de3ca45c8e43090319268a3f518c9214e8",
+  "scope": "Actual cloud CPU training of isolated shared 7-action adapter on independently native-labeled repeated practice goals; no 1M distinct proof questions or native compilations; no promotion.",
+  "total_logical_exposures": 1000000,
+  "actual_unique_train_goals": 24,
+  "repeated_exposures": 999976,
+  "unique_goals": 54,
+  "device": "cloud CPU / NumPy, 1 BLAS thread",
+  "negative_controls": "Known rejected actions only; model still emits unverified proposal, never automatic proof claim",
+  "batch": 1024,
+  "optimizer": "SGD marginal multi-label native acceptance probability + L2 anchor",
+  "lr": 0.04,
+  "anchor_reg": 0.001,
+  "updates": 977,
+  "actual_nonidentical_updates": 977,
+  "selected_dev_exposure": 1000000,
+  "changed_parameters": 455,
+  "changed_parameters_final": 455,
+  "seconds": 4.202829758999997,
+  "exposures_per_second": 237934.92892701316,
+  "preupdate_native_matrix_accuracy": 1.0,
+  "preupdate_marginal_nll": 0.00829776506436727,
+  "summary": {
+    "train": {
+      "baseline": {
+        "rows": 24,
+        "fully_verified_rows": 24,
+        "eligible": 24,
+        "native_matrix_pass": 24,
+        "selected_action_judged": 24,
+        "selected_action_unknown": 0,
+        "no_registered_success": 0,
+        "mean_marginal_nll": 0.011735437394645712,
+        "predictions": [
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6
+        ]
+      },
+      "dev_selected": {
+        "rows": 24,
+        "fully_verified_rows": 24,
+        "eligible": 24,
+        "native_matrix_pass": 24,
+        "selected_action_judged": 24,
+        "selected_action_unknown": 0,
+        "no_registered_success": 0,
+        "mean_marginal_nll": 0.006103059956759637,
+        "predictions": [
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6
+        ]
+      },
+      "final_after_1m": {
+        "rows": 24,
+        "fully_verified_rows": 24,
+        "eligible": 24,
+        "native_matrix_pass": 24,
+        "selected_action_judged": 24,
+        "selected_action_unknown": 0,
+        "no_registered_success": 0,
+        "mean_marginal_nll": 0.006103059956759637,
+        "predictions": [
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6
+        ]
+      },
+      "fixed_best_practice": {
+        "action": "grind",
+        "matrix_pass": 24,
+        "judged": 24
+      },
+      "fixed_best_dev": {
+        "action": "grind",
+        "matrix_pass": 24,
+        "judged": 24
+      }
+    },
+    "dev": {
+      "baseline": {
+        "rows": 9,
+        "fully_verified_rows": 9,
+        "eligible": 9,
+        "native_matrix_pass": 9,
+        "selected_action_judged": 9,
+        "selected_action_unknown": 0,
+        "no_registered_success": 0,
+        "mean_marginal_nll": 0.014173176113796121,
+        "predictions": [
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6
+        ]
+      },
+      "dev_selected": {
+        "rows": 9,
+        "fully_verified_rows": 9,
+        "eligible": 9,
+        "native_matrix_pass": 9,
+        "selected_action_judged": 9,
+        "selected_action_unknown": 0,
+        "no_registered_success": 0,
+        "mean_marginal_nll": 0.007387630082937399,
+        "predictions": [
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6
+        ]
+      },
+      "final_after_1m": {
+        "rows": 9,
+        "fully_verified_rows": 9,
+        "eligible": 9,
+        "native_matrix_pass": 9,
+        "selected_action_judged": 9,
+        "selected_action_unknown": 0,
+        "no_registered_success": 0,
+        "mean_marginal_nll": 0.007387630082937399,
+        "predictions": [
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6
+        ]
+      },
+      "fixed_best_practice": {
+        "action": "grind",
+        "matrix_pass": 9,
+        "judged": 9
+      },
+      "fixed_best_dev": {
+        "action": "grind",
+        "matrix_pass": 9,
+        "judged": 9
+      }
+    },
+    "test": {
+      "baseline": {
+        "rows": 15,
+        "fully_verified_rows": 15,
+        "eligible": 15,
+        "native_matrix_pass": 15,
+        "selected_action_judged": 15,
+        "selected_action_unknown": 0,
+        "no_registered_success": 0,
+        "mean_marginal_nll": 0.015355667233627341,
+        "predictions": [
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6
+        ]
+      },
+      "dev_selected": {
+        "rows": 15,
+        "fully_verified_rows": 15,
+        "eligible": 15,
+        "native_matrix_pass": 15,
+        "selected_action_judged": 15,
+        "selected_action_unknown": 0,
+        "no_registered_success": 0,
+        "mean_marginal_nll": 0.008065555220925728,
+        "predictions": [
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6
+        ]
+      },
+      "final_after_1m": {
+        "rows": 15,
+        "fully_verified_rows": 15,
+        "eligible": 15,
+        "native_matrix_pass": 15,
+        "selected_action_judged": 15,
+        "selected_action_unknown": 0,
+        "no_registered_success": 0,
+        "mean_marginal_nll": 0.008065555220925728,
+        "predictions": [
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6
+        ]
+      },
+      "fixed_best_practice": {
+        "action": "grind",
+        "matrix_pass": 15,
+        "judged": 15
+      },
+      "fixed_best_dev": {
+        "action": "grind",
+        "matrix_pass": 15,
+        "judged": 15
+      }
+    },
+    "negative": {
+      "baseline": {
+        "rows": 6,
+        "fully_verified_rows": 6,
+        "eligible": 0,
+        "native_matrix_pass": 0,
+        "selected_action_judged": 6,
+        "selected_action_unknown": 0,
+        "no_registered_success": 6,
+        "mean_marginal_nll": null,
+        "predictions": [
+          6,
+          6,
+          6,
+          6,
+          6,
+          6
+        ]
+      },
+      "dev_selected": {
+        "rows": 6,
+        "fully_verified_rows": 6,
+        "eligible": 0,
+        "native_matrix_pass": 0,
+        "selected_action_judged": 6,
+        "selected_action_unknown": 0,
+        "no_registered_success": 6,
+        "mean_marginal_nll": null,
+        "predictions": [
+          6,
+          6,
+          6,
+          6,
+          6,
+          6
+        ]
+      },
+      "final_after_1m": {
+        "rows": 6,
+        "fully_verified_rows": 6,
+        "eligible": 0,
+        "native_matrix_pass": 0,
+        "selected_action_judged": 6,
+        "selected_action_unknown": 0,
+        "no_registered_success": 6,
+        "mean_marginal_nll": null,
+        "predictions": [
+          6,
+          6,
+          6,
+          6,
+          6,
+          6
+        ]
+      },
+      "fixed_best_practice": {
+        "action": "grind",
+        "matrix_pass": 0,
+        "judged": 6
+      },
+      "fixed_best_dev": {
+        "action": "grind",
+        "matrix_pass": 0,
+        "judged": 6
+      }
+    }
+  },
+  "dev_log": [
+    {
+      "exposures": 0,
+      "rows": 9,
+      "fully_verified_rows": 9,
+      "eligible": 9,
+      "native_matrix_pass": 9,
+      "selected_action_judged": 9,
+      "selected_action_unknown": 0,
+      "no_registered_success": 0,
+      "mean_marginal_nll": 0.014173176113796121,
+      "predictions": [
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6
+      ]
+    },
+    {
+      "exposures": 100352,
+      "rows": 9,
+      "fully_verified_rows": 9,
+      "eligible": 9,
+      "native_matrix_pass": 9,
+      "selected_action_judged": 9,
+      "selected_action_unknown": 0,
+      "no_registered_success": 0,
+      "mean_marginal_nll": 0.012956986054361637,
+      "predictions": [
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6
+      ]
+    },
+    {
+      "exposures": 200704,
+      "rows": 9,
+      "fully_verified_rows": 9,
+      "eligible": 9,
+      "native_matrix_pass": 9,
+      "selected_action_judged": 9,
+      "selected_action_unknown": 0,
+      "no_registered_success": 0,
+      "mean_marginal_nll": 0.011936880018864025,
+      "predictions": [
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6
+      ]
+    },
+    {
+      "exposures": 300032,
+      "rows": 9,
+      "fully_verified_rows": 9,
+      "eligible": 9,
+      "native_matrix_pass": 9,
+      "selected_action_judged": 9,
+      "selected_action_unknown": 0,
+      "no_registered_success": 0,
+      "mean_marginal_nll": 0.011074391399580281,
+      "predictions": [
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6
+      ]
+    },
+    {
+      "exposures": 400384,
+      "rows": 9,
+      "fully_verified_rows": 9,
+      "eligible": 9,
+      "native_matrix_pass": 9,
+      "selected_action_judged": 9,
+      "selected_action_unknown": 0,
+      "no_registered_success": 0,
+      "mean_marginal_nll": 0.010325491416197008,
+      "predictions": [
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6
+      ]
+    },
+    {
+      "exposures": 500736,
+      "rows": 9,
+      "fully_verified_rows": 9,
+      "eligible": 9,
+      "native_matrix_pass": 9,
+      "selected_action_judged": 9,
+      "selected_action_unknown": 0,
+      "no_registered_success": 0,
+      "mean_marginal_nll": 0.009672755366865954,
+      "predictions": [
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6
+      ]
+    },
+    {
+      "exposures": 600064,
+      "rows": 9,
+      "fully_verified_rows": 9,
+      "eligible": 9,
+      "native_matrix_pass": 9,
+      "selected_action_judged": 9,
+      "selected_action_unknown": 0,
+      "no_registered_success": 0,
+      "mean_marginal_nll": 0.00910721125803219,
+      "predictions": [
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6
+      ]
+    },
+    {
+      "exposures": 700416,
+      "rows": 9,
+      "fully_verified_rows": 9,
+      "eligible": 9,
+      "native_matrix_pass": 9,
+      "selected_action_judged": 9,
+      "selected_action_unknown": 0,
+      "no_registered_success": 0,
+      "mean_marginal_nll": 0.008601281339706666,
+      "predictions": [
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6
+      ]
+    },
+    {
+      "exposures": 800768,
+      "rows": 9,
+      "fully_verified_rows": 9,
+      "eligible": 9,
+      "native_matrix_pass": 9,
+      "selected_action_judged": 9,
+      "selected_action_unknown": 0,
+      "no_registered_success": 0,
+      "mean_marginal_nll": 0.008151452856933646,
+      "predictions": [
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6
+      ]
+    },
+    {
+      "exposures": 900096,
+      "rows": 9,
+      "fully_verified_rows": 9,
+      "eligible": 9,
+      "native_matrix_pass": 9,
+      "selected_action_judged": 9,
+      "selected_action_unknown": 0,
+      "no_registered_success": 0,
+      "mean_marginal_nll": 0.0077515530619494365,
+      "predictions": [
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6
+      ]
+    },
+    {
+      "exposures": 1000000,
+      "rows": 9,
+      "fully_verified_rows": 9,
+      "eligible": 9,
+      "native_matrix_pass": 9,
+      "selected_action_judged": 9,
+      "selected_action_unknown": 0,
+      "no_registered_success": 0,
+      "mean_marginal_nll": 0.007387630082937399,
+      "predictions": [
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6
+      ]
+    }
+  ],
+  "holdout": [
+    {
+      "id": "p033",
+      "goal": "theorem practice_p033 (p q : Prop) (hp:p) : p\u2228q",
+      "family": "disjunction",
+      "baseline_action": "grind",
+      "candidate_action": "grind",
+      "baseline_matrix_pass": true,
+      "candidate_matrix_pass": true,
+      "native_receipt": {
+        "sourceBlob": "945153c43655c6f63e577346051c1cda302d1ab7",
+        "sourceSHA256": "b3903d8fbf7c34779e698a1abff5c827e1cf8990a2e509ccf6d8b5a329621a0b",
+        "logBlob": "35f3abe788885987931f7f42d68b491df943e968",
+        "logSHA256": "dfdc4db3b2794cfcaab83fb989670a54263d03425887f9eab182dc838e4422b4",
+        "nativeExit": 1,
+        "toolchain": "Lean4.37.0-rc2 commit97c12b4b3a30da846df0acb6ea9bedffa21428ea / Mathlib 0c200c9b54fe785fbaeea52be8f47c60245788bc",
+        "modelSHA256": "d6d49848c573438edfbc6aaf28c2e3c6011b17ad170bfb3416c423596ee7c299"
+      }
+    },
+    {
+      "id": "p034",
+      "goal": "theorem practice_p034 (p q : Prop) (hq:q) : p\u2228q",
+      "family": "disjunction",
+      "baseline_action": "grind",
+      "candidate_action": "grind",
+      "baseline_matrix_pass": true,
+      "candidate_matrix_pass": true,
+      "native_receipt": {
+        "sourceBlob": "945153c43655c6f63e577346051c1cda302d1ab7",
+        "sourceSHA256": "b3903d8fbf7c34779e698a1abff5c827e1cf8990a2e509ccf6d8b5a329621a0b",
+        "logBlob": "35f3abe788885987931f7f42d68b491df943e968",
+        "logSHA256": "dfdc4db3b2794cfcaab83fb989670a54263d03425887f9eab182dc838e4422b4",
+        "nativeExit": 1,
+        "toolchain": "Lean4.37.0-rc2 commit97c12b4b3a30da846df0acb6ea9bedffa21428ea / Mathlib 0c200c9b54fe785fbaeea52be8f47c60245788bc",
+        "modelSHA256": "d6d49848c573438edfbc6aaf28c2e3c6011b17ad170bfb3416c423596ee7c299"
+      }
+    },
+    {
+      "id": "p035",
+      "goal": "theorem practice_p035 (p q : Prop) : p \u2192 p\u2228q",
+      "family": "disjunction",
+      "baseline_action": "grind",
+      "candidate_action": "grind",
+      "baseline_matrix_pass": true,
+      "candidate_matrix_pass": true,
+      "native_receipt": {
+        "sourceBlob": "945153c43655c6f63e577346051c1cda302d1ab7",
+        "sourceSHA256": "b3903d8fbf7c34779e698a1abff5c827e1cf8990a2e509ccf6d8b5a329621a0b",
+        "logBlob": "35f3abe788885987931f7f42d68b491df943e968",
+        "logSHA256": "dfdc4db3b2794cfcaab83fb989670a54263d03425887f9eab182dc838e4422b4",
+        "nativeExit": 1,
+        "toolchain": "Lean4.37.0-rc2 commit97c12b4b3a30da846df0acb6ea9bedffa21428ea / Mathlib 0c200c9b54fe785fbaeea52be8f47c60245788bc",
+        "modelSHA256": "d6d49848c573438edfbc6aaf28c2e3c6011b17ad170bfb3416c423596ee7c299"
+      }
+    },
+    {
+      "id": "p036",
+      "goal": "theorem practice_p036 (a b : Nat) (h : Nat.succ a=Nat.succ b) : a=b",
+      "family": "nat-successor",
+      "baseline_action": "grind",
+      "candidate_action": "grind",
+      "baseline_matrix_pass": true,
+      "candidate_matrix_pass": true,
+      "native_receipt": {
+        "sourceBlob": "945153c43655c6f63e577346051c1cda302d1ab7",
+        "sourceSHA256": "b3903d8fbf7c34779e698a1abff5c827e1cf8990a2e509ccf6d8b5a329621a0b",
+        "logBlob": "35f3abe788885987931f7f42d68b491df943e968",
+        "logSHA256": "dfdc4db3b2794cfcaab83fb989670a54263d03425887f9eab182dc838e4422b4",
+        "nativeExit": 1,
+        "toolchain": "Lean4.37.0-rc2 commit97c12b4b3a30da846df0acb6ea9bedffa21428ea / Mathlib 0c200c9b54fe785fbaeea52be8f47c60245788bc",
+        "modelSHA256": "d6d49848c573438edfbc6aaf28c2e3c6011b17ad170bfb3416c423596ee7c299"
+      }
+    },
+    {
+      "id": "p037",
+      "goal": "theorem practice_p037 (a b : Nat) : Nat.succ a \u2264 Nat.succ b \u2192 a\u2264b",
+      "family": "nat-successor",
+      "baseline_action": "grind",
+      "candidate_action": "grind",
+      "baseline_matrix_pass": true,
+      "candidate_matrix_pass": true,
+      "native_receipt": {
+        "sourceBlob": "945153c43655c6f63e577346051c1cda302d1ab7",
+        "sourceSHA256": "b3903d8fbf7c34779e698a1abff5c827e1cf8990a2e509ccf6d8b5a329621a0b",
+        "logBlob": "35f3abe788885987931f7f42d68b491df943e968",
+        "logSHA256": "dfdc4db3b2794cfcaab83fb989670a54263d03425887f9eab182dc838e4422b4",
+        "nativeExit": 1,
+        "toolchain": "Lean4.37.0-rc2 commit97c12b4b3a30da846df0acb6ea9bedffa21428ea / Mathlib 0c200c9b54fe785fbaeea52be8f47c60245788bc",
+        "modelSHA256": "d6d49848c573438edfbc6aaf28c2e3c6011b17ad170bfb3416c423596ee7c299"
+      }
+    },
+    {
+      "id": "p038",
+      "goal": "theorem practice_p038 (a : Nat) : Nat.succ a \u2260 0",
+      "family": "nat-successor",
+      "baseline_action": "grind",
+      "candidate_action": "grind",
+      "baseline_matrix_pass": true,
+      "candidate_matrix_pass": true,
+      "native_receipt": {
+        "sourceBlob": "945153c43655c6f63e577346051c1cda302d1ab7",
+        "sourceSHA256": "b3903d8fbf7c34779e698a1abff5c827e1cf8990a2e509ccf6d8b5a329621a0b",
+        "logBlob": "35f3abe788885987931f7f42d68b491df943e968",
+        "logSHA256": "dfdc4db3b2794cfcaab83fb989670a54263d03425887f9eab182dc838e4422b4",
+        "nativeExit": 1,
+        "toolchain": "Lean4.37.0-rc2 commit97c12b4b3a30da846df0acb6ea9bedffa21428ea / Mathlib 0c200c9b54fe785fbaeea52be8f47c60245788bc",
+        "modelSHA256": "d6d49848c573438edfbc6aaf28c2e3c6011b17ad170bfb3416c423596ee7c299"
+      }
+    },
+    {
+      "id": "p039",
+      "goal": "theorem practice_p039 (x:Nat) (s t:Set Nat) (h:x\u2208s\u2229t) : x\u2208s",
+      "family": "set-membership",
+      "baseline_action": "grind",
+      "candidate_action": "grind",
+      "baseline_matrix_pass": true,
+      "candidate_matrix_pass": true,
+      "native_receipt": {
+        "sourceBlob": "945153c43655c6f63e577346051c1cda302d1ab7",
+        "sourceSHA256": "b3903d8fbf7c34779e698a1abff5c827e1cf8990a2e509ccf6d8b5a329621a0b",
+        "logBlob": "35f3abe788885987931f7f42d68b491df943e968",
+        "logSHA256": "dfdc4db3b2794cfcaab83fb989670a54263d03425887f9eab182dc838e4422b4",
+        "nativeExit": 1,
+        "toolchain": "Lean4.37.0-rc2 commit97c12b4b3a30da846df0acb6ea9bedffa21428ea / Mathlib 0c200c9b54fe785fbaeea52be8f47c60245788bc",
+        "modelSHA256": "d6d49848c573438edfbc6aaf28c2e3c6011b17ad170bfb3416c423596ee7c299"
+      }
+    },
+    {
+      "id": "p040",
+      "goal": "theorem practice_p040 (x:Nat) (s t:Set Nat) (h:x\u2208s) : x\u2208s\u222at",
+      "family": "set-membership",
+      "baseline_action": "grind",
+      "candidate_action": "grind",
+      "baseline_matrix_pass": true,
+      "candidate_matrix_pass": true,
+      "native_receipt": {
+        "sourceBlob": "945153c43655c6f63e577346051c1cda302d1ab7",
+        "sourceSHA256": "b3903d8fbf7c34779e698a1abff5c827e1cf8990a2e509ccf6d8b5a329621a0b",
+        "logBlob": "35f3abe788885987931f7f42d68b491df943e968",
+        "logSHA256": "dfdc4db3b2794cfcaab83fb989670a54263d03425887f9eab182dc838e4422b4",
+        "nativeExit": 1,
+        "toolchain": "Lean4.37.0-rc2 commit97c12b4b3a30da846df0acb6ea9bedffa21428ea / Mathlib 0c200c9b54fe785fbaeea52be8f47c60245788bc",
+        "modelSHA256": "d6d49848c573438edfbc6aaf28c2e3c6011b17ad170bfb3416c423596ee7c299"
+      }
+    },
+    {
+      "id": "p041",
+      "goal": "theorem practice_p041 (x:Nat) : x\u2208({x}:Set Nat)",
+      "family": "set-membership",
+      "baseline_action": "grind",
+      "candidate_action": "grind",
+      "baseline_matrix_pass": true,
+      "candidate_matrix_pass": true,
+      "native_receipt": {
+        "sourceBlob": "945153c43655c6f63e577346051c1cda302d1ab7",
+        "sourceSHA256": "b3903d8fbf7c34779e698a1abff5c827e1cf8990a2e509ccf6d8b5a329621a0b",
+        "logBlob": "35f3abe788885987931f7f42d68b491df943e968",
+        "logSHA256": "dfdc4db3b2794cfcaab83fb989670a54263d03425887f9eab182dc838e4422b4",
+        "nativeExit": 1,
+        "toolchain": "Lean4.37.0-rc2 commit97c12b4b3a30da846df0acb6ea9bedffa21428ea / Mathlib 0c200c9b54fe785fbaeea52be8f47c60245788bc",
+        "modelSHA256": "d6d49848c573438edfbc6aaf28c2e3c6011b17ad170bfb3416c423596ee7c299"
+      }
+    },
+    {
+      "id": "p042",
+      "goal": "theorem practice_p042 (f g : Nat \u2192 Nat) (h : \u2200 x, f x=g x) : f=g",
+      "family": "function-ext",
+      "baseline_action": "grind",
+      "candidate_action": "grind",
+      "baseline_matrix_pass": true,
+      "candidate_matrix_pass": true,
+      "native_receipt": {
+        "sourceBlob": "945153c43655c6f63e577346051c1cda302d1ab7",
+        "sourceSHA256": "b3903d8fbf7c34779e698a1abff5c827e1cf8990a2e509ccf6d8b5a329621a0b",
+        "logBlob": "35f3abe788885987931f7f42d68b491df943e968",
+        "logSHA256": "dfdc4db3b2794cfcaab83fb989670a54263d03425887f9eab182dc838e4422b4",
+        "nativeExit": 1,
+        "toolchain": "Lean4.37.0-rc2 commit97c12b4b3a30da846df0acb6ea9bedffa21428ea / Mathlib 0c200c9b54fe785fbaeea52be8f47c60245788bc",
+        "modelSHA256": "d6d49848c573438edfbc6aaf28c2e3c6011b17ad170bfb3416c423596ee7c299"
+      }
+    },
+    {
+      "id": "p043",
+      "goal": "theorem practice_p043 (f : Nat \u2192 Nat) : (fun x => f x)=f",
+      "family": "function-ext",
+      "baseline_action": "grind",
+      "candidate_action": "grind",
+      "baseline_matrix_pass": true,
+      "candidate_matrix_pass": true,
+      "native_receipt": {
+        "sourceBlob": "945153c43655c6f63e577346051c1cda302d1ab7",
+        "sourceSHA256": "b3903d8fbf7c34779e698a1abff5c827e1cf8990a2e509ccf6d8b5a329621a0b",
+        "logBlob": "35f3abe788885987931f7f42d68b491df943e968",
+        "logSHA256": "dfdc4db3b2794cfcaab83fb989670a54263d03425887f9eab182dc838e4422b4",
+        "nativeExit": 1,
+        "toolchain": "Lean4.37.0-rc2 commit97c12b4b3a30da846df0acb6ea9bedffa21428ea / Mathlib 0c200c9b54fe785fbaeea52be8f47c60245788bc",
+        "modelSHA256": "d6d49848c573438edfbc6aaf28c2e3c6011b17ad170bfb3416c423596ee7c299"
+      }
+    },
+    {
+      "id": "p044",
+      "goal": "theorem practice_p044 (f : Nat \u2192 Nat) : (fun x => f (id x))=f",
+      "family": "function-ext",
+      "baseline_action": "grind",
+      "candidate_action": "grind",
+      "baseline_matrix_pass": true,
+      "candidate_matrix_pass": true,
+      "native_receipt": {
+        "sourceBlob": "945153c43655c6f63e577346051c1cda302d1ab7",
+        "sourceSHA256": "b3903d8fbf7c34779e698a1abff5c827e1cf8990a2e509ccf6d8b5a329621a0b",
+        "logBlob": "35f3abe788885987931f7f42d68b491df943e968",
+        "logSHA256": "dfdc4db3b2794cfcaab83fb989670a54263d03425887f9eab182dc838e4422b4",
+        "nativeExit": 1,
+        "toolchain": "Lean4.37.0-rc2 commit97c12b4b3a30da846df0acb6ea9bedffa21428ea / Mathlib 0c200c9b54fe785fbaeea52be8f47c60245788bc",
+        "modelSHA256": "d6d49848c573438edfbc6aaf28c2e3c6011b17ad170bfb3416c423596ee7c299"
+      }
+    },
+    {
+      "id": "p045",
+      "goal": "theorem practice_p045 (a b c : Int) : a*(b+c)=a*b+a*c",
+      "family": "ring-distribution",
+      "baseline_action": "grind",
+      "candidate_action": "grind",
+      "baseline_matrix_pass": true,
+      "candidate_matrix_pass": true,
+      "native_receipt": {
+        "sourceBlob": "945153c43655c6f63e577346051c1cda302d1ab7",
+        "sourceSHA256": "b3903d8fbf7c34779e698a1abff5c827e1cf8990a2e509ccf6d8b5a329621a0b",
+        "logBlob": "35f3abe788885987931f7f42d68b491df943e968",
+        "logSHA256": "dfdc4db3b2794cfcaab83fb989670a54263d03425887f9eab182dc838e4422b4",
+        "nativeExit": 1,
+        "toolchain": "Lean4.37.0-rc2 commit97c12b4b3a30da846df0acb6ea9bedffa21428ea / Mathlib 0c200c9b54fe785fbaeea52be8f47c60245788bc",
+        "modelSHA256": "d6d49848c573438edfbc6aaf28c2e3c6011b17ad170bfb3416c423596ee7c299"
+      }
+    },
+    {
+      "id": "p046",
+      "goal": "theorem practice_p046 (a b : Int) : (a+b)^2=a^2+2*a*b+b^2",
+      "family": "ring-distribution",
+      "baseline_action": "grind",
+      "candidate_action": "grind",
+      "baseline_matrix_pass": true,
+      "candidate_matrix_pass": true,
+      "native_receipt": {
+        "sourceBlob": "945153c43655c6f63e577346051c1cda302d1ab7",
+        "sourceSHA256": "b3903d8fbf7c34779e698a1abff5c827e1cf8990a2e509ccf6d8b5a329621a0b",
+        "logBlob": "35f3abe788885987931f7f42d68b491df943e968",
+        "logSHA256": "dfdc4db3b2794cfcaab83fb989670a54263d03425887f9eab182dc838e4422b4",
+        "nativeExit": 1,
+        "toolchain": "Lean4.37.0-rc2 commit97c12b4b3a30da846df0acb6ea9bedffa21428ea / Mathlib 0c200c9b54fe785fbaeea52be8f47c60245788bc",
+        "modelSHA256": "d6d49848c573438edfbc6aaf28c2e3c6011b17ad170bfb3416c423596ee7c299"
+      }
+    },
+    {
+      "id": "p047",
+      "goal": "theorem practice_p047 (a b : Nat) : a*b=b*a",
+      "family": "ring-distribution",
+      "baseline_action": "grind",
+      "candidate_action": "grind",
+      "baseline_matrix_pass": true,
+      "candidate_matrix_pass": true,
+      "native_receipt": {
+        "sourceBlob": "945153c43655c6f63e577346051c1cda302d1ab7",
+        "sourceSHA256": "b3903d8fbf7c34779e698a1abff5c827e1cf8990a2e509ccf6d8b5a329621a0b",
+        "logBlob": "35f3abe788885987931f7f42d68b491df943e968",
+        "logSHA256": "dfdc4db3b2794cfcaab83fb989670a54263d03425887f9eab182dc838e4422b4",
+        "nativeExit": 1,
+        "toolchain": "Lean4.37.0-rc2 commit97c12b4b3a30da846df0acb6ea9bedffa21428ea / Mathlib 0c200c9b54fe785fbaeea52be8f47c60245788bc",
+        "modelSHA256": "d6d49848c573438edfbc6aaf28c2e3c6011b17ad170bfb3416c423596ee7c299"
+      }
+    }
+  ],
+  "archive": {
+    "file": "instances.bin.gz",
+    "byte_count": 6667548,
+    "sha256": "afa7cc1f8097aae740a9bdd8d86c445ea0d64f027ca3c7ebd2786140f52e58d0",
+    "raw_sha256": "3df30b676ba3d06f2464c78206347a01519a06a6746f45e247a4d121ec92b749",
+    "record_dtype": [
+      [
+        "instance",
+        "<u8"
+      ],
+      [
+        "row",
+        "<u4"
+      ],
+      [
+        "attempt",
+        "<u4"
+      ],
+      [
+        "action",
+        "|u1"
+      ],
+      [
+        "native_pass",
+        "|u1"
+      ],
+      [
+        "score",
+        "<f8"
+      ]
+    ],
+    "records": 1000000,
+    "visits": {
+      "p000": 41477,
+      "p001": 41593,
+      "p002": 41581,
+      "p003": 41860,
+      "p004": 41964,
+      "p005": 41676,
+      "p006": 41545,
+      "p007": 41956,
+      "p008": 41681,
+      "p009": 41932,
+      "p010": 41632,
+      "p011": 41665,
+      "p012": 41713,
+      "p013": 41237,
+      "p014": 42006,
+      "p015": 42157,
+      "p016": 41473,
+      "p017": 41517,
+      "p018": 41527,
+      "p019": 41454,
+      "p020": 41604,
+      "p021": 41510,
+      "p022": 41672,
+      "p023": 41568,
+      "p024": 0,
+      "p025": 0,
+      "p026": 0,
+      "p027": 0,
+      "p028": 0,
+      "p029": 0,
+      "p030": 0,
+      "p031": 0,
+      "p032": 0,
+      "p033": 0,
+      "p034": 0,
+      "p035": 0,
+      "p036": 0,
+      "p037": 0,
+      "p038": 0,
+      "p039": 0,
+      "p040": 0,
+      "p041": 0,
+      "p042": 0,
+      "p043": 0,
+      "p044": 0,
+      "p045": 0,
+      "p046": 0,
+      "p047": 0,
+      "p048": 0,
+      "p049": 0,
+      "p050": 0,
+      "p051": 0,
+      "p052": 0,
+      "p053": 0
+    },
+    "native_pass_meaning": "selected action accepted by precomputed independent native matrix for that exact fixed goal; no fresh native compile per exposure"
+  }
+}

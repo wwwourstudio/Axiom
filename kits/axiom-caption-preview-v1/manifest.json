@@ -1,0 +1,47 @@
+{
+  "scope": "Source-only verified standalone caption prototype; no audio, permission records, binaries or private paths.",
+  "nativeTests": {
+    "preconditionsPassed": 40,
+    "preconditionsTotal": 40,
+    "actualMicrophoneCapture": false,
+    "actualRecognitionStarted": false,
+    "actualDesktopActionsExecuted": false,
+    "buildWarnings": 1,
+    "executableAdHocSignatureVerified": true,
+    "appFinishedLaunching": true,
+    "appWindowRecordObserved": true
+  },
+  "onDeviceSupportProbe": {
+    "recognizerExists": true,
+    "supportsOnDeviceRecognition": true,
+    "isAvailable": true,
+    "requiresOnDeviceRecognition": true
+  },
+  "existingOrbVersion": "0.17.0 unchanged",
+  "files": {
+    "CaptionPreview.swift": {
+      "sha256": "f9c612d5e1f79672180b327aedd904aaae2a2fe4eae71f130df4af19a47b320e",
+      "bytes": 23199
+    },
+    "Info.plist": {
+      "sha256": "cff5018c4a5eeab3f01d92f8158fed8676fb606179aa1557b0e96acf8318ec2a",
+      "bytes": 793
+    },
+    "README.md": {
+      "sha256": "6248be242b34ea2691052ceba188cd6232e8eeb628834a82d3f9858de26621a0",
+      "bytes": 2873
+    },
+    "build-and-self-test.sh": {
+      "sha256": "863e1bbef50fc3a07998e28e20325edb4e0a381b7dea8ff4a37b2bab2a33b632",
+      "bytes": 604
+    },
+    "native-build.log": {
+      "sha256": "bab1dbcff0daaabff80b861ea647dd712812aa04c50bb8c0b47a26af7ba5eeae",
+      "bytes": 708
+    },
+    "native-test.log": {
+      "sha256": "f3f1f417ea404a860974f6417398563eb841253a677e2649ed27ed19ac770dae",
+      "bytes": 170
+    }
+  }
+}

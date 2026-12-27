@@ -1,0 +1,24 @@
+# Gather layout proposal learning on original poor images — candidate only
+
+Author: Uncle Ted.
+
+A distinct actual CPU learning experiment. No hosted AI, pretrained third-party model, customer media, code execution on a website, or deployment. This is a **new small visual scoring candidate**, not the former Axiom shape checkpoint, not a generative JEPA or creative free-text model, and not a promoted production head. Input: caller-owned typed target/accent/title length/density plus 16×16 RGBA pixels of each original rendered candidate. Eight deterministic candidate scene proposals per brief; learned scores actually select one. The candidates supply geometry and typography, not the scorer. It does not select arbitrary visual themes or follow reference photographs. The deterministic independent checker generates measured labels from actual separate raster masks (visible/full glyph ink, safe spacing, contrast against actual underlying pixels, hierarchy, decorative collisions, title ink height, transparent overlay center). No candidate index or checker outputs are model inputs.
+
+Preregistration and exact train.py frozen locally before first execution: protocol SHA256 5d99b8b8d2e0fcc12a0c2f1103fd883ec660970e17620bc442c67dc39d449310, source a961876d1c4b5062743307f5956fe002545eded2b0995af12e782ded60116bfb. Original 48 training, 12 validation, and 24 test briefs, eight raster candidates each: 384/96/192. Test has disjoint authored titles/palettes and two unseen typefaces (Noto Sans, Liberation Serif). Generate test candidate images only after freezing weights. Actual 1,200 Adam updates of a 33,089 learned-scalar MLP, 0.402 seconds NumPy train time (excludes rendering and evaluation). Checkpoint SHA256 be8fea0a8ec0722eb0966fe9e9ade4b211854b1bc40add8557e37fea9f522299. The saved model is a research candidate; do not use it to dispatch actions or promote Gather's model status. Fixed objective checks machine-readable geometry, **not** general human aesthetics, brand fit or typography taste.
+
+| 24 heldout briefs | Mean weighted raster quality | Hard constraint passes |
+|---|---:|---:|
+| Deliberately poor initial artwork | .656548 | 0/24 |
+| Actual learned candidate selection | .959985 | 13/24 |
+| Strong exact evaluator (analytic best of same eight choices) | .960127 | 13/24 |
+
+The model makes a real improvement over deliberately bad inputs (~46% relative score) and nearly matches the oracle, but **fails the frozen release gate**, because the stronger exact deterministic evaluator wins. Test per target poor / learned / oracle: cover .613126/.965509/.965509 (0/1/1 hard passes out of eight); logo .590910/1/1 (0/8/8); overlay .765607/.914444/.914872 (0/4/4). The current proposal grammar does not even offer an entirely passing option for 11/24 briefs: seven cover titles fail the glyph-height and/or hierarchy gate, three overlays lack adequate contrast under the serif text and one still occupies the protected camera center. The next experiment should change candidate grammar using actual measured text wrapping, sizing and plate bounds with an independent fresh split, not tune the learned model on these test outcomes or lower the gates.
+
+Contact sheet fixed first two heldouts per target (six rows, each poor/learned/analytic) visually inspected: clipping and low contrast improve, title/monogram hierarchy is clearer and overlay placement is lower; imperfect oracles still visible. The actual stored readout includes all 24 heldout briefs, all eight candidate scores/metrics/params and model-selected indices. Research checkpoint and contact sheet kept outside production bundle. No model deployment or capability promotion.
+
+Reproduce using Python NumPy 2.3.5/Pillow 13.0 with installed open-source fonts at train.py paths; run `python train.py` in an isolated copy. A fixed synthetic seed and source define candidate generation; weights are frozen before test candidates are drawn. Timing is actual local cloud CPU measured separately. No external requests. Font file SHA256 (regular/bold availability is part of the fixture):
+- DejaVuSans-Bold a4c5bc453ca281d90ea079e596da7ae0dfeb5777497c29ec254e76d97ff6f890; DejaVuSans 57f73e11f51999432bf7ab22ce55b6f945d5eca1bf824404cfa9ec2e3718c84e
+- LiberationSans-Bold 1b5f2da6f4cadce4c05b9ecebe3a6fcd374eb95ae443605e799f4c3287978939; LiberationSans-Regular bade59d822652f76e6941aa87b40a87c13d1cc70db98ededb5011127efafd1d3
+- OpenSans-Bold 5894a3649b213cf5b2d673b6e7a871815fd1d120fa68a463592f27db14eae323; OpenSans-Regular e64e508b2aa2880f907e470c4550980ec4c0694d103a43f36150ac3f93189bee
+- NotoSans-Bold e83493c945848ecd4a9ad0f6d19164541a0d3e23a9c952304a00a46e00272ac5; NotoSans-Regular 89c3c497f618fdaa0b2d1e98fef93582f28c71debd2c4a8cdf41f190ced2909d
+- LiberationSerif-Bold 443a4dbd694b6e4689925947b456e0532e10b19c90fa32eb39ea6c2cd9db9ebd; LiberationSerif-Regular 9caef765d2e891c10dd73658894f01e660fe0c1c83e0bda7d6edf561d8f623d4

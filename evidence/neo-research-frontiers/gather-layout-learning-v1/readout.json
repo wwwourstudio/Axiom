@@ -1,0 +1,7638 @@
+{
+  "scope": "Original synthetic typed design brief plus rendered poor/candidate artwork; learned candidate selection, not text-to-image or creative model",
+  "protocol_sha256": "5d99b8b8d2e0fcc12a0c2f1103fd883ec660970e17620bc442c67dc39d449310",
+  "weights_sha256": "be8fea0a8ec0722eb0966fe9e9ade4b211854b1bc40add8557e37fea9f522299",
+  "train_count": 384,
+  "dev_count": 96,
+  "test_count": 192,
+  "train_seconds": 0.4022411560000023,
+  "loss": [
+    1.1202330589294434,
+    0.0013721911236643791,
+    0.00038271109224297106,
+    0.00044727083877660334,
+    0.001242015976458788
+  ],
+  "validation": {
+    "poor": {
+      "mean_quality": 0.6570152814371607,
+      "hard_pass_count": 0,
+      "n": 12
+    },
+    "model": {
+      "mean_quality": 0.9364351851851852,
+      "hard_pass_count": 6,
+      "n": 12
+    },
+    "oracle": {
+      "mean_quality": 0.9381954619454619,
+      "hard_pass_count": 6,
+      "n": 12
+    }
+  },
+  "heldout": {
+    "poor": {
+      "mean_quality": 0.656547869307034,
+      "hard_pass_count": 0,
+      "n": 24
+    },
+    "model": {
+      "mean_quality": 0.9599845409220409,
+      "hard_pass_count": 13,
+      "n": 24
+    },
+    "oracle": {
+      "mean_quality": 0.9601269910644911,
+      "hard_pass_count": 13,
+      "n": 24
+    }
+  },
+  "passes_release_gate": false,
+  "test_rows": [
+    {
+      "brief": {
+        "id": "test-cover-00",
+        "target": "cover",
+        "title": "CLOUD GARDEN",
+        "sub": "An original local programme",
+        "accent": [
+          236,
+          126,
+          42
+        ],
+        "font": "NotoSans",
+        "density": 0.0
+      },
+      "model_index": 6,
+      "oracle_index": 4,
+      "poor": {
+        "score": 0.6060199805753699,
+        "hard": false,
+        "metrics": {
+          "visibility": 0.7593135203013813,
+          "margin": 0,
+          "contrast": 2.3624466765334238,
+          "overlap": 0.3458384583845838,
+          "hierarchy": 0.96,
+          "title_height": 24,
+          "center_occupied": 0
+        }
+      },
+      "model": {
+        "score": 0.968409090909091,
+        "hard": false,
+        "metrics": {
+          "visibility": 1.0,
+          "margin": 16,
+          "contrast": 17.28121923907159,
+          "overlap": 0.0,
+          "hierarchy": 1.1818181818181819,
+          "title_height": 13,
+          "center_occupied": 0
+        }
+      },
+      "oracle": {
+        "score": 0.968409090909091,
+        "hard": false,
+        "metrics": {
+          "visibility": 1.0,
+          "margin": 18,
+          "contrast": 17.28121923907159,
+          "overlap": 0.0,
+          "hierarchy": 1.1818181818181819,
+          "title_height": 13,
+          "center_occupied": 0
+        }
+      },
+      "model_scores": [
+        0.5327038764953613,
+        0.6110314130783081,
+        0.667607307434082,
+        0.7494764924049377,
+        0.9635133147239685,
+        0.9653246998786926,
+        0.9673550724983215,
+        0.964325487613678
+      ],
+      "candidates": [
+        {
+          "score": 0.6060199805753699,
+          "hard": false,
+          "metrics": {
+            "visibility": 0.7593135203013813,
+            "margin": 0,
+            "contrast": 2.3624466765334238,
+            "overlap": 0.3458384583845838,
+            "hierarchy": 0.96,
+            "title_height": 24,
+            "center_occupied": 0
+          },
+          "option": [
+            -12,
+            10,
+            34,
+            25,
+            [
+              76,
+              81,
+              90
+            ],
+            [
+              42,
+              22,
+              170,
+              128
+            ],
+            false
+          ]
+        },
+        {
+          "score": 0.7341163093734071,
+          "hard": false,
+          "metrics": {
+            "visibility": 1.0,
+            "margin": 5,
+            "contrast": 2.283060873546964,
+            "overlap": 0.717524673246199,
+            "hierarchy": 1.4666666666666666,
+            "title_height": 22,
+            "center_occupied": 0
+          },
+          "option": [
+            5,
+            11,
+            30,
+            15,
+            [
+              75,
+              78,
+              92
+            ],
+            [
+              24,
+              15,
+              216,
+              132
+            ],
+            false
+          ]
+        },
+        {
+          "score": 0.5846931816951697,
+          "hard": false,
+          "metrics": {
+            "visibility": 0.8373357498867241,
+            "margin": 0,
+            "contrast": 2.538428560440638,
+            "overlap": 0.44659132336857454,
+            "hierarchy": 0.5833333333333334,
+            "title_height": 14,
+            "center_occupied": 0
+          },
+          "option": [
+            -4,
+            28,
+            20,
+            23,
+            [
+              243,
+              245,
+              250
+            ],
+            [
+              95,
+              15,
+              216,
+              132
+            ],
+            false
+          ]
+        },
+        {
+          "score": 0.7591009518437646,
+          "hard": false,
+          "metrics": {
+            "visibility": 1.0,
+            "margin": 6,
+            "contrast": 2.538428560440638,
+            "overlap": 0.5578694433319984,
+            "hierarchy": 2.7142857142857144,
+            "title_height": 19,
+            "center_occupied": 0
+          },
+          "option": [
+            6,
+            17,
+            27,
+            7,
+            [
+              243,
+              245,
+              250
+            ],
+            [
+              86,
+              15,
+              216,
+              132
+            ],
+            false
+          ]
+        },
+        {
+          "score": 0.968409090909091,
+          "hard": false,
+          "metrics": {
+            "visibility": 1.0,
+            "margin": 18,
+            "contrast": 17.28121923907159,
+            "overlap": 0.0,
+            "hierarchy": 1.1818181818181819,
+            "title_height": 13,
+            "center_occupied": 0
+          },
+          "option": [
+            18,
+            51,
+            18,
+            11,
+            [
+              243,
+              245,
+              250
+            ],
+            [
+              176,
+              22,
+              239,
+              122
+            ],
+            true
+          ]
+        },
+        {
+          "score": 0.968409090909091,
+          "hard": false,
+          "metrics": {
+            "visibility": 1.0,
+            "margin": 18,
+            "contrast": 17.28121923907159,
+            "overlap": 0.0,
+            "hierarchy": 1.1818181818181819,
+            "title_height": 13,
+            "center_occupied": 0
+          },
+          "option": [
+            18,
+            26,
+            18,
+            11,
+            [
+              243,
+              245,
+              250
+            ],
+            [
+              176,
+              22,
+              239,
+              122
+            ],
+            true
+          ]
+        },
+        {
+          "score": 0.968409090909091,
+          "hard": false,
+          "metrics": {
+            "visibility": 1.0,
+            "margin": 16,
+            "contrast": 17.28121923907159,
+            "overlap": 0.0,
+            "hierarchy": 1.1818181818181819,
+            "title_height": 13,
+            "center_occupied": 0
+          },
+          "option": [
+            16,
+            28,
+            18,
+            11,
+            [
+              243,
+              245,
+              250
+            ],
+            [
+              176,
+              22,
+              239,
+              122
+            ],
+            true
+          ]
+        },
+        {
+          "score": 0.968409090909091,
+          "hard": false,
+          "metrics": {
+            "visibility": 1.0,
+            "margin": 17,
+            "contrast": 17.28121923907159,
+            "overlap": 0.0,
+            "hierarchy": 1.1818181818181819,
+            "title_height": 13,
+            "center_occupied": 0
+          },
+          "option": [
+            17,
+            44,
+            18,
+            11,
+            [
+              243,
+              245,
+              250
+            ],
+            [
+              176,
+              22,
+              239,
+              122
+            ],
+            true
+          ]
+        }
+      ]
+    },
+    {
+      "brief": {
+        "id": "test-cover-01",
+        "target": "cover",
+        "title": "COPPER LANTERN",
+        "sub": "An original local programme",
+        "accent": [
+          37,
+          169,
+          168
+        ],
+        "font": "LiberationSerif",
+        "density": 0.5
+      },
+      "model_index": 4,
+      "oracle_index": 4,
+      "poor": {
+        "score": 0.6177908145108125,
+        "hard": false,
+        "metrics": {
+          "visibility": 0.7811659192825112,
+          "margin": 0,
+          "contrast": 2.3624466765334238,
+          "overlap": 0.32010978043912175,
+          "hierarchy": 1.0,
+          "title_height": 22,
+          "center_occupied": 0
+        }
+      },
+      "model": {
+        "score": 0.9471153846153847,
+        "hard": false,
+        "metrics": {
+          "visibility": 1.0,
+          "margin": 23,
+          "contrast": 17.28121923907159,
+          "overlap": 0.0,
+          "hierarchy": 1.1,
+          "title_height": 11,
+          "center_occupied": 0
+        }
+      },
+      "oracle": {
+        "score": 0.9471153846153847,
+        "hard": false,
+        "metrics": {
+          "visibility": 1.0,
+          "margin": 23,
+          "contrast": 17.28121923907159,
+          "overlap": 0.0,
+          "hierarchy": 1.1,
+          "title_height": 11,
+          "center_occupied": 0
+        }
+      },
+      "model_scores": [
+        0.5275593400001526,
+        0.5065954327583313,
+        0.5509470701217651,
+        0.6111698746681213,
+        0.9405317306518555,
+        0.9299599528312683,
+        0.9315271377563477,
+        0.9391137361526489
+      ],
+      "candidates": [
+        {
+          "score": 0.6177908145108125,
+          "hard": false,
+          "metrics": {
+            "visibility": 0.7811659192825112,
+            "margin": 0,
+            "contrast": 2.3624466765334238,
+            "overlap": 0.32010978043912175,
+            "hierarchy": 1.0,
+            "title_height": 22,
+            "center_occupied": 0
+          },
+          "option": [
+            -12,
+            10,
+            34,
+            25,
+            [
+              76,
+              81,
+              90
+            ],
+            [
+              42,
+              22,
+              170,
+              128
+            ],
+            false
+          ]
+        },
+        {
+          "score": 0.7716163093734072,
+          "hard": false,
+          "metrics": {
+            "visibility": 1.0,
+            "margin": 14,
+            "contrast": 2.283060873546964,
+            "overlap": 0.5298126064735945,
+            "hierarchy": 1.3333333333333333,
+            "title_height": 16,
+            "center_occupied": 0
+          },
+          "option": [
+            20,
+            14,
+            24,
+            12,
+            [
+              75,
+              78,
+              92
+            ],
+            [
+              81,
+              15,
+              216,
+              132
+            ],
+            false
+          ]
+        },
+        {
+          "score": 0.6375839939155643,
+          "hard": false,
+          "metrics": {
+            "visibility": 0.7807066741447,
+            "margin": 0,
+            "contrast": 2.630357470390499,
+            "overlap": 0.40834141610087293,
+            "hierarchy": 1.15,
+            "title_height": 23,
+            "center_occupied": 0
+          },
+          "option": [
+            -5,
+            32,
+            35,
+            22,
+            [
+              243,
+              245,
+              250
+            ],
+            [
+              110,
+              15,
+              216,
+              132
+            ],
+            false
+          ]
+        },
+        {
+          "score": 0.6143830337042702,
+          "hard": false,
+          "metrics": {
+            "visibility": 0.6981087470449172,
+            "margin": 0,
+            "contrast": 2.630357470390499,
+            "overlap": 0.5652173913043478,
+            "hierarchy": 1.0416666666666667,
+            "title_height": 25,
+            "center_occupied": 0
+          },
+          "option": [
+            6,
+            37,
+            38,
+            26,
+            [
+              243,
+              245,
+              250
+            ],
+            [
+              76,
+              15,
+              216,
+              132
+            ],
+            false
+          ]
+        },
+        {
+          "score": 0.9471153846153847,
+          "hard": false,
+          "metrics": {
+            "visibility": 1.0,
+            "margin": 23,
+            "contrast": 17.28121923907159,
+            "overlap": 0.0,
+            "hierarchy": 1.1,
+            "title_height": 11,
+            "center_occupied": 0
+          },
+          "option": [
+            23,
+            46,
+            16,
+            11,
+            [
+              243,
+              245,
+              250
+            ],
+            [
+              176,
+              22,
+              239,
+              122
+            ],
+            true
+          ]
+        },
+        {
+          "score": 0.9471153846153847,
+          "hard": false,
+          "metrics": {
+            "visibility": 1.0,
+            "margin": 17,
+            "contrast": 17.28121923907159,
+            "overlap": 0.0,
+            "hierarchy": 1.1,
+            "title_height": 11,
+            "center_occupied": 0
+          },
+          "option": [
+            17,
+            35,
+            16,
+            11,
+            [
+              243,
+              245,
+              250
+            ],
+            [
+              176,
+              22,
+              239,
+              122
+            ],
+            true
+          ]
+        },
+        {
+          "score": 0.9471153846153847,
+          "hard": false,
+          "metrics": {
+            "visibility": 1.0,
+            "margin": 17,
+            "contrast": 17.28121923907159,
+            "overlap": 0.0,
+            "hierarchy": 1.1,
+            "title_height": 11,
+            "center_occupied": 0
+          },
+          "option": [
+            17,
+            34,
+            16,
+            11,
+            [
+              243,
+              245,
+              250
+            ],
+            [
+              176,
+              22,
+              239,
+              122
+            ],
+            true
+          ]
+        },
+        {
+          "score": 0.9471153846153847,
+          "hard": false,
+          "metrics": {
+            "visibility": 1.0,
+            "margin": 20,
+            "contrast": 17.28121923907159,
+            "overlap": 0.0,
+            "hierarchy": 1.1,
+            "title_height": 11,
+            "center_occupied": 0
+          },
+          "option": [
+            20,
+            51,
+            16,
+            11,
+            [
+              243,
+              245,
+              250
+            ],
+            [
+              176,
+              22,
+              239,
+              122
+            ],
+            true
+          ]
+        }
+      ]
+    },
+    {
+      "brief": {
+        "id": "test-cover-02",
+        "target": "cover",
+        "title": "PAPER TRAIL",
+        "sub": "An original local programme",
+        "accent": [
+          227,
+          194,
+          153
+        ],
+        "font": "NotoSans",
+        "density": 1.0
+      },
+      "model_index": 4,
+      "oracle_index": 4,
+      "poor": {
+        "score": 0.6060199805753699,
+        "hard": false,
+        "metrics": {
+          "visibility": 0.7593135203013813,
+          "margin": 0,
+          "contrast": 2.3624466765334238,
+          "overlap": 0.3785405664906385,
+          "hierarchy": 0.96,
+          "title_height": 24,
+          "center_occupied": 0
+        }
+      },
+      "model": {
+        "score": 1.0,
+        "hard": true,
+        "metrics": {
+          "visibility": 1.0,
+          "margin": 19,
+          "contrast": 17.28121923907159,
+          "overlap": 0.0,
+          "hierarchy": 1.5454545454545454,
+          "title_height": 17,
+          "center_occupied": 0
+        }
+      },
+      "oracle": {
+        "score": 1.0,
+        "hard": true,
+        "metrics": {
+          "visibility": 1.0,
+          "margin": 19,
+          "contrast": 17.28121923907159,
+          "overlap": 0.0,
+          "hierarchy": 1.5454545454545454,
+          "title_height": 17,
+          "center_occupied": 0
+        }
+      },
+      "model_scores": [
+        0.569962739944458,
+        0.6057325005531311,
+        0.7049863934516907,
+        0.6157791614532471,
+        0.9830829501152039,
+        0.9585435390472412,
+        0.9752520322799683,
+        0.960129976272583
+      ],
+      "candidates": [
+        {
+          "score": 0.6060199805753699,
+          "hard": false,
+          "metrics": {
+            "visibility": 0.7593135203013813,
+            "margin": 0,
+            "contrast": 2.3624466765334238,
+            "overlap": 0.3785405664906385,
+            "hierarchy": 0.96,
+            "title_height": 24,
+            "center_occupied": 0
+          },
+          "option": [
+            -12,
+            10,
+            34,
+            25,
+            [
+              76,
+              81,
+              90
+            ],
+            [
+              42,
+              22,
+              170,
+              128
+            ],
+            false
+          ]
+        },
+        {
+          "score": 0.6665136700772195,
+          "hard": false,
+          "metrics": {
+            "visibility": 0.9716520039100685,
+            "margin": 0,
+            "contrast": 2.283060873546964,
+            "overlap": 0.3566412213740458,
+            "hierarchy": 1.5333333333333334,
+            "title_height": 23,
+            "center_occupied": 0
+          },
+          "option": [
+            -5,
+            56,
+            32,
+            15,
+            [
+              75,
+              78,
+              92
+            ],
+            [
+              128,
+              15,
+              216,
+              132
+            ],
+            false
+          ]
+        },
+        {
+          "score": 0.7356436737366349,
+          "hard": false,
+          "metrics": {
+            "visibility": 1.0,
+            "margin": 12,
+            "contrast": 1.5472569627948036,
+            "overlap": 0.7282313949984935,
+            "hierarchy": 1.5333333333333334,
+            "title_height": 23,
+            "center_occupied": 0
+          },
+          "option": [
+            12,
+            55,
+            32,
+            14,
+            [
+              243,
+              245,
+              250
+            ],
+            [
+              62,
+              15,
+              216,
+              132
+            ],
+            false
+          ]
+        },
+        {
+          "score": 0.5522234308216551,
+          "hard": false,
+          "metrics": {
+            "visibility": 0.6989473684210527,
+            "margin": 0,
+            "contrast": 1.5472569627948036,
+            "overlap": 0.6448257930317213,
+            "hierarchy": 0.92,
+            "title_height": 23,
+            "center_occupied": 0
+          },
+          "option": [
+            15,
+            13,
+            33,
+            26,
+            [
+              243,
+              245,
+              250
+            ],
+            [
+              64,
+              15,
+              216,
+              132
+            ],
+            false
+          ]
+        },
+        {
+          "score": 1.0,
+          "hard": true,
+          "metrics": {
+            "visibility": 1.0,
+            "margin": 19,
+            "contrast": 17.28121923907159,
+            "overlap": 0.0,
+            "hierarchy": 1.5454545454545454,
+            "title_height": 17,
+            "center_occupied": 0
+          },
+          "option": [
+            19,
+            45,
+            24,
+            11,
+            [
+              243,
+              245,
+              250
+            ],
+            [
+              176,
+              22,
+              239,
+              122
+            ],
+            true
+          ]
+        },
+        {
+          "score": 1.0,
+          "hard": true,
+          "metrics": {
+            "visibility": 1.0,
+            "margin": 20,
+            "contrast": 17.28121923907159,
+            "overlap": 0.0,
+            "hierarchy": 1.5454545454545454,
+            "title_height": 17,
+            "center_occupied": 0
+          },
+          "option": [
+            20,
+            28,
+            24,
+            11,
+            [
+              243,
+              245,
+              250
+            ],
+            [
+              176,
+              22,
+              239,
+              122
+            ],
+            true
+          ]
+        },
+        {
+          "score": 1.0,
+          "hard": true,
+          "metrics": {
+            "visibility": 1.0,
+            "margin": 18,
+            "contrast": 17.28121923907159,
+            "overlap": 0.0,
+            "hierarchy": 1.5454545454545454,
+            "title_height": 17,
+            "center_occupied": 0
+          },
+          "option": [
+            18,
+            42,
+            24,
+            11,
+            [
+              243,
+              245,
+              250
+            ],
+            [
+              176,
+              22,
+              239,
+              122
+            ],
+            true
+          ]
+        },
+        {
+          "score": 1.0,
+          "hard": true,
+          "metrics": {
+            "visibility": 1.0,
+            "margin": 19,
+            "contrast": 17.28121923907159,
+            "overlap": 0.0,
+            "hierarchy": 1.5454545454545454,
+            "title_height": 17,
+            "center_occupied": 0
+          },
+          "option": [
+            19,
+            36,
+            24,
+            11,
+            [
+              243,
+              245,
+              250
+            ],
+            [
+              176,
+              22,
+              239,
+              122
+            ],
+            true
+          ]
+        }
+      ]
+    },
+    {
+      "brief": {
+        "id": "test-cover-03",
+        "target": "cover",
+        "title": "THE GREEN ROOM",
+        "sub": "An original local programme",
+        "accent": [
+          240,
+          91,
+          108
+        ],
+        "font": "LiberationSerif",
+        "density": 0.0
+      },
+      "model_index": 6,
+      "oracle_index": 4,
+      "poor": {
+        "score": 0.6169710857850139,
+        "hard": false,
+        "metrics": {
+          "visibility": 0.7886716503737781,
+          "margin": 0,
+          "contrast": 2.3624466765334238,
+          "overlap": 0.3261396702230844,
+          "hierarchy": 1.0,
+          "title_height": 22,
+          "center_occupied": 0
+        }
+      },
+      "model": {
+        "score": 0.9471153846153847,
+        "hard": false,
+        "metrics": {
+          "visibility": 1.0,
+          "margin": 23,
+          "contrast": 17.28121923907159,
+          "overlap": 0.0,
+          "hierarchy": 1.1,
+          "title_height": 11,
+          "center_occupied": 0
+        }
+      },
+      "oracle": {
+        "score": 0.9471153846153847,
+        "hard": false,
+        "metrics": {
+          "visibility": 1.0,
+          "margin": 19,
+          "contrast": 17.28121923907159,
+          "overlap": 0.0,
+          "hierarchy": 1.1,
+          "title_height": 11,
+          "center_occupied": 0
+        }
+      },
+      "model_scores": [
+        0.5510343909263611,
+        0.5619168877601624,
+        0.5765361785888672,
+        0.615668535232544,
+        0.9529564380645752,
+        0.9459848403930664,
+        0.956096887588501,
+        0.9540008902549744
+      ],
+      "candidates": [
+        {
+          "score": 0.6169710857850139,
+          "hard": false,
+          "metrics": {
+            "visibility": 0.7886716503737781,
+            "margin": 0,
+            "contrast": 2.3624466765334238,
+            "overlap": 0.3261396702230844,
+            "hierarchy": 1.0,
+            "title_height": 22,
+            "center_occupied": 0
+          },
+          "option": [
+            -12,
+            10,
+            34,
+            25,
+            [
+              76,
+              81,
+              90
+            ],
+            [
+              42,
+              22,
+              170,
+              128
+            ],
+            false
+          ]
+        },
+        {
+          "score": 0.5969925202815329,
+          "hard": false,
+          "metrics": {
+            "visibility": 0.7136285221391604,
+            "margin": 0,
+            "contrast": 2.283060873546964,
+            "overlap": 0.6867755532139094,
+            "hierarchy": 1.0,
+            "title_height": 22,
+            "center_occupied": 0
+          },
+          "option": [
+            21,
+            26,
+            34,
+            24,
+            [
+              75,
+              78,
+              92
+            ],
+            [
+              57,
+              15,
+              216,
+              132
+            ],
+            false
+          ]
+        },
+        {
+          "score": 0.6582269010109748,
+          "hard": false,
+          "metrics": {
+            "visibility": 0.8805374001452433,
+            "margin": 0,
+            "contrast": 2.9997254844799346,
+            "overlap": 0.6653739612188365,
+            "hierarchy": 0.95,
+            "title_height": 19,
+            "center_occupied": 0
+          },
+          "option": [
+            11,
+            51,
+            29,
+            22,
+            [
+              243,
+              245,
+              250
+            ],
+            [
+              55,
+              15,
+              216,
+              132
+            ],
+            false
+          ]
+        },
+        {
+          "score": 0.6863650820593725,
+          "hard": false,
+          "metrics": {
+            "visibility": 0.9620743034055728,
+            "margin": 0,
+            "contrast": 2.9997254844799346,
+            "overlap": 0.39126478616924476,
+            "hierarchy": 1.125,
+            "title_height": 18,
+            "center_occupied": 0
+          },
+          "option": [
+            1,
+            6,
+            28,
+            17,
+            [
+              243,
+              245,
+              250
+            ],
+            [
+              70,
+              15,
+              216,
+              132
+            ],
+            false
+          ]
+        },
+        {
+          "score": 0.9471153846153847,
+          "hard": false,
+          "metrics": {
+            "visibility": 1.0,
+            "margin": 19,
+            "contrast": 17.28121923907159,
+            "overlap": 0.0,
+            "hierarchy": 1.1,
+            "title_height": 11,
+            "center_occupied": 0
+          },
+          "option": [
+            19,
+            33,
+            16,
+            11,
+            [
+              243,
+              245,
+              250
+            ],
+            [
+              176,
+              22,
+              239,
+              122
+            ],
+            true
+          ]
+        },
+        {
+          "score": 0.9471153846153847,
+          "hard": false,
+          "metrics": {
+            "visibility": 1.0,
+            "margin": 19,
+            "contrast": 17.28121923907159,
+            "overlap": 0.0,
+            "hierarchy": 1.1,
+            "title_height": 11,
+            "center_occupied": 0
+          },
+          "option": [
+            19,
+            47,
+            16,
+            11,
+            [
+              243,
+              245,
+              250
+            ],
+            [
+              176,
+              22,
+              239,
+              122
+            ],
+            true
+          ]
+        },
+        {
+          "score": 0.9471153846153847,
+          "hard": false,
+          "metrics": {
+            "visibility": 1.0,
+            "margin": 23,
+            "contrast": 17.28121923907159,
+            "overlap": 0.0,
+            "hierarchy": 1.1,
+            "title_height": 11,
+            "center_occupied": 0
+          },
+          "option": [
+            23,
+            30,
+            16,
+            11,
+            [
+              243,
+              245,
+              250
+            ],
+            [
+              176,
+              22,
+              239,
+              122
+            ],
+            true
+          ]
+        },
+        {
+          "score": 0.9471153846153847,
+          "hard": false,
+          "metrics": {
+            "visibility": 1.0,
+            "margin": 23,
+            "contrast": 17.28121923907159,
+            "overlap": 0.0,
+            "hierarchy": 1.1,
+            "title_height": 11,
+            "center_occupied": 0
+          },
+          "option": [
+            23,
+            35,
+            16,
+            11,
+            [
+              243,
+              245,
+              250
+            ],
+            [
+              176,
+              22,
+              239,
+              122
+            ],
+            true
+          ]
+        }
+      ]
+    },
+    {
+      "brief": {
+        "id": "test-cover-04",
+        "target": "cover",
+        "title": "WINTER ORBIT",
+        "sub": "An original local programme",
+        "accent": [
+          159,
+          205,
+          82
+        ],
+        "font": "NotoSans",
+        "density": 0.5
+      },
+      "model_index": 6,
+      "oracle_index": 4,
+      "poor": {
+        "score": 0.6067229094456628,
+        "hard": false,
+        "metrics": {
+          "visibility": 0.7593135203013813,
+          "margin": 0,
+          "contrast": 2.3624466765334238,
+          "overlap": 0.3313807531380753,
+          "hierarchy": 0.96,
+          "title_height": 24,
+          "center_occupied": 0
+        }
+      },
+      "model": {
+        "score": 0.9829020979020979,
+        "hard": false,
+        "metrics": {
+          "visibility": 1.0,
+          "margin": 16,
+          "contrast": 17.28121923907159,
+          "overlap": 0.0,
+          "hierarchy": 1.2727272727272727,
+          "title_height": 14,
+          "center_occupied": 0
+        }
+      },
+      "oracle": {
+        "score": 0.9829020979020979,
+        "hard": false,
+        "metrics": {
+          "visibility": 1.0,
+          "margin": 16,
+          "contrast": 17.28121923907159,
+          "overlap": 0.0,
+          "hierarchy": 1.2727272727272727,
+          "title_height": 14,
+          "center_occupied": 0
+        }
+      },
+      "model_scores": [
+        0.5574771165847778,
+        0.5579221844673157,
+        0.6398740410804749,
+        0.7061195969581604,
+        0.9715812802314758,
+        0.9719663858413696,
+        0.9726086854934692,
+        0.9660927057266235
+      ],
+      "candidates": [
+        {
+          "score": 0.6067229094456628,
+          "hard": false,
+          "metrics": {
+            "visibility": 0.7593135203013813,
+            "margin": 0,
+            "contrast": 2.3624466765334238,
+            "overlap": 0.3313807531380753,
+            "hierarchy": 0.96,
+            "title_height": 24,
+            "center_occupied": 0
+          },
+          "option": [
+            -12,
+            10,
+            34,
+            25,
+            [
+              76,
+              81,
+              90
+            ],
+            [
+              42,
+              22,
+              170,
+              128
+            ],
+            false
+          ]
+        },
+        {
+          "score": 0.5750630110396934,
+          "hard": false,
+          "metrics": {
+            "visibility": 0.6943620178041543,
+            "margin": 0,
+            "contrast": 2.283060873546964,
+            "overlap": 0.4221849678681196,
+            "hierarchy": 0.76,
+            "title_height": 19,
+            "center_occupied": 0
+          },
+          "option": [
+            17,
+            41,
+            26,
+            26,
+            [
+              75,
+              78,
+              92
+            ],
+            [
+              121,
+              15,
+              216,
+              132
+            ],
+            false
+          ]
+        },
+        {
+          "score": 0.5394166410193351,
+          "hard": false,
+          "metrics": {
+            "visibility": 0.7048989113530326,
+            "margin": 0,
+            "contrast": 1.6994513357435408,
+            "overlap": 0.371551724137931,
+            "hierarchy": 0.6428571428571429,
+            "title_height": 18,
+            "center_occupied": 0
+          },
+          "option": [
+            11,
+            32,
+            25,
+            27,
+            [
+              243,
+              245,
+              250
+            ],
+            [
+              128,
+              15,
+              216,
+              132
+            ],
+            false
+          ]
+        },
+        {
+          "score": 0.5460407868651631,
+          "hard": false,
+          "metrics": {
+            "visibility": 0.7258267057346169,
+            "margin": 0,
+            "contrast": 1.6994513357435408,
+            "overlap": 0.34275069854082585,
+            "hierarchy": 0.68,
+            "title_height": 17,
+            "center_occupied": 0
+          },
+          "option": [
+            11,
+            50,
+            23,
+            25,
+            [
+              243,
+              245,
+              250
+            ],
+            [
+              127,
+              15,
+              216,
+              132
+            ],
+            false
+          ]
+        },
+        {
+          "score": 0.9829020979020979,
+          "hard": false,
+          "metrics": {
+            "visibility": 1.0,
+            "margin": 16,
+            "contrast": 17.28121923907159,
+            "overlap": 0.0,
+            "hierarchy": 1.2727272727272727,
+            "title_height": 14,
+            "center_occupied": 0
+          },
+          "option": [
+            16,
+            45,
+            20,
+            11,
+            [
+              243,
+              245,
+              250
+            ],
+            [
+              176,
+              22,
+              239,
+              122
+            ],
+            true
+          ]
+        },
+        {
+          "score": 0.9829020979020979,
+          "hard": false,
+          "metrics": {
+            "visibility": 1.0,
+            "margin": 22,
+            "contrast": 17.28121923907159,
+            "overlap": 0.0,
+            "hierarchy": 1.2727272727272727,
+            "title_height": 14,
+            "center_occupied": 0
+          },
+          "option": [
+            22,
+            52,
+            20,
+            11,
+            [
+              243,
+              245,
+              250
+            ],
+            [
+              176,
+              22,
+              239,
+              122
+            ],
+            true
+          ]
+        },
+        {
+          "score": 0.9829020979020979,
+          "hard": false,
+          "metrics": {
+            "visibility": 1.0,
+            "margin": 16,
+            "contrast": 17.28121923907159,
+            "overlap": 0.0,
+            "hierarchy": 1.2727272727272727,
+            "title_height": 14,
+            "center_occupied": 0
+          },
+          "option": [
+            16,
+            47,
+            20,
+            11,
+            [
+              243,
+              245,
+              250
+            ],
+            [
+              176,
+              22,
+              239,
+              122
+            ],
+            true
+          ]
+        },
+        {
+          "score": 0.9829020979020979,
+          "hard": false,
+          "metrics": {
+            "visibility": 1.0,
+            "margin": 16,
+            "contrast": 17.28121923907159,
+            "overlap": 0.0,
+            "hierarchy": 1.2727272727272727,
+            "title_height": 14,
+            "center_occupied": 0
+          },
+          "option": [
+            16,
+            35,
+            20,
+            11,
+            [
+              243,
+              245,
+              250
+            ],
+            [
+              176,
+              22,
+              239,
+              122
+            ],
+            true
+          ]
+        }
+      ]
+    },
+    {
+      "brief": {
+        "id": "test-cover-05",
+        "target": "cover",
+        "title": "SUNSET ARCHIVE",
+        "sub": "An original local programme",
+        "accent": [
+          101,
+          131,
+          158
+        ],
+        "font": "LiberationSerif",
+        "density": 1.0
+      },
+      "model_index": 5,
+      "oracle_index": 4,
+      "poor": {
+        "score": 0.613350584018509,
+        "hard": false,
+        "metrics": {
+          "visibility": 0.8597427047379981,
+          "margin": 0,
+          "contrast": 2.0113100128266868,
+          "overlap": 0.32404692082111436,
+          "hierarchy": 1.0,
+          "title_height": 22,
+          "center_occupied": 0
+        }
+      },
+      "model": {
+        "score": 0.9471153846153847,
+        "hard": false,
+        "metrics": {
+          "visibility": 1.0,
+          "margin": 23,
+          "contrast": 17.28121923907159,
+          "overlap": 0.0,
+          "hierarchy": 1.1,
+          "title_height": 11,
+          "center_occupied": 0
+        }
+      },
+      "oracle": {
+        "score": 0.9471153846153847,
+        "hard": false,
+        "metrics": {
+          "visibility": 1.0,
+          "margin": 18,
+          "contrast": 17.28121923907159,
+          "overlap": 0.0,
+          "hierarchy": 1.1,
+          "title_height": 11,
+          "center_occupied": 0
+        }
+      },
+      "model_scores": [
+        0.5264317989349365,
+        0.6011821627616882,
+        0.5541777014732361,
+        0.6340019702911377,
+        0.936606764793396,
+        0.9456232190132141,
+        0.9437217712402344,
+        0.9395974278450012
+      ],
+      "candidates": [
+        {
+          "score": 0.613350584018509,
+          "hard": false,
+          "metrics": {
+            "visibility": 0.8597427047379981,
+            "margin": 0,
+            "contrast": 2.0113100128266868,
+            "overlap": 0.32404692082111436,
+            "hierarchy": 1.0,
+            "title_height": 22,
+            "center_occupied": 0
+          },
+          "option": [
+            -12,
+            10,
+            34,
+            25,
+            [
+              76,
+              81,
+              90
+            ],
+            [
+              42,
+              22,
+              170,
+              128
+            ],
+            false
+          ]
+        },
+        {
+          "score": 0.6262807400431686,
+          "hard": false,
+          "metrics": {
+            "visibility": 0.8029494822717289,
+            "margin": 0,
+            "contrast": 2.081246588882537,
+            "overlap": 0.8332132564841499,
+            "hierarchy": 2.75,
+            "title_height": 22,
+            "center_occupied": 0
+          },
+          "option": [
+            19,
+            31,
+            34,
+            8,
+            [
+              75,
+              78,
+              92
+            ],
+            [
+              24,
+              15,
+              216,
+              132
+            ],
+            false
+          ]
+        },
+        {
+          "score": 0.7079182055329943,
+          "hard": false,
+          "metrics": {
+            "visibility": 0.958963282937365,
+            "margin": 0,
+            "contrast": 3.63691666236004,
+            "overlap": 0.3787781350482315,
+            "hierarchy": 1.4444444444444444,
+            "title_height": 13,
+            "center_occupied": 0
+          },
+          "option": [
+            -4,
+            22,
+            20,
+            9,
+            [
+              243,
+              245,
+              250
+            ],
+            [
+              92,
+              15,
+              216,
+              132
+            ],
+            false
+          ]
+        },
+        {
+          "score": 0.6533044152499514,
+          "hard": false,
+          "metrics": {
+            "visibility": 0.7738143494122416,
+            "margin": 0,
+            "contrast": 3.63691666236004,
+            "overlap": 0.6731240804315841,
+            "hierarchy": 0.7307692307692307,
+            "title_height": 19,
+            "center_occupied": 0
+          },
+          "option": [
+            -2,
+            47,
+            29,
+            29,
+            [
+              243,
+              245,
+              250
+            ],
+            [
+              47,
+              15,
+              216,
+              132
+            ],
+            false
+          ]
+        },
+        {
+          "score": 0.9471153846153847,
+          "hard": false,
+          "metrics": {
+            "visibility": 1.0,
+            "margin": 18,
+            "contrast": 17.28121923907159,
+            "overlap": 0.0,
+            "hierarchy": 1.1,
+            "title_height": 11,
+            "center_occupied": 0
+          },
+          "option": [
+            18,
+            49,
+            17,
+            11,
+            [
+              243,
+              245,
+              250
+            ],
+            [
+              176,
+              22,
+              239,
+              122
+            ],
+            true
+          ]
+        },
+        {
+          "score": 0.9471153846153847,
+          "hard": false,
+          "metrics": {
+            "visibility": 1.0,
+            "margin": 23,
+            "contrast": 17.28121923907159,
+            "overlap": 0.0,
+            "hierarchy": 1.1,
+            "title_height": 11,
+            "center_occupied": 0
+          },
+          "option": [
+            23,
+            27,
+            17,
+            11,
+            [
+              243,
+              245,
+              250
+            ],
+            [
+              176,
+              22,
+              239,
+              122
+            ],
+            true
+          ]
+        },
+        {
+          "score": 0.9471153846153847,
+          "hard": false,
+          "metrics": {
+            "visibility": 1.0,
+            "margin": 18,
+            "contrast": 17.28121923907159,
+            "overlap": 0.0,
+            "hierarchy": 1.1,
+            "title_height": 11,
+            "center_occupied": 0
+          },
+          "option": [
+            18,
+            32,
+            17,
+            11,
+            [
+              243,
+              245,
+              250
+            ],
+            [
+              176,
+              22,
+              239,
+              122
+            ],
+            true
+          ]
+        },
+        {
+          "score": 0.9471153846153847,
+          "hard": false,
+          "metrics": {
+            "visibility": 1.0,
+            "margin": 17,
+            "contrast": 17.28121923907159,
+            "overlap": 0.0,
+            "hierarchy": 1.1,
+            "title_height": 11,
+            "center_occupied": 0
+          },
+          "option": [
+            17,
+            26,
+            17,
+            11,
+            [
+              243,
+              245,
+              250
+            ],
+            [
+              176,
+              22,
+              239,
+              122
+            ],
+            true
+          ]
+        }
+      ]
+    },
+    {
+      "brief": {
+        "id": "test-cover-06",
+        "target": "cover",
+        "title": "MIDNIGHT RADIO",
+        "sub": "An original local programme",
+        "accent": [
+          210,
+          163,
+          205
+        ],
+        "font": "NotoSans",
+        "density": 0.0
+      },
+      "model_index": 5,
+      "oracle_index": 4,
+      "poor": {
+        "score": 0.6060199805753699,
+        "hard": false,
+        "metrics": {
+          "visibility": 0.7593135203013813,
+          "margin": 0,
+          "contrast": 2.3624466765334238,
+          "overlap": 0.3371717171717172,
+          "hierarchy": 0.96,
+          "title_height": 24,
+          "center_occupied": 0
+        }
+      },
+      "model": {
+        "score": 0.953916083916084,
+        "hard": false,
+        "metrics": {
+          "visibility": 1.0,
+          "margin": 22,
+          "contrast": 17.28121923907159,
+          "overlap": 0.0,
+          "hierarchy": 1.0909090909090908,
+          "title_height": 12,
+          "center_occupied": 0
+        }
+      },
+      "oracle": {
+        "score": 0.953916083916084,
+        "hard": false,
+        "metrics": {
+          "visibility": 1.0,
+          "margin": 17,
+          "contrast": 17.28121923907159,
+          "overlap": 0.0,
+          "hierarchy": 1.0909090909090908,
+          "title_height": 12,
+          "center_occupied": 0
+        }
+      },
+      "model_scores": [
+        0.5737303495407104,
+        0.5609117746353149,
+        0.5706983804702759,
+        0.5521606206893921,
+        0.9491645097732544,
+        0.9524345397949219,
+        0.9415535926818848,
+        0.9498772025108337
+      ],
+      "candidates": [
+        {
+          "score": 0.6060199805753699,
+          "hard": false,
+          "metrics": {
+            "visibility": 0.7593135203013813,
+            "margin": 0,
+            "contrast": 2.3624466765334238,
+            "overlap": 0.3371717171717172,
+            "hierarchy": 0.96,
+            "title_height": 24,
+            "center_occupied": 0
+          },
+          "option": [
+            -12,
+            10,
+            34,
+            25,
+            [
+              76,
+              81,
+              90
+            ],
+            [
+              42,
+              22,
+              170,
+              128
+            ],
+            false
+          ]
+        },
+        {
+          "score": 0.649837561244798,
+          "hard": false,
+          "metrics": {
+            "visibility": 0.983132530120482,
+            "margin": 0,
+            "contrast": 2.283060873546964,
+            "overlap": 0.38078902229845624,
+            "hierarchy": 1.1538461538461537,
+            "title_height": 15,
+            "center_occupied": 0
+          },
+          "option": [
+            -3,
+            88,
+            22,
+            13,
+            [
+              75,
+              78,
+              92
+            ],
+            [
+              112,
+              15,
+              216,
+              132
+            ],
+            false
+          ]
+        },
+        {
+          "score": 0.515275396881734,
+          "hard": false,
+          "metrics": {
+            "visibility": 0.7033865317244063,
+            "margin": 0,
+            "contrast": 1.9524177707124912,
+            "overlap": 0.6749740394600208,
+            "hierarchy": 0.4642857142857143,
+            "title_height": 13,
+            "center_occupied": 0
+          },
+          "option": [
+            12,
+            31,
+            17,
+            27,
+            [
+              243,
+              245,
+              250
+            ],
+            [
+              58,
+              15,
+              216,
+              132
+            ],
+            false
+          ]
+        },
+        {
+          "score": 0.5701376801728735,
+          "hard": false,
+          "metrics": {
+            "visibility": 0.6884272997032641,
+            "margin": 0,
+            "contrast": 1.9524177707124912,
+            "overlap": 0.674347158218126,
+            "hierarchy": 0.92,
+            "title_height": 23,
+            "center_occupied": 0
+          },
+          "option": [
+            20,
+            21,
+            32,
+            26,
+            [
+              243,
+              245,
+              250
+            ],
+            [
+              57,
+              15,
+              216,
+              132
+            ],
+            false
+          ]
+        },
+        {
+          "score": 0.953916083916084,
+          "hard": false,
+          "metrics": {
+            "visibility": 1.0,
+            "margin": 17,
+            "contrast": 17.28121923907159,
+            "overlap": 0.0,
+            "hierarchy": 1.0909090909090908,
+            "title_height": 12,
+            "center_occupied": 0
+          },
+          "option": [
+            17,
+            48,
+            16,
+            11,
+            [
+              243,
+              245,
+              250
+            ],
+            [
+              176,
+              22,
+              239,
+              122
+            ],
+            true
+          ]
+        },
+        {
+          "score": 0.953916083916084,
+          "hard": false,
+          "metrics": {
+            "visibility": 1.0,
+            "margin": 22,
+            "contrast": 17.28121923907159,
+            "overlap": 0.0,
+            "hierarchy": 1.0909090909090908,
+            "title_height": 12,
+            "center_occupied": 0
+          },
+          "option": [
+            22,
+            46,
+            16,
+            11,
+            [
+              243,
+              245,
+              250
+            ],
+            [
+              176,
+              22,
+              239,
+              122
+            ],
+            true
+          ]
+        },
+        {
+          "score": 0.953916083916084,
+          "hard": false,
+          "metrics": {
+            "visibility": 1.0,
+            "margin": 17,
+            "contrast": 17.28121923907159,
+            "overlap": 0.0,
+            "hierarchy": 1.0909090909090908,
+            "title_height": 12,
+            "center_occupied": 0
+          },
+          "option": [
+            17,
+            51,
+            16,
+            11,
+            [
+              243,
+              245,
+              250
+            ],
+            [
+              176,
+              22,
+              239,
+              122
+            ],
+            true
+          ]
+        },
+        {
+          "score": 0.953916083916084,
+          "hard": false,
+          "metrics": {
+            "visibility": 1.0,
+            "margin": 23,
+            "contrast": 17.28121923907159,
+            "overlap": 0.0,
+            "hierarchy": 1.0909090909090908,
+            "title_height": 12,
+            "center_occupied": 0
+          },
+          "option": [
+            23,
+            43,
+            16,
+            11,
+            [
+              243,
+              245,
+              250
+            ],
+            [
+              176,
+              22,
+              239,
+              122
+            ],
+            true
+          ]
+        }
+      ]
+    },
+    {
+      "brief": {
+        "id": "test-cover-07",
+        "target": "cover",
+        "title": "RIVER STUDIO",
+        "sub": "An original local programme",
+        "accent": [
+          254,
+          225,
+          112
+        ],
+        "font": "LiberationSerif",
+        "density": 0.5
+      },
+      "model_index": 4,
+      "oracle_index": 4,
+      "poor": {
+        "score": 0.6321127088570018,
+        "hard": false,
+        "metrics": {
+          "visibility": 0.8769068911099421,
+          "margin": 0,
+          "contrast": 2.3624466765334238,
+          "overlap": 0.32819722650231126,
+          "hierarchy": 1.0,
+          "title_height": 22,
+          "center_occupied": 0
+        }
+      },
+      "model": {
+        "score": 0.9775,
+        "hard": false,
+        "metrics": {
+          "visibility": 1.0,
+          "margin": 19,
+          "contrast": 17.28121923907159,
+          "overlap": 0.0,
+          "hierarchy": 1.3,
+          "title_height": 13,
+          "center_occupied": 0
+        }
+      },
+      "oracle": {
+        "score": 0.9775,
+        "hard": false,
+        "metrics": {
+          "visibility": 1.0,
+          "margin": 19,
+          "contrast": 17.28121923907159,
+          "overlap": 0.0,
+          "hierarchy": 1.3,
+          "title_height": 13,
+          "center_occupied": 0
+        }
+      },
+      "model_scores": [
+        0.5442646741867065,
+        0.5564302206039429,
+        0.6861797571182251,
+        0.5689471960067749,
+        0.9540371298789978,
+        0.9509027004241943,
+        0.9428342580795288,
+        0.9500234127044678
+      ],
+      "candidates": [
+        {
+          "score": 0.6321127088570018,
+          "hard": false,
+          "metrics": {
+            "visibility": 0.8769068911099421,
+            "margin": 0,
+            "contrast": 2.3624466765334238,
+            "overlap": 0.32819722650231126,
+            "hierarchy": 1.0,
+            "title_height": 22,
+            "center_occupied": 0
+          },
+          "option": [
+            -12,
+            10,
+            34,
+            25,
+            [
+              76,
+              81,
+              90
+            ],
+            [
+              42,
+              22,
+              170,
+              128
+            ],
+            false
+          ]
+        },
+        {
+          "score": 0.5328792516334592,
+          "hard": false,
+          "metrics": {
+            "visibility": 0.6961189099917423,
+            "margin": 0,
+            "contrast": 2.283060873546964,
+            "overlap": 0.7272376543209876,
+            "hierarchy": 0.5,
+            "title_height": 13,
+            "center_occupied": 0
+          },
+          "option": [
+            21,
+            53,
+            20,
+            29,
+            [
+              75,
+              78,
+              92
+            ],
+            [
+              58,
+              15,
+              216,
+              132
+            ],
+            false
+          ]
+        },
+        {
+          "score": 0.5516926272066459,
+          "hard": false,
+          "metrics": {
+            "visibility": 0.6822429906542056,
+            "margin": 0,
+            "contrast": 1.0,
+            "overlap": 0.5282753775904461,
+            "hierarchy": 6.0,
+            "title_height": 24,
+            "center_occupied": 0
+          },
+          "option": [
+            21,
+            99,
+            36,
+            7,
+            [
+              243,
+              245,
+              250
+            ],
+            [
+              72,
+              15,
+              216,
+              132
+            ],
+            false
+          ]
+        },
+        {
+          "score": 0.5512893855991648,
+          "hard": false,
+          "metrics": {
+            "visibility": 0.6719260065288357,
+            "margin": 0,
+            "contrast": 1.1870797932875887,
+            "overlap": 0.4775697633345108,
+            "hierarchy": 1.2,
+            "title_height": 18,
+            "center_occupied": 0
+          },
+          "option": [
+            3,
+            97,
+            27,
+            24,
+            [
+              243,
+              245,
+              250
+            ],
+            [
+              53,
+              15,
+              216,
+              132
+            ],
+            false
+          ]
+        },
+        {
+          "score": 0.9775,
+          "hard": false,
+          "metrics": {
+            "visibility": 1.0,
+            "margin": 19,
+            "contrast": 17.28121923907159,
+            "overlap": 0.0,
+            "hierarchy": 1.3,
+            "title_height": 13,
+            "center_occupied": 0
+          },
+          "option": [
+            19,
+            50,
+            20,
+            11,
+            [
+              243,
+              245,
+              250
+            ],
+            [
+              176,
+              22,
+              239,
+              122
+            ],
+            true
+          ]
+        },
+        {
+          "score": 0.9775,
+          "hard": false,
+          "metrics": {
+            "visibility": 1.0,
+            "margin": 20,
+            "contrast": 17.28121923907159,
+            "overlap": 0.0,
+            "hierarchy": 1.3,
+            "title_height": 13,
+            "center_occupied": 0
+          },
+          "option": [
+            20,
+            30,
+            20,
+            11,
+            [
+              243,
+              245,
+              250
+            ],
+            [
+              176,
+              22,
+              239,
+              122
+            ],
+            true
+          ]
+        },
+        {
+          "score": 0.9775,
+          "hard": false,
+          "metrics": {
+            "visibility": 1.0,
+            "margin": 18,
+            "contrast": 17.28121923907159,
+            "overlap": 0.0,
+            "hierarchy": 1.3,
+            "title_height": 13,
+            "center_occupied": 0
+          },
+          "option": [
+            18,
+            35,
+            20,
+            11,
+            [
+              243,
+              245,
+              250
+            ],
+            [
+              176,
+              22,
+              239,
+              122
+            ],
+            true
+          ]
+        },
+        {
+          "score": 0.9775,
+          "hard": false,
+          "metrics": {
+            "visibility": 1.0,
+            "margin": 23,
+            "contrast": 17.28121923907159,
+            "overlap": 0.0,
+            "hierarchy": 1.3,
+            "title_height": 13,
+            "center_occupied": 0
+          },
+          "option": [
+            23,
+            36,
+            20,
+            11,
+            [
+              243,
+              245,
+              250
+            ],
+            [
+              176,
+              22,
+              239,
+              122
+            ],
+            true
+          ]
+        }
+      ]
+    },
+    {
+      "brief": {
+        "id": "test-logo-00",
+        "target": "logo",
+        "title": "CLOUD GARDEN",
+        "sub": "An original local programme",
+        "accent": [
+          236,
+          126,
+          42
+        ],
+        "font": "NotoSans",
+        "density": 0.0
+      },
+      "model_index": 7,
+      "oracle_index": 4,
+      "poor": {
+        "score": 0.5919860882299104,
+        "hard": false,
+        "metrics": {
+          "visibility": 0.9060955518945635,
+          "margin": 0,
+          "contrast": 1.0,
+          "overlap": 0.5006608511763151,
+          "hierarchy": 2,
+          "title_height": 71,
+          "center_occupied": 0
+        }
+      },
+      "model": {
+        "score": 1.0,
+        "hard": true,
+        "metrics": {
+          "visibility": 1.0,
+          "margin": 66,
+          "contrast": 17.596257950323945,
+          "overlap": 0.0,
+          "hierarchy": 2,
+          "title_height": 34,
+          "center_occupied": 0
+        }
+      },
+      "oracle": {
+        "score": 1.0,
+        "hard": true,
+        "metrics": {
+          "visibility": 1.0,
+          "margin": 62,
+          "contrast": 17.596257950323945,
+          "overlap": 0.0,
+          "hierarchy": 2,
+          "title_height": 42,
+          "center_occupied": 0
+        }
+      },
+      "model_scores": [
+        0.6582334637641907,
+        0.7940335273742676,
+        0.8962438106536865,
+        0.7293136119842529,
+        1.0093384981155396,
+        1.0115609169006348,
+        1.0068997144699097,
+        1.0133552551269531
+      ],
+      "candidates": [
+        {
+          "score": 0.5919860882299104,
+          "hard": false,
+          "metrics": {
+            "visibility": 0.9060955518945635,
+            "margin": 0,
+            "contrast": 1.0,
+            "overlap": 0.5006608511763151,
+            "hierarchy": 2,
+            "title_height": 71,
+            "center_occupied": 0
+          },
+          "option": [
+            -15,
+            8,
+            97,
+            0,
+            [
+              40,
+              44,
+              50
+            ],
+            [
+              45,
+              12,
+              152,
+              150
+            ],
+            false
+          ]
+        },
+        {
+          "score": 0.7478418707604119,
+          "hard": false,
+          "metrics": {
+            "visibility": 1.0,
+            "margin": 33,
+            "contrast": 1.7967655382811512,
+            "overlap": 0.6235805750181204,
+            "hierarchy": 2,
+            "title_height": 71,
+            "center_occupied": 0
+          },
+          "option": [
+            38,
+            61,
+            96,
+            0,
+            [
+              58,
+              64,
+              70
+            ],
+            [
+              35,
+              22,
+              155,
+              122
+            ],
+            false
+          ]
+        },
+        {
+          "score": 0.7755555555555556,
+          "hard": false,
+          "metrics": {
+            "visibility": 1.0,
+            "margin": 14,
+            "contrast": 1.0,
+            "overlap": 0.0,
+            "hierarchy": 2,
+            "title_height": 15,
+            "center_occupied": 0
+          },
+          "option": [
+            13,
+            114,
+            22,
+            0,
+            [
+              246,
+              247,
+              250
+            ],
+            [
+              35,
+              22,
+              155,
+              122
+            ],
+            false
+          ]
+        },
+        {
+          "score": 0.6483033033033032,
+          "hard": false,
+          "metrics": {
+            "visibility": 0.7004504504504504,
+            "margin": 0,
+            "contrast": 1.0,
+            "overlap": 0.0,
+            "hierarchy": 2,
+            "title_height": 21,
+            "center_occupied": 0
+          },
+          "option": [
+            -11,
+            37,
+            29,
+            0,
+            [
+              246,
+              247,
+              250
+            ],
+            [
+              35,
+              22,
+              155,
+              122
+            ],
+            false
+          ]
+        },
+        {
+          "score": 1.0,
+          "hard": true,
+          "metrics": {
+            "visibility": 1.0,
+            "margin": 62,
+            "contrast": 17.596257950323945,
+            "overlap": 0.0,
+            "hierarchy": 2,
+            "title_height": 42,
+            "center_occupied": 0
+          },
+          "option": [
+            96,
+            96,
+            55,
+            0,
+            [
+              246,
+              247,
+              250
+            ],
+            [
+              86,
+              23,
+              106,
+              43
+            ],
+            true
+          ]
+        },
+        {
+          "score": 1.0,
+          "hard": true,
+          "metrics": {
+            "visibility": 1.0,
+            "margin": 66,
+            "contrast": 17.596257950323945,
+            "overlap": 0.0,
+            "hierarchy": 2,
+            "title_height": 36,
+            "center_occupied": 0
+          },
+          "option": [
+            96,
+            96,
+            48,
+            0,
+            [
+              246,
+              247,
+              250
+            ],
+            [
+              86,
+              23,
+              106,
+              43
+            ],
+            true
+          ]
+        },
+        {
+          "score": 1.0,
+          "hard": true,
+          "metrics": {
+            "visibility": 1.0,
+            "margin": 59,
+            "contrast": 17.596257950323945,
+            "overlap": 0.0,
+            "hierarchy": 2,
+            "title_height": 44,
+            "center_occupied": 0
+          },
+          "option": [
+            96,
+            96,
+            60,
+            0,
+            [
+              246,
+              247,
+              250
+            ],
+            [
+              86,
+              23,
+              106,
+              43
+            ],
+            true
+          ]
+        },
+        {
+          "score": 1.0,
+          "hard": true,
+          "metrics": {
+            "visibility": 1.0,
+            "margin": 66,
+            "contrast": 17.596257950323945,
+            "overlap": 0.0,
+            "hierarchy": 2,
+            "title_height": 34,
+            "center_occupied": 0
+          },
+          "option": [
+            96,
+            96,
+            47,
+            0,
+            [
+              246,
+              247,
+              250
+            ],
+            [
+              86,
+              23,
+              106,
+              43
+            ],
+            true
+          ]
+        }
+      ]
+    },
+    {
+      "brief": {
+        "id": "test-logo-01",
+        "target": "logo",
+        "title": "COPPER LANTERN",
+        "sub": "An original local programme",
+        "accent": [
+          37,
+          169,
+          168
+        ],
+        "font": "LiberationSerif",
+        "density": 0.5
+      },
+      "model_index": 6,
+      "oracle_index": 4,
+      "poor": {
+        "score": 0.583835484349503,
+        "hard": false,
+        "metrics": {
+          "visibility": 0.8608144192256342,
+          "margin": 0,
+          "contrast": 1.0,
+          "overlap": 0.4555908009516257,
+          "hierarchy": 2,
+          "title_height": 66,
+          "center_occupied": 0
+        }
+      },
+      "model": {
+        "score": 1.0,
+        "hard": true,
+        "metrics": {
+          "visibility": 1.0,
+          "margin": 57,
+          "contrast": 17.596257950323945,
+          "overlap": 0.0,
+          "hierarchy": 2,
+          "title_height": 41,
+          "center_occupied": 0
+        }
+      },
+      "oracle": {
+        "score": 1.0,
+        "hard": true,
+        "metrics": {
+          "visibility": 1.0,
+          "margin": 59,
+          "contrast": 17.596257950323945,
+          "overlap": 0.0,
+          "hierarchy": 2,
+          "title_height": 39,
+          "center_occupied": 0
+        }
+      },
+      "model_scores": [
+        0.5364474058151245,
+        0.7185015678405762,
+        0.6435345411300659,
+        0.7038370370864868,
+        0.9480025768280029,
+        0.9502750635147095,
+        0.9581649303436279,
+        0.9342739582061768
+      ],
+      "candidates": [
+        {
+          "score": 0.583835484349503,
+          "hard": false,
+          "metrics": {
+            "visibility": 0.8608144192256342,
+            "margin": 0,
+            "contrast": 1.0,
+            "overlap": 0.4555908009516257,
+            "hierarchy": 2,
+            "title_height": 66,
+            "center_occupied": 0
+          },
+          "option": [
+            -15,
+            8,
+            97,
+            0,
+            [
+              40,
+              44,
+              50
+            ],
+            [
+              45,
+              12,
+              152,
+              150
+            ],
+            false
+          ]
+        },
+        {
+          "score": 0.7478418707604119,
+          "hard": false,
+          "metrics": {
+            "visibility": 1.0,
+            "margin": 28,
+            "contrast": 1.7967655382811512,
+            "overlap": 0.811411149825784,
+            "hierarchy": 2,
+            "title_height": 58,
+            "center_occupied": 0
+          },
+          "option": [
+            27,
+            28,
+            86,
+            0,
+            [
+              58,
+              64,
+              70
+            ],
+            [
+              35,
+              22,
+              155,
+              122
+            ],
+            false
+          ]
+        },
+        {
+          "score": 0.7263888888888889,
+          "hard": false,
+          "metrics": {
+            "visibility": 1.0,
+            "margin": 3,
+            "contrast": 1.0,
+            "overlap": 0.0,
+            "hierarchy": 2,
+            "title_height": 18,
+            "center_occupied": 0
+          },
+          "option": [
+            2,
+            126,
+            27,
+            0,
+            [
+              246,
+              247,
+              250
+            ],
+            [
+              35,
+              22,
+              155,
+              122
+            ],
+            false
+          ]
+        },
+        {
+          "score": 0.7242728944353333,
+          "hard": false,
+          "metrics": {
+            "visibility": 1.0,
+            "margin": 44,
+            "contrast": 2.6783092043590884,
+            "overlap": 1.0,
+            "hierarchy": 2,
+            "title_height": 12,
+            "center_occupied": 0
+          },
+          "option": [
+            44,
+            62,
+            18,
+            0,
+            [
+              246,
+              247,
+              250
+            ],
+            [
+              35,
+              22,
+              155,
+              122
+            ],
+            false
+          ]
+        },
+        {
+          "score": 1.0,
+          "hard": true,
+          "metrics": {
+            "visibility": 1.0,
+            "margin": 59,
+            "contrast": 17.596257950323945,
+            "overlap": 0.0,
+            "hierarchy": 2,
+            "title_height": 39,
+            "center_occupied": 0
+          },
+          "option": [
+            96,
+            96,
+            56,
+            0,
+            [
+              246,
+              247,
+              250
+            ],
+            [
+              86,
+              23,
+              106,
+              43
+            ],
+            true
+          ]
+        },
+        {
+          "score": 1.0,
+          "hard": true,
+          "metrics": {
+            "visibility": 1.0,
+            "margin": 58,
+            "contrast": 17.596257950323945,
+            "overlap": 0.0,
+            "hierarchy": 2,
+            "title_height": 39,
+            "center_occupied": 0
+          },
+          "option": [
+            96,
+            96,
+            57,
+            0,
+            [
+              246,
+              247,
+              250
+            ],
+            [
+              86,
+              23,
+              106,
+              43
+            ],
+            true
+          ]
+        },
+        {
+          "score": 1.0,
+          "hard": true,
+          "metrics": {
+            "visibility": 1.0,
+            "margin": 57,
+            "contrast": 17.596257950323945,
+            "overlap": 0.0,
+            "hierarchy": 2,
+            "title_height": 41,
+            "center_occupied": 0
+          },
+          "option": [
+            96,
+            96,
+            59,
+            0,
+            [
+              246,
+              247,
+              250
+            ],
+            [
+              86,
+              23,
+              106,
+              43
+            ],
+            true
+          ]
+        },
+        {
+          "score": 1.0,
+          "hard": true,
+          "metrics": {
+            "visibility": 1.0,
+            "margin": 62,
+            "contrast": 17.596257950323945,
+            "overlap": 0.0,
+            "hierarchy": 2,
+            "title_height": 35,
+            "center_occupied": 0
+          },
+          "option": [
+            96,
+            96,
+            51,
+            0,
+            [
+              246,
+              247,
+              250
+            ],
+            [
+              86,
+              23,
+              106,
+              43
+            ],
+            true
+          ]
+        }
+      ]
+    },
+    {
+      "brief": {
+        "id": "test-logo-02",
+        "target": "logo",
+        "title": "PAPER TRAIL",
+        "sub": "An original local programme",
+        "accent": [
+          227,
+          194,
+          153
+        ],
+        "font": "NotoSans",
+        "density": 1.0
+      },
+      "model_index": 6,
+      "oracle_index": 4,
+      "poor": {
+        "score": 0.5854131377595059,
+        "hard": false,
+        "metrics": {
+          "visibility": 0.8672347443650358,
+          "margin": 0,
+          "contrast": 1.0,
+          "overlap": 0.3321611253196931,
+          "hierarchy": 2,
+          "title_height": 69,
+          "center_occupied": 0
+        }
+      },
+      "model": {
+        "score": 1.0,
+        "hard": true,
+        "metrics": {
+          "visibility": 1.0,
+          "margin": 60,
+          "contrast": 17.596257950323945,
+          "overlap": 0.0,
+          "hierarchy": 2,
+          "title_height": 42,
+          "center_occupied": 0
+        }
+      },
+      "oracle": {
+        "score": 1.0,
+        "hard": true,
+        "metrics": {
+          "visibility": 1.0,
+          "margin": 57,
+          "contrast": 17.596257950323945,
+          "overlap": 0.0,
+          "hierarchy": 2,
+          "title_height": 46,
+          "center_occupied": 0
+        }
+      },
+      "model_scores": [
+        0.5495691299438477,
+        0.7124958038330078,
+        0.7824041843414307,
+        0.7741572856903076,
+        1.1802170276641846,
+        1.1536152362823486,
+        1.183083415031433,
+        1.1755666732788086
+      ],
+      "candidates": [
+        {
+          "score": 0.5854131377595059,
+          "hard": false,
+          "metrics": {
+            "visibility": 0.8672347443650358,
+            "margin": 0,
+            "contrast": 1.0,
+            "overlap": 0.3321611253196931,
+            "hierarchy": 2,
+            "title_height": 69,
+            "center_occupied": 0
+          },
+          "option": [
+            -15,
+            8,
+            97,
+            0,
+            [
+              40,
+              44,
+              50
+            ],
+            [
+              45,
+              12,
+              152,
+              150
+            ],
+            false
+          ]
+        },
+        {
+          "score": 0.7201697349523437,
+          "hard": false,
+          "metrics": {
+            "visibility": 1.0,
+            "margin": 14,
+            "contrast": 1.0,
+            "overlap": 0.3019976498237368,
+            "hierarchy": 2,
+            "title_height": 33,
+            "center_occupied": 0
+          },
+          "option": [
+            10,
+            31,
+            46,
+            0,
+            [
+              58,
+              64,
+              70
+            ],
+            [
+              35,
+              22,
+              155,
+              122
+            ],
+            false
+          ]
+        },
+        {
+          "score": 0.7948004448110491,
+          "hard": false,
+          "metrics": {
+            "visibility": 1.0,
+            "margin": 21,
+            "contrast": 1.5754636438623657,
+            "overlap": 0.0,
+            "hierarchy": 2,
+            "title_height": 13,
+            "center_occupied": 0
+          },
+          "option": [
+            20,
+            35,
+            17,
+            0,
+            [
+              246,
+              247,
+              250
+            ],
+            [
+              35,
+              22,
+              155,
+              122
+            ],
+            false
+          ]
+        },
+        {
+          "score": 0.7370226670332712,
+          "hard": false,
+          "metrics": {
+            "visibility": 1.0,
+            "margin": 25,
+            "contrast": 1.5754636438623657,
+            "overlap": 0.4451988360814743,
+            "hierarchy": 2,
+            "title_height": 36,
+            "center_occupied": 0
+          },
+          "option": [
+            21,
+            29,
+            51,
+            0,
+            [
+              246,
+              247,
+              250
+            ],
+            [
+              35,
+              22,
+              155,
+              122
+            ],
+            false
+          ]
+        },
+        {
+          "score": 1.0,
+          "hard": true,
+          "metrics": {
+            "visibility": 1.0,
+            "margin": 57,
+            "contrast": 17.596257950323945,
+            "overlap": 0.0,
+            "hierarchy": 2,
+            "title_height": 46,
+            "center_occupied": 0
+          },
+          "option": [
+            96,
+            96,
+            65,
+            0,
+            [
+              246,
+              247,
+              250
+            ],
+            [
+              86,
+              23,
+              106,
+              43
+            ],
+            true
+          ]
+        },
+        {
+          "score": 1.0,
+          "hard": true,
+          "metrics": {
+            "visibility": 1.0,
+            "margin": 69,
+            "contrast": 17.596257950323945,
+            "overlap": 0.0,
+            "hierarchy": 2,
+            "title_height": 33,
+            "center_occupied": 0
+          },
+          "option": [
+            96,
+            96,
+            46,
+            0,
+            [
+              246,
+              247,
+              250
+            ],
+            [
+              86,
+              23,
+              106,
+              43
+            ],
+            true
+          ]
+        },
+        {
+          "score": 1.0,
+          "hard": true,
+          "metrics": {
+            "visibility": 1.0,
+            "margin": 60,
+            "contrast": 17.596257950323945,
+            "overlap": 0.0,
+            "hierarchy": 2,
+            "title_height": 42,
+            "center_occupied": 0
+          },
+          "option": [
+            96,
+            96,
+            60,
+            0,
+            [
+              246,
+              247,
+              250
+            ],
+            [
+              86,
+              23,
+              106,
+              43
+            ],
+            true
+          ]
+        },
+        {
+          "score": 1.0,
+          "hard": true,
+          "metrics": {
+            "visibility": 1.0,
+            "margin": 65,
+            "contrast": 17.596257950323945,
+            "overlap": 0.0,
+            "hierarchy": 2,
+            "title_height": 39,
+            "center_occupied": 0
+          },
+          "option": [
+            96,
+            96,
+            53,
+            0,
+            [
+              246,
+              247,
+              250
+            ],
+            [
+              86,
+              23,
+              106,
+              43
+            ],
+            true
+          ]
+        }
+      ]
+    },
+    {
+      "brief": {
+        "id": "test-logo-03",
+        "target": "logo",
+        "title": "THE GREEN ROOM",
+        "sub": "An original local programme",
+        "accent": [
+          240,
+          91,
+          108
+        ],
+        "font": "LiberationSerif",
+        "density": 0.0
+      },
+      "model_index": 7,
+      "oracle_index": 4,
+      "poor": {
+        "score": 0.6006267641775725,
+        "hard": false,
+        "metrics": {
+          "visibility": 0.9540993071593533,
+          "margin": 0,
+          "contrast": 1.0,
+          "overlap": 0.44242610837438423,
+          "hierarchy": 2,
+          "title_height": 66,
+          "center_occupied": 0
+        }
+      },
+      "model": {
+        "score": 1.0,
+        "hard": true,
+        "metrics": {
+          "visibility": 1.0,
+          "margin": 57,
+          "contrast": 17.596257950323945,
+          "overlap": 0.0,
+          "hierarchy": 2,
+          "title_height": 37,
+          "center_occupied": 0
+        }
+      },
+      "oracle": {
+        "score": 1.0,
+        "hard": true,
+        "metrics": {
+          "visibility": 1.0,
+          "margin": 60,
+          "contrast": 17.596257950323945,
+          "overlap": 0.0,
+          "hierarchy": 2,
+          "title_height": 32,
+          "center_occupied": 0
+        }
+      },
+      "model_scores": [
+        0.5808122158050537,
+        0.7666885852813721,
+        0.8102508783340454,
+        0.7865918278694153,
+        0.9784413576126099,
+        0.9784413576126099,
+        0.9782261848449707,
+        0.9791235327720642
+      ],
+      "candidates": [
+        {
+          "score": 0.6006267641775725,
+          "hard": false,
+          "metrics": {
+            "visibility": 0.9540993071593533,
+            "margin": 0,
+            "contrast": 1.0,
+            "overlap": 0.44242610837438423,
+            "hierarchy": 2,
+            "title_height": 66,
+            "center_occupied": 0
+          },
+          "option": [
+            -15,
+            8,
+            97,
+            0,
+            [
+              40,
+              44,
+              50
+            ],
+            [
+              45,
+              12,
+              152,
+              150
+            ],
+            false
+          ]
+        },
+        {
+          "score": 0.8288888888888889,
+          "hard": false,
+          "metrics": {
+            "visibility": 1.0,
+            "margin": 11,
+            "contrast": 1.0,
+            "overlap": 0.0,
+            "hierarchy": 2,
+            "title_height": 29,
+            "center_occupied": 0
+          },
+          "option": [
+            11,
+            142,
+            45,
+            0,
+            [
+              58,
+              64,
+              70
+            ],
+            [
+              35,
+              22,
+              155,
+              122
+            ],
+            false
+          ]
+        },
+        {
+          "score": 0.8093267522706619,
+          "hard": false,
+          "metrics": {
+            "visibility": 1.0,
+            "margin": 41,
+            "contrast": 3.0544108418999,
+            "overlap": 0.9165487977369166,
+            "hierarchy": 2,
+            "title_height": 28,
+            "center_occupied": 0
+          },
+          "option": [
+            41,
+            88,
+            43,
+            0,
+            [
+              246,
+              247,
+              250
+            ],
+            [
+              35,
+              22,
+              155,
+              122
+            ],
+            false
+          ]
+        },
+        {
+          "score": 0.8093267522706619,
+          "hard": false,
+          "metrics": {
+            "visibility": 1.0,
+            "margin": 34,
+            "contrast": 3.0544108418999,
+            "overlap": 0.8972520908004779,
+            "hierarchy": 2,
+            "title_height": 31,
+            "center_occupied": 0
+          },
+          "option": [
+            36,
+            34,
+            47,
+            0,
+            [
+              246,
+              247,
+              250
+            ],
+            [
+              35,
+              22,
+              155,
+              122
+            ],
+            false
+          ]
+        },
+        {
+          "score": 1.0,
+          "hard": true,
+          "metrics": {
+            "visibility": 1.0,
+            "margin": 60,
+            "contrast": 17.596257950323945,
+            "overlap": 0.0,
+            "hierarchy": 2,
+            "title_height": 32,
+            "center_occupied": 0
+          },
+          "option": [
+            96,
+            96,
+            49,
+            0,
+            [
+              246,
+              247,
+              250
+            ],
+            [
+              86,
+              23,
+              106,
+              43
+            ],
+            true
+          ]
+        },
+        {
+          "score": 1.0,
+          "hard": true,
+          "metrics": {
+            "visibility": 1.0,
+            "margin": 60,
+            "contrast": 17.596257950323945,
+            "overlap": 0.0,
+            "hierarchy": 2,
+            "title_height": 32,
+            "center_occupied": 0
+          },
+          "option": [
+            96,
+            96,
+            49,
+            0,
+            [
+              246,
+              247,
+              250
+            ],
+            [
+              86,
+              23,
+              106,
+              43
+            ],
+            true
+          ]
+        },
+        {
+          "score": 1.0,
+          "hard": true,
+          "metrics": {
+            "visibility": 1.0,
+            "margin": 54,
+            "contrast": 17.596257950323945,
+            "overlap": 0.0,
+            "hierarchy": 2,
+            "title_height": 41,
+            "center_occupied": 0
+          },
+          "option": [
+            96,
+            96,
+            59,
+            0,
+            [
+              246,
+              247,
+              250
+            ],
+            [
+              86,
+              23,
+              106,
+              43
+            ],
+            true
+          ]
+        },
+        {
+          "score": 1.0,
+          "hard": true,
+          "metrics": {
+            "visibility": 1.0,
+            "margin": 57,
+            "contrast": 17.596257950323945,
+            "overlap": 0.0,
+            "hierarchy": 2,
+            "title_height": 37,
+            "center_occupied": 0
+          },
+          "option": [
+            96,
+            96,
+            53,
+            0,
+            [
+              246,
+              247,
+              250
+            ],
+            [
+              86,
+              23,
+              106,
+              43
+            ],
+            true
+          ]
+        }
+      ]
+    },
+    {
+      "brief": {
+        "id": "test-logo-04",
+        "target": "logo",
+        "title": "WINTER ORBIT",
+        "sub": "An original local programme",
+        "accent": [
+          159,
+          205,
+          82
+        ],
+        "font": "NotoSans",
+        "density": 0.5
+      },
+      "model_index": 4,
+      "oracle_index": 4,
+      "poor": {
+        "score": 0.5952223824016232,
+        "hard": false,
+        "metrics": {
+          "visibility": 0.9240749639596348,
+          "margin": 0,
+          "contrast": 1.0,
+          "overlap": 0.49964601769911504,
+          "hierarchy": 2,
+          "title_height": 71,
+          "center_occupied": 0
+        }
+      },
+      "model": {
+        "score": 1.0,
+        "hard": true,
+        "metrics": {
+          "visibility": 1.0,
+          "margin": 50,
+          "contrast": 17.596257950323945,
+          "overlap": 0.0,
+          "hierarchy": 2,
+          "title_height": 39,
+          "center_occupied": 0
+        }
+      },
+      "oracle": {
+        "score": 1.0,
+        "hard": true,
+        "metrics": {
+          "visibility": 1.0,
+          "margin": 50,
+          "contrast": 17.596257950323945,
+          "overlap": 0.0,
+          "hierarchy": 2,
+          "title_height": 39,
+          "center_occupied": 0
+        }
+      },
+      "model_scores": [
+        0.43233761191368103,
+        0.6399993896484375,
+        0.6293955445289612,
+        0.6305822134017944,
+        0.9689438343048096,
+        0.9620585441589355,
+        0.9592809677124023,
+        0.9683188796043396
+      ],
+      "candidates": [
+        {
+          "score": 0.5952223824016232,
+          "hard": false,
+          "metrics": {
+            "visibility": 0.9240749639596348,
+            "margin": 0,
+            "contrast": 1.0,
+            "overlap": 0.49964601769911504,
+            "hierarchy": 2,
+            "title_height": 71,
+            "center_occupied": 0
+          },
+          "option": [
+            -15,
+            8,
+            97,
+            0,
+            [
+              40,
+              44,
+              50
+            ],
+            [
+              45,
+              12,
+              152,
+              150
+            ],
+            false
+          ]
+        },
+        {
+          "score": 0.640246547128377,
+          "hard": false,
+          "metrics": {
+            "visibility": 0.993481803367735,
+            "margin": 0,
+            "contrast": 1.0,
+            "overlap": 0.24296962879640044,
+            "hierarchy": 2,
+            "title_height": 55,
+            "center_occupied": 0
+          },
+          "option": [
+            -3,
+            96,
+            73,
+            0,
+            [
+              58,
+              64,
+              70
+            ],
+            [
+              35,
+              22,
+              155,
+              122
+            ],
+            false
+          ]
+        },
+        {
+          "score": 0.7788888888888889,
+          "hard": false,
+          "metrics": {
+            "visibility": 1.0,
+            "margin": 4,
+            "contrast": 1.0,
+            "overlap": 0.0,
+            "hierarchy": 2,
+            "title_height": 53,
+            "center_occupied": 0
+          },
+          "option": [
+            4,
+            126,
+            71,
+            0,
+            [
+              246,
+              247,
+              250
+            ],
+            [
+              35,
+              22,
+              155,
+              122
+            ],
+            false
+          ]
+        },
+        {
+          "score": 0.6087045098876085,
+          "hard": false,
+          "metrics": {
+            "visibility": 0.9989756722151089,
+            "margin": 0,
+            "contrast": 1.0,
+            "overlap": 0.6964755391899,
+            "hierarchy": 2,
+            "title_height": 56,
+            "center_occupied": 0
+          },
+          "option": [
+            -1,
+            55,
+            76,
+            0,
+            [
+              246,
+              247,
+              250
+            ],
+            [
+              35,
+              22,
+              155,
+              122
+            ],
+            false
+          ]
+        },
+        {
+          "score": 1.0,
+          "hard": true,
+          "metrics": {
+            "visibility": 1.0,
+            "margin": 50,
+            "contrast": 17.596257950323945,
+            "overlap": 0.0,
+            "hierarchy": 2,
+            "title_height": 39,
+            "center_occupied": 0
+          },
+          "option": [
+            96,
+            96,
+            52,
+            0,
+            [
+              246,
+              247,
+              250
+            ],
+            [
+              86,
+              23,
+              106,
+              43
+            ],
+            true
+          ]
+        },
+        {
+          "score": 1.0,
+          "hard": true,
+          "metrics": {
+            "visibility": 1.0,
+            "margin": 48,
+            "contrast": 17.596257950323945,
+            "overlap": 0.0,
+            "hierarchy": 2,
+            "title_height": 42,
+            "center_occupied": 0
+          },
+          "option": [
+            96,
+            96,
+            55,
+            0,
+            [
+              246,
+              247,
+              250
+            ],
+            [
+              86,
+              23,
+              106,
+              43
+            ],
+            true
+          ]
+        },
+        {
+          "score": 1.0,
+          "hard": true,
+          "metrics": {
+            "visibility": 1.0,
+            "margin": 47,
+            "contrast": 17.596257950323945,
+            "overlap": 0.0,
+            "hierarchy": 2,
+            "title_height": 42,
+            "center_occupied": 0
+          },
+          "option": [
+            96,
+            96,
+            56,
+            0,
+            [
+              246,
+              247,
+              250
+            ],
+            [
+              86,
+              23,
+              106,
+              43
+            ],
+            true
+          ]
+        },
+        {
+          "score": 1.0,
+          "hard": true,
+          "metrics": {
+            "visibility": 1.0,
+            "margin": 51,
+            "contrast": 17.596257950323945,
+            "overlap": 0.0,
+            "hierarchy": 2,
+            "title_height": 38,
+            "center_occupied": 0
+          },
+          "option": [
+            96,
+            96,
+            51,
+            0,
+            [
+              246,
+              247,
+              250
+            ],
+            [
+              86,
+              23,
+              106,
+              43
+            ],
+            true
+          ]
+        }
+      ]
+    },
+    {
+      "brief": {
+        "id": "test-logo-05",
+        "target": "logo",
+        "title": "SUNSET ARCHIVE",
+        "sub": "An original local programme",
+        "accent": [
+          101,
+          131,
+          158
+        ],
+        "font": "LiberationSerif",
+        "density": 1.0
+      },
+      "model_index": 6,
+      "oracle_index": 4,
+      "poor": {
+        "score": 0.5876043750833667,
+        "hard": false,
+        "metrics": {
+          "visibility": 0.8817527010804321,
+          "margin": 0,
+          "contrast": 1.0,
+          "overlap": 0.4903271192402392,
+          "hierarchy": 2,
+          "title_height": 66,
+          "center_occupied": 0
+        }
+      },
+      "model": {
+        "score": 1.0,
+        "hard": true,
+        "metrics": {
+          "visibility": 1.0,
+          "margin": 63,
+          "contrast": 17.596257950323945,
+          "overlap": 0.0,
+          "hierarchy": 2,
+          "title_height": 36,
+          "center_occupied": 0
+        }
+      },
+      "oracle": {
+        "score": 1.0,
+        "hard": true,
+        "metrics": {
+          "visibility": 1.0,
+          "margin": 59,
+          "contrast": 17.596257950323945,
+          "overlap": 0.0,
+          "hierarchy": 2,
+          "title_height": 41,
+          "center_occupied": 0
+        }
+      },
+      "model_scores": [
+        0.5575589537620544,
+        0.7699254751205444,
+        0.7792352437973022,
+        0.7647928595542908,
+        1.0051077604293823,
+        1.0048338174819946,
+        1.008878231048584,
+        1.008878231048584
+      ],
+      "candidates": [
+        {
+          "score": 0.5876043750833667,
+          "hard": false,
+          "metrics": {
+            "visibility": 0.8817527010804321,
+            "margin": 0,
+            "contrast": 1.0,
+            "overlap": 0.4903271192402392,
+            "hierarchy": 2,
+            "title_height": 66,
+            "center_occupied": 0
+          },
+          "option": [
+            -15,
+            8,
+            97,
+            0,
+            [
+              40,
+              44,
+              50
+            ],
+            [
+              45,
+              12,
+              152,
+              150
+            ],
+            false
+          ]
+        },
+        {
+          "score": 0.7478418707604119,
+          "hard": false,
+          "metrics": {
+            "visibility": 1.0,
+            "margin": 18,
+            "contrast": 1.7967655382811512,
+            "overlap": 0.35133495145631066,
+            "hierarchy": 2,
+            "title_height": 47,
+            "center_occupied": 0
+          },
+          "option": [
+            15,
+            90,
+            68,
+            0,
+            [
+              58,
+              64,
+              70
+            ],
+            [
+              35,
+              22,
+              155,
+              122
+            ],
+            false
+          ]
+        },
+        {
+          "score": 0.8410462178219738,
+          "hard": false,
+          "metrics": {
+            "visibility": 1.0,
+            "margin": 43,
+            "contrast": 3.7032180918130977,
+            "overlap": 1.0,
+            "hierarchy": 2,
+            "title_height": 31,
+            "center_occupied": 0
+          },
+          "option": [
+            41,
+            45,
+            48,
+            0,
+            [
+              246,
+              247,
+              250
+            ],
+            [
+              35,
+              22,
+              155,
+              122
+            ],
+            false
+          ]
+        },
+        {
+          "score": 0.8410462178219738,
+          "hard": false,
+          "metrics": {
+            "visibility": 1.0,
+            "margin": 23,
+            "contrast": 3.7032180918130977,
+            "overlap": 0.4469650521152667,
+            "hierarchy": 2,
+            "title_height": 66,
+            "center_occupied": 0
+          },
+          "option": [
+            18,
+            76,
+            98,
+            0,
+            [
+              246,
+              247,
+              250
+            ],
+            [
+              35,
+              22,
+              155,
+              122
+            ],
+            false
+          ]
+        },
+        {
+          "score": 1.0,
+          "hard": true,
+          "metrics": {
+            "visibility": 1.0,
+            "margin": 59,
+            "contrast": 17.596257950323945,
+            "overlap": 0.0,
+            "hierarchy": 2,
+            "title_height": 41,
+            "center_occupied": 0
+          },
+          "option": [
+            96,
+            96,
+            60,
+            0,
+            [
+              246,
+              247,
+              250
+            ],
+            [
+              86,
+              23,
+              106,
+              43
+            ],
+            true
+          ]
+        },
+        {
+          "score": 1.0,
+          "hard": true,
+          "metrics": {
+            "visibility": 1.0,
+            "margin": 59,
+            "contrast": 17.596257950323945,
+            "overlap": 0.0,
+            "hierarchy": 2,
+            "title_height": 40,
+            "center_occupied": 0
+          },
+          "option": [
+            96,
+            96,
+            58,
+            0,
+            [
+              246,
+              247,
+              250
+            ],
+            [
+              86,
+              23,
+              106,
+              43
+            ],
+            true
+          ]
+        },
+        {
+          "score": 1.0,
+          "hard": true,
+          "metrics": {
+            "visibility": 1.0,
+            "margin": 63,
+            "contrast": 17.596257950323945,
+            "overlap": 0.0,
+            "hierarchy": 2,
+            "title_height": 36,
+            "center_occupied": 0
+          },
+          "option": [
+            96,
+            96,
+            52,
+            0,
+            [
+              246,
+              247,
+              250
+            ],
+            [
+              86,
+              23,
+              106,
+              43
+            ],
+            true
+          ]
+        },
+        {
+          "score": 1.0,
+          "hard": true,
+          "metrics": {
+            "visibility": 1.0,
+            "margin": 63,
+            "contrast": 17.596257950323945,
+            "overlap": 0.0,
+            "hierarchy": 2,
+            "title_height": 36,
+            "center_occupied": 0
+          },
+          "option": [
+            96,
+            96,
+            52,
+            0,
+            [
+              246,
+              247,
+              250
+            ],
+            [
+              86,
+              23,
+              106,
+              43
+            ],
+            true
+          ]
+        }
+      ]
+    },
+    {
+      "brief": {
+        "id": "test-logo-06",
+        "target": "logo",
+        "title": "MIDNIGHT RADIO",
+        "sub": "An original local programme",
+        "accent": [
+          210,
+          163,
+          205
+        ],
+        "font": "NotoSans",
+        "density": 0.0
+      },
+      "model_index": 7,
+      "oracle_index": 4,
+      "poor": {
+        "score": 0.5944398278950381,
+        "hard": false,
+        "metrics": {
+          "visibility": 0.9197274389230513,
+          "margin": 0,
+          "contrast": 1.0,
+          "overlap": 0.5130832570905765,
+          "hierarchy": 2,
+          "title_height": 69,
+          "center_occupied": 0
+        }
+      },
+      "model": {
+        "score": 1.0,
+        "hard": true,
+        "metrics": {
+          "visibility": 1.0,
+          "margin": 55,
+          "contrast": 17.596257950323945,
+          "overlap": 0.0,
+          "hierarchy": 2,
+          "title_height": 36,
+          "center_occupied": 0
+        }
+      },
+      "oracle": {
+        "score": 1.0,
+        "hard": true,
+        "metrics": {
+          "visibility": 1.0,
+          "margin": 60,
+          "contrast": 17.596257950323945,
+          "overlap": 0.0,
+          "hierarchy": 2,
+          "title_height": 32,
+          "center_occupied": 0
+        }
+      },
+      "model_scores": [
+        0.5281649827957153,
+        0.729210376739502,
+        0.6835715770721436,
+        0.7609854936599731,
+        1.0748968124389648,
+        1.0829968452453613,
+        1.0852611064910889,
+        1.086533784866333
+      ],
+      "candidates": [
+        {
+          "score": 0.5944398278950381,
+          "hard": false,
+          "metrics": {
+            "visibility": 0.9197274389230513,
+            "margin": 0,
+            "contrast": 1.0,
+            "overlap": 0.5130832570905765,
+            "hierarchy": 2,
+            "title_height": 69,
+            "center_occupied": 0
+          },
+          "option": [
+            -15,
+            8,
+            97,
+            0,
+            [
+              40,
+              44,
+              50
+            ],
+            [
+              45,
+              12,
+              152,
+              150
+            ],
+            false
+          ]
+        },
+        {
+          "score": 0.6584521633150519,
+          "hard": false,
+          "metrics": {
+            "visibility": 0.8062157221206582,
+            "margin": 0,
+            "contrast": 1.0,
+            "overlap": 0.0,
+            "hierarchy": 2,
+            "title_height": 19,
+            "center_occupied": 0
+          },
+          "option": [
+            -8,
+            76,
+            27,
+            0,
+            [
+              58,
+              64,
+              70
+            ],
+            [
+              35,
+              22,
+              155,
+              122
+            ],
+            false
+          ]
+        },
+        {
+          "score": 0.7920720720720721,
+          "hard": false,
+          "metrics": {
+            "visibility": 1.0,
+            "margin": 8,
+            "contrast": 1.0,
+            "overlap": 0.04054054054054054,
+            "hierarchy": 2,
+            "title_height": 22,
+            "center_occupied": 0
+          },
+          "option": [
+            6,
+            99,
+            30,
+            0,
+            [
+              246,
+              247,
+              250
+            ],
+            [
+              35,
+              22,
+              155,
+              122
+            ],
+            false
+          ]
+        },
+        {
+          "score": 0.7571916284621518,
+          "hard": false,
+          "metrics": {
+            "visibility": 1.0,
+            "margin": 18,
+            "contrast": 1.9880105821803762,
+            "overlap": 0.4870099196976854,
+            "hierarchy": 2,
+            "title_height": 41,
+            "center_occupied": 0
+          },
+          "option": [
+            13,
+            88,
+            57,
+            0,
+            [
+              246,
+              247,
+              250
+            ],
+            [
+              35,
+              22,
+              155,
+              122
+            ],
+            false
+          ]
+        },
+        {
+          "score": 1.0,
+          "hard": true,
+          "metrics": {
+            "visibility": 1.0,
+            "margin": 60,
+            "contrast": 17.596257950323945,
+            "overlap": 0.0,
+            "hierarchy": 2,
+            "title_height": 32,
+            "center_occupied": 0
+          },
+          "option": [
+            96,
+            96,
+            45,
+            0,
+            [
+              246,
+              247,
+              250
+            ],
+            [
+              86,
+              23,
+              106,
+              43
+            ],
+            true
+          ]
+        },
+        {
+          "score": 1.0,
+          "hard": true,
+          "metrics": {
+            "visibility": 1.0,
+            "margin": 44,
+            "contrast": 17.596257950323945,
+            "overlap": 0.0,
+            "hierarchy": 2,
+            "title_height": 46,
+            "center_occupied": 0
+          },
+          "option": [
+            96,
+            96,
+            65,
+            0,
+            [
+              246,
+              247,
+              250
+            ],
+            [
+              86,
+              23,
+              106,
+              43
+            ],
+            true
+          ]
+        },
+        {
+          "score": 1.0,
+          "hard": true,
+          "metrics": {
+            "visibility": 1.0,
+            "margin": 58,
+            "contrast": 17.596257950323945,
+            "overlap": 0.0,
+            "hierarchy": 2,
+            "title_height": 35,
+            "center_occupied": 0
+          },
+          "option": [
+            96,
+            96,
+            48,
+            0,
+            [
+              246,
+              247,
+              250
+            ],
+            [
+              86,
+              23,
+              106,
+              43
+            ],
+            true
+          ]
+        },
+        {
+          "score": 1.0,
+          "hard": true,
+          "metrics": {
+            "visibility": 1.0,
+            "margin": 55,
+            "contrast": 17.596257950323945,
+            "overlap": 0.0,
+            "hierarchy": 2,
+            "title_height": 36,
+            "center_occupied": 0
+          },
+          "option": [
+            96,
+            96,
+            51,
+            0,
+            [
+              246,
+              247,
+              250
+            ],
+            [
+              86,
+              23,
+              106,
+              43
+            ],
+            true
+          ]
+        }
+      ]
+    },
+    {
+      "brief": {
+        "id": "test-logo-07",
+        "target": "logo",
+        "title": "RIVER STUDIO",
+        "sub": "An original local programme",
+        "accent": [
+          254,
+          225,
+          112
+        ],
+        "font": "LiberationSerif",
+        "density": 0.5
+      },
+      "model_index": 7,
+      "oracle_index": 4,
+      "poor": {
+        "score": 0.5881549439347604,
+        "hard": false,
+        "metrics": {
+          "visibility": 0.8848114169215087,
+          "margin": 0,
+          "contrast": 1.0,
+          "overlap": 0.3748148148148148,
+          "hierarchy": 2,
+          "title_height": 66,
+          "center_occupied": 0
+        }
+      },
+      "model": {
+        "score": 1.0,
+        "hard": true,
+        "metrics": {
+          "visibility": 1.0,
+          "margin": 56,
+          "contrast": 17.596257950323945,
+          "overlap": 0.0,
+          "hierarchy": 2,
+          "title_height": 43,
+          "center_occupied": 0
+        }
+      },
+      "oracle": {
+        "score": 1.0,
+        "hard": true,
+        "metrics": {
+          "visibility": 1.0,
+          "margin": 62,
+          "contrast": 17.596257950323945,
+          "overlap": 0.0,
+          "hierarchy": 2,
+          "title_height": 37,
+          "center_occupied": 0
+        }
+      },
+      "model_scores": [
+        0.6135002374649048,
+        0.8087994456291199,
+        0.6890035271644592,
+        0.5923655033111572,
+        1.127927303314209,
+        1.1173222064971924,
+        1.1344138383865356,
+        1.1345140933990479
+      ],
+      "candidates": [
+        {
+          "score": 0.5881549439347604,
+          "hard": false,
+          "metrics": {
+            "visibility": 0.8848114169215087,
+            "margin": 0,
+            "contrast": 1.0,
+            "overlap": 0.3748148148148148,
+            "hierarchy": 2,
+            "title_height": 66,
+            "center_occupied": 0
+          },
+          "option": [
+            -15,
+            8,
+            97,
+            0,
+            [
+              40,
+              44,
+              50
+            ],
+            [
+              45,
+              12,
+              152,
+              150
+            ],
+            false
+          ]
+        },
+        {
+          "score": 0.7345085374270786,
+          "hard": false,
+          "metrics": {
+            "visibility": 1.0,
+            "margin": 23,
+            "contrast": 1.7967655382811512,
+            "overlap": 0.47783251231527096,
+            "hierarchy": 2,
+            "title_height": 24,
+            "center_occupied": 0
+          },
+          "option": [
+            23,
+            34,
+            37,
+            0,
+            [
+              58,
+              64,
+              70
+            ],
+            [
+              35,
+              22,
+              155,
+              122
+            ],
+            false
+          ]
+        },
+        {
+          "score": 0.649433962264151,
+          "hard": false,
+          "metrics": {
+            "visibility": 0.8301886792452831,
+            "margin": 0,
+            "contrast": 1.0,
+            "overlap": 0.0,
+            "hierarchy": 2,
+            "title_height": 16,
+            "center_occupied": 0
+          },
+          "option": [
+            -5,
+            138,
+            25,
+            0,
+            [
+              246,
+              247,
+              250
+            ],
+            [
+              35,
+              22,
+              155,
+              122
+            ],
+            false
+          ]
+        },
+        {
+          "score": 0.6849901979384051,
+          "hard": false,
+          "metrics": {
+            "visibility": 0.7561183836084234,
+            "margin": 0,
+            "contrast": 1.0,
+            "overlap": 0.0,
+            "hierarchy": 2,
+            "title_height": 48,
+            "center_occupied": 0
+          },
+          "option": [
+            -2,
+            144,
+            92,
+            0,
+            [
+              246,
+              247,
+              250
+            ],
+            [
+              35,
+              22,
+              155,
+              122
+            ],
+            false
+          ]
+        },
+        {
+          "score": 1.0,
+          "hard": true,
+          "metrics": {
+            "visibility": 1.0,
+            "margin": 62,
+            "contrast": 17.596257950323945,
+            "overlap": 0.0,
+            "hierarchy": 2,
+            "title_height": 37,
+            "center_occupied": 0
+          },
+          "option": [
+            96,
+            96,
+            54,
+            0,
+            [
+              246,
+              247,
+              250
+            ],
+            [
+              86,
+              23,
+              106,
+              43
+            ],
+            true
+          ]
+        },
+        {
+          "score": 1.0,
+          "hard": true,
+          "metrics": {
+            "visibility": 1.0,
+            "margin": 66,
+            "contrast": 17.596257950323945,
+            "overlap": 0.0,
+            "hierarchy": 2,
+            "title_height": 31,
+            "center_occupied": 0
+          },
+          "option": [
+            96,
+            96,
+            47,
+            0,
+            [
+              246,
+              247,
+              250
+            ],
+            [
+              86,
+              23,
+              106,
+              43
+            ],
+            true
+          ]
+        },
+        {
+          "score": 1.0,
+          "hard": true,
+          "metrics": {
+            "visibility": 1.0,
+            "margin": 58,
+            "contrast": 17.596257950323945,
+            "overlap": 0.0,
+            "hierarchy": 2,
+            "title_height": 41,
+            "center_occupied": 0
+          },
+          "option": [
+            96,
+            96,
+            60,
+            0,
+            [
+              246,
+              247,
+              250
+            ],
+            [
+              86,
+              23,
+              106,
+              43
+            ],
+            true
+          ]
+        },
+        {
+          "score": 1.0,
+          "hard": true,
+          "metrics": {
+            "visibility": 1.0,
+            "margin": 56,
+            "contrast": 17.596257950323945,
+            "overlap": 0.0,
+            "hierarchy": 2,
+            "title_height": 43,
+            "center_occupied": 0
+          },
+          "option": [
+            96,
+            96,
+            63,
+            0,
+            [
+              246,
+              247,
+              250
+            ],
+            [
+              86,
+              23,
+              106,
+              43
+            ],
+            true
+          ]
+        }
+      ]
+    },
+    {
+      "brief": {
+        "id": "test-overlay-00",
+        "target": "overlay",
+        "title": "CLOUD GARDEN",
+        "sub": "An original local programme",
+        "accent": [
+          236,
+          126,
+          42
+        ],
+        "font": "NotoSans",
+        "density": 0.0
+      },
+      "model_index": 4,
+      "oracle_index": 4,
+      "poor": {
+        "score": 0.7647331010251773,
+        "hard": false,
+        "metrics": {
+          "visibility": 1.0,
+          "margin": 3,
+          "contrast": 3.039121122368137,
+          "overlap": 0.0,
+          "hierarchy": 1.25,
+          "title_height": 15,
+          "center_occupied": 11588.0
+        }
+      },
+      "model": {
+        "score": 1.0,
+        "hard": true,
+        "metrics": {
+          "visibility": 1.0,
+          "margin": 9,
+          "contrast": 17.596257950323945,
+          "overlap": 0.0,
+          "hierarchy": 1.6,
+          "title_height": 8,
+          "center_occupied": 0.0
+        }
+      },
+      "oracle": {
+        "score": 1.0,
+        "hard": true,
+        "metrics": {
+          "visibility": 1.0,
+          "margin": 9,
+          "contrast": 17.596257950323945,
+          "overlap": 0.0,
+          "hierarchy": 1.6,
+          "title_height": 8,
+          "center_occupied": 0.0
+        }
+      },
+      "model_scores": [
+        0.8036409616470337,
+        0.7186609506607056,
+        0.8657236695289612,
+        0.7854267358779907,
+        1.0363637208938599,
+        1.0363637208938599,
+        1.0363637208938599,
+        1.0363637208938599
+      ],
+      "candidates": [
+        {
+          "score": 0.7647331010251773,
+          "hard": false,
+          "metrics": {
+            "visibility": 1.0,
+            "margin": 3,
+            "contrast": 3.039121122368137,
+            "overlap": 0.0,
+            "hierarchy": 1.25,
+            "title_height": 15,
+            "center_occupied": 11588.0
+          },
+          "option": [
+            2,
+            58,
+            21,
+            17,
+            [
+              92,
+              97,
+              109
+            ],
+            [
+              5,
+              48,
+              225,
+              105
+            ],
+            false
+          ]
+        },
+        {
+          "score": 0.7663304175379224,
+          "hard": false,
+          "metrics": {
+            "visibility": 1.0,
+            "margin": 11,
+            "contrast": 2.9931221769120477,
+            "overlap": 0.0,
+            "hierarchy": 1.4444444444444444,
+            "title_height": 13,
+            "center_occupied": 8562.0
+          },
+          "option": [
+            14,
+            104,
+            18,
+            13,
+            [
+              91,
+              96,
+              108
+            ],
+            [
+              5,
+              73,
+              229,
+              140
+            ],
+            false
+          ]
+        },
+        {
+          "score": 0.7976923076923077,
+          "hard": false,
+          "metrics": {
+            "visibility": 1.0,
+            "margin": 8,
+            "contrast": 17.596257950323945,
+            "overlap": 0.0,
+            "hierarchy": 0.75,
+            "title_height": 9,
+            "center_occupied": 18150.0
+          },
+          "option": [
+            8,
+            92,
+            12,
+            17,
+            [
+              246,
+              247,
+              250
+            ],
+            [
+              5,
+              26,
+              229,
+              140
+            ],
+            false
+          ]
+        },
+        {
+          "score": 0.8361538461538461,
+          "hard": false,
+          "metrics": {
+            "visibility": 1.0,
+            "margin": 12,
+            "contrast": 17.596257950323945,
+            "overlap": 0.0,
+            "hierarchy": 1.25,
+            "title_height": 10,
+            "center_occupied": 15294.0
+          },
+          "option": [
+            12,
+            67,
+            15,
+            10,
+            [
+              246,
+              247,
+              250
+            ],
+            [
+              5,
+              40,
+              229,
+              140
+            ],
+            false
+          ]
+        },
+        {
+          "score": 1.0,
+          "hard": true,
+          "metrics": {
+            "visibility": 1.0,
+            "margin": 9,
+            "contrast": 17.596257950323945,
+            "overlap": 0.0,
+            "hierarchy": 1.6,
+            "title_height": 8,
+            "center_occupied": 0.0
+          },
+          "option": [
+            13,
+            118,
+            10,
+            7,
+            [
+              246,
+              247,
+              250
+            ],
+            [
+              6,
+              115,
+              174,
+              143
+            ],
+            true
+          ]
+        },
+        {
+          "score": 1.0,
+          "hard": true,
+          "metrics": {
+            "visibility": 1.0,
+            "margin": 9,
+            "contrast": 17.596257950323945,
+            "overlap": 0.0,
+            "hierarchy": 1.6,
+            "title_height": 8,
+            "center_occupied": 0.0
+          },
+          "option": [
+            13,
+            118,
+            10,
+            7,
+            [
+              246,
+              247,
+              250
+            ],
+            [
+              6,
+              115,
+              174,
+              143
+            ],
+            true
+          ]
+        },
+        {
+          "score": 1.0,
+          "hard": true,
+          "metrics": {
+            "visibility": 1.0,
+            "margin": 9,
+            "contrast": 17.596257950323945,
+            "overlap": 0.0,
+            "hierarchy": 1.6,
+            "title_height": 8,
+            "center_occupied": 0.0
+          },
+          "option": [
+            13,
+            118,
+            10,
+            7,
+            [
+              246,
+              247,
+              250
+            ],
+            [
+              6,
+              115,
+              174,
+              143
+            ],
+            true
+          ]
+        },
+        {
+          "score": 1.0,
+          "hard": true,
+          "metrics": {
+            "visibility": 1.0,
+            "margin": 9,
+            "contrast": 17.596257950323945,
+            "overlap": 0.0,
+            "hierarchy": 1.6,
+            "title_height": 8,
+            "center_occupied": 0.0
+          },
+          "option": [
+            13,
+            118,
+            10,
+            7,
+            [
+              246,
+              247,
+              250
+            ],
+            [
+              6,
+              115,
+              174,
+              143
+            ],
+            true
+          ]
+        }
+      ]
+    },
+    {
+      "brief": {
+        "id": "test-overlay-01",
+        "target": "overlay",
+        "title": "COPPER LANTERN",
+        "sub": "An original local programme",
+        "accent": [
+          37,
+          169,
+          168
+        ],
+        "font": "LiberationSerif",
+        "density": 0.5
+      },
+      "model_index": 4,
+      "oracle_index": 4,
+      "poor": {
+        "score": 0.7664813527734291,
+        "hard": false,
+        "metrics": {
+          "visibility": 1.0,
+          "margin": 2,
+          "contrast": 3.039121122368137,
+          "overlap": 0.0,
+          "hierarchy": 1.2727272727272727,
+          "title_height": 14,
+          "center_occupied": 11588.0
+        }
+      },
+      "model": {
+        "score": 0.8288888888888889,
+        "hard": false,
+        "metrics": {
+          "visibility": 1.0,
+          "margin": 9,
+          "contrast": 1.0,
+          "overlap": 0.0,
+          "hierarchy": 1.4,
+          "title_height": 7,
+          "center_occupied": 0.0
+        }
+      },
+      "oracle": {
+        "score": 0.8288888888888889,
+        "hard": false,
+        "metrics": {
+          "visibility": 1.0,
+          "margin": 9,
+          "contrast": 1.0,
+          "overlap": 0.0,
+          "hierarchy": 1.4,
+          "title_height": 7,
+          "center_occupied": 0.0
+        }
+      },
+      "model_scores": [
+        0.7691254615783691,
+        0.6644237041473389,
+        0.7213196158409119,
+        0.6415359377861023,
+        1.0071995258331299,
+        1.0071995258331299,
+        1.0071995258331299,
+        1.0071995258331299
+      ],
+      "candidates": [
+        {
+          "score": 0.7664813527734291,
+          "hard": false,
+          "metrics": {
+            "visibility": 1.0,
+            "margin": 2,
+            "contrast": 3.039121122368137,
+            "overlap": 0.0,
+            "hierarchy": 1.2727272727272727,
+            "title_height": 14,
+            "center_occupied": 11588.0
+          },
+          "option": [
+            2,
+            58,
+            21,
+            17,
+            [
+              92,
+              97,
+              109
+            ],
+            [
+              5,
+              48,
+              225,
+              105
+            ],
+            false
+          ]
+        },
+        {
+          "score": 0.5888189588189587,
+          "hard": false,
+          "metrics": {
+            "visibility": 1.0,
+            "margin": 1,
+            "contrast": 1.0,
+            "overlap": 0.0,
+            "hierarchy": 0.9090909090909091,
+            "title_height": 10,
+            "center_occupied": 12616.0
+          },
+          "option": [
+            1,
+            36,
+            14,
+            16,
+            [
+              91,
+              96,
+              108
+            ],
+            [
+              5,
+              57,
+              229,
+              140
+            ],
+            false
+          ]
+        },
+        {
+          "score": 0.5573872914447994,
+          "hard": false,
+          "metrics": {
+            "visibility": 0.9361022364217252,
+            "margin": 0,
+            "contrast": 1.0,
+            "overlap": 0.0,
+            "hierarchy": 1.75,
+            "title_height": 14,
+            "center_occupied": 6933.0
+          },
+          "option": [
+            -4,
+            40,
+            21,
+            11,
+            [
+              246,
+              247,
+              250
+            ],
+            [
+              5,
+              88,
+              229,
+              140
+            ],
+            false
+          ]
+        },
+        {
+          "score": 0.5818259518259518,
+          "hard": false,
+          "metrics": {
+            "visibility": 1.0,
+            "margin": 1,
+            "contrast": 1.0,
+            "overlap": 0.0,
+            "hierarchy": 0.8181818181818182,
+            "title_height": 9,
+            "center_occupied": 9099.0
+          },
+          "option": [
+            1,
+            69,
+            13,
+            16,
+            [
+              246,
+              247,
+              250
+            ],
+            [
+              5,
+              71,
+              229,
+              140
+            ],
+            false
+          ]
+        },
+        {
+          "score": 0.8288888888888889,
+          "hard": false,
+          "metrics": {
+            "visibility": 1.0,
+            "margin": 9,
+            "contrast": 1.0,
+            "overlap": 0.0,
+            "hierarchy": 1.4,
+            "title_height": 7,
+            "center_occupied": 0.0
+          },
+          "option": [
+            13,
+            118,
+            10,
+            7,
+            [
+              246,
+              247,
+              250
+            ],
+            [
+              6,
+              115,
+              174,
+              143
+            ],
+            true
+          ]
+        },
+        {
+          "score": 0.8288888888888889,
+          "hard": false,
+          "metrics": {
+            "visibility": 1.0,
+            "margin": 9,
+            "contrast": 1.0,
+            "overlap": 0.0,
+            "hierarchy": 1.4,
+            "title_height": 7,
+            "center_occupied": 0.0
+          },
+          "option": [
+            13,
+            118,
+            10,
+            7,
+            [
+              246,
+              247,
+              250
+            ],
+            [
+              6,
+              115,
+              174,
+              143
+            ],
+            true
+          ]
+        },
+        {
+          "score": 0.8288888888888889,
+          "hard": false,
+          "metrics": {
+            "visibility": 1.0,
+            "margin": 9,
+            "contrast": 1.0,
+            "overlap": 0.0,
+            "hierarchy": 1.4,
+            "title_height": 7,
+            "center_occupied": 0.0
+          },
+          "option": [
+            13,
+            118,
+            10,
+            7,
+            [
+              246,
+              247,
+              250
+            ],
+            [
+              6,
+              115,
+              174,
+              143
+            ],
+            true
+          ]
+        },
+        {
+          "score": 0.8288888888888889,
+          "hard": false,
+          "metrics": {
+            "visibility": 1.0,
+            "margin": 9,
+            "contrast": 1.0,
+            "overlap": 0.0,
+            "hierarchy": 1.4,
+            "title_height": 7,
+            "center_occupied": 0.0
+          },
+          "option": [
+            13,
+            118,
+            10,
+            7,
+            [
+              246,
+              247,
+              250
+            ],
+            [
+              6,
+              115,
+              174,
+              143
+            ],
+            true
+          ]
+        }
+      ]
+    },
+    {
+      "brief": {
+        "id": "test-overlay-02",
+        "target": "overlay",
+        "title": "PAPER TRAIL",
+        "sub": "An original local programme",
+        "accent": [
+          227,
+          194,
+          153
+        ],
+        "font": "NotoSans",
+        "density": 1.0
+      },
+      "model_index": 4,
+      "oracle_index": 4,
+      "poor": {
+        "score": 0.7647331010251773,
+        "hard": false,
+        "metrics": {
+          "visibility": 1.0,
+          "margin": 3,
+          "contrast": 3.039121122368137,
+          "overlap": 0.0,
+          "hierarchy": 1.25,
+          "title_height": 15,
+          "center_occupied": 11588.0
+        }
+      },
+      "model": {
+        "score": 1.0,
+        "hard": true,
+        "metrics": {
+          "visibility": 1.0,
+          "margin": 9,
+          "contrast": 17.596257950323945,
+          "overlap": 0.0,
+          "hierarchy": 1.6,
+          "title_height": 8,
+          "center_occupied": 0.0
+        }
+      },
+      "oracle": {
+        "score": 1.0,
+        "hard": true,
+        "metrics": {
+          "visibility": 1.0,
+          "margin": 9,
+          "contrast": 17.596257950323945,
+          "overlap": 0.0,
+          "hierarchy": 1.6,
+          "title_height": 8,
+          "center_occupied": 0.0
+        }
+      },
+      "model_scores": [
+        0.7672773599624634,
+        0.7495253086090088,
+        0.6794877052307129,
+        0.6587748527526855,
+        1.0718293190002441,
+        1.0718293190002441,
+        1.0718293190002441,
+        1.0718293190002441
+      ],
+      "candidates": [
+        {
+          "score": 0.7647331010251773,
+          "hard": false,
+          "metrics": {
+            "visibility": 1.0,
+            "margin": 3,
+            "contrast": 3.039121122368137,
+            "overlap": 0.0,
+            "hierarchy": 1.25,
+            "title_height": 15,
+            "center_occupied": 11588.0
+          },
+          "option": [
+            2,
+            58,
+            21,
+            17,
+            [
+              92,
+              97,
+              109
+            ],
+            [
+              5,
+              48,
+              225,
+              105
+            ],
+            false
+          ]
+        },
+        {
+          "score": 0.6688888888888889,
+          "hard": false,
+          "metrics": {
+            "visibility": 1.0,
+            "margin": 11,
+            "contrast": 1.0,
+            "overlap": 0.0,
+            "hierarchy": 2.0,
+            "title_height": 18,
+            "center_occupied": 14023.0
+          },
+          "option": [
+            10,
+            42,
+            25,
+            12,
+            [
+              91,
+              96,
+              108
+            ],
+            [
+              5,
+              49,
+              229,
+              140
+            ],
+            false
+          ]
+        },
+        {
+          "score": 0.6688888888888889,
+          "hard": false,
+          "metrics": {
+            "visibility": 1.0,
+            "margin": 9,
+            "contrast": 1.0,
+            "overlap": 0.0,
+            "hierarchy": 1.875,
+            "title_height": 15,
+            "center_occupied": 9831.0
+          },
+          "option": [
+            8,
+            61,
+            22,
+            10,
+            [
+              246,
+              247,
+              250
+            ],
+            [
+              5,
+              70,
+              229,
+              140
+            ],
+            false
+          ]
+        },
+        {
+          "score": 0.6458119658119658,
+          "hard": false,
+          "metrics": {
+            "visibility": 1.0,
+            "margin": 2,
+            "contrast": 1.0,
+            "overlap": 0.0,
+            "hierarchy": 1.0,
+            "title_height": 12,
+            "center_occupied": 5772.0
+          },
+          "option": [
+            1,
+            78,
+            16,
+            16,
+            [
+              246,
+              247,
+              250
+            ],
+            [
+              5,
+              89,
+              229,
+              140
+            ],
+            false
+          ]
+        },
+        {
+          "score": 1.0,
+          "hard": true,
+          "metrics": {
+            "visibility": 1.0,
+            "margin": 9,
+            "contrast": 17.596257950323945,
+            "overlap": 0.0,
+            "hierarchy": 1.6,
+            "title_height": 8,
+            "center_occupied": 0.0
+          },
+          "option": [
+            13,
+            118,
+            10,
+            7,
+            [
+              246,
+              247,
+              250
+            ],
+            [
+              6,
+              115,
+              174,
+              143
+            ],
+            true
+          ]
+        },
+        {
+          "score": 1.0,
+          "hard": true,
+          "metrics": {
+            "visibility": 1.0,
+            "margin": 9,
+            "contrast": 17.596257950323945,
+            "overlap": 0.0,
+            "hierarchy": 1.6,
+            "title_height": 8,
+            "center_occupied": 0.0
+          },
+          "option": [
+            13,
+            118,
+            10,
+            7,
+            [
+              246,
+              247,
+              250
+            ],
+            [
+              6,
+              115,
+              174,
+              143
+            ],
+            true
+          ]
+        },
+        {
+          "score": 1.0,
+          "hard": true,
+          "metrics": {
+            "visibility": 1.0,
+            "margin": 9,
+            "contrast": 17.596257950323945,
+            "overlap": 0.0,
+            "hierarchy": 1.6,
+            "title_height": 8,
+            "center_occupied": 0.0
+          },
+          "option": [
+            13,
+            118,
+            10,
+            7,
+            [
+              246,
+              247,
+              250
+            ],
+            [
+              6,
+              115,
+              174,
+              143
+            ],
+            true
+          ]
+        },
+        {
+          "score": 1.0,
+          "hard": true,
+          "metrics": {
+            "visibility": 1.0,
+            "margin": 9,
+            "contrast": 17.596257950323945,
+            "overlap": 0.0,
+            "hierarchy": 1.6,
+            "title_height": 8,
+            "center_occupied": 0.0
+          },
+          "option": [
+            13,
+            118,
+            10,
+            7,
+            [
+              246,
+              247,
+              250
+            ],
+            [
+              6,
+              115,
+              174,
+              143
+            ],
+            true
+          ]
+        }
+      ]
+    },
+    {
+      "brief": {
+        "id": "test-overlay-03",
+        "target": "overlay",
+        "title": "THE GREEN ROOM",
+        "sub": "An original local programme",
+        "accent": [
+          240,
+          91,
+          108
+        ],
+        "font": "LiberationSerif",
+        "density": 0.0
+      },
+      "model_index": 4,
+      "oracle_index": 4,
+      "poor": {
+        "score": 0.7664813527734291,
+        "hard": false,
+        "metrics": {
+          "visibility": 1.0,
+          "margin": 2,
+          "contrast": 3.039121122368137,
+          "overlap": 0.0,
+          "hierarchy": 1.2727272727272727,
+          "title_height": 14,
+          "center_occupied": 11588.0
+        }
+      },
+      "model": {
+        "score": 0.8288888888888889,
+        "hard": false,
+        "metrics": {
+          "visibility": 1.0,
+          "margin": 9,
+          "contrast": 1.0,
+          "overlap": 0.0,
+          "hierarchy": 1.4,
+          "title_height": 7,
+          "center_occupied": 0.0
+        }
+      },
+      "oracle": {
+        "score": 0.8288888888888889,
+        "hard": false,
+        "metrics": {
+          "visibility": 1.0,
+          "margin": 9,
+          "contrast": 1.0,
+          "overlap": 0.0,
+          "hierarchy": 1.4,
+          "title_height": 7,
+          "center_occupied": 0.0
+        }
+      },
+      "model_scores": [
+        0.7933289408683777,
+        0.8538854718208313,
+        0.7489136457443237,
+        0.6571428775787354,
+        1.0333259105682373,
+        1.0333259105682373,
+        1.0333259105682373,
+        1.0333259105682373
+      ],
+      "candidates": [
+        {
+          "score": 0.7664813527734291,
+          "hard": false,
+          "metrics": {
+            "visibility": 1.0,
+            "margin": 2,
+            "contrast": 3.039121122368137,
+            "overlap": 0.0,
+            "hierarchy": 1.2727272727272727,
+            "title_height": 14,
+            "center_occupied": 11588.0
+          },
+          "option": [
+            2,
+            58,
+            21,
+            17,
+            [
+              92,
+              97,
+              109
+            ],
+            [
+              5,
+              48,
+              225,
+              105
+            ],
+            false
+          ]
+        },
+        {
+          "score": 0.5900657790359305,
+          "hard": false,
+          "metrics": {
+            "visibility": 0.9946949602122016,
+            "margin": 0,
+            "contrast": 1.9247238260725354,
+            "overlap": 0.0,
+            "hierarchy": 1.0,
+            "title_height": 9,
+            "center_occupied": 13458.0
+          },
+          "option": [
+            -1,
+            90,
+            13,
+            13,
+            [
+              91,
+              96,
+              108
+            ],
+            [
+              5,
+              49,
+              229,
+              140
+            ],
+            false
+          ]
+        },
+        {
+          "score": 0.823916083916084,
+          "hard": false,
+          "metrics": {
+            "visibility": 1.0,
+            "margin": 5,
+            "contrast": 17.596257950323945,
+            "overlap": 0.0,
+            "hierarchy": 1.0909090909090908,
+            "title_height": 12,
+            "center_occupied": 12642.0
+          },
+          "option": [
+            5,
+            60,
+            18,
+            16,
+            [
+              246,
+              247,
+              250
+            ],
+            [
+              5,
+              53,
+              229,
+              140
+            ],
+            false
+          ]
+        },
+        {
+          "score": 0.74,
+          "hard": false,
+          "metrics": {
+            "visibility": 1.0,
+            "margin": 0,
+            "contrast": 17.596257950323945,
+            "overlap": 0.0,
+            "hierarchy": 1.4,
+            "title_height": 14,
+            "center_occupied": 10194.0
+          },
+          "option": [
+            0,
+            89,
+            22,
+            15,
+            [
+              246,
+              247,
+              250
+            ],
+            [
+              5,
+              65,
+              229,
+              140
+            ],
+            false
+          ]
+        },
+        {
+          "score": 0.8288888888888889,
+          "hard": false,
+          "metrics": {
+            "visibility": 1.0,
+            "margin": 9,
+            "contrast": 1.0,
+            "overlap": 0.0,
+            "hierarchy": 1.4,
+            "title_height": 7,
+            "center_occupied": 0.0
+          },
+          "option": [
+            13,
+            118,
+            10,
+            7,
+            [
+              246,
+              247,
+              250
+            ],
+            [
+              6,
+              115,
+              174,
+              143
+            ],
+            true
+          ]
+        },
+        {
+          "score": 0.8288888888888889,
+          "hard": false,
+          "metrics": {
+            "visibility": 1.0,
+            "margin": 9,
+            "contrast": 1.0,
+            "overlap": 0.0,
+            "hierarchy": 1.4,
+            "title_height": 7,
+            "center_occupied": 0.0
+          },
+          "option": [
+            13,
+            118,
+            10,
+            7,
+            [
+              246,
+              247,
+              250
+            ],
+            [
+              6,
+              115,
+              174,
+              143
+            ],
+            true
+          ]
+        },
+        {
+          "score": 0.8288888888888889,
+          "hard": false,
+          "metrics": {
+            "visibility": 1.0,
+            "margin": 9,
+            "contrast": 1.0,
+            "overlap": 0.0,
+            "hierarchy": 1.4,
+            "title_height": 7,
+            "center_occupied": 0.0
+          },
+          "option": [
+            13,
+            118,
+            10,
+            7,
+            [
+              246,
+              247,
+              250
+            ],
+            [
+              6,
+              115,
+              174,
+              143
+            ],
+            true
+          ]
+        },
+        {
+          "score": 0.8288888888888889,
+          "hard": false,
+          "metrics": {
+            "visibility": 1.0,
+            "margin": 9,
+            "contrast": 1.0,
+            "overlap": 0.0,
+            "hierarchy": 1.4,
+            "title_height": 7,
+            "center_occupied": 0.0
+          },
+          "option": [
+            13,
+            118,
+            10,
+            7,
+            [
+              246,
+              247,
+              250
+            ],
+            [
+              6,
+              115,
+              174,
+              143
+            ],
+            true
+          ]
+        }
+      ]
+    },
+    {
+      "brief": {
+        "id": "test-overlay-04",
+        "target": "overlay",
+        "title": "WINTER ORBIT",
+        "sub": "An original local programme",
+        "accent": [
+          159,
+          205,
+          82
+        ],
+        "font": "NotoSans",
+        "density": 0.5
+      },
+      "model_index": 4,
+      "oracle_index": 4,
+      "poor": {
+        "score": 0.7647331010251773,
+        "hard": false,
+        "metrics": {
+          "visibility": 1.0,
+          "margin": 2,
+          "contrast": 3.039121122368137,
+          "overlap": 0.0,
+          "hierarchy": 1.25,
+          "title_height": 15,
+          "center_occupied": 11588.0
+        }
+      },
+      "model": {
+        "score": 1.0,
+        "hard": true,
+        "metrics": {
+          "visibility": 1.0,
+          "margin": 9,
+          "contrast": 17.596257950323945,
+          "overlap": 0.0,
+          "hierarchy": 1.6,
+          "title_height": 8,
+          "center_occupied": 0.0
+        }
+      },
+      "oracle": {
+        "score": 1.0,
+        "hard": true,
+        "metrics": {
+          "visibility": 1.0,
+          "margin": 9,
+          "contrast": 17.596257950323945,
+          "overlap": 0.0,
+          "hierarchy": 1.6,
+          "title_height": 8,
+          "center_occupied": 0.0
+        }
+      },
+      "model_scores": [
+        0.7891623377799988,
+        0.667654812335968,
+        0.599262535572052,
+        0.7703073024749756,
+        1.0465378761291504,
+        1.0465378761291504,
+        1.0465378761291504,
+        1.0465378761291504
+      ],
+      "candidates": [
+        {
+          "score": 0.7647331010251773,
+          "hard": false,
+          "metrics": {
+            "visibility": 1.0,
+            "margin": 2,
+            "contrast": 3.039121122368137,
+            "overlap": 0.0,
+            "hierarchy": 1.25,
+            "title_height": 15,
+            "center_occupied": 11588.0
+          },
+          "option": [
+            2,
+            58,
+            21,
+            17,
+            [
+              92,
+              97,
+              109
+            ],
+            [
+              5,
+              48,
+              225,
+              105
+            ],
+            false
+          ]
+        },
+        {
+          "score": 0.6688888888888889,
+          "hard": false,
+          "metrics": {
+            "visibility": 1.0,
+            "margin": 14,
+            "contrast": 1.0,
+            "overlap": 0.0,
+            "hierarchy": 1.75,
+            "title_height": 14,
+            "center_occupied": 9979.0
+          },
+          "option": [
+            14,
+            41,
+            20,
+            10,
+            [
+              91,
+              96,
+              108
+            ],
+            [
+              5,
+              73,
+              229,
+              140
+            ],
+            false
+          ]
+        },
+        {
+          "score": 0.6458119658119658,
+          "hard": false,
+          "metrics": {
+            "visibility": 1.0,
+            "margin": 12,
+            "contrast": 1.0,
+            "overlap": 0.0,
+            "hierarchy": 1.0,
+            "title_height": 13,
+            "center_occupied": 10112.0
+          },
+          "option": [
+            12,
+            41,
+            18,
+            18,
+            [
+              246,
+              247,
+              250
+            ],
+            [
+              5,
+              73,
+              229,
+              140
+            ],
+            false
+          ]
+        },
+        {
+          "score": 0.8083760683760683,
+          "hard": false,
+          "metrics": {
+            "visibility": 1.0,
+            "margin": 8,
+            "contrast": 17.596257950323945,
+            "overlap": 0.0,
+            "hierarchy": 0.8888888888888888,
+            "title_height": 8,
+            "center_occupied": 14070.0
+          },
+          "option": [
+            8,
+            61,
+            10,
+            13,
+            [
+              246,
+              247,
+              250
+            ],
+            [
+              5,
+              46,
+              229,
+              140
+            ],
+            false
+          ]
+        },
+        {
+          "score": 1.0,
+          "hard": true,
+          "metrics": {
+            "visibility": 1.0,
+            "margin": 9,
+            "contrast": 17.596257950323945,
+            "overlap": 0.0,
+            "hierarchy": 1.6,
+            "title_height": 8,
+            "center_occupied": 0.0
+          },
+          "option": [
+            13,
+            118,
+            10,
+            7,
+            [
+              246,
+              247,
+              250
+            ],
+            [
+              6,
+              115,
+              174,
+              143
+            ],
+            true
+          ]
+        },
+        {
+          "score": 1.0,
+          "hard": true,
+          "metrics": {
+            "visibility": 1.0,
+            "margin": 9,
+            "contrast": 17.596257950323945,
+            "overlap": 0.0,
+            "hierarchy": 1.6,
+            "title_height": 8,
+            "center_occupied": 0.0
+          },
+          "option": [
+            13,
+            118,
+            10,
+            7,
+            [
+              246,
+              247,
+              250
+            ],
+            [
+              6,
+              115,
+              174,
+              143
+            ],
+            true
+          ]
+        },
+        {
+          "score": 1.0,
+          "hard": true,
+          "metrics": {
+            "visibility": 1.0,
+            "margin": 9,
+            "contrast": 17.596257950323945,
+            "overlap": 0.0,
+            "hierarchy": 1.6,
+            "title_height": 8,
+            "center_occupied": 0.0
+          },
+          "option": [
+            13,
+            118,
+            10,
+            7,
+            [
+              246,
+              247,
+              250
+            ],
+            [
+              6,
+              115,
+              174,
+              143
+            ],
+            true
+          ]
+        },
+        {
+          "score": 1.0,
+          "hard": true,
+          "metrics": {
+            "visibility": 1.0,
+            "margin": 9,
+            "contrast": 17.596257950323945,
+            "overlap": 0.0,
+            "hierarchy": 1.6,
+            "title_height": 8,
+            "center_occupied": 0.0
+          },
+          "option": [
+            13,
+            118,
+            10,
+            7,
+            [
+              246,
+              247,
+              250
+            ],
+            [
+              6,
+              115,
+              174,
+              143
+            ],
+            true
+          ]
+        }
+      ]
+    },
+    {
+      "brief": {
+        "id": "test-overlay-05",
+        "target": "overlay",
+        "title": "SUNSET ARCHIVE",
+        "sub": "An original local programme",
+        "accent": [
+          101,
+          131,
+          158
+        ],
+        "font": "LiberationSerif",
+        "density": 1.0
+      },
+      "model_index": 4,
+      "oracle_index": 4,
+      "poor": {
+        "score": 0.7664813527734291,
+        "hard": false,
+        "metrics": {
+          "visibility": 1.0,
+          "margin": 2,
+          "contrast": 3.039121122368137,
+          "overlap": 0.0,
+          "hierarchy": 1.2727272727272727,
+          "title_height": 14,
+          "center_occupied": 11588.0
+        }
+      },
+      "model": {
+        "score": 0.8288888888888889,
+        "hard": false,
+        "metrics": {
+          "visibility": 1.0,
+          "margin": 9,
+          "contrast": 1.0,
+          "overlap": 0.0,
+          "hierarchy": 1.4,
+          "title_height": 7,
+          "center_occupied": 0.0
+        }
+      },
+      "oracle": {
+        "score": 0.8288888888888889,
+        "hard": false,
+        "metrics": {
+          "visibility": 1.0,
+          "margin": 9,
+          "contrast": 1.0,
+          "overlap": 0.0,
+          "hierarchy": 1.4,
+          "title_height": 7,
+          "center_occupied": 0.0
+        }
+      },
+      "model_scores": [
+        0.7794233560562134,
+        0.7556598782539368,
+        0.7613723278045654,
+        0.7270609140396118,
+        1.0166137218475342,
+        1.0166137218475342,
+        1.0166137218475342,
+        1.0166137218475342
+      ],
+      "candidates": [
+        {
+          "score": 0.7664813527734291,
+          "hard": false,
+          "metrics": {
+            "visibility": 1.0,
+            "margin": 2,
+            "contrast": 3.039121122368137,
+            "overlap": 0.0,
+            "hierarchy": 1.2727272727272727,
+            "title_height": 14,
+            "center_occupied": 11588.0
+          },
+          "option": [
+            2,
+            58,
+            21,
+            17,
+            [
+              92,
+              97,
+              109
+            ],
+            [
+              5,
+              48,
+              225,
+              105
+            ],
+            false
+          ]
+        },
+        {
+          "score": 0.7496637508712558,
+          "hard": false,
+          "metrics": {
+            "visibility": 1.0,
+            "margin": 6,
+            "contrast": 2.9931221769120477,
+            "overlap": 0.0,
+            "hierarchy": 1.0833333333333333,
+            "title_height": 13,
+            "center_occupied": 5706.0
+          },
+          "option": [
+            6,
+            96,
+            19,
+            18,
+            [
+              91,
+              96,
+              108
+            ],
+            [
+              5,
+              87,
+              229,
+              140
+            ],
+            false
+          ]
+        },
+        {
+          "score": 0.5458119658119658,
+          "hard": false,
+          "metrics": {
+            "visibility": 1.0,
+            "margin": 0,
+            "contrast": 1.0,
+            "overlap": 0.0,
+            "hierarchy": 1.0,
+            "title_height": 11,
+            "center_occupied": 16878.0
+          },
+          "option": [
+            0,
+            31,
+            16,
+            17,
+            [
+              246,
+              247,
+              250
+            ],
+            [
+              5,
+              33,
+              229,
+              140
+            ],
+            false
+          ]
+        },
+        {
+          "score": 0.7266336633663366,
+          "hard": false,
+          "metrics": {
+            "visibility": 0.9257425742574258,
+            "margin": 0,
+            "contrast": 17.596257950323945,
+            "overlap": 0.0,
+            "hierarchy": 2.1666666666666665,
+            "title_height": 13,
+            "center_occupied": 6930.0
+          },
+          "option": [
+            -4,
+            93,
+            20,
+            8,
+            [
+              246,
+              247,
+              250
+            ],
+            [
+              5,
+              81,
+              229,
+              140
+            ],
+            false
+          ]
+        },
+        {
+          "score": 0.8288888888888889,
+          "hard": false,
+          "metrics": {
+            "visibility": 1.0,
+            "margin": 9,
+            "contrast": 1.0,
+            "overlap": 0.0,
+            "hierarchy": 1.4,
+            "title_height": 7,
+            "center_occupied": 0.0
+          },
+          "option": [
+            13,
+            118,
+            10,
+            7,
+            [
+              246,
+              247,
+              250
+            ],
+            [
+              6,
+              115,
+              174,
+              143
+            ],
+            true
+          ]
+        },
+        {
+          "score": 0.8288888888888889,
+          "hard": false,
+          "metrics": {
+            "visibility": 1.0,
+            "margin": 9,
+            "contrast": 1.0,
+            "overlap": 0.0,
+            "hierarchy": 1.4,
+            "title_height": 7,
+            "center_occupied": 0.0
+          },
+          "option": [
+            13,
+            118,
+            10,
+            7,
+            [
+              246,
+              247,
+              250
+            ],
+            [
+              6,
+              115,
+              174,
+              143
+            ],
+            true
+          ]
+        },
+        {
+          "score": 0.8288888888888889,
+          "hard": false,
+          "metrics": {
+            "visibility": 1.0,
+            "margin": 9,
+            "contrast": 1.0,
+            "overlap": 0.0,
+            "hierarchy": 1.4,
+            "title_height": 7,
+            "center_occupied": 0.0
+          },
+          "option": [
+            13,
+            118,
+            10,
+            7,
+            [
+              246,
+              247,
+              250
+            ],
+            [
+              6,
+              115,
+              174,
+              143
+            ],
+            true
+          ]
+        },
+        {
+          "score": 0.8288888888888889,
+          "hard": false,
+          "metrics": {
+            "visibility": 1.0,
+            "margin": 9,
+            "contrast": 1.0,
+            "overlap": 0.0,
+            "hierarchy": 1.4,
+            "title_height": 7,
+            "center_occupied": 0.0
+          },
+          "option": [
+            13,
+            118,
+            10,
+            7,
+            [
+              246,
+              247,
+              250
+            ],
+            [
+              6,
+              115,
+              174,
+              143
+            ],
+            true
+          ]
+        }
+      ]
+    },
+    {
+      "brief": {
+        "id": "test-overlay-06",
+        "target": "overlay",
+        "title": "MIDNIGHT RADIO",
+        "sub": "An original local programme",
+        "accent": [
+          210,
+          163,
+          205
+        ],
+        "font": "NotoSans",
+        "density": 0.0
+      },
+      "model_index": 4,
+      "oracle_index": 4,
+      "poor": {
+        "score": 0.7647331010251773,
+        "hard": false,
+        "metrics": {
+          "visibility": 1.0,
+          "margin": 3,
+          "contrast": 3.039121122368137,
+          "overlap": 0.0,
+          "hierarchy": 1.25,
+          "title_height": 15,
+          "center_occupied": 11588.0
+        }
+      },
+      "model": {
+        "score": 1.0,
+        "hard": true,
+        "metrics": {
+          "visibility": 1.0,
+          "margin": 9,
+          "contrast": 17.596257950323945,
+          "overlap": 0.0,
+          "hierarchy": 1.6,
+          "title_height": 8,
+          "center_occupied": 0.0
+        }
+      },
+      "oracle": {
+        "score": 1.0,
+        "hard": true,
+        "metrics": {
+          "visibility": 1.0,
+          "margin": 9,
+          "contrast": 17.596257950323945,
+          "overlap": 0.0,
+          "hierarchy": 1.6,
+          "title_height": 8,
+          "center_occupied": 0.0
+        }
+      },
+      "model_scores": [
+        0.7769032120704651,
+        0.5797969698905945,
+        0.744681179523468,
+        0.7421756982803345,
+        1.0625569820404053,
+        1.0625569820404053,
+        1.0625569820404053,
+        1.0625569820404053
+      ],
+      "candidates": [
+        {
+          "score": 0.7647331010251773,
+          "hard": false,
+          "metrics": {
+            "visibility": 1.0,
+            "margin": 3,
+            "contrast": 3.039121122368137,
+            "overlap": 0.0,
+            "hierarchy": 1.25,
+            "title_height": 15,
+            "center_occupied": 11588.0
+          },
+          "option": [
+            2,
+            58,
+            21,
+            17,
+            [
+              92,
+              97,
+              109
+            ],
+            [
+              5,
+              48,
+              225,
+              105
+            ],
+            false
+          ]
+        },
+        {
+          "score": 0.6688888888888889,
+          "hard": false,
+          "metrics": {
+            "visibility": 1.0,
+            "margin": 8,
+            "contrast": 1.0,
+            "overlap": 0.0,
+            "hierarchy": 1.3333333333333333,
+            "title_height": 12,
+            "center_occupied": 8930.0
+          },
+          "option": [
+            7,
+            37,
+            16,
+            12,
+            [
+              91,
+              96,
+              108
+            ],
+            [
+              5,
+              77,
+              229,
+              140
+            ],
+            false
+          ]
+        },
+        {
+          "score": 0.84,
+          "hard": false,
+          "metrics": {
+            "visibility": 1.0,
+            "margin": 14,
+            "contrast": 17.596257950323945,
+            "overlap": 0.0,
+            "hierarchy": 2.4285714285714284,
+            "title_height": 17,
+            "center_occupied": 18354.0
+          },
+          "option": [
+            14,
+            50,
+            24,
+            8,
+            [
+              246,
+              247,
+              250
+            ],
+            [
+              5,
+              25,
+              229,
+              140
+            ],
+            false
+          ]
+        },
+        {
+          "score": 0.6671916284621517,
+          "hard": false,
+          "metrics": {
+            "visibility": 1.0,
+            "margin": 1,
+            "contrast": 1.9880105821803762,
+            "overlap": 0.0,
+            "hierarchy": 1.3,
+            "title_height": 13,
+            "center_occupied": 18966.0
+          },
+          "option": [
+            0,
+            79,
+            17,
+            15,
+            [
+              246,
+              247,
+              250
+            ],
+            [
+              5,
+              22,
+              229,
+              140
+            ],
+            false
+          ]
+        },
+        {
+          "score": 1.0,
+          "hard": true,
+          "metrics": {
+            "visibility": 1.0,
+            "margin": 9,
+            "contrast": 17.596257950323945,
+            "overlap": 0.0,
+            "hierarchy": 1.6,
+            "title_height": 8,
+            "center_occupied": 0.0
+          },
+          "option": [
+            13,
+            118,
+            10,
+            7,
+            [
+              246,
+              247,
+              250
+            ],
+            [
+              6,
+              115,
+              174,
+              143
+            ],
+            true
+          ]
+        },
+        {
+          "score": 1.0,
+          "hard": true,
+          "metrics": {
+            "visibility": 1.0,
+            "margin": 9,
+            "contrast": 17.596257950323945,
+            "overlap": 0.0,
+            "hierarchy": 1.6,
+            "title_height": 8,
+            "center_occupied": 0.0
+          },
+          "option": [
+            13,
+            118,
+            10,
+            7,
+            [
+              246,
+              247,
+              250
+            ],
+            [
+              6,
+              115,
+              174,
+              143
+            ],
+            true
+          ]
+        },
+        {
+          "score": 1.0,
+          "hard": true,
+          "metrics": {
+            "visibility": 1.0,
+            "margin": 9,
+            "contrast": 17.596257950323945,
+            "overlap": 0.0,
+            "hierarchy": 1.6,
+            "title_height": 8,
+            "center_occupied": 0.0
+          },
+          "option": [
+            13,
+            118,
+            10,
+            7,
+            [
+              246,
+              247,
+              250
+            ],
+            [
+              6,
+              115,
+              174,
+              143
+            ],
+            true
+          ]
+        },
+        {
+          "score": 1.0,
+          "hard": true,
+          "metrics": {
+            "visibility": 1.0,
+            "margin": 9,
+            "contrast": 17.596257950323945,
+            "overlap": 0.0,
+            "hierarchy": 1.6,
+            "title_height": 8,
+            "center_occupied": 0.0
+          },
+          "option": [
+            13,
+            118,
+            10,
+            7,
+            [
+              246,
+              247,
+              250
+            ],
+            [
+              6,
+              115,
+              174,
+              143
+            ],
+            true
+          ]
+        }
+      ]
+    },
+    {
+      "brief": {
+        "id": "test-overlay-07",
+        "target": "overlay",
+        "title": "RIVER STUDIO",
+        "sub": "An original local programme",
+        "accent": [
+          254,
+          225,
+          112
+        ],
+        "font": "LiberationSerif",
+        "density": 0.5
+      },
+      "model_index": 4,
+      "oracle_index": 2,
+      "poor": {
+        "score": 0.7664813527734291,
+        "hard": false,
+        "metrics": {
+          "visibility": 1.0,
+          "margin": 2,
+          "contrast": 3.039121122368137,
+          "overlap": 0.0,
+          "hierarchy": 1.2727272727272727,
+          "title_height": 14,
+          "center_occupied": 11588.0
+        }
+      },
+      "model": {
+        "score": 0.8288888888888889,
+        "hard": false,
+        "metrics": {
+          "visibility": 1.0,
+          "margin": 9,
+          "contrast": 1.0,
+          "overlap": 0.0,
+          "hierarchy": 1.4,
+          "title_height": 7,
+          "center_occupied": 0.0
+        }
+      },
+      "oracle": {
+        "score": 0.8323076923076923,
+        "hard": false,
+        "metrics": {
+          "visibility": 1.0,
+          "margin": 2,
+          "contrast": 17.596257950323945,
+          "overlap": 0.0,
+          "hierarchy": 1.2,
+          "title_height": 12,
+          "center_occupied": 9786.0
+        }
+      },
+      "model_scores": [
+        0.7927535772323608,
+        0.6775510907173157,
+        0.7467433214187622,
+        0.8471540212631226,
+        1.070960521697998,
+        1.070960521697998,
+        1.070960521697998,
+        1.070960521697998
+      ],
+      "candidates": [
+        {
+          "score": 0.7664813527734291,
+          "hard": false,
+          "metrics": {
+            "visibility": 1.0,
+            "margin": 2,
+            "contrast": 3.039121122368137,
+            "overlap": 0.0,
+            "hierarchy": 1.2727272727272727,
+            "title_height": 14,
+            "center_occupied": 11588.0
+          },
+          "option": [
+            2,
+            58,
+            21,
+            17,
+            [
+              92,
+              97,
+              109
+            ],
+            [
+              5,
+              48,
+              225,
+              105
+            ],
+            false
+          ]
+        },
+        {
+          "score": 0.6688888888888889,
+          "hard": false,
+          "metrics": {
+            "visibility": 1.0,
+            "margin": 5,
+            "contrast": 1.0,
+            "overlap": 0.0,
+            "hierarchy": 1.5555555555555556,
+            "title_height": 14,
+            "center_occupied": 13823.0
+          },
+          "option": [
+            5,
+            36,
+            21,
+            12,
+            [
+              91,
+              96,
+              108
+            ],
+            [
+              5,
+              52,
+              229,
+              140
+            ],
+            false
+          ]
+        },
+        {
+          "score": 0.8323076923076923,
+          "hard": false,
+          "metrics": {
+            "visibility": 1.0,
+            "margin": 2,
+            "contrast": 17.596257950323945,
+            "overlap": 0.0,
+            "hierarchy": 1.2,
+            "title_height": 12,
+            "center_occupied": 9786.0
+          },
+          "option": [
+            2,
+            83,
+            18,
+            15,
+            [
+              246,
+              247,
+              250
+            ],
+            [
+              5,
+              67,
+              229,
+              140
+            ],
+            false
+          ]
+        },
+        {
+          "score": 0.6790929973875581,
+          "hard": false,
+          "metrics": {
+            "visibility": 1.0,
+            "margin": 8,
+            "contrast": 1.2087204011091424,
+            "overlap": 0.0,
+            "hierarchy": 2.0,
+            "title_height": 14,
+            "center_occupied": 12846.0
+          },
+          "option": [
+            8,
+            87,
+            22,
+            9,
+            [
+              246,
+              247,
+              250
+            ],
+            [
+              5,
+              52,
+              229,
+              140
+            ],
+            false
+          ]
+        },
+        {
+          "score": 0.8288888888888889,
+          "hard": false,
+          "metrics": {
+            "visibility": 1.0,
+            "margin": 9,
+            "contrast": 1.0,
+            "overlap": 0.0,
+            "hierarchy": 1.4,
+            "title_height": 7,
+            "center_occupied": 0.0
+          },
+          "option": [
+            13,
+            118,
+            10,
+            7,
+            [
+              246,
+              247,
+              250
+            ],
+            [
+              6,
+              115,
+              174,
+              143
+            ],
+            true
+          ]
+        },
+        {
+          "score": 0.8288888888888889,
+          "hard": false,
+          "metrics": {
+            "visibility": 1.0,
+            "margin": 9,
+            "contrast": 1.0,
+            "overlap": 0.0,
+            "hierarchy": 1.4,
+            "title_height": 7,
+            "center_occupied": 0.0
+          },
+          "option": [
+            13,
+            118,
+            10,
+            7,
+            [
+              246,
+              247,
+              250
+            ],
+            [
+              6,
+              115,
+              174,
+              143
+            ],
+            true
+          ]
+        },
+        {
+          "score": 0.8288888888888889,
+          "hard": false,
+          "metrics": {
+            "visibility": 1.0,
+            "margin": 9,
+            "contrast": 1.0,
+            "overlap": 0.0,
+            "hierarchy": 1.4,
+            "title_height": 7,
+            "center_occupied": 0.0
+          },
+          "option": [
+            13,
+            118,
+            10,
+            7,
+            [
+              246,
+              247,
+              250
+            ],
+            [
+              6,
+              115,
+              174,
+              143
+            ],
+            true
+          ]
+        },
+        {
+          "score": 0.8288888888888889,
+          "hard": false,
+          "metrics": {
+            "visibility": 1.0,
+            "margin": 9,
+            "contrast": 1.0,
+            "overlap": 0.0,
+            "hierarchy": 1.4,
+            "title_height": 7,
+            "center_occupied": 0.0
+          },
+          "option": [
+            13,
+            118,
+            10,
+            7,
+            [
+              246,
+              247,
+              250
+            ],
+            [
+              6,
+              115,
+              174,
+              143
+            ],
+            true
+          ]
+        }
+      ]
+    }
+  ],
+  "contact_sha256": "a7dad2f6be78dec1a8bd908f3331342f5ead7d31e220b26b60421e3229216c2b"
+}

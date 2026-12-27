@@ -1,0 +1,236 @@
+{
+  "schema": "axiom.independent-graph-candidate.v1",
+  "candidate": "WP-reconstruction-first-common-observable-rate",
+  "author": "Uncle Ted.",
+  "scope": "Independent assistant-authored candidate, NOT Dojo-generated and not merged into canonical graph. Actual SU2 C01 through continuum; alternative observable-specific mass-gap transfer bypasses full cutoff global gap only when actual continuum dense algebra and all-time rates are established.",
+  "inputs": {
+    "nativeC01": "3867fc7ecb14c2584561660f9447ab0d56402033",
+    "currentGraphBlob": "cb43a642f7fa93dd56b2c0a43d38f59f0dd82c07",
+    "v78Ledger": "c969d0e99a6c82f0b1bd344200019da5ccfd2bff"
+  },
+  "nodeCount": 19,
+  "topologicalOrder": [
+    "WP00",
+    "WP01",
+    "WP02",
+    "WP03",
+    "WP04",
+    "WP05",
+    "WP06",
+    "WP07",
+    "WP08",
+    "WP09",
+    "WP10",
+    "WP11",
+    "WP12",
+    "WP13",
+    "WP14",
+    "WP15",
+    "WP16",
+    "WP17",
+    "WP18"
+  ],
+  "dagCheck": {
+    "valid": true,
+    "errors": []
+  },
+  "nodes": [
+    {
+      "id": "WP00",
+      "deps": [],
+      "status": "native_verified_inherited",
+      "claim": "Exact finite dyadic SU2 Wilson probability from C01, positive finite normalized Haar-weighted partition.",
+      "evidence": "3867fc7ecb14c2584561660f9447ab0d56402033"
+    },
+    {
+      "id": "WP01",
+      "deps": [
+        "WP00"
+      ],
+      "status": "pending_other_worker",
+      "claim": "Gauge transformation preserves the exact finite Haar law and Wilson action (FIN-C02).",
+      "evidence": "canonical graph; separate C02 worker, not duplicated"
+    },
+    {
+      "id": "WP02",
+      "deps": [
+        "WP00"
+      ],
+      "status": "analytic_attempt_proved_pending_review",
+      "claim": "Exact temporal-link integration gives continuous strictly positive symmetric transfer kernel K on the finite spatial slice; correct finite periodic C01 partition and block formula.",
+      "evidence": "companion proof §§1–2"
+    },
+    {
+      "id": "WP03",
+      "deps": [
+        "WP02"
+      ],
+      "status": "analytic_attempt_proved_pending_review",
+      "claim": "At each fixed finite spatial torus and beta, compact positivity yields simple Perron Ω and modulus gap, original-time period→∞ unique Doob stationary raw path law and finite-cylinder convergence.",
+      "evidence": "companion proof §3"
+    },
+    {
+      "id": "WP04",
+      "deps": [
+        "WP03"
+      ],
+      "status": "analytic_attempt_proved_pending_review",
+      "claim": "Fixed beta spatial dyadic exhaustion has subsequential local weak stationary DLR probability on full Z^4 raw link product, no uniqueness; DLR from finite windows.",
+      "evidence": "companion proof §4"
+    },
+    {
+      "id": "WP05",
+      "deps": [
+        "WP00",
+        "WP01",
+        "WP02"
+      ],
+      "status": "open_physical",
+      "claim": "Prove genuine finite Wilson time-reflection positivity and positive semidefinite K after exact gauge projection; continuous positive kernel alone insufficient.",
+      "evidence": "C03/C04"
+    },
+    {
+      "id": "WP06",
+      "deps": [
+        "WP03",
+        "WP05"
+      ],
+      "status": "open_physical",
+      "claim": "Exact physical gauge-invariant Hilbert sector, normalized vacuum, positive transfer semigroup, time step a, and selfadjoint generator; identify source fields with that law.",
+      "evidence": "C04/C41/C43"
+    },
+    {
+      "id": "WP07",
+      "deps": [
+        "WP04",
+        "WP05"
+      ],
+      "status": "open_physical",
+      "claim": "Choose fixed-cutoff spatial state family with boundary/exhaustion compatibility on declared observables; retain appropriate inherited gauge and RP; distinguish stationary subsequence from uniqueness.",
+      "evidence": "C05–C08"
+    },
+    {
+      "id": "WP08",
+      "deps": [
+        "WP07"
+      ],
+      "status": "open_physical",
+      "claim": "Tune actual β(a), physical units and matching scale by controlled RG relevant/marginal/stable bounds and common calibration; control exceptional histories and all physical limits.",
+      "evidence": "T01.02/C09–C11, open"
+    },
+    {
+      "id": "WP09",
+      "deps": [
+        "WP07",
+        "WP08"
+      ],
+      "status": "open_physical",
+      "claim": "Specify gauge-invariant generating regularized and renormalized local observable labels including tensor/field mixing, support and scale with actual lattice approximants.",
+      "evidence": "C14/C24/C33, T01.03 open"
+    },
+    {
+      "id": "WP10",
+      "deps": [
+        "WP08",
+        "WP09"
+      ],
+      "status": "open_physical",
+      "claim": "Uniform tightness and moment/Schwartz seminorm control on actual renormalized observables; convergence of separated and contact distributions with a specified extension; nontrivial higher connected witness.",
+      "evidence": "C15–C18/C23–C36"
+    },
+    {
+      "id": "WP11",
+      "deps": [
+        "WP05",
+        "WP09",
+        "WP10"
+      ],
+      "status": "open_physical",
+      "claim": "Full Euclidean covariance, local OS positivity, growth/temperedness, locality, Ward/contact, clustering and physical normalization in limit.",
+      "evidence": "C19–C22/C27–C37"
+    },
+    {
+      "id": "WP12",
+      "deps": [
+        "WP11"
+      ],
+      "status": "open_physical",
+      "claim": "Actual nontrivial cyclic local OS Hilbert reconstruction, norm-one vacuum, positive selfadjoint H and local fields satisfying required axioms.",
+      "evidence": "C38–C40, C49–C52 as appropriate"
+    },
+    {
+      "id": "WP13",
+      "deps": [
+        "WP06",
+        "WP09",
+        "WP11"
+      ],
+      "status": "open_physical",
+      "claim": "For a countable common algebra of positive-time test words whose continuum images span a dense physical cyclic subspace, exact cutoff vectors and centered norm/time pairing convergence for every fixed physical t. No other sector silently discarded.",
+      "evidence": "C41–C43, observable-specific alternative"
+    },
+    {
+      "id": "WP14",
+      "deps": [
+        "WP03",
+        "WP06",
+        "WP08",
+        "WP09"
+      ],
+      "status": "open_physical",
+      "claim": "Prove actual common-rate all-original-time covariance on each generating cutoff centered word: for all n>=0, 0<=<v_a,T_a^n v_a><=C_(a,v) exp(-m a n) with one m>0 independent cutoff/volume/word; no assumed gap or generic source substitution.",
+      "evidence": "C46 alternative; v78 single-source severe local conversion does not supply it"
+    },
+    {
+      "id": "WP15",
+      "deps": [
+        "WP14"
+      ],
+      "status": "conditional_analytic_proved_pending_review",
+      "claim": "At each cutoff, positivity of T spectral measure converts all-integer-time rate to exact per-word spectral support in [0,e^-ma]; drop possibly divergent prefactors, recover norm-amplitude bound.",
+      "evidence": "companion conditional proof §6; physical premises open"
+    },
+    {
+      "id": "WP16",
+      "deps": [
+        "WP12",
+        "WP13",
+        "WP15"
+      ],
+      "status": "blocked",
+      "claim": "Pass exact centered observable covariance bound through fixed-time limit to all dense continuum cyclic vectors and thus spectral support H>=m on vacuum complement. Prove no other vacuum and nonempty excited sector.",
+      "evidence": "companion conditional proof §6; physical premises open"
+    },
+    {
+      "id": "WP17",
+      "deps": [
+        "WP08",
+        "WP12",
+        "WP16"
+      ],
+      "status": "open_physical",
+      "claim": "Repeat genuine construction and calibrated uniform continuum spectral bound for each required compact simple gauge group; current exact native finite model SU2 only.",
+      "evidence": "C52"
+    },
+    {
+      "id": "WP18",
+      "deps": [
+        "WP17"
+      ],
+      "status": "blocked",
+      "claim": "Full Clay existence and positive finite mass gap for each compact simple G, independently verified with actual physical and continuum prerequisites.",
+      "evidence": "NO conclusion yet"
+    }
+  ],
+  "firstAttempt": {
+    "leaf": "WP02→WP03→WP04",
+    "reason": "Actual C01 finite Wilson measure and exact finite plaquette definitions suffice; C02 separately pending. Direct fixed-spatial transfer limit then local compact exhaustion, no native claim.",
+    "status": "analytic_attempt_proved_pending_independent_review",
+    "next": "WP05 and WP06, coordinate with C02 independent worker; WP08, WP09, WP14 remain hard red."
+  },
+  "comparison": {
+    "canonical": "Canonical G14/H00 paid decrement/low-band and full cutoff physical gap remain valid alternatives. Candidate avoids assuming actual H00 binding is completed and uses only exact common continuum observable rate transfer for Clay endpoint. This bypass cannot be used to claim a full finite-regulator uniform spectral gap if that is independently desired.",
+    "limitations": "Common-rate source mass and entire continuum construction are open; fixed spatial compact transfer gap depends on regulator. No cutoff rate, generalized group, or completed proof."
+  },
+  "companionNoteCommit": "5fe23ce31347130e9eeb884ff4e5924b28f35c3c"
+}

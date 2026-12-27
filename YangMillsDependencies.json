@@ -3255,30 +3255,30 @@
   },
   "finiteSU2NativeBinding": {
     "scope": "Concrete finite SU2 C01/C02 prefix, C03 RP01/RP02a/b/c actual site action/weight, RP03.site links/support/action, RP02d.site actual compact Haar inversion and site Wilson probability reflection, and exact three-factor site product Haar reindexing. Mirrored half index equivalence/Haar, actual split density and conditional-square positivity remain open; link-specific probability reflection/character expansion/positivity, transfer/gap/continuum unresolved. Historical assistant-authored in-flight source completed before stop; no new Neo proof claim.",
-    "baseRootGitBlob": "f34e3b2ee467a85753945c84bd4e077906c3e904",
-    "rootGitBlob": "d2abd5605d5ef5c11046a888a1c1f64fa8c2c1d7",
-    "rootSHA256": "532e6dda6c1050834e6551c5e2c560aaf70f0758d410bd4188238128dcfccb32",
-    "rootBytes": 530556,
-    "rootLines": 8929,
+    "baseRootGitBlob": "d2abd5605d5ef5c11046a888a1c1f64fa8c2c1d7",
+    "rootGitBlob": "9c4ec6a5543e40001c545c88112602ffc00bd2fe",
+    "rootSHA256": "ed187d76cba656bb51bedf1924f7ac77bb09c9f190b71eb6c18aa9deaca034ee",
+    "rootBytes": 531591,
+    "rootLines": 8948,
     "nativeLean": "4.37.0-rc2 (arm64-apple-darwin24.6.0)",
     "leanCommit": "97c12b4b3a30da846df0acb6ea9bedffa21428ea",
     "mathlibCommit": "0c200c9b54fe785fbaeea52be8f47c60245788bc",
     "nativeExit": 0,
     "nativeErrors": 0,
     "nativeWarnings": 0,
-    "finalArchiveTheoremsAxiomAudited": 819,
+    "finalArchiveTheoremsAxiomAudited": 823,
     "allowedAxioms": [
       "propext",
       "Classical.choice",
       "Quot.sound"
     ],
     "nativeLog": {
-      "path": "evidence/ym-neo-site-mirror-children-817/full-native-c03-neo-child1.log",
-      "gitBlob": "aec4f76cc878232952263369b3d8f2a07713ae20",
-      "sha256": "ab874dfb07d6fb8d178af555a72895e25fa6810d4ffbc5617c68c37e83904030",
+      "path": "evidence/ym-neo-site-mirror-children-817/full-native-c03-neo-children-premises.log",
+      "gitBlob": "9ff9807c9b410063d006e2a6b0f255d4ad8738ac",
+      "sha256": "e90a38d1feb3b1388bec0c467864351aab6394d47c1b78bd21bfa3c06d126a27",
       "exitReceipt": 0
     },
-    "newExplicitTheorems": 1,
+    "newExplicitTheorems": 2,
     "newDefinitions": 0,
     "actualPhysicalProofsClosed": 0,
     "nodes": [
@@ -3728,7 +3728,7 @@
       },
       {
         "id": "FIN-C03.RP03.site.mirror.positive",
-        "status": "blocked_native_analytic_candidate",
+        "status": "open_native_analytic_candidate",
         "deps": [
           "FIN-C03.RP03.site.links",
           "FIN-C03.RP03.site.haar",
@@ -3739,7 +3739,7 @@
       },
       {
         "id": "FIN-C03.RP03.site.mirror.negative",
-        "status": "blocked_native_analytic_candidate",
+        "status": "open_native_analytic_candidate",
         "deps": [
           "FIN-C03.RP03.site.links",
           "FIN-C03.RP03.site.haar",
@@ -3887,21 +3887,27 @@
       },
       {
         "id": "FIN-C03.RP03.site.mirror.positive.raw",
-        "status": "open_native_attempt_rejected",
+        "status": "native_verified",
         "deps": [
           "FIN-C03.RP03.site.links"
         ],
         "statement": "∀ (k : Fin 3 → Nat) (t : Nat) (l : FiniteRawLink k t), finiteSiteLinkSide k t l = .positive → finiteSiteLinkSide k t (finiteReflectRawLink k t (finiteTimeReflectSite t) l) = .negative",
-        "provenance": "Actual saved Neo-selected grind failed; no deeper diagnostic emitted."
+        "provenance": "Actual saved Neo-selected grind, deterministically supplied exact previously verified graph dependency finiteSiteLinkSide_reflect and existing FiniteSiteLinkSide.mirror definition; independent isolated and full root accepted.",
+        "declarations": [
+          "AxiomWilsonStationaryCandidate.finiteSiteMirror_of_positive"
+        ]
       },
       {
         "id": "FIN-C03.RP03.site.mirror.negative.raw",
-        "status": "open_native_attempt_rejected",
+        "status": "native_verified",
         "deps": [
           "FIN-C03.RP03.site.links"
         ],
         "statement": "∀ (k : Fin 3 → Nat) (t : Nat) (l : FiniteRawLink k t), finiteSiteLinkSide k t l = .negative → finiteSiteLinkSide k t (finiteReflectRawLink k t (finiteTimeReflectSite t) l) = .positive",
-        "provenance": "Actual saved Neo-selected grind failed; no deeper diagnostic emitted."
+        "provenance": "Actual saved Neo-selected grind, deterministically supplied exact previously verified graph dependency finiteSiteLinkSide_reflect and existing FiniteSiteLinkSide.mirror definition; independent isolated and full root accepted.",
+        "declarations": [
+          "AxiomWilsonStationaryCandidate.finiteSiteMirror_of_negative"
+        ]
       }
     ],
     "failureDrivenGraph": {
@@ -3980,7 +3986,7 @@
       "nativeLogSHA256": "32a0764b0ff3a64156d8073523091e7296dc08c724675beffa8dbd2812c6011e"
     },
     "priorScopedFailureCandidate": "4ff3e0574718b21f7f031381c9b07588aa074f14",
-    "nextReady": "FIN-C03.RP03.site.mirror.positive.raw",
+    "nextReady": "FIN-C03.RP03.site.mirror.positive",
     "C03ReflectionCandidate": {
       "source": "def3401bf0d50c02f3704b1e42e7afa8954c9227/evidence/ym-independent-dependency-graphs/FINITE-SU2-REFLECTION-POSITIVITY-C03-CANDIDATE.md",
       "scope": "RP02d.site and site product Haar verified (pre-STOP accepted historical candidate); actual mirror index/half Haar/density/conditional square open. No claimed Neo authorship or semantic learned graph generation.",
@@ -4524,6 +4530,70 @@
       ],
       "evidence": "evidence/ym-neo-site-mirror-children-817",
       "fullAuditCount": 819
-    }
+    },
+    "previousNeoSubtypeRoot": {
+      "commit": "5d3bcf4f18656458b77f3fb508e30056e6655d14",
+      "rootGitBlob": "d2abd5605d5ef5c11046a888a1c1f64fa8c2c1d7",
+      "rootSHA256": "532e6dda6c1050834e6551c5e2c560aaf70f0758d410bd4188238128dcfccb32",
+      "finalArchiveTheoremsAxiomAudited": 819,
+      "nativeLog": {
+        "path": "evidence/ym-neo-site-mirror-children-817/full-native-c03-neo-child1.log",
+        "gitBlob": "aec4f76cc878232952263369b3d8f2a07713ae20",
+        "sha256": "ab874dfb07d6fb8d178af555a72895e25fa6810d4ffbc5617c68c37e83904030",
+        "exitReceipt": 0
+      }
+    },
+    "actualNeoPremiseReplay": {
+      "scope": "Two originally rejected actual Neo-selected grind attempts, diagnostic-only +verbose rejected; identical action with exact previously verified graph premises registered deterministically accepted. No model-generated premise retrieval or new training, no manual proof chain.",
+      "premises": [
+        "finiteSiteLinkSide_reflect",
+        "FiniteSiteLinkSide.mirror"
+      ],
+      "verbose": {
+        "exit": [
+          1,
+          1
+        ],
+        "grindMilliseconds": [
+          10.9,
+          7.5
+        ],
+        "firstResidual": "case grind.1: spatial direction Sum.inl; hypothesis of side positivity/negativity and denial of reflected opposite; goal False. E-matching only Fin.isLt, not existing reflection theorem. cutsat incomplete abstract assignment not a mathematical counterexample."
+      },
+      "conditioned": {
+        "exit": [
+          0,
+          0
+        ],
+        "grindMilliseconds": [
+          7.64,
+          2.28
+        ],
+        "wallSeconds": [
+          22.76,
+          20.25
+        ]
+      },
+      "fullAuditCount": 823,
+      "evidence": "evidence/ym-neo-site-mirror-children-817"
+    },
+    "knownExternalTheorems": [
+      {
+        "authors": "K. Osterwalder and E. Seiler",
+        "title": "Gauge field theories on a lattice",
+        "year": 1978,
+        "doi": "10.1016/0003-4916(78)90039-8",
+        "source": "https://www.sciencedirect.com/science/article/pii/0003491678900398",
+        "scope": "Primary publication abstract states lattice physical positivity and positive self-adjoint transfer matrix. Known external mathematics, not native Lean import or axiom."
+      },
+      {
+        "authors": "P. Menotti and A. Pelissetto",
+        "title": "General proof of Osterwalder-Schrader positivity for the Wilson action",
+        "year": 1987,
+        "doi": "10.1007/BF01221251",
+        "source": "https://iris.uniroma1.it/handle/11573/458456",
+        "scope": "Author institution abstract describes extension to reflection through site planes. Exact formal model and bridge remain obligations; not a native proof or axiom."
+      }
+    ]
   }
 }

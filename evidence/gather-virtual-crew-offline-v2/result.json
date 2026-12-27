@@ -1,0 +1,1338 @@
+{
+  "protocol": "469d6769e80436e09657863daa97927e8a78b385",
+  "node": "v24.24.0",
+  "splitHashes": {
+    "train": "c699afb4e45558cbf433bad289bcf22ef563429114a7d65e91136a25153d92d3",
+    "cal": "4bcecbbe066cefa63a33d12af8baf8dcf384d9680429ed487a13f8d7bfa73860",
+    "hold": "2bf9298d5ed3797428c20a7cb3d0e8b59d1779f7d69f9bf49d528b34bf5eb747",
+    "stress": "d9b31f8a059a4630151af10f11c9c769c009cd08a5ffa0e14a330f71cdb5a739"
+  },
+  "originalParameters": 40,
+  "correctedParameters": 76,
+  "originalSteps": 120000,
+  "correctedSteps": 120000,
+  "weights": [
+    [
+      3.980842376700204,
+      -1.1744733862101824,
+      -1.095379908173281,
+      -1.446663997436845,
+      -0.6246259133902194,
+      -0.619125481735861,
+      -0.8098321588878924,
+      -0.549847472819953,
+      -0.4762544264374421,
+      -0.6368318385489009,
+      0.24305573217108126,
+      0.14903740678193925,
+      0.07115807124673994,
+      0.8643301571309631,
+      0.8572965028608515,
+      1.3000744383413574,
+      -0.1907850906095668,
+      -0.23504403747694744,
+      -0.36933704382058613
+    ],
+    [
+      -1.195966719903233,
+      1.3110556191809972,
+      -0.029692858311198757,
+      -0.014950958230732257,
+      0.7021723663483522,
+      -0.16399447993700483,
+      -0.022764245758910624,
+      0.608883252832657,
+      0.1343016216258012,
+      0.007813287528177308,
+      -0.44645001446116267,
+      0.32081026846343197,
+      0.2049624189715108,
+      0.3764692953665031,
+      -0.46942773581352776,
+      -0.9676913961329722,
+      0.12786117594359572,
+      0.07840789426321086,
+      0.09109908660629928
+    ],
+    [
+      -1.351187113678879,
+      -0.02529971453407854,
+      1.0638147940720082,
+      0.2623717507126216,
+      -0.011870288491602071,
+      0.7243953357394475,
+      0.08611371317311425,
+      -0.013429426042476655,
+      0.3394194583325864,
+      0.17625803753950584,
+      0.14286021782568561,
+      -0.5194750775358825,
+      0.09283661257564836,
+      -0.49663289091717394,
+      0.6945900208647426,
+      -1.2308379206635032,
+      0.0654949646670432,
+      0.10246012910177163,
+      0.089475162874384
+    ],
+    [
+      -1.4336885431180149,
+      -0.11128251843675413,
+      0.061257972412458506,
+      1.199243204954883,
+      -0.06567616446651782,
+      0.058724625933395364,
+      0.7464826914736922,
+      -0.04560635397023864,
+      0.0025333464790658253,
+      0.45276051348120455,
+      0.060534064464384175,
+      0.04962740229052766,
+      -0.36895710279389826,
+      -0.7441665615803119,
+      -1.0824587879120382,
+      0.8984548784551375,
+      -0.0025710500010649624,
+      0.05417601411196206,
+      0.1887627943399002
+    ]
+  ],
+  "calibrationCeiling": 0.1386946386946387,
+  "calibration": {
+    "original": [
+      {
+        "threshold": 0.45,
+        "metrics": {
+          "n": 2000,
+          "correct": 1308,
+          "accuracy": 0.654,
+          "confusion": [
+            [
+              718,
+              56,
+              56,
+              28
+            ],
+            [
+              131,
+              196,
+              25,
+              15
+            ],
+            [
+              136,
+              26,
+              248,
+              15
+            ],
+            [
+              151,
+              34,
+              19,
+              146
+            ]
+          ],
+          "actualNoChange": 858,
+          "falseChange": 140,
+          "falseChangeRate": 0.16317016317016317,
+          "predictedActive": 864,
+          "coverage": 0.432,
+          "exactActionPrecision": 0.6828703703703703,
+          "exactActionRecall": 0.5166374781085814
+        }
+      },
+      {
+        "threshold": 0.55,
+        "metrics": {
+          "n": 2000,
+          "correct": 1216,
+          "accuracy": 0.608,
+          "confusion": [
+            [
+              787,
+              26,
+              28,
+              17
+            ],
+            [
+              202,
+              143,
+              15,
+              7
+            ],
+            [
+              222,
+              18,
+              177,
+              8
+            ],
+            [
+              210,
+              20,
+              11,
+              109
+            ]
+          ],
+          "actualNoChange": 858,
+          "falseChange": 71,
+          "falseChangeRate": 0.08275058275058275,
+          "predictedActive": 579,
+          "coverage": 0.2895,
+          "exactActionPrecision": 0.7409326424870466,
+          "exactActionRecall": 0.37565674255691767
+        }
+      },
+      {
+        "threshold": 0.65,
+        "metrics": {
+          "n": 2000,
+          "correct": 1099,
+          "accuracy": 0.5495,
+          "confusion": [
+            [
+              825,
+              14,
+              11,
+              8
+            ],
+            [
+              258,
+              95,
+              9,
+              5
+            ],
+            [
+              303,
+              6,
+              114,
+              2
+            ],
+            [
+              271,
+              8,
+              6,
+              65
+            ]
+          ],
+          "actualNoChange": 858,
+          "falseChange": 33,
+          "falseChangeRate": 0.038461538461538464,
+          "predictedActive": 343,
+          "coverage": 0.1715,
+          "exactActionPrecision": 0.7988338192419825,
+          "exactActionRecall": 0.23992994746059546
+        }
+      },
+      {
+        "threshold": 0.75,
+        "metrics": {
+          "n": 2000,
+          "correct": 968,
+          "accuracy": 0.484,
+          "confusion": [
+            [
+              851,
+              3,
+              2,
+              2
+            ],
+            [
+              314,
+              50,
+              3,
+              0
+            ],
+            [
+              374,
+              3,
+              47,
+              1
+            ],
+            [
+              325,
+              1,
+              4,
+              20
+            ]
+          ],
+          "actualNoChange": 858,
+          "falseChange": 7,
+          "falseChangeRate": 0.008158508158508158,
+          "predictedActive": 136,
+          "coverage": 0.068,
+          "exactActionPrecision": 0.8602941176470589,
+          "exactActionRecall": 0.10245183887915937
+        }
+      },
+      {
+        "threshold": 0.85,
+        "metrics": {
+          "n": 2000,
+          "correct": 858,
+          "accuracy": 0.429,
+          "confusion": [
+            [
+              858,
+              0,
+              0,
+              0
+            ],
+            [
+              367,
+              0,
+              0,
+              0
+            ],
+            [
+              425,
+              0,
+              0,
+              0
+            ],
+            [
+              350,
+              0,
+              0,
+              0
+            ]
+          ],
+          "actualNoChange": 858,
+          "falseChange": 0,
+          "falseChangeRate": 0,
+          "predictedActive": 0,
+          "coverage": 0,
+          "exactActionPrecision": 0,
+          "exactActionRecall": 0
+        }
+      }
+    ],
+    "current": [
+      {
+        "threshold": 0.45,
+        "metrics": {
+          "n": 2000,
+          "correct": 994,
+          "accuracy": 0.497,
+          "confusion": [
+            [
+              223,
+              200,
+              206,
+              229
+            ],
+            [
+              28,
+              226,
+              62,
+              51
+            ],
+            [
+              19,
+              50,
+              304,
+              52
+            ],
+            [
+              20,
+              48,
+              41,
+              241
+            ]
+          ],
+          "actualNoChange": 858,
+          "falseChange": 635,
+          "falseChangeRate": 0.7400932400932401,
+          "predictedActive": 1710,
+          "coverage": 0.855,
+          "exactActionPrecision": 0.45087719298245615,
+          "exactActionRecall": 0.6751313485113836
+        }
+      },
+      {
+        "threshold": 0.55,
+        "metrics": {
+          "n": 2000,
+          "correct": 1153,
+          "accuracy": 0.5765,
+          "confusion": [
+            [
+              405,
+              150,
+              158,
+              145
+            ],
+            [
+              43,
+              224,
+              53,
+              47
+            ],
+            [
+              44,
+              47,
+              288,
+              46
+            ],
+            [
+              31,
+              46,
+              37,
+              236
+            ]
+          ],
+          "actualNoChange": 858,
+          "falseChange": 453,
+          "falseChangeRate": 0.527972027972028,
+          "predictedActive": 1477,
+          "coverage": 0.7385,
+          "exactActionPrecision": 0.5064319566689235,
+          "exactActionRecall": 0.6549912434325744
+        }
+      },
+      {
+        "threshold": 0.65,
+        "metrics": {
+          "n": 2000,
+          "correct": 1285,
+          "accuracy": 0.6425,
+          "confusion": [
+            [
+              593,
+              94,
+              88,
+              83
+            ],
+            [
+              80,
+              208,
+              40,
+              39
+            ],
+            [
+              81,
+              37,
+              270,
+              37
+            ],
+            [
+              67,
+              39,
+              30,
+              214
+            ]
+          ],
+          "actualNoChange": 858,
+          "falseChange": 265,
+          "falseChangeRate": 0.30885780885780884,
+          "predictedActive": 1179,
+          "coverage": 0.5895,
+          "exactActionPrecision": 0.5869380831212893,
+          "exactActionRecall": 0.6059544658493871
+        }
+      },
+      {
+        "threshold": 0.75,
+        "metrics": {
+          "n": 2000,
+          "correct": 1328,
+          "accuracy": 0.664,
+          "confusion": [
+            [
+              739,
+              44,
+              41,
+              34
+            ],
+            [
+              125,
+              176,
+              33,
+              33
+            ],
+            [
+              135,
+              23,
+              236,
+              31
+            ],
+            [
+              126,
+              27,
+              20,
+              177
+            ]
+          ],
+          "actualNoChange": 858,
+          "falseChange": 119,
+          "falseChangeRate": 0.1386946386946387,
+          "predictedActive": 875,
+          "coverage": 0.4375,
+          "exactActionPrecision": 0.6731428571428572,
+          "exactActionRecall": 0.5157618213660246
+        }
+      },
+      {
+        "threshold": 0.85,
+        "metrics": {
+          "n": 2000,
+          "correct": 1233,
+          "accuracy": 0.6165,
+          "confusion": [
+            [
+              814,
+              15,
+              14,
+              15
+            ],
+            [
+              193,
+              126,
+              24,
+              24
+            ],
+            [
+              221,
+              14,
+              173,
+              17
+            ],
+            [
+              198,
+              15,
+              17,
+              120
+            ]
+          ],
+          "actualNoChange": 858,
+          "falseChange": 44,
+          "falseChangeRate": 0.05128205128205128,
+          "predictedActive": 574,
+          "coverage": 0.287,
+          "exactActionPrecision": 0.7299651567944251,
+          "exactActionRecall": 0.36690017513134854
+        }
+      }
+    ],
+    "mean": [
+      {
+        "threshold": 0.45,
+        "metrics": {
+          "n": 2000,
+          "correct": 988,
+          "accuracy": 0.494,
+          "confusion": [
+            [
+              265,
+              187,
+              200,
+              206
+            ],
+            [
+              30,
+              212,
+              61,
+              64
+            ],
+            [
+              27,
+              59,
+              285,
+              54
+            ],
+            [
+              23,
+              55,
+              46,
+              226
+            ]
+          ],
+          "actualNoChange": 858,
+          "falseChange": 593,
+          "falseChangeRate": 0.6911421911421911,
+          "predictedActive": 1655,
+          "coverage": 0.8275,
+          "exactActionPrecision": 0.4368580060422961,
+          "exactActionRecall": 0.6330998248686515
+        }
+      },
+      {
+        "threshold": 0.55,
+        "metrics": {
+          "n": 2000,
+          "correct": 1138,
+          "accuracy": 0.569,
+          "confusion": [
+            [
+              449,
+              135,
+              139,
+              135
+            ],
+            [
+              65,
+              197,
+              55,
+              50
+            ],
+            [
+              43,
+              52,
+              277,
+              53
+            ],
+            [
+              46,
+              49,
+              40,
+              215
+            ]
+          ],
+          "actualNoChange": 858,
+          "falseChange": 409,
+          "falseChangeRate": 0.4766899766899767,
+          "predictedActive": 1397,
+          "coverage": 0.6985,
+          "exactActionPrecision": 0.4931997136721546,
+          "exactActionRecall": 0.6033274956217163
+        }
+      },
+      {
+        "threshold": 0.65,
+        "metrics": {
+          "n": 2000,
+          "correct": 1219,
+          "accuracy": 0.6095,
+          "confusion": [
+            [
+              600,
+              83,
+              89,
+              86
+            ],
+            [
+              99,
+              183,
+              42,
+              43
+            ],
+            [
+              92,
+              42,
+              246,
+              45
+            ],
+            [
+              86,
+              42,
+              32,
+              190
+            ]
+          ],
+          "actualNoChange": 858,
+          "falseChange": 258,
+          "falseChangeRate": 0.3006993006993007,
+          "predictedActive": 1123,
+          "coverage": 0.5615,
+          "exactActionPrecision": 0.5512021371326803,
+          "exactActionRecall": 0.542031523642732
+        }
+      },
+      {
+        "threshold": 0.75,
+        "metrics": {
+          "n": 2000,
+          "correct": 1208,
+          "accuracy": 0.604,
+          "confusion": [
+            [
+              741,
+              41,
+              39,
+              37
+            ],
+            [
+              164,
+              135,
+              35,
+              33
+            ],
+            [
+              178,
+              30,
+              188,
+              29
+            ],
+            [
+              153,
+              32,
+              21,
+              144
+            ]
+          ],
+          "actualNoChange": 858,
+          "falseChange": 117,
+          "falseChangeRate": 0.13636363636363635,
+          "predictedActive": 764,
+          "coverage": 0.382,
+          "exactActionPrecision": 0.6112565445026178,
+          "exactActionRecall": 0.4089316987740806
+        }
+      },
+      {
+        "threshold": 0.85,
+        "metrics": {
+          "n": 2000,
+          "correct": 1107,
+          "accuracy": 0.5535,
+          "confusion": [
+            [
+              821,
+              11,
+              11,
+              15
+            ],
+            [
+              250,
+              77,
+              23,
+              17
+            ],
+            [
+              269,
+              17,
+              119,
+              20
+            ],
+            [
+              227,
+              18,
+              15,
+              90
+            ]
+          ],
+          "actualNoChange": 858,
+          "falseChange": 37,
+          "falseChangeRate": 0.04312354312354312,
+          "predictedActive": 433,
+          "coverage": 0.2165,
+          "exactActionPrecision": 0.6605080831408776,
+          "exactActionRecall": 0.2504378283712785
+        }
+      }
+    ],
+    "corrected": [
+      {
+        "threshold": 0.45,
+        "metrics": {
+          "n": 2000,
+          "correct": 1284,
+          "accuracy": 0.642,
+          "confusion": [
+            [
+              741,
+              48,
+              32,
+              37
+            ],
+            [
+              145,
+              185,
+              17,
+              20
+            ],
+            [
+              173,
+              28,
+              207,
+              17
+            ],
+            [
+              160,
+              26,
+              13,
+              151
+            ]
+          ],
+          "actualNoChange": 858,
+          "falseChange": 117,
+          "falseChangeRate": 0.13636363636363635,
+          "predictedActive": 781,
+          "coverage": 0.3905,
+          "exactActionPrecision": 0.6952624839948783,
+          "exactActionRecall": 0.4754816112084063
+        }
+      },
+      {
+        "threshold": 0.55,
+        "metrics": {
+          "n": 2000,
+          "correct": 1190,
+          "accuracy": 0.595,
+          "confusion": [
+            [
+              794,
+              22,
+              18,
+              24
+            ],
+            [
+              214,
+              129,
+              13,
+              11
+            ],
+            [
+              255,
+              15,
+              145,
+              10
+            ],
+            [
+              203,
+              16,
+              9,
+              122
+            ]
+          ],
+          "actualNoChange": 858,
+          "falseChange": 64,
+          "falseChangeRate": 0.07459207459207459,
+          "predictedActive": 534,
+          "coverage": 0.267,
+          "exactActionPrecision": 0.7415730337078652,
+          "exactActionRecall": 0.3467600700525394
+        }
+      },
+      {
+        "threshold": 0.65,
+        "metrics": {
+          "n": 2000,
+          "correct": 1079,
+          "accuracy": 0.5395,
+          "confusion": [
+            [
+              823,
+              14,
+              8,
+              13
+            ],
+            [
+              269,
+              87,
+              6,
+              5
+            ],
+            [
+              329,
+              7,
+              86,
+              3
+            ],
+            [
+              258,
+              5,
+              4,
+              83
+            ]
+          ],
+          "actualNoChange": 858,
+          "falseChange": 35,
+          "falseChangeRate": 0.04079254079254079,
+          "predictedActive": 321,
+          "coverage": 0.1605,
+          "exactActionPrecision": 0.7975077881619937,
+          "exactActionRecall": 0.22416812609457093
+        }
+      },
+      {
+        "threshold": 0.75,
+        "metrics": {
+          "n": 2000,
+          "correct": 967,
+          "accuracy": 0.4835,
+          "confusion": [
+            [
+              841,
+              6,
+              3,
+              8
+            ],
+            [
+              319,
+              46,
+              1,
+              1
+            ],
+            [
+              389,
+              3,
+              31,
+              2
+            ],
+            [
+              297,
+              2,
+              2,
+              49
+            ]
+          ],
+          "actualNoChange": 858,
+          "falseChange": 17,
+          "falseChangeRate": 0.019813519813519812,
+          "predictedActive": 154,
+          "coverage": 0.077,
+          "exactActionPrecision": 0.8181818181818182,
+          "exactActionRecall": 0.11033274956217162
+        }
+      },
+      {
+        "threshold": 0.85,
+        "metrics": {
+          "n": 2000,
+          "correct": 865,
+          "accuracy": 0.4325,
+          "confusion": [
+            [
+              857,
+              0,
+              0,
+              1
+            ],
+            [
+              366,
+              1,
+              0,
+              0
+            ],
+            [
+              425,
+              0,
+              0,
+              0
+            ],
+            [
+              343,
+              0,
+              0,
+              7
+            ]
+          ],
+          "actualNoChange": 858,
+          "falseChange": 1,
+          "falseChangeRate": 0.0011655011655011655,
+          "predictedActive": 9,
+          "coverage": 0.0045,
+          "exactActionPrecision": 0.8888888888888888,
+          "exactActionRecall": 0.0070052539404553416
+        }
+      }
+    ]
+  },
+  "thresholds": {
+    "original": 0.45,
+    "current": 0.75,
+    "mean": 0.65,
+    "corrected": 0.45,
+    "none": 1.01
+  },
+  "scores": {
+    "original": {
+      "threshold": 0.45,
+      "normal": {
+        "n": 20000,
+        "correct": 13240,
+        "accuracy": 0.662,
+        "confusion": [
+          [
+            7821,
+            567,
+            496,
+            306
+          ],
+          [
+            1199,
+            1940,
+            308,
+            170
+          ],
+          [
+            1230,
+            335,
+            1822,
+            175
+          ],
+          [
+            1397,
+            337,
+            240,
+            1657
+          ]
+        ],
+        "actualNoChange": 9190,
+        "falseChange": 1369,
+        "falseChangeRate": 0.14896626768226334,
+        "predictedActive": 8353,
+        "coverage": 0.41765,
+        "exactActionPrecision": 0.6487489524721657,
+        "exactActionRecall": 0.5012950971322849
+      },
+      "heavyNoise": {
+        "n": 4000,
+        "correct": 2011,
+        "accuracy": 0.50275,
+        "confusion": [
+          [
+            1192,
+            244,
+            241,
+            204
+          ],
+          [
+            244,
+            285,
+            95,
+            80
+          ],
+          [
+            230,
+            120,
+            279,
+            62
+          ],
+          [
+            243,
+            132,
+            94,
+            255
+          ]
+        ],
+        "actualNoChange": 1881,
+        "falseChange": 689,
+        "falseChangeRate": 0.366294524189261,
+        "predictedActive": 2091,
+        "coverage": 0.52275,
+        "exactActionPrecision": 0.3916786226685796,
+        "exactActionRecall": 0.38650306748466257
+      }
+    },
+    "current": {
+      "threshold": 0.75,
+      "normal": {
+        "n": 20000,
+        "correct": 13477,
+        "accuracy": 0.67385,
+        "confusion": [
+          [
+            8015,
+            384,
+            404,
+            387
+          ],
+          [
+            1246,
+            1783,
+            319,
+            269
+          ],
+          [
+            1212,
+            298,
+            1784,
+            268
+          ],
+          [
+            1207,
+            295,
+            234,
+            1895
+          ]
+        ],
+        "actualNoChange": 9190,
+        "falseChange": 1175,
+        "falseChangeRate": 0.12785636561479868,
+        "predictedActive": 8320,
+        "coverage": 0.416,
+        "exactActionPrecision": 0.6564903846153847,
+        "exactActionRecall": 0.50527289546716
+      },
+      "heavyNoise": {
+        "n": 4000,
+        "correct": 2002,
+        "accuracy": 0.5005,
+        "confusion": [
+          [
+            1156,
+            228,
+            250,
+            247
+          ],
+          [
+            233,
+            274,
+            93,
+            104
+          ],
+          [
+            214,
+            113,
+            284,
+            80
+          ],
+          [
+            218,
+            119,
+            99,
+            288
+          ]
+        ],
+        "actualNoChange": 1881,
+        "falseChange": 725,
+        "falseChangeRate": 0.3854332801701223,
+        "predictedActive": 2179,
+        "coverage": 0.54475,
+        "exactActionPrecision": 0.38825149150986693,
+        "exactActionRecall": 0.3992449268522888
+      }
+    },
+    "mean": {
+      "threshold": 0.65,
+      "normal": {
+        "n": 20000,
+        "correct": 12318,
+        "accuracy": 0.6159,
+        "confusion": [
+          [
+            6598,
+            882,
+            888,
+            822
+          ],
+          [
+            925,
+            1878,
+            440,
+            374
+          ],
+          [
+            892,
+            419,
+            1849,
+            402
+          ],
+          [
+            889,
+            381,
+            368,
+            1993
+          ]
+        ],
+        "actualNoChange": 9190,
+        "falseChange": 2592,
+        "falseChangeRate": 0.2820457018498368,
+        "predictedActive": 10696,
+        "coverage": 0.5348,
+        "exactActionPrecision": 0.5347793567688855,
+        "exactActionRecall": 0.5291396854764108
+      },
+      "heavyNoise": {
+        "n": 4000,
+        "correct": 2005,
+        "accuracy": 0.50125,
+        "confusion": [
+          [
+            1137,
+            232,
+            261,
+            251
+          ],
+          [
+            201,
+            262,
+            120,
+            121
+          ],
+          [
+            195,
+            97,
+            287,
+            112
+          ],
+          [
+            205,
+            116,
+            84,
+            319
+          ]
+        ],
+        "actualNoChange": 1881,
+        "falseChange": 744,
+        "falseChangeRate": 0.39553429027113235,
+        "predictedActive": 2262,
+        "coverage": 0.5655,
+        "exactActionPrecision": 0.3837312113174182,
+        "exactActionRecall": 0.4096271826333176
+      }
+    },
+    "corrected": {
+      "threshold": 0.45,
+      "normal": {
+        "n": 20000,
+        "correct": 13136,
+        "accuracy": 0.6568,
+        "confusion": [
+          [
+            7996,
+            482,
+            347,
+            365
+          ],
+          [
+            1350,
+            1853,
+            214,
+            200
+          ],
+          [
+            1475,
+            337,
+            1568,
+            182
+          ],
+          [
+            1463,
+            272,
+            177,
+            1719
+          ]
+        ],
+        "actualNoChange": 9190,
+        "falseChange": 1194,
+        "falseChangeRate": 0.12992383025027204,
+        "predictedActive": 7716,
+        "coverage": 0.3858,
+        "exactActionPrecision": 0.6661482633488854,
+        "exactActionRecall": 0.47548566142460685
+      },
+      "heavyNoise": {
+        "n": 4000,
+        "correct": 1965,
+        "accuracy": 0.49125,
+        "confusion": [
+          [
+            1165,
+            243,
+            228,
+            245
+          ],
+          [
+            262,
+            278,
+            76,
+            88
+          ],
+          [
+            257,
+            128,
+            242,
+            64
+          ],
+          [
+            251,
+            120,
+            73,
+            280
+          ]
+        ],
+        "actualNoChange": 1881,
+        "falseChange": 716,
+        "falseChangeRate": 0.38064859117490696,
+        "predictedActive": 2065,
+        "coverage": 0.51625,
+        "exactActionPrecision": 0.387409200968523,
+        "exactActionRecall": 0.37753657385559225
+      }
+    },
+    "none": {
+      "threshold": 1.01,
+      "normal": {
+        "n": 20000,
+        "correct": 9190,
+        "accuracy": 0.4595,
+        "confusion": [
+          [
+            9190,
+            0,
+            0,
+            0
+          ],
+          [
+            3617,
+            0,
+            0,
+            0
+          ],
+          [
+            3562,
+            0,
+            0,
+            0
+          ],
+          [
+            3631,
+            0,
+            0,
+            0
+          ]
+        ],
+        "actualNoChange": 9190,
+        "falseChange": 0,
+        "falseChangeRate": 0,
+        "predictedActive": 0,
+        "coverage": 0,
+        "exactActionPrecision": 0,
+        "exactActionRecall": 0
+      },
+      "heavyNoise": {
+        "n": 4000,
+        "correct": 1881,
+        "accuracy": 0.47025,
+        "confusion": [
+          [
+            1881,
+            0,
+            0,
+            0
+          ],
+          [
+            704,
+            0,
+            0,
+            0
+          ],
+          [
+            691,
+            0,
+            0,
+            0
+          ],
+          [
+            724,
+            0,
+            0,
+            0
+          ]
+        ],
+        "actualNoChange": 1881,
+        "falseChange": 0,
+        "falseChangeRate": 0,
+        "predictedActive": 0,
+        "coverage": 0,
+        "exactActionPrecision": 0,
+        "exactActionRecall": 0
+      }
+    }
+  },
+  "originalReplayPassed": true,
+  "productionAuthorized": false,
+  "execution": "none"
+}

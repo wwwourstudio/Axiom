@@ -1,0 +1,352 @@
+{
+  "checkpoint": "ceb9b50b5e59f14df5a2c7c6c96741db2e0eb4f3c65b4a7fef83a234d5e0be69",
+  "device": "hosted JS numerical replay; independently assigned flags, no semantic text input",
+  "records": [
+    {
+      "id": "Caputo-2.1",
+      "url": "https://arxiv.org/pdf/0807.3415",
+      "theorem": "Thm 2.1, §2",
+      "statement": "For product μ^N conditioned Σξ(x_i)=ω, noninterference, λ_3 independent of ω, generator L=N^-1Σpairs(P_{outside b}−I), λ_N≥(3λ_3−1)(1−2/N)+1/N; uniform positive if λ_3>1/3.",
+      "scope": "Exact complete-graph conditional collision template only; not Wilson shared plaquette products or actual old marginal.",
+      "before": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "y": [
+        0.45313990665180715,
+        0.7279546851643317,
+        0.05349594977487629,
+        0.5463376393754338
+      ],
+      "losses": [
+        0.08121351513784307,
+        0.5371228854665064,
+        0.662474517803672
+      ],
+      "decision": "retain",
+      "physicalProof": false
+    },
+    {
+      "id": "Caputo-Wilson-noninterference",
+      "url": null,
+      "theorem": "S02.03/v78",
+      "statement": "Actual retained component conditioned sum of plaquette terms has cross-link interactions; need genuine disjoint refresh noninterference plus 3-link gap >1/3 in same λ normalization.",
+      "scope": "Not shown, no inference from isolated pair gaps.",
+      "before": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "y": [
+        0.4727416584430575,
+        0.2114519094250883,
+        0.031062691117733354,
+        0.5282815880423198
+      ],
+      "losses": [
+        0.6243158473354453,
+        0.04721966618562188,
+        0.7491651360435378
+      ],
+      "decision": "request",
+      "physicalProof": false
+    },
+    {
+      "id": "Sasada-1",
+      "url": "https://arxiv.org/pdf/1305.4066",
+      "theorem": "Theorem 1",
+      "statement": "Conditioned product Gamma(γ,1) on Σx_i=Nℰ, nearest-neighbor pair redistribution reversible. λ(ℰ,2)≥C̃ℰ^m ∀ℰ>0 ⇒ λ(ℰ,N)≥C(m,γ) C̃ ℰ^m/N².",
+      "scope": "Exact line-graph energy model; no mapping to SU2 shared plaquette energy or original time.",
+      "before": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "y": [
+        0.45313990665180715,
+        0.7279546851643317,
+        0.05349594977487629,
+        0.5463376393754338
+      ],
+      "losses": [
+        0.08121351513784307,
+        0.5371228854665064,
+        0.662474517803672
+      ],
+      "decision": "retain",
+      "physicalProof": false
+    },
+    {
+      "id": "Sasada-Wilson-conservation",
+      "url": null,
+      "theorem": "S02.03/v78",
+      "statement": "Need actual conditioned law with additive gamma coordinates or an independently checked reversible comparison preserving full conditional energy and gradients; physical N dependence also paid.",
+      "scope": "Absent.",
+      "before": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "y": [
+        0.4727416584430575,
+        0.2114519094250883,
+        0.031062691117733354,
+        0.5282815880423198
+      ],
+      "losses": [
+        0.6243158473354453,
+        0.04721966618562188,
+        0.7491651360435378
+      ],
+      "decision": "request",
+      "physicalProof": false
+    },
+    {
+      "id": "Kolesnikov-Milman-1.3",
+      "url": "https://arxiv.org/pdf/1711.08825",
+      "theorem": "Theorem 1.3",
+      "statement": "On compact connected weighted manifold (M,g,e^-Vdvol), CD(ρ,0), ρ≥0, smooth ∂M with II≥σg and H_μ≥ξ for σ,ξ>0, λ1≥max(σξ,ρ/2); λ1 Var_boundary(f)≤∫|∇∂f|²dν_boundary.",
+      "scope": "Boundary measure e^-Vdσ normalized, not an arbitrary coarea law.",
+      "before": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "y": [
+        0.45313990665180715,
+        0.7279546851643317,
+        0.05349594977487629,
+        0.5463376393754338
+      ],
+      "losses": [
+        0.08121351513784307,
+        0.5371228854665064,
+        0.662474517803672
+      ],
+      "decision": "retain",
+      "physicalProof": false
+    },
+    {
+      "id": "Wilson-coarea-curvature",
+      "url": null,
+      "theorem": "v78 actual component",
+      "statement": "For true regular S-level, conditional law dν_s ∝ p(q)/|∇S(q)| dσ_s. Need matching smooth interior weight Ṽ=−log p+log|∇S| extended and lower CD, II, H_μ bounds or justified comparison with actual boundary; handle critical/trim and total source/J.",
+      "scope": "Missing; compactness or small plaquette alone not these hypotheses.",
+      "before": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "y": [
+        0.4727416584430575,
+        0.2114519094250883,
+        0.031062691117733354,
+        0.5282815880423198
+      ],
+      "losses": [
+        0.6243158473354453,
+        0.04721966618562188,
+        0.7491651360435378
+      ],
+      "decision": "request",
+      "physicalProof": false
+    },
+    {
+      "id": "Legoll-Lelievre-3.1",
+      "url": "https://arxiv.org/pdf/0906.4865",
+      "theorem": "Prop 3.1, eq(34)",
+      "statement": "Euclidean reaction coordinate bounded nonzero |∇ξ|∈[m,M], fiber LSI H(ν|μ_z)≤I/(2ρ), κ=||∇ΣF||∞, λ=||(|∇ξ|²−σ²∘ξ)/(σ²∘ξ)||∞ finite; entropy error E(t)≤M²/(4m²)[λ²+m²β²κ²/ρ²][H(ψ0|μ)−H(ψt|μ)].",
+      "scope": "Conditional coarse-grained diffusion, not original Wilson transfer. H2 is missing fiber inequality.",
+      "before": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "y": [
+        0.45313990665180715,
+        0.7279546851643317,
+        0.05349594977487629,
+        0.5463376393754338
+      ],
+      "losses": [
+        0.08121351513784307,
+        0.5371228854665064,
+        0.662474517803672
+      ],
+      "decision": "retain",
+      "physicalProof": false
+    },
+    {
+      "id": "LL-Wilson-conditional-LSI",
+      "url": null,
+      "theorem": "v78",
+      "statement": "Need valid level-law LSI/PI uniform after real thermal trim, nonvanishing controlled gradient and mixed-force coefficients in correct geometry. Auxiliary Langevin time not original physical time.",
+      "scope": "Unproved; cannot assume.",
+      "before": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "y": [
+        0.4727416584430575,
+        0.2114519094250883,
+        0.031062691117733354,
+        0.5282815880423198
+      ],
+      "losses": [
+        0.6243158473354453,
+        0.04721966618562188,
+        0.7491651360435378
+      ],
+      "decision": "request",
+      "physicalProof": false
+    },
+    {
+      "id": "Chatterjee-10.2",
+      "url": "https://arxiv.org/pdf/1602.01222",
+      "theorem": "Lemma 10.2, Theorem 10.1",
+      "statement": "Free U(N) box B_n axial tree gauge U|E⁰=I; ||I−U(x,y)||HS≤sqrt(2|x|_1 S_B). With b=g0^-2≥2, μ[bS≤C n^d log b]≥1/2 and radius C n^((d+1)/2)√(log b/b).",
+      "scope": "Valid small-field/pressure estimate; on SU2 the same action normalization would be β_W=2b, theorem itself U(N). d4 chart radius small only when n≪(b/log b)^(1/5), not physical a^-1. No conditioned arbitrary pins.",
+      "before": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "y": [
+        0.45313990665180715,
+        0.7279546851643317,
+        0.05349594977487629,
+        0.5463376393754338
+      ],
+      "losses": [
+        0.08121351513784307,
+        0.5371228854665064,
+        0.662474517803672
+      ],
+      "decision": "retain",
+      "physicalProof": false
+    },
+    {
+      "id": "Chatterjee-Wilson-shell",
+      "url": null,
+      "theorem": "C08/S03.06",
+      "statement": "Need true SU2 shell/history conditional small-field gauge law with boundary fixed, source-weighted bad trim, feasible physical block sizes and source-relative actual resolvent R_t≤(ρ−η)J/2.",
+      "scope": "Not supplied by U(N) pressure asymptotic.",
+      "before": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "y": [
+        0.4727416584430575,
+        0.2114519094250883,
+        0.031062691117733354,
+        0.5282815880423198
+      ],
+      "losses": [
+        0.6243158473354453,
+        0.04721966618562188,
+        0.7491651360435378
+      ],
+      "decision": "request",
+      "physicalProof": false
+    },
+    {
+      "id": "Fake-arXiv-2612.09699",
+      "url": "https://arxiv.org/abs/2612.09699",
+      "theorem": "Official title check",
+      "statement": "Official record is Splice Editor: Co-Designing Inference and Training for Agents That Write Code in Edits, not SU2 Langevin PI.",
+      "scope": "Exclude mismatched secondary AI mirror; not a YM result.",
+      "before": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "y": [
+        0.0447622338157978,
+        0.22061033297159072,
+        0.4675573419161559,
+        0.9537626259735756
+      ],
+      "losses": [
+        1.2392000655411732,
+        0.6804207314843547,
+        0.08325266443883025
+      ],
+      "decision": "omit",
+      "physicalProof": false
+    },
+    {
+      "id": "Preprint-claimed-mass-gap",
+      "url": null,
+      "theorem": "Exclude",
+      "statement": "Search surfaced AI-assisted eprints claiming weak-coupling mass gap, premise verification not established; no inclusion as theorem.",
+      "scope": "Not independently validated; no credit.",
+      "before": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "y": [
+        0.0447622338157978,
+        0.22061033297159072,
+        0.4675573419161559,
+        0.9537626259735756
+      ],
+      "losses": [
+        1.2392000655411732,
+        0.6804207314843547,
+        0.08325266443883025
+      ],
+      "decision": "omit",
+      "physicalProof": false
+    },
+    {
+      "id": "Physical-fiber-J",
+      "url": null,
+      "theorem": "S02.05/S03.06",
+      "statement": "Need actual larger-component Γ_C=E Var(f|X_r,S)≤cutoff-compatible tangent energy+source trim AND actual radial/near-zero source attenuation; J genuine norm no floor.",
+      "scope": "Missing; cannot substitute general results.",
+      "before": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "y": [
+        0.4727416584430575,
+        0.2114519094250883,
+        0.031062691117733354,
+        0.5282815880423198
+      ],
+      "losses": [
+        0.6243158473354453,
+        0.04721966618562188,
+        0.7491651360435378
+      ],
+      "decision": "request",
+      "physicalProof": false
+    }
+  ],
+  "counts": {
+    "retain": 5,
+    "request": 6,
+    "omit": 2
+  },
+  "physicalEligible": 0,
+  "proofs": 0,
+  "parent": "09701f30e6ba1ef71890ffae812f328e5567d2c0"
+}

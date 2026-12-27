@@ -1,0 +1,600 @@
+{
+  "schema": "axiom.roadmap.candidate.v1",
+  "scope": "Human/assistant enumerated dependency candidate, not Dojo-generated model graph, no official graph mutation or proofs. Stable ROAD namespace; preserve all existing official nodes and alternative branches. Owner ordering explicit.",
+  "author": "Uncle Ted.",
+  "baseCommit": "3867fc7ecb14c2584561660f9447ab0d56402033",
+  "actualRoot": {
+    "blob": "5c820ca9d454cd7a2af258f4f3de5b59cf57d62c",
+    "sha256": "a733be67388303439fdf2407d6bfb9f7c62f029e9c8ba3b54c926221365f8626",
+    "nativeAudits": 649,
+    "accepted": "FIN-C01 only finite SU2 specialization, not full physical gate"
+  },
+  "canonicalSourceGraph": {
+    "nodeCount": 110,
+    "openChildCount": 31,
+    "sevenOriginalReady": [
+      "H00",
+      "S01",
+      "S02",
+      "S03",
+      "M01",
+      "T01",
+      "T04"
+    ],
+    "preserve": "YangMillsDependencies.json and all 52 continuum interfaces, historical I/C/O do not mean native verified actual binding"
+  },
+  "modelAudit": {
+    "graphRelation": {
+      "path": "experiments/yang-mills-source-binding-loader/graph-selector.model.json",
+      "sha256": "abfe5ccf40c0bd8192052abba5f00203125aace1acfc1846ca60bfd92310e1dd",
+      "scope": "Saved fixed numerical relation classification. Prior receipt 14 request-evidence and 2 unrelated source-crosswalk controls. No theorem selection nor DAG synthesis."
+    },
+    "frontier": {
+      "path": "experiments/lean-ready-frontier-queue/frontier.py",
+      "scope": "Deterministic SQL ready index and ORDER BY seq, reviewed immutable four fixture queue only."
+    },
+    "researchTeacher": {
+      "checkpoint": "6283fb56115887e94f116c4ee466210d65c328b6c4e03137c5150f39cfa2bc18",
+      "actualNativeFlags": [
+        0,
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      "registryFamilies": [
+        "R-FORCE-AT",
+        "R-MARKED-TRANSPORT",
+        "R-THICK-RECOVERY",
+        "R-HIDDEN-CENTER"
+      ],
+      "scoreScope": "Exact saved teacher finite inference on unchanged independently verified measured state; fixed native acceptance proxy, not physical proof probability. Owner permits highest compatible problem despite negative proxy.",
+      "registeredForNewRoadmap": false
+    },
+    "actualSelection": {
+      "ownerEligibleLeaves": [
+        "ROAD.FIN-C02.01",
+        "ROAD.FIN-C02.03"
+      ],
+      "registeredCompatibleLeaves": [],
+      "decision": "ABSTAIN_NO_COMPATIBLE_REGISTERED_ACTION",
+      "newInferenceRun": false,
+      "reason": "No qualified frozen graph-generation or FIN-C02/03/04 theorem ranking schema/registered action. Do not invent feature mappings or scores. Owner-approved FIN-C02 order and deterministic readiness are not learned choice."
+    }
+  },
+  "nodes": [
+    {
+      "id": "FIN-C01",
+      "parent": "FIN-C01",
+      "deps": [],
+      "status": "accepted_exact_native",
+      "claim": "For all k,t and β≥0, actual constructed finite SU2 Wilson partition Z>0, Z<∞ and exact normalized finite Wilson measure is probability.",
+      "source": "3867fc7 finiteSU2C01_verified"
+    },
+    {
+      "id": "ROAD.FIN-C02.01",
+      "parent": "FIN-C02",
+      "deps": [
+        "FIN-C01"
+      ],
+      "status": "ready_unverified",
+      "claim": "Distinct finite coordinate steps commute; construct actual gauge action on finite raw links g(x)U(x,d)g(next(x,d))⁻¹; prove measurable.",
+      "source": "YangMills.lean finiteNext, spatialNext_commute, finitePlaquette"
+    },
+    {
+      "id": "ROAD.FIN-C02.02",
+      "parent": "FIN-C02",
+      "deps": [
+        "ROAD.FIN-C02.01"
+      ],
+      "status": "blocked",
+      "claim": "Actual oriented finite plaquette holonomy transforms by conjugation at anchor; derive trace defect, deduplicated Wilson action and weight invariance.",
+      "source": "finitePlaquetteHolonomy, finiteWilsonAction; Matrix.trace_mul_comm"
+    },
+    {
+      "id": "ROAD.FIN-C02.03",
+      "parent": "FIN-C02",
+      "deps": [
+        "FIN-C01"
+      ],
+      "status": "ready_unverified",
+      "claim": "Actual normalized compact SU2 Haar is left and right invariant; right-translate Haar is left-invariant normalized probability, uniqueness.",
+      "source": "su2NormalizedHaar; pinned Mathlib Measure.haarMeasure_eq_iff"
+    },
+    {
+      "id": "ROAD.FIN-C02.04",
+      "parent": "FIN-C02",
+      "deps": [
+        "ROAD.FIN-C02.01",
+        "ROAD.FIN-C02.03"
+      ],
+      "status": "blocked",
+      "claim": "Finite product Haar invariant under actual gauge map, a coordinatewise fixed left/right multiplication.",
+      "source": "finiteProductHaar; pinned Constructions/Pi invariance instances"
+    },
+    {
+      "id": "ROAD.FIN-C02.05",
+      "parent": "FIN-C02",
+      "deps": [
+        "ROAD.FIN-C02.02",
+        "ROAD.FIN-C02.04"
+      ],
+      "status": "blocked",
+      "claim": "Actual normalized finiteWilsonMeasure is measure-preserving under every finite gauge transformation.",
+      "source": "finiteWilsonMeasure, setLIntegral_comp_preimage"
+    },
+    {
+      "id": "FIN-C02",
+      "parent": "FIN-C02",
+      "deps": [
+        "ROAD.FIN-C02.05"
+      ],
+      "status": "blocked",
+      "claim": "Typed finite-SU2 C02 interface (not caller Prop); whole root exact native proof and axiom audit.",
+      "source": "YangMillsDependencies.json FIN-C02"
+    },
+    {
+      "id": "ROAD.FIN-C03.01",
+      "parent": "FIN-C03",
+      "deps": [
+        "FIN-C02"
+      ],
+      "status": "blocked",
+      "claim": "Define site- and link-reflection involutions on actual even periodic finite time and oriented signed raw links, including reversal/inverse of temporal edges and both reflection boundaries; show geometric action and gauge compatibility.",
+      "source": "finiteTimePeriod=2^(t+2), finiteNext, finitePlaquette"
+    },
+    {
+      "id": "ROAD.FIN-C03.02",
+      "parent": "FIN-C03",
+      "deps": [
+        "ROAD.FIN-C03.01"
+      ],
+      "status": "blocked",
+      "claim": "Prove reflection preserves true product Haar and finite Wilson action with exact boundary plaquette assignment; define bounded complex positive-half cylinder algebra and reflected sesquilinear form on actual finite measure.",
+      "source": "C03 actual boundary compatibility; FIN-C02 measure receipt"
+    },
+    {
+      "id": "ROAD.FIN-C03.03",
+      "parent": "FIN-C03",
+      "deps": [
+        "ROAD.FIN-C03.02"
+      ],
+      "status": "blocked",
+      "claim": "Site reflection positivity: exact left/right action split at two fixed sheets, independent interiors given genuine boundary links, reflection relation, integral of squared modulus with nonnegative boundary weight.",
+      "source": "C03 site reflection; no unconditional half independence"
+    },
+    {
+      "id": "ROAD.FIN-C03.04",
+      "parent": "FIN-C03",
+      "deps": [
+        "ROAD.FIN-C03.02"
+      ],
+      "status": "blocked",
+      "claim": "Prove actual SU2 positive-definite Wilson crossing factor exp((β/2)Re trace(U V⁻¹)) for β≥0 (Gram tensor expansion or equivalent exact representation); prove convergence and nonnegative coefficients.",
+      "source": "finitePlaquetteDefect; actual reflection crossing target; no generic scalar surrogate"
+    },
+    {
+      "id": "ROAD.FIN-C03.05",
+      "parent": "FIN-C03",
+      "deps": [
+        "ROAD.FIN-C03.04"
+      ],
+      "status": "blocked",
+      "claim": "Link reflection: prove actual crossing plaquette factorization with correct temporal-link integration/gauge projection, both periodic seams, and positivity for specified physical positive-half algebra. Character/Gram kernel positivity alone insufficient.",
+      "source": "C03 link reflection actual geometry and physical algebra"
+    },
+    {
+      "id": "FIN-C03",
+      "parent": "FIN-C03",
+      "deps": [
+        "ROAD.FIN-C03.03",
+        "ROAD.FIN-C03.05"
+      ],
+      "status": "blocked",
+      "claim": "Typed actual finite Wilson reflection positivity for site/link cases in declared algebra; exact independent native proof. No restricted no-crossing law substituted.",
+      "source": "YangMillsDependencies.json C03/FIN-C03"
+    },
+    {
+      "id": "ROAD.FIN-C04.01",
+      "parent": "FIN-C04",
+      "deps": [
+        "FIN-C03"
+      ],
+      "status": "blocked",
+      "claim": "Construct actual spatial slice Ω(k) Haar reference, temporal links, spatial half-action and cross-slab Wilson kernel K; prove exact finite periodic partition/observables transfer representation.",
+      "source": "AxiomWilsonStationaryCandidate.Omega, actual finiteWilsonAction"
+    },
+    {
+      "id": "ROAD.FIN-C04.02",
+      "parent": "FIN-C04",
+      "deps": [
+        "ROAD.FIN-C04.01"
+      ],
+      "status": "blocked",
+      "claim": "Define physical gauge-invariant L² subspace/projection; K integral bounded Hilbert-Schmidt compact, symmetric and positive semidefinite by actual C03. Prove gauge compatibility and correct kernel support, not matrix toy.",
+      "source": "C04 actual physical transfer"
+    },
+    {
+      "id": "ROAD.FIN-C04.03",
+      "parent": "FIN-C04",
+      "deps": [
+        "ROAD.FIN-C04.02"
+      ],
+      "status": "blocked",
+      "claim": "Prove strictly positive kernel, actual top eigenvalue λ0>0, positive normalized singlet Ω and uniqueness; handle zero spectrum/domain before logarithm.",
+      "source": "C04 fixed-volume vacuum"
+    },
+    {
+      "id": "FIN-C04",
+      "parent": "FIN-C04",
+      "deps": [
+        "ROAD.FIN-C04.03"
+      ],
+      "status": "blocked",
+      "claim": "Typed actual normalized transfer on physical L², correct time step and vacuum. Native integration only after actual construction.",
+      "source": "YangMillsDependencies.json C04/FIN-C04"
+    },
+    {
+      "id": "ROAD.FIXED-GAP.01",
+      "parent": "C04",
+      "deps": [
+        "FIN-C04"
+      ],
+      "status": "blocked",
+      "claim": "At fixed k and β, prove strictly positive separation/top contraction on actual centered physical Hilbert sector; construct H=−a⁻¹log normalized positive transfer on valid support/domain. This is regulator-specific; no uniform claim.",
+      "source": "C04 fixed cutoff; C12 distinct"
+    },
+    {
+      "id": "ROAD.STATIONARY.01",
+      "parent": "C07",
+      "deps": [
+        "FIN-C04"
+      ],
+      "status": "blocked",
+      "claim": "Construct exact Doob stationary Markov kernel and invariant law Ω² Haar, conditional original-time slab emissions, Kolmogorov consistency on integer-time raw configurations.",
+      "source": "G01 actual original time; C04/C07"
+    },
+    {
+      "id": "ROAD.STATIONARY.02",
+      "parent": "C07",
+      "deps": [
+        "ROAD.STATIONARY.01"
+      ],
+      "status": "blocked",
+      "claim": "Prove actual finite-period time Gibbs local cylinders converge to stationary law at fixed spatial regulator (transfer spectral/trace normalization plus emissions), identify DLR conditional rows and gauge/reflection/translation properties.",
+      "source": "G01 source semantics; not mere periodic lift"
+    },
+    {
+      "id": "ROAD.C05",
+      "parent": "C05",
+      "deps": [
+        "ROAD.STATIONARY.02"
+      ],
+      "status": "blocked",
+      "claim": "Construct local weak spatial-volume subsequence on compact countable raw-link product under exact periodic spatial matching.",
+      "source": "existing C05"
+    },
+    {
+      "id": "ROAD.C06",
+      "parent": "C06",
+      "deps": [
+        "ROAD.C05",
+        "FIN-C03",
+        "FIN-C02"
+      ],
+      "status": "blocked",
+      "claim": "Pass actual cylinder reflection positivity, gauge symmetry and supported translations through local weak limit.",
+      "source": "existing C06"
+    },
+    {
+      "id": "ROAD.C07",
+      "parent": "C07",
+      "deps": [
+        "ROAD.C06",
+        "ROAD.STATIONARY.02"
+      ],
+      "status": "blocked",
+      "claim": "Select boundary-independent translation-invariant cutoff family on all declared observables, establish needed uniqueness or exact substitute.",
+      "source": "existing C07 explicit open"
+    },
+    {
+      "id": "ROAD.C08",
+      "parent": "C08",
+      "deps": [
+        "ROAD.C07",
+        "FIN-C04"
+      ],
+      "status": "blocked",
+      "claim": "Actual blocking pushforward, model/source match and gauge-equivariant retained/complement spaces at each physical scale.",
+      "source": "existing C08"
+    },
+    {
+      "id": "ROAD.C09",
+      "parent": "C09",
+      "deps": [
+        "ROAD.C08"
+      ],
+      "status": "blocked",
+      "claim": "Uniform actual RG relevant/marginal/stable estimates with exceptional history summability.",
+      "source": "existing C09"
+    },
+    {
+      "id": "ROAD.C10",
+      "parent": "C10",
+      "deps": [
+        "ROAD.C09"
+      ],
+      "status": "blocked",
+      "claim": "Exhaustive gauge-invariant relevant/marginal coordinates and remaining interaction contraction.",
+      "source": "existing C10"
+    },
+    {
+      "id": "ROAD.C11",
+      "parent": "C11",
+      "deps": [
+        "ROAD.C10",
+        "ROAD.C09"
+      ],
+      "status": "blocked",
+      "claim": "Physical calibration and tuned matching trajectory/asymptotic freedom with controlled remainders.",
+      "source": "existing C11"
+    },
+    {
+      "id": "ROAD.C12.01",
+      "parent": "C12",
+      "deps": [
+        "ROAD.C11",
+        "ROAD.FIXED-GAP.01",
+        "ROAD.STATIONARY.02"
+      ],
+      "status": "blocked",
+      "claim": "Source binding and actual canonical powered shell variance/resolvent decrement, registered exact branch H00/S01 OR S02/S03; provide uniform margin and T01/T04 compatibility, no J floor.",
+      "source": "existing 110-node physical source DAG"
+    },
+    {
+      "id": "ROAD.C12.02",
+      "parent": "C12",
+      "deps": [
+        "ROAD.C12.01"
+      ],
+      "status": "blocked",
+      "claim": "Actual full physical sector recovery, hidden-center/winding and discarded-sector coercivity, reverse-transfer comparison; uniform positive physical margin across a,V.",
+      "source": "Z01, C12"
+    },
+    {
+      "id": "ROAD.C12",
+      "parent": "C12",
+      "deps": [
+        "ROAD.C12.02",
+        "ROAD.C11"
+      ],
+      "status": "blocked",
+      "claim": "Terminal physical form gap actual uniform in cutoff/volume. Not continuum existence alone.",
+      "source": "existing C12"
+    },
+    {
+      "id": "ROAD.C13",
+      "parent": "C13",
+      "deps": [
+        "ROAD.C12"
+      ],
+      "status": "blocked",
+      "claim": "Uniform actual cutoff form bound with one m*>0 for every sufficiently fine cutoff/all volumes.",
+      "source": "existing C13"
+    },
+    {
+      "id": "ROAD.CONT-REG",
+      "parent": "C14–C23",
+      "deps": [
+        "ROAD.C07",
+        "ROAD.C11",
+        "FIN-C03"
+      ],
+      "status": "blocked",
+      "claim": "Regularized labels, joint tightness, moments, Euclidean covariance, reflection positivity and growth on common physical tests; preserve all canonical C14–C23 obligations.",
+      "source": "existing continuum 52-node ledger"
+    },
+    {
+      "id": "ROAD.CONT-LOCAL",
+      "parent": "C24–C37",
+      "deps": [
+        "ROAD.C07",
+        "ROAD.C11"
+      ],
+      "status": "blocked",
+      "claim": "Actual renormalized local fields, contact extension, full Schwartz OS positivity/growth/clustering, Ward/mixing/stress tensor and nontrivial local witness/cyclic sector; preserve canonical C24–C37.",
+      "source": "existing continuum 52-node ledger"
+    },
+    {
+      "id": "ROAD.CONT-OS",
+      "parent": "C38–C40",
+      "deps": [
+        "ROAD.CONT-LOCAL"
+      ],
+      "status": "blocked",
+      "claim": "Actual local OS Hilbert/reconstruction under established hypotheses, vacuum and positive H; optional C40 stronger net separate.",
+      "source": "existing C38–40"
+    },
+    {
+      "id": "ROAD.CONT-TRANSFER",
+      "parent": "C41–C45",
+      "deps": [
+        "ROAD.CONT-LOCAL",
+        "ROAD.CONT-OS",
+        "ROAD.C11",
+        "ROAD.C07",
+        "FIN-C04"
+      ],
+      "status": "blocked",
+      "claim": "Common bounded physical algebra density, norm and physical-time semigroup convergence, intrinsic strong convergence/generalized Mosco recovery.",
+      "source": "existing C41–45"
+    },
+    {
+      "id": "ROAD.CONT-GAP",
+      "parent": "C48–C51",
+      "deps": [
+        "ROAD.C13",
+        "ROAD.CONT-TRANSFER",
+        "ROAD.CONT-OS",
+        "ROAD.CONT-LOCAL"
+      ],
+      "status": "blocked",
+      "claim": "Transfer uniform actual gap through recovery, construct onto vacuum-preserving intertwiner with local OS theory, identify generator/kernel and positive nontrivial spectral bottom. Alternative C46/C47 independent common-rate route retained in canonical ledger.",
+      "source": "existing C46–51"
+    },
+    {
+      "id": "ROAD.CONT-FINAL",
+      "parent": "C52",
+      "deps": [
+        "ROAD.CONT-GAP",
+        "ROAD.CONT-REG",
+        "ROAD.CONT-LOCAL"
+      ],
+      "status": "blocked",
+      "claim": "Full Clay endpoint only for each compact simple G with all above actual gates, physical scale and unbounded exhaustion; current finite SU2 construction not general G.",
+      "source": "existing C52"
+    }
+  ],
+  "topologyValidation": {
+    "unique": true,
+    "acyclic": true,
+    "layers": [
+      [
+        "FIN-C01"
+      ],
+      [
+        "ROAD.FIN-C02.01",
+        "ROAD.FIN-C02.03"
+      ],
+      [
+        "ROAD.FIN-C02.02",
+        "ROAD.FIN-C02.04"
+      ],
+      [
+        "ROAD.FIN-C02.05"
+      ],
+      [
+        "FIN-C02"
+      ],
+      [
+        "ROAD.FIN-C03.01"
+      ],
+      [
+        "ROAD.FIN-C03.02"
+      ],
+      [
+        "ROAD.FIN-C03.03",
+        "ROAD.FIN-C03.04"
+      ],
+      [
+        "ROAD.FIN-C03.05"
+      ],
+      [
+        "FIN-C03"
+      ],
+      [
+        "ROAD.FIN-C04.01"
+      ],
+      [
+        "ROAD.FIN-C04.02"
+      ],
+      [
+        "ROAD.FIN-C04.03"
+      ],
+      [
+        "FIN-C04"
+      ],
+      [
+        "ROAD.FIXED-GAP.01",
+        "ROAD.STATIONARY.01"
+      ],
+      [
+        "ROAD.STATIONARY.02"
+      ],
+      [
+        "ROAD.C05"
+      ],
+      [
+        "ROAD.C06"
+      ],
+      [
+        "ROAD.C07"
+      ],
+      [
+        "ROAD.C08"
+      ],
+      [
+        "ROAD.C09"
+      ],
+      [
+        "ROAD.C10"
+      ],
+      [
+        "ROAD.C11"
+      ],
+      [
+        "ROAD.C12.01",
+        "ROAD.CONT-REG",
+        "ROAD.CONT-LOCAL"
+      ],
+      [
+        "ROAD.C12.02",
+        "ROAD.CONT-OS"
+      ],
+      [
+        "ROAD.C12",
+        "ROAD.CONT-TRANSFER"
+      ],
+      [
+        "ROAD.C13"
+      ],
+      [
+        "ROAD.CONT-GAP"
+      ],
+      [
+        "ROAD.CONT-FINAL"
+      ]
+    ],
+    "ownerEligibleLeaves": [
+      "ROAD.FIN-C02.01",
+      "ROAD.FIN-C02.03"
+    ]
+  },
+  "limits": "Candidate readiness not proof or dispatch. Chip owns actual C02 native root; no root/official graph writes. No training, automatic source promotion, actual mass-gap/continuum claim.",
+  "executionContract": {
+    "source": "Owner directions received in active conversation; consistent with docs/verified-frontier-training.md. Candidate procedure, not observed model execution.",
+    "stages": [
+      "Bind actual exact active root/source/Mathlib/toolchain and declared finite model; verify accepted predecessor receipts, hashes, axioms, owner scope before scheduling.",
+      "Assign only first actual ready atomic node, independent ready siblings may run in parallel where tool/resource authorization permits; this candidate does not dispatch.",
+      "Compile isolated leaf plus only its exact accepted pinned dependencies. Do not compile whole root every attempt. Record first actual failing native diagnostic (file, theorem, line, error, exact source/hash, start/exit/wall and dependency pins); distinguish compiler startup/load, model proposal and independent verification timing.",
+      "If no meaningful progress on unresolved attempt for >10 seconds, checkpoint diagnostic and stop that attempt; do not call timeout a proof failure unless actual native failure exists. Split the first unresolved obligation into precise typed child goals with exact prerequisites/assumptions; recursively compile only each ready child. Unknown/exhausted/blocked remains explicit, no fake errors or guessed proof.",
+      "When child is genuinely native verified and transitive axioms allowed, prove parent from checked children; work UP by exact prerequisite rechecks and unlock affected descendants only. Do not repeat solved work with unchanged inputs.",
+      "Integrate only accepted compatible source into whole existing canonical YangMills.lean; final complete-root native compile and transitive axiom audit is separate final gate. Update official graph only after exact matching proof receipt, compare-and-swap non-force main and readback. No sorryAx/custom unproved axioms, no changed target/hidden assumptions.",
+      "If frozen model cannot select/generate compatible graph, return abstention with exact reason and request separately qualified capability; do not call deterministic ready ordering or human candidate nodes Dojo output."
+    ],
+    "tenSecondRule": {
+      "thresholdSeconds": 10,
+      "trigger": "No meaningful proof progress on an unresolved attempt; preserve actual wall clock and first actual compiler failure where present.",
+      "notClaim": "Not guaranteed completion or proof of impossibility; native startup/final audit measured separately; no forced hidden retries."
+    },
+    "proofGate": {
+      "nativeLean": "4.37.0-rc2",
+      "mathlib": "0c200c9b54fe785fbaeea52be8f47c60245788bc",
+      "allowedAxioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "reject": [
+        "sorryAx",
+        "unproved custom axiom",
+        "weakened claim",
+        "silent premises",
+        "unbound physical placeholders"
+      ],
+      "rootFinalOnly": true,
+      "actualExecutionObserved": false
+    }
+  }
+}

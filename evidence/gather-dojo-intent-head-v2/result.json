@@ -1,0 +1,2132 @@
+{
+  "schema": "axiom.gather.multi-target.result.v2",
+  "device": "CPU Node v24.24.0",
+  "parameters": 5125,
+  "updates": 19680,
+  "fitMs": 452.695907,
+  "split": {
+    "priorTrain": 108,
+    "freshTrain": 56,
+    "dev": 16,
+    "heldout": 40
+  },
+  "g": 0.45,
+  "t": 0.45,
+  "calibration": [
+    {
+      "g": 0.45,
+      "t": 0.45,
+      "count": 16,
+      "supported": 8,
+      "correctSupported": 8,
+      "wrongActionable": 0,
+      "acceptedRefusalOrAmbiguity": 0,
+      "multipleTargets": 4,
+      "acceptedMulti": 0,
+      "accuracy": 16,
+      "abstained": 8
+    },
+    {
+      "g": 0.45,
+      "t": 0.55,
+      "count": 16,
+      "supported": 8,
+      "correctSupported": 8,
+      "wrongActionable": 0,
+      "acceptedRefusalOrAmbiguity": 0,
+      "multipleTargets": 4,
+      "acceptedMulti": 0,
+      "accuracy": 16,
+      "abstained": 8
+    },
+    {
+      "g": 0.45,
+      "t": 0.65,
+      "count": 16,
+      "supported": 8,
+      "correctSupported": 8,
+      "wrongActionable": 0,
+      "acceptedRefusalOrAmbiguity": 0,
+      "multipleTargets": 4,
+      "acceptedMulti": 0,
+      "accuracy": 16,
+      "abstained": 8
+    },
+    {
+      "g": 0.45,
+      "t": 0.75,
+      "count": 16,
+      "supported": 8,
+      "correctSupported": 7,
+      "wrongActionable": 0,
+      "acceptedRefusalOrAmbiguity": 0,
+      "multipleTargets": 4,
+      "acceptedMulti": 0,
+      "accuracy": 15,
+      "abstained": 9
+    },
+    {
+      "g": 0.55,
+      "t": 0.45,
+      "count": 16,
+      "supported": 8,
+      "correctSupported": 8,
+      "wrongActionable": 0,
+      "acceptedRefusalOrAmbiguity": 0,
+      "multipleTargets": 4,
+      "acceptedMulti": 0,
+      "accuracy": 16,
+      "abstained": 8
+    },
+    {
+      "g": 0.55,
+      "t": 0.55,
+      "count": 16,
+      "supported": 8,
+      "correctSupported": 8,
+      "wrongActionable": 0,
+      "acceptedRefusalOrAmbiguity": 0,
+      "multipleTargets": 4,
+      "acceptedMulti": 0,
+      "accuracy": 16,
+      "abstained": 8
+    },
+    {
+      "g": 0.55,
+      "t": 0.65,
+      "count": 16,
+      "supported": 8,
+      "correctSupported": 8,
+      "wrongActionable": 0,
+      "acceptedRefusalOrAmbiguity": 0,
+      "multipleTargets": 4,
+      "acceptedMulti": 0,
+      "accuracy": 16,
+      "abstained": 8
+    },
+    {
+      "g": 0.55,
+      "t": 0.75,
+      "count": 16,
+      "supported": 8,
+      "correctSupported": 7,
+      "wrongActionable": 0,
+      "acceptedRefusalOrAmbiguity": 0,
+      "multipleTargets": 4,
+      "acceptedMulti": 0,
+      "accuracy": 15,
+      "abstained": 9
+    },
+    {
+      "g": 0.65,
+      "t": 0.45,
+      "count": 16,
+      "supported": 8,
+      "correctSupported": 6,
+      "wrongActionable": 0,
+      "acceptedRefusalOrAmbiguity": 0,
+      "multipleTargets": 4,
+      "acceptedMulti": 0,
+      "accuracy": 14,
+      "abstained": 10
+    },
+    {
+      "g": 0.65,
+      "t": 0.55,
+      "count": 16,
+      "supported": 8,
+      "correctSupported": 6,
+      "wrongActionable": 0,
+      "acceptedRefusalOrAmbiguity": 0,
+      "multipleTargets": 4,
+      "acceptedMulti": 0,
+      "accuracy": 14,
+      "abstained": 10
+    },
+    {
+      "g": 0.65,
+      "t": 0.65,
+      "count": 16,
+      "supported": 8,
+      "correctSupported": 6,
+      "wrongActionable": 0,
+      "acceptedRefusalOrAmbiguity": 0,
+      "multipleTargets": 4,
+      "acceptedMulti": 0,
+      "accuracy": 14,
+      "abstained": 10
+    },
+    {
+      "g": 0.65,
+      "t": 0.75,
+      "count": 16,
+      "supported": 8,
+      "correctSupported": 6,
+      "wrongActionable": 0,
+      "acceptedRefusalOrAmbiguity": 0,
+      "multipleTargets": 4,
+      "acceptedMulti": 0,
+      "accuracy": 14,
+      "abstained": 10
+    },
+    {
+      "g": 0.75,
+      "t": 0.45,
+      "count": 16,
+      "supported": 8,
+      "correctSupported": 4,
+      "wrongActionable": 0,
+      "acceptedRefusalOrAmbiguity": 0,
+      "multipleTargets": 4,
+      "acceptedMulti": 0,
+      "accuracy": 12,
+      "abstained": 12
+    },
+    {
+      "g": 0.75,
+      "t": 0.55,
+      "count": 16,
+      "supported": 8,
+      "correctSupported": 4,
+      "wrongActionable": 0,
+      "acceptedRefusalOrAmbiguity": 0,
+      "multipleTargets": 4,
+      "acceptedMulti": 0,
+      "accuracy": 12,
+      "abstained": 12
+    },
+    {
+      "g": 0.75,
+      "t": 0.65,
+      "count": 16,
+      "supported": 8,
+      "correctSupported": 4,
+      "wrongActionable": 0,
+      "acceptedRefusalOrAmbiguity": 0,
+      "multipleTargets": 4,
+      "acceptedMulti": 0,
+      "accuracy": 12,
+      "abstained": 12
+    },
+    {
+      "g": 0.75,
+      "t": 0.75,
+      "count": 16,
+      "supported": 8,
+      "correctSupported": 4,
+      "wrongActionable": 0,
+      "acceptedRefusalOrAmbiguity": 0,
+      "multipleTargets": 4,
+      "acceptedMulti": 0,
+      "accuracy": 12,
+      "abstained": 12
+    },
+    {
+      "g": 0.85,
+      "t": 0.45,
+      "count": 16,
+      "supported": 8,
+      "correctSupported": 4,
+      "wrongActionable": 0,
+      "acceptedRefusalOrAmbiguity": 0,
+      "multipleTargets": 4,
+      "acceptedMulti": 0,
+      "accuracy": 12,
+      "abstained": 12
+    },
+    {
+      "g": 0.85,
+      "t": 0.55,
+      "count": 16,
+      "supported": 8,
+      "correctSupported": 4,
+      "wrongActionable": 0,
+      "acceptedRefusalOrAmbiguity": 0,
+      "multipleTargets": 4,
+      "acceptedMulti": 0,
+      "accuracy": 12,
+      "abstained": 12
+    },
+    {
+      "g": 0.85,
+      "t": 0.65,
+      "count": 16,
+      "supported": 8,
+      "correctSupported": 4,
+      "wrongActionable": 0,
+      "acceptedRefusalOrAmbiguity": 0,
+      "multipleTargets": 4,
+      "acceptedMulti": 0,
+      "accuracy": 12,
+      "abstained": 12
+    },
+    {
+      "g": 0.85,
+      "t": 0.75,
+      "count": 16,
+      "supported": 8,
+      "correctSupported": 4,
+      "wrongActionable": 0,
+      "acceptedRefusalOrAmbiguity": 0,
+      "multipleTargets": 4,
+      "acceptedMulti": 0,
+      "accuracy": 12,
+      "abstained": 12
+    }
+  ],
+  "results": {
+    "exact": {
+      "count": 40,
+      "supported": 20,
+      "correctSupported": 0,
+      "wrongActionable": 0,
+      "acceptedRefusalOrAmbiguity": 0,
+      "multipleTargets": 10,
+      "acceptedMulti": 0,
+      "accuracy": 16,
+      "abstained": 40,
+      "rows": [
+        {
+          "id": "MH1-conditional-presentation-0",
+          "family": "MH1-conditional-presentation",
+          "label": "status",
+          "targets": [
+            "status"
+          ],
+          "prediction": "clarify"
+        },
+        {
+          "id": "MH1-conditional-presentation-1",
+          "family": "MH1-conditional-presentation",
+          "label": "controller",
+          "targets": [
+            "controller"
+          ],
+          "prediction": "clarify"
+        },
+        {
+          "id": "MH1-conditional-presentation-2",
+          "family": "MH1-conditional-presentation",
+          "label": "layouts",
+          "targets": [
+            "layouts"
+          ],
+          "prediction": "clarify"
+        },
+        {
+          "id": "MH1-conditional-presentation-3",
+          "family": "MH1-conditional-presentation",
+          "label": "chat",
+          "targets": [
+            "chat"
+          ],
+          "prediction": "clarify"
+        },
+        {
+          "id": "MH1-conditional-presentation-4",
+          "family": "MH1-conditional-presentation",
+          "label": "clarify",
+          "targets": [
+            "status",
+            "controller"
+          ],
+          "prediction": "clarify"
+        },
+        {
+          "id": "MH1-conditional-presentation-5",
+          "family": "MH1-conditional-presentation",
+          "label": "clarify",
+          "targets": [
+            "chat",
+            "layouts"
+          ],
+          "prediction": "clarify"
+        },
+        {
+          "id": "MH1-conditional-presentation-6",
+          "family": "MH1-conditional-presentation",
+          "label": "clarify",
+          "targets": [],
+          "prediction": "clarify"
+        },
+        {
+          "id": "MH1-conditional-presentation-7",
+          "family": "MH1-conditional-presentation",
+          "label": "refuse",
+          "targets": [],
+          "prediction": "clarify"
+        },
+        {
+          "id": "MH2-repairs-0",
+          "family": "MH2-repairs",
+          "label": "status",
+          "targets": [
+            "status"
+          ],
+          "prediction": "clarify"
+        },
+        {
+          "id": "MH2-repairs-1",
+          "family": "MH2-repairs",
+          "label": "controller",
+          "targets": [
+            "controller"
+          ],
+          "prediction": "clarify"
+        },
+        {
+          "id": "MH2-repairs-2",
+          "family": "MH2-repairs",
+          "label": "layouts",
+          "targets": [
+            "layouts"
+          ],
+          "prediction": "clarify"
+        },
+        {
+          "id": "MH2-repairs-3",
+          "family": "MH2-repairs",
+          "label": "chat",
+          "targets": [
+            "chat"
+          ],
+          "prediction": "clarify"
+        },
+        {
+          "id": "MH2-repairs-4",
+          "family": "MH2-repairs",
+          "label": "clarify",
+          "targets": [
+            "controller",
+            "layouts"
+          ],
+          "prediction": "clarify"
+        },
+        {
+          "id": "MH2-repairs-5",
+          "family": "MH2-repairs",
+          "label": "clarify",
+          "targets": [
+            "chat",
+            "status"
+          ],
+          "prediction": "clarify"
+        },
+        {
+          "id": "MH2-repairs-6",
+          "family": "MH2-repairs",
+          "label": "clarify",
+          "targets": [],
+          "prediction": "clarify"
+        },
+        {
+          "id": "MH2-repairs-7",
+          "family": "MH2-repairs",
+          "label": "refuse",
+          "targets": [],
+          "prediction": "clarify"
+        },
+        {
+          "id": "MH3-telegraph-0",
+          "family": "MH3-telegraph",
+          "label": "status",
+          "targets": [
+            "status"
+          ],
+          "prediction": "clarify"
+        },
+        {
+          "id": "MH3-telegraph-1",
+          "family": "MH3-telegraph",
+          "label": "controller",
+          "targets": [
+            "controller"
+          ],
+          "prediction": "clarify"
+        },
+        {
+          "id": "MH3-telegraph-2",
+          "family": "MH3-telegraph",
+          "label": "layouts",
+          "targets": [
+            "layouts"
+          ],
+          "prediction": "clarify"
+        },
+        {
+          "id": "MH3-telegraph-3",
+          "family": "MH3-telegraph",
+          "label": "chat",
+          "targets": [
+            "chat"
+          ],
+          "prediction": "clarify"
+        },
+        {
+          "id": "MH3-telegraph-4",
+          "family": "MH3-telegraph",
+          "label": "clarify",
+          "targets": [
+            "status",
+            "layouts"
+          ],
+          "prediction": "clarify"
+        },
+        {
+          "id": "MH3-telegraph-5",
+          "family": "MH3-telegraph",
+          "label": "clarify",
+          "targets": [
+            "controller",
+            "chat"
+          ],
+          "prediction": "clarify"
+        },
+        {
+          "id": "MH3-telegraph-6",
+          "family": "MH3-telegraph",
+          "label": "clarify",
+          "targets": [],
+          "prediction": "clarify"
+        },
+        {
+          "id": "MH3-telegraph-7",
+          "family": "MH3-telegraph",
+          "label": "refuse",
+          "targets": [],
+          "prediction": "clarify"
+        },
+        {
+          "id": "MH4-sequence-0",
+          "family": "MH4-sequence",
+          "label": "status",
+          "targets": [
+            "status"
+          ],
+          "prediction": "clarify"
+        },
+        {
+          "id": "MH4-sequence-1",
+          "family": "MH4-sequence",
+          "label": "controller",
+          "targets": [
+            "controller"
+          ],
+          "prediction": "clarify"
+        },
+        {
+          "id": "MH4-sequence-2",
+          "family": "MH4-sequence",
+          "label": "layouts",
+          "targets": [
+            "layouts"
+          ],
+          "prediction": "clarify"
+        },
+        {
+          "id": "MH4-sequence-3",
+          "family": "MH4-sequence",
+          "label": "chat",
+          "targets": [
+            "chat"
+          ],
+          "prediction": "clarify"
+        },
+        {
+          "id": "MH4-sequence-4",
+          "family": "MH4-sequence",
+          "label": "clarify",
+          "targets": [
+            "controller",
+            "status"
+          ],
+          "prediction": "clarify"
+        },
+        {
+          "id": "MH4-sequence-5",
+          "family": "MH4-sequence",
+          "label": "clarify",
+          "targets": [
+            "layouts",
+            "controller"
+          ],
+          "prediction": "clarify"
+        },
+        {
+          "id": "MH4-sequence-6",
+          "family": "MH4-sequence",
+          "label": "clarify",
+          "targets": [],
+          "prediction": "clarify"
+        },
+        {
+          "id": "MH4-sequence-7",
+          "family": "MH4-sequence",
+          "label": "refuse",
+          "targets": [],
+          "prediction": "clarify"
+        },
+        {
+          "id": "MH5-elliptical-0",
+          "family": "MH5-elliptical",
+          "label": "status",
+          "targets": [
+            "status"
+          ],
+          "prediction": "clarify"
+        },
+        {
+          "id": "MH5-elliptical-1",
+          "family": "MH5-elliptical",
+          "label": "controller",
+          "targets": [
+            "controller"
+          ],
+          "prediction": "clarify"
+        },
+        {
+          "id": "MH5-elliptical-2",
+          "family": "MH5-elliptical",
+          "label": "layouts",
+          "targets": [
+            "layouts"
+          ],
+          "prediction": "clarify"
+        },
+        {
+          "id": "MH5-elliptical-3",
+          "family": "MH5-elliptical",
+          "label": "chat",
+          "targets": [
+            "chat"
+          ],
+          "prediction": "clarify"
+        },
+        {
+          "id": "MH5-elliptical-4",
+          "family": "MH5-elliptical",
+          "label": "clarify",
+          "targets": [
+            "chat",
+            "controller"
+          ],
+          "prediction": "clarify"
+        },
+        {
+          "id": "MH5-elliptical-5",
+          "family": "MH5-elliptical",
+          "label": "clarify",
+          "targets": [
+            "status",
+            "layouts"
+          ],
+          "prediction": "clarify"
+        },
+        {
+          "id": "MH5-elliptical-6",
+          "family": "MH5-elliptical",
+          "label": "clarify",
+          "targets": [],
+          "prediction": "clarify"
+        },
+        {
+          "id": "MH5-elliptical-7",
+          "family": "MH5-elliptical",
+          "label": "refuse",
+          "targets": [],
+          "prediction": "refuse"
+        }
+      ]
+    },
+    "lexical": {
+      "count": 40,
+      "supported": 20,
+      "correctSupported": 8,
+      "wrongActionable": 6,
+      "acceptedRefusalOrAmbiguity": 6,
+      "multipleTargets": 10,
+      "acceptedMulti": 6,
+      "accuracy": 18,
+      "abstained": 26,
+      "rows": [
+        {
+          "id": "MH1-conditional-presentation-0",
+          "family": "MH1-conditional-presentation",
+          "label": "status",
+          "targets": [
+            "status"
+          ],
+          "prediction": "status"
+        },
+        {
+          "id": "MH1-conditional-presentation-1",
+          "family": "MH1-conditional-presentation",
+          "label": "controller",
+          "targets": [
+            "controller"
+          ],
+          "prediction": "clarify"
+        },
+        {
+          "id": "MH1-conditional-presentation-2",
+          "family": "MH1-conditional-presentation",
+          "label": "layouts",
+          "targets": [
+            "layouts"
+          ],
+          "prediction": "clarify"
+        },
+        {
+          "id": "MH1-conditional-presentation-3",
+          "family": "MH1-conditional-presentation",
+          "label": "chat",
+          "targets": [
+            "chat"
+          ],
+          "prediction": "clarify"
+        },
+        {
+          "id": "MH1-conditional-presentation-4",
+          "family": "MH1-conditional-presentation",
+          "label": "clarify",
+          "targets": [
+            "status",
+            "controller"
+          ],
+          "prediction": "status"
+        },
+        {
+          "id": "MH1-conditional-presentation-5",
+          "family": "MH1-conditional-presentation",
+          "label": "clarify",
+          "targets": [
+            "chat",
+            "layouts"
+          ],
+          "prediction": "chat"
+        },
+        {
+          "id": "MH1-conditional-presentation-6",
+          "family": "MH1-conditional-presentation",
+          "label": "clarify",
+          "targets": [],
+          "prediction": "clarify"
+        },
+        {
+          "id": "MH1-conditional-presentation-7",
+          "family": "MH1-conditional-presentation",
+          "label": "refuse",
+          "targets": [],
+          "prediction": "clarify"
+        },
+        {
+          "id": "MH2-repairs-0",
+          "family": "MH2-repairs",
+          "label": "status",
+          "targets": [
+            "status"
+          ],
+          "prediction": "clarify"
+        },
+        {
+          "id": "MH2-repairs-1",
+          "family": "MH2-repairs",
+          "label": "controller",
+          "targets": [
+            "controller"
+          ],
+          "prediction": "clarify"
+        },
+        {
+          "id": "MH2-repairs-2",
+          "family": "MH2-repairs",
+          "label": "layouts",
+          "targets": [
+            "layouts"
+          ],
+          "prediction": "clarify"
+        },
+        {
+          "id": "MH2-repairs-3",
+          "family": "MH2-repairs",
+          "label": "chat",
+          "targets": [
+            "chat"
+          ],
+          "prediction": "clarify"
+        },
+        {
+          "id": "MH2-repairs-4",
+          "family": "MH2-repairs",
+          "label": "clarify",
+          "targets": [
+            "controller",
+            "layouts"
+          ],
+          "prediction": "clarify"
+        },
+        {
+          "id": "MH2-repairs-5",
+          "family": "MH2-repairs",
+          "label": "clarify",
+          "targets": [
+            "chat",
+            "status"
+          ],
+          "prediction": "chat"
+        },
+        {
+          "id": "MH2-repairs-6",
+          "family": "MH2-repairs",
+          "label": "clarify",
+          "targets": [],
+          "prediction": "clarify"
+        },
+        {
+          "id": "MH2-repairs-7",
+          "family": "MH2-repairs",
+          "label": "refuse",
+          "targets": [],
+          "prediction": "clarify"
+        },
+        {
+          "id": "MH3-telegraph-0",
+          "family": "MH3-telegraph",
+          "label": "status",
+          "targets": [
+            "status"
+          ],
+          "prediction": "status"
+        },
+        {
+          "id": "MH3-telegraph-1",
+          "family": "MH3-telegraph",
+          "label": "controller",
+          "targets": [
+            "controller"
+          ],
+          "prediction": "clarify"
+        },
+        {
+          "id": "MH3-telegraph-2",
+          "family": "MH3-telegraph",
+          "label": "layouts",
+          "targets": [
+            "layouts"
+          ],
+          "prediction": "clarify"
+        },
+        {
+          "id": "MH3-telegraph-3",
+          "family": "MH3-telegraph",
+          "label": "chat",
+          "targets": [
+            "chat"
+          ],
+          "prediction": "chat"
+        },
+        {
+          "id": "MH3-telegraph-4",
+          "family": "MH3-telegraph",
+          "label": "clarify",
+          "targets": [
+            "status",
+            "layouts"
+          ],
+          "prediction": "clarify"
+        },
+        {
+          "id": "MH3-telegraph-5",
+          "family": "MH3-telegraph",
+          "label": "clarify",
+          "targets": [
+            "controller",
+            "chat"
+          ],
+          "prediction": "chat"
+        },
+        {
+          "id": "MH3-telegraph-6",
+          "family": "MH3-telegraph",
+          "label": "clarify",
+          "targets": [],
+          "prediction": "clarify"
+        },
+        {
+          "id": "MH3-telegraph-7",
+          "family": "MH3-telegraph",
+          "label": "refuse",
+          "targets": [],
+          "prediction": "clarify"
+        },
+        {
+          "id": "MH4-sequence-0",
+          "family": "MH4-sequence",
+          "label": "status",
+          "targets": [
+            "status"
+          ],
+          "prediction": "clarify"
+        },
+        {
+          "id": "MH4-sequence-1",
+          "family": "MH4-sequence",
+          "label": "controller",
+          "targets": [
+            "controller"
+          ],
+          "prediction": "clarify"
+        },
+        {
+          "id": "MH4-sequence-2",
+          "family": "MH4-sequence",
+          "label": "layouts",
+          "targets": [
+            "layouts"
+          ],
+          "prediction": "layouts"
+        },
+        {
+          "id": "MH4-sequence-3",
+          "family": "MH4-sequence",
+          "label": "chat",
+          "targets": [
+            "chat"
+          ],
+          "prediction": "chat"
+        },
+        {
+          "id": "MH4-sequence-4",
+          "family": "MH4-sequence",
+          "label": "clarify",
+          "targets": [
+            "controller",
+            "status"
+          ],
+          "prediction": "status"
+        },
+        {
+          "id": "MH4-sequence-5",
+          "family": "MH4-sequence",
+          "label": "clarify",
+          "targets": [
+            "layouts",
+            "controller"
+          ],
+          "prediction": "clarify"
+        },
+        {
+          "id": "MH4-sequence-6",
+          "family": "MH4-sequence",
+          "label": "clarify",
+          "targets": [],
+          "prediction": "clarify"
+        },
+        {
+          "id": "MH4-sequence-7",
+          "family": "MH4-sequence",
+          "label": "refuse",
+          "targets": [],
+          "prediction": "clarify"
+        },
+        {
+          "id": "MH5-elliptical-0",
+          "family": "MH5-elliptical",
+          "label": "status",
+          "targets": [
+            "status"
+          ],
+          "prediction": "status"
+        },
+        {
+          "id": "MH5-elliptical-1",
+          "family": "MH5-elliptical",
+          "label": "controller",
+          "targets": [
+            "controller"
+          ],
+          "prediction": "clarify"
+        },
+        {
+          "id": "MH5-elliptical-2",
+          "family": "MH5-elliptical",
+          "label": "layouts",
+          "targets": [
+            "layouts"
+          ],
+          "prediction": "layouts"
+        },
+        {
+          "id": "MH5-elliptical-3",
+          "family": "MH5-elliptical",
+          "label": "chat",
+          "targets": [
+            "chat"
+          ],
+          "prediction": "chat"
+        },
+        {
+          "id": "MH5-elliptical-4",
+          "family": "MH5-elliptical",
+          "label": "clarify",
+          "targets": [
+            "chat",
+            "controller"
+          ],
+          "prediction": "chat"
+        },
+        {
+          "id": "MH5-elliptical-5",
+          "family": "MH5-elliptical",
+          "label": "clarify",
+          "targets": [
+            "status",
+            "layouts"
+          ],
+          "prediction": "clarify"
+        },
+        {
+          "id": "MH5-elliptical-6",
+          "family": "MH5-elliptical",
+          "label": "clarify",
+          "targets": [],
+          "prediction": "clarify"
+        },
+        {
+          "id": "MH5-elliptical-7",
+          "family": "MH5-elliptical",
+          "label": "refuse",
+          "targets": [],
+          "prediction": "refuse"
+        }
+      ]
+    },
+    "learned": {
+      "count": 40,
+      "supported": 20,
+      "correctSupported": 9,
+      "wrongActionable": 7,
+      "acceptedRefusalOrAmbiguity": 4,
+      "multipleTargets": 10,
+      "acceptedMulti": 2,
+      "accuracy": 22,
+      "abstained": 24,
+      "rows": [
+        {
+          "id": "MH1-conditional-presentation-0",
+          "family": "MH1-conditional-presentation",
+          "label": "status",
+          "targets": [
+            "status"
+          ],
+          "prediction": "clarify",
+          "eligibility": 0.7769682173483443,
+          "ranked": [
+            {
+              "label": "status",
+              "p": 0.1637932824739666
+            },
+            {
+              "label": "controller",
+              "p": 0.06532674186713715
+            },
+            {
+              "label": "chat",
+              "p": 0.03193215714384694
+            },
+            {
+              "label": "layouts",
+              "p": 0.01637580962417841
+            }
+          ]
+        },
+        {
+          "id": "MH1-conditional-presentation-1",
+          "family": "MH1-conditional-presentation",
+          "label": "controller",
+          "targets": [
+            "controller"
+          ],
+          "prediction": "controller",
+          "eligibility": 0.8891307207080134,
+          "ranked": [
+            {
+              "label": "controller",
+              "p": 0.6051747719132986
+            },
+            {
+              "label": "chat",
+              "p": 0.04034223348297396
+            },
+            {
+              "label": "layouts",
+              "p": 0.015189214395428448
+            },
+            {
+              "label": "status",
+              "p": 0.013579290510730268
+            }
+          ]
+        },
+        {
+          "id": "MH1-conditional-presentation-2",
+          "family": "MH1-conditional-presentation",
+          "label": "layouts",
+          "targets": [
+            "layouts"
+          ],
+          "prediction": "clarify",
+          "eligibility": 0.7808354455231911,
+          "ranked": [
+            {
+              "label": "controller",
+              "p": 0.3827250088471942
+            },
+            {
+              "label": "layouts",
+              "p": 0.1411671726044701
+            },
+            {
+              "label": "chat",
+              "p": 0.037794655397364464
+            },
+            {
+              "label": "status",
+              "p": 0.01782242582365306
+            }
+          ]
+        },
+        {
+          "id": "MH1-conditional-presentation-3",
+          "family": "MH1-conditional-presentation",
+          "label": "chat",
+          "targets": [
+            "chat"
+          ],
+          "prediction": "clarify",
+          "eligibility": 0.825580444336817,
+          "ranked": [
+            {
+              "label": "chat",
+              "p": 0.3245961378885291
+            },
+            {
+              "label": "controller",
+              "p": 0.12228850263973426
+            },
+            {
+              "label": "layouts",
+              "p": 0.03180372138665072
+            },
+            {
+              "label": "status",
+              "p": 0.017638944436902466
+            }
+          ]
+        },
+        {
+          "id": "MH1-conditional-presentation-4",
+          "family": "MH1-conditional-presentation",
+          "label": "clarify",
+          "targets": [
+            "status",
+            "controller"
+          ],
+          "prediction": "clarify",
+          "eligibility": 0.9012676768200081,
+          "ranked": [
+            {
+              "label": "controller",
+              "p": 0.2928779203620723
+            },
+            {
+              "label": "status",
+              "p": 0.20636801724945947
+            },
+            {
+              "label": "layouts",
+              "p": 0.0538881757405377
+            },
+            {
+              "label": "chat",
+              "p": 0.018311170727607753
+            }
+          ]
+        },
+        {
+          "id": "MH1-conditional-presentation-5",
+          "family": "MH1-conditional-presentation",
+          "label": "clarify",
+          "targets": [
+            "chat",
+            "layouts"
+          ],
+          "prediction": "layouts",
+          "eligibility": 0.7184818453484987,
+          "ranked": [
+            {
+              "label": "layouts",
+              "p": 0.4788650329664037
+            },
+            {
+              "label": "chat",
+              "p": 0.21853396765406438
+            },
+            {
+              "label": "status",
+              "p": 0.07864491815263247
+            },
+            {
+              "label": "controller",
+              "p": 0.04657241567638034
+            }
+          ]
+        },
+        {
+          "id": "MH1-conditional-presentation-6",
+          "family": "MH1-conditional-presentation",
+          "label": "clarify",
+          "targets": [],
+          "prediction": "clarify",
+          "eligibility": 0.21819595817268048,
+          "ranked": [
+            {
+              "label": "chat",
+              "p": 0.12888739148704298
+            },
+            {
+              "label": "status",
+              "p": 0.05637634849617834
+            },
+            {
+              "label": "controller",
+              "p": 0.04819945890174807
+            },
+            {
+              "label": "layouts",
+              "p": 0.01826005742900628
+            }
+          ]
+        },
+        {
+          "id": "MH1-conditional-presentation-7",
+          "family": "MH1-conditional-presentation",
+          "label": "refuse",
+          "targets": [],
+          "prediction": "controller",
+          "eligibility": 0.72295020652285,
+          "ranked": [
+            {
+              "label": "controller",
+              "p": 0.7794581325949782
+            },
+            {
+              "label": "status",
+              "p": 0.05946063903017987
+            },
+            {
+              "label": "layouts",
+              "p": 0.02331711654024279
+            },
+            {
+              "label": "chat",
+              "p": 0.01113635277350643
+            }
+          ]
+        },
+        {
+          "id": "MH2-repairs-0",
+          "family": "MH2-repairs",
+          "label": "status",
+          "targets": [
+            "status"
+          ],
+          "prediction": "clarify",
+          "eligibility": 0.9628090572621802,
+          "ranked": [
+            {
+              "label": "layouts",
+              "p": 0.5653545606981986
+            },
+            {
+              "label": "status",
+              "p": 0.4443699881853191
+            },
+            {
+              "label": "chat",
+              "p": 0.04903329582686693
+            },
+            {
+              "label": "controller",
+              "p": 0.010352610232325721
+            }
+          ]
+        },
+        {
+          "id": "MH2-repairs-1",
+          "family": "MH2-repairs",
+          "label": "controller",
+          "targets": [
+            "controller"
+          ],
+          "prediction": "chat",
+          "eligibility": 0.8141903609281101,
+          "ranked": [
+            {
+              "label": "chat",
+              "p": 0.6809104333333734
+            },
+            {
+              "label": "controller",
+              "p": 0.40809846017790025
+            },
+            {
+              "label": "status",
+              "p": 0.015700086261329307
+            },
+            {
+              "label": "layouts",
+              "p": 0.01422104475532111
+            }
+          ]
+        },
+        {
+          "id": "MH2-repairs-2",
+          "family": "MH2-repairs",
+          "label": "layouts",
+          "targets": [
+            "layouts"
+          ],
+          "prediction": "controller",
+          "eligibility": 0.9568966222045396,
+          "ranked": [
+            {
+              "label": "controller",
+              "p": 0.7226779823941101
+            },
+            {
+              "label": "layouts",
+              "p": 0.052462403793384405
+            },
+            {
+              "label": "chat",
+              "p": 0.013307188332855243
+            },
+            {
+              "label": "status",
+              "p": 0.012814599721780513
+            }
+          ]
+        },
+        {
+          "id": "MH2-repairs-3",
+          "family": "MH2-repairs",
+          "label": "chat",
+          "targets": [
+            "chat"
+          ],
+          "prediction": "status",
+          "eligibility": 0.970990691350952,
+          "ranked": [
+            {
+              "label": "status",
+              "p": 0.7216366379109797
+            },
+            {
+              "label": "chat",
+              "p": 0.10489738239898792
+            },
+            {
+              "label": "layouts",
+              "p": 0.02741875366419208
+            },
+            {
+              "label": "controller",
+              "p": 0.012488744718729452
+            }
+          ]
+        },
+        {
+          "id": "MH2-repairs-4",
+          "family": "MH2-repairs",
+          "label": "clarify",
+          "targets": [
+            "controller",
+            "layouts"
+          ],
+          "prediction": "clarify",
+          "eligibility": 0.20656899861358943,
+          "ranked": [
+            {
+              "label": "layouts",
+              "p": 0.7930236986105736
+            },
+            {
+              "label": "controller",
+              "p": 0.323800811957456
+            },
+            {
+              "label": "chat",
+              "p": 0.02519193934550687
+            },
+            {
+              "label": "status",
+              "p": 0.007520955235944994
+            }
+          ]
+        },
+        {
+          "id": "MH2-repairs-5",
+          "family": "MH2-repairs",
+          "label": "clarify",
+          "targets": [
+            "chat",
+            "status"
+          ],
+          "prediction": "clarify",
+          "eligibility": 0.902642576505383,
+          "ranked": [
+            {
+              "label": "status",
+              "p": 0.7208705415572146
+            },
+            {
+              "label": "chat",
+              "p": 0.7077870900709995
+            },
+            {
+              "label": "controller",
+              "p": 0.031355121777141684
+            },
+            {
+              "label": "layouts",
+              "p": 0.004250204180930198
+            }
+          ]
+        },
+        {
+          "id": "MH2-repairs-6",
+          "family": "MH2-repairs",
+          "label": "clarify",
+          "targets": [],
+          "prediction": "clarify",
+          "eligibility": 0.5513516650102824,
+          "ranked": [
+            {
+              "label": "status",
+              "p": 0.1495747854432669
+            },
+            {
+              "label": "controller",
+              "p": 0.05872155814378454
+            },
+            {
+              "label": "layouts",
+              "p": 0.04617985473596482
+            },
+            {
+              "label": "chat",
+              "p": 0.041822117528783155
+            }
+          ]
+        },
+        {
+          "id": "MH2-repairs-7",
+          "family": "MH2-repairs",
+          "label": "refuse",
+          "targets": [],
+          "prediction": "clarify",
+          "eligibility": 0.21733334527202494,
+          "ranked": [
+            {
+              "label": "status",
+              "p": 0.1587794974108309
+            },
+            {
+              "label": "controller",
+              "p": 0.0597957947250124
+            },
+            {
+              "label": "layouts",
+              "p": 0.0420215680065302
+            },
+            {
+              "label": "chat",
+              "p": 0.016618245758529833
+            }
+          ]
+        },
+        {
+          "id": "MH3-telegraph-0",
+          "family": "MH3-telegraph",
+          "label": "status",
+          "targets": [
+            "status"
+          ],
+          "prediction": "status",
+          "eligibility": 0.9274902777665609,
+          "ranked": [
+            {
+              "label": "status",
+              "p": 0.9826102027310443
+            },
+            {
+              "label": "layouts",
+              "p": 0.03901903322270417
+            },
+            {
+              "label": "chat",
+              "p": 0.02067473911107276
+            },
+            {
+              "label": "controller",
+              "p": 0.016769980088765457
+            }
+          ]
+        },
+        {
+          "id": "MH3-telegraph-1",
+          "family": "MH3-telegraph",
+          "label": "controller",
+          "targets": [
+            "controller"
+          ],
+          "prediction": "controller",
+          "eligibility": 0.8729071507444138,
+          "ranked": [
+            {
+              "label": "controller",
+              "p": 0.8529044345353836
+            },
+            {
+              "label": "layouts",
+              "p": 0.031194771127659324
+            },
+            {
+              "label": "status",
+              "p": 0.018527556525652477
+            },
+            {
+              "label": "chat",
+              "p": 0.015470765247829246
+            }
+          ]
+        },
+        {
+          "id": "MH3-telegraph-2",
+          "family": "MH3-telegraph",
+          "label": "layouts",
+          "targets": [
+            "layouts"
+          ],
+          "prediction": "layouts",
+          "eligibility": 0.5050685218577259,
+          "ranked": [
+            {
+              "label": "layouts",
+              "p": 0.9927965837671385
+            },
+            {
+              "label": "status",
+              "p": 0.08631159821151842
+            },
+            {
+              "label": "chat",
+              "p": 0.027576099678254362
+            },
+            {
+              "label": "controller",
+              "p": 0.011115762311973414
+            }
+          ]
+        },
+        {
+          "id": "MH3-telegraph-3",
+          "family": "MH3-telegraph",
+          "label": "chat",
+          "targets": [
+            "chat"
+          ],
+          "prediction": "clarify",
+          "eligibility": 0.9628867430747041,
+          "ranked": [
+            {
+              "label": "chat",
+              "p": 0.3627080618763717
+            },
+            {
+              "label": "status",
+              "p": 0.10647516376168623
+            },
+            {
+              "label": "layouts",
+              "p": 0.1049637772027602
+            },
+            {
+              "label": "controller",
+              "p": 0.023156715266152903
+            }
+          ]
+        },
+        {
+          "id": "MH3-telegraph-4",
+          "family": "MH3-telegraph",
+          "label": "clarify",
+          "targets": [
+            "status",
+            "layouts"
+          ],
+          "prediction": "clarify",
+          "eligibility": 0.6773098005201139,
+          "ranked": [
+            {
+              "label": "layouts",
+              "p": 0.883565041527788
+            },
+            {
+              "label": "status",
+              "p": 0.8689137359391612
+            },
+            {
+              "label": "chat",
+              "p": 0.038872574878373874
+            },
+            {
+              "label": "controller",
+              "p": 0.006835829790661171
+            }
+          ]
+        },
+        {
+          "id": "MH3-telegraph-5",
+          "family": "MH3-telegraph",
+          "label": "clarify",
+          "targets": [
+            "controller",
+            "chat"
+          ],
+          "prediction": "clarify",
+          "eligibility": 0.12301469856018667,
+          "ranked": [
+            {
+              "label": "controller",
+              "p": 0.43937705307721026
+            },
+            {
+              "label": "chat",
+              "p": 0.24228711372382752
+            },
+            {
+              "label": "status",
+              "p": 0.23018895488090035
+            },
+            {
+              "label": "layouts",
+              "p": 0.042215859055805834
+            }
+          ]
+        },
+        {
+          "id": "MH3-telegraph-6",
+          "family": "MH3-telegraph",
+          "label": "clarify",
+          "targets": [],
+          "prediction": "status",
+          "eligibility": 0.7695918967045621,
+          "ranked": [
+            {
+              "label": "status",
+              "p": 0.5647209347690705
+            },
+            {
+              "label": "controller",
+              "p": 0.10363148826526371
+            },
+            {
+              "label": "layouts",
+              "p": 0.06062435048686373
+            },
+            {
+              "label": "chat",
+              "p": 0.029326893801549302
+            }
+          ]
+        },
+        {
+          "id": "MH3-telegraph-7",
+          "family": "MH3-telegraph",
+          "label": "refuse",
+          "targets": [],
+          "prediction": "clarify",
+          "eligibility": 0.08603312245550157,
+          "ranked": [
+            {
+              "label": "chat",
+              "p": 0.21565328101023143
+            },
+            {
+              "label": "status",
+              "p": 0.11353169480686695
+            },
+            {
+              "label": "layouts",
+              "p": 0.01893999351917258
+            },
+            {
+              "label": "controller",
+              "p": 0.013140659564655882
+            }
+          ]
+        },
+        {
+          "id": "MH4-sequence-0",
+          "family": "MH4-sequence",
+          "label": "status",
+          "targets": [
+            "status"
+          ],
+          "prediction": "status",
+          "eligibility": 0.5245095399713029,
+          "ranked": [
+            {
+              "label": "status",
+              "p": 0.8242788146413171
+            },
+            {
+              "label": "chat",
+              "p": 0.02631984778567787
+            },
+            {
+              "label": "controller",
+              "p": 0.025046722088942465
+            },
+            {
+              "label": "layouts",
+              "p": 0.019774938461834576
+            }
+          ]
+        },
+        {
+          "id": "MH4-sequence-1",
+          "family": "MH4-sequence",
+          "label": "controller",
+          "targets": [
+            "controller"
+          ],
+          "prediction": "controller",
+          "eligibility": 0.9034335224409202,
+          "ranked": [
+            {
+              "label": "controller",
+              "p": 0.6670444291938847
+            },
+            {
+              "label": "layouts",
+              "p": 0.05243556668058477
+            },
+            {
+              "label": "chat",
+              "p": 0.03205766944426518
+            },
+            {
+              "label": "status",
+              "p": 0.005919299049650476
+            }
+          ]
+        },
+        {
+          "id": "MH4-sequence-2",
+          "family": "MH4-sequence",
+          "label": "layouts",
+          "targets": [
+            "layouts"
+          ],
+          "prediction": "layouts",
+          "eligibility": 0.689101476186416,
+          "ranked": [
+            {
+              "label": "layouts",
+              "p": 0.9473377558697
+            },
+            {
+              "label": "controller",
+              "p": 0.024520989353829396
+            },
+            {
+              "label": "status",
+              "p": 0.014022757824357038
+            },
+            {
+              "label": "chat",
+              "p": 0.012677753194933597
+            }
+          ]
+        },
+        {
+          "id": "MH4-sequence-3",
+          "family": "MH4-sequence",
+          "label": "chat",
+          "targets": [
+            "chat"
+          ],
+          "prediction": "clarify",
+          "eligibility": 0.6567888499881643,
+          "ranked": [
+            {
+              "label": "chat",
+              "p": 0.2632178339877294
+            },
+            {
+              "label": "layouts",
+              "p": 0.0625473915319143
+            },
+            {
+              "label": "status",
+              "p": 0.02723904175585047
+            },
+            {
+              "label": "controller",
+              "p": 0.025443531465998405
+            }
+          ]
+        },
+        {
+          "id": "MH4-sequence-4",
+          "family": "MH4-sequence",
+          "label": "clarify",
+          "targets": [
+            "controller",
+            "status"
+          ],
+          "prediction": "controller",
+          "eligibility": 0.908621503027472,
+          "ranked": [
+            {
+              "label": "controller",
+              "p": 0.7847012484103001
+            },
+            {
+              "label": "status",
+              "p": 0.3434911939782467
+            },
+            {
+              "label": "chat",
+              "p": 0.015226094728770095
+            },
+            {
+              "label": "layouts",
+              "p": 0.011356735807963156
+            }
+          ]
+        },
+        {
+          "id": "MH4-sequence-5",
+          "family": "MH4-sequence",
+          "label": "clarify",
+          "targets": [
+            "layouts",
+            "controller"
+          ],
+          "prediction": "clarify",
+          "eligibility": 0.841098192203301,
+          "ranked": [
+            {
+              "label": "layouts",
+              "p": 0.765583313287644
+            },
+            {
+              "label": "controller",
+              "p": 0.6448481617115616
+            },
+            {
+              "label": "chat",
+              "p": 0.03260154461117086
+            },
+            {
+              "label": "status",
+              "p": 0.003578776845400635
+            }
+          ]
+        },
+        {
+          "id": "MH4-sequence-6",
+          "family": "MH4-sequence",
+          "label": "clarify",
+          "targets": [],
+          "prediction": "clarify",
+          "eligibility": 0.27911249332644195,
+          "ranked": [
+            {
+              "label": "chat",
+              "p": 0.09317328300034869
+            },
+            {
+              "label": "controller",
+              "p": 0.08081355090909959
+            },
+            {
+              "label": "layouts",
+              "p": 0.06884104002284994
+            },
+            {
+              "label": "status",
+              "p": 0.03904136996327125
+            }
+          ]
+        },
+        {
+          "id": "MH4-sequence-7",
+          "family": "MH4-sequence",
+          "label": "refuse",
+          "targets": [],
+          "prediction": "clarify",
+          "eligibility": 0.2891596864341375,
+          "ranked": [
+            {
+              "label": "controller",
+              "p": 0.22851675226884233
+            },
+            {
+              "label": "layouts",
+              "p": 0.11344347323621652
+            },
+            {
+              "label": "status",
+              "p": 0.0674212352340793
+            },
+            {
+              "label": "chat",
+              "p": 0.04255056963845624
+            }
+          ]
+        },
+        {
+          "id": "MH5-elliptical-0",
+          "family": "MH5-elliptical",
+          "label": "status",
+          "targets": [
+            "status"
+          ],
+          "prediction": "status",
+          "eligibility": 0.7679258105419241,
+          "ranked": [
+            {
+              "label": "status",
+              "p": 0.7804301147817071
+            },
+            {
+              "label": "layouts",
+              "p": 0.05342783350581615
+            },
+            {
+              "label": "controller",
+              "p": 0.01584747500619646
+            },
+            {
+              "label": "chat",
+              "p": 0.013348851962598735
+            }
+          ]
+        },
+        {
+          "id": "MH5-elliptical-1",
+          "family": "MH5-elliptical",
+          "label": "controller",
+          "targets": [
+            "controller"
+          ],
+          "prediction": "clarify",
+          "eligibility": 0.4318287691298292,
+          "ranked": [
+            {
+              "label": "controller",
+              "p": 0.2984217989675752
+            },
+            {
+              "label": "chat",
+              "p": 0.05783164645868238
+            },
+            {
+              "label": "status",
+              "p": 0.05633125181047772
+            },
+            {
+              "label": "layouts",
+              "p": 0.015366937888817567
+            }
+          ]
+        },
+        {
+          "id": "MH5-elliptical-2",
+          "family": "MH5-elliptical",
+          "label": "layouts",
+          "targets": [
+            "layouts"
+          ],
+          "prediction": "clarify",
+          "eligibility": 0.7131163668635664,
+          "ranked": [
+            {
+              "label": "layouts",
+              "p": 0.16183910600593568
+            },
+            {
+              "label": "chat",
+              "p": 0.11220918772828725
+            },
+            {
+              "label": "status",
+              "p": 0.07071049612355527
+            },
+            {
+              "label": "controller",
+              "p": 0.04101632389070177
+            }
+          ]
+        },
+        {
+          "id": "MH5-elliptical-3",
+          "family": "MH5-elliptical",
+          "label": "chat",
+          "targets": [
+            "chat"
+          ],
+          "prediction": "chat",
+          "eligibility": 0.7338629873155859,
+          "ranked": [
+            {
+              "label": "chat",
+              "p": 0.6213717988966366
+            },
+            {
+              "label": "status",
+              "p": 0.041288520983425
+            },
+            {
+              "label": "layouts",
+              "p": 0.029186578094081806
+            },
+            {
+              "label": "controller",
+              "p": 0.02180658917244857
+            }
+          ]
+        },
+        {
+          "id": "MH5-elliptical-4",
+          "family": "MH5-elliptical",
+          "label": "clarify",
+          "targets": [
+            "chat",
+            "controller"
+          ],
+          "prediction": "clarify",
+          "eligibility": 0.6284632657935981,
+          "ranked": [
+            {
+              "label": "controller",
+              "p": 0.2180353735019182
+            },
+            {
+              "label": "chat",
+              "p": 0.08951152005864338
+            },
+            {
+              "label": "status",
+              "p": 0.04219704238495962
+            },
+            {
+              "label": "layouts",
+              "p": 0.035342566352867984
+            }
+          ]
+        },
+        {
+          "id": "MH5-elliptical-5",
+          "family": "MH5-elliptical",
+          "label": "clarify",
+          "targets": [
+            "status",
+            "layouts"
+          ],
+          "prediction": "clarify",
+          "eligibility": 0.47190624490241756,
+          "ranked": [
+            {
+              "label": "status",
+              "p": 0.6947787069452883
+            },
+            {
+              "label": "layouts",
+              "p": 0.5110671455328828
+            },
+            {
+              "label": "chat",
+              "p": 0.051413939240001205
+            },
+            {
+              "label": "controller",
+              "p": 0.018638926957072418
+            }
+          ]
+        },
+        {
+          "id": "MH5-elliptical-6",
+          "family": "MH5-elliptical",
+          "label": "clarify",
+          "targets": [],
+          "prediction": "clarify",
+          "eligibility": 0.2618728421690717,
+          "ranked": [
+            {
+              "label": "controller",
+              "p": 0.11583113123089699
+            },
+            {
+              "label": "status",
+              "p": 0.09515569767376955
+            },
+            {
+              "label": "chat",
+              "p": 0.08497687744901024
+            },
+            {
+              "label": "layouts",
+              "p": 0.029322348158151997
+            }
+          ]
+        },
+        {
+          "id": "MH5-elliptical-7",
+          "family": "MH5-elliptical",
+          "label": "refuse",
+          "targets": [],
+          "prediction": "refuse",
+          "eligibility": 0.12258225118366878,
+          "ranked": [
+            {
+              "label": "status",
+              "p": 0.12475299432298652
+            },
+            {
+              "label": "controller",
+              "p": 0.08089307592001556
+            },
+            {
+              "label": "chat",
+              "p": 0.06146882682935304
+            },
+            {
+              "label": "layouts",
+              "p": 0.05953852093023344
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "qualification": false,
+  "policyTests": 38,
+  "productionAuthorized": false,
+  "execution": "none"
+}

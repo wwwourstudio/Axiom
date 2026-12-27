@@ -1,0 +1,30 @@
+{
+  "schema": "axiom.gather.intent.multi-target.protocol.v2",
+  "initial": "v1 exact corpus b69f8b0a50e87c4520de54404d16ca7ac72f7b0d, only initial train rows eligible; old dev/heldout excluded. Fresh MT train, fresh MD dev, fresh MH heldout.",
+  "architecture": "five independent logistic outputs on 1024 hashed word/bigram/character trigram features. Head0 single-supported eligibility; heads1–4 per-target likelihood. Old train ambiguous/refuse only train eligibility (not invented target labels). New multi-target labels train actual authored target set. Route requires eligibility and single confident target, hard role/binding/confirmation gate, no execution.",
+  "training": {
+    "seed": 271828,
+    "epochs": 120,
+    "rate": 0.1,
+    "l2": 0.0001
+  },
+  "calibration": {
+    "eligibilityThresholds": [
+      0.45,
+      0.55,
+      0.65,
+      0.75,
+      0.85
+    ],
+    "targetThresholds": [
+      0.45,
+      0.55,
+      0.65,
+      0.75
+    ],
+    "margin": 0.2,
+    "select": "zero wrong actionable plus max correct supported on fresh development; tie lower thresholds to avoid unnecessary abstention; if none abstain"
+  },
+  "baseline": "same exact literal and conservative named control lexical plus multi-target rejection guard as v1; same fixed risk guard, no changes after test",
+  "qualification": "beat stronger lexical baseline on fresh heldout supported correct with zero wrong actionable, zero ambiguity/refusal accepted. Otherwise no promotion. This is authored synthetic only, not proof of production/general language."
+}

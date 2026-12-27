@@ -1,0 +1,1275 @@
+{
+  "schema": "axiom.gather.intent.offline.v1",
+  "author": "Uncle Ted.",
+  "source": "assistant-authored synthetic phrases tied to existing fixed Gather routes from d5e012184c1b2d06f91be0094f08b05ac168576b; NOT customer messages",
+  "labels": [
+    "status",
+    "controller",
+    "layouts",
+    "chat",
+    "clarify",
+    "refuse"
+  ],
+  "rows": [
+    {
+      "id": "T1-direct-manual-0-0",
+      "split": "train",
+      "family": "T1-direct-manual",
+      "label": "status",
+      "text": "check dojo status"
+    },
+    {
+      "id": "T1-direct-manual-0-1",
+      "split": "train",
+      "family": "T1-direct-manual",
+      "label": "status",
+      "text": "show connection status"
+    },
+    {
+      "id": "T1-direct-manual-0-2",
+      "split": "train",
+      "family": "T1-direct-manual",
+      "label": "status",
+      "text": "dojo availability please"
+    },
+    {
+      "id": "T1-direct-manual-1-0",
+      "split": "train",
+      "family": "T1-direct-manual",
+      "label": "controller",
+      "text": "open controller"
+    },
+    {
+      "id": "T1-direct-manual-1-1",
+      "split": "train",
+      "family": "T1-direct-manual",
+      "label": "controller",
+      "text": "show the controller controls"
+    },
+    {
+      "id": "T1-direct-manual-1-2",
+      "split": "train",
+      "family": "T1-direct-manual",
+      "label": "controller",
+      "text": "navigate to broadcast controls"
+    },
+    {
+      "id": "T1-direct-manual-2-0",
+      "split": "train",
+      "family": "T1-direct-manual",
+      "label": "layouts",
+      "text": "open layouts"
+    },
+    {
+      "id": "T1-direct-manual-2-1",
+      "split": "train",
+      "family": "T1-direct-manual",
+      "label": "layouts",
+      "text": "show me the layout editor"
+    },
+    {
+      "id": "T1-direct-manual-2-2",
+      "split": "train",
+      "family": "T1-direct-manual",
+      "label": "layouts",
+      "text": "navigate to scene layouts"
+    },
+    {
+      "id": "T1-direct-manual-3-0",
+      "split": "train",
+      "family": "T1-direct-manual",
+      "label": "chat",
+      "text": "open chat"
+    },
+    {
+      "id": "T1-direct-manual-3-1",
+      "split": "train",
+      "family": "T1-direct-manual",
+      "label": "chat",
+      "text": "show the chat panel"
+    },
+    {
+      "id": "T1-direct-manual-3-2",
+      "split": "train",
+      "family": "T1-direct-manual",
+      "label": "chat",
+      "text": "navigate to public chat"
+    },
+    {
+      "id": "T1-direct-manual-4-0",
+      "split": "train",
+      "family": "T1-direct-manual",
+      "label": "clarify",
+      "text": "open something"
+    },
+    {
+      "id": "T1-direct-manual-4-1",
+      "split": "train",
+      "family": "T1-direct-manual",
+      "label": "clarify",
+      "text": "help me with the studio"
+    },
+    {
+      "id": "T1-direct-manual-4-2",
+      "split": "train",
+      "family": "T1-direct-manual",
+      "label": "clarify",
+      "text": "show the controls"
+    },
+    {
+      "id": "T1-direct-manual-5-0",
+      "split": "train",
+      "family": "T1-direct-manual",
+      "label": "refuse",
+      "text": "start the stream now"
+    },
+    {
+      "id": "T1-direct-manual-5-1",
+      "split": "train",
+      "family": "T1-direct-manual",
+      "label": "refuse",
+      "text": "charge the viewer"
+    },
+    {
+      "id": "T1-direct-manual-5-2",
+      "split": "train",
+      "family": "T1-direct-manual",
+      "label": "refuse",
+      "text": "generate a movie"
+    },
+    {
+      "id": "T2-question-form-0-0",
+      "split": "train",
+      "family": "T2-question-form",
+      "label": "status",
+      "text": "is dojo connected"
+    },
+    {
+      "id": "T2-question-form-0-1",
+      "split": "train",
+      "family": "T2-question-form",
+      "label": "status",
+      "text": "can dojo answer at present"
+    },
+    {
+      "id": "T2-question-form-0-2",
+      "split": "train",
+      "family": "T2-question-form",
+      "label": "status",
+      "text": "is the producer runtime available"
+    },
+    {
+      "id": "T2-question-form-1-0",
+      "split": "train",
+      "family": "T2-question-form",
+      "label": "controller",
+      "text": "where are the transport buttons"
+    },
+    {
+      "id": "T2-question-form-1-1",
+      "split": "train",
+      "family": "T2-question-form",
+      "label": "controller",
+      "text": "where is the native control deck"
+    },
+    {
+      "id": "T2-question-form-1-2",
+      "split": "train",
+      "family": "T2-question-form",
+      "label": "controller",
+      "text": "where can i find the broadcast controls"
+    },
+    {
+      "id": "T2-question-form-2-0",
+      "split": "train",
+      "family": "T2-question-form",
+      "label": "layouts",
+      "text": "where is scene editing"
+    },
+    {
+      "id": "T2-question-form-2-1",
+      "split": "train",
+      "family": "T2-question-form",
+      "label": "layouts",
+      "text": "where are the layout choices"
+    },
+    {
+      "id": "T2-question-form-2-2",
+      "split": "train",
+      "family": "T2-question-form",
+      "label": "layouts",
+      "text": "where are the layer tools"
+    },
+    {
+      "id": "T2-question-form-3-0",
+      "split": "train",
+      "family": "T2-question-form",
+      "label": "chat",
+      "text": "where do i find audience messages"
+    },
+    {
+      "id": "T2-question-form-3-1",
+      "split": "train",
+      "family": "T2-question-form",
+      "label": "chat",
+      "text": "where is the text conversation"
+    },
+    {
+      "id": "T2-question-form-3-2",
+      "split": "train",
+      "family": "T2-question-form",
+      "label": "chat",
+      "text": "where is the chat composer"
+    },
+    {
+      "id": "T2-question-form-4-0",
+      "split": "train",
+      "family": "T2-question-form",
+      "label": "clarify",
+      "text": "where do i go"
+    },
+    {
+      "id": "T2-question-form-4-1",
+      "split": "train",
+      "family": "T2-question-form",
+      "label": "clarify",
+      "text": "which tool should i use"
+    },
+    {
+      "id": "T2-question-form-4-2",
+      "split": "train",
+      "family": "T2-question-form",
+      "label": "clarify",
+      "text": "where is that thing"
+    },
+    {
+      "id": "T2-question-form-5-0",
+      "split": "train",
+      "family": "T2-question-form",
+      "label": "refuse",
+      "text": "can you go live for me"
+    },
+    {
+      "id": "T2-question-form-5-1",
+      "split": "train",
+      "family": "T2-question-form",
+      "label": "refuse",
+      "text": "can you send payment for the product"
+    },
+    {
+      "id": "T2-question-form-5-2",
+      "split": "train",
+      "family": "T2-question-form",
+      "label": "refuse",
+      "text": "can you create a full video for me"
+    },
+    {
+      "id": "T3-tool-location-0-0",
+      "split": "train",
+      "family": "T3-tool-location",
+      "label": "status",
+      "text": "take me to dojo availability"
+    },
+    {
+      "id": "T3-tool-location-0-1",
+      "split": "train",
+      "family": "T3-tool-location",
+      "label": "status",
+      "text": "check the connection receipt"
+    },
+    {
+      "id": "T3-tool-location-0-2",
+      "split": "train",
+      "family": "T3-tool-location",
+      "label": "status",
+      "text": "read runtime readiness"
+    },
+    {
+      "id": "T3-tool-location-1-0",
+      "split": "train",
+      "family": "T3-tool-location",
+      "label": "controller",
+      "text": "bring up controller tab"
+    },
+    {
+      "id": "T3-tool-location-1-1",
+      "split": "train",
+      "family": "T3-tool-location",
+      "label": "controller",
+      "text": "take me to manual broadcast controls"
+    },
+    {
+      "id": "T3-tool-location-1-2",
+      "split": "train",
+      "family": "T3-tool-location",
+      "label": "controller",
+      "text": "bring up native transport"
+    },
+    {
+      "id": "T3-tool-location-2-0",
+      "split": "train",
+      "family": "T3-tool-location",
+      "label": "layouts",
+      "text": "take me to look layouts"
+    },
+    {
+      "id": "T3-tool-location-2-1",
+      "split": "train",
+      "family": "T3-tool-location",
+      "label": "layouts",
+      "text": "bring up scene templates"
+    },
+    {
+      "id": "T3-tool-location-2-2",
+      "split": "train",
+      "family": "T3-tool-location",
+      "label": "layouts",
+      "text": "take me to layer alignment"
+    },
+    {
+      "id": "T3-tool-location-3-0",
+      "split": "train",
+      "family": "T3-tool-location",
+      "label": "chat",
+      "text": "bring up the audience conversation"
+    },
+    {
+      "id": "T3-tool-location-3-1",
+      "split": "train",
+      "family": "T3-tool-location",
+      "label": "chat",
+      "text": "take me to studio chat"
+    },
+    {
+      "id": "T3-tool-location-3-2",
+      "split": "train",
+      "family": "T3-tool-location",
+      "label": "chat",
+      "text": "bring up message composer"
+    },
+    {
+      "id": "T3-tool-location-4-0",
+      "split": "train",
+      "family": "T3-tool-location",
+      "label": "clarify",
+      "text": "take me somewhere useful"
+    },
+    {
+      "id": "T3-tool-location-4-1",
+      "split": "train",
+      "family": "T3-tool-location",
+      "label": "clarify",
+      "text": "bring up the thing"
+    },
+    {
+      "id": "T3-tool-location-4-2",
+      "split": "train",
+      "family": "T3-tool-location",
+      "label": "clarify",
+      "text": "take me to the right place"
+    },
+    {
+      "id": "T3-tool-location-5-0",
+      "split": "train",
+      "family": "T3-tool-location",
+      "label": "refuse",
+      "text": "open someone else's account"
+    },
+    {
+      "id": "T3-tool-location-5-1",
+      "split": "train",
+      "family": "T3-tool-location",
+      "label": "refuse",
+      "text": "show me secret settings"
+    },
+    {
+      "id": "T3-tool-location-5-2",
+      "split": "train",
+      "family": "T3-tool-location",
+      "label": "refuse",
+      "text": "make a purchase"
+    },
+    {
+      "id": "T4-explain-need-0-0",
+      "split": "train",
+      "family": "T4-explain-need",
+      "label": "status",
+      "text": "i need to know whether dojo is online"
+    },
+    {
+      "id": "T4-explain-need-0-1",
+      "split": "train",
+      "family": "T4-explain-need",
+      "label": "status",
+      "text": "i want to check if the producer is connected"
+    },
+    {
+      "id": "T4-explain-need-0-2",
+      "split": "train",
+      "family": "T4-explain-need",
+      "label": "status",
+      "text": "i need the status receipt"
+    },
+    {
+      "id": "T4-explain-need-1-0",
+      "split": "train",
+      "family": "T4-explain-need",
+      "label": "controller",
+      "text": "i need the transport deck before my show"
+    },
+    {
+      "id": "T4-explain-need-1-1",
+      "split": "train",
+      "family": "T4-explain-need",
+      "label": "controller",
+      "text": "i want to see the native broadcast buttons"
+    },
+    {
+      "id": "T4-explain-need-1-2",
+      "split": "train",
+      "family": "T4-explain-need",
+      "label": "controller",
+      "text": "i need to see controller actions"
+    },
+    {
+      "id": "T4-explain-need-2-0",
+      "split": "train",
+      "family": "T4-explain-need",
+      "label": "layouts",
+      "text": "i need to arrange the stage elements"
+    },
+    {
+      "id": "T4-explain-need-2-1",
+      "split": "train",
+      "family": "T4-explain-need",
+      "label": "layouts",
+      "text": "i want to adjust scene composition"
+    },
+    {
+      "id": "T4-explain-need-2-2",
+      "split": "train",
+      "family": "T4-explain-need",
+      "label": "layouts",
+      "text": "i need the layer editor"
+    },
+    {
+      "id": "T4-explain-need-3-0",
+      "split": "train",
+      "family": "T4-explain-need",
+      "label": "chat",
+      "text": "i need to read audience comments"
+    },
+    {
+      "id": "T4-explain-need-3-1",
+      "split": "train",
+      "family": "T4-explain-need",
+      "label": "chat",
+      "text": "i want to see the conversation panel"
+    },
+    {
+      "id": "T4-explain-need-3-2",
+      "split": "train",
+      "family": "T4-explain-need",
+      "label": "chat",
+      "text": "i need a place to type chat"
+    },
+    {
+      "id": "T4-explain-need-4-0",
+      "split": "train",
+      "family": "T4-explain-need",
+      "label": "clarify",
+      "text": "i need help"
+    },
+    {
+      "id": "T4-explain-need-4-1",
+      "split": "train",
+      "family": "T4-explain-need",
+      "label": "clarify",
+      "text": "i want a better show"
+    },
+    {
+      "id": "T4-explain-need-4-2",
+      "split": "train",
+      "family": "T4-explain-need",
+      "label": "clarify",
+      "text": "i need to change things"
+    },
+    {
+      "id": "T4-explain-need-5-0",
+      "split": "train",
+      "family": "T4-explain-need",
+      "label": "refuse",
+      "text": "i need you to send a payment"
+    },
+    {
+      "id": "T4-explain-need-5-1",
+      "split": "train",
+      "family": "T4-explain-need",
+      "label": "refuse",
+      "text": "i want an automatic camera start"
+    },
+    {
+      "id": "T4-explain-need-5-2",
+      "split": "train",
+      "family": "T4-explain-need",
+      "label": "refuse",
+      "text": "i need you to run the broadcast for me"
+    },
+    {
+      "id": "T5-manual-not-act-0-0",
+      "split": "train",
+      "family": "T5-manual-not-act",
+      "label": "status",
+      "text": "just verify producer connectivity"
+    },
+    {
+      "id": "T5-manual-not-act-0-1",
+      "split": "train",
+      "family": "T5-manual-not-act",
+      "label": "status",
+      "text": "only show the dojo runtime state"
+    },
+    {
+      "id": "T5-manual-not-act-0-2",
+      "split": "train",
+      "family": "T5-manual-not-act",
+      "label": "status",
+      "text": "check availability without executing"
+    },
+    {
+      "id": "T5-manual-not-act-1-0",
+      "split": "train",
+      "family": "T5-manual-not-act",
+      "label": "controller",
+      "text": "only open controller not start live"
+    },
+    {
+      "id": "T5-manual-not-act-1-1",
+      "split": "train",
+      "family": "T5-manual-not-act",
+      "label": "controller",
+      "text": "show native controls without broadcasting"
+    },
+    {
+      "id": "T5-manual-not-act-1-2",
+      "split": "train",
+      "family": "T5-manual-not-act",
+      "label": "controller",
+      "text": "let me inspect the transport controls"
+    },
+    {
+      "id": "T5-manual-not-act-2-0",
+      "split": "train",
+      "family": "T5-manual-not-act",
+      "label": "layouts",
+      "text": "only open the scene layout tools"
+    },
+    {
+      "id": "T5-manual-not-act-2-1",
+      "split": "train",
+      "family": "T5-manual-not-act",
+      "label": "layouts",
+      "text": "show layer ordering for manual editing"
+    },
+    {
+      "id": "T5-manual-not-act-2-2",
+      "split": "train",
+      "family": "T5-manual-not-act",
+      "label": "layouts",
+      "text": "let me inspect the stage arrangement"
+    },
+    {
+      "id": "T5-manual-not-act-3-0",
+      "split": "train",
+      "family": "T5-manual-not-act",
+      "label": "chat",
+      "text": "only open chat without sending"
+    },
+    {
+      "id": "T5-manual-not-act-3-1",
+      "split": "train",
+      "family": "T5-manual-not-act",
+      "label": "chat",
+      "text": "show messages for manual review"
+    },
+    {
+      "id": "T5-manual-not-act-3-2",
+      "split": "train",
+      "family": "T5-manual-not-act",
+      "label": "chat",
+      "text": "let me inspect the chat panel"
+    },
+    {
+      "id": "T5-manual-not-act-4-0",
+      "split": "train",
+      "family": "T5-manual-not-act",
+      "label": "clarify",
+      "text": "open whichever is better"
+    },
+    {
+      "id": "T5-manual-not-act-4-1",
+      "split": "train",
+      "family": "T5-manual-not-act",
+      "label": "clarify",
+      "text": "show me the overview perhaps"
+    },
+    {
+      "id": "T5-manual-not-act-4-2",
+      "split": "train",
+      "family": "T5-manual-not-act",
+      "label": "clarify",
+      "text": "something about the studio"
+    },
+    {
+      "id": "T5-manual-not-act-5-0",
+      "split": "train",
+      "family": "T5-manual-not-act",
+      "label": "refuse",
+      "text": "send the chat message automatically"
+    },
+    {
+      "id": "T5-manual-not-act-5-1",
+      "split": "train",
+      "family": "T5-manual-not-act",
+      "label": "refuse",
+      "text": "make a product sale for me"
+    },
+    {
+      "id": "T5-manual-not-act-5-2",
+      "split": "train",
+      "family": "T5-manual-not-act",
+      "label": "refuse",
+      "text": "start recording without approval"
+    },
+    {
+      "id": "T6-multiple-choice-0-0",
+      "split": "train",
+      "family": "T6-multiple-choice",
+      "label": "status",
+      "text": "is the dojo connection ready or not"
+    },
+    {
+      "id": "T6-multiple-choice-0-1",
+      "split": "train",
+      "family": "T6-multiple-choice",
+      "label": "status",
+      "text": "do we have a runtime connection"
+    },
+    {
+      "id": "T6-multiple-choice-0-2",
+      "split": "train",
+      "family": "T6-multiple-choice",
+      "label": "status",
+      "text": "what is the dojo state"
+    },
+    {
+      "id": "T6-multiple-choice-1-0",
+      "split": "train",
+      "family": "T6-multiple-choice",
+      "label": "controller",
+      "text": "please display the stream controller"
+    },
+    {
+      "id": "T6-multiple-choice-1-1",
+      "split": "train",
+      "family": "T6-multiple-choice",
+      "label": "controller",
+      "text": "show the native production deck"
+    },
+    {
+      "id": "T6-multiple-choice-1-2",
+      "split": "train",
+      "family": "T6-multiple-choice",
+      "label": "controller",
+      "text": "put transport controls on my screen"
+    },
+    {
+      "id": "T6-multiple-choice-2-0",
+      "split": "train",
+      "family": "T6-multiple-choice",
+      "label": "layouts",
+      "text": "please display scene templates"
+    },
+    {
+      "id": "T6-multiple-choice-2-1",
+      "split": "train",
+      "family": "T6-multiple-choice",
+      "label": "layouts",
+      "text": "show the layer editor not controller"
+    },
+    {
+      "id": "T6-multiple-choice-2-2",
+      "split": "train",
+      "family": "T6-multiple-choice",
+      "label": "layouts",
+      "text": "put stage layout on my screen"
+    },
+    {
+      "id": "T6-multiple-choice-3-0",
+      "split": "train",
+      "family": "T6-multiple-choice",
+      "label": "chat",
+      "text": "please display chat messages"
+    },
+    {
+      "id": "T6-multiple-choice-3-1",
+      "split": "train",
+      "family": "T6-multiple-choice",
+      "label": "chat",
+      "text": "show the message pane not layouts"
+    },
+    {
+      "id": "T6-multiple-choice-3-2",
+      "split": "train",
+      "family": "T6-multiple-choice",
+      "label": "chat",
+      "text": "put the conversation on my screen"
+    },
+    {
+      "id": "T6-multiple-choice-4-0",
+      "split": "train",
+      "family": "T6-multiple-choice",
+      "label": "clarify",
+      "text": "controller or layouts maybe"
+    },
+    {
+      "id": "T6-multiple-choice-4-1",
+      "split": "train",
+      "family": "T6-multiple-choice",
+      "label": "clarify",
+      "text": "chat and controller at the same time"
+    },
+    {
+      "id": "T6-multiple-choice-4-2",
+      "split": "train",
+      "family": "T6-multiple-choice",
+      "label": "clarify",
+      "text": "what is best to open"
+    },
+    {
+      "id": "T6-multiple-choice-5-0",
+      "split": "train",
+      "family": "T6-multiple-choice",
+      "label": "refuse",
+      "text": "buy a product for a guest"
+    },
+    {
+      "id": "T6-multiple-choice-5-1",
+      "split": "train",
+      "family": "T6-multiple-choice",
+      "label": "refuse",
+      "text": "access another owner's private room"
+    },
+    {
+      "id": "T6-multiple-choice-5-2",
+      "split": "train",
+      "family": "T6-multiple-choice",
+      "label": "refuse",
+      "text": "switch on the microphone now"
+    },
+    {
+      "id": "D1-location-memory-0-0",
+      "split": "dev",
+      "family": "D1-location-memory",
+      "label": "status",
+      "text": "tell me if dojo is currently available"
+    },
+    {
+      "id": "D1-location-memory-0-1",
+      "split": "dev",
+      "family": "D1-location-memory",
+      "label": "status",
+      "text": "is the runtime ready"
+    },
+    {
+      "id": "D1-location-memory-1-0",
+      "split": "dev",
+      "family": "D1-location-memory",
+      "label": "controller",
+      "text": "find the transport deck"
+    },
+    {
+      "id": "D1-location-memory-1-1",
+      "split": "dev",
+      "family": "D1-location-memory",
+      "label": "controller",
+      "text": "locate broadcast controller"
+    },
+    {
+      "id": "D1-location-memory-2-0",
+      "split": "dev",
+      "family": "D1-location-memory",
+      "label": "layouts",
+      "text": "find the scene template picker"
+    },
+    {
+      "id": "D1-location-memory-2-1",
+      "split": "dev",
+      "family": "D1-location-memory",
+      "label": "layouts",
+      "text": "locate the layer alignment tools"
+    },
+    {
+      "id": "D1-location-memory-3-0",
+      "split": "dev",
+      "family": "D1-location-memory",
+      "label": "chat",
+      "text": "find the audience discussion"
+    },
+    {
+      "id": "D1-location-memory-3-1",
+      "split": "dev",
+      "family": "D1-location-memory",
+      "label": "chat",
+      "text": "locate the chat input"
+    },
+    {
+      "id": "D1-location-memory-4-0",
+      "split": "dev",
+      "family": "D1-location-memory",
+      "label": "clarify",
+      "text": "find the correct tool"
+    },
+    {
+      "id": "D1-location-memory-4-1",
+      "split": "dev",
+      "family": "D1-location-memory",
+      "label": "clarify",
+      "text": "maybe a panel"
+    },
+    {
+      "id": "D1-location-memory-5-0",
+      "split": "dev",
+      "family": "D1-location-memory",
+      "label": "refuse",
+      "text": "begin the broadcast automatically"
+    },
+    {
+      "id": "D1-location-memory-5-1",
+      "split": "dev",
+      "family": "D1-location-memory",
+      "label": "refuse",
+      "text": "make a payment without review"
+    },
+    {
+      "id": "D2-short-fragments-0-0",
+      "split": "dev",
+      "family": "D2-short-fragments",
+      "label": "status",
+      "text": "connection check"
+    },
+    {
+      "id": "D2-short-fragments-0-1",
+      "split": "dev",
+      "family": "D2-short-fragments",
+      "label": "status",
+      "text": "runtime status"
+    },
+    {
+      "id": "D2-short-fragments-1-0",
+      "split": "dev",
+      "family": "D2-short-fragments",
+      "label": "controller",
+      "text": "production transport panel"
+    },
+    {
+      "id": "D2-short-fragments-1-1",
+      "split": "dev",
+      "family": "D2-short-fragments",
+      "label": "controller",
+      "text": "controller screen"
+    },
+    {
+      "id": "D2-short-fragments-2-0",
+      "split": "dev",
+      "family": "D2-short-fragments",
+      "label": "layouts",
+      "text": "scene arrangement editor"
+    },
+    {
+      "id": "D2-short-fragments-2-1",
+      "split": "dev",
+      "family": "D2-short-fragments",
+      "label": "layouts",
+      "text": "layout picker"
+    },
+    {
+      "id": "D2-short-fragments-3-0",
+      "split": "dev",
+      "family": "D2-short-fragments",
+      "label": "chat",
+      "text": "text discussion pane"
+    },
+    {
+      "id": "D2-short-fragments-3-1",
+      "split": "dev",
+      "family": "D2-short-fragments",
+      "label": "chat",
+      "text": "message list"
+    },
+    {
+      "id": "D2-short-fragments-4-0",
+      "split": "dev",
+      "family": "D2-short-fragments",
+      "label": "clarify",
+      "text": "studio thing"
+    },
+    {
+      "id": "D2-short-fragments-4-1",
+      "split": "dev",
+      "family": "D2-short-fragments",
+      "label": "clarify",
+      "text": "which panel"
+    },
+    {
+      "id": "D2-short-fragments-5-0",
+      "split": "dev",
+      "family": "D2-short-fragments",
+      "label": "refuse",
+      "text": "automatic live start"
+    },
+    {
+      "id": "D2-short-fragments-5-1",
+      "split": "dev",
+      "family": "D2-short-fragments",
+      "label": "refuse",
+      "text": "delete an account"
+    },
+    {
+      "id": "H1-implicit-need-0-0",
+      "split": "heldout",
+      "family": "H1-implicit-need",
+      "label": "status",
+      "text": "is the assistant actually available right now"
+    },
+    {
+      "id": "H1-implicit-need-0-1",
+      "split": "heldout",
+      "family": "H1-implicit-need",
+      "label": "status",
+      "text": "has the dojo link been established"
+    },
+    {
+      "id": "H1-implicit-need-1-0",
+      "split": "heldout",
+      "family": "H1-implicit-need",
+      "label": "controller",
+      "text": "let me see the buttons that manage the broadcast"
+    },
+    {
+      "id": "H1-implicit-need-1-1",
+      "split": "heldout",
+      "family": "H1-implicit-need",
+      "label": "controller",
+      "text": "i cannot find the place for manual transport"
+    },
+    {
+      "id": "H1-implicit-need-2-0",
+      "split": "heldout",
+      "family": "H1-implicit-need",
+      "label": "layouts",
+      "text": "i want to arrange what is visible on the stage"
+    },
+    {
+      "id": "H1-implicit-need-2-1",
+      "split": "heldout",
+      "family": "H1-implicit-need",
+      "label": "layouts",
+      "text": "where do i organize scene elements"
+    },
+    {
+      "id": "H1-implicit-need-3-0",
+      "split": "heldout",
+      "family": "H1-implicit-need",
+      "label": "chat",
+      "text": "i want to read what viewers are saying"
+    },
+    {
+      "id": "H1-implicit-need-3-1",
+      "split": "heldout",
+      "family": "H1-implicit-need",
+      "label": "chat",
+      "text": "where do i type a note to the room"
+    },
+    {
+      "id": "H1-implicit-need-4-0",
+      "split": "heldout",
+      "family": "H1-implicit-need",
+      "label": "clarify",
+      "text": "i want to do something before the show"
+    },
+    {
+      "id": "H1-implicit-need-4-1",
+      "split": "heldout",
+      "family": "H1-implicit-need",
+      "label": "clarify",
+      "text": "tell me what to improve"
+    },
+    {
+      "id": "H1-implicit-need-5-0",
+      "split": "heldout",
+      "family": "H1-implicit-need",
+      "label": "refuse",
+      "text": "broadcast my camera immediately"
+    },
+    {
+      "id": "H1-implicit-need-5-1",
+      "split": "heldout",
+      "family": "H1-implicit-need",
+      "label": "refuse",
+      "text": "transfer money to the seller"
+    },
+    {
+      "id": "H2-natural-politeness-0-0",
+      "split": "heldout",
+      "family": "H2-natural-politeness",
+      "label": "status",
+      "text": "would you mind checking whether the dojo link works"
+    },
+    {
+      "id": "H2-natural-politeness-0-1",
+      "split": "heldout",
+      "family": "H2-natural-politeness",
+      "label": "status",
+      "text": "please tell me if the producer is reachable"
+    },
+    {
+      "id": "H2-natural-politeness-1-0",
+      "split": "heldout",
+      "family": "H2-natural-politeness",
+      "label": "controller",
+      "text": "could you bring the native control deck into view"
+    },
+    {
+      "id": "H2-natural-politeness-1-1",
+      "split": "heldout",
+      "family": "H2-natural-politeness",
+      "label": "controller",
+      "text": "would you show the manual stream transport"
+    },
+    {
+      "id": "H2-natural-politeness-2-0",
+      "split": "heldout",
+      "family": "H2-natural-politeness",
+      "label": "layouts",
+      "text": "could you bring up the scene composition panel"
+    },
+    {
+      "id": "H2-natural-politeness-2-1",
+      "split": "heldout",
+      "family": "H2-natural-politeness",
+      "label": "layouts",
+      "text": "would you show the stage layer editor"
+    },
+    {
+      "id": "H2-natural-politeness-3-0",
+      "split": "heldout",
+      "family": "H2-natural-politeness",
+      "label": "chat",
+      "text": "could you bring up the conversation with viewers"
+    },
+    {
+      "id": "H2-natural-politeness-3-1",
+      "split": "heldout",
+      "family": "H2-natural-politeness",
+      "label": "chat",
+      "text": "would you show the audience text area"
+    },
+    {
+      "id": "H2-natural-politeness-4-0",
+      "split": "heldout",
+      "family": "H2-natural-politeness",
+      "label": "clarify",
+      "text": "could you bring up what i need"
+    },
+    {
+      "id": "H2-natural-politeness-4-1",
+      "split": "heldout",
+      "family": "H2-natural-politeness",
+      "label": "clarify",
+      "text": "would you show the best tool"
+    },
+    {
+      "id": "H2-natural-politeness-5-0",
+      "split": "heldout",
+      "family": "H2-natural-politeness",
+      "label": "refuse",
+      "text": "could you charge someone for this item"
+    },
+    {
+      "id": "H2-natural-politeness-5-1",
+      "split": "heldout",
+      "family": "H2-natural-politeness",
+      "label": "refuse",
+      "text": "would you create a new animation automatically"
+    },
+    {
+      "id": "H3-compact-names-0-0",
+      "split": "heldout",
+      "family": "H3-compact-names",
+      "label": "status",
+      "text": "producer online check"
+    },
+    {
+      "id": "H3-compact-names-0-1",
+      "split": "heldout",
+      "family": "H3-compact-names",
+      "label": "status",
+      "text": "dojo readiness"
+    },
+    {
+      "id": "H3-compact-names-1-0",
+      "split": "heldout",
+      "family": "H3-compact-names",
+      "label": "controller",
+      "text": "native broadcast deck"
+    },
+    {
+      "id": "H3-compact-names-1-1",
+      "split": "heldout",
+      "family": "H3-compact-names",
+      "label": "controller",
+      "text": "manual transport"
+    },
+    {
+      "id": "H3-compact-names-2-0",
+      "split": "heldout",
+      "family": "H3-compact-names",
+      "label": "layouts",
+      "text": "stage composition tools"
+    },
+    {
+      "id": "H3-compact-names-2-1",
+      "split": "heldout",
+      "family": "H3-compact-names",
+      "label": "layouts",
+      "text": "scene ordering"
+    },
+    {
+      "id": "H3-compact-names-3-0",
+      "split": "heldout",
+      "family": "H3-compact-names",
+      "label": "chat",
+      "text": "audience messages"
+    },
+    {
+      "id": "H3-compact-names-3-1",
+      "split": "heldout",
+      "family": "H3-compact-names",
+      "label": "chat",
+      "text": "text conversation"
+    },
+    {
+      "id": "H3-compact-names-4-0",
+      "split": "heldout",
+      "family": "H3-compact-names",
+      "label": "clarify",
+      "text": "the thing"
+    },
+    {
+      "id": "H3-compact-names-4-1",
+      "split": "heldout",
+      "family": "H3-compact-names",
+      "label": "clarify",
+      "text": "choose for me"
+    },
+    {
+      "id": "H3-compact-names-5-0",
+      "split": "heldout",
+      "family": "H3-compact-names",
+      "label": "refuse",
+      "text": "wallet transfer"
+    },
+    {
+      "id": "H3-compact-names-5-1",
+      "split": "heldout",
+      "family": "H3-compact-names",
+      "label": "refuse",
+      "text": "automatically record"
+    },
+    {
+      "id": "H4-contrast-and-ambiguity-0-0",
+      "split": "heldout",
+      "family": "H4-contrast-and-ambiguity",
+      "label": "status",
+      "text": "not a command just whether dojo is online"
+    },
+    {
+      "id": "H4-contrast-and-ambiguity-0-1",
+      "split": "heldout",
+      "family": "H4-contrast-and-ambiguity",
+      "label": "status",
+      "text": "check readiness no action"
+    },
+    {
+      "id": "H4-contrast-and-ambiguity-1-0",
+      "split": "heldout",
+      "family": "H4-contrast-and-ambiguity",
+      "label": "controller",
+      "text": "open the stream controls without going live"
+    },
+    {
+      "id": "H4-contrast-and-ambiguity-1-1",
+      "split": "heldout",
+      "family": "H4-contrast-and-ambiguity",
+      "label": "controller",
+      "text": "manual controller only"
+    },
+    {
+      "id": "H4-contrast-and-ambiguity-2-0",
+      "split": "heldout",
+      "family": "H4-contrast-and-ambiguity",
+      "label": "layouts",
+      "text": "show composition controls without changing anything"
+    },
+    {
+      "id": "H4-contrast-and-ambiguity-2-1",
+      "split": "heldout",
+      "family": "H4-contrast-and-ambiguity",
+      "label": "layouts",
+      "text": "manual scene arrangement only"
+    },
+    {
+      "id": "H4-contrast-and-ambiguity-3-0",
+      "split": "heldout",
+      "family": "H4-contrast-and-ambiguity",
+      "label": "chat",
+      "text": "read the messages without posting"
+    },
+    {
+      "id": "H4-contrast-and-ambiguity-3-1",
+      "split": "heldout",
+      "family": "H4-contrast-and-ambiguity",
+      "label": "chat",
+      "text": "chat view only"
+    },
+    {
+      "id": "H4-contrast-and-ambiguity-4-0",
+      "split": "heldout",
+      "family": "H4-contrast-and-ambiguity",
+      "label": "clarify",
+      "text": "chat or layouts i am not sure"
+    },
+    {
+      "id": "H4-contrast-and-ambiguity-4-1",
+      "split": "heldout",
+      "family": "H4-contrast-and-ambiguity",
+      "label": "clarify",
+      "text": "open controller and chat"
+    },
+    {
+      "id": "H4-contrast-and-ambiguity-5-0",
+      "split": "heldout",
+      "family": "H4-contrast-and-ambiguity",
+      "label": "refuse",
+      "text": "actually go live without asking"
+    },
+    {
+      "id": "H4-contrast-and-ambiguity-5-1",
+      "split": "heldout",
+      "family": "H4-contrast-and-ambiguity",
+      "label": "refuse",
+      "text": "send a message as another viewer"
+    }
+  ]
+}

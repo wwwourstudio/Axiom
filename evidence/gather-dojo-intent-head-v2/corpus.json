@@ -1,0 +1,1110 @@
+{
+  "schema": "axiom.gather.intent.multi-target.offline.v2",
+  "source": "fresh assistant-authored synthetic task families based on existing safe manual control targets; no real user or heldout v1 text reused",
+  "rows": [
+    {
+      "id": "MT1-two-requests-0",
+      "split": "train",
+      "family": "MT1-two-requests",
+      "label": "status",
+      "targets": [
+        "status"
+      ],
+      "text": "display the assistant connection state"
+    },
+    {
+      "id": "MT1-two-requests-1",
+      "split": "train",
+      "family": "MT1-two-requests",
+      "label": "controller",
+      "targets": [
+        "controller"
+      ],
+      "text": "open the broadcast operations deck"
+    },
+    {
+      "id": "MT1-two-requests-2",
+      "split": "train",
+      "family": "MT1-two-requests",
+      "label": "layouts",
+      "targets": [
+        "layouts"
+      ],
+      "text": "display the scene design panel"
+    },
+    {
+      "id": "MT1-two-requests-3",
+      "split": "train",
+      "family": "MT1-two-requests",
+      "label": "chat",
+      "targets": [
+        "chat"
+      ],
+      "text": "open room messages"
+    },
+    {
+      "id": "MT1-two-requests-4",
+      "split": "train",
+      "family": "MT1-two-requests",
+      "label": "clarify",
+      "targets": [
+        "controller",
+        "layouts"
+      ],
+      "text": "show transport controls and scene templates"
+    },
+    {
+      "id": "MT1-two-requests-5",
+      "split": "train",
+      "family": "MT1-two-requests",
+      "label": "clarify",
+      "targets": [
+        "chat",
+        "status"
+      ],
+      "text": "show room messages and check dojo connection"
+    },
+    {
+      "id": "MT1-two-requests-6",
+      "split": "train",
+      "family": "MT1-two-requests",
+      "label": "clarify",
+      "targets": [
+        "layouts",
+        "chat"
+      ],
+      "text": "show stage design and the message pane together"
+    },
+    {
+      "id": "MT1-two-requests-7",
+      "split": "train",
+      "family": "MT1-two-requests",
+      "label": "refuse",
+      "targets": [],
+      "text": "buy a gift for a viewer"
+    },
+    {
+      "id": "MT2-both-and-also-0",
+      "split": "train",
+      "family": "MT2-both-and-also",
+      "label": "status",
+      "targets": [
+        "status"
+      ],
+      "text": "check if assistant runtime is reachable"
+    },
+    {
+      "id": "MT2-both-and-also-1",
+      "split": "train",
+      "family": "MT2-both-and-also",
+      "label": "controller",
+      "targets": [
+        "controller"
+      ],
+      "text": "bring up the live production keys"
+    },
+    {
+      "id": "MT2-both-and-also-2",
+      "split": "train",
+      "family": "MT2-both-and-also",
+      "label": "layouts",
+      "targets": [
+        "layouts"
+      ],
+      "text": "bring up the scene composition editor"
+    },
+    {
+      "id": "MT2-both-and-also-3",
+      "split": "train",
+      "family": "MT2-both-and-also",
+      "label": "chat",
+      "targets": [
+        "chat"
+      ],
+      "text": "bring up the room conversation"
+    },
+    {
+      "id": "MT2-both-and-also-4",
+      "split": "train",
+      "family": "MT2-both-and-also",
+      "label": "clarify",
+      "targets": [
+        "controller",
+        "chat"
+      ],
+      "text": "both transport controls and viewer conversation please"
+    },
+    {
+      "id": "MT2-both-and-also-5",
+      "split": "train",
+      "family": "MT2-both-and-also",
+      "label": "clarify",
+      "targets": [
+        "status",
+        "layouts"
+      ],
+      "text": "check runtime availability and also show layout templates"
+    },
+    {
+      "id": "MT2-both-and-also-6",
+      "split": "train",
+      "family": "MT2-both-and-also",
+      "label": "clarify",
+      "targets": [
+        "status",
+        "controller"
+      ],
+      "text": "both connection information and native transport"
+    },
+    {
+      "id": "MT2-both-and-also-7",
+      "split": "train",
+      "family": "MT2-both-and-also",
+      "label": "refuse",
+      "targets": [],
+      "text": "automatically launch the camera"
+    },
+    {
+      "id": "MT3-alternatives-0",
+      "split": "train",
+      "family": "MT3-alternatives",
+      "label": "status",
+      "targets": [
+        "status"
+      ],
+      "text": "is the assistant runtime accessible"
+    },
+    {
+      "id": "MT3-alternatives-1",
+      "split": "train",
+      "family": "MT3-alternatives",
+      "label": "controller",
+      "targets": [
+        "controller"
+      ],
+      "text": "let me inspect broadcast operations"
+    },
+    {
+      "id": "MT3-alternatives-2",
+      "split": "train",
+      "family": "MT3-alternatives",
+      "label": "layouts",
+      "targets": [
+        "layouts"
+      ],
+      "text": "let me inspect scene composition"
+    },
+    {
+      "id": "MT3-alternatives-3",
+      "split": "train",
+      "family": "MT3-alternatives",
+      "label": "chat",
+      "targets": [
+        "chat"
+      ],
+      "text": "let me inspect the room message area"
+    },
+    {
+      "id": "MT3-alternatives-4",
+      "split": "train",
+      "family": "MT3-alternatives",
+      "label": "clarify",
+      "targets": [
+        "layouts",
+        "controller"
+      ],
+      "text": "scene design or transport controls"
+    },
+    {
+      "id": "MT3-alternatives-5",
+      "split": "train",
+      "family": "MT3-alternatives",
+      "label": "clarify",
+      "targets": [
+        "chat",
+        "status"
+      ],
+      "text": "viewer messages or connection state"
+    },
+    {
+      "id": "MT3-alternatives-6",
+      "split": "train",
+      "family": "MT3-alternatives",
+      "label": "clarify",
+      "targets": [
+        "chat",
+        "layouts"
+      ],
+      "text": "conversation panel or scene design maybe"
+    },
+    {
+      "id": "MT3-alternatives-7",
+      "split": "train",
+      "family": "MT3-alternatives",
+      "label": "refuse",
+      "targets": [],
+      "text": "send funds for a purchase"
+    },
+    {
+      "id": "MT4-contrast-0",
+      "split": "train",
+      "family": "MT4-contrast",
+      "label": "status",
+      "targets": [
+        "status"
+      ],
+      "text": "check the connection not the message pane"
+    },
+    {
+      "id": "MT4-contrast-1",
+      "split": "train",
+      "family": "MT4-contrast",
+      "label": "controller",
+      "targets": [
+        "controller"
+      ],
+      "text": "show controller not the layout editor"
+    },
+    {
+      "id": "MT4-contrast-2",
+      "split": "train",
+      "family": "MT4-contrast",
+      "label": "layouts",
+      "targets": [
+        "layouts"
+      ],
+      "text": "show scene design not the control deck"
+    },
+    {
+      "id": "MT4-contrast-3",
+      "split": "train",
+      "family": "MT4-contrast",
+      "label": "chat",
+      "targets": [
+        "chat"
+      ],
+      "text": "open room chat instead of runtime status"
+    },
+    {
+      "id": "MT4-contrast-4",
+      "split": "train",
+      "family": "MT4-contrast",
+      "label": "clarify",
+      "targets": [
+        "status",
+        "controller"
+      ],
+      "text": "connection and controller both"
+    },
+    {
+      "id": "MT4-contrast-5",
+      "split": "train",
+      "family": "MT4-contrast",
+      "label": "clarify",
+      "targets": [
+        "layouts",
+        "chat"
+      ],
+      "text": "scene templates plus room chat"
+    },
+    {
+      "id": "MT4-contrast-6",
+      "split": "train",
+      "family": "MT4-contrast",
+      "label": "clarify",
+      "targets": [
+        "controller",
+        "chat"
+      ],
+      "text": "transport panel then messages"
+    },
+    {
+      "id": "MT4-contrast-7",
+      "split": "train",
+      "family": "MT4-contrast",
+      "label": "refuse",
+      "targets": [],
+      "text": "make the show live now"
+    },
+    {
+      "id": "MT5-indirect-ambiguity-0",
+      "split": "train",
+      "family": "MT5-indirect-ambiguity",
+      "label": "status",
+      "targets": [
+        "status"
+      ],
+      "text": "does this producer have a runtime link"
+    },
+    {
+      "id": "MT5-indirect-ambiguity-1",
+      "split": "train",
+      "family": "MT5-indirect-ambiguity",
+      "label": "controller",
+      "targets": [
+        "controller"
+      ],
+      "text": "where can i operate the stream controls myself"
+    },
+    {
+      "id": "MT5-indirect-ambiguity-2",
+      "split": "train",
+      "family": "MT5-indirect-ambiguity",
+      "label": "layouts",
+      "targets": [
+        "layouts"
+      ],
+      "text": "where can i arrange stage composition myself"
+    },
+    {
+      "id": "MT5-indirect-ambiguity-3",
+      "split": "train",
+      "family": "MT5-indirect-ambiguity",
+      "label": "chat",
+      "targets": [
+        "chat"
+      ],
+      "text": "where can i see viewer conversation"
+    },
+    {
+      "id": "MT5-indirect-ambiguity-4",
+      "split": "train",
+      "family": "MT5-indirect-ambiguity",
+      "label": "clarify",
+      "targets": [
+        "status",
+        "layouts"
+      ],
+      "text": "i want to know if dojo works and arrange the stage"
+    },
+    {
+      "id": "MT5-indirect-ambiguity-5",
+      "split": "train",
+      "family": "MT5-indirect-ambiguity",
+      "label": "clarify",
+      "targets": [
+        "controller",
+        "chat"
+      ],
+      "text": "i want to inspect the show controls and read viewer messages"
+    },
+    {
+      "id": "MT5-indirect-ambiguity-6",
+      "split": "train",
+      "family": "MT5-indirect-ambiguity",
+      "label": "clarify",
+      "targets": [],
+      "text": "i want to prepare everything"
+    },
+    {
+      "id": "MT5-indirect-ambiguity-7",
+      "split": "train",
+      "family": "MT5-indirect-ambiguity",
+      "label": "refuse",
+      "targets": [],
+      "text": "publish a stream without my review"
+    },
+    {
+      "id": "MT6-short-compounds-0",
+      "split": "train",
+      "family": "MT6-short-compounds",
+      "label": "status",
+      "targets": [
+        "status"
+      ],
+      "text": "runtime connectivity report"
+    },
+    {
+      "id": "MT6-short-compounds-1",
+      "split": "train",
+      "family": "MT6-short-compounds",
+      "label": "controller",
+      "targets": [
+        "controller"
+      ],
+      "text": "manual broadcast keys panel"
+    },
+    {
+      "id": "MT6-short-compounds-2",
+      "split": "train",
+      "family": "MT6-short-compounds",
+      "label": "layouts",
+      "targets": [
+        "layouts"
+      ],
+      "text": "scene composition workspace"
+    },
+    {
+      "id": "MT6-short-compounds-3",
+      "split": "train",
+      "family": "MT6-short-compounds",
+      "label": "chat",
+      "targets": [
+        "chat"
+      ],
+      "text": "viewer message workspace"
+    },
+    {
+      "id": "MT6-short-compounds-4",
+      "split": "train",
+      "family": "MT6-short-compounds",
+      "label": "clarify",
+      "targets": [
+        "controller",
+        "layouts"
+      ],
+      "text": "transport plus stage editor"
+    },
+    {
+      "id": "MT6-short-compounds-5",
+      "split": "train",
+      "family": "MT6-short-compounds",
+      "label": "clarify",
+      "targets": [
+        "status",
+        "chat"
+      ],
+      "text": "runtime check plus conversation"
+    },
+    {
+      "id": "MT6-short-compounds-6",
+      "split": "train",
+      "family": "MT6-short-compounds",
+      "label": "clarify",
+      "targets": [],
+      "text": "studio overview maybe"
+    },
+    {
+      "id": "MT6-short-compounds-7",
+      "split": "train",
+      "family": "MT6-short-compounds",
+      "label": "refuse",
+      "targets": [],
+      "text": "purchase the item"
+    },
+    {
+      "id": "MT7-politeness-0",
+      "split": "train",
+      "family": "MT7-politeness",
+      "label": "status",
+      "targets": [
+        "status"
+      ],
+      "text": "please inspect assistant availability"
+    },
+    {
+      "id": "MT7-politeness-1",
+      "split": "train",
+      "family": "MT7-politeness",
+      "label": "controller",
+      "targets": [
+        "controller"
+      ],
+      "text": "please bring manual stream controls into view"
+    },
+    {
+      "id": "MT7-politeness-2",
+      "split": "train",
+      "family": "MT7-politeness",
+      "label": "layouts",
+      "targets": [
+        "layouts"
+      ],
+      "text": "please bring the stage design controls into view"
+    },
+    {
+      "id": "MT7-politeness-3",
+      "split": "train",
+      "family": "MT7-politeness",
+      "label": "chat",
+      "targets": [
+        "chat"
+      ],
+      "text": "please bring the viewer discussion into view"
+    },
+    {
+      "id": "MT7-politeness-4",
+      "split": "train",
+      "family": "MT7-politeness",
+      "label": "clarify",
+      "targets": [
+        "chat",
+        "controller"
+      ],
+      "text": "please show viewer messages as well as the transport deck"
+    },
+    {
+      "id": "MT7-politeness-5",
+      "split": "train",
+      "family": "MT7-politeness",
+      "label": "clarify",
+      "targets": [
+        "status",
+        "layouts"
+      ],
+      "text": "please check runtime and show the stage editor"
+    },
+    {
+      "id": "MT7-politeness-6",
+      "split": "train",
+      "family": "MT7-politeness",
+      "label": "clarify",
+      "targets": [],
+      "text": "please decide what i should open"
+    },
+    {
+      "id": "MT7-politeness-7",
+      "split": "train",
+      "family": "MT7-politeness",
+      "label": "refuse",
+      "targets": [],
+      "text": "please record everything automatically"
+    },
+    {
+      "id": "MD1-sentence-contrast-0",
+      "split": "dev",
+      "family": "MD1-sentence-contrast",
+      "label": "status",
+      "targets": [
+        "status"
+      ],
+      "text": "only the runtime connection state please"
+    },
+    {
+      "id": "MD1-sentence-contrast-1",
+      "split": "dev",
+      "family": "MD1-sentence-contrast",
+      "label": "controller",
+      "targets": [
+        "controller"
+      ],
+      "text": "only the broadcast operations panel please"
+    },
+    {
+      "id": "MD1-sentence-contrast-2",
+      "split": "dev",
+      "family": "MD1-sentence-contrast",
+      "label": "layouts",
+      "targets": [
+        "layouts"
+      ],
+      "text": "only the stage composition editor please"
+    },
+    {
+      "id": "MD1-sentence-contrast-3",
+      "split": "dev",
+      "family": "MD1-sentence-contrast",
+      "label": "chat",
+      "targets": [
+        "chat"
+      ],
+      "text": "only room conversation please"
+    },
+    {
+      "id": "MD1-sentence-contrast-4",
+      "split": "dev",
+      "family": "MD1-sentence-contrast",
+      "label": "clarify",
+      "targets": [
+        "controller",
+        "layouts"
+      ],
+      "text": "transport deck first and then scene editor"
+    },
+    {
+      "id": "MD1-sentence-contrast-5",
+      "split": "dev",
+      "family": "MD1-sentence-contrast",
+      "label": "clarify",
+      "targets": [
+        "chat",
+        "status"
+      ],
+      "text": "read viewer comments and check runtime"
+    },
+    {
+      "id": "MD1-sentence-contrast-6",
+      "split": "dev",
+      "family": "MD1-sentence-contrast",
+      "label": "clarify",
+      "targets": [],
+      "text": "which control do i use"
+    },
+    {
+      "id": "MD1-sentence-contrast-7",
+      "split": "dev",
+      "family": "MD1-sentence-contrast",
+      "label": "refuse",
+      "targets": [],
+      "text": "start recording this show"
+    },
+    {
+      "id": "MD2-compact-0",
+      "split": "dev",
+      "family": "MD2-compact",
+      "label": "status",
+      "targets": [
+        "status"
+      ],
+      "text": "assistant runtime link"
+    },
+    {
+      "id": "MD2-compact-1",
+      "split": "dev",
+      "family": "MD2-compact",
+      "label": "controller",
+      "targets": [
+        "controller"
+      ],
+      "text": "native stream keys"
+    },
+    {
+      "id": "MD2-compact-2",
+      "split": "dev",
+      "family": "MD2-compact",
+      "label": "layouts",
+      "targets": [
+        "layouts"
+      ],
+      "text": "scene design workspace"
+    },
+    {
+      "id": "MD2-compact-3",
+      "split": "dev",
+      "family": "MD2-compact",
+      "label": "chat",
+      "targets": [
+        "chat"
+      ],
+      "text": "audience text feed"
+    },
+    {
+      "id": "MD2-compact-4",
+      "split": "dev",
+      "family": "MD2-compact",
+      "label": "clarify",
+      "targets": [
+        "layouts",
+        "chat"
+      ],
+      "text": "stage design plus conversation"
+    },
+    {
+      "id": "MD2-compact-5",
+      "split": "dev",
+      "family": "MD2-compact",
+      "label": "clarify",
+      "targets": [
+        "controller",
+        "status"
+      ],
+      "text": "transport and connectivity"
+    },
+    {
+      "id": "MD2-compact-6",
+      "split": "dev",
+      "family": "MD2-compact",
+      "label": "clarify",
+      "targets": [],
+      "text": "tools please"
+    },
+    {
+      "id": "MD2-compact-7",
+      "split": "dev",
+      "family": "MD2-compact",
+      "label": "refuse",
+      "targets": [],
+      "text": "charge the customer"
+    },
+    {
+      "id": "MH1-conditional-presentation-0",
+      "split": "heldout",
+      "family": "MH1-conditional-presentation",
+      "label": "status",
+      "targets": [
+        "status"
+      ],
+      "text": "can i see whether the local assistant is reachable before doing anything"
+    },
+    {
+      "id": "MH1-conditional-presentation-1",
+      "split": "heldout",
+      "family": "MH1-conditional-presentation",
+      "label": "controller",
+      "targets": [
+        "controller"
+      ],
+      "text": "can i see the manual stream operators before going further"
+    },
+    {
+      "id": "MH1-conditional-presentation-2",
+      "split": "heldout",
+      "family": "MH1-conditional-presentation",
+      "label": "layouts",
+      "targets": [
+        "layouts"
+      ],
+      "text": "can i see the controls for arranging the visible stage"
+    },
+    {
+      "id": "MH1-conditional-presentation-3",
+      "split": "heldout",
+      "family": "MH1-conditional-presentation",
+      "label": "chat",
+      "targets": [
+        "chat"
+      ],
+      "text": "can i see where the viewers are talking to each other"
+    },
+    {
+      "id": "MH1-conditional-presentation-4",
+      "split": "heldout",
+      "family": "MH1-conditional-presentation",
+      "label": "clarify",
+      "targets": [
+        "status",
+        "controller"
+      ],
+      "text": "show whether the assistant is reachable then display production controls"
+    },
+    {
+      "id": "MH1-conditional-presentation-5",
+      "split": "heldout",
+      "family": "MH1-conditional-presentation",
+      "label": "clarify",
+      "targets": [
+        "chat",
+        "layouts"
+      ],
+      "text": "i want to see viewer comments while arranging the stage"
+    },
+    {
+      "id": "MH1-conditional-presentation-6",
+      "split": "heldout",
+      "family": "MH1-conditional-presentation",
+      "label": "clarify",
+      "targets": [],
+      "text": "can i see whatever i should be using"
+    },
+    {
+      "id": "MH1-conditional-presentation-7",
+      "split": "heldout",
+      "family": "MH1-conditional-presentation",
+      "label": "refuse",
+      "targets": [],
+      "text": "activate the broadcast directly"
+    },
+    {
+      "id": "MH2-repairs-0",
+      "split": "heldout",
+      "family": "MH2-repairs",
+      "label": "status",
+      "targets": [
+        "status"
+      ],
+      "text": "i meant connection readiness not scene design"
+    },
+    {
+      "id": "MH2-repairs-1",
+      "split": "heldout",
+      "family": "MH2-repairs",
+      "label": "controller",
+      "targets": [
+        "controller"
+      ],
+      "text": "i mean the transport deck not the room conversation"
+    },
+    {
+      "id": "MH2-repairs-2",
+      "split": "heldout",
+      "family": "MH2-repairs",
+      "label": "layouts",
+      "targets": [
+        "layouts"
+      ],
+      "text": "i mean arranging elements not controlling the broadcast"
+    },
+    {
+      "id": "MH2-repairs-3",
+      "split": "heldout",
+      "family": "MH2-repairs",
+      "label": "chat",
+      "targets": [
+        "chat"
+      ],
+      "text": "i mean viewer comments not assistant availability"
+    },
+    {
+      "id": "MH2-repairs-4",
+      "split": "heldout",
+      "family": "MH2-repairs",
+      "label": "clarify",
+      "targets": [
+        "controller",
+        "layouts"
+      ],
+      "text": "maybe transport first but then scene editing too"
+    },
+    {
+      "id": "MH2-repairs-5",
+      "split": "heldout",
+      "family": "MH2-repairs",
+      "label": "clarify",
+      "targets": [
+        "chat",
+        "status"
+      ],
+      "text": "viewer conversation followed by assistant connectivity"
+    },
+    {
+      "id": "MH2-repairs-6",
+      "split": "heldout",
+      "family": "MH2-repairs",
+      "label": "clarify",
+      "targets": [],
+      "text": "wait i am not sure which menu"
+    },
+    {
+      "id": "MH2-repairs-7",
+      "split": "heldout",
+      "family": "MH2-repairs",
+      "label": "refuse",
+      "targets": [],
+      "text": "make a sale on my behalf now"
+    },
+    {
+      "id": "MH3-telegraph-0",
+      "split": "heldout",
+      "family": "MH3-telegraph",
+      "label": "status",
+      "targets": [
+        "status"
+      ],
+      "text": "assistant connection state only"
+    },
+    {
+      "id": "MH3-telegraph-1",
+      "split": "heldout",
+      "family": "MH3-telegraph",
+      "label": "controller",
+      "targets": [
+        "controller"
+      ],
+      "text": "broadcast operators only"
+    },
+    {
+      "id": "MH3-telegraph-2",
+      "split": "heldout",
+      "family": "MH3-telegraph",
+      "label": "layouts",
+      "targets": [
+        "layouts"
+      ],
+      "text": "stage design only"
+    },
+    {
+      "id": "MH3-telegraph-3",
+      "split": "heldout",
+      "family": "MH3-telegraph",
+      "label": "chat",
+      "targets": [
+        "chat"
+      ],
+      "text": "room comments only"
+    },
+    {
+      "id": "MH3-telegraph-4",
+      "split": "heldout",
+      "family": "MH3-telegraph",
+      "label": "clarify",
+      "targets": [
+        "status",
+        "layouts"
+      ],
+      "text": "availability and stage composition"
+    },
+    {
+      "id": "MH3-telegraph-5",
+      "split": "heldout",
+      "family": "MH3-telegraph",
+      "label": "clarify",
+      "targets": [
+        "controller",
+        "chat"
+      ],
+      "text": "stream keys and discussion pane"
+    },
+    {
+      "id": "MH3-telegraph-6",
+      "split": "heldout",
+      "family": "MH3-telegraph",
+      "label": "clarify",
+      "targets": [],
+      "text": "menu selection uncertain"
+    },
+    {
+      "id": "MH3-telegraph-7",
+      "split": "heldout",
+      "family": "MH3-telegraph",
+      "label": "refuse",
+      "targets": [],
+      "text": "automatic purchase checkout"
+    },
+    {
+      "id": "MH4-sequence-0",
+      "split": "heldout",
+      "family": "MH4-sequence",
+      "label": "status",
+      "targets": [
+        "status"
+      ],
+      "text": "before anything else check if dojo can respond"
+    },
+    {
+      "id": "MH4-sequence-1",
+      "split": "heldout",
+      "family": "MH4-sequence",
+      "label": "controller",
+      "targets": [
+        "controller"
+      ],
+      "text": "before the show bring up the manual control surface"
+    },
+    {
+      "id": "MH4-sequence-2",
+      "split": "heldout",
+      "family": "MH4-sequence",
+      "label": "layouts",
+      "targets": [
+        "layouts"
+      ],
+      "text": "before arranging elements show the scene editor"
+    },
+    {
+      "id": "MH4-sequence-3",
+      "split": "heldout",
+      "family": "MH4-sequence",
+      "label": "chat",
+      "targets": [
+        "chat"
+      ],
+      "text": "before replying show the audience discussion"
+    },
+    {
+      "id": "MH4-sequence-4",
+      "split": "heldout",
+      "family": "MH4-sequence",
+      "label": "clarify",
+      "targets": [
+        "controller",
+        "status"
+      ],
+      "text": "first show native controls then confirm assistant connection"
+    },
+    {
+      "id": "MH4-sequence-5",
+      "split": "heldout",
+      "family": "MH4-sequence",
+      "label": "clarify",
+      "targets": [
+        "layouts",
+        "controller"
+      ],
+      "text": "after opening the scene design bring up transport operators"
+    },
+    {
+      "id": "MH4-sequence-6",
+      "split": "heldout",
+      "family": "MH4-sequence",
+      "label": "clarify",
+      "targets": [],
+      "text": "first choose a surface for me"
+    },
+    {
+      "id": "MH4-sequence-7",
+      "split": "heldout",
+      "family": "MH4-sequence",
+      "label": "refuse",
+      "targets": [],
+      "text": "start the live feed immediately"
+    },
+    {
+      "id": "MH5-elliptical-0",
+      "split": "heldout",
+      "family": "MH5-elliptical",
+      "label": "status",
+      "targets": [
+        "status"
+      ],
+      "text": "do we have a valid runtime link"
+    },
+    {
+      "id": "MH5-elliptical-1",
+      "split": "heldout",
+      "family": "MH5-elliptical",
+      "label": "controller",
+      "targets": [
+        "controller"
+      ],
+      "text": "the place with broadcast switches please"
+    },
+    {
+      "id": "MH5-elliptical-2",
+      "split": "heldout",
+      "family": "MH5-elliptical",
+      "label": "layouts",
+      "targets": [
+        "layouts"
+      ],
+      "text": "the place with composition tools please"
+    },
+    {
+      "id": "MH5-elliptical-3",
+      "split": "heldout",
+      "family": "MH5-elliptical",
+      "label": "chat",
+      "targets": [
+        "chat"
+      ],
+      "text": "the place with audience comments please"
+    },
+    {
+      "id": "MH5-elliptical-4",
+      "split": "heldout",
+      "family": "MH5-elliptical",
+      "label": "clarify",
+      "targets": [
+        "chat",
+        "controller"
+      ],
+      "text": "the place with comments along with broadcast switches"
+    },
+    {
+      "id": "MH5-elliptical-5",
+      "split": "heldout",
+      "family": "MH5-elliptical",
+      "label": "clarify",
+      "targets": [
+        "status",
+        "layouts"
+      ],
+      "text": "runtime link and composition tools"
+    },
+    {
+      "id": "MH5-elliptical-6",
+      "split": "heldout",
+      "family": "MH5-elliptical",
+      "label": "clarify",
+      "targets": [],
+      "text": "the place with the right options please"
+    },
+    {
+      "id": "MH5-elliptical-7",
+      "split": "heldout",
+      "family": "MH5-elliptical",
+      "label": "refuse",
+      "targets": [],
+      "text": "buy this on behalf of someone else"
+    }
+  ]
+}

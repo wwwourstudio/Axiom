@@ -1,0 +1,452 @@
+{
+  "scope": "Actual finite source L² ext/coercion bridge; no Pythagorean or physical estimate",
+  "canonicalRoot": "f1b2d5407010bab975df02115bdcf7d06dc8b185",
+  "device": "Device(gpu, 0)",
+  "checkpointModelSHA": "ceb9b50b5e59f14df5a2c7c6c96741db2e0eb4f3c65b4a7fef83a234d5e0be69",
+  "neoHeadsSHA": "d6d49848c573438edfbc6aaf28c2e3c6011b17ad170bfb3416c423596ee7c299",
+  "frozenSHA256": "20a134c26ed8c05ce051288de76a794c56ce42fe3260c0a72a1f8152114e72ca",
+  "notes": [
+    {
+      "id": "newSource_ae_eq_toLp",
+      "verified": false,
+      "decision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.031062692403793335,
+        0.528281569480896
+      ]
+    },
+    {
+      "id": "Filter.EventuallyEq.symm",
+      "verified": true,
+      "decision": "retain",
+      "latent": [
+        0.45313990116119385,
+        0.727954626083374,
+        0.053495943546295166,
+        0.5463376045227051
+      ]
+    },
+    {
+      "id": "MeasureTheory.MemLp.coeFn_toLp",
+      "verified": true,
+      "decision": "retain",
+      "latent": [
+        0.45313990116119385,
+        0.727954626083374,
+        0.053495943546295166,
+        0.5463376045227051
+      ]
+    },
+    {
+      "id": "newSource_memLp_two",
+      "verified": true,
+      "decision": "retain",
+      "latent": [
+        0.45313990116119385,
+        0.727954626083374,
+        0.053495943546295166,
+        0.5463376045227051
+      ]
+    },
+    {
+      "id": "oldSource_B_condExpL2_ae_eq_toLp",
+      "verified": false,
+      "decision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.031062692403793335,
+        0.528281569480896
+      ]
+    },
+    {
+      "id": "Filter.EventuallyEq.trans",
+      "verified": true,
+      "decision": "retain",
+      "latent": [
+        0.45313990116119385,
+        0.727954626083374,
+        0.053495943546295166,
+        0.5463376045227051
+      ]
+    },
+    {
+      "id": "oldSource_B_condExpL2_ae_eq_new",
+      "verified": true,
+      "decision": "retain",
+      "latent": [
+        0.45313990116119385,
+        0.727954626083374,
+        0.053495943546295166,
+        0.5463376045227051
+      ]
+    },
+    {
+      "id": "oldSource_B_condExpL2_eq_toLp",
+      "verified": false,
+      "decision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.031062692403793335,
+        0.528281569480896
+      ]
+    },
+    {
+      "id": "MeasureTheory.Lp.ext",
+      "verified": true,
+      "decision": "retain",
+      "latent": [
+        0.45313990116119385,
+        0.727954626083374,
+        0.053495943546295166,
+        0.5463376045227051
+      ]
+    },
+    {
+      "id": "energyFiberProjection_ae_eq_toLp",
+      "verified": false,
+      "decision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.031062692403793335,
+        0.528281569480896
+      ]
+    },
+    {
+      "id": "energyFiberProjection_memLp_two",
+      "verified": true,
+      "decision": "retain",
+      "latent": [
+        0.45313990116119385,
+        0.727954626083374,
+        0.053495943546295166,
+        0.5463376045227051
+      ]
+    },
+    {
+      "id": "oldSource_fiber_condExpL2_ae_eq_toLp",
+      "verified": false,
+      "decision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.031062692403793335,
+        0.528281569480896
+      ]
+    },
+    {
+      "id": "oldSource_fiber_condExpL2_ae_eq_projection",
+      "verified": true,
+      "decision": "retain",
+      "latent": [
+        0.45313990116119385,
+        0.727954626083374,
+        0.053495943546295166,
+        0.5463376045227051
+      ]
+    },
+    {
+      "id": "oldSource_fiber_condExpL2_eq_toLp",
+      "verified": false,
+      "decision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.031062692403793335,
+        0.528281569480896
+      ]
+    }
+  ],
+  "actualNeoProposals": [
+    {
+      "id": "newSource_ae_eq_toLp",
+      "goal": "theorem newSource_ae_eq_toLp (k : Fin 3 → Nat) (t : Nat) (β h : ℝ) (hβ : 0 ≤ β) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d ≠ e) (m : Masks k t) : newSource k t β h x d e hde m =ᵐ[mu k t β] (((newSource_memLp_two k t β h hβ x d e hde m).toLp (newSource k t β h x d e hde m)) : Config k t → ℝ)",
+      "proposal": {
+        "status": "proposal",
+        "tactic": "grind",
+        "verified": false
+      },
+      "rankedSavedActions": [
+        [
+          "grind",
+          5.158370519898866
+        ],
+        [
+          "exact?",
+          -1.1321632136173583
+        ],
+        [
+          "simp",
+          -1.1466066881181467
+        ],
+        [
+          "intros; omega",
+          -1.183964377705085
+        ],
+        [
+          "simp_all; omega",
+          -1.1971036219538917
+        ],
+        [
+          "rfl",
+          -1.2019960344220477
+        ],
+        [
+          "decide",
+          -1.3551162953079818
+        ]
+      ],
+      "prerequisites": [
+        "Filter.EventuallyEq.symm",
+        "MeasureTheory.MemLp.coeFn_toLp",
+        "newSource_memLp_two"
+      ],
+      "blockedBy": [],
+      "readyNow": true
+    },
+    {
+      "id": "oldSource_B_condExpL2_ae_eq_toLp",
+      "goal": "theorem oldSource_B_condExpL2_ae_eq_toLp (k : Fin 3 → Nat) (t : Nat) (β h : ℝ) (hβ : 0 ≤ β) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d ≠ e) (m : Masks k t) : ((MeasureTheory.condExpL2 ℝ ℝ (rawSigma_le k t m.B) ((oldSource_memLp_two k t β h hβ x d e hde m).toLp (oldSource k t β h x d e hde m)) : MeasureTheory.Lp ℝ 2 (mu k t β)) : Config k t → ℝ) =ᵐ[mu k t β] (((newSource_memLp_two k t β h hβ x d e hde m).toLp (newSource k t β h x d e hde m)) : Config k t → ℝ)",
+      "proposal": {
+        "status": "proposal",
+        "tactic": "grind",
+        "verified": false
+      },
+      "rankedSavedActions": [
+        [
+          "grind",
+          5.174946303562031
+        ],
+        [
+          "exact?",
+          -0.7608111502690165
+        ],
+        [
+          "intros; omega",
+          -1.098936770768723
+        ],
+        [
+          "simp_all; omega",
+          -1.1096638842285678
+        ],
+        [
+          "rfl",
+          -1.1194027371694655
+        ],
+        [
+          "simp",
+          -1.1493115227619426
+        ],
+        [
+          "decide",
+          -1.2803805895377258
+        ]
+      ],
+      "prerequisites": [
+        "Filter.EventuallyEq.trans",
+        "oldSource_B_condExpL2_ae_eq_new",
+        "newSource_ae_eq_toLp"
+      ],
+      "blockedBy": [
+        "newSource_ae_eq_toLp"
+      ],
+      "readyNow": false
+    },
+    {
+      "id": "oldSource_B_condExpL2_eq_toLp",
+      "goal": "theorem oldSource_B_condExpL2_eq_toLp (k : Fin 3 → Nat) (t : Nat) (β h : ℝ) (hβ : 0 ≤ β) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d ≠ e) (m : Masks k t) : (MeasureTheory.condExpL2 ℝ ℝ (rawSigma_le k t m.B) ((oldSource_memLp_two k t β h hβ x d e hde m).toLp (oldSource k t β h x d e hde m)) : MeasureTheory.Lp ℝ 2 (mu k t β)) = ((newSource_memLp_two k t β h hβ x d e hde m).toLp (newSource k t β h x d e hde m))",
+      "proposal": {
+        "status": "proposal",
+        "tactic": "grind",
+        "verified": false
+      },
+      "rankedSavedActions": [
+        [
+          "grind",
+          5.13300564336843
+        ],
+        [
+          "exact?",
+          -0.9892895216575169
+        ],
+        [
+          "simp",
+          -1.1442817319214091
+        ],
+        [
+          "intros; omega",
+          -1.1456619380559072
+        ],
+        [
+          "simp_all; omega",
+          -1.1584672657687647
+        ],
+        [
+          "rfl",
+          -1.1659089446339008
+        ],
+        [
+          "decide",
+          -1.3015082162744216
+        ]
+      ],
+      "prerequisites": [
+        "MeasureTheory.Lp.ext",
+        "oldSource_B_condExpL2_ae_eq_toLp"
+      ],
+      "blockedBy": [
+        "oldSource_B_condExpL2_ae_eq_toLp"
+      ],
+      "readyNow": false
+    },
+    {
+      "id": "energyFiberProjection_ae_eq_toLp",
+      "goal": "theorem energyFiberProjection_ae_eq_toLp (k : Fin 3 → Nat) (t : Nat) (β h : ℝ) (hβ : 0 ≤ β) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d ≠ e) (m : Masks k t) : energyFiberProjection k t β h x d e hde m =ᵐ[mu k t β] (((energyFiberProjection_memLp_two k t β h hβ x d e hde m).toLp (energyFiberProjection k t β h x d e hde m)) : Config k t → ℝ)",
+      "proposal": {
+        "status": "proposal",
+        "tactic": "grind",
+        "verified": false
+      },
+      "rankedSavedActions": [
+        [
+          "grind",
+          5.191816545235391
+        ],
+        [
+          "simp",
+          -1.142874060808804
+        ],
+        [
+          "intros; omega",
+          -1.22226077757468
+        ],
+        [
+          "rfl",
+          -1.2338740684551301
+        ],
+        [
+          "simp_all; omega",
+          -1.2454155523861021
+        ],
+        [
+          "decide",
+          -1.305258942866867
+        ],
+        [
+          "exact?",
+          -1.3116778781150265
+        ]
+      ],
+      "prerequisites": [
+        "Filter.EventuallyEq.symm",
+        "MeasureTheory.MemLp.coeFn_toLp",
+        "energyFiberProjection_memLp_two"
+      ],
+      "blockedBy": [],
+      "readyNow": true
+    },
+    {
+      "id": "oldSource_fiber_condExpL2_ae_eq_toLp",
+      "goal": "theorem oldSource_fiber_condExpL2_ae_eq_toLp (k : Fin 3 → Nat) (t : Nat) (β h : ℝ) (hβ : 0 ≤ β) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d ≠ e) (m : Masks k t) : ((MeasureTheory.condExpL2 ℝ ℝ (energyFiberSigma_le k t m) ((oldSource_memLp_two k t β h hβ x d e hde m).toLp (oldSource k t β h x d e hde m)) : MeasureTheory.Lp ℝ 2 (mu k t β)) : Config k t → ℝ) =ᵐ[mu k t β] (((energyFiberProjection_memLp_two k t β h hβ x d e hde m).toLp (energyFiberProjection k t β h x d e hde m)) : Config k t → ℝ)",
+      "proposal": {
+        "status": "proposal",
+        "tactic": "grind",
+        "verified": false
+      },
+      "rankedSavedActions": [
+        [
+          "grind",
+          5.22781071214901
+        ],
+        [
+          "exact?",
+          -0.7780104099431584
+        ],
+        [
+          "intros; omega",
+          -1.1137611063885149
+        ],
+        [
+          "simp_all; omega",
+          -1.1249954093350576
+        ],
+        [
+          "rfl",
+          -1.1293851047979784
+        ],
+        [
+          "simp",
+          -1.1569007071526356
+        ],
+        [
+          "decide",
+          -1.2656693465957236
+        ]
+      ],
+      "prerequisites": [
+        "Filter.EventuallyEq.trans",
+        "oldSource_fiber_condExpL2_ae_eq_projection",
+        "energyFiberProjection_ae_eq_toLp"
+      ],
+      "blockedBy": [
+        "energyFiberProjection_ae_eq_toLp"
+      ],
+      "readyNow": false
+    },
+    {
+      "id": "oldSource_fiber_condExpL2_eq_toLp",
+      "goal": "theorem oldSource_fiber_condExpL2_eq_toLp (k : Fin 3 → Nat) (t : Nat) (β h : ℝ) (hβ : 0 ≤ β) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d ≠ e) (m : Masks k t) : (MeasureTheory.condExpL2 ℝ ℝ (energyFiberSigma_le k t m) ((oldSource_memLp_two k t β h hβ x d e hde m).toLp (oldSource k t β h x d e hde m)) : MeasureTheory.Lp ℝ 2 (mu k t β)) = ((energyFiberProjection_memLp_two k t β h hβ x d e hde m).toLp (energyFiberProjection k t β h x d e hde m))",
+      "proposal": {
+        "status": "proposal",
+        "tactic": "grind",
+        "verified": false
+      },
+      "rankedSavedActions": [
+        [
+          "grind",
+          5.207197459460318
+        ],
+        [
+          "exact?",
+          -0.9815705226755281
+        ],
+        [
+          "simp",
+          -1.155515802567254
+        ],
+        [
+          "intros; omega",
+          -1.1580410004463342
+        ],
+        [
+          "simp_all; omega",
+          -1.1713126527210753
+        ],
+        [
+          "rfl",
+          -1.1732294682278854
+        ],
+        [
+          "decide",
+          -1.2854220508775358
+        ]
+      ],
+      "prerequisites": [
+        "MeasureTheory.Lp.ext",
+        "oldSource_fiber_condExpL2_ae_eq_toLp"
+      ],
+      "blockedBy": [
+        "oldSource_fiber_condExpL2_ae_eq_toLp"
+      ],
+      "readyNow": false
+    }
+  ],
+  "rendererCorrection": {
+    "rawDiagnosticSHA256": "a07cafd1718eca9b29652941ce5b631c6c5f35e1ee2bef9b747aa6c8a4db30aa",
+    "scope": "GPU latents and actual Neo outputs unchanged; initial renderer used input-feature rather than class prototypes. Correct postprocess exactly matches archived run.mjs choose, enc(cls(i)), i=0,1,2. Source SHA pinned by canonical commit f1b2d540."
+  }
+}

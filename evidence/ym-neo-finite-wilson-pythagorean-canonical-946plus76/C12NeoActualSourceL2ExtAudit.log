@@ -1,0 +1,86 @@
+'AxiomFiniteNeutralSourceTyping.newSource_ae_eq_toLp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomFiniteNeutralSourceTyping.newSource_ae_eq_toLp' depends on axioms: [propext, Classical.choice, Quot.sound]
+theorem AxiomFiniteNeutralSourceTyping.newSource_ae_eq_toLp : ∀ (k : Fin 3 → ℕ) (t : ℕ) (β h : ℝ) (hβ : 0 ≤ β)
+  (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d ≠ e) (m : Masks k t),
+  newSource k t β h x d e hde m =ᵐ[mu k t β] ↑↑(MemLp.toLp (newSource k t β h x d e hde m) ⋯) :=
+fun (k : Fin 3 → ℕ) (t : ℕ) (β h : ℝ) (hβ : 0 ≤ β) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d ≠ e)
+    (m : Masks k t) =>
+  Filter.EventuallyEq.symm (MemLp.coeFn_toLp (newSource_memLp_two k t β h hβ x d e hde m))
+'AxiomFiniteNeutralSourceTyping.oldSource_B_condExpL2_ae_eq_toLp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AxiomFiniteNeutralSourceTyping.oldSource_B_condExpL2_ae_eq_toLp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+theorem AxiomFiniteNeutralSourceTyping.oldSource_B_condExpL2_ae_eq_toLp : ∀ (k : Fin 3 → ℕ) (t : ℕ) (β h : ℝ)
+  (hβ : 0 ≤ β) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d ≠ e) (m : Masks k t),
+  ↑↑↑((condExpL2 ℝ ℝ ⋯) (MemLp.toLp (oldSource k t β h x d e hde m) ⋯)) =ᵐ[mu k t β]
+    ↑↑(MemLp.toLp (newSource k t β h x d e hde m) ⋯) :=
+fun (k : Fin 3 → ℕ) (t : ℕ) (β h : ℝ) (hβ : 0 ≤ β) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d ≠ e)
+    (m : Masks k t) =>
+  Filter.EventuallyEq.trans (oldSource_B_condExpL2_ae_eq_new k t β h hβ x d e hde m)
+    (newSource_ae_eq_toLp k t β h hβ x d e hde m)
+'AxiomFiniteNeutralSourceTyping.oldSource_B_condExpL2_eq_toLp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AxiomFiniteNeutralSourceTyping.oldSource_B_condExpL2_eq_toLp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+theorem AxiomFiniteNeutralSourceTyping.oldSource_B_condExpL2_eq_toLp : ∀ (k : Fin 3 → ℕ) (t : ℕ) (β h : ℝ) (hβ : 0 ≤ β)
+  (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d ≠ e) (m : Masks k t),
+  ↑((condExpL2 ℝ ℝ ⋯) (MemLp.toLp (oldSource k t β h x d e hde m) ⋯)) = MemLp.toLp (newSource k t β h x d e hde m) ⋯ :=
+fun (k : Fin 3 → ℕ) (t : ℕ) (β h : ℝ) (hβ : 0 ≤ β) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d ≠ e)
+    (m : Masks k t) =>
+  Lp.ext (oldSource_B_condExpL2_ae_eq_toLp k t β h hβ x d e hde m)
+'AxiomFiniteNeutralSourceTyping.energyFiberProjection_ae_eq_toLp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AxiomFiniteNeutralSourceTyping.energyFiberProjection_ae_eq_toLp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+theorem AxiomFiniteNeutralSourceTyping.energyFiberProjection_ae_eq_toLp : ∀ (k : Fin 3 → ℕ) (t : ℕ) (β h : ℝ)
+  (hβ : 0 ≤ β) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d ≠ e) (m : Masks k t),
+  energyFiberProjection k t β h x d e hde m =ᵐ[mu k t β] ↑↑(MemLp.toLp (energyFiberProjection k t β h x d e hde m) ⋯) :=
+fun (k : Fin 3 → ℕ) (t : ℕ) (β h : ℝ) (hβ : 0 ≤ β) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d ≠ e)
+    (m : Masks k t) =>
+  Filter.EventuallyEq.symm (MemLp.coeFn_toLp (energyFiberProjection_memLp_two k t β h hβ x d e hde m))
+'AxiomFiniteNeutralSourceTyping.oldSource_fiber_condExpL2_ae_eq_toLp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AxiomFiniteNeutralSourceTyping.oldSource_fiber_condExpL2_ae_eq_toLp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+theorem AxiomFiniteNeutralSourceTyping.oldSource_fiber_condExpL2_ae_eq_toLp : ∀ (k : Fin 3 → ℕ) (t : ℕ) (β h : ℝ)
+  (hβ : 0 ≤ β) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d ≠ e) (m : Masks k t),
+  ↑↑↑((condExpL2 ℝ ℝ ⋯) (MemLp.toLp (oldSource k t β h x d e hde m) ⋯)) =ᵐ[mu k t β]
+    ↑↑(MemLp.toLp (energyFiberProjection k t β h x d e hde m) ⋯) :=
+fun (k : Fin 3 → ℕ) (t : ℕ) (β h : ℝ) (hβ : 0 ≤ β) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d ≠ e)
+    (m : Masks k t) =>
+  Filter.EventuallyEq.trans (oldSource_fiber_condExpL2_ae_eq_projection k t β h hβ x d e hde m)
+    (energyFiberProjection_ae_eq_toLp k t β h hβ x d e hde m)
+'AxiomFiniteNeutralSourceTyping.oldSource_fiber_condExpL2_eq_toLp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AxiomFiniteNeutralSourceTyping.oldSource_fiber_condExpL2_eq_toLp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+theorem AxiomFiniteNeutralSourceTyping.oldSource_fiber_condExpL2_eq_toLp : ∀ (k : Fin 3 → ℕ) (t : ℕ) (β h : ℝ)
+  (hβ : 0 ≤ β) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d ≠ e) (m : Masks k t),
+  ↑((condExpL2 ℝ ℝ ⋯) (MemLp.toLp (oldSource k t β h x d e hde m) ⋯)) =
+    MemLp.toLp (energyFiberProjection k t β h x d e hde m) ⋯ :=
+fun (k : Fin 3 → ℕ) (t : ℕ) (β h : ℝ) (hβ : 0 ≤ β) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d ≠ e)
+    (m : Masks k t) =>
+  Lp.ext (oldSource_fiber_condExpL2_ae_eq_toLp k t β h hβ x d e hde m)
+cumulative profiling times:
+	attribute application 0.0417ms
+	declTypeLinter 1.05ms
+	elaboration 2.62ms
+	fix level params 0.215ms
+	instantiate metavars 0.031ms
+	let-to-have transformation 0.198ms
+	process pre-definitions 1.18ms
+	share common exprs 1.32ms
+	tactic execution 18.7ms
+	tacticAnalysis 0.902ms
+	type checking 23.1ms
+	typeclass inference 28.1ms

@@ -1,0 +1,13 @@
+# Actual finite Wilson L² and raw Pythagorean identities (946 + 76)
+
+This revision publishes an existing native-audited local candidate, independently rechecked against canonical main f1b2d5407010bab975df02115bdcf7d06dc8b185. It has 652644 bytes and 10888 lines; SHA-256 `cc903e501a1e5245bd8308041924ddec2c04de4328b68d368dee994476981696`; Git blob `e0422718198030df4549a9fba9ebd257efadba71`. The previous exact 640930-byte root reconstructs byte-for-byte by removing a single 11714-byte insertion before the final archive audit; the inserted 11713-byte proof block has SHA-256 `cc88ae5a0292b532bee57c68e36bdc6b2fffbd1bb4ae587b87c4370ccc514cb1` plus one newline.
+
+The saved pinned Lean 4.37.0-rc2 / Mathlib 0c200c9 full native log reaches the final archive audit (946) and independently lists 76 finite-source explicit checks; all reported axioms are propext, Classical.choice, Quot.sound. No warnings, errors or sorryAx in the accepted full and standalone receipts. Standalone .olean was present on the native machine; saved standalone log lists exactly the fourteen new declarations. The saved full native log records elapsed 63.22 seconds. No separate original process exit-code receipt was located during this review, and the exact accepted check was not duplicated.
+
+## Actual scope
+
+The fourteen new audited declarations close finite Lp representative equality and Pythagorean identities on the actual finite periodic SU(2) Wilson measure, for nonnegative coupling. In particular `oldSource_B_raw_pythagorean` proves O₂ = J + D_shell; `oldSource_fiber_raw_pythagorean` proves O₂ = F₂ + Γ, with O₂ and F₂ the actual squared integrals of the old source and energy-fiber projection. These are separate identities, not a nesting relation B≤fiber. No relative bound Γ≤ηJ, original-time stationary law, uniform cutoff bound, continuum construction or mass-gap proof follows from these identities alone.
+
+Exact saved Dojo/Neo M1 GPU proposal receipts and frozen inputs are archived; the final physical frontier receipt retained seven evidence nodes and requested four, with no eligible native physical goals. The model abstained from the quantitative inequality. Existing failed grind attempts on the projection and integral joins were resolved by explicit library constructions/normalization in the accepted canonical source. This is proof-led selection and native verification, not a claim of independent learned semantic proof synthesis.
+
+Next frontier: actual admissible physical geometry and source-relative η/J budget, including J=0; genuinely larger-component or radial response estimate; original-time law and physically matched geometry; cutoff-compatible q>3 profile. Do not repeat the accepted L² identities or infer a universal arbitrary-mask inequality.

@@ -1,0 +1,37 @@
+[
+  [
+    "finiteWilson_condExpL2_pythagorean",
+    "theorem finiteWilson_condExpL2_pythagorean (k : Fin 3 → Nat) (t : Nat) (β : ℝ) (s : MeasurableSpace (Config k t)) (hs : s ≤ (MeasurableSpace.pi : MeasurableSpace (Config k t))) (f : MeasureTheory.Lp ℝ (m := MeasurableSpace.pi) 2 (mu k t β)) : ‖f‖ ^ 2 = ‖((MeasureTheory.condExpL2 (m := s) (m0 := MeasurableSpace.pi) (μ := mu k t β) ℝ ℝ hs f).1 : MeasureTheory.Lp ℝ (m := MeasurableSpace.pi) 2 (mu k t β))‖ ^ 2 + ‖f - ((MeasureTheory.condExpL2 (m := s) (m0 := MeasurableSpace.pi) (μ := mu k t β) ℝ ℝ hs f).1 : MeasureTheory.Lp ℝ (m := MeasurableSpace.pi) 2 (mu k t β))‖ ^ 2",
+    [
+      "Submodule.norm_sq_eq_add_norm_sq_starProjection",
+      "Submodule.starProjection_orthogonal_val",
+      "Submodule.starProjection_apply",
+      "MeasureTheory.condExpL2"
+    ],
+    []
+  ],
+  [
+    "oldSource_B_l2_pythagorean",
+    "theorem oldSource_B_l2_pythagorean (k : Fin 3 → Nat) (t : Nat) (β h : ℝ) (hβ : 0 ≤ β) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d ≠ e) (m : Masks k t) : ‖((oldSource_memLp_two k t β h hβ x d e hde m).toLp (oldSource k t β h x d e hde m))‖ ^ 2 = ‖((newSource_memLp_two k t β h hβ x d e hde m).toLp (newSource k t β h x d e hde m))‖ ^ 2 + ‖((oldSource_memLp_two k t β h hβ x d e hde m).toLp (oldSource k t β h x d e hde m)) - ((newSource_memLp_two k t β h hβ x d e hde m).toLp (newSource k t β h x d e hde m))‖ ^ 2",
+    [
+      "finiteWilson_condExpL2_pythagorean",
+      "oldSource_B_condExpL2_eq_toLp",
+      "rawSigma_le"
+    ],
+    [
+      "finiteWilson_condExpL2_pythagorean"
+    ]
+  ],
+  [
+    "oldSource_fiber_l2_pythagorean",
+    "theorem oldSource_fiber_l2_pythagorean (k : Fin 3 → Nat) (t : Nat) (β h : ℝ) (hβ : 0 ≤ β) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d ≠ e) (m : Masks k t) : ‖((oldSource_memLp_two k t β h hβ x d e hde m).toLp (oldSource k t β h x d e hde m))‖ ^ 2 = ‖((energyFiberProjection_memLp_two k t β h hβ x d e hde m).toLp (energyFiberProjection k t β h x d e hde m))‖ ^ 2 + ‖((oldSource_memLp_two k t β h hβ x d e hde m).toLp (oldSource k t β h x d e hde m)) - ((energyFiberProjection_memLp_two k t β h hβ x d e hde m).toLp (energyFiberProjection k t β h x d e hde m))‖ ^ 2",
+    [
+      "finiteWilson_condExpL2_pythagorean",
+      "oldSource_fiber_condExpL2_eq_toLp",
+      "energyFiberSigma_le"
+    ],
+    [
+      "finiteWilson_condExpL2_pythagorean"
+    ]
+  ]
+]

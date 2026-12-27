@@ -1,0 +1,26 @@
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C03NeoRawExistingLookup.lean:8:2: error: `exact?` could not close the goal. Try `apply?` to see partial suggestions.
+lazy discriminator import initialization took 14.4s
+declTypeLinter took 146ms
+'AxiomWilsonStationaryCandidate.finiteSiteMirrorRaw_twice' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+cumulative profiling times:
+	attribute application 0.142ms
+	build module discriminator tree 0.538ms
+	declTypeLinter 146ms
+	elaboration 9.68ms
+	fix level params 0.012ms
+	instantiate metavars 0.296ms
+	lazy discriminator import initialization 14.4s
+	lazy discriminator local search 0.0518ms
+	let-to-have transformation 0.243ms
+	librarySearch 83.9ms
+	process pre-definitions 2.98ms
+	share common exprs 0.289ms
+	tactic execution 2.48ms
+	type checking 0.765ms
+	typeclass inference 11.3ms
+real 32.93
+user 5.06
+sys 5.11

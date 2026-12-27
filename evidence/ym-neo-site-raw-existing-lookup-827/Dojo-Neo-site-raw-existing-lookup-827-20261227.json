@@ -1,0 +1,78 @@
+{
+  "device": "Device(gpu, 0)",
+  "notes": [
+    {
+      "id": "finiteSiteRawReflection_involutive",
+      "verified": true,
+      "statement": "Function.Involutive (finiteReflectRawLink k t (finiteTimeReflectSite t))",
+      "dojoDecision": "retain",
+      "latent": [
+        0.45313990116119385,
+        0.7279546856880188,
+        0.053495943546295166,
+        0.5463376045227051
+      ]
+    },
+    {
+      "id": "finiteSiteMirrorRaw_twice",
+      "verified": false,
+      "goal": "theorem finiteSiteMirrorRaw_twice (k : Fin 3 → Nat) (t : Nat) (l : FiniteRawLink k t) : finiteReflectRawLink k t (finiteTimeReflectSite t) (finiteReflectRawLink k t (finiteTimeReflectSite t) l) = l",
+      "premises": [
+        "finiteSiteRawReflection_involutive"
+      ],
+      "dojoDecision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.03106267750263214,
+        0.528281569480896
+      ]
+    }
+  ],
+  "results": [
+    {
+      "id": "finiteSiteMirrorRaw_twice",
+      "goal": "theorem finiteSiteMirrorRaw_twice (k : Fin 3 → Nat) (t : Nat) (l : FiniteRawLink k t) : finiteReflectRawLink k t (finiteTimeReflectSite t) (finiteReflectRawLink k t (finiteTimeReflectSite t) l) = l",
+      "modelTop": "grind",
+      "searchAction": [
+        "exact?",
+        -1.6656829610554986
+      ],
+      "selection": "deterministic existing-theorem lookup eligibility, only registered exact? performs general library search; preceding raw inverses grind/simp did not consume existing Function.Involutive theorem",
+      "rankedSavedActions": [
+        [
+          "grind",
+          4.5367001216521885
+        ],
+        [
+          "simp",
+          -0.9934338328834005
+        ],
+        [
+          "simp_all; omega",
+          -1.209825093000826
+        ],
+        [
+          "intros; omega",
+          -1.216140865141837
+        ],
+        [
+          "rfl",
+          -1.2227676134324332
+        ],
+        [
+          "decide",
+          -1.3105860360956902
+        ],
+        [
+          "exact?",
+          -1.6656829610554986
+        ]
+      ],
+      "verifiedPremises": [
+        "finiteSiteRawReflection_involutive"
+      ]
+    }
+  ],
+  "scope": "known theorem reuse, not new math"
+}

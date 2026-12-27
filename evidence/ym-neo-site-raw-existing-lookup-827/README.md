@@ -1,0 +1,5 @@
+# Actual Neo existing-equation lookup
+
+Author: Uncle Ted.
+
+Actual local Dojo GPU retained existing verified raw reflection involution and requested exact pointwise residual, fresh Neo ranking receipt SHA256 e87dd3c417459b9715651dad2b638739ede1196ba44423851046920ebecad7f8. Model top grind 4.5367001216521885; deterministic library-search eligibility selects registered exact? (-1.6656829610554986), not top action. Exact single cached leaf uses exact? without manually authored witness or tactic chain. Native exit1: exact? could not close the goal. Try apply? to see partial suggestions. No theorem suggestion produced. Actual librarySearch83.9ms; lazy discriminator import initialization14.4s; total native wall32.93s, no 10s proof stall observed. Failed declaration contains sorryAx; not accepted. Prior native exact #check: finiteSiteRawReflection_involutive (k : Fin 3 → ℕ) (t : ℕ) : Function.Involutive (finiteReflectRawLink k t (finiteTimeReflectSite t)). The target is pointwise specialization of already verified existing theorem; failure is retrieval/application capability, not a mathematical obstruction or discovery. Canonical 827 root/graph unchanged.

@@ -1,0 +1,176 @@
+{
+  "canonicalCommit": "2b222ae8fb9dfb5c9d6f2b74e838c71e3551422c",
+  "canonicalRootAudits": 823,
+  "device": "Device(gpu, 0)",
+  "modelSha256": "ceb9b50b5e59f14df5a2c7c6c96741db2e0eb4f3c65b4a7fef83a234d5e0be69",
+  "neoHeadsSHA256": "d6d49848c573438edfbc6aaf28c2e3c6011b17ad170bfb3416c423596ee7c299",
+  "notes": [
+    {
+      "id": "FIN-C03.RP03.site.mirror.positive.subtype",
+      "verified": true,
+      "dojoDecision": "retain",
+      "latent": [
+        0.45313990116119385,
+        0.7279546856880188,
+        0.053495943546295166,
+        0.5463376045227051
+      ]
+    },
+    {
+      "id": "FIN-C03.RP03.site.mirror.positive.raw",
+      "verified": true,
+      "dojoDecision": "retain",
+      "latent": [
+        0.45313990116119385,
+        0.7279546856880188,
+        0.053495943546295166,
+        0.5463376045227051
+      ]
+    },
+    {
+      "id": "FIN-C03.RP03.site.mirror.negative.raw",
+      "verified": true,
+      "dojoDecision": "retain",
+      "latent": [
+        0.45313990116119385,
+        0.7279546856880188,
+        0.053495943546295166,
+        0.5463376045227051
+      ]
+    },
+    {
+      "id": "finiteSiteNegativeIndex_side",
+      "verified": true,
+      "dojoDecision": "retain",
+      "latent": [
+        0.45313990116119385,
+        0.7279546856880188,
+        0.053495943546295166,
+        0.5463376045227051
+      ]
+    },
+    {
+      "id": "FIN-C03.RP03.site.mirror.positive",
+      "verified": false,
+      "goal": "theorem finiteSiteMirrorPositive_side (k : Fin 3 → Nat) (t : Nat) (l : FiniteSitePositiveIndex k t) : finiteSiteLinkSide k t (finiteReflectRawLink k t (finiteTimeReflectSite t) l.1.1) = .negative",
+      "premises": [
+        "finiteSitePositiveIndex_side",
+        "finiteSiteMirror_of_positive"
+      ],
+      "dojoDecision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.03106267750263214,
+        0.528281569480896
+      ]
+    },
+    {
+      "id": "FIN-C03.RP03.site.mirror.negative",
+      "verified": false,
+      "goal": "theorem finiteSiteMirrorNegative_side (k : Fin 3 → Nat) (t : Nat) (l : FiniteSiteNegativeIndex k t) : finiteSiteLinkSide k t (finiteReflectRawLink k t (finiteTimeReflectSite t) l.1.1) = .positive",
+      "premises": [
+        "finiteSiteNegativeIndex_side",
+        "finiteSiteMirror_of_negative"
+      ],
+      "dojoDecision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.03106267750263214,
+        0.528281569480896
+      ]
+    }
+  ],
+  "actualNeoProposals": [
+    {
+      "instance": "Neo-parent-1",
+      "id": "FIN-C03.RP03.site.mirror.positive",
+      "goal": "theorem finiteSiteMirrorPositive_side (k : Fin 3 → Nat) (t : Nat) (l : FiniteSitePositiveIndex k t) : finiteSiteLinkSide k t (finiteReflectRawLink k t (finiteTimeReflectSite t) l.1.1) = .negative",
+      "proposal": {
+        "status": "proposal",
+        "tactic": "grind",
+        "verified": false
+      },
+      "rankedSavedActions": [
+        [
+          "grind",
+          4.600947700534099
+        ],
+        [
+          "simp",
+          -1.0192382529543036
+        ],
+        [
+          "rfl",
+          -1.2596328621763386
+        ],
+        [
+          "simp_all; omega",
+          -1.2625254381898703
+        ],
+        [
+          "intros; omega",
+          -1.267305785563666
+        ],
+        [
+          "decide",
+          -1.312484703445436
+        ],
+        [
+          "exact?",
+          -1.7652808801515067
+        ]
+      ],
+      "deterministicVerifiedPremises": [
+        "finiteSitePositiveIndex_side",
+        "finiteSiteMirror_of_positive"
+      ]
+    },
+    {
+      "instance": "Neo-parent-2",
+      "id": "FIN-C03.RP03.site.mirror.negative",
+      "goal": "theorem finiteSiteMirrorNegative_side (k : Fin 3 → Nat) (t : Nat) (l : FiniteSiteNegativeIndex k t) : finiteSiteLinkSide k t (finiteReflectRawLink k t (finiteTimeReflectSite t) l.1.1) = .positive",
+      "proposal": {
+        "status": "proposal",
+        "tactic": "grind",
+        "verified": false
+      },
+      "rankedSavedActions": [
+        [
+          "grind",
+          4.62287964677629
+        ],
+        [
+          "simp",
+          -1.0232600593195733
+        ],
+        [
+          "simp_all; omega",
+          -1.2186754430453068
+        ],
+        [
+          "rfl",
+          -1.221328805355388
+        ],
+        [
+          "intros; omega",
+          -1.2244686402024005
+        ],
+        [
+          "decide",
+          -1.2773949180597957
+        ],
+        [
+          "exact?",
+          -1.5657628407337982
+        ]
+      ],
+      "deterministicVerifiedPremises": [
+        "finiteSiteNegativeIndex_side",
+        "finiteSiteMirror_of_negative"
+      ]
+    }
+  ],
+  "scope": "Actual Dojo note selection on graph; Neo model tactics with deterministic checked premise retrieval; no new proof accepted yet."
+}

@@ -3255,27 +3255,27 @@
   },
   "finiteSU2NativeBinding": {
     "scope": "Concrete finite SU2 C01/C02 prefix, C03 RP01/RP02a/b/c actual site action/weight, RP03.site links/support/action, RP02d.site actual compact Haar inversion and site Wilson probability reflection, and exact three-factor site product Haar reindexing. Mirrored half index equivalence/Haar, actual split density and conditional-square positivity remain open; link-specific probability reflection/character expansion/positivity, transfer/gap/continuum unresolved. Historical assistant-authored in-flight source completed before stop; no new Neo proof claim.",
-    "baseRootGitBlob": "d2abd5605d5ef5c11046a888a1c1f64fa8c2c1d7",
-    "rootGitBlob": "9c4ec6a5543e40001c545c88112602ffc00bd2fe",
-    "rootSHA256": "ed187d76cba656bb51bedf1924f7ac77bb09c9f190b71eb6c18aa9deaca034ee",
-    "rootBytes": 531591,
-    "rootLines": 8948,
+    "baseRootGitBlob": "9c4ec6a5543e40001c545c88112602ffc00bd2fe",
+    "rootGitBlob": "77f6831c77056ccc5aea47445ae19ae9acd11364",
+    "rootSHA256": "df40dc107d070ed16edb77e08dca7ff40dae5e7467269993e39ca6432405b716",
+    "rootBytes": 532582,
+    "rootLines": 8967,
     "nativeLean": "4.37.0-rc2 (arm64-apple-darwin24.6.0)",
     "leanCommit": "97c12b4b3a30da846df0acb6ea9bedffa21428ea",
     "mathlibCommit": "0c200c9b54fe785fbaeea52be8f47c60245788bc",
     "nativeExit": 0,
     "nativeErrors": 0,
     "nativeWarnings": 0,
-    "finalArchiveTheoremsAxiomAudited": 823,
+    "finalArchiveTheoremsAxiomAudited": 827,
     "allowedAxioms": [
       "propext",
       "Classical.choice",
       "Quot.sound"
     ],
     "nativeLog": {
-      "path": "evidence/ym-neo-site-mirror-children-817/full-native-c03-neo-children-premises.log",
-      "gitBlob": "9ff9807c9b410063d006e2a6b0f255d4ad8738ac",
-      "sha256": "e90a38d1feb3b1388bec0c467864351aab6394d47c1b78bd21bfa3c06d126a27",
+      "path": "evidence/ym-neo-site-mirror-parents-823/full-native-c03-neo-mirror-parents.log",
+      "gitBlob": "1f16329a84531e598419b5a68162b19f9e63d34f",
+      "sha256": "3076ed0b57ae328fd70590f476cf92ed245586aaeb06036f3490d43dcfc5e1ab",
       "exitReceipt": 0
     },
     "newExplicitTheorems": 2,
@@ -3728,28 +3728,36 @@
       },
       {
         "id": "FIN-C03.RP03.site.mirror.positive",
-        "status": "open_native_analytic_candidate",
+        "status": "native_verified",
         "deps": [
           "FIN-C03.RP03.site.links",
           "FIN-C03.RP03.site.haar",
           "FIN-C03.RP03.site.mirror.positive.subtype",
           "FIN-C03.RP03.site.mirror.positive.raw"
         ],
-        "statement": "∀ (k : Fin 3 → Nat) (t : Nat) (l : FiniteSitePositiveIndex k t), finiteSiteLinkSide k t (finiteReflectRawLink k t (finiteTimeReflectSite t) l.1.1) = .negative"
+        "statement": "∀ (k : Fin 3 → Nat) (t : Nat) (l : FiniteSitePositiveIndex k t), finiteSiteLinkSide k t (finiteReflectRawLink k t (finiteTimeReflectSite t) l.1.1) = .negative",
+        "declarations": [
+          "AxiomWilsonStationaryCandidate.finiteSiteMirrorPositive_side"
+        ],
+        "provenance": "Actual saved Neo-selected grind with deterministic registration of exact already verified graph prerequisites, accepted independently and in full root."
       },
       {
         "id": "FIN-C03.RP03.site.mirror.negative",
-        "status": "open_native_analytic_candidate",
+        "status": "native_verified",
         "deps": [
           "FIN-C03.RP03.site.links",
           "FIN-C03.RP03.site.haar",
           "FIN-C03.RP03.site.mirror.negative.raw"
         ],
-        "statement": "∀ (k : Fin 3 → Nat) (t : Nat) (l : FiniteSiteNegativeIndex k t), finiteSiteLinkSide k t (finiteReflectRawLink k t (finiteTimeReflectSite t) l.1.1) = .positive"
+        "statement": "∀ (k : Fin 3 → Nat) (t : Nat) (l : FiniteSiteNegativeIndex k t), finiteSiteLinkSide k t (finiteReflectRawLink k t (finiteTimeReflectSite t) l.1.1) = .positive",
+        "declarations": [
+          "AxiomWilsonStationaryCandidate.finiteSiteMirrorNegative_side"
+        ],
+        "provenance": "Actual saved Neo-selected grind with deterministic registration of exact already verified graph prerequisites, accepted independently and in full root."
       },
       {
         "id": "FIN-C03.RP03.site.mirror.index",
-        "status": "blocked_native_analytic_candidate",
+        "status": "open_native_analytic_candidate",
         "deps": [
           "FIN-C03.RP03.site.mirror.positive",
           "FIN-C03.RP03.site.mirror.negative",
@@ -3986,7 +3994,7 @@
       "nativeLogSHA256": "32a0764b0ff3a64156d8073523091e7296dc08c724675beffa8dbd2812c6011e"
     },
     "priorScopedFailureCandidate": "4ff3e0574718b21f7f031381c9b07588aa074f14",
-    "nextReady": "FIN-C03.RP03.site.mirror.positive",
+    "nextReady": "FIN-C03.RP03.site.mirror.index",
     "C03ReflectionCandidate": {
       "source": "def3401bf0d50c02f3704b1e42e7afa8954c9227/evidence/ym-independent-dependency-graphs/FINITE-SU2-REFLECTION-POSITIVITY-C03-CANDIDATE.md",
       "scope": "RP02d.site and site product Haar verified (pre-STOP accepted historical candidate); actual mirror index/half Haar/density/conditional square open. No claimed Neo authorship or semantic learned graph generation.",
@@ -4594,6 +4602,41 @@
         "source": "https://iris.uniroma1.it/handle/11573/458456",
         "scope": "Author institution abstract describes extension to reflection through site planes. Exact formal model and bridge remain obligations; not a native proof or axiom."
       }
-    ]
+    ],
+    "previousNeoPremiseRoot": {
+      "commit": "2b222ae8fb9dfb5c9d6f2b74e838c71e3551422c",
+      "rootGitBlob": "9c4ec6a5543e40001c545c88112602ffc00bd2fe",
+      "rootSHA256": "ed187d76cba656bb51bedf1924f7ac77bb09c9f190b71eb6c18aa9deaca034ee",
+      "finalArchiveTheoremsAxiomAudited": 823,
+      "nativeLog": {
+        "path": "evidence/ym-neo-site-mirror-children-817/full-native-c03-neo-children-premises.log",
+        "gitBlob": "9ff9807c9b410063d006e2a6b0f255d4ad8738ac",
+        "sha256": "e90a38d1feb3b1388bec0c467864351aab6394d47c1b78bd21bfa3c06d126a27",
+        "exitReceipt": 0
+      }
+    },
+    "actualNeoParentReplay": {
+      "scope": "Fresh actual Dojo GPU notes retained four verified dependencies and requested both mirror parent statements; Neo action selected grind independently; exact graph prerequisites supplied mechanically, not learned premise generation.",
+      "receipt": "evidence/ym-neo-site-mirror-parents-823/Dojo-Neo-site-parent-823-20261227.json",
+      "receiptSHA256": "439a17133d0859767a2bfe4e67fd8e0ec5434242c8fb9b432ee1bba586e4c658",
+      "scores": [
+        4.600947700534099,
+        4.62287964677629
+      ],
+      "exit": [
+        0,
+        0
+      ],
+      "aggregateContextGrindMilliseconds": [
+        20,
+        17.7
+      ],
+      "wallSeconds": [
+        35.89,
+        27.36
+      ],
+      "fullAuditCount": 827,
+      "evidence": "evidence/ym-neo-site-mirror-parents-823"
+    }
   }
 }

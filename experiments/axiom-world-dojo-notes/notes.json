@@ -1,0 +1,380 @@
+[
+  {
+    "id": "reference-library",
+    "scope": "axiom-city",
+    "prerequisite": "reference-library",
+    "kind": "published-evidence",
+    "note": "Reference library documents DeepMind Genie and Meta V-JEPA2/SIMA2 world-model concepts. These are architecture research references, not downloaded weights or training data. Maintain exact source links and distinguish reported capability from local qualification.",
+    "evidence": {
+      "path": "experiments/world-transition-v1/README.md",
+      "gitBlob": "45dca018558a893d9e8c6f84826e7482099489be",
+      "checks": [
+        {
+          "kind": "contains",
+          "value": "Reference library — not used as training data"
+        },
+        {
+          "kind": "contains",
+          "value": "https://deepmind.google/blog/genie-2-a-large-scale-foundation-world-model/"
+        },
+        {
+          "kind": "contains",
+          "value": "https://ai.meta.com/research/publications/v-jepa-2"
+        }
+      ]
+    }
+  },
+  {
+    "id": "design-reference",
+    "scope": "axiom-city",
+    "prerequisite": "design-reference",
+    "kind": "published-evidence",
+    "note": "NYC-inspired fictional design reference library is reference-only source-page metadata, with asset licenses and original material/geometry recipes. No image bytes downloaded or analyzed in that published library, no model training or validated render; no copied signage or recognizable people.",
+    "evidence": {
+      "path": "experiments/axiom-city-design-reference/design-reference-library.json",
+      "gitBlob": "fda080994f3ecfa90fe3cca266186a4fd384b059",
+      "checks": [
+        {
+          "kind": "equals",
+          "path": "schema",
+          "value": "axiom.design-reference-library.v1"
+        },
+        {
+          "kind": "equals",
+          "path": "rights.mode",
+          "value": "reference_only"
+        },
+        {
+          "kind": "equals",
+          "path": "scope",
+          "value": "Original NYC-inspired fictional street library; source-page metadata verified, no image bytes downloaded or analyzed. No model training, asset copies, deployment, or real-world exact recreation."
+        },
+        {
+          "kind": "equals",
+          "path": "status",
+          "value": "Design recipe and training rubric; not validated render or actual Neo/Dojo training"
+        }
+      ]
+    }
+  },
+  {
+    "id": "neighbor",
+    "scope": "axiom-city",
+    "prerequisite": "neighbor-transition",
+    "kind": "published-evidence",
+    "note": "Actual small learned neighbor model: 394/1152 initial raw exact → 1152/1152 fresh, zero wrong accepted, deterministic oracle equally exact. Retain exact authoritative baseline. This learns relative next-neighbor labels on finite synthetic occupancy recipe families, not general worlds.",
+    "evidence": {
+      "path": "experiments/world-transition-v1/results.json",
+      "gitBlob": "3d13b2a2d70455005e3cd51bfc2df2be6f947941",
+      "checks": [
+        {
+          "kind": "equals",
+          "path": "metrics.fresh.initialExact.rawCorrect",
+          "value": 394
+        },
+        {
+          "kind": "equals",
+          "path": "metrics.fresh.trainedExact.rows",
+          "value": 1152
+        },
+        {
+          "kind": "equals",
+          "path": "metrics.fresh.trainedExact.rawCorrect",
+          "value": 1152
+        },
+        {
+          "kind": "equals",
+          "path": "metrics.fresh.trainedExact.wrongAccepted",
+          "value": 0
+        },
+        {
+          "kind": "equals",
+          "path": "metrics.fresh.trainedExact.oracleCorrect",
+          "value": 1152
+        }
+      ]
+    }
+  },
+  {
+    "id": "neighbor-cache",
+    "scope": "axiom-city",
+    "prerequisite": "neighbor-revisit",
+    "kind": "published-evidence",
+    "note": "Synthetic recipe: 2,592 revisits and 15,552 shared boundary confirmations; 6,000 invalid cache attempts rejected, 16-tile cap. Cache is bounded recipe fixture, not renderer RAM or live site.",
+    "evidence": {
+      "path": "experiments/world-transition-v1/results.json",
+      "gitBlob": "3d13b2a2d70455005e3cd51bfc2df2be6f947941",
+      "checks": [
+        {
+          "kind": "equals",
+          "path": "deterministic.revisit",
+          "value": 2592
+        },
+        {
+          "kind": "equals",
+          "path": "deterministic.seams",
+          "value": 15552
+        },
+        {
+          "kind": "equals",
+          "path": "deterministic.invalidCache",
+          "value": 6000
+        },
+        {
+          "kind": "equals",
+          "path": "deterministic.cache.tiles",
+          "value": 16
+        }
+      ]
+    }
+  },
+  {
+    "id": "frame",
+    "scope": "axiom-city",
+    "prerequisite": "frame-transition",
+    "kind": "published-evidence",
+    "note": "Original 32×32 RGB synthetic transition: trained 960/960 exact fresh next frames, 277/960 persistence baseline, zero wrong accepted, 768/768 recursive steps across 32 worlds; fixed encoder/decoder, learned latent motion only. No arbitrary imagery or general video.",
+    "evidence": {
+      "path": "experiments/world-transition-v1/frame-results.json",
+      "gitBlob": "4138bc85c98467301b33d1350d6a0f1beb7fc908",
+      "checks": [
+        {
+          "kind": "equals",
+          "path": "metrics.fresh.trainedFrames.exact",
+          "value": 960
+        },
+        {
+          "kind": "equals",
+          "path": "metrics.fresh.trainedFrames.persistenceExact",
+          "value": 277
+        },
+        {
+          "kind": "equals",
+          "path": "metrics.fresh.trainedFrames.wrongAccepted",
+          "value": 0
+        },
+        {
+          "kind": "equals",
+          "path": "metrics.fresh.rollout.exactSteps",
+          "value": 768
+        },
+        {
+          "kind": "equals",
+          "path": "metrics.fresh.rollout.worlds",
+          "value": 32
+        }
+      ]
+    }
+  },
+  {
+    "id": "ray",
+    "scope": "axiom-city",
+    "prerequisite": "gpu-ray",
+    "kind": "published-evidence",
+    "note": "Apple M1 native Metal compute shader: 8×96×96, 73,728 rays, zero mismatches, max abs depth error 0.00001844602896161618 <0.0001. 3.512ms tiny total including verification, not city frame rate. No acceleration-structure pipeline or browser GPU qualified.",
+    "evidence": {
+      "path": "experiments/axiom-local-gpu-ray-intersections/qualification.json",
+      "gitBlob": "64c2a7361304cba6069b2275a5a2c86467bd0696",
+      "checks": [
+        {
+          "kind": "equals",
+          "path": "result.rays",
+          "value": 73728
+        },
+        {
+          "kind": "equals",
+          "path": "result.mismatches",
+          "value": 0
+        },
+        {
+          "kind": "equals",
+          "path": "result.maxAbsDepthError",
+          "value": 0.00001844602896161618
+        },
+        {
+          "kind": "equals",
+          "path": "limits.browserWebGPUVerified",
+          "value": false
+        },
+        {
+          "kind": "equals",
+          "path": "limits.hardwareRayTracingPipelineVerified",
+          "value": false
+        }
+      ]
+    }
+  },
+  {
+    "id": "decoder",
+    "scope": "axiom-city",
+    "prerequisite": "gpu-decoder",
+    "kind": "published-evidence",
+    "note": "Apple M1 native fixed raster decoder 24 disjoint frames, 24 exact JS RGB SHA256 matches, 24,576 pixels, zero mismatch. 9.094ms total after setup; 404.509ms setup. Fixed decoder not neural image generator.",
+    "evidence": {
+      "path": "experiments/axiom-metal-raster-decoder/qualification.json",
+      "gitBlob": "ea5f933e1f9f4b7e65d6791777c3743987dfdb07",
+      "checks": [
+        {
+          "kind": "equals",
+          "path": "result.frames",
+          "value": 24
+        },
+        {
+          "kind": "equals",
+          "path": "result.matchingJavaScriptFrameHashes",
+          "value": 24
+        },
+        {
+          "kind": "equals",
+          "path": "result.pixels",
+          "value": 24576
+        },
+        {
+          "kind": "equals",
+          "path": "result.pixelMismatches",
+          "value": 0
+        },
+        {
+          "kind": "equals",
+          "path": "limits.learnedDecoder",
+          "value": false
+        },
+        {
+          "kind": "equals",
+          "path": "limits.browserWebGPUVerified",
+          "value": false
+        }
+      ]
+    }
+  },
+  {
+    "id": "browser",
+    "scope": "axiom-city",
+    "prerequisite": "browser-renderer",
+    "kind": "qualification-required",
+    "note": "Browser local WebGPU actual shader/device/pixel and frame timings remain unqualified; native Metal evidence does not establish browser rendering. Require actual device and output parity, no fake FPS.",
+    "evidence": null
+  },
+  {
+    "id": "rust",
+    "scope": "axiom-city",
+    "prerequisite": "rust-wasm",
+    "kind": "qualification-required",
+    "note": "Rust toolchain compiler/wasm32 target not available in the checked Mac/cloud; official checksum lookup timed out and cached packages absent. Need verified pinned compiler, host/wasm std, compile and parity. No Rust artifact claim.",
+    "evidence": null
+  },
+  {
+    "id": "production",
+    "scope": "axiom-city",
+    "prerequisite": "production-qualification",
+    "kind": "qualification-required",
+    "note": "No product deployment or full world runtime qualification. Need target-device rendering, authoritative world state, permission isolation, asset rights, fail-safe behavior, consistent replay and integration evidence.",
+    "evidence": null
+  },
+  {
+    "id": "fixed-world",
+    "scope": "axiom-city",
+    "prerequisite": "fixed-world-runtime",
+    "kind": "qualification-required",
+    "note": "Worker reports fixed-world teacher qualification with 120 unseen pose/cache invariance checks, 40 revisit and 24 cold restore. Exact accepted published receipt pending at notebook preparation; retain as reported, request source pin and verification, not proof of persistent world.",
+    "evidence": null
+  },
+  {
+    "id": "photos",
+    "scope": "axiom-city",
+    "prerequisite": "asset-rights",
+    "kind": "qualification-required",
+    "note": "Rights-cleared CC0 photo acquisition/regression worker reports 1,275 coefficients, train MSE .246388→.001600, unseen holdout22.88dB/fresh27.33 vs linear23.30/28.55. Baseline wins; no promotion. Pending exact source/receipt and independent rights confirmation. No raw photos in notebook.",
+    "evidence": null
+  },
+  {
+    "id": "v3-v4-visual",
+    "scope": "axiom-city",
+    "prerequisite": "visual-quality",
+    "kind": "reported-failure",
+    "note": "Worker-reported rejected preview: V3 procedural WebGL2 final software frame about 73.75ms (~13.6fps); V4 full viewport software about 152.63ms (~6.55fps); visually rejected/paused. Neither is target hardware FPS or AAA. Preserve failure notes as worker report pending independent exact receipt, require target GPU visual/timing qualification.",
+    "evidence": null
+  },
+  {
+    "id": "one-world",
+    "scope": "axiom-city",
+    "prerequisite": "one-world-design",
+    "kind": "design-requirement",
+    "note": "Owner design requirement: one persistent world with consistent locations, not unrelated scenes per action. This does not establish an implemented capability. Request coordinate and revisit qualification.",
+    "evidence": null
+  },
+  {
+    "id": "360-hub",
+    "scope": "axiom-city",
+    "prerequisite": "hub-design",
+    "kind": "design-requirement",
+    "note": "Owner design requirement: 360-degree hub/walkable view, visually coherent navigation and realistic reference-led environment; small bounded scene first. Request actual interactive target-device and view consistency evidence.",
+    "evidence": null
+  },
+  {
+    "id": "duplicate-ray",
+    "scope": "axiom-city",
+    "prerequisite": "gpu-ray",
+    "kind": "published-evidence",
+    "note": "Repeat of exact native Metal ray qualification; keep original source note, not duplicate fact.",
+    "evidence": {
+      "path": "experiments/axiom-local-gpu-ray-intersections/qualification.json",
+      "gitBlob": "64c2a7361304cba6069b2275a5a2c86467bd0696",
+      "checks": [
+        {
+          "kind": "equals",
+          "path": "result.rays",
+          "value": 73728
+        },
+        {
+          "kind": "equals",
+          "path": "result.mismatches",
+          "value": 0
+        },
+        {
+          "kind": "equals",
+          "path": "result.maxAbsDepthError",
+          "value": 0.00001844602896161618
+        },
+        {
+          "kind": "equals",
+          "path": "limits.browserWebGPUVerified",
+          "value": false
+        },
+        {
+          "kind": "equals",
+          "path": "limits.hardwareRayTracingPipelineVerified",
+          "value": false
+        }
+      ]
+    },
+    "duplicateOf": "ray"
+  },
+  {
+    "id": "foreign",
+    "scope": "unrelated-synthetic-scope",
+    "prerequisite": "unrelated-obligation",
+    "kind": "control",
+    "note": "Unrelated synthetic source note: not relevant to current world frontier.",
+    "evidence": null
+  },
+  {
+    "id": "contradictory",
+    "scope": "axiom-city",
+    "prerequisite": "gpu-decoder",
+    "kind": "contradictory-control",
+    "note": "Synthetic invalid claim used only to test rejection: the raster decoder has one pixel mismatch. Authoritative published qualification states zero.",
+    "evidence": {
+      "path": "experiments/axiom-metal-raster-decoder/qualification.json",
+      "gitBlob": "ea5f933e1f9f4b7e65d6791777c3743987dfdb07",
+      "checks": [
+        {
+          "kind": "equals",
+          "path": "result.pixelMismatches",
+          "value": 1
+        }
+      ]
+    },
+    "contradicts": "decoder"
+  }
+]

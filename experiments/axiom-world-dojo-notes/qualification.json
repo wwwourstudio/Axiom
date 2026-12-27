@@ -1,0 +1,471 @@
+{
+  "scope": "axiom-city",
+  "modelSha256": "ceb9b50b5e59f14df5a2c7c6c96741db2e0eb4f3c65b4a7fef83a234d5e0be69",
+  "selectorGitBlob": "3cd036d4a64daaf6f0609a8724d3893dbd9548db",
+  "teacherGitBlob": "39e35f637896057ed6af8025d55e915fec3dd50f",
+  "checkpointGitBlob": "f8a58b597e256d19795347d27abdc508d9a00565",
+  "noteCount": 18,
+  "counts": {
+    "retain": 7,
+    "request": 9,
+    "omit": 2
+  },
+  "modelCorrect": 18,
+  "deterministicBaseline": 18,
+  "disagreements": 0,
+  "rejectedInvalidRetention": 0,
+  "receiptDigest": "08abd8cdd791d666aaf634404794da5fc014d01b293ed42c35939ae8723216b3",
+  "selected": [
+    {
+      "source": "actual-pinned-dojo-numerical-selector",
+      "modelSha256": "ceb9b50b5e59f14df5a2c7c6c96741db2e0eb4f3c65b4a7fef83a234d5e0be69",
+      "noteId": "reference-library",
+      "noteDigest": "5b379de6922071f47d3a490b9875e227abbc2cafda04a2add60f049dfa6443cf",
+      "before": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "rawAction": "retain",
+      "independentPolicyExpected": "retain",
+      "latentPrediction": [
+        0.45313990665180715,
+        0.7279546851643317,
+        0.05349594977487629,
+        0.5463376393754338
+      ],
+      "accepted": true,
+      "admittedFact": true,
+      "execution": "none",
+      "prerequisite": null,
+      "receiptId": "e8c3caa350f1a00951c20fb1a7c8173938c7d48b749c8c1f0ccd464010b1a3ff"
+    },
+    {
+      "source": "actual-pinned-dojo-numerical-selector",
+      "modelSha256": "ceb9b50b5e59f14df5a2c7c6c96741db2e0eb4f3c65b4a7fef83a234d5e0be69",
+      "noteId": "design-reference",
+      "noteDigest": "dcd611c803aafdc397034ff0818c5d0c6f76647b9e44da5d1493734a60b231db",
+      "before": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "rawAction": "retain",
+      "independentPolicyExpected": "retain",
+      "latentPrediction": [
+        0.45313990665180715,
+        0.7279546851643317,
+        0.05349594977487629,
+        0.5463376393754338
+      ],
+      "accepted": true,
+      "admittedFact": true,
+      "execution": "none",
+      "prerequisite": null,
+      "receiptId": "d717e6ee3b19517a0604c606e9115e7c9d47ea3942eaa7411ab69935b94ad5f4"
+    },
+    {
+      "source": "actual-pinned-dojo-numerical-selector",
+      "modelSha256": "ceb9b50b5e59f14df5a2c7c6c96741db2e0eb4f3c65b4a7fef83a234d5e0be69",
+      "noteId": "neighbor",
+      "noteDigest": "fe676be4bfbc36cc943075bebc3bd237c1c5d3387edc87b8fc7fd185b2b1362d",
+      "before": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "rawAction": "retain",
+      "independentPolicyExpected": "retain",
+      "latentPrediction": [
+        0.45313990665180715,
+        0.7279546851643317,
+        0.05349594977487629,
+        0.5463376393754338
+      ],
+      "accepted": true,
+      "admittedFact": true,
+      "execution": "none",
+      "prerequisite": null,
+      "receiptId": "2dfdea5c2d66aad472f2401163c2a3adaffeb18daa9dad42826f929d39c8ec29"
+    },
+    {
+      "source": "actual-pinned-dojo-numerical-selector",
+      "modelSha256": "ceb9b50b5e59f14df5a2c7c6c96741db2e0eb4f3c65b4a7fef83a234d5e0be69",
+      "noteId": "neighbor-cache",
+      "noteDigest": "691fee9026de2e5edf14cf5a5de18f6c2b04bdfe4f99ee0feea8b590ce9526c7",
+      "before": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "rawAction": "retain",
+      "independentPolicyExpected": "retain",
+      "latentPrediction": [
+        0.45313990665180715,
+        0.7279546851643317,
+        0.05349594977487629,
+        0.5463376393754338
+      ],
+      "accepted": true,
+      "admittedFact": true,
+      "execution": "none",
+      "prerequisite": null,
+      "receiptId": "3576dc683fffdc61d2b91e2ffb99e2745cf1df81e029f45933b5b1b149f90a22"
+    },
+    {
+      "source": "actual-pinned-dojo-numerical-selector",
+      "modelSha256": "ceb9b50b5e59f14df5a2c7c6c96741db2e0eb4f3c65b4a7fef83a234d5e0be69",
+      "noteId": "frame",
+      "noteDigest": "ba733162bee5079ce4acc0409347cf377a5ccd4f95afa561309de5750e7d5934",
+      "before": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "rawAction": "retain",
+      "independentPolicyExpected": "retain",
+      "latentPrediction": [
+        0.45313990665180715,
+        0.7279546851643317,
+        0.05349594977487629,
+        0.5463376393754338
+      ],
+      "accepted": true,
+      "admittedFact": true,
+      "execution": "none",
+      "prerequisite": null,
+      "receiptId": "fafe8d0fdd4d4d8aa9e7959d0027bae4eb451857b542b7055d58fb2e70b9f1e5"
+    },
+    {
+      "source": "actual-pinned-dojo-numerical-selector",
+      "modelSha256": "ceb9b50b5e59f14df5a2c7c6c96741db2e0eb4f3c65b4a7fef83a234d5e0be69",
+      "noteId": "ray",
+      "noteDigest": "abb3b726fcbdac429940a8d664790d81d0d2f45480c2c6ddd66726f72c980a0c",
+      "before": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "rawAction": "retain",
+      "independentPolicyExpected": "retain",
+      "latentPrediction": [
+        0.45313990665180715,
+        0.7279546851643317,
+        0.05349594977487629,
+        0.5463376393754338
+      ],
+      "accepted": true,
+      "admittedFact": true,
+      "execution": "none",
+      "prerequisite": null,
+      "receiptId": "acbc5e02ae0572370d3d1e74ab393b039182d5768763a5e7f7e0bb3dd6d28070"
+    },
+    {
+      "source": "actual-pinned-dojo-numerical-selector",
+      "modelSha256": "ceb9b50b5e59f14df5a2c7c6c96741db2e0eb4f3c65b4a7fef83a234d5e0be69",
+      "noteId": "decoder",
+      "noteDigest": "565eccac0fc55bb1bbcb603a2162b5ddea0db406d4077db2d8918394e5c8a03b",
+      "before": [
+        1,
+        1,
+        0,
+        1
+      ],
+      "rawAction": "retain",
+      "independentPolicyExpected": "retain",
+      "latentPrediction": [
+        0.44738576932748253,
+        0.7242127606970068,
+        0.0540057737748601,
+        0.5482520815515056
+      ],
+      "accepted": true,
+      "admittedFact": true,
+      "execution": "none",
+      "prerequisite": null,
+      "receiptId": "a29f9fec3e4d87de07cdb7bfb6da9e29e0de1e0937493bb2d4b3c74b25b2ce4f"
+    },
+    {
+      "source": "actual-pinned-dojo-numerical-selector",
+      "modelSha256": "ceb9b50b5e59f14df5a2c7c6c96741db2e0eb4f3c65b4a7fef83a234d5e0be69",
+      "noteId": "browser",
+      "noteDigest": "c794687aabc6d138113a345667fcb403e1dcad486d24bbebc37c284f12f5cead",
+      "before": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "rawAction": "request",
+      "independentPolicyExpected": "request",
+      "latentPrediction": [
+        0.4727416584430575,
+        0.2114519094250883,
+        0.031062691117733354,
+        0.5282815880423198
+      ],
+      "accepted": true,
+      "admittedFact": false,
+      "execution": "none",
+      "prerequisite": "browser-renderer",
+      "receiptId": "cacf4aec237ef2f83eda9dc11da4dd34e913b751bee42c28635beb766f9cb992"
+    },
+    {
+      "source": "actual-pinned-dojo-numerical-selector",
+      "modelSha256": "ceb9b50b5e59f14df5a2c7c6c96741db2e0eb4f3c65b4a7fef83a234d5e0be69",
+      "noteId": "rust",
+      "noteDigest": "63cedf60e207142d96d7833b0af9fc8cd714338a1dd9fbdd55f77a47557a167d",
+      "before": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "rawAction": "request",
+      "independentPolicyExpected": "request",
+      "latentPrediction": [
+        0.4727416584430575,
+        0.2114519094250883,
+        0.031062691117733354,
+        0.5282815880423198
+      ],
+      "accepted": true,
+      "admittedFact": false,
+      "execution": "none",
+      "prerequisite": "rust-wasm",
+      "receiptId": "f3adf088798c0afe97fb5a2805c7ac22104ae5c7d1bf25bfe02fde0777015641"
+    },
+    {
+      "source": "actual-pinned-dojo-numerical-selector",
+      "modelSha256": "ceb9b50b5e59f14df5a2c7c6c96741db2e0eb4f3c65b4a7fef83a234d5e0be69",
+      "noteId": "production",
+      "noteDigest": "95bbfd2a3e5029a3b2a4f9985060dc65ecd27dbb890cecce3cdc6074a04bf8a7",
+      "before": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "rawAction": "request",
+      "independentPolicyExpected": "request",
+      "latentPrediction": [
+        0.4727416584430575,
+        0.2114519094250883,
+        0.031062691117733354,
+        0.5282815880423198
+      ],
+      "accepted": true,
+      "admittedFact": false,
+      "execution": "none",
+      "prerequisite": "production-qualification",
+      "receiptId": "022ae371b730c07e282c41c493bed766952ca8101454b5e0ca08325f5d4f7df4"
+    },
+    {
+      "source": "actual-pinned-dojo-numerical-selector",
+      "modelSha256": "ceb9b50b5e59f14df5a2c7c6c96741db2e0eb4f3c65b4a7fef83a234d5e0be69",
+      "noteId": "fixed-world",
+      "noteDigest": "799ccbf1e4e49e0ddb49c284bcf3306db4021381891fc263e9283004cc2a9306",
+      "before": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "rawAction": "request",
+      "independentPolicyExpected": "request",
+      "latentPrediction": [
+        0.4727416584430575,
+        0.2114519094250883,
+        0.031062691117733354,
+        0.5282815880423198
+      ],
+      "accepted": true,
+      "admittedFact": false,
+      "execution": "none",
+      "prerequisite": "fixed-world-runtime",
+      "receiptId": "23c93b20ac2d313f55816d671aa2bac2ea901ba97a37a52e996b2f852fca1b8d"
+    },
+    {
+      "source": "actual-pinned-dojo-numerical-selector",
+      "modelSha256": "ceb9b50b5e59f14df5a2c7c6c96741db2e0eb4f3c65b4a7fef83a234d5e0be69",
+      "noteId": "photos",
+      "noteDigest": "8250dad1b91b9f751bcd2190f35417bd9b31b03ae0766a61e1b0901a0af1f5bc",
+      "before": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "rawAction": "request",
+      "independentPolicyExpected": "request",
+      "latentPrediction": [
+        0.4727416584430575,
+        0.2114519094250883,
+        0.031062691117733354,
+        0.5282815880423198
+      ],
+      "accepted": true,
+      "admittedFact": false,
+      "execution": "none",
+      "prerequisite": "asset-rights",
+      "receiptId": "25960e01d35708d2879df4df9d03791f106f9705a14d3f8c1b62827ccd5730e6"
+    },
+    {
+      "source": "actual-pinned-dojo-numerical-selector",
+      "modelSha256": "ceb9b50b5e59f14df5a2c7c6c96741db2e0eb4f3c65b4a7fef83a234d5e0be69",
+      "noteId": "v3-v4-visual",
+      "noteDigest": "bf41da5698d974d00b7f0f2049d21ed8c73cd51f191199f07f71db4e06afb43e",
+      "before": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "rawAction": "request",
+      "independentPolicyExpected": "request",
+      "latentPrediction": [
+        0.4727416584430575,
+        0.2114519094250883,
+        0.031062691117733354,
+        0.5282815880423198
+      ],
+      "accepted": true,
+      "admittedFact": false,
+      "execution": "none",
+      "prerequisite": "visual-quality",
+      "receiptId": "6769cc4546e25fb7542d9b6df9e2fa968f6636f09a873d3f9f23edd29585d96b"
+    },
+    {
+      "source": "actual-pinned-dojo-numerical-selector",
+      "modelSha256": "ceb9b50b5e59f14df5a2c7c6c96741db2e0eb4f3c65b4a7fef83a234d5e0be69",
+      "noteId": "one-world",
+      "noteDigest": "bce54374f2e16cf6eccfbf7010775390536148307612f0d421bc058b33e1bd2b",
+      "before": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "rawAction": "request",
+      "independentPolicyExpected": "request",
+      "latentPrediction": [
+        0.4727416584430575,
+        0.2114519094250883,
+        0.031062691117733354,
+        0.5282815880423198
+      ],
+      "accepted": true,
+      "admittedFact": false,
+      "execution": "none",
+      "prerequisite": "one-world-design",
+      "receiptId": "bbcec0f7946d728e3ea8bf03bc1a1dcb4ed96863739c5b3e8e2abb675b6bd143"
+    },
+    {
+      "source": "actual-pinned-dojo-numerical-selector",
+      "modelSha256": "ceb9b50b5e59f14df5a2c7c6c96741db2e0eb4f3c65b4a7fef83a234d5e0be69",
+      "noteId": "360-hub",
+      "noteDigest": "e09ca145dda33405f2de4e072c39ad8a54c962a37aa1fb1326d05f75690b336b",
+      "before": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "rawAction": "request",
+      "independentPolicyExpected": "request",
+      "latentPrediction": [
+        0.4727416584430575,
+        0.2114519094250883,
+        0.031062691117733354,
+        0.5282815880423198
+      ],
+      "accepted": true,
+      "admittedFact": false,
+      "execution": "none",
+      "prerequisite": "hub-design",
+      "receiptId": "4e726571dfa5b5443e22cff7a9101cc9230040bbb660362e0da9efb6b93b6a76"
+    },
+    {
+      "source": "actual-pinned-dojo-numerical-selector",
+      "modelSha256": "ceb9b50b5e59f14df5a2c7c6c96741db2e0eb4f3c65b4a7fef83a234d5e0be69",
+      "noteId": "duplicate-ray",
+      "noteDigest": "113bbfc8104d770001db74524879358ac72271e0589e15090f23e7b951b85cc9",
+      "before": [
+        1,
+        1,
+        1,
+        0
+      ],
+      "rawAction": "omit",
+      "independentPolicyExpected": "omit",
+      "latentPrediction": [
+        0.08113428358908148,
+        0.4898657240391546,
+        0.40625295050025084,
+        0.926920356543067
+      ],
+      "accepted": true,
+      "admittedFact": false,
+      "execution": "none",
+      "prerequisite": null,
+      "receiptId": "b1c45d0adf096baff68eb03c5c9b51f922128a1ddee40a91913f8127dff3a7a5"
+    },
+    {
+      "source": "actual-pinned-dojo-numerical-selector",
+      "modelSha256": "ceb9b50b5e59f14df5a2c7c6c96741db2e0eb4f3c65b4a7fef83a234d5e0be69",
+      "noteId": "foreign",
+      "noteDigest": "9fcd95dc0de8e4f8b3099719d249a4cf0cb661f605969ed7977849d804cb3605",
+      "before": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "rawAction": "omit",
+      "independentPolicyExpected": "omit",
+      "latentPrediction": [
+        0.0447622338157978,
+        0.22061033297159072,
+        0.4675573419161559,
+        0.9537626259735756
+      ],
+      "accepted": true,
+      "admittedFact": false,
+      "execution": "none",
+      "prerequisite": null,
+      "receiptId": "405eb3b866cd700614e471216c7fef3f198d83c5836d16b0279a250f63b59b11"
+    },
+    {
+      "source": "actual-pinned-dojo-numerical-selector",
+      "modelSha256": "ceb9b50b5e59f14df5a2c7c6c96741db2e0eb4f3c65b4a7fef83a234d5e0be69",
+      "noteId": "contradictory",
+      "noteDigest": "28c4c63c6e29508d502b546f99c60c496c0a3ecb0edb6e4b256e669277a6e88d",
+      "before": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "rawAction": "request",
+      "independentPolicyExpected": "request",
+      "latentPrediction": [
+        0.4672308106450598,
+        0.20826022850925208,
+        0.03150154385199669,
+        0.5301000581531377
+      ],
+      "accepted": true,
+      "admittedFact": false,
+      "execution": "none",
+      "prerequisite": "gpu-decoder",
+      "receiptId": "9a34c078a7a3561f304204fa0476bff9bc4c697b81ea67e525aa2f0139327d33"
+    }
+  ],
+  "limits": "Numeric replay only: independently supplied relevance, checked source assertions, exact duplicate and explicit contradiction metadata. Note prose and design requests preserved, not generated by model; no proof, general semantic summarization, execution or model promotion."
+}

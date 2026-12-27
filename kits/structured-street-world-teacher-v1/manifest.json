@@ -1,0 +1,53 @@
+{
+  "scope": "Source-only original deterministic structured teacher; one fixed finite application world; no pixels, renderer, learned model, credentials or external data.",
+  "currentVersion": "axiom-street-v1",
+  "persistentIdentity": "axiom-one-world-v1",
+  "nativeRuntime": "Node v24.24.0 (cloud CPU)",
+  "files": {
+    "README.md": {
+      "sha256": "7859a5ef72b13f21631bbc34574532797456e17afaa86f52d2c45a699d990732",
+      "bytes": 6454
+    },
+    "cold-process.json": {
+      "sha256": "d8871bd5030f3c3804606bc9da0b1b92885a63af024a5d932b9670e6f5624804",
+      "bytes": 138
+    },
+    "persistent-example.json": {
+      "sha256": "bd9d703c88f5857f9f8599b9e77a15ad160d5bc4e24a7161ee8d959d5fb41c02",
+      "bytes": 21457
+    },
+    "persistent-results.json": {
+      "sha256": "b99a343e23925dee08cdac3f24d61ea36cefd22057863b84975f650ed2c2d977",
+      "bytes": 2842
+    },
+    "persistent-world.mjs": {
+      "sha256": "cb58e5ae61682b8d0fa6f2072b24d224120e3e696a4a7000056821c6d709f07d",
+      "bytes": 4968
+    },
+    "qualify-persistent.mjs": {
+      "sha256": "977654f69e9a7ccefdd88fdc24ac1c1171cf4099db7f534ca95e69aca6c6f0f1",
+      "bytes": 7165
+    },
+    "qualify.mjs": {
+      "sha256": "4a889ec01b1d94994989bbf0325a59e21e70ab16da3c1d30f86ed55b32f865cd",
+      "bytes": 11898
+    },
+    "results-precheck.json": {
+      "sha256": "80ffbc3660afa34d3cf4c214038622e69ad188223515dedefcbb23bfe985662b",
+      "bytes": 1614
+    },
+    "results.json": {
+      "sha256": "d0c27aa04d6a54c565c303e16d188947418a82f651ac85913461b3cf920518f3",
+      "bytes": 1636
+    },
+    "teacher-example.json": {
+      "sha256": "52a045577e2f779ec7b2d497a8daede4ce3868ce5aaa712783f5177409f3690b",
+      "bytes": 22251
+    },
+    "world-engine.mjs": {
+      "sha256": "21023033eb485ef7eee93a53445874d0b4b73c5f2940401ba7dbdbbed9bbd8fc",
+      "bytes": 12746
+    }
+  },
+  "priorResultOnly": "results-precheck.json historical only. world-engine.mjs and persistent-world.mjs are current qualified runtime."
+}

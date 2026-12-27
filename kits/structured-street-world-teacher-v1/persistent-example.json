@@ -1,0 +1,918 @@
+{
+  "scope": "single finite structured state/observation teacher, no rendered frames",
+  "identity": {
+    "worldId": "axiom-one-world-v1",
+    "seed": "axiom-one-world-v1",
+    "version": "axiom-street-v1",
+    "bounds": {
+      "minCx": -3,
+      "maxCx": 3,
+      "minCz": -3,
+      "maxCz": 3
+    }
+  },
+  "semanticDojoAnchor": {
+    "id": "dojo-hub-concept",
+    "kind": "semantic_anchor",
+    "centerM": {
+      "x": 16,
+      "z": 16
+    },
+    "panoramaAnglesDeg": [
+      0,
+      45,
+      90,
+      135,
+      180,
+      225,
+      270,
+      315
+    ],
+    "geometryStatus": "not_modeled",
+    "scope": "360-degree narrative orientation anchor only; no building/visual/collision change"
+  },
+  "route": {
+    "current": {
+      "version": "axiom-street-v1",
+      "seed": "axiom-one-world-v1",
+      "cx": 0,
+      "cz": 0,
+      "heading": 1,
+      "relativeOpen": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "worldId": "axiom-one-world-v1"
+    },
+    "proposal": {
+      "version": "axiom-street-v1",
+      "seed": "axiom-one-world-v1",
+      "cx": 0,
+      "cz": 0,
+      "heading": 1,
+      "relativeOpen": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "worldId": "axiom-one-world-v1",
+      "turn": "straight"
+    },
+    "admission": {
+      "admitted": true,
+      "next": {
+        "cx": 1,
+        "cz": 0,
+        "heading": 1
+      },
+      "portalMM": 15000
+    }
+  },
+  "motion": {
+    "initial": {
+      "x": 16,
+      "z": 16,
+      "y": 0
+    },
+    "action": {
+      "vx": 1,
+      "vz": 0,
+      "dt": 0.2
+    },
+    "next": {
+      "status": "ok",
+      "moved": true,
+      "x": 16.2,
+      "z": 16,
+      "y": 0,
+      "hits": []
+    }
+  },
+  "observationBefore": {
+    "identity": {
+      "worldId": "axiom-one-world-v1",
+      "seed": "axiom-one-world-v1",
+      "version": "axiom-street-v1",
+      "bounds": {
+        "minCx": -3,
+        "maxCx": 3,
+        "minCz": -3,
+        "maxCz": 3
+      }
+    },
+    "boundsM": {
+      "minX": -96,
+      "maxX": 128,
+      "minZ": -96,
+      "maxZ": 128
+    },
+    "semanticZones": [
+      {
+        "id": "dojo-hub-concept",
+        "kind": "semantic_anchor",
+        "centerM": {
+          "x": 16,
+          "z": 16
+        },
+        "panoramaAnglesDeg": [
+          0,
+          45,
+          90,
+          135,
+          180,
+          225,
+          270,
+          315
+        ],
+        "geometryStatus": "not_modeled",
+        "scope": "360-degree narrative orientation anchor only; no building/visual/collision change"
+      }
+    ],
+    "units": "m",
+    "camera": {
+      "x": 16,
+      "z": 16,
+      "dx": 1,
+      "dz": 0,
+      "farM": 72,
+      "fovDeg": 80
+    },
+    "visible": [
+      {
+        "cx": 0,
+        "cz": 0,
+        "distanceM": 0,
+        "lod": 0,
+        "chunkId": "axiom-street-v1:axiom-one-world-v1:0:0",
+        "fingerprint": "e099f49b",
+        "portals": [
+          {
+            "direction": "N",
+            "sourceOpen": true,
+            "open": true,
+            "offsetMM": 14000,
+            "boundary": false
+          },
+          {
+            "direction": "E",
+            "sourceOpen": true,
+            "open": true,
+            "offsetMM": 15000,
+            "boundary": false
+          },
+          {
+            "direction": "S",
+            "sourceOpen": true,
+            "open": true,
+            "offsetMM": 19000,
+            "boundary": false
+          },
+          {
+            "direction": "W",
+            "sourceOpen": true,
+            "open": true,
+            "offsetMM": 18000,
+            "boundary": false
+          }
+        ],
+        "surfaceCount": 39,
+        "buildingCount": 4
+      },
+      {
+        "cx": 1,
+        "cz": 0,
+        "distanceM": 16,
+        "lod": 0,
+        "chunkId": "axiom-street-v1:axiom-one-world-v1:1:0",
+        "fingerprint": "cd3ffc20",
+        "portals": [
+          {
+            "direction": "N",
+            "sourceOpen": false,
+            "open": false,
+            "offsetMM": 15000,
+            "boundary": false
+          },
+          {
+            "direction": "E",
+            "sourceOpen": true,
+            "open": true,
+            "offsetMM": 14000,
+            "boundary": false
+          },
+          {
+            "direction": "S",
+            "sourceOpen": true,
+            "open": true,
+            "offsetMM": 13000,
+            "boundary": false
+          },
+          {
+            "direction": "W",
+            "sourceOpen": true,
+            "open": true,
+            "offsetMM": 15000,
+            "boundary": false
+          }
+        ],
+        "surfaceCount": 32,
+        "buildingCount": 7
+      },
+      {
+        "cx": 1,
+        "cz": -1,
+        "distanceM": 22.627416997969522,
+        "lod": 0,
+        "chunkId": "axiom-street-v1:axiom-one-world-v1:1:-1",
+        "fingerprint": "244d6648",
+        "portals": [
+          {
+            "direction": "N",
+            "sourceOpen": true,
+            "open": true,
+            "offsetMM": 20000,
+            "boundary": false
+          },
+          {
+            "direction": "E",
+            "sourceOpen": true,
+            "open": true,
+            "offsetMM": 13000,
+            "boundary": false
+          },
+          {
+            "direction": "S",
+            "sourceOpen": false,
+            "open": false,
+            "offsetMM": 15000,
+            "boundary": false
+          },
+          {
+            "direction": "W",
+            "sourceOpen": true,
+            "open": true,
+            "offsetMM": 17000,
+            "boundary": false
+          }
+        ],
+        "surfaceCount": 30,
+        "buildingCount": 5
+      },
+      {
+        "cx": 1,
+        "cz": 1,
+        "distanceM": 22.627416997969522,
+        "lod": 0,
+        "chunkId": "axiom-street-v1:axiom-one-world-v1:1:1",
+        "fingerprint": "43e3a486",
+        "portals": [
+          {
+            "direction": "N",
+            "sourceOpen": true,
+            "open": true,
+            "offsetMM": 13000,
+            "boundary": false
+          },
+          {
+            "direction": "E",
+            "sourceOpen": true,
+            "open": true,
+            "offsetMM": 13000,
+            "boundary": false
+          },
+          {
+            "direction": "S",
+            "sourceOpen": true,
+            "open": true,
+            "offsetMM": 13000,
+            "boundary": false
+          },
+          {
+            "direction": "W",
+            "sourceOpen": true,
+            "open": true,
+            "offsetMM": 14000,
+            "boundary": false
+          }
+        ],
+        "surfaceCount": 38,
+        "buildingCount": 4
+      },
+      {
+        "cx": 2,
+        "cz": 0,
+        "distanceM": 48,
+        "lod": 1,
+        "chunkId": "axiom-street-v1:axiom-one-world-v1:2:0",
+        "fingerprint": "8a48faaf",
+        "portals": [
+          {
+            "direction": "N",
+            "sourceOpen": false,
+            "open": false,
+            "offsetMM": 16000,
+            "boundary": false
+          },
+          {
+            "direction": "E",
+            "sourceOpen": true,
+            "open": true,
+            "offsetMM": 17000,
+            "boundary": false
+          },
+          {
+            "direction": "S",
+            "sourceOpen": true,
+            "open": true,
+            "offsetMM": 15000,
+            "boundary": false
+          },
+          {
+            "direction": "W",
+            "sourceOpen": true,
+            "open": true,
+            "offsetMM": 14000,
+            "boundary": false
+          }
+        ],
+        "surfaceCount": 30,
+        "buildingCount": 7
+      },
+      {
+        "cx": 2,
+        "cz": -1,
+        "distanceM": 50.59644256269407,
+        "lod": 1,
+        "chunkId": "axiom-street-v1:axiom-one-world-v1:2:-1",
+        "fingerprint": "dbb3fd3b",
+        "portals": [
+          {
+            "direction": "N",
+            "sourceOpen": false,
+            "open": false,
+            "offsetMM": 19000,
+            "boundary": false
+          },
+          {
+            "direction": "E",
+            "sourceOpen": true,
+            "open": true,
+            "offsetMM": 12000,
+            "boundary": false
+          },
+          {
+            "direction": "S",
+            "sourceOpen": false,
+            "open": false,
+            "offsetMM": 16000,
+            "boundary": false
+          },
+          {
+            "direction": "W",
+            "sourceOpen": true,
+            "open": true,
+            "offsetMM": 13000,
+            "boundary": false
+          }
+        ],
+        "surfaceCount": 21,
+        "buildingCount": 9
+      },
+      {
+        "cx": 2,
+        "cz": 1,
+        "distanceM": 50.59644256269407,
+        "lod": 1,
+        "chunkId": "axiom-street-v1:axiom-one-world-v1:2:1",
+        "fingerprint": "40c139e8",
+        "portals": [
+          {
+            "direction": "N",
+            "sourceOpen": true,
+            "open": true,
+            "offsetMM": 15000,
+            "boundary": false
+          },
+          {
+            "direction": "E",
+            "sourceOpen": true,
+            "open": true,
+            "offsetMM": 13000,
+            "boundary": false
+          },
+          {
+            "direction": "S",
+            "sourceOpen": true,
+            "open": true,
+            "offsetMM": 13000,
+            "boundary": false
+          },
+          {
+            "direction": "W",
+            "sourceOpen": true,
+            "open": true,
+            "offsetMM": 13000,
+            "boundary": false
+          }
+        ],
+        "surfaceCount": 38,
+        "buildingCount": 4
+      },
+      {
+        "cx": 2,
+        "cz": -2,
+        "distanceM": 67.88225099390857,
+        "lod": 1,
+        "chunkId": "axiom-street-v1:axiom-one-world-v1:2:-2",
+        "fingerprint": "a09979e9",
+        "portals": [
+          {
+            "direction": "N",
+            "sourceOpen": true,
+            "open": true,
+            "offsetMM": 20000,
+            "boundary": false
+          },
+          {
+            "direction": "E",
+            "sourceOpen": true,
+            "open": true,
+            "offsetMM": 17000,
+            "boundary": false
+          },
+          {
+            "direction": "S",
+            "sourceOpen": false,
+            "open": false,
+            "offsetMM": 19000,
+            "boundary": false
+          },
+          {
+            "direction": "W",
+            "sourceOpen": true,
+            "open": true,
+            "offsetMM": 17000,
+            "boundary": false
+          }
+        ],
+        "surfaceCount": 29,
+        "buildingCount": 6
+      },
+      {
+        "cx": 2,
+        "cz": 2,
+        "distanceM": 67.88225099390857,
+        "lod": 1,
+        "chunkId": "axiom-street-v1:axiom-one-world-v1:2:2",
+        "fingerprint": "0245c44a",
+        "portals": [
+          {
+            "direction": "N",
+            "sourceOpen": true,
+            "open": true,
+            "offsetMM": 13000,
+            "boundary": false
+          },
+          {
+            "direction": "E",
+            "sourceOpen": true,
+            "open": true,
+            "offsetMM": 12000,
+            "boundary": false
+          },
+          {
+            "direction": "S",
+            "sourceOpen": false,
+            "open": false,
+            "offsetMM": 19000,
+            "boundary": false
+          },
+          {
+            "direction": "W",
+            "sourceOpen": true,
+            "open": true,
+            "offsetMM": 13000,
+            "boundary": false
+          }
+        ],
+        "surfaceCount": 28,
+        "buildingCount": 7
+      }
+    ]
+  },
+  "observationAfter": {
+    "identity": {
+      "worldId": "axiom-one-world-v1",
+      "seed": "axiom-one-world-v1",
+      "version": "axiom-street-v1",
+      "bounds": {
+        "minCx": -3,
+        "maxCx": 3,
+        "minCz": -3,
+        "maxCz": 3
+      }
+    },
+    "boundsM": {
+      "minX": -96,
+      "maxX": 128,
+      "minZ": -96,
+      "maxZ": 128
+    },
+    "semanticZones": [
+      {
+        "id": "dojo-hub-concept",
+        "kind": "semantic_anchor",
+        "centerM": {
+          "x": 16,
+          "z": 16
+        },
+        "panoramaAnglesDeg": [
+          0,
+          45,
+          90,
+          135,
+          180,
+          225,
+          270,
+          315
+        ],
+        "geometryStatus": "not_modeled",
+        "scope": "360-degree narrative orientation anchor only; no building/visual/collision change"
+      }
+    ],
+    "units": "m",
+    "camera": {
+      "x": 16.2,
+      "z": 16,
+      "dx": 1,
+      "dz": 0,
+      "farM": 72,
+      "fovDeg": 80
+    },
+    "visible": [
+      {
+        "cx": 0,
+        "cz": 0,
+        "distanceM": 0,
+        "lod": 0,
+        "chunkId": "axiom-street-v1:axiom-one-world-v1:0:0",
+        "fingerprint": "e099f49b",
+        "portals": [
+          {
+            "direction": "N",
+            "sourceOpen": true,
+            "open": true,
+            "offsetMM": 14000,
+            "boundary": false
+          },
+          {
+            "direction": "E",
+            "sourceOpen": true,
+            "open": true,
+            "offsetMM": 15000,
+            "boundary": false
+          },
+          {
+            "direction": "S",
+            "sourceOpen": true,
+            "open": true,
+            "offsetMM": 19000,
+            "boundary": false
+          },
+          {
+            "direction": "W",
+            "sourceOpen": true,
+            "open": true,
+            "offsetMM": 18000,
+            "boundary": false
+          }
+        ],
+        "surfaceCount": 39,
+        "buildingCount": 4
+      },
+      {
+        "cx": 1,
+        "cz": 0,
+        "distanceM": 15.8,
+        "lod": 0,
+        "chunkId": "axiom-street-v1:axiom-one-world-v1:1:0",
+        "fingerprint": "cd3ffc20",
+        "portals": [
+          {
+            "direction": "N",
+            "sourceOpen": false,
+            "open": false,
+            "offsetMM": 15000,
+            "boundary": false
+          },
+          {
+            "direction": "E",
+            "sourceOpen": true,
+            "open": true,
+            "offsetMM": 14000,
+            "boundary": false
+          },
+          {
+            "direction": "S",
+            "sourceOpen": true,
+            "open": true,
+            "offsetMM": 13000,
+            "boundary": false
+          },
+          {
+            "direction": "W",
+            "sourceOpen": true,
+            "open": true,
+            "offsetMM": 15000,
+            "boundary": false
+          }
+        ],
+        "surfaceCount": 32,
+        "buildingCount": 7
+      },
+      {
+        "cx": 1,
+        "cz": -1,
+        "distanceM": 22.486440358580545,
+        "lod": 0,
+        "chunkId": "axiom-street-v1:axiom-one-world-v1:1:-1",
+        "fingerprint": "244d6648",
+        "portals": [
+          {
+            "direction": "N",
+            "sourceOpen": true,
+            "open": true,
+            "offsetMM": 20000,
+            "boundary": false
+          },
+          {
+            "direction": "E",
+            "sourceOpen": true,
+            "open": true,
+            "offsetMM": 13000,
+            "boundary": false
+          },
+          {
+            "direction": "S",
+            "sourceOpen": false,
+            "open": false,
+            "offsetMM": 15000,
+            "boundary": false
+          },
+          {
+            "direction": "W",
+            "sourceOpen": true,
+            "open": true,
+            "offsetMM": 17000,
+            "boundary": false
+          }
+        ],
+        "surfaceCount": 30,
+        "buildingCount": 5
+      },
+      {
+        "cx": 1,
+        "cz": 1,
+        "distanceM": 22.486440358580545,
+        "lod": 0,
+        "chunkId": "axiom-street-v1:axiom-one-world-v1:1:1",
+        "fingerprint": "43e3a486",
+        "portals": [
+          {
+            "direction": "N",
+            "sourceOpen": true,
+            "open": true,
+            "offsetMM": 13000,
+            "boundary": false
+          },
+          {
+            "direction": "E",
+            "sourceOpen": true,
+            "open": true,
+            "offsetMM": 13000,
+            "boundary": false
+          },
+          {
+            "direction": "S",
+            "sourceOpen": true,
+            "open": true,
+            "offsetMM": 13000,
+            "boundary": false
+          },
+          {
+            "direction": "W",
+            "sourceOpen": true,
+            "open": true,
+            "offsetMM": 14000,
+            "boundary": false
+          }
+        ],
+        "surfaceCount": 38,
+        "buildingCount": 4
+      },
+      {
+        "cx": 2,
+        "cz": 0,
+        "distanceM": 47.8,
+        "lod": 1,
+        "chunkId": "axiom-street-v1:axiom-one-world-v1:2:0",
+        "fingerprint": "8a48faaf",
+        "portals": [
+          {
+            "direction": "N",
+            "sourceOpen": false,
+            "open": false,
+            "offsetMM": 16000,
+            "boundary": false
+          },
+          {
+            "direction": "E",
+            "sourceOpen": true,
+            "open": true,
+            "offsetMM": 17000,
+            "boundary": false
+          },
+          {
+            "direction": "S",
+            "sourceOpen": true,
+            "open": true,
+            "offsetMM": 15000,
+            "boundary": false
+          },
+          {
+            "direction": "W",
+            "sourceOpen": true,
+            "open": true,
+            "offsetMM": 14000,
+            "boundary": false
+          }
+        ],
+        "surfaceCount": 30,
+        "buildingCount": 7
+      },
+      {
+        "cx": 2,
+        "cz": -1,
+        "distanceM": 50.40674558032883,
+        "lod": 1,
+        "chunkId": "axiom-street-v1:axiom-one-world-v1:2:-1",
+        "fingerprint": "dbb3fd3b",
+        "portals": [
+          {
+            "direction": "N",
+            "sourceOpen": false,
+            "open": false,
+            "offsetMM": 19000,
+            "boundary": false
+          },
+          {
+            "direction": "E",
+            "sourceOpen": true,
+            "open": true,
+            "offsetMM": 12000,
+            "boundary": false
+          },
+          {
+            "direction": "S",
+            "sourceOpen": false,
+            "open": false,
+            "offsetMM": 16000,
+            "boundary": false
+          },
+          {
+            "direction": "W",
+            "sourceOpen": true,
+            "open": true,
+            "offsetMM": 13000,
+            "boundary": false
+          }
+        ],
+        "surfaceCount": 21,
+        "buildingCount": 9
+      },
+      {
+        "cx": 2,
+        "cz": 1,
+        "distanceM": 50.40674558032883,
+        "lod": 1,
+        "chunkId": "axiom-street-v1:axiom-one-world-v1:2:1",
+        "fingerprint": "40c139e8",
+        "portals": [
+          {
+            "direction": "N",
+            "sourceOpen": true,
+            "open": true,
+            "offsetMM": 15000,
+            "boundary": false
+          },
+          {
+            "direction": "E",
+            "sourceOpen": true,
+            "open": true,
+            "offsetMM": 13000,
+            "boundary": false
+          },
+          {
+            "direction": "S",
+            "sourceOpen": true,
+            "open": true,
+            "offsetMM": 13000,
+            "boundary": false
+          },
+          {
+            "direction": "W",
+            "sourceOpen": true,
+            "open": true,
+            "offsetMM": 13000,
+            "boundary": false
+          }
+        ],
+        "surfaceCount": 38,
+        "buildingCount": 4
+      },
+      {
+        "cx": 2,
+        "cz": -2,
+        "distanceM": 67.74097725896786,
+        "lod": 1,
+        "chunkId": "axiom-street-v1:axiom-one-world-v1:2:-2",
+        "fingerprint": "a09979e9",
+        "portals": [
+          {
+            "direction": "N",
+            "sourceOpen": true,
+            "open": true,
+            "offsetMM": 20000,
+            "boundary": false
+          },
+          {
+            "direction": "E",
+            "sourceOpen": true,
+            "open": true,
+            "offsetMM": 17000,
+            "boundary": false
+          },
+          {
+            "direction": "S",
+            "sourceOpen": false,
+            "open": false,
+            "offsetMM": 19000,
+            "boundary": false
+          },
+          {
+            "direction": "W",
+            "sourceOpen": true,
+            "open": true,
+            "offsetMM": 17000,
+            "boundary": false
+          }
+        ],
+        "surfaceCount": 29,
+        "buildingCount": 6
+      },
+      {
+        "cx": 2,
+        "cz": 2,
+        "distanceM": 67.74097725896786,
+        "lod": 1,
+        "chunkId": "axiom-street-v1:axiom-one-world-v1:2:2",
+        "fingerprint": "0245c44a",
+        "portals": [
+          {
+            "direction": "N",
+            "sourceOpen": true,
+            "open": true,
+            "offsetMM": 13000,
+            "boundary": false
+          },
+          {
+            "direction": "E",
+            "sourceOpen": true,
+            "open": true,
+            "offsetMM": 12000,
+            "boundary": false
+          },
+          {
+            "direction": "S",
+            "sourceOpen": false,
+            "open": false,
+            "offsetMM": 19000,
+            "boundary": false
+          },
+          {
+            "direction": "W",
+            "sourceOpen": true,
+            "open": true,
+            "offsetMM": 13000,
+            "boundary": false
+          }
+        ],
+        "surfaceCount": 28,
+        "buildingCount": 7
+      }
+    ]
+  }
+}

@@ -1,0 +1,1098 @@
+{
+  "scope": "structured teacher sample, no pixels or learned action",
+  "worldIdentity": {
+    "seed": "adapter-example-v1",
+    "version": "axiom-street-v1"
+  },
+  "discreteRoute": {
+    "current": {
+      "version": "axiom-street-v1",
+      "seed": "adapter-example-v1",
+      "cx": 0,
+      "cz": 0,
+      "heading": 1,
+      "relativeOpen": [
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    "proposal": {
+      "version": "axiom-street-v1",
+      "seed": "adapter-example-v1",
+      "cx": 0,
+      "cz": 0,
+      "heading": 1,
+      "relativeOpen": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "turn": "straight"
+    },
+    "admission": {
+      "admitted": true,
+      "next": {
+        "cx": 1,
+        "cz": 0,
+        "heading": 1
+      },
+      "portalMM": 20000
+    }
+  },
+  "continuousMotion": {
+    "state": {
+      "x": 16,
+      "z": 16,
+      "y": 0
+    },
+    "action": {
+      "vx": 1,
+      "vz": 0,
+      "dt": 0.2
+    },
+    "next": {
+      "status": "ok",
+      "moved": true,
+      "x": 16.2,
+      "z": 16,
+      "y": 0,
+      "hits": []
+    }
+  },
+  "observationBefore": {
+    "version": "axiom-street-v1",
+    "seed": "adapter-example-v1",
+    "units": "m",
+    "camera": {
+      "x": 16,
+      "z": 16,
+      "dx": 1,
+      "dz": 0,
+      "fovDeg": 90,
+      "farM": 64
+    },
+    "visible": [
+      {
+        "cx": 0,
+        "cz": 0,
+        "distanceM": 0,
+        "lod": 0,
+        "chunkId": "axiom-street-v1:adapter-example-v1:0:0",
+        "fingerprint": "9b78a31c",
+        "portals": [
+          {
+            "direction": "N",
+            "open": true,
+            "offsetMM": 13000
+          },
+          {
+            "direction": "E",
+            "open": true,
+            "offsetMM": 20000
+          },
+          {
+            "direction": "S",
+            "open": true,
+            "offsetMM": 16000
+          },
+          {
+            "direction": "W",
+            "open": true,
+            "offsetMM": 18000
+          }
+        ],
+        "surfaceCount": 33,
+        "buildingCount": 3
+      },
+      {
+        "cx": 0,
+        "cz": -1,
+        "distanceM": 16,
+        "lod": 0,
+        "chunkId": "axiom-street-v1:adapter-example-v1:0:-1",
+        "fingerprint": "e9767970",
+        "portals": [
+          {
+            "direction": "N",
+            "open": true,
+            "offsetMM": 16000
+          },
+          {
+            "direction": "E",
+            "open": true,
+            "offsetMM": 13000
+          },
+          {
+            "direction": "S",
+            "open": true,
+            "offsetMM": 13000
+          },
+          {
+            "direction": "W",
+            "open": true,
+            "offsetMM": 16000
+          }
+        ],
+        "surfaceCount": 27,
+        "buildingCount": 2
+      },
+      {
+        "cx": 0,
+        "cz": 1,
+        "distanceM": 16,
+        "lod": 0,
+        "chunkId": "axiom-street-v1:adapter-example-v1:0:1",
+        "fingerprint": "bf10a57e",
+        "portals": [
+          {
+            "direction": "N",
+            "open": true,
+            "offsetMM": 16000
+          },
+          {
+            "direction": "E",
+            "open": true,
+            "offsetMM": 17000
+          },
+          {
+            "direction": "S",
+            "open": true,
+            "offsetMM": 17000
+          },
+          {
+            "direction": "W",
+            "open": true,
+            "offsetMM": 17000
+          }
+        ],
+        "surfaceCount": 32,
+        "buildingCount": 4
+      },
+      {
+        "cx": 1,
+        "cz": 0,
+        "distanceM": 16,
+        "lod": 0,
+        "chunkId": "axiom-street-v1:adapter-example-v1:1:0",
+        "fingerprint": "8b860269",
+        "portals": [
+          {
+            "direction": "N",
+            "open": true,
+            "offsetMM": 12000
+          },
+          {
+            "direction": "E",
+            "open": true,
+            "offsetMM": 19000
+          },
+          {
+            "direction": "S",
+            "open": true,
+            "offsetMM": 19000
+          },
+          {
+            "direction": "W",
+            "open": true,
+            "offsetMM": 20000
+          }
+        ],
+        "surfaceCount": 39,
+        "buildingCount": 3
+      },
+      {
+        "cx": 1,
+        "cz": -1,
+        "distanceM": 22.627416997969522,
+        "lod": 0,
+        "chunkId": "axiom-street-v1:adapter-example-v1:1:-1",
+        "fingerprint": "fc5ed14f",
+        "portals": [
+          {
+            "direction": "N",
+            "open": true,
+            "offsetMM": 16000
+          },
+          {
+            "direction": "E",
+            "open": true,
+            "offsetMM": 12000
+          },
+          {
+            "direction": "S",
+            "open": true,
+            "offsetMM": 12000
+          },
+          {
+            "direction": "W",
+            "open": true,
+            "offsetMM": 13000
+          }
+        ],
+        "surfaceCount": 33,
+        "buildingCount": 3
+      },
+      {
+        "cx": 1,
+        "cz": 1,
+        "distanceM": 22.627416997969522,
+        "lod": 0,
+        "chunkId": "axiom-street-v1:adapter-example-v1:1:1",
+        "fingerprint": "2a0f0ec0",
+        "portals": [
+          {
+            "direction": "N",
+            "open": true,
+            "offsetMM": 19000
+          },
+          {
+            "direction": "E",
+            "open": true,
+            "offsetMM": 13000
+          },
+          {
+            "direction": "S",
+            "open": false,
+            "offsetMM": 14000
+          },
+          {
+            "direction": "W",
+            "open": true,
+            "offsetMM": 17000
+          }
+        ],
+        "surfaceCount": 30,
+        "buildingCount": 5
+      },
+      {
+        "cx": 2,
+        "cz": 0,
+        "distanceM": 48,
+        "lod": 1,
+        "chunkId": "axiom-street-v1:adapter-example-v1:2:0",
+        "fingerprint": "65c1ed5b",
+        "portals": [
+          {
+            "direction": "N",
+            "open": true,
+            "offsetMM": 15000
+          },
+          {
+            "direction": "E",
+            "open": true,
+            "offsetMM": 15000
+          },
+          {
+            "direction": "S",
+            "open": false,
+            "offsetMM": 15000
+          },
+          {
+            "direction": "W",
+            "open": true,
+            "offsetMM": 19000
+          }
+        ],
+        "surfaceCount": 30,
+        "buildingCount": 6
+      },
+      {
+        "cx": 1,
+        "cz": -2,
+        "distanceM": 50.59644256269407,
+        "lod": 1,
+        "chunkId": "axiom-street-v1:adapter-example-v1:1:-2",
+        "fingerprint": "d371d683",
+        "portals": [
+          {
+            "direction": "N",
+            "open": false,
+            "offsetMM": 16000
+          },
+          {
+            "direction": "E",
+            "open": true,
+            "offsetMM": 16000
+          },
+          {
+            "direction": "S",
+            "open": true,
+            "offsetMM": 16000
+          },
+          {
+            "direction": "W",
+            "open": true,
+            "offsetMM": 19000
+          }
+        ],
+        "surfaceCount": 16,
+        "buildingCount": 6
+      },
+      {
+        "cx": 1,
+        "cz": 2,
+        "distanceM": 50.59644256269407,
+        "lod": 1,
+        "chunkId": "axiom-street-v1:adapter-example-v1:1:2",
+        "fingerprint": "1d79a910",
+        "portals": [
+          {
+            "direction": "N",
+            "open": false,
+            "offsetMM": 14000
+          },
+          {
+            "direction": "E",
+            "open": true,
+            "offsetMM": 14000
+          },
+          {
+            "direction": "S",
+            "open": true,
+            "offsetMM": 14000
+          },
+          {
+            "direction": "W",
+            "open": true,
+            "offsetMM": 14000
+          }
+        ],
+        "surfaceCount": 30,
+        "buildingCount": 6
+      },
+      {
+        "cx": 2,
+        "cz": -1,
+        "distanceM": 50.59644256269407,
+        "lod": 1,
+        "chunkId": "axiom-street-v1:adapter-example-v1:2:-1",
+        "fingerprint": "c7180f10",
+        "portals": [
+          {
+            "direction": "N",
+            "open": true,
+            "offsetMM": 14000
+          },
+          {
+            "direction": "E",
+            "open": true,
+            "offsetMM": 12000
+          },
+          {
+            "direction": "S",
+            "open": true,
+            "offsetMM": 15000
+          },
+          {
+            "direction": "W",
+            "open": true,
+            "offsetMM": 12000
+          }
+        ],
+        "surfaceCount": 38,
+        "buildingCount": 4
+      },
+      {
+        "cx": 2,
+        "cz": 1,
+        "distanceM": 50.59644256269407,
+        "lod": 1,
+        "chunkId": "axiom-street-v1:adapter-example-v1:2:1",
+        "fingerprint": "d753c0fc",
+        "portals": [
+          {
+            "direction": "N",
+            "open": false,
+            "offsetMM": 15000
+          },
+          {
+            "direction": "E",
+            "open": true,
+            "offsetMM": 13000
+          },
+          {
+            "direction": "S",
+            "open": true,
+            "offsetMM": 16000
+          },
+          {
+            "direction": "W",
+            "open": true,
+            "offsetMM": 13000
+          }
+        ],
+        "surfaceCount": 24,
+        "buildingCount": 7
+      }
+    ]
+  },
+  "observationAfter": {
+    "version": "axiom-street-v1",
+    "seed": "adapter-example-v1",
+    "units": "m",
+    "camera": {
+      "x": 16.2,
+      "z": 16,
+      "dx": 1,
+      "dz": 0,
+      "fovDeg": 90,
+      "farM": 64
+    },
+    "visible": [
+      {
+        "cx": 0,
+        "cz": 0,
+        "distanceM": 0,
+        "lod": 0,
+        "chunkId": "axiom-street-v1:adapter-example-v1:0:0",
+        "fingerprint": "9b78a31c",
+        "portals": [
+          {
+            "direction": "N",
+            "open": true,
+            "offsetMM": 13000
+          },
+          {
+            "direction": "E",
+            "open": true,
+            "offsetMM": 20000
+          },
+          {
+            "direction": "S",
+            "open": true,
+            "offsetMM": 16000
+          },
+          {
+            "direction": "W",
+            "open": true,
+            "offsetMM": 18000
+          }
+        ],
+        "surfaceCount": 33,
+        "buildingCount": 3
+      },
+      {
+        "cx": 1,
+        "cz": 0,
+        "distanceM": 15.8,
+        "lod": 0,
+        "chunkId": "axiom-street-v1:adapter-example-v1:1:0",
+        "fingerprint": "8b860269",
+        "portals": [
+          {
+            "direction": "N",
+            "open": true,
+            "offsetMM": 12000
+          },
+          {
+            "direction": "E",
+            "open": true,
+            "offsetMM": 19000
+          },
+          {
+            "direction": "S",
+            "open": true,
+            "offsetMM": 19000
+          },
+          {
+            "direction": "W",
+            "open": true,
+            "offsetMM": 20000
+          }
+        ],
+        "surfaceCount": 39,
+        "buildingCount": 3
+      },
+      {
+        "cx": 1,
+        "cz": -1,
+        "distanceM": 22.486440358580545,
+        "lod": 0,
+        "chunkId": "axiom-street-v1:adapter-example-v1:1:-1",
+        "fingerprint": "fc5ed14f",
+        "portals": [
+          {
+            "direction": "N",
+            "open": true,
+            "offsetMM": 16000
+          },
+          {
+            "direction": "E",
+            "open": true,
+            "offsetMM": 12000
+          },
+          {
+            "direction": "S",
+            "open": true,
+            "offsetMM": 12000
+          },
+          {
+            "direction": "W",
+            "open": true,
+            "offsetMM": 13000
+          }
+        ],
+        "surfaceCount": 33,
+        "buildingCount": 3
+      },
+      {
+        "cx": 1,
+        "cz": 1,
+        "distanceM": 22.486440358580545,
+        "lod": 0,
+        "chunkId": "axiom-street-v1:adapter-example-v1:1:1",
+        "fingerprint": "2a0f0ec0",
+        "portals": [
+          {
+            "direction": "N",
+            "open": true,
+            "offsetMM": 19000
+          },
+          {
+            "direction": "E",
+            "open": true,
+            "offsetMM": 13000
+          },
+          {
+            "direction": "S",
+            "open": false,
+            "offsetMM": 14000
+          },
+          {
+            "direction": "W",
+            "open": true,
+            "offsetMM": 17000
+          }
+        ],
+        "surfaceCount": 30,
+        "buildingCount": 5
+      },
+      {
+        "cx": 2,
+        "cz": 0,
+        "distanceM": 47.8,
+        "lod": 1,
+        "chunkId": "axiom-street-v1:adapter-example-v1:2:0",
+        "fingerprint": "65c1ed5b",
+        "portals": [
+          {
+            "direction": "N",
+            "open": true,
+            "offsetMM": 15000
+          },
+          {
+            "direction": "E",
+            "open": true,
+            "offsetMM": 15000
+          },
+          {
+            "direction": "S",
+            "open": false,
+            "offsetMM": 15000
+          },
+          {
+            "direction": "W",
+            "open": true,
+            "offsetMM": 19000
+          }
+        ],
+        "surfaceCount": 30,
+        "buildingCount": 6
+      },
+      {
+        "cx": 2,
+        "cz": -1,
+        "distanceM": 50.40674558032883,
+        "lod": 1,
+        "chunkId": "axiom-street-v1:adapter-example-v1:2:-1",
+        "fingerprint": "c7180f10",
+        "portals": [
+          {
+            "direction": "N",
+            "open": true,
+            "offsetMM": 14000
+          },
+          {
+            "direction": "E",
+            "open": true,
+            "offsetMM": 12000
+          },
+          {
+            "direction": "S",
+            "open": true,
+            "offsetMM": 15000
+          },
+          {
+            "direction": "W",
+            "open": true,
+            "offsetMM": 12000
+          }
+        ],
+        "surfaceCount": 38,
+        "buildingCount": 4
+      },
+      {
+        "cx": 2,
+        "cz": 1,
+        "distanceM": 50.40674558032883,
+        "lod": 1,
+        "chunkId": "axiom-street-v1:adapter-example-v1:2:1",
+        "fingerprint": "d753c0fc",
+        "portals": [
+          {
+            "direction": "N",
+            "open": false,
+            "offsetMM": 15000
+          },
+          {
+            "direction": "E",
+            "open": true,
+            "offsetMM": 13000
+          },
+          {
+            "direction": "S",
+            "open": true,
+            "offsetMM": 16000
+          },
+          {
+            "direction": "W",
+            "open": true,
+            "offsetMM": 13000
+          }
+        ],
+        "surfaceCount": 24,
+        "buildingCount": 7
+      }
+    ]
+  },
+  "exampleChunk": {
+    "version": "axiom-street-v1",
+    "seed": "adapter-example-v1",
+    "cx": 0,
+    "cz": 0,
+    "id": "axiom-street-v1:adapter-example-v1:0:0",
+    "unit": "mm",
+    "chunkMM": 32000,
+    "originMM": [
+      0,
+      0
+    ],
+    "portals": [
+      {
+        "direction": "N",
+        "key": "Z:0:0",
+        "open": true,
+        "offsetMM": 13000
+      },
+      {
+        "direction": "E",
+        "key": "X:1:0",
+        "open": true,
+        "offsetMM": 20000
+      },
+      {
+        "direction": "S",
+        "key": "Z:0:1",
+        "open": true,
+        "offsetMM": 16000
+      },
+      {
+        "direction": "W",
+        "key": "X:0:0",
+        "open": true,
+        "offsetMM": 18000
+      }
+    ],
+    "paths": [
+      {
+        "direction": "N",
+        "points": [
+          [
+            13000,
+            0
+          ],
+          [
+            13000,
+            8000
+          ],
+          [
+            16000,
+            8000
+          ],
+          [
+            16000,
+            16000
+          ]
+        ]
+      },
+      {
+        "direction": "E",
+        "points": [
+          [
+            32000,
+            20000
+          ],
+          [
+            24000,
+            20000
+          ],
+          [
+            24000,
+            16000
+          ],
+          [
+            16000,
+            16000
+          ]
+        ]
+      },
+      {
+        "direction": "S",
+        "points": [
+          [
+            16000,
+            32000
+          ],
+          [
+            16000,
+            24000
+          ],
+          [
+            16000,
+            24000
+          ],
+          [
+            16000,
+            16000
+          ]
+        ]
+      },
+      {
+        "direction": "W",
+        "points": [
+          [
+            0,
+            18000
+          ],
+          [
+            8000,
+            18000
+          ],
+          [
+            8000,
+            16000
+          ],
+          [
+            16000,
+            16000
+          ]
+        ]
+      }
+    ],
+    "surfaces": [
+      {
+        "kind": "ground",
+        "x0": 0,
+        "x1": 8200,
+        "z0": 0,
+        "z1": 11200,
+        "yMM": 0
+      },
+      {
+        "kind": "sidewalk",
+        "x0": 8200,
+        "x1": 10000,
+        "z0": 0,
+        "z1": 11000,
+        "yMM": 150
+      },
+      {
+        "kind": "road",
+        "x0": 10000,
+        "x1": 16000,
+        "z0": 0,
+        "z1": 5000,
+        "yMM": 0
+      },
+      {
+        "kind": "sidewalk",
+        "x0": 16000,
+        "x1": 17800,
+        "z0": 0,
+        "z1": 3200,
+        "yMM": 150
+      },
+      {
+        "kind": "ground",
+        "x0": 17800,
+        "x1": 32000,
+        "z0": 0,
+        "z1": 3200,
+        "yMM": 0
+      },
+      {
+        "kind": "sidewalk",
+        "x0": 16000,
+        "x1": 20800,
+        "z0": 3200,
+        "z1": 5000,
+        "yMM": 150
+      },
+      {
+        "kind": "ground",
+        "x0": 20800,
+        "x1": 32000,
+        "z0": 3200,
+        "z1": 11200,
+        "yMM": 0
+      },
+      {
+        "kind": "road",
+        "x0": 10000,
+        "x1": 19000,
+        "z0": 5000,
+        "z1": 11000,
+        "yMM": 0
+      },
+      {
+        "kind": "sidewalk",
+        "x0": 19000,
+        "x1": 20800,
+        "z0": 5000,
+        "z1": 11200,
+        "yMM": 150
+      },
+      {
+        "kind": "sidewalk",
+        "x0": 8200,
+        "x1": 13000,
+        "z0": 11000,
+        "z1": 11200,
+        "yMM": 150
+      },
+      {
+        "kind": "road",
+        "x0": 13000,
+        "x1": 19000,
+        "z0": 11000,
+        "z1": 13000,
+        "yMM": 0
+      },
+      {
+        "kind": "ground",
+        "x0": 0,
+        "x1": 3200,
+        "z0": 11200,
+        "z1": 13200,
+        "yMM": 0
+      },
+      {
+        "kind": "sidewalk",
+        "x0": 3200,
+        "x1": 13000,
+        "z0": 11200,
+        "z1": 13000,
+        "yMM": 150
+      },
+      {
+        "kind": "sidewalk",
+        "x0": 19000,
+        "x1": 28800,
+        "z0": 11200,
+        "z1": 13000,
+        "yMM": 150
+      },
+      {
+        "kind": "ground",
+        "x0": 28800,
+        "x1": 32000,
+        "z0": 11200,
+        "z1": 15200,
+        "yMM": 0
+      },
+      {
+        "kind": "sidewalk",
+        "x0": 3200,
+        "x1": 5000,
+        "z0": 13000,
+        "z1": 13200,
+        "yMM": 150
+      },
+      {
+        "kind": "road",
+        "x0": 5000,
+        "x1": 27000,
+        "z0": 13000,
+        "z1": 15000,
+        "yMM": 0
+      },
+      {
+        "kind": "sidewalk",
+        "x0": 27000,
+        "x1": 28800,
+        "z0": 13000,
+        "z1": 15200,
+        "yMM": 150
+      },
+      {
+        "kind": "sidewalk",
+        "x0": 0,
+        "x1": 5000,
+        "z0": 13200,
+        "z1": 15000,
+        "yMM": 150
+      },
+      {
+        "kind": "road",
+        "x0": 0,
+        "x1": 27000,
+        "z0": 15000,
+        "z1": 17000,
+        "yMM": 0
+      },
+      {
+        "kind": "sidewalk",
+        "x0": 27000,
+        "x1": 32000,
+        "z0": 15200,
+        "z1": 17000,
+        "yMM": 150
+      },
+      {
+        "kind": "road",
+        "x0": 0,
+        "x1": 32000,
+        "z0": 17000,
+        "z1": 19000,
+        "yMM": 0
+      },
+      {
+        "kind": "road",
+        "x0": 0,
+        "x1": 11000,
+        "z0": 19000,
+        "z1": 21000,
+        "yMM": 0
+      },
+      {
+        "kind": "sidewalk",
+        "x0": 11000,
+        "x1": 13000,
+        "z0": 19000,
+        "z1": 21000,
+        "yMM": 150
+      },
+      {
+        "kind": "road",
+        "x0": 13000,
+        "x1": 19000,
+        "z0": 19000,
+        "z1": 32000,
+        "yMM": 0
+      },
+      {
+        "kind": "sidewalk",
+        "x0": 19000,
+        "x1": 21000,
+        "z0": 19000,
+        "z1": 23000,
+        "yMM": 150
+      },
+      {
+        "kind": "road",
+        "x0": 21000,
+        "x1": 32000,
+        "z0": 19000,
+        "z1": 23000,
+        "yMM": 0
+      },
+      {
+        "kind": "sidewalk",
+        "x0": 0,
+        "x1": 13000,
+        "z0": 21000,
+        "z1": 22800,
+        "yMM": 150
+      },
+      {
+        "kind": "ground",
+        "x0": 0,
+        "x1": 11200,
+        "z0": 22800,
+        "z1": 32000,
+        "yMM": 0
+      },
+      {
+        "kind": "sidewalk",
+        "x0": 11200,
+        "x1": 13000,
+        "z0": 22800,
+        "z1": 32000,
+        "yMM": 150
+      },
+      {
+        "kind": "sidewalk",
+        "x0": 19000,
+        "x1": 32000,
+        "z0": 23000,
+        "z1": 24800,
+        "yMM": 150
+      },
+      {
+        "kind": "sidewalk",
+        "x0": 19000,
+        "x1": 20800,
+        "z0": 24800,
+        "z1": 32000,
+        "yMM": 150
+      },
+      {
+        "kind": "ground",
+        "x0": 20800,
+        "x1": 32000,
+        "z0": 24800,
+        "z1": 32000,
+        "yMM": 0
+      }
+    ],
+    "buildings": [
+      {
+        "id": "lot-0-0",
+        "x0": 1500,
+        "x1": 5500,
+        "z0": 1300,
+        "z1": 5700,
+        "y0": 0,
+        "heightMM": 6400,
+        "floorMM": 3200,
+        "material": "glass"
+      },
+      {
+        "id": "lot-0-4",
+        "x0": 1400,
+        "x1": 5600,
+        "z0": 25200,
+        "z1": 29800,
+        "y0": 0,
+        "heightMM": 6400,
+        "floorMM": 3200,
+        "material": "glass"
+      },
+      {
+        "id": "lot-4-0",
+        "x0": 25600,
+        "x1": 29400,
+        "z0": 1100,
+        "z1": 5900,
+        "y0": 0,
+        "heightMM": 16000,
+        "floorMM": 3200,
+        "material": "stone"
+      }
+    ],
+    "fingerprint": "9b78a31c"
+  }
+}

@@ -1,0 +1,115 @@
+{
+  "scope": "one fixed, finite structured city teacher; no rendering, learned pixels or broad new worlds",
+  "identity": {
+    "worldId": "axiom-one-world-v1",
+    "seed": "axiom-one-world-v1",
+    "version": "axiom-street-v1",
+    "bounds": {
+      "minCx": -3,
+      "maxCx": 3,
+      "minCz": -3,
+      "maxCz": 3
+    }
+  },
+  "meters": {
+    "width": 224,
+    "depth": 224
+  },
+  "checks": 2078,
+  "routeTransitions": 12,
+  "cameraPoses": 120,
+  "visibleChunkRecords": 1199,
+  "returnChecks": 40,
+  "restartChecks": 24,
+  "boundaryRoutes": 4,
+  "boundaryMotion": 4,
+  "interiorSeamWalks": 1,
+  "fullCacheChecks": 120,
+  "stressCacheChecks": 120,
+  "fullCacheComparison": {
+    "stressed8": {
+      "size": 8,
+      "hits": 47,
+      "misses": 1152,
+      "evictions": 1144,
+      "maxCache": 8,
+      "uniqueChunks": 45,
+      "outsideRejections": 0,
+      "maxUniqueChunks": 49
+    },
+    "default49": {
+      "size": 45,
+      "hits": 1154,
+      "misses": 45,
+      "evictions": 0,
+      "maxCache": 49,
+      "uniqueChunks": 45,
+      "outsideRejections": 0,
+      "maxUniqueChunks": 49
+    },
+    "stressed8Ms": 188.276137,
+    "default49Ms": 18.347790000000032,
+    "serializedTouchedGeometryBytes": 161766,
+    "note": "JSON payload bytes, not exact JS heap or frame memory"
+  },
+  "semanticDojoAnchor": {
+    "id": "dojo-hub-concept",
+    "kind": "semantic_anchor",
+    "centerM": {
+      "x": 16,
+      "z": 16
+    },
+    "panoramaAnglesDeg": [
+      0,
+      45,
+      90,
+      135,
+      180,
+      225,
+      270,
+      315
+    ],
+    "geometryStatus": "not_modeled",
+    "scope": "360-degree narrative orientation anchor only; no building/visual/collision change"
+  },
+  "uniqueChunks": 45,
+  "maxUniqueChunks": 49,
+  "cacheAfterTrajectory": {
+    "size": 8,
+    "hits": 225,
+    "misses": 1154,
+    "evictions": 1146,
+    "maxCache": 8,
+    "uniqueChunks": 45,
+    "outsideRejections": 4,
+    "maxUniqueChunks": 49
+  },
+  "cacheAfterReturn": {
+    "size": 8,
+    "hits": 279,
+    "misses": 1513,
+    "evictions": 1505,
+    "maxCache": 8,
+    "uniqueChunks": 45,
+    "outsideRejections": 4,
+    "maxUniqueChunks": 49
+  },
+  "coldRestoreCache": {
+    "size": 5,
+    "hits": 0,
+    "misses": 246,
+    "evictions": 241,
+    "maxCache": 5,
+    "uniqueChunks": 43,
+    "outsideRejections": 0,
+    "maxUniqueChunks": 49
+  },
+  "observationSha256": "9c5613eb56a2038720e75adff6093e20b413b5f05a61ac1abac1d08e57c72715",
+  "trajectoryObservationCpuMs": 183.649383,
+  "limitations": [
+    "camera poses follow deterministic centerlines, not renderer/actual frame output",
+    "finite perimeter is a navigation/motion boundary; underlying local road geometry may terminate there, frame learner must observe boundary flags",
+    "single fixed world identity, no persistence server or user account",
+    "numerical toy motion only"
+  ]
+}

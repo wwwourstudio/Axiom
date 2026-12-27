@@ -1,0 +1,48 @@
+{
+  "scope": "original deterministic structured truth/physics teacher only; no image generation, renderer, learned model, photorealism or external assets required",
+  "version": "axiom-street-v1",
+  "checks": 292001,
+  "qualifiedChunks": 320,
+  "qualifiedSeams": 256,
+  "openSeams": 234,
+  "closedSeams": 22,
+  "connectedSeeds": 16,
+  "maxSurfaces": 39,
+  "minBuildings": 1,
+  "maxBuildings": 10,
+  "plannerCases": 768,
+  "plannerClosed": 69,
+  "staleCases": 320,
+  "cullingCases": 80,
+  "visibleSamples": 33600,
+  "cullingExcluded": 80,
+  "motionCases": 256,
+  "faceStops": 64,
+  "slideCases": 64,
+  "seamWalks": 64,
+  "curbSteps": 64,
+  "deterministicSha256Digest": "e48d9b23c9aa515a55a14e308fddd36ca554dfd825dfbf83d3273fdbfc0b3d89",
+  "performance": {
+    "uncachedChunkSamples": 640,
+    "totalColdMs": 87.38546200000008,
+    "medianChunkMs": 0.08354599999995571,
+    "p95ChunkMs": 0.3885970000000043,
+    "cacheLookups": 10000,
+    "cacheMs": 3.7588759999999866,
+    "cacheStats": {
+      "size": 100,
+      "hits": 10000,
+      "misses": 100,
+      "evictions": 0,
+      "maxCache": 128
+    },
+    "note": "uncached builds within warmed Node process; not device GPU or frame latency"
+  },
+  "limitations": [
+    "culling conservative horizontal angle/range, not occlusion or vertical frustum",
+    "LOD is metadata only",
+    "capsule horizontal sweep uses conservative AABB expansion and ground following, no rigid-body dynamics/jumping or human physics review",
+    "seed hash repeatability is non-cryptographic; independent SHA used in tests",
+    "40+ disjoint synthetic seeds; no external data or visual quality claim"
+  ]
+}

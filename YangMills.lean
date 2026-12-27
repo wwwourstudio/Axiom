@@ -7806,6 +7806,86 @@ theorem finiteWilsonMeasure_probability (k : Fin 3 → Nat) (t : Nat) (β : ℝ)
     IsProbabilityMeasure (finiteWilsonMeasure k t β) :=
   ⟨finiteWilsonMeasure_univ k t β hβ⟩
 #print axioms finiteWilsonMeasure_probability
+/-! Finite-regulator comparison only. This is not stationary-law
+construction or a volume-uniform physical estimate. -/
+theorem finiteWilsonAction_le_two_sum (k : Fin 3 → Nat) (t : Nat)
+    (u : FiniteRawLink k t → SU2) :
+    finiteWilsonAction k t u ≤ ∑ _x : FiniteOrigin k t, ∑ _d : FiniteDirection,
+      ∑ _e : FiniteDirection, (2 : ℝ) := by
+  unfold finiteWilsonAction
+  refine Finset.sum_le_sum (fun x _ => Finset.sum_le_sum (fun d _ =>
+    Finset.sum_le_sum (fun e _ => ?_)))
+  by_cases h : finiteDirectionRank d < finiteDirectionRank e
+  · simpa only [dite_eq_left h, finitePlaquetteDefect] using
+      (su2_trace_defect_bounded (finitePlaquetteHolonomy k t u x d e
+        (fun he => (Nat.ne_of_lt h) (congrArg finiteDirectionRank he)))).2
+  · simp only [dite_eq_right h]
+    norm_num
+noncomputable def finiteWilsonActionCap (k : Fin 3 → Nat) (t : Nat) : ℝ :=
+  ∑ _x : FiniteOrigin k t, ∑ _d : FiniteDirection, ∑ _e : FiniteDirection, (2 : ℝ)
+noncomputable def finiteWilsonWeightFloor (k : Fin 3 → Nat) (t : Nat) (β : ℝ) : ℝ≥0∞ :=
+  ENNReal.ofReal (Real.exp (-β * finiteWilsonActionCap k t))
+theorem finiteWilsonWeightFloor_pos (k : Fin 3 → Nat) (t : Nat) (β : ℝ) :
+    0 < finiteWilsonWeightFloor k t β := ENNReal.ofReal_pos.mpr (Real.exp_pos _)
+theorem finiteWilsonWeight_ge_floor (k : Fin 3 → Nat) (t : Nat) (β : ℝ)
+    (hβ : 0 ≤ β) (u : FiniteRawLink k t → SU2) :
+    finiteWilsonWeightFloor k t β ≤ finiteWilsonWeight k t β u := by
+  apply ENNReal.ofReal_le_ofReal
+  apply Real.exp_le_exp.mpr
+  apply mul_le_mul_of_nonpos_left _ (neg_nonpos.mpr hβ)
+  exact finiteWilsonAction_le_two_sum k t u
+theorem finiteWilsonZ_ge_floor (k : Fin 3 → Nat) (t : Nat) (β : ℝ) (hβ : 0 ≤ β) :
+    finiteWilsonWeightFloor k t β ≤ finiteWilsonZ k t β := by
+  calc
+    finiteWilsonWeightFloor k t β =
+      ∫⁻ _, finiteWilsonWeightFloor k t β ∂finiteProductHaar k t := by simp [lintegral_const]
+    _ ≤ finiteWilsonZ k t β := lintegral_mono (finiteWilsonWeight_ge_floor k t β hβ)
+theorem finiteWilsonMeasure_lower (k : Fin 3 → Nat) (t : Nat) (β : ℝ)
+    (hβ : 0 ≤ β) (s : Set (FiniteRawLink k t → SU2)) (hs : MeasurableSet s) :
+    finiteWilsonWeightFloor k t β * finiteProductHaar k t s ≤ finiteWilsonMeasure k t β s := by
+  rw [finiteWilsonMeasure, smul_apply, withDensity_apply _ hs]
+  have hZ : 1 ≤ (finiteWilsonZ k t β)⁻¹ := by
+    simpa using (ENNReal.inv_le_inv.mpr (finiteWilsonZ_le_one k t β hβ))
+  calc
+    finiteWilsonWeightFloor k t β * finiteProductHaar k t s =
+      ∫⁻ _, finiteWilsonWeightFloor k t β ∂(finiteProductHaar k t).restrict s := by
+        rw [lintegral_const, Measure.restrict_apply MeasurableSet.univ, Set.univ_inter]
+    _ ≤ ∫⁻ u, finiteWilsonWeight k t β u ∂(finiteProductHaar k t).restrict s :=
+      lintegral_mono (finiteWilsonWeight_ge_floor k t β hβ)
+    _ ≤ (finiteWilsonZ k t β)⁻¹ *
+      ∫⁻ u, finiteWilsonWeight k t β u ∂(finiteProductHaar k t).restrict s := by
+        simpa only [one_mul] using mul_le_mul_of_nonneg_right hZ
+          (show 0 ≤ (∫⁻ u, finiteWilsonWeight k t β u ∂(finiteProductHaar k t).restrict s) from zero_le)
+theorem finiteWilsonMeasure_upper (k : Fin 3 → Nat) (t : Nat) (β : ℝ)
+    (hβ : 0 ≤ β) (s : Set (FiniteRawLink k t → SU2)) (hs : MeasurableSet s) :
+    finiteWilsonMeasure k t β s ≤
+      (finiteWilsonZ k t β)⁻¹ * finiteProductHaar k t s := by
+  rw [finiteWilsonMeasure, smul_apply, withDensity_apply _ hs]
+  apply mul_le_mul_of_nonneg_left _ (zero_le)
+  calc
+    (∫⁻ u, finiteWilsonWeight k t β u ∂(finiteProductHaar k t).restrict s) ≤
+      ∫⁻ _, (1 : ℝ≥0∞) ∂(finiteProductHaar k t).restrict s :=
+        lintegral_mono (finiteWilsonWeight_le_one k t β hβ)
+    _ = finiteProductHaar k t s := by
+      rw [lintegral_const, Measure.restrict_apply MeasurableSet.univ, Set.univ_inter, one_mul]
+#print axioms finiteWilsonAction_le_two_sum
+#print axioms finiteWilsonWeightFloor_pos
+#print axioms finiteWilsonWeight_ge_floor
+#print axioms finiteWilsonZ_ge_floor
+#print axioms finiteWilsonMeasure_lower
+#print axioms finiteWilsonMeasure_upper
+
+/-- Actual finite-period SU(2) specialization of continuum ledger C01,
+not an arbitrary proposition supplied by a caller. -/
+def finiteSU2C01 : Prop :=
+  ∀ (k : Fin 3 → Nat) (t : Nat) (β : ℝ), 0 ≤ β →
+    0 < finiteWilsonZ k t β ∧ finiteWilsonZ k t β < ⊤ ∧
+      IsProbabilityMeasure (finiteWilsonMeasure k t β)
+theorem finiteSU2C01_verified : finiteSU2C01 := by
+  intro k t β hβ
+  exact ⟨finiteWilsonZ_pos k t β, finiteWilsonZ_lt_top k t β hβ,
+    finiteWilsonMeasure_probability k t β hβ⟩
+#print axioms finiteSU2C01_verified
 end
 end AxiomWilsonStationaryCandidate
 

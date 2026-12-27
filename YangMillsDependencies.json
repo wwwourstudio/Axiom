@@ -656,14 +656,24 @@
         "statement": "Finite compact-link Wilson partition function Z is finite and positive; normalized measure exists relative to product Haar.",
         "dependenciesText": "compact G, continuous finite action",
         "ledgerStatus": "I",
-        "hasOpenComponent": false
+        "hasOpenComponent": false,
+        "actualFiniteSU2Binding": {
+          "status": "native_verified_finite_specialization",
+          "declaration": "AxiomWilsonStationaryCandidate.finiteSU2C01_verified",
+          "node": "FIN-C01",
+          "scope": "Constructed finite dyadic periodic SU(2), beta≥0; not all groups or renormalized physical family."
+        }
       },
       {
         "id": "C02",
         "statement": "Exact lattice gauge transformation on links preserves Haar and all plaquette trace factors, hence the law.",
         "dependenciesText": "C01",
         "ledgerStatus": "I",
-        "hasOpenComponent": false
+        "hasOpenComponent": false,
+        "actualFiniteSU2Binding": {
+          "status": "open",
+          "node": "FIN-C02"
+        }
       },
       {
         "id": "C03",
@@ -3228,5 +3238,107 @@
         "physicalProof": false
       }
     }
+  },
+  "finiteSU2NativeBinding": {
+    "scope": "Current full root finite-regulator qualification; original generic Prop interfaces are historical ledger placeholders, not proofs. FIN-C01 is exact finite SU(2) specialization only. C02 onward, alltime stationary/continuum and physical mass gap remain open.",
+    "baseRootGitBlob": "4fe644a1324a9e2474f8fc919f92f4fc627def11",
+    "rootGitBlob": "5c820ca9d454cd7a2af258f4f3de5b59cf57d62c",
+    "rootSHA256": "a733be67388303439fdf2407d6bfb9f7c62f029e9c8ba3b54c926221365f8626",
+    "rootBytes": 476715,
+    "rootLines": 7893,
+    "nativeLean": "4.37.0-rc2 (arm64-apple-darwin24.6.0)",
+    "leanCommit": "97c12b4b3a30da846df0acb6ea9bedffa21428ea",
+    "mathlibCommit": "0c200c9b54fe785fbaeea52be8f47c60245788bc",
+    "nativeExit": 0,
+    "nativeErrors": 0,
+    "nativeWarnings": 0,
+    "finalArchiveTheoremsAxiomAudited": 649,
+    "allowedAxioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "nativeLog": {
+      "path": "evidence/ym-native-root-finite-su2-c01/full-native.log",
+      "gitBlob": "f4db4ef0317a461908e26578a3dcdb9aa7b073de",
+      "sha256": "32a0764b0ff3a64156d8073523091e7296dc08c724675beffa8dbd2812c6011e"
+    },
+    "newExplicitTheorems": 7,
+    "newDefinitions": 3,
+    "actualPhysicalProofsClosed": 0,
+    "nodes": [
+      {
+        "id": "FIN-C01.01",
+        "status": "native_verified",
+        "deps": [],
+        "declarations": [
+          "AxiomWilsonStationaryCandidate.finiteWilsonZ_pos",
+          "AxiomWilsonStationaryCandidate.finiteWilsonZ_lt_top",
+          "AxiomWilsonStationaryCandidate.finiteWilsonMeasure_probability"
+        ],
+        "claim": "Exact constructed SU(2) finite dyadic periodic Wilson probability, Haar reference."
+      },
+      {
+        "id": "FIN-C01.02",
+        "status": "native_verified",
+        "deps": [
+          "FIN-C01.01"
+        ],
+        "declarations": [
+          "AxiomWilsonStationaryCandidate.finiteWilsonAction_le_two_sum",
+          "AxiomWilsonStationaryCandidate.finiteWilsonWeightFloor_pos",
+          "AxiomWilsonStationaryCandidate.finiteWilsonWeight_ge_floor",
+          "AxiomWilsonStationaryCandidate.finiteWilsonZ_ge_floor"
+        ],
+        "claim": "Finite action cap and positive Boltzmann/partition floor; regulator dependent."
+      },
+      {
+        "id": "FIN-C01.03",
+        "status": "native_verified",
+        "deps": [
+          "FIN-C01.02"
+        ],
+        "declarations": [
+          "AxiomWilsonStationaryCandidate.finiteWilsonMeasure_lower",
+          "AxiomWilsonStationaryCandidate.finiteWilsonMeasure_upper"
+        ],
+        "claim": "Actual measurable-set finite Haar comparison. No volume uniformity."
+      },
+      {
+        "id": "FIN-C01",
+        "status": "native_verified",
+        "deps": [
+          "FIN-C01.01"
+        ],
+        "declarations": [
+          "AxiomWilsonStationaryCandidate.finiteSU2C01_verified"
+        ],
+        "claim": "Actual quantified finite SU(2) C01 positive finite partition and normalized measure; beta≥0. Not an arbitrary caller proposition."
+      },
+      {
+        "id": "FIN-C02",
+        "status": "open",
+        "deps": [
+          "FIN-C01"
+        ],
+        "claim": "Actual finite gauge map preserves product Haar, plaquette action and resulting probability."
+      },
+      {
+        "id": "FIN-C03",
+        "status": "blocked",
+        "deps": [
+          "FIN-C02"
+        ],
+        "claim": "Genuine finite-lattice time-reflection positivity; no scalar substitute."
+      },
+      {
+        "id": "FIN-C04",
+        "status": "blocked",
+        "deps": [
+          "FIN-C03"
+        ],
+        "claim": "Actual physical finite-lattice transfer construction and vacuum."
+      }
+    ]
   }
 }

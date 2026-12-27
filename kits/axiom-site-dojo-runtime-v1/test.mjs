@@ -25,9 +25,13 @@ const open=(statePath,core=coreDir)=>new OfflineRegistry({statePath,coreDir:core
 try {
   const db=join(temp,'state.sqlite');r=open(db);
   check('reject malformed or extra-field manifest',()=>assert.equal(r.approveSite('ownerA',json({...m.axiom,bad:true})).status,'blocked'));
-  for(const [name,site] of Object.entries(m))check('explicit approval '+name,()=>assert.equal(r.approveSite(name==='rmi'?'ownerB':'ownerA',json(site)).status,'approved'));
-  const a=r.openLocalSession(m.axiom.siteId,'ownerA'),w=r.openLocalSession(m.workbenchq.siteId,'ownerA'),b=r.openLocalSession(m.rmi.siteId,'ownerB'),z=r.openLocalSession(m.zeptoverse.siteId,'ownerA');
-  check('four distinct logical Dojos',()=>assert.equal(new Set([a,w,b,z].map(s=>r.snapshot(s).dojoId)).size,4));
+  const ownerFor=name=>['rmi','gardenia','cina'].includes(name)?'ownerB':'ownerA';
+  for(const [name,site] of Object.entries(m))check('explicit approval '+name,()=>assert.equal(r.approveSite(ownerFor(name),json(site)).status,'approved'));
+  const sessions=Object.fromEntries(Object.entries(m).map(([name,site])=>[name,r.openLocalSession(site.siteId,ownerFor(name))]));
+  const {axiom:a,workbenchq:w,rmi:b,zeptoverse:z,gather:ga,gardenia:gn,cina:ci}=sessions;
+  check('seven distinct logical Dojos',()=>assert.equal(new Set(Object.values(sessions).map(s=>r.snapshot(s).dojoId)).size,7));
+  check('all seven exact owner bindings reject opposite owner',()=>{for(const [name,site] of Object.entries(m))assert.equal(r.openLocalSession(site.siteId,ownerFor(name)==='ownerA'?'ownerB':'ownerA'),null)});
+  check('all 42 ordered wrong-site requests denied across seven Dojos',()=>{for(const [from,token] of Object.entries(sessions))for(const [to,site] of Object.entries(m))if(from!==to)assert.equal(r.dispatch(token,json(req(site,'matrix-wrong-site','proposal'))).status,'blocked')});
   check('idempotent site reapproval same owner and exact manifest',()=>assert.equal(r.approveSite('ownerA',json(m.axiom)).replayed,true));
   check('other owner cannot rebind site',()=>assert.equal(r.approveSite('ownerB',json(m.axiom)).reason,'site_already_bound'));
   check('changed manifest cannot silently rebind',()=>assert.equal(r.approveSite('ownerA',json({...m.axiom,sourceRevision:'1'.repeat(64)})).reason,'site_already_bound'));
@@ -42,10 +46,10 @@ try {
   check('malformed and oversized JSON denied',()=>{assert.equal(r.dispatch(a,'{').status,'blocked');assert.equal(r.dispatch(a,' '.repeat(65537)).status,'blocked')});
   check('invalid evidence denied',()=>assert.equal(r.dispatch(a,json(req(m.axiom,'bad-evidence','proposal',{evidence:[{kind:'fake',receiptId:'a'.repeat(64)}]}))).status,'blocked'));
   check('stale revision nonexecution',()=>{const x=r.dispatch(a,json(req(m.axiom,'stale','proposal',{sourceRevision:'b'.repeat(64)})));assert.equal(x.status,'stale');assert.equal(x.instance,null);assert.equal(x.contract.receipt.disposition,'not_executed')});
-  for(const [name,site,token] of [['workbenchq',m.workbenchq,w],['rmi',m.rmi,b],['zeptoverse',m.zeptoverse,z]])check('manual unavailable no worker '+name,()=>{
+  for(const [name,site,token] of [['workbenchq',m.workbenchq,w],['rmi',m.rmi,b],['zeptoverse',m.zeptoverse,z],['gather',m.gather,ga],['gardenia',m.gardenia,gn],['cina',m.cina,ci]])check('manual unavailable no worker '+name,()=>{
     const x=r.dispatch(token,json(req(site,'shared','proposal')));assert.equal(x.status,'unavailable');assert.equal(x.instance,null);assert.equal(x.receipt,null);assert.equal(x.contract.receipt.disposition,'not_executed');assert.equal(r.snapshot(token).instances.length,0)
   });
-  check('same request ID independent on different sites',()=>{assert.equal(r.snapshot(w).requestCount,1);assert.equal(r.snapshot(b).requestCount,1);assert.equal(r.snapshot(z).requestCount,1)});
+  check('same request ID independent on all six manual sites',()=>{for(const s of [w,b,z,ga,gn,ci])assert.equal(r.snapshot(s).requestCount,1)});
   check('status only never launches Neo',()=>{const x=r.dispatch(a,json(req(m.axiom,'status','status')));assert.equal(x.status,'available');assert.equal(x.instance,null);assert.equal(x.contract.receipt.disposition,'not_executed')});
   const q=req(m.axiom,'shared','proposal');
   const first=r.dispatch(a,json(q));
@@ -56,7 +60,8 @@ try {
   check('same scoped request ID with changed typed payload blocked',()=>assert.equal(r.dispatch(a,json(req(m.axiom,'shared','status'))).reason,'request_id_collision'));
   const q2=req(m.axiom,'second','proposal'), second=r.dispatch(a,json(q2));
   check('distinct actual task gets distinct ephemeral instance',()=>{assert.equal(second.reason,'proposal_generated');assert.notEqual(second.instance.instanceId,first.instance.instanceId);assert.equal(r.snapshot(a).proposalCount,2);assert.equal(r.snapshot(a).instances.length,2)});
-  check('foreign mutable counters untouched and no foreign instances',()=>{for(const s of [w,b,z]){assert.equal(r.snapshot(s).proposalCount,0);assert.equal(r.snapshot(s).instances.length,0)}});
+  check('foreign mutable counters untouched and no foreign instances',()=>{for(const s of [w,b,z,ga,gn,ci]){assert.equal(r.snapshot(s).proposalCount,0);assert.equal(r.snapshot(s).instances.length,0)}});
+  check('all six manual same-ID history separate from actual Axiom proposal',()=>{for(const [name,site] of Object.entries(m))if(name!=='axiom'){const x=r.dispatch(sessions[name],json(req(site,'shared','proposal')));assert.equal(x.replayed,true);assert.equal(x.instance,null);assert.equal(r.snapshot(sessions[name]).requestCount,1)}assert.equal(r.snapshot(a).instances.length,2)});
   const snap=r.snapshot(a);
   r.close();r=open(db);
   check('restart rejects stale in-process session',()=>assert.equal(r.snapshot(a),null));

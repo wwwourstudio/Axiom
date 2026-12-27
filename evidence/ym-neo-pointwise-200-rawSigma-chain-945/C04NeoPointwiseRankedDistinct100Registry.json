@@ -1,0 +1,2472 @@
+[
+  {
+    "id": "transferStep_norm_le_one",
+    "attempt": "transferStep_norm_le_one_try000",
+    "tactic": "grind [stepWeight_bounds, transferFloor_pos, Real.norm_eq_abs, Real.norm_of_nonneg, abs_of_nonneg, le_trans, le_of_lt]",
+    "modelLabel": "grind",
+    "modelScore": 4.886583053542745,
+    "attachedVerifiedPremises": [
+      "stepWeight_bounds",
+      "transferFloor_pos",
+      "Real.norm_eq_abs",
+      "Real.norm_of_nonneg",
+      "abs_of_nonneg",
+      "le_trans",
+      "le_of_lt"
+    ],
+    "goal": "theorem transferStep_norm_le_one_try000 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) (h\u03b2 : 0 \u2264 \u03b2) (x : Omega k \u00d7 Omega k) (a : TemporalSlice k) : \u2016stepWeight k \u03b2 x.1 a x.2\u2016 \u2264 (1 : \u211d)"
+  },
+  {
+    "id": "transferStep_norm_le_one",
+    "attempt": "transferStep_norm_le_one_try001",
+    "tactic": "simp [stepWeight_bounds, transferFloor_pos, Real.norm_eq_abs, Real.norm_of_nonneg, abs_of_nonneg, le_trans, le_of_lt]",
+    "modelLabel": "simp",
+    "modelScore": -1.1100978752409574,
+    "attachedVerifiedPremises": [
+      "stepWeight_bounds",
+      "transferFloor_pos",
+      "Real.norm_eq_abs",
+      "Real.norm_of_nonneg",
+      "abs_of_nonneg",
+      "le_trans",
+      "le_of_lt"
+    ],
+    "goal": "theorem transferStep_norm_le_one_try001 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) (h\u03b2 : 0 \u2264 \u03b2) (x : Omega k \u00d7 Omega k) (a : TemporalSlice k) : \u2016stepWeight k \u03b2 x.1 a x.2\u2016 \u2264 (1 : \u211d)"
+  },
+  {
+    "id": "transferStep_norm_le_one",
+    "attempt": "transferStep_norm_le_one_try002",
+    "tactic": "intros; omega",
+    "modelLabel": "intros; omega",
+    "modelScore": -1.1811055463156006,
+    "attachedVerifiedPremises": [],
+    "goal": "theorem transferStep_norm_le_one_try002 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) (h\u03b2 : 0 \u2264 \u03b2) (x : Omega k \u00d7 Omega k) (a : TemporalSlice k) : \u2016stepWeight k \u03b2 x.1 a x.2\u2016 \u2264 (1 : \u211d)"
+  },
+  {
+    "id": "transferStep_norm_le_one",
+    "attempt": "transferStep_norm_le_one_try003",
+    "tactic": "simp_all; omega",
+    "modelLabel": "simp_all; omega",
+    "modelScore": -1.1907553250584717,
+    "attachedVerifiedPremises": [],
+    "goal": "theorem transferStep_norm_le_one_try003 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) (h\u03b2 : 0 \u2264 \u03b2) (x : Omega k \u00d7 Omega k) (a : TemporalSlice k) : \u2016stepWeight k \u03b2 x.1 a x.2\u2016 \u2264 (1 : \u211d)"
+  },
+  {
+    "id": "transferStep_norm_le_one",
+    "attempt": "transferStep_norm_le_one_try004",
+    "tactic": "rfl",
+    "modelLabel": "rfl",
+    "modelScore": -1.2119601837837766,
+    "attachedVerifiedPremises": [],
+    "goal": "theorem transferStep_norm_le_one_try004 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) (h\u03b2 : 0 \u2264 \u03b2) (x : Omega k \u00d7 Omega k) (a : TemporalSlice k) : \u2016stepWeight k \u03b2 x.1 a x.2\u2016 \u2264 (1 : \u211d)"
+  },
+  {
+    "id": "transferStep_norm_le_one",
+    "attempt": "transferStep_norm_le_one_try005",
+    "tactic": "exact?",
+    "modelLabel": "exact?",
+    "modelScore": -1.2161896498274842,
+    "attachedVerifiedPremises": [],
+    "goal": "theorem transferStep_norm_le_one_try005 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) (h\u03b2 : 0 \u2264 \u03b2) (x : Omega k \u00d7 Omega k) (a : TemporalSlice k) : \u2016stepWeight k \u03b2 x.1 a x.2\u2016 \u2264 (1 : \u211d)"
+  },
+  {
+    "id": "transferStep_norm_le_one",
+    "attempt": "transferStep_norm_le_one_try006",
+    "tactic": "decide",
+    "modelLabel": "decide",
+    "modelScore": -1.2414293702207477,
+    "attachedVerifiedPremises": [],
+    "goal": "theorem transferStep_norm_le_one_try006 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) (h\u03b2 : 0 \u2264 \u03b2) (x : Omega k \u00d7 Omega k) (a : TemporalSlice k) : \u2016stepWeight k \u03b2 x.1 a x.2\u2016 \u2264 (1 : \u211d)"
+  },
+  {
+    "id": "transferStep_norm_le_one",
+    "attempt": "transferStep_norm_le_one_try007",
+    "tactic": "grind",
+    "modelLabel": "grind",
+    "modelScore": 4.886583053542745,
+    "attachedVerifiedPremises": [],
+    "goal": "theorem transferStep_norm_le_one_try007 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) (h\u03b2 : 0 \u2264 \u03b2) (x : Omega k \u00d7 Omega k) (a : TemporalSlice k) : \u2016stepWeight k \u03b2 x.1 a x.2\u2016 \u2264 (1 : \u211d)"
+  },
+  {
+    "id": "transferStep_norm_le_one",
+    "attempt": "transferStep_norm_le_one_try008",
+    "tactic": "simp",
+    "modelLabel": "simp",
+    "modelScore": -1.1100978752409574,
+    "attachedVerifiedPremises": [],
+    "goal": "theorem transferStep_norm_le_one_try008 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) (h\u03b2 : 0 \u2264 \u03b2) (x : Omega k \u00d7 Omega k) (a : TemporalSlice k) : \u2016stepWeight k \u03b2 x.1 a x.2\u2016 \u2264 (1 : \u211d)"
+  },
+  {
+    "id": "transferStep_norm_le_one",
+    "attempt": "transferStep_norm_le_one_try009",
+    "tactic": "grind [stepWeight_bounds]",
+    "modelLabel": "grind",
+    "modelScore": 4.886583053542745,
+    "attachedVerifiedPremises": [
+      "stepWeight_bounds"
+    ],
+    "goal": "theorem transferStep_norm_le_one_try009 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) (h\u03b2 : 0 \u2264 \u03b2) (x : Omega k \u00d7 Omega k) (a : TemporalSlice k) : \u2016stepWeight k \u03b2 x.1 a x.2\u2016 \u2264 (1 : \u211d)"
+  },
+  {
+    "id": "transferStep_norm_le_one",
+    "attempt": "transferStep_norm_le_one_try010",
+    "tactic": "simp [stepWeight_bounds]",
+    "modelLabel": "simp",
+    "modelScore": -1.1100978752409574,
+    "attachedVerifiedPremises": [
+      "stepWeight_bounds"
+    ],
+    "goal": "theorem transferStep_norm_le_one_try010 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) (h\u03b2 : 0 \u2264 \u03b2) (x : Omega k \u00d7 Omega k) (a : TemporalSlice k) : \u2016stepWeight k \u03b2 x.1 a x.2\u2016 \u2264 (1 : \u211d)"
+  },
+  {
+    "id": "transferStep_norm_le_one",
+    "attempt": "transferStep_norm_le_one_try011",
+    "tactic": "grind [transferFloor_pos]",
+    "modelLabel": "grind",
+    "modelScore": 4.886583053542745,
+    "attachedVerifiedPremises": [
+      "transferFloor_pos"
+    ],
+    "goal": "theorem transferStep_norm_le_one_try011 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) (h\u03b2 : 0 \u2264 \u03b2) (x : Omega k \u00d7 Omega k) (a : TemporalSlice k) : \u2016stepWeight k \u03b2 x.1 a x.2\u2016 \u2264 (1 : \u211d)"
+  },
+  {
+    "id": "transferStep_norm_le_one",
+    "attempt": "transferStep_norm_le_one_try012",
+    "tactic": "simp [transferFloor_pos]",
+    "modelLabel": "simp",
+    "modelScore": -1.1100978752409574,
+    "attachedVerifiedPremises": [
+      "transferFloor_pos"
+    ],
+    "goal": "theorem transferStep_norm_le_one_try012 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) (h\u03b2 : 0 \u2264 \u03b2) (x : Omega k \u00d7 Omega k) (a : TemporalSlice k) : \u2016stepWeight k \u03b2 x.1 a x.2\u2016 \u2264 (1 : \u211d)"
+  },
+  {
+    "id": "transferStep_norm_le_one",
+    "attempt": "transferStep_norm_le_one_try013",
+    "tactic": "grind [Real.norm_eq_abs]",
+    "modelLabel": "grind",
+    "modelScore": 4.886583053542745,
+    "attachedVerifiedPremises": [
+      "Real.norm_eq_abs"
+    ],
+    "goal": "theorem transferStep_norm_le_one_try013 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) (h\u03b2 : 0 \u2264 \u03b2) (x : Omega k \u00d7 Omega k) (a : TemporalSlice k) : \u2016stepWeight k \u03b2 x.1 a x.2\u2016 \u2264 (1 : \u211d)"
+  },
+  {
+    "id": "transferStep_norm_le_one",
+    "attempt": "transferStep_norm_le_one_try014",
+    "tactic": "simp [Real.norm_eq_abs]",
+    "modelLabel": "simp",
+    "modelScore": -1.1100978752409574,
+    "attachedVerifiedPremises": [
+      "Real.norm_eq_abs"
+    ],
+    "goal": "theorem transferStep_norm_le_one_try014 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) (h\u03b2 : 0 \u2264 \u03b2) (x : Omega k \u00d7 Omega k) (a : TemporalSlice k) : \u2016stepWeight k \u03b2 x.1 a x.2\u2016 \u2264 (1 : \u211d)"
+  },
+  {
+    "id": "transferStep_norm_le_one",
+    "attempt": "transferStep_norm_le_one_try015",
+    "tactic": "grind [Real.norm_of_nonneg]",
+    "modelLabel": "grind",
+    "modelScore": 4.886583053542745,
+    "attachedVerifiedPremises": [
+      "Real.norm_of_nonneg"
+    ],
+    "goal": "theorem transferStep_norm_le_one_try015 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) (h\u03b2 : 0 \u2264 \u03b2) (x : Omega k \u00d7 Omega k) (a : TemporalSlice k) : \u2016stepWeight k \u03b2 x.1 a x.2\u2016 \u2264 (1 : \u211d)"
+  },
+  {
+    "id": "transferStep_norm_le_one",
+    "attempt": "transferStep_norm_le_one_try016",
+    "tactic": "simp [Real.norm_of_nonneg]",
+    "modelLabel": "simp",
+    "modelScore": -1.1100978752409574,
+    "attachedVerifiedPremises": [
+      "Real.norm_of_nonneg"
+    ],
+    "goal": "theorem transferStep_norm_le_one_try016 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) (h\u03b2 : 0 \u2264 \u03b2) (x : Omega k \u00d7 Omega k) (a : TemporalSlice k) : \u2016stepWeight k \u03b2 x.1 a x.2\u2016 \u2264 (1 : \u211d)"
+  },
+  {
+    "id": "transferStep_norm_le_one",
+    "attempt": "transferStep_norm_le_one_try017",
+    "tactic": "grind [abs_of_nonneg]",
+    "modelLabel": "grind",
+    "modelScore": 4.886583053542745,
+    "attachedVerifiedPremises": [
+      "abs_of_nonneg"
+    ],
+    "goal": "theorem transferStep_norm_le_one_try017 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) (h\u03b2 : 0 \u2264 \u03b2) (x : Omega k \u00d7 Omega k) (a : TemporalSlice k) : \u2016stepWeight k \u03b2 x.1 a x.2\u2016 \u2264 (1 : \u211d)"
+  },
+  {
+    "id": "transferStep_norm_le_one",
+    "attempt": "transferStep_norm_le_one_try018",
+    "tactic": "simp [abs_of_nonneg]",
+    "modelLabel": "simp",
+    "modelScore": -1.1100978752409574,
+    "attachedVerifiedPremises": [
+      "abs_of_nonneg"
+    ],
+    "goal": "theorem transferStep_norm_le_one_try018 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) (h\u03b2 : 0 \u2264 \u03b2) (x : Omega k \u00d7 Omega k) (a : TemporalSlice k) : \u2016stepWeight k \u03b2 x.1 a x.2\u2016 \u2264 (1 : \u211d)"
+  },
+  {
+    "id": "transferStep_norm_le_one",
+    "attempt": "transferStep_norm_le_one_try019",
+    "tactic": "grind [le_trans]",
+    "modelLabel": "grind",
+    "modelScore": 4.886583053542745,
+    "attachedVerifiedPremises": [
+      "le_trans"
+    ],
+    "goal": "theorem transferStep_norm_le_one_try019 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) (h\u03b2 : 0 \u2264 \u03b2) (x : Omega k \u00d7 Omega k) (a : TemporalSlice k) : \u2016stepWeight k \u03b2 x.1 a x.2\u2016 \u2264 (1 : \u211d)"
+  },
+  {
+    "id": "transferStep_norm_le_one",
+    "attempt": "transferStep_norm_le_one_try020",
+    "tactic": "simp [le_trans]",
+    "modelLabel": "simp",
+    "modelScore": -1.1100978752409574,
+    "attachedVerifiedPremises": [
+      "le_trans"
+    ],
+    "goal": "theorem transferStep_norm_le_one_try020 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) (h\u03b2 : 0 \u2264 \u03b2) (x : Omega k \u00d7 Omega k) (a : TemporalSlice k) : \u2016stepWeight k \u03b2 x.1 a x.2\u2016 \u2264 (1 : \u211d)"
+  },
+  {
+    "id": "transferStep_norm_le_one",
+    "attempt": "transferStep_norm_le_one_try021",
+    "tactic": "grind [le_of_lt]",
+    "modelLabel": "grind",
+    "modelScore": 4.886583053542745,
+    "attachedVerifiedPremises": [
+      "le_of_lt"
+    ],
+    "goal": "theorem transferStep_norm_le_one_try021 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) (h\u03b2 : 0 \u2264 \u03b2) (x : Omega k \u00d7 Omega k) (a : TemporalSlice k) : \u2016stepWeight k \u03b2 x.1 a x.2\u2016 \u2264 (1 : \u211d)"
+  },
+  {
+    "id": "transferStep_norm_le_one",
+    "attempt": "transferStep_norm_le_one_try022",
+    "tactic": "simp [le_of_lt]",
+    "modelLabel": "simp",
+    "modelScore": -1.1100978752409574,
+    "attachedVerifiedPremises": [
+      "le_of_lt"
+    ],
+    "goal": "theorem transferStep_norm_le_one_try022 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) (h\u03b2 : 0 \u2264 \u03b2) (x : Omega k \u00d7 Omega k) (a : TemporalSlice k) : \u2016stepWeight k \u03b2 x.1 a x.2\u2016 \u2264 (1 : \u211d)"
+  },
+  {
+    "id": "transferStep_norm_le_one",
+    "attempt": "transferStep_norm_le_one_try023",
+    "tactic": "grind [stepWeight_bounds, transferFloor_pos]",
+    "modelLabel": "grind",
+    "modelScore": 4.886583053542745,
+    "attachedVerifiedPremises": [
+      "stepWeight_bounds",
+      "transferFloor_pos"
+    ],
+    "goal": "theorem transferStep_norm_le_one_try023 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) (h\u03b2 : 0 \u2264 \u03b2) (x : Omega k \u00d7 Omega k) (a : TemporalSlice k) : \u2016stepWeight k \u03b2 x.1 a x.2\u2016 \u2264 (1 : \u211d)"
+  },
+  {
+    "id": "transferStep_norm_le_one",
+    "attempt": "transferStep_norm_le_one_try024",
+    "tactic": "simp [stepWeight_bounds, transferFloor_pos]",
+    "modelLabel": "simp",
+    "modelScore": -1.1100978752409574,
+    "attachedVerifiedPremises": [
+      "stepWeight_bounds",
+      "transferFloor_pos"
+    ],
+    "goal": "theorem transferStep_norm_le_one_try024 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) (h\u03b2 : 0 \u2264 \u03b2) (x : Omega k \u00d7 Omega k) (a : TemporalSlice k) : \u2016stepWeight k \u03b2 x.1 a x.2\u2016 \u2264 (1 : \u211d)"
+  },
+  {
+    "id": "transferStep_norm_le_one",
+    "attempt": "transferStep_norm_le_one_try025",
+    "tactic": "grind [stepWeight_bounds, Real.norm_eq_abs]",
+    "modelLabel": "grind",
+    "modelScore": 4.886583053542745,
+    "attachedVerifiedPremises": [
+      "stepWeight_bounds",
+      "Real.norm_eq_abs"
+    ],
+    "goal": "theorem transferStep_norm_le_one_try025 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) (h\u03b2 : 0 \u2264 \u03b2) (x : Omega k \u00d7 Omega k) (a : TemporalSlice k) : \u2016stepWeight k \u03b2 x.1 a x.2\u2016 \u2264 (1 : \u211d)"
+  },
+  {
+    "id": "transferStep_norm_le_one",
+    "attempt": "transferStep_norm_le_one_try026",
+    "tactic": "simp [stepWeight_bounds, Real.norm_eq_abs]",
+    "modelLabel": "simp",
+    "modelScore": -1.1100978752409574,
+    "attachedVerifiedPremises": [
+      "stepWeight_bounds",
+      "Real.norm_eq_abs"
+    ],
+    "goal": "theorem transferStep_norm_le_one_try026 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) (h\u03b2 : 0 \u2264 \u03b2) (x : Omega k \u00d7 Omega k) (a : TemporalSlice k) : \u2016stepWeight k \u03b2 x.1 a x.2\u2016 \u2264 (1 : \u211d)"
+  },
+  {
+    "id": "transferStep_norm_le_one",
+    "attempt": "transferStep_norm_le_one_try027",
+    "tactic": "grind [stepWeight_bounds, Real.norm_of_nonneg]",
+    "modelLabel": "grind",
+    "modelScore": 4.886583053542745,
+    "attachedVerifiedPremises": [
+      "stepWeight_bounds",
+      "Real.norm_of_nonneg"
+    ],
+    "goal": "theorem transferStep_norm_le_one_try027 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) (h\u03b2 : 0 \u2264 \u03b2) (x : Omega k \u00d7 Omega k) (a : TemporalSlice k) : \u2016stepWeight k \u03b2 x.1 a x.2\u2016 \u2264 (1 : \u211d)"
+  },
+  {
+    "id": "transferStep_norm_le_one",
+    "attempt": "transferStep_norm_le_one_try028",
+    "tactic": "simp [stepWeight_bounds, Real.norm_of_nonneg]",
+    "modelLabel": "simp",
+    "modelScore": -1.1100978752409574,
+    "attachedVerifiedPremises": [
+      "stepWeight_bounds",
+      "Real.norm_of_nonneg"
+    ],
+    "goal": "theorem transferStep_norm_le_one_try028 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) (h\u03b2 : 0 \u2264 \u03b2) (x : Omega k \u00d7 Omega k) (a : TemporalSlice k) : \u2016stepWeight k \u03b2 x.1 a x.2\u2016 \u2264 (1 : \u211d)"
+  },
+  {
+    "id": "transferStep_norm_le_one",
+    "attempt": "transferStep_norm_le_one_try029",
+    "tactic": "grind [stepWeight_bounds, abs_of_nonneg]",
+    "modelLabel": "grind",
+    "modelScore": 4.886583053542745,
+    "attachedVerifiedPremises": [
+      "stepWeight_bounds",
+      "abs_of_nonneg"
+    ],
+    "goal": "theorem transferStep_norm_le_one_try029 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) (h\u03b2 : 0 \u2264 \u03b2) (x : Omega k \u00d7 Omega k) (a : TemporalSlice k) : \u2016stepWeight k \u03b2 x.1 a x.2\u2016 \u2264 (1 : \u211d)"
+  },
+  {
+    "id": "transferStep_norm_le_one",
+    "attempt": "transferStep_norm_le_one_try030",
+    "tactic": "simp [stepWeight_bounds, abs_of_nonneg]",
+    "modelLabel": "simp",
+    "modelScore": -1.1100978752409574,
+    "attachedVerifiedPremises": [
+      "stepWeight_bounds",
+      "abs_of_nonneg"
+    ],
+    "goal": "theorem transferStep_norm_le_one_try030 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) (h\u03b2 : 0 \u2264 \u03b2) (x : Omega k \u00d7 Omega k) (a : TemporalSlice k) : \u2016stepWeight k \u03b2 x.1 a x.2\u2016 \u2264 (1 : \u211d)"
+  },
+  {
+    "id": "transferStep_norm_le_one",
+    "attempt": "transferStep_norm_le_one_try031",
+    "tactic": "grind [stepWeight_bounds, le_trans]",
+    "modelLabel": "grind",
+    "modelScore": 4.886583053542745,
+    "attachedVerifiedPremises": [
+      "stepWeight_bounds",
+      "le_trans"
+    ],
+    "goal": "theorem transferStep_norm_le_one_try031 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) (h\u03b2 : 0 \u2264 \u03b2) (x : Omega k \u00d7 Omega k) (a : TemporalSlice k) : \u2016stepWeight k \u03b2 x.1 a x.2\u2016 \u2264 (1 : \u211d)"
+  },
+  {
+    "id": "transferStep_norm_le_one",
+    "attempt": "transferStep_norm_le_one_try032",
+    "tactic": "simp [stepWeight_bounds, le_trans]",
+    "modelLabel": "simp",
+    "modelScore": -1.1100978752409574,
+    "attachedVerifiedPremises": [
+      "stepWeight_bounds",
+      "le_trans"
+    ],
+    "goal": "theorem transferStep_norm_le_one_try032 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) (h\u03b2 : 0 \u2264 \u03b2) (x : Omega k \u00d7 Omega k) (a : TemporalSlice k) : \u2016stepWeight k \u03b2 x.1 a x.2\u2016 \u2264 (1 : \u211d)"
+  },
+  {
+    "id": "transferStep_norm_le_one",
+    "attempt": "transferStep_norm_le_one_try033",
+    "tactic": "grind [stepWeight_bounds, le_of_lt]",
+    "modelLabel": "grind",
+    "modelScore": 4.886583053542745,
+    "attachedVerifiedPremises": [
+      "stepWeight_bounds",
+      "le_of_lt"
+    ],
+    "goal": "theorem transferStep_norm_le_one_try033 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) (h\u03b2 : 0 \u2264 \u03b2) (x : Omega k \u00d7 Omega k) (a : TemporalSlice k) : \u2016stepWeight k \u03b2 x.1 a x.2\u2016 \u2264 (1 : \u211d)"
+  },
+  {
+    "id": "transferStep_norm_le_one",
+    "attempt": "transferStep_norm_le_one_try034",
+    "tactic": "simp [stepWeight_bounds, le_of_lt]",
+    "modelLabel": "simp",
+    "modelScore": -1.1100978752409574,
+    "attachedVerifiedPremises": [
+      "stepWeight_bounds",
+      "le_of_lt"
+    ],
+    "goal": "theorem transferStep_norm_le_one_try034 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) (h\u03b2 : 0 \u2264 \u03b2) (x : Omega k \u00d7 Omega k) (a : TemporalSlice k) : \u2016stepWeight k \u03b2 x.1 a x.2\u2016 \u2264 (1 : \u211d)"
+  },
+  {
+    "id": "transferStep_norm_le_one",
+    "attempt": "transferStep_norm_le_one_try035",
+    "tactic": "grind [transferFloor_pos, Real.norm_eq_abs]",
+    "modelLabel": "grind",
+    "modelScore": 4.886583053542745,
+    "attachedVerifiedPremises": [
+      "transferFloor_pos",
+      "Real.norm_eq_abs"
+    ],
+    "goal": "theorem transferStep_norm_le_one_try035 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) (h\u03b2 : 0 \u2264 \u03b2) (x : Omega k \u00d7 Omega k) (a : TemporalSlice k) : \u2016stepWeight k \u03b2 x.1 a x.2\u2016 \u2264 (1 : \u211d)"
+  },
+  {
+    "id": "transferStep_norm_le_one",
+    "attempt": "transferStep_norm_le_one_try036",
+    "tactic": "simp [transferFloor_pos, Real.norm_eq_abs]",
+    "modelLabel": "simp",
+    "modelScore": -1.1100978752409574,
+    "attachedVerifiedPremises": [
+      "transferFloor_pos",
+      "Real.norm_eq_abs"
+    ],
+    "goal": "theorem transferStep_norm_le_one_try036 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) (h\u03b2 : 0 \u2264 \u03b2) (x : Omega k \u00d7 Omega k) (a : TemporalSlice k) : \u2016stepWeight k \u03b2 x.1 a x.2\u2016 \u2264 (1 : \u211d)"
+  },
+  {
+    "id": "transferStep_norm_le_one",
+    "attempt": "transferStep_norm_le_one_try037",
+    "tactic": "grind [transferFloor_pos, Real.norm_of_nonneg]",
+    "modelLabel": "grind",
+    "modelScore": 4.886583053542745,
+    "attachedVerifiedPremises": [
+      "transferFloor_pos",
+      "Real.norm_of_nonneg"
+    ],
+    "goal": "theorem transferStep_norm_le_one_try037 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) (h\u03b2 : 0 \u2264 \u03b2) (x : Omega k \u00d7 Omega k) (a : TemporalSlice k) : \u2016stepWeight k \u03b2 x.1 a x.2\u2016 \u2264 (1 : \u211d)"
+  },
+  {
+    "id": "transferStep_norm_le_one",
+    "attempt": "transferStep_norm_le_one_try038",
+    "tactic": "simp [transferFloor_pos, Real.norm_of_nonneg]",
+    "modelLabel": "simp",
+    "modelScore": -1.1100978752409574,
+    "attachedVerifiedPremises": [
+      "transferFloor_pos",
+      "Real.norm_of_nonneg"
+    ],
+    "goal": "theorem transferStep_norm_le_one_try038 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) (h\u03b2 : 0 \u2264 \u03b2) (x : Omega k \u00d7 Omega k) (a : TemporalSlice k) : \u2016stepWeight k \u03b2 x.1 a x.2\u2016 \u2264 (1 : \u211d)"
+  },
+  {
+    "id": "transferStep_norm_le_one",
+    "attempt": "transferStep_norm_le_one_try039",
+    "tactic": "grind [transferFloor_pos, abs_of_nonneg]",
+    "modelLabel": "grind",
+    "modelScore": 4.886583053542745,
+    "attachedVerifiedPremises": [
+      "transferFloor_pos",
+      "abs_of_nonneg"
+    ],
+    "goal": "theorem transferStep_norm_le_one_try039 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) (h\u03b2 : 0 \u2264 \u03b2) (x : Omega k \u00d7 Omega k) (a : TemporalSlice k) : \u2016stepWeight k \u03b2 x.1 a x.2\u2016 \u2264 (1 : \u211d)"
+  },
+  {
+    "id": "transferStep_norm_le_one",
+    "attempt": "transferStep_norm_le_one_try040",
+    "tactic": "simp [transferFloor_pos, abs_of_nonneg]",
+    "modelLabel": "simp",
+    "modelScore": -1.1100978752409574,
+    "attachedVerifiedPremises": [
+      "transferFloor_pos",
+      "abs_of_nonneg"
+    ],
+    "goal": "theorem transferStep_norm_le_one_try040 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) (h\u03b2 : 0 \u2264 \u03b2) (x : Omega k \u00d7 Omega k) (a : TemporalSlice k) : \u2016stepWeight k \u03b2 x.1 a x.2\u2016 \u2264 (1 : \u211d)"
+  },
+  {
+    "id": "transferStep_norm_le_one",
+    "attempt": "transferStep_norm_le_one_try041",
+    "tactic": "grind [transferFloor_pos, le_trans]",
+    "modelLabel": "grind",
+    "modelScore": 4.886583053542745,
+    "attachedVerifiedPremises": [
+      "transferFloor_pos",
+      "le_trans"
+    ],
+    "goal": "theorem transferStep_norm_le_one_try041 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) (h\u03b2 : 0 \u2264 \u03b2) (x : Omega k \u00d7 Omega k) (a : TemporalSlice k) : \u2016stepWeight k \u03b2 x.1 a x.2\u2016 \u2264 (1 : \u211d)"
+  },
+  {
+    "id": "transferStep_norm_le_one",
+    "attempt": "transferStep_norm_le_one_try042",
+    "tactic": "simp [transferFloor_pos, le_trans]",
+    "modelLabel": "simp",
+    "modelScore": -1.1100978752409574,
+    "attachedVerifiedPremises": [
+      "transferFloor_pos",
+      "le_trans"
+    ],
+    "goal": "theorem transferStep_norm_le_one_try042 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) (h\u03b2 : 0 \u2264 \u03b2) (x : Omega k \u00d7 Omega k) (a : TemporalSlice k) : \u2016stepWeight k \u03b2 x.1 a x.2\u2016 \u2264 (1 : \u211d)"
+  },
+  {
+    "id": "transferStep_norm_le_one",
+    "attempt": "transferStep_norm_le_one_try043",
+    "tactic": "grind [transferFloor_pos, le_of_lt]",
+    "modelLabel": "grind",
+    "modelScore": 4.886583053542745,
+    "attachedVerifiedPremises": [
+      "transferFloor_pos",
+      "le_of_lt"
+    ],
+    "goal": "theorem transferStep_norm_le_one_try043 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) (h\u03b2 : 0 \u2264 \u03b2) (x : Omega k \u00d7 Omega k) (a : TemporalSlice k) : \u2016stepWeight k \u03b2 x.1 a x.2\u2016 \u2264 (1 : \u211d)"
+  },
+  {
+    "id": "transferStep_norm_le_one",
+    "attempt": "transferStep_norm_le_one_try044",
+    "tactic": "simp [transferFloor_pos, le_of_lt]",
+    "modelLabel": "simp",
+    "modelScore": -1.1100978752409574,
+    "attachedVerifiedPremises": [
+      "transferFloor_pos",
+      "le_of_lt"
+    ],
+    "goal": "theorem transferStep_norm_le_one_try044 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) (h\u03b2 : 0 \u2264 \u03b2) (x : Omega k \u00d7 Omega k) (a : TemporalSlice k) : \u2016stepWeight k \u03b2 x.1 a x.2\u2016 \u2264 (1 : \u211d)"
+  },
+  {
+    "id": "transferStep_norm_le_one",
+    "attempt": "transferStep_norm_le_one_try045",
+    "tactic": "grind [Real.norm_eq_abs, Real.norm_of_nonneg]",
+    "modelLabel": "grind",
+    "modelScore": 4.886583053542745,
+    "attachedVerifiedPremises": [
+      "Real.norm_eq_abs",
+      "Real.norm_of_nonneg"
+    ],
+    "goal": "theorem transferStep_norm_le_one_try045 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) (h\u03b2 : 0 \u2264 \u03b2) (x : Omega k \u00d7 Omega k) (a : TemporalSlice k) : \u2016stepWeight k \u03b2 x.1 a x.2\u2016 \u2264 (1 : \u211d)"
+  },
+  {
+    "id": "transferStep_norm_le_one",
+    "attempt": "transferStep_norm_le_one_try046",
+    "tactic": "simp [Real.norm_eq_abs, Real.norm_of_nonneg]",
+    "modelLabel": "simp",
+    "modelScore": -1.1100978752409574,
+    "attachedVerifiedPremises": [
+      "Real.norm_eq_abs",
+      "Real.norm_of_nonneg"
+    ],
+    "goal": "theorem transferStep_norm_le_one_try046 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) (h\u03b2 : 0 \u2264 \u03b2) (x : Omega k \u00d7 Omega k) (a : TemporalSlice k) : \u2016stepWeight k \u03b2 x.1 a x.2\u2016 \u2264 (1 : \u211d)"
+  },
+  {
+    "id": "transferStep_norm_le_one",
+    "attempt": "transferStep_norm_le_one_try047",
+    "tactic": "grind [Real.norm_eq_abs, abs_of_nonneg]",
+    "modelLabel": "grind",
+    "modelScore": 4.886583053542745,
+    "attachedVerifiedPremises": [
+      "Real.norm_eq_abs",
+      "abs_of_nonneg"
+    ],
+    "goal": "theorem transferStep_norm_le_one_try047 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) (h\u03b2 : 0 \u2264 \u03b2) (x : Omega k \u00d7 Omega k) (a : TemporalSlice k) : \u2016stepWeight k \u03b2 x.1 a x.2\u2016 \u2264 (1 : \u211d)"
+  },
+  {
+    "id": "transferStep_norm_le_one",
+    "attempt": "transferStep_norm_le_one_try048",
+    "tactic": "simp [Real.norm_eq_abs, abs_of_nonneg]",
+    "modelLabel": "simp",
+    "modelScore": -1.1100978752409574,
+    "attachedVerifiedPremises": [
+      "Real.norm_eq_abs",
+      "abs_of_nonneg"
+    ],
+    "goal": "theorem transferStep_norm_le_one_try048 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) (h\u03b2 : 0 \u2264 \u03b2) (x : Omega k \u00d7 Omega k) (a : TemporalSlice k) : \u2016stepWeight k \u03b2 x.1 a x.2\u2016 \u2264 (1 : \u211d)"
+  },
+  {
+    "id": "transferStep_norm_le_one",
+    "attempt": "transferStep_norm_le_one_try049",
+    "tactic": "grind [Real.norm_eq_abs, le_trans]",
+    "modelLabel": "grind",
+    "modelScore": 4.886583053542745,
+    "attachedVerifiedPremises": [
+      "Real.norm_eq_abs",
+      "le_trans"
+    ],
+    "goal": "theorem transferStep_norm_le_one_try049 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) (h\u03b2 : 0 \u2264 \u03b2) (x : Omega k \u00d7 Omega k) (a : TemporalSlice k) : \u2016stepWeight k \u03b2 x.1 a x.2\u2016 \u2264 (1 : \u211d)"
+  },
+  {
+    "id": "transferStep_norm_le_one",
+    "attempt": "transferStep_norm_le_one_try050",
+    "tactic": "simp [Real.norm_eq_abs, le_trans]",
+    "modelLabel": "simp",
+    "modelScore": -1.1100978752409574,
+    "attachedVerifiedPremises": [
+      "Real.norm_eq_abs",
+      "le_trans"
+    ],
+    "goal": "theorem transferStep_norm_le_one_try050 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) (h\u03b2 : 0 \u2264 \u03b2) (x : Omega k \u00d7 Omega k) (a : TemporalSlice k) : \u2016stepWeight k \u03b2 x.1 a x.2\u2016 \u2264 (1 : \u211d)"
+  },
+  {
+    "id": "transferStep_norm_le_one",
+    "attempt": "transferStep_norm_le_one_try051",
+    "tactic": "grind [Real.norm_eq_abs, le_of_lt]",
+    "modelLabel": "grind",
+    "modelScore": 4.886583053542745,
+    "attachedVerifiedPremises": [
+      "Real.norm_eq_abs",
+      "le_of_lt"
+    ],
+    "goal": "theorem transferStep_norm_le_one_try051 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) (h\u03b2 : 0 \u2264 \u03b2) (x : Omega k \u00d7 Omega k) (a : TemporalSlice k) : \u2016stepWeight k \u03b2 x.1 a x.2\u2016 \u2264 (1 : \u211d)"
+  },
+  {
+    "id": "transferStep_norm_le_one",
+    "attempt": "transferStep_norm_le_one_try052",
+    "tactic": "simp [Real.norm_eq_abs, le_of_lt]",
+    "modelLabel": "simp",
+    "modelScore": -1.1100978752409574,
+    "attachedVerifiedPremises": [
+      "Real.norm_eq_abs",
+      "le_of_lt"
+    ],
+    "goal": "theorem transferStep_norm_le_one_try052 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) (h\u03b2 : 0 \u2264 \u03b2) (x : Omega k \u00d7 Omega k) (a : TemporalSlice k) : \u2016stepWeight k \u03b2 x.1 a x.2\u2016 \u2264 (1 : \u211d)"
+  },
+  {
+    "id": "transferStep_norm_le_one",
+    "attempt": "transferStep_norm_le_one_try053",
+    "tactic": "grind [Real.norm_of_nonneg, abs_of_nonneg]",
+    "modelLabel": "grind",
+    "modelScore": 4.886583053542745,
+    "attachedVerifiedPremises": [
+      "Real.norm_of_nonneg",
+      "abs_of_nonneg"
+    ],
+    "goal": "theorem transferStep_norm_le_one_try053 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) (h\u03b2 : 0 \u2264 \u03b2) (x : Omega k \u00d7 Omega k) (a : TemporalSlice k) : \u2016stepWeight k \u03b2 x.1 a x.2\u2016 \u2264 (1 : \u211d)"
+  },
+  {
+    "id": "transferStep_norm_le_one",
+    "attempt": "transferStep_norm_le_one_try054",
+    "tactic": "simp [Real.norm_of_nonneg, abs_of_nonneg]",
+    "modelLabel": "simp",
+    "modelScore": -1.1100978752409574,
+    "attachedVerifiedPremises": [
+      "Real.norm_of_nonneg",
+      "abs_of_nonneg"
+    ],
+    "goal": "theorem transferStep_norm_le_one_try054 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) (h\u03b2 : 0 \u2264 \u03b2) (x : Omega k \u00d7 Omega k) (a : TemporalSlice k) : \u2016stepWeight k \u03b2 x.1 a x.2\u2016 \u2264 (1 : \u211d)"
+  },
+  {
+    "id": "transferStep_norm_le_one",
+    "attempt": "transferStep_norm_le_one_try055",
+    "tactic": "grind [Real.norm_of_nonneg, le_trans]",
+    "modelLabel": "grind",
+    "modelScore": 4.886583053542745,
+    "attachedVerifiedPremises": [
+      "Real.norm_of_nonneg",
+      "le_trans"
+    ],
+    "goal": "theorem transferStep_norm_le_one_try055 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) (h\u03b2 : 0 \u2264 \u03b2) (x : Omega k \u00d7 Omega k) (a : TemporalSlice k) : \u2016stepWeight k \u03b2 x.1 a x.2\u2016 \u2264 (1 : \u211d)"
+  },
+  {
+    "id": "transferStep_norm_le_one",
+    "attempt": "transferStep_norm_le_one_try056",
+    "tactic": "simp [Real.norm_of_nonneg, le_trans]",
+    "modelLabel": "simp",
+    "modelScore": -1.1100978752409574,
+    "attachedVerifiedPremises": [
+      "Real.norm_of_nonneg",
+      "le_trans"
+    ],
+    "goal": "theorem transferStep_norm_le_one_try056 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) (h\u03b2 : 0 \u2264 \u03b2) (x : Omega k \u00d7 Omega k) (a : TemporalSlice k) : \u2016stepWeight k \u03b2 x.1 a x.2\u2016 \u2264 (1 : \u211d)"
+  },
+  {
+    "id": "transferStep_norm_le_one",
+    "attempt": "transferStep_norm_le_one_try057",
+    "tactic": "grind [Real.norm_of_nonneg, le_of_lt]",
+    "modelLabel": "grind",
+    "modelScore": 4.886583053542745,
+    "attachedVerifiedPremises": [
+      "Real.norm_of_nonneg",
+      "le_of_lt"
+    ],
+    "goal": "theorem transferStep_norm_le_one_try057 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) (h\u03b2 : 0 \u2264 \u03b2) (x : Omega k \u00d7 Omega k) (a : TemporalSlice k) : \u2016stepWeight k \u03b2 x.1 a x.2\u2016 \u2264 (1 : \u211d)"
+  },
+  {
+    "id": "transferStep_norm_le_one",
+    "attempt": "transferStep_norm_le_one_try058",
+    "tactic": "simp [Real.norm_of_nonneg, le_of_lt]",
+    "modelLabel": "simp",
+    "modelScore": -1.1100978752409574,
+    "attachedVerifiedPremises": [
+      "Real.norm_of_nonneg",
+      "le_of_lt"
+    ],
+    "goal": "theorem transferStep_norm_le_one_try058 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) (h\u03b2 : 0 \u2264 \u03b2) (x : Omega k \u00d7 Omega k) (a : TemporalSlice k) : \u2016stepWeight k \u03b2 x.1 a x.2\u2016 \u2264 (1 : \u211d)"
+  },
+  {
+    "id": "transferStep_norm_le_one",
+    "attempt": "transferStep_norm_le_one_try059",
+    "tactic": "grind [abs_of_nonneg, le_trans]",
+    "modelLabel": "grind",
+    "modelScore": 4.886583053542745,
+    "attachedVerifiedPremises": [
+      "abs_of_nonneg",
+      "le_trans"
+    ],
+    "goal": "theorem transferStep_norm_le_one_try059 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) (h\u03b2 : 0 \u2264 \u03b2) (x : Omega k \u00d7 Omega k) (a : TemporalSlice k) : \u2016stepWeight k \u03b2 x.1 a x.2\u2016 \u2264 (1 : \u211d)"
+  },
+  {
+    "id": "transferStep_norm_le_one",
+    "attempt": "transferStep_norm_le_one_try060",
+    "tactic": "simp [abs_of_nonneg, le_trans]",
+    "modelLabel": "simp",
+    "modelScore": -1.1100978752409574,
+    "attachedVerifiedPremises": [
+      "abs_of_nonneg",
+      "le_trans"
+    ],
+    "goal": "theorem transferStep_norm_le_one_try060 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) (h\u03b2 : 0 \u2264 \u03b2) (x : Omega k \u00d7 Omega k) (a : TemporalSlice k) : \u2016stepWeight k \u03b2 x.1 a x.2\u2016 \u2264 (1 : \u211d)"
+  },
+  {
+    "id": "transferStep_norm_le_one",
+    "attempt": "transferStep_norm_le_one_try061",
+    "tactic": "grind [abs_of_nonneg, le_of_lt]",
+    "modelLabel": "grind",
+    "modelScore": 4.886583053542745,
+    "attachedVerifiedPremises": [
+      "abs_of_nonneg",
+      "le_of_lt"
+    ],
+    "goal": "theorem transferStep_norm_le_one_try061 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) (h\u03b2 : 0 \u2264 \u03b2) (x : Omega k \u00d7 Omega k) (a : TemporalSlice k) : \u2016stepWeight k \u03b2 x.1 a x.2\u2016 \u2264 (1 : \u211d)"
+  },
+  {
+    "id": "transferStep_norm_le_one",
+    "attempt": "transferStep_norm_le_one_try062",
+    "tactic": "simp [abs_of_nonneg, le_of_lt]",
+    "modelLabel": "simp",
+    "modelScore": -1.1100978752409574,
+    "attachedVerifiedPremises": [
+      "abs_of_nonneg",
+      "le_of_lt"
+    ],
+    "goal": "theorem transferStep_norm_le_one_try062 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) (h\u03b2 : 0 \u2264 \u03b2) (x : Omega k \u00d7 Omega k) (a : TemporalSlice k) : \u2016stepWeight k \u03b2 x.1 a x.2\u2016 \u2264 (1 : \u211d)"
+  },
+  {
+    "id": "transferStep_norm_le_one",
+    "attempt": "transferStep_norm_le_one_try063",
+    "tactic": "grind [le_trans, le_of_lt]",
+    "modelLabel": "grind",
+    "modelScore": 4.886583053542745,
+    "attachedVerifiedPremises": [
+      "le_trans",
+      "le_of_lt"
+    ],
+    "goal": "theorem transferStep_norm_le_one_try063 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) (h\u03b2 : 0 \u2264 \u03b2) (x : Omega k \u00d7 Omega k) (a : TemporalSlice k) : \u2016stepWeight k \u03b2 x.1 a x.2\u2016 \u2264 (1 : \u211d)"
+  },
+  {
+    "id": "transferStep_norm_le_one",
+    "attempt": "transferStep_norm_le_one_try064",
+    "tactic": "simp [le_trans, le_of_lt]",
+    "modelLabel": "simp",
+    "modelScore": -1.1100978752409574,
+    "attachedVerifiedPremises": [
+      "le_trans",
+      "le_of_lt"
+    ],
+    "goal": "theorem transferStep_norm_le_one_try064 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) (h\u03b2 : 0 \u2264 \u03b2) (x : Omega k \u00d7 Omega k) (a : TemporalSlice k) : \u2016stepWeight k \u03b2 x.1 a x.2\u2016 \u2264 (1 : \u211d)"
+  },
+  {
+    "id": "transferStep_norm_le_one",
+    "attempt": "transferStep_norm_le_one_try065",
+    "tactic": "grind [stepWeight_bounds, transferFloor_pos, Real.norm_eq_abs]",
+    "modelLabel": "grind",
+    "modelScore": 4.886583053542745,
+    "attachedVerifiedPremises": [
+      "stepWeight_bounds",
+      "transferFloor_pos",
+      "Real.norm_eq_abs"
+    ],
+    "goal": "theorem transferStep_norm_le_one_try065 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) (h\u03b2 : 0 \u2264 \u03b2) (x : Omega k \u00d7 Omega k) (a : TemporalSlice k) : \u2016stepWeight k \u03b2 x.1 a x.2\u2016 \u2264 (1 : \u211d)"
+  },
+  {
+    "id": "transferStep_norm_le_one",
+    "attempt": "transferStep_norm_le_one_try066",
+    "tactic": "simp [stepWeight_bounds, transferFloor_pos, Real.norm_eq_abs]",
+    "modelLabel": "simp",
+    "modelScore": -1.1100978752409574,
+    "attachedVerifiedPremises": [
+      "stepWeight_bounds",
+      "transferFloor_pos",
+      "Real.norm_eq_abs"
+    ],
+    "goal": "theorem transferStep_norm_le_one_try066 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) (h\u03b2 : 0 \u2264 \u03b2) (x : Omega k \u00d7 Omega k) (a : TemporalSlice k) : \u2016stepWeight k \u03b2 x.1 a x.2\u2016 \u2264 (1 : \u211d)"
+  },
+  {
+    "id": "transferStep_norm_le_one",
+    "attempt": "transferStep_norm_le_one_try067",
+    "tactic": "grind [stepWeight_bounds, transferFloor_pos, Real.norm_of_nonneg]",
+    "modelLabel": "grind",
+    "modelScore": 4.886583053542745,
+    "attachedVerifiedPremises": [
+      "stepWeight_bounds",
+      "transferFloor_pos",
+      "Real.norm_of_nonneg"
+    ],
+    "goal": "theorem transferStep_norm_le_one_try067 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) (h\u03b2 : 0 \u2264 \u03b2) (x : Omega k \u00d7 Omega k) (a : TemporalSlice k) : \u2016stepWeight k \u03b2 x.1 a x.2\u2016 \u2264 (1 : \u211d)"
+  },
+  {
+    "id": "transferStep_norm_le_one",
+    "attempt": "transferStep_norm_le_one_try068",
+    "tactic": "simp [stepWeight_bounds, transferFloor_pos, Real.norm_of_nonneg]",
+    "modelLabel": "simp",
+    "modelScore": -1.1100978752409574,
+    "attachedVerifiedPremises": [
+      "stepWeight_bounds",
+      "transferFloor_pos",
+      "Real.norm_of_nonneg"
+    ],
+    "goal": "theorem transferStep_norm_le_one_try068 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) (h\u03b2 : 0 \u2264 \u03b2) (x : Omega k \u00d7 Omega k) (a : TemporalSlice k) : \u2016stepWeight k \u03b2 x.1 a x.2\u2016 \u2264 (1 : \u211d)"
+  },
+  {
+    "id": "transferStep_norm_le_one",
+    "attempt": "transferStep_norm_le_one_try069",
+    "tactic": "grind [stepWeight_bounds, transferFloor_pos, abs_of_nonneg]",
+    "modelLabel": "grind",
+    "modelScore": 4.886583053542745,
+    "attachedVerifiedPremises": [
+      "stepWeight_bounds",
+      "transferFloor_pos",
+      "abs_of_nonneg"
+    ],
+    "goal": "theorem transferStep_norm_le_one_try069 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) (h\u03b2 : 0 \u2264 \u03b2) (x : Omega k \u00d7 Omega k) (a : TemporalSlice k) : \u2016stepWeight k \u03b2 x.1 a x.2\u2016 \u2264 (1 : \u211d)"
+  },
+  {
+    "id": "transferStep_norm_le_one",
+    "attempt": "transferStep_norm_le_one_try070",
+    "tactic": "simp [stepWeight_bounds, transferFloor_pos, abs_of_nonneg]",
+    "modelLabel": "simp",
+    "modelScore": -1.1100978752409574,
+    "attachedVerifiedPremises": [
+      "stepWeight_bounds",
+      "transferFloor_pos",
+      "abs_of_nonneg"
+    ],
+    "goal": "theorem transferStep_norm_le_one_try070 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) (h\u03b2 : 0 \u2264 \u03b2) (x : Omega k \u00d7 Omega k) (a : TemporalSlice k) : \u2016stepWeight k \u03b2 x.1 a x.2\u2016 \u2264 (1 : \u211d)"
+  },
+  {
+    "id": "transferStep_norm_le_one",
+    "attempt": "transferStep_norm_le_one_try071",
+    "tactic": "grind [stepWeight_bounds, transferFloor_pos, le_trans]",
+    "modelLabel": "grind",
+    "modelScore": 4.886583053542745,
+    "attachedVerifiedPremises": [
+      "stepWeight_bounds",
+      "transferFloor_pos",
+      "le_trans"
+    ],
+    "goal": "theorem transferStep_norm_le_one_try071 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) (h\u03b2 : 0 \u2264 \u03b2) (x : Omega k \u00d7 Omega k) (a : TemporalSlice k) : \u2016stepWeight k \u03b2 x.1 a x.2\u2016 \u2264 (1 : \u211d)"
+  },
+  {
+    "id": "transferStep_norm_le_one",
+    "attempt": "transferStep_norm_le_one_try072",
+    "tactic": "simp [stepWeight_bounds, transferFloor_pos, le_trans]",
+    "modelLabel": "simp",
+    "modelScore": -1.1100978752409574,
+    "attachedVerifiedPremises": [
+      "stepWeight_bounds",
+      "transferFloor_pos",
+      "le_trans"
+    ],
+    "goal": "theorem transferStep_norm_le_one_try072 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) (h\u03b2 : 0 \u2264 \u03b2) (x : Omega k \u00d7 Omega k) (a : TemporalSlice k) : \u2016stepWeight k \u03b2 x.1 a x.2\u2016 \u2264 (1 : \u211d)"
+  },
+  {
+    "id": "transferStep_norm_le_one",
+    "attempt": "transferStep_norm_le_one_try073",
+    "tactic": "grind [stepWeight_bounds, transferFloor_pos, le_of_lt]",
+    "modelLabel": "grind",
+    "modelScore": 4.886583053542745,
+    "attachedVerifiedPremises": [
+      "stepWeight_bounds",
+      "transferFloor_pos",
+      "le_of_lt"
+    ],
+    "goal": "theorem transferStep_norm_le_one_try073 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) (h\u03b2 : 0 \u2264 \u03b2) (x : Omega k \u00d7 Omega k) (a : TemporalSlice k) : \u2016stepWeight k \u03b2 x.1 a x.2\u2016 \u2264 (1 : \u211d)"
+  },
+  {
+    "id": "transferStep_norm_le_one",
+    "attempt": "transferStep_norm_le_one_try074",
+    "tactic": "simp [stepWeight_bounds, transferFloor_pos, le_of_lt]",
+    "modelLabel": "simp",
+    "modelScore": -1.1100978752409574,
+    "attachedVerifiedPremises": [
+      "stepWeight_bounds",
+      "transferFloor_pos",
+      "le_of_lt"
+    ],
+    "goal": "theorem transferStep_norm_le_one_try074 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) (h\u03b2 : 0 \u2264 \u03b2) (x : Omega k \u00d7 Omega k) (a : TemporalSlice k) : \u2016stepWeight k \u03b2 x.1 a x.2\u2016 \u2264 (1 : \u211d)"
+  },
+  {
+    "id": "transferStep_norm_le_one",
+    "attempt": "transferStep_norm_le_one_try075",
+    "tactic": "grind [stepWeight_bounds, Real.norm_eq_abs, Real.norm_of_nonneg]",
+    "modelLabel": "grind",
+    "modelScore": 4.886583053542745,
+    "attachedVerifiedPremises": [
+      "stepWeight_bounds",
+      "Real.norm_eq_abs",
+      "Real.norm_of_nonneg"
+    ],
+    "goal": "theorem transferStep_norm_le_one_try075 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) (h\u03b2 : 0 \u2264 \u03b2) (x : Omega k \u00d7 Omega k) (a : TemporalSlice k) : \u2016stepWeight k \u03b2 x.1 a x.2\u2016 \u2264 (1 : \u211d)"
+  },
+  {
+    "id": "transferStep_norm_le_one",
+    "attempt": "transferStep_norm_le_one_try076",
+    "tactic": "simp [stepWeight_bounds, Real.norm_eq_abs, Real.norm_of_nonneg]",
+    "modelLabel": "simp",
+    "modelScore": -1.1100978752409574,
+    "attachedVerifiedPremises": [
+      "stepWeight_bounds",
+      "Real.norm_eq_abs",
+      "Real.norm_of_nonneg"
+    ],
+    "goal": "theorem transferStep_norm_le_one_try076 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) (h\u03b2 : 0 \u2264 \u03b2) (x : Omega k \u00d7 Omega k) (a : TemporalSlice k) : \u2016stepWeight k \u03b2 x.1 a x.2\u2016 \u2264 (1 : \u211d)"
+  },
+  {
+    "id": "transferStep_norm_le_one",
+    "attempt": "transferStep_norm_le_one_try077",
+    "tactic": "grind [stepWeight_bounds, Real.norm_eq_abs, abs_of_nonneg]",
+    "modelLabel": "grind",
+    "modelScore": 4.886583053542745,
+    "attachedVerifiedPremises": [
+      "stepWeight_bounds",
+      "Real.norm_eq_abs",
+      "abs_of_nonneg"
+    ],
+    "goal": "theorem transferStep_norm_le_one_try077 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) (h\u03b2 : 0 \u2264 \u03b2) (x : Omega k \u00d7 Omega k) (a : TemporalSlice k) : \u2016stepWeight k \u03b2 x.1 a x.2\u2016 \u2264 (1 : \u211d)"
+  },
+  {
+    "id": "transferStep_norm_le_one",
+    "attempt": "transferStep_norm_le_one_try078",
+    "tactic": "simp [stepWeight_bounds, Real.norm_eq_abs, abs_of_nonneg]",
+    "modelLabel": "simp",
+    "modelScore": -1.1100978752409574,
+    "attachedVerifiedPremises": [
+      "stepWeight_bounds",
+      "Real.norm_eq_abs",
+      "abs_of_nonneg"
+    ],
+    "goal": "theorem transferStep_norm_le_one_try078 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) (h\u03b2 : 0 \u2264 \u03b2) (x : Omega k \u00d7 Omega k) (a : TemporalSlice k) : \u2016stepWeight k \u03b2 x.1 a x.2\u2016 \u2264 (1 : \u211d)"
+  },
+  {
+    "id": "transferStep_norm_le_one",
+    "attempt": "transferStep_norm_le_one_try079",
+    "tactic": "grind [stepWeight_bounds, Real.norm_eq_abs, le_trans]",
+    "modelLabel": "grind",
+    "modelScore": 4.886583053542745,
+    "attachedVerifiedPremises": [
+      "stepWeight_bounds",
+      "Real.norm_eq_abs",
+      "le_trans"
+    ],
+    "goal": "theorem transferStep_norm_le_one_try079 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) (h\u03b2 : 0 \u2264 \u03b2) (x : Omega k \u00d7 Omega k) (a : TemporalSlice k) : \u2016stepWeight k \u03b2 x.1 a x.2\u2016 \u2264 (1 : \u211d)"
+  },
+  {
+    "id": "transferStep_norm_le_one",
+    "attempt": "transferStep_norm_le_one_try080",
+    "tactic": "simp [stepWeight_bounds, Real.norm_eq_abs, le_trans]",
+    "modelLabel": "simp",
+    "modelScore": -1.1100978752409574,
+    "attachedVerifiedPremises": [
+      "stepWeight_bounds",
+      "Real.norm_eq_abs",
+      "le_trans"
+    ],
+    "goal": "theorem transferStep_norm_le_one_try080 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) (h\u03b2 : 0 \u2264 \u03b2) (x : Omega k \u00d7 Omega k) (a : TemporalSlice k) : \u2016stepWeight k \u03b2 x.1 a x.2\u2016 \u2264 (1 : \u211d)"
+  },
+  {
+    "id": "transferStep_norm_le_one",
+    "attempt": "transferStep_norm_le_one_try081",
+    "tactic": "grind [stepWeight_bounds, Real.norm_eq_abs, le_of_lt]",
+    "modelLabel": "grind",
+    "modelScore": 4.886583053542745,
+    "attachedVerifiedPremises": [
+      "stepWeight_bounds",
+      "Real.norm_eq_abs",
+      "le_of_lt"
+    ],
+    "goal": "theorem transferStep_norm_le_one_try081 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) (h\u03b2 : 0 \u2264 \u03b2) (x : Omega k \u00d7 Omega k) (a : TemporalSlice k) : \u2016stepWeight k \u03b2 x.1 a x.2\u2016 \u2264 (1 : \u211d)"
+  },
+  {
+    "id": "transferStep_norm_le_one",
+    "attempt": "transferStep_norm_le_one_try082",
+    "tactic": "simp [stepWeight_bounds, Real.norm_eq_abs, le_of_lt]",
+    "modelLabel": "simp",
+    "modelScore": -1.1100978752409574,
+    "attachedVerifiedPremises": [
+      "stepWeight_bounds",
+      "Real.norm_eq_abs",
+      "le_of_lt"
+    ],
+    "goal": "theorem transferStep_norm_le_one_try082 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) (h\u03b2 : 0 \u2264 \u03b2) (x : Omega k \u00d7 Omega k) (a : TemporalSlice k) : \u2016stepWeight k \u03b2 x.1 a x.2\u2016 \u2264 (1 : \u211d)"
+  },
+  {
+    "id": "transferStep_norm_le_one",
+    "attempt": "transferStep_norm_le_one_try083",
+    "tactic": "grind [stepWeight_bounds, Real.norm_of_nonneg, abs_of_nonneg]",
+    "modelLabel": "grind",
+    "modelScore": 4.886583053542745,
+    "attachedVerifiedPremises": [
+      "stepWeight_bounds",
+      "Real.norm_of_nonneg",
+      "abs_of_nonneg"
+    ],
+    "goal": "theorem transferStep_norm_le_one_try083 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) (h\u03b2 : 0 \u2264 \u03b2) (x : Omega k \u00d7 Omega k) (a : TemporalSlice k) : \u2016stepWeight k \u03b2 x.1 a x.2\u2016 \u2264 (1 : \u211d)"
+  },
+  {
+    "id": "transferStep_norm_le_one",
+    "attempt": "transferStep_norm_le_one_try084",
+    "tactic": "simp [stepWeight_bounds, Real.norm_of_nonneg, abs_of_nonneg]",
+    "modelLabel": "simp",
+    "modelScore": -1.1100978752409574,
+    "attachedVerifiedPremises": [
+      "stepWeight_bounds",
+      "Real.norm_of_nonneg",
+      "abs_of_nonneg"
+    ],
+    "goal": "theorem transferStep_norm_le_one_try084 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) (h\u03b2 : 0 \u2264 \u03b2) (x : Omega k \u00d7 Omega k) (a : TemporalSlice k) : \u2016stepWeight k \u03b2 x.1 a x.2\u2016 \u2264 (1 : \u211d)"
+  },
+  {
+    "id": "transferStep_norm_le_one",
+    "attempt": "transferStep_norm_le_one_try085",
+    "tactic": "grind [stepWeight_bounds, Real.norm_of_nonneg, le_trans]",
+    "modelLabel": "grind",
+    "modelScore": 4.886583053542745,
+    "attachedVerifiedPremises": [
+      "stepWeight_bounds",
+      "Real.norm_of_nonneg",
+      "le_trans"
+    ],
+    "goal": "theorem transferStep_norm_le_one_try085 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) (h\u03b2 : 0 \u2264 \u03b2) (x : Omega k \u00d7 Omega k) (a : TemporalSlice k) : \u2016stepWeight k \u03b2 x.1 a x.2\u2016 \u2264 (1 : \u211d)"
+  },
+  {
+    "id": "transferStep_norm_le_one",
+    "attempt": "transferStep_norm_le_one_try086",
+    "tactic": "simp [stepWeight_bounds, Real.norm_of_nonneg, le_trans]",
+    "modelLabel": "simp",
+    "modelScore": -1.1100978752409574,
+    "attachedVerifiedPremises": [
+      "stepWeight_bounds",
+      "Real.norm_of_nonneg",
+      "le_trans"
+    ],
+    "goal": "theorem transferStep_norm_le_one_try086 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) (h\u03b2 : 0 \u2264 \u03b2) (x : Omega k \u00d7 Omega k) (a : TemporalSlice k) : \u2016stepWeight k \u03b2 x.1 a x.2\u2016 \u2264 (1 : \u211d)"
+  },
+  {
+    "id": "transferStep_norm_le_one",
+    "attempt": "transferStep_norm_le_one_try087",
+    "tactic": "grind [stepWeight_bounds, Real.norm_of_nonneg, le_of_lt]",
+    "modelLabel": "grind",
+    "modelScore": 4.886583053542745,
+    "attachedVerifiedPremises": [
+      "stepWeight_bounds",
+      "Real.norm_of_nonneg",
+      "le_of_lt"
+    ],
+    "goal": "theorem transferStep_norm_le_one_try087 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) (h\u03b2 : 0 \u2264 \u03b2) (x : Omega k \u00d7 Omega k) (a : TemporalSlice k) : \u2016stepWeight k \u03b2 x.1 a x.2\u2016 \u2264 (1 : \u211d)"
+  },
+  {
+    "id": "transferStep_norm_le_one",
+    "attempt": "transferStep_norm_le_one_try088",
+    "tactic": "simp [stepWeight_bounds, Real.norm_of_nonneg, le_of_lt]",
+    "modelLabel": "simp",
+    "modelScore": -1.1100978752409574,
+    "attachedVerifiedPremises": [
+      "stepWeight_bounds",
+      "Real.norm_of_nonneg",
+      "le_of_lt"
+    ],
+    "goal": "theorem transferStep_norm_le_one_try088 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) (h\u03b2 : 0 \u2264 \u03b2) (x : Omega k \u00d7 Omega k) (a : TemporalSlice k) : \u2016stepWeight k \u03b2 x.1 a x.2\u2016 \u2264 (1 : \u211d)"
+  },
+  {
+    "id": "transferStep_norm_le_one",
+    "attempt": "transferStep_norm_le_one_try089",
+    "tactic": "grind [stepWeight_bounds, abs_of_nonneg, le_trans]",
+    "modelLabel": "grind",
+    "modelScore": 4.886583053542745,
+    "attachedVerifiedPremises": [
+      "stepWeight_bounds",
+      "abs_of_nonneg",
+      "le_trans"
+    ],
+    "goal": "theorem transferStep_norm_le_one_try089 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) (h\u03b2 : 0 \u2264 \u03b2) (x : Omega k \u00d7 Omega k) (a : TemporalSlice k) : \u2016stepWeight k \u03b2 x.1 a x.2\u2016 \u2264 (1 : \u211d)"
+  },
+  {
+    "id": "transferStep_norm_le_one",
+    "attempt": "transferStep_norm_le_one_try090",
+    "tactic": "simp [stepWeight_bounds, abs_of_nonneg, le_trans]",
+    "modelLabel": "simp",
+    "modelScore": -1.1100978752409574,
+    "attachedVerifiedPremises": [
+      "stepWeight_bounds",
+      "abs_of_nonneg",
+      "le_trans"
+    ],
+    "goal": "theorem transferStep_norm_le_one_try090 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) (h\u03b2 : 0 \u2264 \u03b2) (x : Omega k \u00d7 Omega k) (a : TemporalSlice k) : \u2016stepWeight k \u03b2 x.1 a x.2\u2016 \u2264 (1 : \u211d)"
+  },
+  {
+    "id": "transferStep_norm_le_one",
+    "attempt": "transferStep_norm_le_one_try091",
+    "tactic": "grind [stepWeight_bounds, abs_of_nonneg, le_of_lt]",
+    "modelLabel": "grind",
+    "modelScore": 4.886583053542745,
+    "attachedVerifiedPremises": [
+      "stepWeight_bounds",
+      "abs_of_nonneg",
+      "le_of_lt"
+    ],
+    "goal": "theorem transferStep_norm_le_one_try091 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) (h\u03b2 : 0 \u2264 \u03b2) (x : Omega k \u00d7 Omega k) (a : TemporalSlice k) : \u2016stepWeight k \u03b2 x.1 a x.2\u2016 \u2264 (1 : \u211d)"
+  },
+  {
+    "id": "transferStep_norm_le_one",
+    "attempt": "transferStep_norm_le_one_try092",
+    "tactic": "simp [stepWeight_bounds, abs_of_nonneg, le_of_lt]",
+    "modelLabel": "simp",
+    "modelScore": -1.1100978752409574,
+    "attachedVerifiedPremises": [
+      "stepWeight_bounds",
+      "abs_of_nonneg",
+      "le_of_lt"
+    ],
+    "goal": "theorem transferStep_norm_le_one_try092 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) (h\u03b2 : 0 \u2264 \u03b2) (x : Omega k \u00d7 Omega k) (a : TemporalSlice k) : \u2016stepWeight k \u03b2 x.1 a x.2\u2016 \u2264 (1 : \u211d)"
+  },
+  {
+    "id": "transferStep_norm_le_one",
+    "attempt": "transferStep_norm_le_one_try093",
+    "tactic": "grind [stepWeight_bounds, le_trans, le_of_lt]",
+    "modelLabel": "grind",
+    "modelScore": 4.886583053542745,
+    "attachedVerifiedPremises": [
+      "stepWeight_bounds",
+      "le_trans",
+      "le_of_lt"
+    ],
+    "goal": "theorem transferStep_norm_le_one_try093 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) (h\u03b2 : 0 \u2264 \u03b2) (x : Omega k \u00d7 Omega k) (a : TemporalSlice k) : \u2016stepWeight k \u03b2 x.1 a x.2\u2016 \u2264 (1 : \u211d)"
+  },
+  {
+    "id": "transferStep_norm_le_one",
+    "attempt": "transferStep_norm_le_one_try094",
+    "tactic": "simp [stepWeight_bounds, le_trans, le_of_lt]",
+    "modelLabel": "simp",
+    "modelScore": -1.1100978752409574,
+    "attachedVerifiedPremises": [
+      "stepWeight_bounds",
+      "le_trans",
+      "le_of_lt"
+    ],
+    "goal": "theorem transferStep_norm_le_one_try094 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) (h\u03b2 : 0 \u2264 \u03b2) (x : Omega k \u00d7 Omega k) (a : TemporalSlice k) : \u2016stepWeight k \u03b2 x.1 a x.2\u2016 \u2264 (1 : \u211d)"
+  },
+  {
+    "id": "transferStep_norm_le_one",
+    "attempt": "transferStep_norm_le_one_try095",
+    "tactic": "grind [transferFloor_pos, Real.norm_eq_abs, Real.norm_of_nonneg]",
+    "modelLabel": "grind",
+    "modelScore": 4.886583053542745,
+    "attachedVerifiedPremises": [
+      "transferFloor_pos",
+      "Real.norm_eq_abs",
+      "Real.norm_of_nonneg"
+    ],
+    "goal": "theorem transferStep_norm_le_one_try095 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) (h\u03b2 : 0 \u2264 \u03b2) (x : Omega k \u00d7 Omega k) (a : TemporalSlice k) : \u2016stepWeight k \u03b2 x.1 a x.2\u2016 \u2264 (1 : \u211d)"
+  },
+  {
+    "id": "transferStep_norm_le_one",
+    "attempt": "transferStep_norm_le_one_try096",
+    "tactic": "simp [transferFloor_pos, Real.norm_eq_abs, Real.norm_of_nonneg]",
+    "modelLabel": "simp",
+    "modelScore": -1.1100978752409574,
+    "attachedVerifiedPremises": [
+      "transferFloor_pos",
+      "Real.norm_eq_abs",
+      "Real.norm_of_nonneg"
+    ],
+    "goal": "theorem transferStep_norm_le_one_try096 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) (h\u03b2 : 0 \u2264 \u03b2) (x : Omega k \u00d7 Omega k) (a : TemporalSlice k) : \u2016stepWeight k \u03b2 x.1 a x.2\u2016 \u2264 (1 : \u211d)"
+  },
+  {
+    "id": "transferStep_norm_le_one",
+    "attempt": "transferStep_norm_le_one_try097",
+    "tactic": "grind [transferFloor_pos, Real.norm_eq_abs, abs_of_nonneg]",
+    "modelLabel": "grind",
+    "modelScore": 4.886583053542745,
+    "attachedVerifiedPremises": [
+      "transferFloor_pos",
+      "Real.norm_eq_abs",
+      "abs_of_nonneg"
+    ],
+    "goal": "theorem transferStep_norm_le_one_try097 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) (h\u03b2 : 0 \u2264 \u03b2) (x : Omega k \u00d7 Omega k) (a : TemporalSlice k) : \u2016stepWeight k \u03b2 x.1 a x.2\u2016 \u2264 (1 : \u211d)"
+  },
+  {
+    "id": "transferStep_norm_le_one",
+    "attempt": "transferStep_norm_le_one_try098",
+    "tactic": "simp [transferFloor_pos, Real.norm_eq_abs, abs_of_nonneg]",
+    "modelLabel": "simp",
+    "modelScore": -1.1100978752409574,
+    "attachedVerifiedPremises": [
+      "transferFloor_pos",
+      "Real.norm_eq_abs",
+      "abs_of_nonneg"
+    ],
+    "goal": "theorem transferStep_norm_le_one_try098 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) (h\u03b2 : 0 \u2264 \u03b2) (x : Omega k \u00d7 Omega k) (a : TemporalSlice k) : \u2016stepWeight k \u03b2 x.1 a x.2\u2016 \u2264 (1 : \u211d)"
+  },
+  {
+    "id": "transferStep_norm_le_one",
+    "attempt": "transferStep_norm_le_one_try099",
+    "tactic": "grind [transferFloor_pos, Real.norm_eq_abs, le_trans]",
+    "modelLabel": "grind",
+    "modelScore": 4.886583053542745,
+    "attachedVerifiedPremises": [
+      "transferFloor_pos",
+      "Real.norm_eq_abs",
+      "le_trans"
+    ],
+    "goal": "theorem transferStep_norm_le_one_try099 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) (h\u03b2 : 0 \u2264 \u03b2) (x : Omega k \u00d7 Omega k) (a : TemporalSlice k) : \u2016stepWeight k \u03b2 x.1 a x.2\u2016 \u2264 (1 : \u211d)"
+  },
+  {
+    "id": "transferStep_parameter_continuous",
+    "attempt": "transferStep_parameter_continuous_try000",
+    "tactic": "grind [Continuous.comp', Continuous.prodMk_left, Continuous.prodMk, continuous_id, continuous_const]",
+    "modelLabel": "grind",
+    "modelScore": 4.699272175665939,
+    "attachedVerifiedPremises": [
+      "Continuous.comp'",
+      "Continuous.prodMk_left",
+      "Continuous.prodMk",
+      "continuous_id",
+      "continuous_const"
+    ],
+    "goal": "theorem transferStep_parameter_continuous_try000 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) (a : TemporalSlice k) : Continuous fun x : Omega k \u00d7 Omega k => stepWeight k \u03b2 x.1 a x.2"
+  },
+  {
+    "id": "transferStep_parameter_continuous",
+    "attempt": "transferStep_parameter_continuous_try001",
+    "tactic": "simp [stepWeight_continuous, Continuous.comp', Continuous.prodMk_left, Continuous.prodMk, continuous_id, continuous_const]",
+    "modelLabel": "simp",
+    "modelScore": -1.0670001422397146,
+    "attachedVerifiedPremises": [
+      "stepWeight_continuous",
+      "Continuous.comp'",
+      "Continuous.prodMk_left",
+      "Continuous.prodMk",
+      "continuous_id",
+      "continuous_const"
+    ],
+    "goal": "theorem transferStep_parameter_continuous_try001 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) (a : TemporalSlice k) : Continuous fun x : Omega k \u00d7 Omega k => stepWeight k \u03b2 x.1 a x.2"
+  },
+  {
+    "id": "transferStep_parameter_continuous",
+    "attempt": "transferStep_parameter_continuous_try002",
+    "tactic": "decide",
+    "modelLabel": "decide",
+    "modelScore": -1.1683942921801347,
+    "attachedVerifiedPremises": [],
+    "goal": "theorem transferStep_parameter_continuous_try002 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) (a : TemporalSlice k) : Continuous fun x : Omega k \u00d7 Omega k => stepWeight k \u03b2 x.1 a x.2"
+  },
+  {
+    "id": "transferStep_parameter_continuous",
+    "attempt": "transferStep_parameter_continuous_try003",
+    "tactic": "intros; omega",
+    "modelLabel": "intros; omega",
+    "modelScore": -1.1885352168823686,
+    "attachedVerifiedPremises": [],
+    "goal": "theorem transferStep_parameter_continuous_try003 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) (a : TemporalSlice k) : Continuous fun x : Omega k \u00d7 Omega k => stepWeight k \u03b2 x.1 a x.2"
+  },
+  {
+    "id": "transferStep_parameter_continuous",
+    "attempt": "transferStep_parameter_continuous_try004",
+    "tactic": "rfl",
+    "modelLabel": "rfl",
+    "modelScore": -1.19673684148379,
+    "attachedVerifiedPremises": [],
+    "goal": "theorem transferStep_parameter_continuous_try004 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) (a : TemporalSlice k) : Continuous fun x : Omega k \u00d7 Omega k => stepWeight k \u03b2 x.1 a x.2"
+  },
+  {
+    "id": "transferStep_parameter_continuous",
+    "attempt": "transferStep_parameter_continuous_try005",
+    "tactic": "simp_all; omega",
+    "modelLabel": "simp_all; omega",
+    "modelScore": -1.19891139916804,
+    "attachedVerifiedPremises": [],
+    "goal": "theorem transferStep_parameter_continuous_try005 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) (a : TemporalSlice k) : Continuous fun x : Omega k \u00d7 Omega k => stepWeight k \u03b2 x.1 a x.2"
+  },
+  {
+    "id": "transferStep_parameter_continuous",
+    "attempt": "transferStep_parameter_continuous_try006",
+    "tactic": "exact?",
+    "modelLabel": "exact?",
+    "modelScore": -1.4243896694078542,
+    "attachedVerifiedPremises": [],
+    "goal": "theorem transferStep_parameter_continuous_try006 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) (a : TemporalSlice k) : Continuous fun x : Omega k \u00d7 Omega k => stepWeight k \u03b2 x.1 a x.2"
+  },
+  {
+    "id": "transferStep_parameter_continuous",
+    "attempt": "transferStep_parameter_continuous_try007",
+    "tactic": "grind",
+    "modelLabel": "grind",
+    "modelScore": 4.699272175665939,
+    "attachedVerifiedPremises": [],
+    "goal": "theorem transferStep_parameter_continuous_try007 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) (a : TemporalSlice k) : Continuous fun x : Omega k \u00d7 Omega k => stepWeight k \u03b2 x.1 a x.2"
+  },
+  {
+    "id": "transferStep_parameter_continuous",
+    "attempt": "transferStep_parameter_continuous_try008",
+    "tactic": "simp",
+    "modelLabel": "simp",
+    "modelScore": -1.0670001422397146,
+    "attachedVerifiedPremises": [],
+    "goal": "theorem transferStep_parameter_continuous_try008 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) (a : TemporalSlice k) : Continuous fun x : Omega k \u00d7 Omega k => stepWeight k \u03b2 x.1 a x.2"
+  },
+  {
+    "id": "transferStep_parameter_continuous",
+    "attempt": "transferStep_parameter_continuous_try009",
+    "tactic": "grind [Continuous.comp']",
+    "modelLabel": "grind",
+    "modelScore": 4.699272175665939,
+    "attachedVerifiedPremises": [
+      "Continuous.comp'"
+    ],
+    "goal": "theorem transferStep_parameter_continuous_try009 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) (a : TemporalSlice k) : Continuous fun x : Omega k \u00d7 Omega k => stepWeight k \u03b2 x.1 a x.2"
+  },
+  {
+    "id": "transferStep_parameter_continuous",
+    "attempt": "transferStep_parameter_continuous_try010",
+    "tactic": "simp [stepWeight_continuous]",
+    "modelLabel": "simp",
+    "modelScore": -1.0670001422397146,
+    "attachedVerifiedPremises": [
+      "stepWeight_continuous"
+    ],
+    "goal": "theorem transferStep_parameter_continuous_try010 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) (a : TemporalSlice k) : Continuous fun x : Omega k \u00d7 Omega k => stepWeight k \u03b2 x.1 a x.2"
+  },
+  {
+    "id": "transferStep_parameter_continuous",
+    "attempt": "transferStep_parameter_continuous_try011",
+    "tactic": "grind [Continuous.prodMk_left]",
+    "modelLabel": "grind",
+    "modelScore": 4.699272175665939,
+    "attachedVerifiedPremises": [
+      "Continuous.prodMk_left"
+    ],
+    "goal": "theorem transferStep_parameter_continuous_try011 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) (a : TemporalSlice k) : Continuous fun x : Omega k \u00d7 Omega k => stepWeight k \u03b2 x.1 a x.2"
+  },
+  {
+    "id": "transferStep_parameter_continuous",
+    "attempt": "transferStep_parameter_continuous_try012",
+    "tactic": "simp [Continuous.comp']",
+    "modelLabel": "simp",
+    "modelScore": -1.0670001422397146,
+    "attachedVerifiedPremises": [
+      "Continuous.comp'"
+    ],
+    "goal": "theorem transferStep_parameter_continuous_try012 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) (a : TemporalSlice k) : Continuous fun x : Omega k \u00d7 Omega k => stepWeight k \u03b2 x.1 a x.2"
+  },
+  {
+    "id": "transferStep_parameter_continuous",
+    "attempt": "transferStep_parameter_continuous_try013",
+    "tactic": "grind [Continuous.prodMk]",
+    "modelLabel": "grind",
+    "modelScore": 4.699272175665939,
+    "attachedVerifiedPremises": [
+      "Continuous.prodMk"
+    ],
+    "goal": "theorem transferStep_parameter_continuous_try013 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) (a : TemporalSlice k) : Continuous fun x : Omega k \u00d7 Omega k => stepWeight k \u03b2 x.1 a x.2"
+  },
+  {
+    "id": "transferStep_parameter_continuous",
+    "attempt": "transferStep_parameter_continuous_try014",
+    "tactic": "simp [Continuous.prodMk_left]",
+    "modelLabel": "simp",
+    "modelScore": -1.0670001422397146,
+    "attachedVerifiedPremises": [
+      "Continuous.prodMk_left"
+    ],
+    "goal": "theorem transferStep_parameter_continuous_try014 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) (a : TemporalSlice k) : Continuous fun x : Omega k \u00d7 Omega k => stepWeight k \u03b2 x.1 a x.2"
+  },
+  {
+    "id": "transferStep_parameter_continuous",
+    "attempt": "transferStep_parameter_continuous_try015",
+    "tactic": "grind [continuous_id]",
+    "modelLabel": "grind",
+    "modelScore": 4.699272175665939,
+    "attachedVerifiedPremises": [
+      "continuous_id"
+    ],
+    "goal": "theorem transferStep_parameter_continuous_try015 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) (a : TemporalSlice k) : Continuous fun x : Omega k \u00d7 Omega k => stepWeight k \u03b2 x.1 a x.2"
+  },
+  {
+    "id": "transferStep_parameter_continuous",
+    "attempt": "transferStep_parameter_continuous_try016",
+    "tactic": "simp [Continuous.prodMk]",
+    "modelLabel": "simp",
+    "modelScore": -1.0670001422397146,
+    "attachedVerifiedPremises": [
+      "Continuous.prodMk"
+    ],
+    "goal": "theorem transferStep_parameter_continuous_try016 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) (a : TemporalSlice k) : Continuous fun x : Omega k \u00d7 Omega k => stepWeight k \u03b2 x.1 a x.2"
+  },
+  {
+    "id": "transferStep_parameter_continuous",
+    "attempt": "transferStep_parameter_continuous_try017",
+    "tactic": "grind [continuous_const]",
+    "modelLabel": "grind",
+    "modelScore": 4.699272175665939,
+    "attachedVerifiedPremises": [
+      "continuous_const"
+    ],
+    "goal": "theorem transferStep_parameter_continuous_try017 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) (a : TemporalSlice k) : Continuous fun x : Omega k \u00d7 Omega k => stepWeight k \u03b2 x.1 a x.2"
+  },
+  {
+    "id": "transferStep_parameter_continuous",
+    "attempt": "transferStep_parameter_continuous_try018",
+    "tactic": "simp [continuous_id]",
+    "modelLabel": "simp",
+    "modelScore": -1.0670001422397146,
+    "attachedVerifiedPremises": [
+      "continuous_id"
+    ],
+    "goal": "theorem transferStep_parameter_continuous_try018 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) (a : TemporalSlice k) : Continuous fun x : Omega k \u00d7 Omega k => stepWeight k \u03b2 x.1 a x.2"
+  },
+  {
+    "id": "transferStep_parameter_continuous",
+    "attempt": "transferStep_parameter_continuous_try019",
+    "tactic": "grind [Continuous.comp', Continuous.prodMk_left]",
+    "modelLabel": "grind",
+    "modelScore": 4.699272175665939,
+    "attachedVerifiedPremises": [
+      "Continuous.comp'",
+      "Continuous.prodMk_left"
+    ],
+    "goal": "theorem transferStep_parameter_continuous_try019 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) (a : TemporalSlice k) : Continuous fun x : Omega k \u00d7 Omega k => stepWeight k \u03b2 x.1 a x.2"
+  },
+  {
+    "id": "transferStep_parameter_continuous",
+    "attempt": "transferStep_parameter_continuous_try020",
+    "tactic": "simp [continuous_const]",
+    "modelLabel": "simp",
+    "modelScore": -1.0670001422397146,
+    "attachedVerifiedPremises": [
+      "continuous_const"
+    ],
+    "goal": "theorem transferStep_parameter_continuous_try020 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) (a : TemporalSlice k) : Continuous fun x : Omega k \u00d7 Omega k => stepWeight k \u03b2 x.1 a x.2"
+  },
+  {
+    "id": "transferStep_parameter_continuous",
+    "attempt": "transferStep_parameter_continuous_try021",
+    "tactic": "grind [Continuous.comp', Continuous.prodMk]",
+    "modelLabel": "grind",
+    "modelScore": 4.699272175665939,
+    "attachedVerifiedPremises": [
+      "Continuous.comp'",
+      "Continuous.prodMk"
+    ],
+    "goal": "theorem transferStep_parameter_continuous_try021 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) (a : TemporalSlice k) : Continuous fun x : Omega k \u00d7 Omega k => stepWeight k \u03b2 x.1 a x.2"
+  },
+  {
+    "id": "transferStep_parameter_continuous",
+    "attempt": "transferStep_parameter_continuous_try022",
+    "tactic": "simp [stepWeight_continuous, Continuous.comp']",
+    "modelLabel": "simp",
+    "modelScore": -1.0670001422397146,
+    "attachedVerifiedPremises": [
+      "stepWeight_continuous",
+      "Continuous.comp'"
+    ],
+    "goal": "theorem transferStep_parameter_continuous_try022 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) (a : TemporalSlice k) : Continuous fun x : Omega k \u00d7 Omega k => stepWeight k \u03b2 x.1 a x.2"
+  },
+  {
+    "id": "transferStep_parameter_continuous",
+    "attempt": "transferStep_parameter_continuous_try023",
+    "tactic": "grind [Continuous.comp', continuous_id]",
+    "modelLabel": "grind",
+    "modelScore": 4.699272175665939,
+    "attachedVerifiedPremises": [
+      "Continuous.comp'",
+      "continuous_id"
+    ],
+    "goal": "theorem transferStep_parameter_continuous_try023 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) (a : TemporalSlice k) : Continuous fun x : Omega k \u00d7 Omega k => stepWeight k \u03b2 x.1 a x.2"
+  },
+  {
+    "id": "transferStep_parameter_continuous",
+    "attempt": "transferStep_parameter_continuous_try024",
+    "tactic": "simp [stepWeight_continuous, Continuous.prodMk_left]",
+    "modelLabel": "simp",
+    "modelScore": -1.0670001422397146,
+    "attachedVerifiedPremises": [
+      "stepWeight_continuous",
+      "Continuous.prodMk_left"
+    ],
+    "goal": "theorem transferStep_parameter_continuous_try024 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) (a : TemporalSlice k) : Continuous fun x : Omega k \u00d7 Omega k => stepWeight k \u03b2 x.1 a x.2"
+  },
+  {
+    "id": "transferStep_parameter_continuous",
+    "attempt": "transferStep_parameter_continuous_try025",
+    "tactic": "grind [Continuous.comp', continuous_const]",
+    "modelLabel": "grind",
+    "modelScore": 4.699272175665939,
+    "attachedVerifiedPremises": [
+      "Continuous.comp'",
+      "continuous_const"
+    ],
+    "goal": "theorem transferStep_parameter_continuous_try025 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) (a : TemporalSlice k) : Continuous fun x : Omega k \u00d7 Omega k => stepWeight k \u03b2 x.1 a x.2"
+  },
+  {
+    "id": "transferStep_parameter_continuous",
+    "attempt": "transferStep_parameter_continuous_try026",
+    "tactic": "simp [stepWeight_continuous, Continuous.prodMk]",
+    "modelLabel": "simp",
+    "modelScore": -1.0670001422397146,
+    "attachedVerifiedPremises": [
+      "stepWeight_continuous",
+      "Continuous.prodMk"
+    ],
+    "goal": "theorem transferStep_parameter_continuous_try026 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) (a : TemporalSlice k) : Continuous fun x : Omega k \u00d7 Omega k => stepWeight k \u03b2 x.1 a x.2"
+  },
+  {
+    "id": "transferStep_parameter_continuous",
+    "attempt": "transferStep_parameter_continuous_try027",
+    "tactic": "grind [Continuous.prodMk_left, Continuous.prodMk]",
+    "modelLabel": "grind",
+    "modelScore": 4.699272175665939,
+    "attachedVerifiedPremises": [
+      "Continuous.prodMk_left",
+      "Continuous.prodMk"
+    ],
+    "goal": "theorem transferStep_parameter_continuous_try027 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) (a : TemporalSlice k) : Continuous fun x : Omega k \u00d7 Omega k => stepWeight k \u03b2 x.1 a x.2"
+  },
+  {
+    "id": "transferStep_parameter_continuous",
+    "attempt": "transferStep_parameter_continuous_try028",
+    "tactic": "simp [stepWeight_continuous, continuous_id]",
+    "modelLabel": "simp",
+    "modelScore": -1.0670001422397146,
+    "attachedVerifiedPremises": [
+      "stepWeight_continuous",
+      "continuous_id"
+    ],
+    "goal": "theorem transferStep_parameter_continuous_try028 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) (a : TemporalSlice k) : Continuous fun x : Omega k \u00d7 Omega k => stepWeight k \u03b2 x.1 a x.2"
+  },
+  {
+    "id": "transferStep_parameter_continuous",
+    "attempt": "transferStep_parameter_continuous_try029",
+    "tactic": "grind [Continuous.prodMk_left, continuous_id]",
+    "modelLabel": "grind",
+    "modelScore": 4.699272175665939,
+    "attachedVerifiedPremises": [
+      "Continuous.prodMk_left",
+      "continuous_id"
+    ],
+    "goal": "theorem transferStep_parameter_continuous_try029 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) (a : TemporalSlice k) : Continuous fun x : Omega k \u00d7 Omega k => stepWeight k \u03b2 x.1 a x.2"
+  },
+  {
+    "id": "transferStep_parameter_continuous",
+    "attempt": "transferStep_parameter_continuous_try030",
+    "tactic": "simp [stepWeight_continuous, continuous_const]",
+    "modelLabel": "simp",
+    "modelScore": -1.0670001422397146,
+    "attachedVerifiedPremises": [
+      "stepWeight_continuous",
+      "continuous_const"
+    ],
+    "goal": "theorem transferStep_parameter_continuous_try030 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) (a : TemporalSlice k) : Continuous fun x : Omega k \u00d7 Omega k => stepWeight k \u03b2 x.1 a x.2"
+  },
+  {
+    "id": "transferStep_parameter_continuous",
+    "attempt": "transferStep_parameter_continuous_try031",
+    "tactic": "grind [Continuous.prodMk_left, continuous_const]",
+    "modelLabel": "grind",
+    "modelScore": 4.699272175665939,
+    "attachedVerifiedPremises": [
+      "Continuous.prodMk_left",
+      "continuous_const"
+    ],
+    "goal": "theorem transferStep_parameter_continuous_try031 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) (a : TemporalSlice k) : Continuous fun x : Omega k \u00d7 Omega k => stepWeight k \u03b2 x.1 a x.2"
+  },
+  {
+    "id": "transferStep_parameter_continuous",
+    "attempt": "transferStep_parameter_continuous_try032",
+    "tactic": "simp [Continuous.comp', Continuous.prodMk_left]",
+    "modelLabel": "simp",
+    "modelScore": -1.0670001422397146,
+    "attachedVerifiedPremises": [
+      "Continuous.comp'",
+      "Continuous.prodMk_left"
+    ],
+    "goal": "theorem transferStep_parameter_continuous_try032 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) (a : TemporalSlice k) : Continuous fun x : Omega k \u00d7 Omega k => stepWeight k \u03b2 x.1 a x.2"
+  },
+  {
+    "id": "transferStep_parameter_continuous",
+    "attempt": "transferStep_parameter_continuous_try033",
+    "tactic": "grind [Continuous.prodMk, continuous_id]",
+    "modelLabel": "grind",
+    "modelScore": 4.699272175665939,
+    "attachedVerifiedPremises": [
+      "Continuous.prodMk",
+      "continuous_id"
+    ],
+    "goal": "theorem transferStep_parameter_continuous_try033 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) (a : TemporalSlice k) : Continuous fun x : Omega k \u00d7 Omega k => stepWeight k \u03b2 x.1 a x.2"
+  },
+  {
+    "id": "transferStep_parameter_continuous",
+    "attempt": "transferStep_parameter_continuous_try034",
+    "tactic": "simp [Continuous.comp', Continuous.prodMk]",
+    "modelLabel": "simp",
+    "modelScore": -1.0670001422397146,
+    "attachedVerifiedPremises": [
+      "Continuous.comp'",
+      "Continuous.prodMk"
+    ],
+    "goal": "theorem transferStep_parameter_continuous_try034 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) (a : TemporalSlice k) : Continuous fun x : Omega k \u00d7 Omega k => stepWeight k \u03b2 x.1 a x.2"
+  },
+  {
+    "id": "transferStep_parameter_continuous",
+    "attempt": "transferStep_parameter_continuous_try035",
+    "tactic": "grind [Continuous.prodMk, continuous_const]",
+    "modelLabel": "grind",
+    "modelScore": 4.699272175665939,
+    "attachedVerifiedPremises": [
+      "Continuous.prodMk",
+      "continuous_const"
+    ],
+    "goal": "theorem transferStep_parameter_continuous_try035 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) (a : TemporalSlice k) : Continuous fun x : Omega k \u00d7 Omega k => stepWeight k \u03b2 x.1 a x.2"
+  },
+  {
+    "id": "transferStep_parameter_continuous",
+    "attempt": "transferStep_parameter_continuous_try036",
+    "tactic": "simp [Continuous.comp', continuous_id]",
+    "modelLabel": "simp",
+    "modelScore": -1.0670001422397146,
+    "attachedVerifiedPremises": [
+      "Continuous.comp'",
+      "continuous_id"
+    ],
+    "goal": "theorem transferStep_parameter_continuous_try036 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) (a : TemporalSlice k) : Continuous fun x : Omega k \u00d7 Omega k => stepWeight k \u03b2 x.1 a x.2"
+  },
+  {
+    "id": "transferStep_parameter_continuous",
+    "attempt": "transferStep_parameter_continuous_try037",
+    "tactic": "grind [continuous_id, continuous_const]",
+    "modelLabel": "grind",
+    "modelScore": 4.699272175665939,
+    "attachedVerifiedPremises": [
+      "continuous_id",
+      "continuous_const"
+    ],
+    "goal": "theorem transferStep_parameter_continuous_try037 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) (a : TemporalSlice k) : Continuous fun x : Omega k \u00d7 Omega k => stepWeight k \u03b2 x.1 a x.2"
+  },
+  {
+    "id": "transferStep_parameter_continuous",
+    "attempt": "transferStep_parameter_continuous_try038",
+    "tactic": "simp [Continuous.comp', continuous_const]",
+    "modelLabel": "simp",
+    "modelScore": -1.0670001422397146,
+    "attachedVerifiedPremises": [
+      "Continuous.comp'",
+      "continuous_const"
+    ],
+    "goal": "theorem transferStep_parameter_continuous_try038 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) (a : TemporalSlice k) : Continuous fun x : Omega k \u00d7 Omega k => stepWeight k \u03b2 x.1 a x.2"
+  },
+  {
+    "id": "transferStep_parameter_continuous",
+    "attempt": "transferStep_parameter_continuous_try039",
+    "tactic": "grind [Continuous.comp', Continuous.prodMk_left, Continuous.prodMk]",
+    "modelLabel": "grind",
+    "modelScore": 4.699272175665939,
+    "attachedVerifiedPremises": [
+      "Continuous.comp'",
+      "Continuous.prodMk_left",
+      "Continuous.prodMk"
+    ],
+    "goal": "theorem transferStep_parameter_continuous_try039 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) (a : TemporalSlice k) : Continuous fun x : Omega k \u00d7 Omega k => stepWeight k \u03b2 x.1 a x.2"
+  },
+  {
+    "id": "transferStep_parameter_continuous",
+    "attempt": "transferStep_parameter_continuous_try040",
+    "tactic": "simp [Continuous.prodMk_left, Continuous.prodMk]",
+    "modelLabel": "simp",
+    "modelScore": -1.0670001422397146,
+    "attachedVerifiedPremises": [
+      "Continuous.prodMk_left",
+      "Continuous.prodMk"
+    ],
+    "goal": "theorem transferStep_parameter_continuous_try040 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) (a : TemporalSlice k) : Continuous fun x : Omega k \u00d7 Omega k => stepWeight k \u03b2 x.1 a x.2"
+  },
+  {
+    "id": "transferStep_parameter_continuous",
+    "attempt": "transferStep_parameter_continuous_try041",
+    "tactic": "grind [Continuous.comp', Continuous.prodMk_left, continuous_id]",
+    "modelLabel": "grind",
+    "modelScore": 4.699272175665939,
+    "attachedVerifiedPremises": [
+      "Continuous.comp'",
+      "Continuous.prodMk_left",
+      "continuous_id"
+    ],
+    "goal": "theorem transferStep_parameter_continuous_try041 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) (a : TemporalSlice k) : Continuous fun x : Omega k \u00d7 Omega k => stepWeight k \u03b2 x.1 a x.2"
+  },
+  {
+    "id": "transferStep_parameter_continuous",
+    "attempt": "transferStep_parameter_continuous_try042",
+    "tactic": "simp [Continuous.prodMk_left, continuous_id]",
+    "modelLabel": "simp",
+    "modelScore": -1.0670001422397146,
+    "attachedVerifiedPremises": [
+      "Continuous.prodMk_left",
+      "continuous_id"
+    ],
+    "goal": "theorem transferStep_parameter_continuous_try042 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) (a : TemporalSlice k) : Continuous fun x : Omega k \u00d7 Omega k => stepWeight k \u03b2 x.1 a x.2"
+  },
+  {
+    "id": "transferStep_parameter_continuous",
+    "attempt": "transferStep_parameter_continuous_try043",
+    "tactic": "grind [Continuous.comp', Continuous.prodMk_left, continuous_const]",
+    "modelLabel": "grind",
+    "modelScore": 4.699272175665939,
+    "attachedVerifiedPremises": [
+      "Continuous.comp'",
+      "Continuous.prodMk_left",
+      "continuous_const"
+    ],
+    "goal": "theorem transferStep_parameter_continuous_try043 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) (a : TemporalSlice k) : Continuous fun x : Omega k \u00d7 Omega k => stepWeight k \u03b2 x.1 a x.2"
+  },
+  {
+    "id": "transferStep_parameter_continuous",
+    "attempt": "transferStep_parameter_continuous_try044",
+    "tactic": "simp [Continuous.prodMk_left, continuous_const]",
+    "modelLabel": "simp",
+    "modelScore": -1.0670001422397146,
+    "attachedVerifiedPremises": [
+      "Continuous.prodMk_left",
+      "continuous_const"
+    ],
+    "goal": "theorem transferStep_parameter_continuous_try044 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) (a : TemporalSlice k) : Continuous fun x : Omega k \u00d7 Omega k => stepWeight k \u03b2 x.1 a x.2"
+  },
+  {
+    "id": "transferStep_parameter_continuous",
+    "attempt": "transferStep_parameter_continuous_try045",
+    "tactic": "grind [Continuous.comp', Continuous.prodMk, continuous_id]",
+    "modelLabel": "grind",
+    "modelScore": 4.699272175665939,
+    "attachedVerifiedPremises": [
+      "Continuous.comp'",
+      "Continuous.prodMk",
+      "continuous_id"
+    ],
+    "goal": "theorem transferStep_parameter_continuous_try045 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) (a : TemporalSlice k) : Continuous fun x : Omega k \u00d7 Omega k => stepWeight k \u03b2 x.1 a x.2"
+  },
+  {
+    "id": "transferStep_parameter_continuous",
+    "attempt": "transferStep_parameter_continuous_try046",
+    "tactic": "simp [Continuous.prodMk, continuous_id]",
+    "modelLabel": "simp",
+    "modelScore": -1.0670001422397146,
+    "attachedVerifiedPremises": [
+      "Continuous.prodMk",
+      "continuous_id"
+    ],
+    "goal": "theorem transferStep_parameter_continuous_try046 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) (a : TemporalSlice k) : Continuous fun x : Omega k \u00d7 Omega k => stepWeight k \u03b2 x.1 a x.2"
+  },
+  {
+    "id": "transferStep_parameter_continuous",
+    "attempt": "transferStep_parameter_continuous_try047",
+    "tactic": "grind [Continuous.comp', Continuous.prodMk, continuous_const]",
+    "modelLabel": "grind",
+    "modelScore": 4.699272175665939,
+    "attachedVerifiedPremises": [
+      "Continuous.comp'",
+      "Continuous.prodMk",
+      "continuous_const"
+    ],
+    "goal": "theorem transferStep_parameter_continuous_try047 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) (a : TemporalSlice k) : Continuous fun x : Omega k \u00d7 Omega k => stepWeight k \u03b2 x.1 a x.2"
+  },
+  {
+    "id": "transferStep_parameter_continuous",
+    "attempt": "transferStep_parameter_continuous_try048",
+    "tactic": "simp [Continuous.prodMk, continuous_const]",
+    "modelLabel": "simp",
+    "modelScore": -1.0670001422397146,
+    "attachedVerifiedPremises": [
+      "Continuous.prodMk",
+      "continuous_const"
+    ],
+    "goal": "theorem transferStep_parameter_continuous_try048 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) (a : TemporalSlice k) : Continuous fun x : Omega k \u00d7 Omega k => stepWeight k \u03b2 x.1 a x.2"
+  },
+  {
+    "id": "transferStep_parameter_continuous",
+    "attempt": "transferStep_parameter_continuous_try049",
+    "tactic": "grind [Continuous.comp', continuous_id, continuous_const]",
+    "modelLabel": "grind",
+    "modelScore": 4.699272175665939,
+    "attachedVerifiedPremises": [
+      "Continuous.comp'",
+      "continuous_id",
+      "continuous_const"
+    ],
+    "goal": "theorem transferStep_parameter_continuous_try049 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) (a : TemporalSlice k) : Continuous fun x : Omega k \u00d7 Omega k => stepWeight k \u03b2 x.1 a x.2"
+  },
+  {
+    "id": "transferStep_parameter_continuous",
+    "attempt": "transferStep_parameter_continuous_try050",
+    "tactic": "simp [continuous_id, continuous_const]",
+    "modelLabel": "simp",
+    "modelScore": -1.0670001422397146,
+    "attachedVerifiedPremises": [
+      "continuous_id",
+      "continuous_const"
+    ],
+    "goal": "theorem transferStep_parameter_continuous_try050 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) (a : TemporalSlice k) : Continuous fun x : Omega k \u00d7 Omega k => stepWeight k \u03b2 x.1 a x.2"
+  },
+  {
+    "id": "transferStep_parameter_continuous",
+    "attempt": "transferStep_parameter_continuous_try051",
+    "tactic": "grind [Continuous.prodMk_left, Continuous.prodMk, continuous_id]",
+    "modelLabel": "grind",
+    "modelScore": 4.699272175665939,
+    "attachedVerifiedPremises": [
+      "Continuous.prodMk_left",
+      "Continuous.prodMk",
+      "continuous_id"
+    ],
+    "goal": "theorem transferStep_parameter_continuous_try051 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) (a : TemporalSlice k) : Continuous fun x : Omega k \u00d7 Omega k => stepWeight k \u03b2 x.1 a x.2"
+  },
+  {
+    "id": "transferStep_parameter_continuous",
+    "attempt": "transferStep_parameter_continuous_try052",
+    "tactic": "simp [stepWeight_continuous, Continuous.comp', Continuous.prodMk_left]",
+    "modelLabel": "simp",
+    "modelScore": -1.0670001422397146,
+    "attachedVerifiedPremises": [
+      "stepWeight_continuous",
+      "Continuous.comp'",
+      "Continuous.prodMk_left"
+    ],
+    "goal": "theorem transferStep_parameter_continuous_try052 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) (a : TemporalSlice k) : Continuous fun x : Omega k \u00d7 Omega k => stepWeight k \u03b2 x.1 a x.2"
+  },
+  {
+    "id": "transferStep_parameter_continuous",
+    "attempt": "transferStep_parameter_continuous_try053",
+    "tactic": "grind [Continuous.prodMk_left, Continuous.prodMk, continuous_const]",
+    "modelLabel": "grind",
+    "modelScore": 4.699272175665939,
+    "attachedVerifiedPremises": [
+      "Continuous.prodMk_left",
+      "Continuous.prodMk",
+      "continuous_const"
+    ],
+    "goal": "theorem transferStep_parameter_continuous_try053 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) (a : TemporalSlice k) : Continuous fun x : Omega k \u00d7 Omega k => stepWeight k \u03b2 x.1 a x.2"
+  },
+  {
+    "id": "transferStep_parameter_continuous",
+    "attempt": "transferStep_parameter_continuous_try054",
+    "tactic": "simp [stepWeight_continuous, Continuous.comp', Continuous.prodMk]",
+    "modelLabel": "simp",
+    "modelScore": -1.0670001422397146,
+    "attachedVerifiedPremises": [
+      "stepWeight_continuous",
+      "Continuous.comp'",
+      "Continuous.prodMk"
+    ],
+    "goal": "theorem transferStep_parameter_continuous_try054 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) (a : TemporalSlice k) : Continuous fun x : Omega k \u00d7 Omega k => stepWeight k \u03b2 x.1 a x.2"
+  },
+  {
+    "id": "transferStep_parameter_continuous",
+    "attempt": "transferStep_parameter_continuous_try055",
+    "tactic": "grind [Continuous.prodMk_left, continuous_id, continuous_const]",
+    "modelLabel": "grind",
+    "modelScore": 4.699272175665939,
+    "attachedVerifiedPremises": [
+      "Continuous.prodMk_left",
+      "continuous_id",
+      "continuous_const"
+    ],
+    "goal": "theorem transferStep_parameter_continuous_try055 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) (a : TemporalSlice k) : Continuous fun x : Omega k \u00d7 Omega k => stepWeight k \u03b2 x.1 a x.2"
+  },
+  {
+    "id": "transferStep_parameter_continuous",
+    "attempt": "transferStep_parameter_continuous_try056",
+    "tactic": "simp [stepWeight_continuous, Continuous.comp', continuous_id]",
+    "modelLabel": "simp",
+    "modelScore": -1.0670001422397146,
+    "attachedVerifiedPremises": [
+      "stepWeight_continuous",
+      "Continuous.comp'",
+      "continuous_id"
+    ],
+    "goal": "theorem transferStep_parameter_continuous_try056 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) (a : TemporalSlice k) : Continuous fun x : Omega k \u00d7 Omega k => stepWeight k \u03b2 x.1 a x.2"
+  },
+  {
+    "id": "transferStep_parameter_continuous",
+    "attempt": "transferStep_parameter_continuous_try057",
+    "tactic": "grind [Continuous.prodMk, continuous_id, continuous_const]",
+    "modelLabel": "grind",
+    "modelScore": 4.699272175665939,
+    "attachedVerifiedPremises": [
+      "Continuous.prodMk",
+      "continuous_id",
+      "continuous_const"
+    ],
+    "goal": "theorem transferStep_parameter_continuous_try057 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) (a : TemporalSlice k) : Continuous fun x : Omega k \u00d7 Omega k => stepWeight k \u03b2 x.1 a x.2"
+  },
+  {
+    "id": "transferStep_parameter_continuous",
+    "attempt": "transferStep_parameter_continuous_try058",
+    "tactic": "simp [stepWeight_continuous, Continuous.comp', continuous_const]",
+    "modelLabel": "simp",
+    "modelScore": -1.0670001422397146,
+    "attachedVerifiedPremises": [
+      "stepWeight_continuous",
+      "Continuous.comp'",
+      "continuous_const"
+    ],
+    "goal": "theorem transferStep_parameter_continuous_try058 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) (a : TemporalSlice k) : Continuous fun x : Omega k \u00d7 Omega k => stepWeight k \u03b2 x.1 a x.2"
+  },
+  {
+    "id": "transferStep_parameter_continuous",
+    "attempt": "transferStep_parameter_continuous_try059",
+    "tactic": "grind [Continuous.comp', Continuous.prodMk_left, Continuous.prodMk, continuous_id]",
+    "modelLabel": "grind",
+    "modelScore": 4.699272175665939,
+    "attachedVerifiedPremises": [
+      "Continuous.comp'",
+      "Continuous.prodMk_left",
+      "Continuous.prodMk",
+      "continuous_id"
+    ],
+    "goal": "theorem transferStep_parameter_continuous_try059 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) (a : TemporalSlice k) : Continuous fun x : Omega k \u00d7 Omega k => stepWeight k \u03b2 x.1 a x.2"
+  },
+  {
+    "id": "transferStep_parameter_continuous",
+    "attempt": "transferStep_parameter_continuous_try060",
+    "tactic": "simp [stepWeight_continuous, Continuous.prodMk_left, Continuous.prodMk]",
+    "modelLabel": "simp",
+    "modelScore": -1.0670001422397146,
+    "attachedVerifiedPremises": [
+      "stepWeight_continuous",
+      "Continuous.prodMk_left",
+      "Continuous.prodMk"
+    ],
+    "goal": "theorem transferStep_parameter_continuous_try060 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) (a : TemporalSlice k) : Continuous fun x : Omega k \u00d7 Omega k => stepWeight k \u03b2 x.1 a x.2"
+  },
+  {
+    "id": "transferStep_parameter_continuous",
+    "attempt": "transferStep_parameter_continuous_try061",
+    "tactic": "grind [Continuous.comp', Continuous.prodMk_left, Continuous.prodMk, continuous_const]",
+    "modelLabel": "grind",
+    "modelScore": 4.699272175665939,
+    "attachedVerifiedPremises": [
+      "Continuous.comp'",
+      "Continuous.prodMk_left",
+      "Continuous.prodMk",
+      "continuous_const"
+    ],
+    "goal": "theorem transferStep_parameter_continuous_try061 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) (a : TemporalSlice k) : Continuous fun x : Omega k \u00d7 Omega k => stepWeight k \u03b2 x.1 a x.2"
+  },
+  {
+    "id": "transferStep_parameter_continuous",
+    "attempt": "transferStep_parameter_continuous_try062",
+    "tactic": "simp [stepWeight_continuous, Continuous.prodMk_left, continuous_id]",
+    "modelLabel": "simp",
+    "modelScore": -1.0670001422397146,
+    "attachedVerifiedPremises": [
+      "stepWeight_continuous",
+      "Continuous.prodMk_left",
+      "continuous_id"
+    ],
+    "goal": "theorem transferStep_parameter_continuous_try062 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) (a : TemporalSlice k) : Continuous fun x : Omega k \u00d7 Omega k => stepWeight k \u03b2 x.1 a x.2"
+  },
+  {
+    "id": "transferStep_parameter_continuous",
+    "attempt": "transferStep_parameter_continuous_try063",
+    "tactic": "grind [Continuous.comp', Continuous.prodMk_left, continuous_id, continuous_const]",
+    "modelLabel": "grind",
+    "modelScore": 4.699272175665939,
+    "attachedVerifiedPremises": [
+      "Continuous.comp'",
+      "Continuous.prodMk_left",
+      "continuous_id",
+      "continuous_const"
+    ],
+    "goal": "theorem transferStep_parameter_continuous_try063 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) (a : TemporalSlice k) : Continuous fun x : Omega k \u00d7 Omega k => stepWeight k \u03b2 x.1 a x.2"
+  },
+  {
+    "id": "transferStep_parameter_continuous",
+    "attempt": "transferStep_parameter_continuous_try064",
+    "tactic": "simp [stepWeight_continuous, Continuous.prodMk_left, continuous_const]",
+    "modelLabel": "simp",
+    "modelScore": -1.0670001422397146,
+    "attachedVerifiedPremises": [
+      "stepWeight_continuous",
+      "Continuous.prodMk_left",
+      "continuous_const"
+    ],
+    "goal": "theorem transferStep_parameter_continuous_try064 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) (a : TemporalSlice k) : Continuous fun x : Omega k \u00d7 Omega k => stepWeight k \u03b2 x.1 a x.2"
+  },
+  {
+    "id": "transferStep_parameter_continuous",
+    "attempt": "transferStep_parameter_continuous_try065",
+    "tactic": "grind [Continuous.comp', Continuous.prodMk, continuous_id, continuous_const]",
+    "modelLabel": "grind",
+    "modelScore": 4.699272175665939,
+    "attachedVerifiedPremises": [
+      "Continuous.comp'",
+      "Continuous.prodMk",
+      "continuous_id",
+      "continuous_const"
+    ],
+    "goal": "theorem transferStep_parameter_continuous_try065 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) (a : TemporalSlice k) : Continuous fun x : Omega k \u00d7 Omega k => stepWeight k \u03b2 x.1 a x.2"
+  },
+  {
+    "id": "transferStep_parameter_continuous",
+    "attempt": "transferStep_parameter_continuous_try066",
+    "tactic": "simp [stepWeight_continuous, Continuous.prodMk, continuous_id]",
+    "modelLabel": "simp",
+    "modelScore": -1.0670001422397146,
+    "attachedVerifiedPremises": [
+      "stepWeight_continuous",
+      "Continuous.prodMk",
+      "continuous_id"
+    ],
+    "goal": "theorem transferStep_parameter_continuous_try066 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) (a : TemporalSlice k) : Continuous fun x : Omega k \u00d7 Omega k => stepWeight k \u03b2 x.1 a x.2"
+  },
+  {
+    "id": "transferStep_parameter_continuous",
+    "attempt": "transferStep_parameter_continuous_try067",
+    "tactic": "grind [Continuous.prodMk_left, Continuous.prodMk, continuous_id, continuous_const]",
+    "modelLabel": "grind",
+    "modelScore": 4.699272175665939,
+    "attachedVerifiedPremises": [
+      "Continuous.prodMk_left",
+      "Continuous.prodMk",
+      "continuous_id",
+      "continuous_const"
+    ],
+    "goal": "theorem transferStep_parameter_continuous_try067 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) (a : TemporalSlice k) : Continuous fun x : Omega k \u00d7 Omega k => stepWeight k \u03b2 x.1 a x.2"
+  },
+  {
+    "id": "transferStep_parameter_continuous",
+    "attempt": "transferStep_parameter_continuous_try068",
+    "tactic": "simp [stepWeight_continuous, Continuous.prodMk, continuous_const]",
+    "modelLabel": "simp",
+    "modelScore": -1.0670001422397146,
+    "attachedVerifiedPremises": [
+      "stepWeight_continuous",
+      "Continuous.prodMk",
+      "continuous_const"
+    ],
+    "goal": "theorem transferStep_parameter_continuous_try068 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) (a : TemporalSlice k) : Continuous fun x : Omega k \u00d7 Omega k => stepWeight k \u03b2 x.1 a x.2"
+  },
+  {
+    "id": "transferStep_parameter_continuous",
+    "attempt": "transferStep_parameter_continuous_try069",
+    "tactic": "simp [stepWeight_continuous, continuous_id, continuous_const]",
+    "modelLabel": "simp",
+    "modelScore": -1.0670001422397146,
+    "attachedVerifiedPremises": [
+      "stepWeight_continuous",
+      "continuous_id",
+      "continuous_const"
+    ],
+    "goal": "theorem transferStep_parameter_continuous_try069 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) (a : TemporalSlice k) : Continuous fun x : Omega k \u00d7 Omega k => stepWeight k \u03b2 x.1 a x.2"
+  },
+  {
+    "id": "transferStep_parameter_continuous",
+    "attempt": "transferStep_parameter_continuous_try070",
+    "tactic": "simp [Continuous.comp', Continuous.prodMk_left, Continuous.prodMk]",
+    "modelLabel": "simp",
+    "modelScore": -1.0670001422397146,
+    "attachedVerifiedPremises": [
+      "Continuous.comp'",
+      "Continuous.prodMk_left",
+      "Continuous.prodMk"
+    ],
+    "goal": "theorem transferStep_parameter_continuous_try070 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) (a : TemporalSlice k) : Continuous fun x : Omega k \u00d7 Omega k => stepWeight k \u03b2 x.1 a x.2"
+  },
+  {
+    "id": "transferStep_parameter_continuous",
+    "attempt": "transferStep_parameter_continuous_try071",
+    "tactic": "simp [Continuous.comp', Continuous.prodMk_left, continuous_id]",
+    "modelLabel": "simp",
+    "modelScore": -1.0670001422397146,
+    "attachedVerifiedPremises": [
+      "Continuous.comp'",
+      "Continuous.prodMk_left",
+      "continuous_id"
+    ],
+    "goal": "theorem transferStep_parameter_continuous_try071 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) (a : TemporalSlice k) : Continuous fun x : Omega k \u00d7 Omega k => stepWeight k \u03b2 x.1 a x.2"
+  },
+  {
+    "id": "transferStep_parameter_continuous",
+    "attempt": "transferStep_parameter_continuous_try072",
+    "tactic": "simp [Continuous.comp', Continuous.prodMk_left, continuous_const]",
+    "modelLabel": "simp",
+    "modelScore": -1.0670001422397146,
+    "attachedVerifiedPremises": [
+      "Continuous.comp'",
+      "Continuous.prodMk_left",
+      "continuous_const"
+    ],
+    "goal": "theorem transferStep_parameter_continuous_try072 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) (a : TemporalSlice k) : Continuous fun x : Omega k \u00d7 Omega k => stepWeight k \u03b2 x.1 a x.2"
+  },
+  {
+    "id": "transferStep_parameter_continuous",
+    "attempt": "transferStep_parameter_continuous_try073",
+    "tactic": "simp [Continuous.comp', Continuous.prodMk, continuous_id]",
+    "modelLabel": "simp",
+    "modelScore": -1.0670001422397146,
+    "attachedVerifiedPremises": [
+      "Continuous.comp'",
+      "Continuous.prodMk",
+      "continuous_id"
+    ],
+    "goal": "theorem transferStep_parameter_continuous_try073 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) (a : TemporalSlice k) : Continuous fun x : Omega k \u00d7 Omega k => stepWeight k \u03b2 x.1 a x.2"
+  },
+  {
+    "id": "transferStep_parameter_continuous",
+    "attempt": "transferStep_parameter_continuous_try074",
+    "tactic": "simp [Continuous.comp', Continuous.prodMk, continuous_const]",
+    "modelLabel": "simp",
+    "modelScore": -1.0670001422397146,
+    "attachedVerifiedPremises": [
+      "Continuous.comp'",
+      "Continuous.prodMk",
+      "continuous_const"
+    ],
+    "goal": "theorem transferStep_parameter_continuous_try074 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) (a : TemporalSlice k) : Continuous fun x : Omega k \u00d7 Omega k => stepWeight k \u03b2 x.1 a x.2"
+  },
+  {
+    "id": "transferStep_parameter_continuous",
+    "attempt": "transferStep_parameter_continuous_try075",
+    "tactic": "simp [Continuous.comp', continuous_id, continuous_const]",
+    "modelLabel": "simp",
+    "modelScore": -1.0670001422397146,
+    "attachedVerifiedPremises": [
+      "Continuous.comp'",
+      "continuous_id",
+      "continuous_const"
+    ],
+    "goal": "theorem transferStep_parameter_continuous_try075 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) (a : TemporalSlice k) : Continuous fun x : Omega k \u00d7 Omega k => stepWeight k \u03b2 x.1 a x.2"
+  },
+  {
+    "id": "transferStep_parameter_continuous",
+    "attempt": "transferStep_parameter_continuous_try076",
+    "tactic": "simp [Continuous.prodMk_left, Continuous.prodMk, continuous_id]",
+    "modelLabel": "simp",
+    "modelScore": -1.0670001422397146,
+    "attachedVerifiedPremises": [
+      "Continuous.prodMk_left",
+      "Continuous.prodMk",
+      "continuous_id"
+    ],
+    "goal": "theorem transferStep_parameter_continuous_try076 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) (a : TemporalSlice k) : Continuous fun x : Omega k \u00d7 Omega k => stepWeight k \u03b2 x.1 a x.2"
+  },
+  {
+    "id": "transferStep_parameter_continuous",
+    "attempt": "transferStep_parameter_continuous_try077",
+    "tactic": "simp [Continuous.prodMk_left, Continuous.prodMk, continuous_const]",
+    "modelLabel": "simp",
+    "modelScore": -1.0670001422397146,
+    "attachedVerifiedPremises": [
+      "Continuous.prodMk_left",
+      "Continuous.prodMk",
+      "continuous_const"
+    ],
+    "goal": "theorem transferStep_parameter_continuous_try077 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) (a : TemporalSlice k) : Continuous fun x : Omega k \u00d7 Omega k => stepWeight k \u03b2 x.1 a x.2"
+  },
+  {
+    "id": "transferStep_parameter_continuous",
+    "attempt": "transferStep_parameter_continuous_try078",
+    "tactic": "simp [Continuous.prodMk_left, continuous_id, continuous_const]",
+    "modelLabel": "simp",
+    "modelScore": -1.0670001422397146,
+    "attachedVerifiedPremises": [
+      "Continuous.prodMk_left",
+      "continuous_id",
+      "continuous_const"
+    ],
+    "goal": "theorem transferStep_parameter_continuous_try078 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) (a : TemporalSlice k) : Continuous fun x : Omega k \u00d7 Omega k => stepWeight k \u03b2 x.1 a x.2"
+  },
+  {
+    "id": "transferStep_parameter_continuous",
+    "attempt": "transferStep_parameter_continuous_try079",
+    "tactic": "simp [Continuous.prodMk, continuous_id, continuous_const]",
+    "modelLabel": "simp",
+    "modelScore": -1.0670001422397146,
+    "attachedVerifiedPremises": [
+      "Continuous.prodMk",
+      "continuous_id",
+      "continuous_const"
+    ],
+    "goal": "theorem transferStep_parameter_continuous_try079 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) (a : TemporalSlice k) : Continuous fun x : Omega k \u00d7 Omega k => stepWeight k \u03b2 x.1 a x.2"
+  },
+  {
+    "id": "transferStep_parameter_continuous",
+    "attempt": "transferStep_parameter_continuous_try080",
+    "tactic": "simp [stepWeight_continuous, Continuous.comp', Continuous.prodMk_left, Continuous.prodMk]",
+    "modelLabel": "simp",
+    "modelScore": -1.0670001422397146,
+    "attachedVerifiedPremises": [
+      "stepWeight_continuous",
+      "Continuous.comp'",
+      "Continuous.prodMk_left",
+      "Continuous.prodMk"
+    ],
+    "goal": "theorem transferStep_parameter_continuous_try080 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) (a : TemporalSlice k) : Continuous fun x : Omega k \u00d7 Omega k => stepWeight k \u03b2 x.1 a x.2"
+  },
+  {
+    "id": "transferStep_parameter_continuous",
+    "attempt": "transferStep_parameter_continuous_try081",
+    "tactic": "simp [stepWeight_continuous, Continuous.comp', Continuous.prodMk_left, continuous_id]",
+    "modelLabel": "simp",
+    "modelScore": -1.0670001422397146,
+    "attachedVerifiedPremises": [
+      "stepWeight_continuous",
+      "Continuous.comp'",
+      "Continuous.prodMk_left",
+      "continuous_id"
+    ],
+    "goal": "theorem transferStep_parameter_continuous_try081 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) (a : TemporalSlice k) : Continuous fun x : Omega k \u00d7 Omega k => stepWeight k \u03b2 x.1 a x.2"
+  },
+  {
+    "id": "transferStep_parameter_continuous",
+    "attempt": "transferStep_parameter_continuous_try082",
+    "tactic": "simp [stepWeight_continuous, Continuous.comp', Continuous.prodMk_left, continuous_const]",
+    "modelLabel": "simp",
+    "modelScore": -1.0670001422397146,
+    "attachedVerifiedPremises": [
+      "stepWeight_continuous",
+      "Continuous.comp'",
+      "Continuous.prodMk_left",
+      "continuous_const"
+    ],
+    "goal": "theorem transferStep_parameter_continuous_try082 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) (a : TemporalSlice k) : Continuous fun x : Omega k \u00d7 Omega k => stepWeight k \u03b2 x.1 a x.2"
+  },
+  {
+    "id": "transferStep_parameter_continuous",
+    "attempt": "transferStep_parameter_continuous_try083",
+    "tactic": "simp [stepWeight_continuous, Continuous.comp', Continuous.prodMk, continuous_id]",
+    "modelLabel": "simp",
+    "modelScore": -1.0670001422397146,
+    "attachedVerifiedPremises": [
+      "stepWeight_continuous",
+      "Continuous.comp'",
+      "Continuous.prodMk",
+      "continuous_id"
+    ],
+    "goal": "theorem transferStep_parameter_continuous_try083 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) (a : TemporalSlice k) : Continuous fun x : Omega k \u00d7 Omega k => stepWeight k \u03b2 x.1 a x.2"
+  },
+  {
+    "id": "transferStep_parameter_continuous",
+    "attempt": "transferStep_parameter_continuous_try084",
+    "tactic": "simp [stepWeight_continuous, Continuous.comp', Continuous.prodMk, continuous_const]",
+    "modelLabel": "simp",
+    "modelScore": -1.0670001422397146,
+    "attachedVerifiedPremises": [
+      "stepWeight_continuous",
+      "Continuous.comp'",
+      "Continuous.prodMk",
+      "continuous_const"
+    ],
+    "goal": "theorem transferStep_parameter_continuous_try084 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) (a : TemporalSlice k) : Continuous fun x : Omega k \u00d7 Omega k => stepWeight k \u03b2 x.1 a x.2"
+  },
+  {
+    "id": "transferStep_parameter_continuous",
+    "attempt": "transferStep_parameter_continuous_try085",
+    "tactic": "simp [stepWeight_continuous, Continuous.comp', continuous_id, continuous_const]",
+    "modelLabel": "simp",
+    "modelScore": -1.0670001422397146,
+    "attachedVerifiedPremises": [
+      "stepWeight_continuous",
+      "Continuous.comp'",
+      "continuous_id",
+      "continuous_const"
+    ],
+    "goal": "theorem transferStep_parameter_continuous_try085 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) (a : TemporalSlice k) : Continuous fun x : Omega k \u00d7 Omega k => stepWeight k \u03b2 x.1 a x.2"
+  },
+  {
+    "id": "transferStep_parameter_continuous",
+    "attempt": "transferStep_parameter_continuous_try086",
+    "tactic": "simp [stepWeight_continuous, Continuous.prodMk_left, Continuous.prodMk, continuous_id]",
+    "modelLabel": "simp",
+    "modelScore": -1.0670001422397146,
+    "attachedVerifiedPremises": [
+      "stepWeight_continuous",
+      "Continuous.prodMk_left",
+      "Continuous.prodMk",
+      "continuous_id"
+    ],
+    "goal": "theorem transferStep_parameter_continuous_try086 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) (a : TemporalSlice k) : Continuous fun x : Omega k \u00d7 Omega k => stepWeight k \u03b2 x.1 a x.2"
+  },
+  {
+    "id": "transferStep_parameter_continuous",
+    "attempt": "transferStep_parameter_continuous_try087",
+    "tactic": "simp [stepWeight_continuous, Continuous.prodMk_left, Continuous.prodMk, continuous_const]",
+    "modelLabel": "simp",
+    "modelScore": -1.0670001422397146,
+    "attachedVerifiedPremises": [
+      "stepWeight_continuous",
+      "Continuous.prodMk_left",
+      "Continuous.prodMk",
+      "continuous_const"
+    ],
+    "goal": "theorem transferStep_parameter_continuous_try087 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) (a : TemporalSlice k) : Continuous fun x : Omega k \u00d7 Omega k => stepWeight k \u03b2 x.1 a x.2"
+  },
+  {
+    "id": "transferStep_parameter_continuous",
+    "attempt": "transferStep_parameter_continuous_try088",
+    "tactic": "simp [stepWeight_continuous, Continuous.prodMk_left, continuous_id, continuous_const]",
+    "modelLabel": "simp",
+    "modelScore": -1.0670001422397146,
+    "attachedVerifiedPremises": [
+      "stepWeight_continuous",
+      "Continuous.prodMk_left",
+      "continuous_id",
+      "continuous_const"
+    ],
+    "goal": "theorem transferStep_parameter_continuous_try088 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) (a : TemporalSlice k) : Continuous fun x : Omega k \u00d7 Omega k => stepWeight k \u03b2 x.1 a x.2"
+  },
+  {
+    "id": "transferStep_parameter_continuous",
+    "attempt": "transferStep_parameter_continuous_try089",
+    "tactic": "simp [stepWeight_continuous, Continuous.prodMk, continuous_id, continuous_const]",
+    "modelLabel": "simp",
+    "modelScore": -1.0670001422397146,
+    "attachedVerifiedPremises": [
+      "stepWeight_continuous",
+      "Continuous.prodMk",
+      "continuous_id",
+      "continuous_const"
+    ],
+    "goal": "theorem transferStep_parameter_continuous_try089 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) (a : TemporalSlice k) : Continuous fun x : Omega k \u00d7 Omega k => stepWeight k \u03b2 x.1 a x.2"
+  },
+  {
+    "id": "transferStep_parameter_continuous",
+    "attempt": "transferStep_parameter_continuous_try090",
+    "tactic": "simp [Continuous.comp', Continuous.prodMk_left, Continuous.prodMk, continuous_id]",
+    "modelLabel": "simp",
+    "modelScore": -1.0670001422397146,
+    "attachedVerifiedPremises": [
+      "Continuous.comp'",
+      "Continuous.prodMk_left",
+      "Continuous.prodMk",
+      "continuous_id"
+    ],
+    "goal": "theorem transferStep_parameter_continuous_try090 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) (a : TemporalSlice k) : Continuous fun x : Omega k \u00d7 Omega k => stepWeight k \u03b2 x.1 a x.2"
+  },
+  {
+    "id": "transferStep_parameter_continuous",
+    "attempt": "transferStep_parameter_continuous_try091",
+    "tactic": "simp [Continuous.comp', Continuous.prodMk_left, Continuous.prodMk, continuous_const]",
+    "modelLabel": "simp",
+    "modelScore": -1.0670001422397146,
+    "attachedVerifiedPremises": [
+      "Continuous.comp'",
+      "Continuous.prodMk_left",
+      "Continuous.prodMk",
+      "continuous_const"
+    ],
+    "goal": "theorem transferStep_parameter_continuous_try091 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) (a : TemporalSlice k) : Continuous fun x : Omega k \u00d7 Omega k => stepWeight k \u03b2 x.1 a x.2"
+  },
+  {
+    "id": "transferStep_parameter_continuous",
+    "attempt": "transferStep_parameter_continuous_try092",
+    "tactic": "simp [Continuous.comp', Continuous.prodMk_left, continuous_id, continuous_const]",
+    "modelLabel": "simp",
+    "modelScore": -1.0670001422397146,
+    "attachedVerifiedPremises": [
+      "Continuous.comp'",
+      "Continuous.prodMk_left",
+      "continuous_id",
+      "continuous_const"
+    ],
+    "goal": "theorem transferStep_parameter_continuous_try092 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) (a : TemporalSlice k) : Continuous fun x : Omega k \u00d7 Omega k => stepWeight k \u03b2 x.1 a x.2"
+  },
+  {
+    "id": "transferStep_parameter_continuous",
+    "attempt": "transferStep_parameter_continuous_try093",
+    "tactic": "simp [Continuous.comp', Continuous.prodMk, continuous_id, continuous_const]",
+    "modelLabel": "simp",
+    "modelScore": -1.0670001422397146,
+    "attachedVerifiedPremises": [
+      "Continuous.comp'",
+      "Continuous.prodMk",
+      "continuous_id",
+      "continuous_const"
+    ],
+    "goal": "theorem transferStep_parameter_continuous_try093 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) (a : TemporalSlice k) : Continuous fun x : Omega k \u00d7 Omega k => stepWeight k \u03b2 x.1 a x.2"
+  },
+  {
+    "id": "transferStep_parameter_continuous",
+    "attempt": "transferStep_parameter_continuous_try094",
+    "tactic": "simp [Continuous.prodMk_left, Continuous.prodMk, continuous_id, continuous_const]",
+    "modelLabel": "simp",
+    "modelScore": -1.0670001422397146,
+    "attachedVerifiedPremises": [
+      "Continuous.prodMk_left",
+      "Continuous.prodMk",
+      "continuous_id",
+      "continuous_const"
+    ],
+    "goal": "theorem transferStep_parameter_continuous_try094 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) (a : TemporalSlice k) : Continuous fun x : Omega k \u00d7 Omega k => stepWeight k \u03b2 x.1 a x.2"
+  },
+  {
+    "id": "transferStep_parameter_continuous",
+    "attempt": "transferStep_parameter_continuous_try095",
+    "tactic": "simp [stepWeight_continuous, Continuous.comp', Continuous.prodMk_left, Continuous.prodMk, continuous_id]",
+    "modelLabel": "simp",
+    "modelScore": -1.0670001422397146,
+    "attachedVerifiedPremises": [
+      "stepWeight_continuous",
+      "Continuous.comp'",
+      "Continuous.prodMk_left",
+      "Continuous.prodMk",
+      "continuous_id"
+    ],
+    "goal": "theorem transferStep_parameter_continuous_try095 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) (a : TemporalSlice k) : Continuous fun x : Omega k \u00d7 Omega k => stepWeight k \u03b2 x.1 a x.2"
+  },
+  {
+    "id": "transferStep_parameter_continuous",
+    "attempt": "transferStep_parameter_continuous_try096",
+    "tactic": "simp [stepWeight_continuous, Continuous.comp', Continuous.prodMk_left, Continuous.prodMk, continuous_const]",
+    "modelLabel": "simp",
+    "modelScore": -1.0670001422397146,
+    "attachedVerifiedPremises": [
+      "stepWeight_continuous",
+      "Continuous.comp'",
+      "Continuous.prodMk_left",
+      "Continuous.prodMk",
+      "continuous_const"
+    ],
+    "goal": "theorem transferStep_parameter_continuous_try096 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) (a : TemporalSlice k) : Continuous fun x : Omega k \u00d7 Omega k => stepWeight k \u03b2 x.1 a x.2"
+  },
+  {
+    "id": "transferStep_parameter_continuous",
+    "attempt": "transferStep_parameter_continuous_try097",
+    "tactic": "simp [stepWeight_continuous, Continuous.comp', Continuous.prodMk_left, continuous_id, continuous_const]",
+    "modelLabel": "simp",
+    "modelScore": -1.0670001422397146,
+    "attachedVerifiedPremises": [
+      "stepWeight_continuous",
+      "Continuous.comp'",
+      "Continuous.prodMk_left",
+      "continuous_id",
+      "continuous_const"
+    ],
+    "goal": "theorem transferStep_parameter_continuous_try097 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) (a : TemporalSlice k) : Continuous fun x : Omega k \u00d7 Omega k => stepWeight k \u03b2 x.1 a x.2"
+  },
+  {
+    "id": "transferStep_parameter_continuous",
+    "attempt": "transferStep_parameter_continuous_try098",
+    "tactic": "simp [stepWeight_continuous, Continuous.comp', Continuous.prodMk, continuous_id, continuous_const]",
+    "modelLabel": "simp",
+    "modelScore": -1.0670001422397146,
+    "attachedVerifiedPremises": [
+      "stepWeight_continuous",
+      "Continuous.comp'",
+      "Continuous.prodMk",
+      "continuous_id",
+      "continuous_const"
+    ],
+    "goal": "theorem transferStep_parameter_continuous_try098 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) (a : TemporalSlice k) : Continuous fun x : Omega k \u00d7 Omega k => stepWeight k \u03b2 x.1 a x.2"
+  },
+  {
+    "id": "transferStep_parameter_continuous",
+    "attempt": "transferStep_parameter_continuous_try099",
+    "tactic": "simp [stepWeight_continuous, Continuous.prodMk_left, Continuous.prodMk, continuous_id, continuous_const]",
+    "modelLabel": "simp",
+    "modelScore": -1.0670001422397146,
+    "attachedVerifiedPremises": [
+      "stepWeight_continuous",
+      "Continuous.prodMk_left",
+      "Continuous.prodMk",
+      "continuous_id",
+      "continuous_const"
+    ],
+    "goal": "theorem transferStep_parameter_continuous_try099 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) (a : TemporalSlice k) : Continuous fun x : Omega k \u00d7 Omega k => stepWeight k \u03b2 x.1 a x.2"
+  }
+]

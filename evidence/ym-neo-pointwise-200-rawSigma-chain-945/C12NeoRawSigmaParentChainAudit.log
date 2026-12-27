@@ -1,0 +1,40 @@
+'AxiomFiniteNeutralSourceTyping.rawSigma_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+theorem AxiomFiniteNeutralSourceTyping.rawRestrict_coordinate_measurable : ∀ (k : Fin 3 → ℕ) (t : ℕ)
+  (E : Finset (FiniteRawLink k t)) (l : ↥E), Measurable fun u => u ↑l :=
+fun k t E l => measurable_pi_apply ↑l
+theorem AxiomFiniteNeutralSourceTyping.rawRestrict_measurable : ∀ (k : Fin 3 → ℕ) (t : ℕ)
+  (E : Finset (FiniteRawLink k t)), Measurable fun u l => u ↑l :=
+fun k t E =>
+  (fun {α δ} {X} [MeasurableSpace α] [(a : δ) → MeasurableSpace (X a)] {g} => measurable_pi_iff.mpr) fun a =>
+    rawRestrict_coordinate_measurable k t E a
+theorem AxiomFiniteNeutralSourceTyping.rawSigma_le_of_rawRestrict_measurable : ∀ (k : Fin 3 → ℕ) (t : ℕ)
+  (E : Finset (FiniteRawLink k t)), (Measurable fun u l => u ↑l) → rawSigma k t E ≤ inferInstance :=
+fun k t E hm => rawSigma_le_of_rawRestrict_measurable._proof_1_2 k t E hm
+theorem AxiomFiniteNeutralSourceTyping.rawSigma_le : ∀ (k : Fin 3 → ℕ) (t : ℕ) (E : Finset (FiniteRawLink k t)),
+  rawSigma k t E ≤ inferInstance :=
+fun k t E => rawSigma_le_of_rawRestrict_measurable k t E (rawRestrict_measurable k t E)
+'AxiomFiniteNeutralSourceChainFixture.unrelatedPositive' does not depend on any axioms
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoRawSigmaParentChainAudit.lean:44:2: error: Tactic `apply` failed: could not unify the conclusion of 'Eq.refl'
+  ?a = ?a
+with the goal
+  a.succ = b.succ
+
+Note: The full type of 'Eq.refl' is
+  ∀ {α : Sort ?u.5} (a : α), a = a
+
+a b : ℕ
+⊢ a.succ = b.succ
+'AxiomFiniteNeutralSourceChainFixture.unrelatedNegative' depends on axioms: [sorryAx]
+cumulative profiling times:
+	attribute application 0.00721ms
+	declTypeLinter 0.903ms
+	elaboration 0.162ms
+	fix level params 0.00417ms
+	instantiate metavars 0.00475ms
+	let-to-have transformation 0.004ms
+	process pre-definitions 0.067ms
+	share common exprs 0.0236ms
+	tactic execution 8.83ms
+	tacticAnalysis 1.29ms
+	type checking 0.148ms
+	typeclass inference 0.297ms

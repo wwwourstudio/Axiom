@@ -1,0 +1,17 @@
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoRawSigmaParentReplay.lean:11:48: error: invalid `grind` theorem, failed to find a usable pattern using different modifiers
+'AxiomFiniteNeutralSourceTyping.rawSigma_le' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+cumulative profiling times:
+	attribute application 0.00775ms
+	congr simp thm 0.378ms
+	declTypeLinter 0.895ms
+	elaboration 1.89ms
+	fix level params 0.00912ms
+	instantiate metavars 0.00362ms
+	interpretation 0.0235ms
+	let-to-have transformation 0.0055ms
+	process pre-definitions 0.0973ms
+	share common exprs 0.0442ms
+	simp 8.82ms
+	tactic execution 28.6ms
+	type checking 0.148ms
+	typeclass inference 0.631ms

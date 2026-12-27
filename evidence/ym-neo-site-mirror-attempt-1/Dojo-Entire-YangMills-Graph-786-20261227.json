@@ -1,0 +1,3521 @@
+{
+  "description": "Entire canonical Yang-Mills ledger with actual Dojo typed note triage on local GPU",
+  "canonicalCommit": "d561fd35055570d37aa0238aec3b2063ac1aef64",
+  "modelSha256": "ceb9b50b5e59f14df5a2c7c6c96741db2e0eb4f3c65b4a7fef83a234d5e0be69",
+  "device": "Device(gpu, 0)",
+  "nodes": [
+    {
+      "scope": "continuum",
+      "id": "C01",
+      "status": "native_verified_finite_specialization",
+      "statement": "Finite compact-link Wilson partition function Z is finite and positive; normalized measure exists relative to product Haar.",
+      "depText": "compact G, continuous finite action",
+      "verified": true,
+      "dojoNoteDecision": "retain",
+      "latent": [
+        0.45313990116119385,
+        0.7279546856880188,
+        0.053495943546295166,
+        0.5463376045227051
+      ]
+    },
+    {
+      "scope": "continuum",
+      "id": "C02",
+      "status": "native_verified_finite_specialization",
+      "statement": "Exact lattice gauge transformation on links preserves Haar and all plaquette trace factors, hence the law.",
+      "depText": "C01",
+      "verified": true,
+      "dojoNoteDecision": "retain",
+      "latent": [
+        0.45313990116119385,
+        0.7279546856880188,
+        0.053495943546295166,
+        0.5463376045227051
+      ]
+    },
+    {
+      "scope": "continuum",
+      "id": "C03",
+      "status": "open_native_RP01_RP02a_RP02b_only",
+      "statement": "Appropriate time-link and time-site reflection quadratic forms are nonnegative on physical positive-time cylinders.",
+      "depText": "Wilson reflection-positive discretization; actual boundary/reflection compatibility",
+      "verified": false,
+      "dojoNoteDecision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.03106267750263214,
+        0.528281569480896
+      ]
+    },
+    {
+      "scope": "continuum",
+      "id": "C04",
+      "status": "unbound_actual_statement",
+      "statement": "Normalized symmetric positive transfer on the physical fixed-volume space has the specified stationary top singlet state; its time step is a.",
+      "depText": "C01–03, strict kernel positivity and spectral construction",
+      "verified": false,
+      "dojoNoteDecision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.03106267750263214,
+        0.528281569480896
+      ]
+    },
+    {
+      "scope": "continuum",
+      "id": "C05",
+      "status": "unbound_actual_statement",
+      "statement": "At fixed cutoff, a consistent subsequence of increasing boxes has a local weak limit on the countably indexed product of compact link spaces.",
+      "depText": "C01, compactness/projection consistency",
+      "verified": false,
+      "dojoNoteDecision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.03106267750263214,
+        0.528281569480896
+      ]
+    },
+    {
+      "scope": "continuum",
+      "id": "C06",
+      "status": "unbound_actual_statement",
+      "statement": "Local weak limit preserves cylinder reflection positivity, gauge symmetry and supported inherited translations.",
+      "depText": "C02–03,C05; continuous local tests",
+      "verified": false,
+      "dojoNoteDecision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.03106267750263214,
+        0.528281569480896
+      ]
+    },
+    {
+      "scope": "continuum",
+      "id": "C07",
+      "status": "unbound_actual_statement",
+      "statement": "Select a cutoff stationary state family whose spatial limit is translation invariant and boundary independent on all declared observables.",
+      "depText": "C04–06",
+      "verified": false,
+      "dojoNoteDecision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.03106267750263214,
+        0.528281569480896
+      ]
+    },
+    {
+      "scope": "continuum",
+      "id": "C08",
+      "status": "unbound_actual_statement",
+      "statement": "Exact blocking pushforward, source measures, gauge equivariance and retained/complement spaces are identified at every scale.",
+      "depText": "C02–04; actual block maps",
+      "verified": false,
+      "dojoNoteDecision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.03106267750263214,
+        0.528281569480896
+      ]
+    },
+    {
+      "scope": "continuum",
+      "id": "C09",
+      "status": "unbound_actual_statement",
+      "statement": "Derive uniform one-step relevant/marginal/stable coordinate estimates from actual pushed-forward Wilson interactions; sum all multiscale exceptional histories with uniform constants.",
+      "depText": "C08; H.13/H.19",
+      "verified": false,
+      "dojoNoteDecision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.03106267750263214,
+        0.528281569480896
+      ]
+    },
+    {
+      "scope": "continuum",
+      "id": "C10",
+      "status": "unbound_actual_statement",
+      "statement": "Prove chosen gauge-invariant relevant/marginal coordinates exhaustive and remaining interactions contract.",
+      "depText": "C09; H.23",
+      "verified": false,
+      "dojoNoteDecision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.03106267750263214,
+        0.528281569480896
+      ]
+    },
+    {
+      "scope": "continuum",
+      "id": "C11",
+      "status": "unbound_actual_statement",
+      "statement": "Tune and match an RG family with a single physical calibration, universal asymptotically free coefficients and controlled remainders across horizons.",
+      "depText": "C09–10; I.33, J.33, K.43",
+      "verified": false,
+      "dojoNoteDecision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.03106267750263214,
+        0.528281569480896
+      ]
+    },
+    {
+      "scope": "continuum",
+      "id": "C12",
+      "status": "unbound_actual_statement",
+      "statement": "Prove terminal physical form gap, discarded-sector coercivity and reverse-transfer losses leaving a common strictly positive margin.",
+      "depText": "C11; H.33–35; J.33 plus either J.10/J.18 or J.23/J.27",
+      "verified": false,
+      "dojoNoteDecision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.03106267750263214,
+        0.528281569480896
+      ]
+    },
+    {
+      "scope": "continuum",
+      "id": "C13",
+      "status": "unbound_actual_statement",
+      "statement": "On every sufficiently fine selected cutoff and all volumes, H_a,V form dominates m_*||(I−P_a,V)u||² with the same m_*>0.",
+      "depText": "C12; J.35",
+      "verified": false,
+      "dojoNoteDecision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.03106267750263214,
+        0.528281569480896
+      ]
+    },
+    {
+      "scope": "continuum",
+      "id": "C14",
+      "status": "unbound_actual_statement",
+      "statement": "Every fixed positive-resolution observable is a specified gauge-invariant smeared/regularized coordinate with cutoff-independent target topology; local unflowed fields are a separate family.",
+      "depText": "C07,C11; K.8",
+      "verified": false,
+      "dojoNoteDecision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.03106267750263214,
+        0.528281569480896
+      ]
+    },
+    {
+      "scope": "continuum",
+      "id": "C15",
+      "status": "unbound_actual_statement",
+      "statement": "For every ε>0 choose a compact subset in the joint regularized state space with probability ≥1−ε uniformly over selected cutoff states.",
+      "depText": "C14; K.8",
+      "verified": false,
+      "dojoNoteDecision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.03106267750263214,
+        0.528281569480896
+      ]
+    },
+    {
+      "scope": "continuum",
+      "id": "C16",
+      "status": "unbound_actual_statement",
+      "statement": "Prokhorov/subsequence gives joint Radon law on that space with weak convergence for bounded continuous tests.",
+      "depText": "C15 and topology hypotheses",
+      "verified": false,
+      "dojoNoteDecision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.03106267750263214,
+        0.528281569480896
+      ]
+    },
+    {
+      "scope": "continuum",
+      "id": "C17",
+      "status": "unbound_actual_statement",
+      "statement": "For every regularized label tuple and Schwartz test, obtain seminorm-based uniform moment bounds of order high enough for uniform integrability.",
+      "depText": "C14; K.12",
+      "verified": false,
+      "dojoNoteDecision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.03106267750263214,
+        0.528281569480896
+      ]
+    },
+    {
+      "scope": "continuum",
+      "id": "C18",
+      "status": "unbound_actual_statement",
+      "statement": "Regularized polynomial moments converge on common tests, define tempered distribution tensors and inherit permutation symmetry.",
+      "depText": "C16–17; uniform integrability and continuity",
+      "verified": false,
+      "dojoNoteDecision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.03106267750263214,
+        0.528281569480896
+      ]
+    },
+    {
+      "scope": "continuum",
+      "id": "C19",
+      "status": "unbound_actual_statement",
+      "statement": "Lattice approximations to arbitrary physical translations converge consistently, and rotations in compact subsets of O(4) have vanishing anisotropy error.",
+      "depText": "C18; K.19–20",
+      "verified": false,
+      "dojoNoteDecision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.03106267750263214,
+        0.528281569480896
+      ]
+    },
+    {
+      "scope": "continuum",
+      "id": "C20",
+      "status": "unbound_actual_statement",
+      "statement": "Full Euclidean covariance of regularized Schwinger tensors follows by density and convergence.",
+      "depText": "C18–19",
+      "verified": false,
+      "dojoNoteDecision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.03106267750263214,
+        0.528281569480896
+      ]
+    },
+    {
+      "scope": "continuum",
+      "id": "C21",
+      "status": "unbound_actual_statement",
+      "statement": "Reflection action on regularized insertions respects time-support/reflection-compatible approximants; reflected polynomial evaluations converge.",
+      "depText": "C03,C18; K.23 premises",
+      "verified": false,
+      "dojoNoteDecision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.03106267750263214,
+        0.528281569480896
+      ]
+    },
+    {
+      "scope": "continuum",
+      "id": "C22",
+      "status": "unbound_actual_statement",
+      "statement": "Regularized continuum reflection positivity follows by limit on finite positive-time polynomial tests.",
+      "depText": "C21",
+      "verified": false,
+      "dojoNoteDecision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.03106267750263214,
+        0.528281569480896
+      ]
+    },
+    {
+      "scope": "continuum",
+      "id": "C23",
+      "status": "unbound_actual_statement",
+      "statement": "Supply uniform factorial/order-controlled bound across n using a fixed continuous Hilbertian Schwartz seminorm; regularized positive OS norm and higher connected witness survive.",
+      "depText": "C17–18; K.29/K.35",
+      "verified": false,
+      "dojoNoteDecision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.03106267750263214,
+        0.528281569480896
+      ]
+    },
+    {
+      "scope": "continuum",
+      "id": "C24",
+      "status": "unbound_actual_statement",
+      "statement": "Construct actual renormalized unflowed O_P,a for generating gauge-invariant local differential curvature-polynomial labels P with fixed tensor conjugations and mixing prescriptions.",
+      "depText": "C11; K.42/K.43",
+      "verified": false,
+      "dojoNoteDecision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.03106267750263214,
+        0.528281569480896
+      ]
+    },
+    {
+      "scope": "continuum",
+      "id": "C25",
+      "status": "unbound_actual_statement",
+      "statement": "For each local field tuple, renormalized joint distributions converge on Schwartz tests flat to all orders on every coincidence diagonal.",
+      "depText": "C24, selected state family C07",
+      "verified": false,
+      "dojoNoteDecision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.03106267750263214,
+        0.528281569480896
+      ]
+    },
+    {
+      "scope": "continuum",
+      "id": "C26",
+      "status": "unbound_actual_statement",
+      "statement": "Construct a specified full-Schwartz extension and prove convergence to it, with consistent contact counterterms.",
+      "depText": "C25; independent K.43 data",
+      "verified": false,
+      "dojoNoteDecision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.03106267750263214,
+        0.528281569480896
+      ]
+    },
+    {
+      "scope": "continuum",
+      "id": "C27",
+      "status": "unbound_actual_statement",
+      "statement": "Full local distributions are tempered and normalized at degree 0; form a continuous functional on the finite-word Borchers-Uhlmann test algebra.",
+      "depText": "C26; distribution seminorm estimates",
+      "verified": false,
+      "dojoNoteDecision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.03106267750263214,
+        0.528281569480896
+      ]
+    },
+    {
+      "scope": "continuum",
+      "id": "C28",
+      "status": "unbound_actual_statement",
+      "statement": "Tensor permutation symmetry, conjugation and Euclidean covariance hold on full local tests including contacts, not only separated tests.",
+      "depText": "C26–27",
+      "verified": false,
+      "dojoNoteDecision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.03106267750263214,
+        0.528281569480896
+      ]
+    },
+    {
+      "scope": "continuum",
+      "id": "C29",
+      "status": "unbound_actual_statement",
+      "statement": "For every finite collection of positive-time test words F_i and complex c_i, sum conj(c_i)c_j S(Θ F_i F_j)≥0.",
+      "depText": "C26–28; actual reflection-compatible contact extension",
+      "verified": false,
+      "dojoNoteDecision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.03106267750263214,
+        0.528281569480896
+      ]
+    },
+    {
+      "scope": "continuum",
+      "id": "C30",
+      "status": "unbound_actual_statement",
+      "statement": "The local corrected OS growth criterion holds, e.g. source's sufficient factorial bound with uniform order controls.",
+      "depText": "C27; M.6/B.11",
+      "verified": false,
+      "dojoNoteDecision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.03106267750263214,
+        0.528281569480896
+      ]
+    },
+    {
+      "scope": "continuum",
+      "id": "C31",
+      "status": "unbound_actual_statement",
+      "statement": "For each local finite test word pair F,G with separated translated supports, S(F τ_xG)→S(F)S(G) along the required Euclidean directions.",
+      "depText": "C26–30; actual uniform clustering or independent proof",
+      "verified": false,
+      "dojoNoteDecision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.03106267750263214,
+        0.528281569480896
+      ]
+    },
+    {
+      "scope": "continuum",
+      "id": "C32",
+      "status": "unbound_actual_statement",
+      "statement": "Gauge Ward rows, curvature/Bianchi and differential descendants pass on all Schwartz tests with predetermined contact terms; no disappearing identities at diagonals.",
+      "depText": "C24–28; K.43",
+      "verified": false,
+      "dojoNoteDecision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.03106267750263214,
+        0.528281569480896
+      ]
+    },
+    {
+      "scope": "continuum",
+      "id": "C33",
+      "status": "unbound_actual_statement",
+      "statement": "Fix operator mixing by nondegenerate renormalization conditions and match curvature-square/action coefficient, short-distance/OPE/asymptotic freedom predictions to C11.",
+      "depText": "C24–28,C32",
+      "verified": false,
+      "dojoNoteDecision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.03106267750263214,
+        0.528281569480896
+      ]
+    },
+    {
+      "scope": "continuum",
+      "id": "C34",
+      "status": "unbound_actual_statement",
+      "statement": "For every auxiliary regulator or relevant/marginal deformation, prove vanishing FULL local Schwinger differences by insertion estimates; small bare coefficients alone insufficient.",
+      "depText": "C24–26,C33",
+      "verified": false,
+      "dojoNoteDecision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.03106267750263214,
+        0.528281569480896
+      ]
+    },
+    {
+      "scope": "continuum",
+      "id": "C35",
+      "status": "unbound_actual_statement",
+      "statement": "Construct conserved normalized local stress tensor with Ward/contact relations, and reconstruct its charges as the translation generators on their stated domain.",
+      "depText": "C32–34,C39 below",
+      "verified": false,
+      "dojoNoteDecision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.03106267750263214,
+        0.528281569480896
+      ]
+    },
+    {
+      "scope": "continuum",
+      "id": "C36",
+      "status": "unbound_actual_statement",
+      "statement": "A centered positive-time local test word has strictly positive local OS norm; at least one separated-support higher connected local correlator is nonzero.",
+      "depText": "C26,C29; witnesses independent of C23",
+      "verified": false,
+      "dojoNoteDecision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.03106267750263214,
+        0.528281569480896
+      ]
+    },
+    {
+      "scope": "continuum",
+      "id": "C37",
+      "status": "unbound_actual_statement",
+      "statement": "Local field family generates intended physical cyclic sector and separates local states; specify all additional field labels if needed.",
+      "depText": "C24,C32–36",
+      "verified": false,
+      "dojoNoteDecision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.03106267750263214,
+        0.528281569480896
+      ]
+    },
+    {
+      "scope": "continuum",
+      "id": "C38",
+      "status": "unbound_actual_statement",
+      "statement": "Positive reflected sesquilinear form yields null-space quotient and completed physical Hilbert space; unit gives norm-one vacuum.",
+      "depText": "C29; C30; positivity Cauchy–Schwarz",
+      "verified": false,
+      "dojoNoteDecision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.03106267750263214,
+        0.528281569480896
+      ]
+    },
+    {
+      "scope": "continuum",
+      "id": "C39",
+      "status": "unbound_actual_statement",
+      "statement": "Corrected OS reconstruction gives strongly continuous Poincaré action, positive energy, common invariant dense field domain, local commuting fields on that domain, cyclic invariant vacuum and nonnegative self-adjoint H_loc.",
+      "depText": "C27–31,C38; established reconstruction theorem",
+      "verified": false,
+      "dojoNoteDecision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.03106267750263214,
+        0.528281569480896
+      ]
+    },
+    {
+      "scope": "continuum",
+      "id": "C40",
+      "status": "unbound_actual_statement",
+      "statement": "If required, promote weak domain locality to local bounded operator algebras via essential self-adjointness and strong commutation of spacelike separated closures, plus covariance and cyclicity.",
+      "depText": "C39; B.13 explicitly extra",
+      "verified": false,
+      "dojoNoteDecision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.03106267750263214,
+        0.528281569480896
+      ]
+    },
+    {
+      "scope": "continuum",
+      "id": "C41",
+      "status": "unbound_actual_statement",
+      "statement": "A common bounded gauge-invariant positive-time algebra C has quotient images dense in every cutoff physical Hilbert space and its continuum bounded space.",
+      "depText": "C07,C11,C37; L.37",
+      "verified": false,
+      "dojoNoteDecision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.03106267750263214,
+        0.528281569480896
+      ]
+    },
+    {
+      "scope": "continuum",
+      "id": "C42",
+      "status": "unbound_actual_statement",
+      "statement": "Reflection norm pairings converge for every F,G in C, including common unit vector normalized in all spaces.",
+      "depText": "C41; L.37",
+      "verified": false,
+      "dojoNoteDecision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.03106267750263214,
+        0.528281569480896
+      ]
+    },
+    {
+      "scope": "continuum",
+      "id": "C43",
+      "status": "unbound_actual_statement",
+      "statement": "For every fixed physical t≥0 and F,G∈C, ⟨[F]_a,S_a(t)[G]_a⟩→⟨[F],S_b(t)[G]⟩. S_b is strongly continuous symmetric contraction semigroup with invariant unit; cutoff/continuum use same physical time.",
+      "depText": "C41–42; L.37",
+      "verified": false,
+      "dojoNoteDecision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.03106267750263214,
+        0.528281569480896
+      ]
+    },
+    {
+      "scope": "continuum",
+      "id": "C44",
+      "status": "unbound_actual_statement",
+      "statement": "From convergence of core pairings and semigroup composition, weak plus norm convergence yields intrinsic strong semigroup convergence; extend to all convergent vectors by contractivity.",
+      "depText": "C41–43, self-adjoint semigroups",
+      "verified": false,
+      "dojoNoteDecision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.03106267750263214,
+        0.528281569480896
+      ]
+    },
+    {
+      "scope": "continuum",
+      "id": "C45",
+      "status": "unbound_actual_statement",
+      "statement": "Generalized Mosco recovery for closed nonnegative physical energy forms follows from that strong semigroup convergence; the common normalized unit gives strongly convergent vacuum projections.",
+      "depText": "C44; L.35–36, L.39",
+      "verified": false,
+      "dojoNoteDecision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.03106267750263214,
+        0.528281569480896
+      ]
+    },
+    {
+      "scope": "continuum",
+      "id": "C46",
+      "status": "unbound_actual_statement",
+      "statement": "Alternative common-rate route: cutoff dense centered vectors satisfy ⟨v,S_a(t)v⟩≤C_a,v exp(−m_*t) for all t≥0, one volume/cutoff-independent m_*>0.",
+      "depText": "C12, or independent genuine physical estimate",
+      "verified": false,
+      "dojoNoteDecision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.03106267750263214,
+        0.528281569480896
+      ]
+    },
+    {
+      "scope": "continuum",
+      "id": "C47",
+      "status": "unbound_actual_statement",
+      "statement": "For each spectral interval (0,r] with r<m_*, positivity of spectral measure and C46 force spectral weight zero on dense centered core, hence everywhere.",
+      "depText": "C46; spectral theorem",
+      "verified": false,
+      "dojoNoteDecision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.03106267750263214,
+        0.528281569480896
+      ]
+    },
+    {
+      "scope": "continuum",
+      "id": "C48",
+      "status": "unbound_actual_statement",
+      "statement": "Cutoff form lower bound passes through recovery: E_a(u_a)→E(u), u_a→u and P_a u_a→Pu imply E(u)≥m_*||(I−P)u||².",
+      "depText": "C13 or C47; C45",
+      "verified": false,
+      "dojoNoteDecision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.03106267750263214,
+        0.528281569480896
+      ]
+    },
+    {
+      "scope": "continuum",
+      "id": "C49",
+      "status": "unbound_actual_statement",
+      "statement": "Construct onto vacuum-preserving unitary W from full bounded comparison Hilbert space onto the cyclic local reconstruction, intertwining semigroups for every physical t≥0.",
+      "depText": "C37,C39,C41–43; M.29/K.43",
+      "verified": false,
+      "dojoNoteDecision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.03106267750263214,
+        0.528281569480896
+      ]
+    },
+    {
+      "scope": "continuum",
+      "id": "C50",
+      "status": "unbound_actual_statement",
+      "statement": "Equality of generators and domains under W follows from semigroup uniqueness, so C48 transfers to actual local H_loc.",
+      "depText": "C49,C48",
+      "verified": false,
+      "dojoNoteDecision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.03106267750263214,
+        0.528281569480896
+      ]
+    },
+    {
+      "scope": "continuum",
+      "id": "C51",
+      "status": "unbound_actual_statement",
+      "statement": "The reconstructed physical kernel consists only of the vacuum via C50 and invariant unit; positive local witness ensures nonzero complement, hence finite positive bottom of positive spectrum ≥m_*.",
+      "depText": "C36,C50; spectral theorem",
+      "verified": false,
+      "dojoNoteDecision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.03106267750263214,
+        0.528281569480896
+      ]
+    },
+    {
+      "scope": "continuum",
+      "id": "C52",
+      "status": "unbound_actual_statement",
+      "statement": "All above statements hold for each compact simple G with same theory identification, physical units, unbounded spatial exhaustion and required axiomatic endpoint.",
+      "depText": "C01–51; Clay §4",
+      "verified": false,
+      "dojoNoteDecision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.03106267750263214,
+        0.528281569480896
+      ]
+    },
+    {
+      "scope": "finite-SU2",
+      "id": "FIN-C01.01",
+      "status": "native_verified",
+      "statement": "Exact constructed SU(2) finite dyadic periodic Wilson probability, Haar reference.",
+      "deps": [],
+      "verified": true,
+      "dojoNoteDecision": "retain",
+      "latent": [
+        0.45313990116119385,
+        0.7279546856880188,
+        0.053495943546295166,
+        0.5463376045227051
+      ]
+    },
+    {
+      "scope": "finite-SU2",
+      "id": "FIN-C01.02",
+      "status": "native_verified",
+      "statement": "Finite action cap and positive Boltzmann/partition floor; regulator dependent.",
+      "deps": [
+        "FIN-C01.01"
+      ],
+      "verified": true,
+      "dojoNoteDecision": "retain",
+      "latent": [
+        0.45313990116119385,
+        0.7279546856880188,
+        0.053495943546295166,
+        0.5463376045227051
+      ]
+    },
+    {
+      "scope": "finite-SU2",
+      "id": "FIN-C01.03",
+      "status": "native_verified",
+      "statement": "Actual measurable-set finite Haar comparison. No volume uniformity.",
+      "deps": [
+        "FIN-C01.02"
+      ],
+      "verified": true,
+      "dojoNoteDecision": "retain",
+      "latent": [
+        0.45313990116119385,
+        0.7279546856880188,
+        0.053495943546295166,
+        0.5463376045227051
+      ]
+    },
+    {
+      "scope": "finite-SU2",
+      "id": "FIN-C01",
+      "status": "native_verified",
+      "statement": "Actual quantified finite SU(2) C01 positive finite partition and normalized measure; beta≥0. Not an arbitrary caller proposition.",
+      "deps": [
+        "FIN-C01.01"
+      ],
+      "verified": true,
+      "dojoNoteDecision": "retain",
+      "latent": [
+        0.45313990116119385,
+        0.7279546856880188,
+        0.053495943546295166,
+        0.5463376045227051
+      ]
+    },
+    {
+      "scope": "finite-SU2",
+      "id": "FIN-C02.A1",
+      "status": "native_verified",
+      "statement": "Finite periodic distinct directions commute, actual coordinate definitions.",
+      "deps": [
+        "FIN-C01"
+      ],
+      "verified": true,
+      "dojoNoteDecision": "retain",
+      "latent": [
+        0.45313990116119385,
+        0.7279546856880188,
+        0.053495943546295166,
+        0.5463376045227051
+      ]
+    },
+    {
+      "scope": "finite-SU2",
+      "id": "FIN-C02.A2",
+      "status": "native_verified",
+      "statement": "Gauge action conjugates plaquette holonomy, normalized trace unchanged.",
+      "deps": [
+        "FIN-C02.A1"
+      ],
+      "verified": true,
+      "dojoNoteDecision": "retain",
+      "latent": [
+        0.45313990116119385,
+        0.7279546856880188,
+        0.053495943546295166,
+        0.5463376045227051
+      ]
+    },
+    {
+      "scope": "finite-SU2",
+      "id": "FIN-C02.A3",
+      "status": "native_verified",
+      "statement": "Whole finite Wilson action and exact Boltzmann weight invariant.",
+      "deps": [
+        "FIN-C02.A2"
+      ],
+      "verified": true,
+      "dojoNoteDecision": "retain",
+      "latent": [
+        0.45313990116119385,
+        0.7279546856880188,
+        0.053495943546295166,
+        0.5463376045227051
+      ]
+    },
+    {
+      "scope": "finite-SU2",
+      "id": "FIN-C02.H1",
+      "status": "native_verified",
+      "statement": "Actual normalized compact SU2 Haar left invariance, using exact Mathlib instance.",
+      "deps": [
+        "FIN-C01.01"
+      ],
+      "verified": true,
+      "dojoNoteDecision": "retain",
+      "latent": [
+        0.45313990116119385,
+        0.7279546856880188,
+        0.053495943546295166,
+        0.5463376045227051
+      ]
+    },
+    {
+      "scope": "finite-SU2",
+      "id": "FIN-C02.H2.a",
+      "status": "native_verified",
+      "statement": "Right-translated actual Haar total mass remains 1 via measurable map.",
+      "deps": [
+        "FIN-C02.H1"
+      ],
+      "verified": true,
+      "dojoNoteDecision": "retain",
+      "latent": [
+        0.45313990116119385,
+        0.7279546856880188,
+        0.053495943546295166,
+        0.5463376045227051
+      ]
+    },
+    {
+      "scope": "finite-SU2",
+      "id": "FIN-C02.H2.b",
+      "status": "native_verified",
+      "statement": "Right-translated Haar remains left invariant by Mathlib map_mul_right instance; normalized right translate is probability.",
+      "deps": [
+        "FIN-C02.H2.a"
+      ],
+      "verified": true,
+      "dojoNoteDecision": "retain",
+      "latent": [
+        0.45313990116119385,
+        0.7279546856880188,
+        0.053495943546295166,
+        0.5463376045227051
+      ]
+    },
+    {
+      "scope": "finite-SU2",
+      "id": "FIN-C02.H2",
+      "status": "native_verified",
+      "statement": "Compact Haar uniqueness identifies right translate with actual normalized Haar.",
+      "deps": [
+        "FIN-C02.H2.b"
+      ],
+      "verified": true,
+      "dojoNoteDecision": "retain",
+      "latent": [
+        0.45313990116119385,
+        0.7279546856880188,
+        0.053495943546295166,
+        0.5463376045227051
+      ]
+    },
+    {
+      "scope": "finite-SU2",
+      "id": "FIN-C02.H3",
+      "status": "native_verified",
+      "statement": "Independent finite product Haar invariant under actual coordinatewise left and right multiplications, no coupling independence assumption.",
+      "deps": [
+        "FIN-C02.H2"
+      ],
+      "verified": true,
+      "dojoNoteDecision": "retain",
+      "latent": [
+        0.45313990116119385,
+        0.7279546856880188,
+        0.053495943546295166,
+        0.5463376045227051
+      ]
+    },
+    {
+      "scope": "finite-SU2",
+      "id": "FIN-C02.H4",
+      "status": "native_verified",
+      "statement": "Product Haar preservation and invariant density imply map equality for actual normalized Wilson measure via set lower integral preimage.",
+      "deps": [
+        "FIN-C02.H3",
+        "FIN-C02.A3"
+      ],
+      "verified": true,
+      "dojoNoteDecision": "retain",
+      "latent": [
+        0.45313990116119385,
+        0.7279546856880188,
+        0.053495943546295166,
+        0.5463376045227051
+      ]
+    },
+    {
+      "scope": "finite-SU2",
+      "id": "FIN-C02",
+      "status": "native_verified",
+      "statement": "Actual finite-period SU2 gauge invariance of the finite Wilson probability law; all gauge functions on finite vertices, all beta.",
+      "deps": [
+        "FIN-C02.H4"
+      ],
+      "verified": true,
+      "dojoNoteDecision": "retain",
+      "latent": [
+        0.45313990116119385,
+        0.7279546856880188,
+        0.053495943546295166,
+        0.5463376045227051
+      ]
+    },
+    {
+      "scope": "finite-SU2",
+      "id": "FIN-C01C02.BIND",
+      "status": "native_verified",
+      "statement": "Legacy conditional ledger may be populated with actual fixed finite C01/C02, but remaining fields explicitly caller propositions and this is not canonical acceptance.",
+      "deps": [
+        "FIN-C01",
+        "FIN-C02"
+      ],
+      "verified": true,
+      "dojoNoteDecision": "retain",
+      "latent": [
+        0.45313990116119385,
+        0.7279546856880188,
+        0.053495943546295166,
+        0.5463376045227051
+      ]
+    },
+    {
+      "scope": "finite-SU2",
+      "id": "FIN-C01C02.PREFIX",
+      "status": "native_verified",
+      "statement": "Canonical verified finite prefix is the actual fixed finite SU2 C01 and C02 propositions, with no caller-selectable propositions. Theorem constructs it without premises. C03–C52 are unbound metadata only.",
+      "deps": [
+        "FIN-C01",
+        "FIN-C02"
+      ],
+      "verified": true,
+      "dojoNoteDecision": "retain",
+      "latent": [
+        0.45313990116119385,
+        0.7279546856880188,
+        0.053495943546295166,
+        0.5463376045227051
+      ]
+    },
+    {
+      "scope": "finite-SU2",
+      "id": "FIN-C03.RP01.a",
+      "status": "native_verified",
+      "statement": "Actual finite dyadic time-site reflection j→−j mod N is involutive.",
+      "deps": [
+        "FIN-C02"
+      ],
+      "verified": true,
+      "dojoNoteDecision": "retain",
+      "latent": [
+        0.45313990116119385,
+        0.7279546856880188,
+        0.053495943546295166,
+        0.5463376045227051
+      ]
+    },
+    {
+      "scope": "finite-SU2",
+      "id": "FIN-C03.RP01.b",
+      "status": "native_verified",
+      "statement": "Actual cyclic step's wrapping/nonwrapping coordinate formula, site reflection exact coordinate formula.",
+      "deps": [
+        "FIN-C03.RP01.a"
+      ],
+      "verified": true,
+      "dojoNoteDecision": "retain",
+      "latent": [
+        0.45313990116119385,
+        0.7279546856880188,
+        0.053495943546295166,
+        0.5463376045227051
+      ]
+    },
+    {
+      "scope": "finite-SU2",
+      "id": "FIN-C03.RP01.c",
+      "status": "native_verified",
+      "statement": "Reflection reverses temporal successor exactly, including wrap and zero.",
+      "deps": [
+        "FIN-C03.RP01.b"
+      ],
+      "verified": true,
+      "dojoNoteDecision": "retain",
+      "latent": [
+        0.45313990116119385,
+        0.7279546856880188,
+        0.053495943546295166,
+        0.5463376045227051
+      ]
+    },
+    {
+      "scope": "finite-SU2",
+      "id": "FIN-C03.RP01",
+      "status": "native_verified",
+      "statement": "Actual adjacent link-plane reflection j→1−j mod N is involutive and reverses step; site/link complete time-coordinate RP01 only.",
+      "deps": [
+        "FIN-C03.RP01.c"
+      ],
+      "verified": true,
+      "dojoNoteDecision": "retain",
+      "latent": [
+        0.45313990116119385,
+        0.7279546856880188,
+        0.053495943546295166,
+        0.5463376045227051
+      ]
+    },
+    {
+      "scope": "finite-SU2",
+      "id": "FIN-C03.RP02a",
+      "status": "native_verified",
+      "statement": "Reflected finite raw positive representative preserves spatial direction and reflects temporal original endpoint; both actual raw permutations involutive, signed source and target identities.",
+      "deps": [
+        "FIN-C03.RP01"
+      ],
+      "verified": true,
+      "dojoNoteDecision": "retain",
+      "latent": [
+        0.45313990116119385,
+        0.7279546856880188,
+        0.053495943546295166,
+        0.5463376045227051
+      ]
+    },
+    {
+      "scope": "finite-SU2",
+      "id": "FIN-C03.RP02b",
+      "status": "native_verified",
+      "statement": "Actual finite gauge-valued raw configuration reflection with temporal inversion, both site/link involutions; signed link values and ordered reflected path identity including actual plaquette list. No reanchored plaquette trace yet.",
+      "deps": [
+        "FIN-C03.RP02a"
+      ],
+      "verified": true,
+      "dojoNoteDecision": "retain",
+      "latent": [
+        0.45313990116119385,
+        0.7279546856880188,
+        0.053495943546295166,
+        0.5463376045227051
+      ]
+    },
+    {
+      "scope": "finite-SU2",
+      "id": "FIN-C03.RP02c.1",
+      "status": "native_verified",
+      "statement": "Actual spatial-spatial reflected holonomy and mixed conjugate inverse reanchoring at reflected temporal endpoint.",
+      "deps": [
+        "FIN-C03.RP02b"
+      ],
+      "verified": true,
+      "dojoNoteDecision": "retain",
+      "latent": [
+        0.45313990116119385,
+        0.7279546856880188,
+        0.053495943546295166,
+        0.5463376045227051
+      ]
+    },
+    {
+      "scope": "finite-SU2",
+      "id": "FIN-C03.RP02c.2",
+      "status": "native_verified",
+      "statement": "Actual SU2 trace inversion/conjugation, reflected anchor involutions and normalized defect equality.",
+      "deps": [
+        "FIN-C03.RP02c.1",
+        "FIN-C02"
+      ],
+      "verified": true,
+      "dojoNoteDecision": "retain",
+      "latent": [
+        0.45313990116119385,
+        0.7279546856880188,
+        0.053495943546295166,
+        0.5463376045227051
+      ]
+    },
+    {
+      "scope": "finite-SU2",
+      "id": "FIN-C03.RP02c.3",
+      "status": "native_verified",
+      "statement": "Actual canonical pair anchor sum, finite action and weight reflection, explicit site specialization.",
+      "deps": [
+        "FIN-C03.RP02c.2"
+      ],
+      "verified": true,
+      "dojoNoteDecision": "retain",
+      "latent": [
+        0.45313990116119385,
+        0.7279546856880188,
+        0.053495943546295166,
+        0.5463376045227051
+      ]
+    },
+    {
+      "scope": "finite-SU2",
+      "id": "FIN-C03.RP02c",
+      "status": "native_verified",
+      "statement": "Actual canonical spatial/mixed plaquette holonomy, normalized real trace, action and weight reflection invariance for reverse-next involutions; site θ0 specialization.",
+      "deps": [
+        "FIN-C03.RP02c.3"
+      ],
+      "verified": true,
+      "dojoNoteDecision": "retain",
+      "latent": [
+        0.45313990116119385,
+        0.7279546856880188,
+        0.053495943546295166,
+        0.5463376045227051
+      ]
+    },
+    {
+      "scope": "finite-SU2",
+      "id": "FIN-C03.RP02d",
+      "status": "open_native_analytic_candidate",
+      "statement": "Actual compact Haar inversion, raw-coordinate permutation, exact Wilson normalized probability reflection invariance.",
+      "deps": [
+        "FIN-C03.RP02b",
+        "FIN-C03.RP02c",
+        "FIN-C01"
+      ],
+      "verified": false,
+      "dojoNoteDecision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.03106267750263214,
+        0.528281569480896
+      ]
+    },
+    {
+      "scope": "finite-SU2",
+      "id": "FIN-C03.RP02",
+      "status": "blocked_native_analytic_candidate",
+      "statement": "RP02a/b/c actual raw configuration/path, plaquette trace/action/density verified; product Haar and normalized Wilson reflection invariance remain open.",
+      "deps": [
+        "FIN-C03.RP02d"
+      ],
+      "verified": false,
+      "dojoNoteDecision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.03106267750263214,
+        0.528281569480896
+      ]
+    },
+    {
+      "scope": "finite-SU2",
+      "id": "FIN-C03.RP03.site.links",
+      "status": "native_verified",
+      "statement": "Actual site θ0 fixed spatial slices j=0,N/2, positive/negative raw-link partition with temporal start j<m or ≥m, exact reflection of sides and pointwise fixed coordinates.",
+      "deps": [
+        "FIN-C03.RP01",
+        "FIN-C03.RP02a"
+      ],
+      "verified": true,
+      "dojoNoteDecision": "retain",
+      "latent": [
+        0.45313990116119385,
+        0.7279546856880188,
+        0.053495943546295166,
+        0.5463376045227051
+      ]
+    },
+    {
+      "scope": "finite-SU2",
+      "id": "FIN-C03.RP03.site.support",
+      "status": "native_verified",
+      "statement": "Actual canonical mixed plaquette endpoints lie in its temporal half or shared fixed spatial slices; every signed raw edge of every canonical plaquette lies in assigned side or fixed. Reflected anchor swaps side.",
+      "deps": [
+        "FIN-C03.RP03.site.links",
+        "FIN-C03.RP02c"
+      ],
+      "verified": true,
+      "dojoNoteDecision": "retain",
+      "latent": [
+        0.45313990116119385,
+        0.7279546856880188,
+        0.053495943546295166,
+        0.5463376045227051
+      ]
+    },
+    {
+      "scope": "finite-SU2",
+      "id": "FIN-C03.RP03.site.action",
+      "status": "native_verified",
+      "statement": "Exact finiteWilsonAction decomposes as S0 + Spositive + Spositive∘actual site reflection; each actual action component depends only on its named side and fixed raw links. No density independence assumption.",
+      "deps": [
+        "FIN-C03.RP03.site.support",
+        "FIN-C03.RP02c"
+      ],
+      "verified": true,
+      "dojoNoteDecision": "retain",
+      "latent": [
+        0.45313990116119385,
+        0.7279546856880188,
+        0.053495943546295166,
+        0.5463376045227051
+      ]
+    },
+    {
+      "scope": "finite-SU2",
+      "id": "FIN-C03.RP03.site.haar",
+      "status": "blocked_native_analytic_candidate",
+      "statement": "Actual raw product Haar decomposition conditioned on fixed spatial slices; no assumed independence.",
+      "deps": [
+        "FIN-C01",
+        "FIN-C03.RP03.site.links",
+        "FIN-C03.RP02d"
+      ],
+      "verified": false,
+      "dojoNoteDecision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.03106267750263214,
+        0.528281569480896
+      ]
+    },
+    {
+      "scope": "finite-SU2",
+      "id": "FIN-C03.RP03",
+      "status": "open_native_analytic_candidate",
+      "statement": "Reindex actual finite raw product Haar into spatial slices and temporal marked layers; exact Wilson density bond product.",
+      "deps": [
+        "FIN-C01",
+        "FIN-C03.RP01"
+      ],
+      "verified": false,
+      "dojoNoteDecision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.03106267750263214,
+        0.528281569480896
+      ]
+    },
+    {
+      "scope": "finite-SU2",
+      "id": "FIN-C03.RP04.site.square",
+      "status": "blocked_native_analytic_candidate",
+      "statement": "Actual site conditional Fubini square for bounded measurable complex positive-half F under actual finite Wilson measure: integrate fixed coordinates and mirrored independent half conditional integrals after split density; positivity follows only after proof.",
+      "deps": [
+        "FIN-C03.RP03.site.action",
+        "FIN-C03.RP03.site.haar",
+        "FIN-C03.RP02d"
+      ],
+      "verified": false,
+      "dojoNoteDecision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.03106267750263214,
+        0.528281569480896
+      ]
+    },
+    {
+      "scope": "finite-SU2",
+      "id": "FIN-C03.RP04",
+      "status": "blocked_native_analytic_candidate",
+      "statement": "Site-positive half and fixed boundary partition, actual reflected product integral equals conditional square.",
+      "deps": [
+        "FIN-C03.RP02",
+        "FIN-C03.RP03"
+      ],
+      "verified": false,
+      "dojoNoteDecision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.03106267750263214,
+        0.528281569480896
+      ]
+    },
+    {
+      "scope": "finite-SU2",
+      "id": "FIN-C03.RP05",
+      "status": "open_native_analytic_candidate",
+      "statement": "Real normalized coordinate matrix-entry trace/dot identity and actual fixed norm E.",
+      "deps": [
+        "FIN-C01"
+      ],
+      "verified": false,
+      "dojoNoteDecision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.03106267750263214,
+        0.528281569480896
+      ]
+    },
+    {
+      "scope": "finite-SU2",
+      "id": "FIN-C03.RP06",
+      "status": "blocked_native_analytic_candidate",
+      "statement": "Uniform exponential power-word expansion and nonnegative finite sums, exact coefficients and uniform tail.",
+      "deps": [
+        "FIN-C03.RP05"
+      ],
+      "verified": false,
+      "dojoNoteDecision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.03106267750263214,
+        0.528281569480896
+      ]
+    },
+    {
+      "scope": "finite-SU2",
+      "id": "FIN-C03.RP07",
+      "status": "blocked_native_analytic_candidate",
+      "statement": "Actual temporal-link gauge averaging and separated real feature kernel.",
+      "deps": [
+        "FIN-C02",
+        "FIN-C03.RP05",
+        "FIN-C03.RP06"
+      ],
+      "verified": false,
+      "dojoNoteDecision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.03106267750263214,
+        0.528281569480896
+      ]
+    },
+    {
+      "scope": "finite-SU2",
+      "id": "FIN-C03.RP08",
+      "status": "blocked_native_analytic_candidate",
+      "statement": "Link-half geometry, precisely omitted crossing temporal layers, actual integrated crossing kernels and Fubini identity.",
+      "deps": [
+        "FIN-C03.RP01",
+        "FIN-C03.RP02",
+        "FIN-C03.RP03"
+      ],
+      "verified": false,
+      "dojoNoteDecision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.03106267750263214,
+        0.528281569480896
+      ]
+    },
+    {
+      "scope": "finite-SU2",
+      "id": "FIN-C03.RP09",
+      "status": "blocked_native_analytic_candidate",
+      "statement": "Double feature squares and uniform limit divided by finite actual partition.",
+      "deps": [
+        "FIN-C03.RP07",
+        "FIN-C03.RP08"
+      ],
+      "verified": false,
+      "dojoNoteDecision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.03106267750263214,
+        0.528281569480896
+      ]
+    },
+    {
+      "scope": "finite-SU2",
+      "id": "FIN-C03.RP10",
+      "status": "blocked_native_analytic_candidate",
+      "statement": "Actual typed site/link reflection positivity for bounded complex positive-half observables, link half excludes crossing links.",
+      "deps": [
+        "FIN-C03.RP04",
+        "FIN-C03.RP09"
+      ],
+      "verified": false,
+      "dojoNoteDecision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.03106267750263214,
+        0.528281569480896
+      ]
+    },
+    {
+      "scope": "finite-SU2",
+      "id": "FIN-C03.RP11",
+      "status": "blocked_optional_native",
+      "statement": "Optional L2 extension, reflection isometry/density.",
+      "deps": [
+        "FIN-C03.RP02",
+        "FIN-C03.RP10"
+      ],
+      "verified": false,
+      "dojoNoteDecision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.03106267750263214,
+        0.528281569480896
+      ]
+    },
+    {
+      "scope": "finite-SU2",
+      "id": "FIN-C03",
+      "status": "blocked_native_analytic_candidate",
+      "statement": "Actual finite site/link reflection positivity; exact analytic candidate source but no native RP04/RP09/RP10 proof, not closed.",
+      "deps": [
+        "FIN-C03.RP10"
+      ],
+      "verified": false,
+      "dojoNoteDecision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.03106267750263214,
+        0.528281569480896
+      ]
+    },
+    {
+      "scope": "finite-SU2",
+      "id": "FIN-C04",
+      "status": "blocked",
+      "statement": "RP12: actual physical finite-lattice transfer operator and vacuum, independent further construction.",
+      "deps": [
+        "FIN-C03"
+      ],
+      "verified": false,
+      "dojoNoteDecision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.03106267750263214,
+        0.528281569480896
+      ]
+    },
+    {
+      "scope": "historical-physical-source",
+      "id": "G01",
+      "status": "accepted_definition",
+      "statement": "Fix original stationary unpinned SU(2) Wilson law, finite even dyadic periods >=4, beta>=2, all original times, eligible nonwrapped spatial geometry.",
+      "deps": [],
+      "verified": false,
+      "dojoNoteDecision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.03106267750263214,
+        0.528281569480896
+      ]
+    },
+    {
+      "scope": "historical-physical-source",
+      "id": "G02",
+      "status": "accepted_definition",
+      "statement": "Use actual canonical centered bounded F_i=M_i(h)-E M_i(h), fixed source stencil/halo and h=0 trivial case; no artificial source.",
+      "deps": [
+        "G01"
+      ],
+      "verified": false,
+      "dojoNoteDecision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.03106267750263214,
+        0.528281569480896
+      ]
+    },
+    {
+      "scope": "historical-physical-source",
+      "id": "G03",
+      "status": "accepted_analytic",
+      "statement": "True old outgoing interior H_R, old exterior B_old, new exterior B nested, sufficient crossing shell S_R contained in B_old\\B; f=P_Bold F has S_R-measurable version.",
+      "deps": [
+        "G01",
+        "G02"
+      ],
+      "verified": false,
+      "dojoNoteDecision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.03106267750263214,
+        0.528281569480896
+      ]
+    },
+    {
+      "scope": "historical-physical-source",
+      "id": "G04",
+      "status": "accepted_analytic",
+      "statement": "Match every genuine old-shell coordinate with actual private inward mate disjoint F,B, including ordinary seam cases; complete class coverage K<=684, ordinary nonsaturated geometry.",
+      "deps": [
+        "G03"
+      ],
+      "verified": false,
+      "dojoNoteDecision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.03106267750263214,
+        0.528281569480896
+      ]
+    },
+    {
+      "scope": "historical-physical-source",
+      "id": "G05",
+      "status": "accepted_analytic",
+      "statement": "Full raw complement y_c for each proper matched class; conditional product only within class; F,g fixed under Q_c=P_yc; no cross-class independence.",
+      "deps": [
+        "G04"
+      ],
+      "verified": false,
+      "dojoNoteDecision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.03106267750263214,
+        0.528281569480896
+      ]
+    },
+    {
+      "scope": "historical-physical-source",
+      "id": "G06",
+      "status": "accepted_analytic",
+      "statement": "Actual all-strength pair channel innovation epsilon_beta >= c beta^-3; good-row loss >=1/2 and Hoeffding support accounting; no source-relative variance lower inferred.",
+      "deps": [
+        "G05"
+      ],
+      "verified": false,
+      "dojoNoteDecision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.03106267750263214,
+        0.528281569480896
+      ]
+    },
+    {
+      "scope": "historical-physical-source",
+      "id": "G07",
+      "status": "accepted_analytic",
+      "statement": "Nested Pythagoras f=P_BoldF,g=P_BF,J=||g||²,r=f-g,D=||r||² and D=J_old-J.",
+      "deps": [
+        "G03"
+      ],
+      "verified": false,
+      "dojoNoteDecision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.03106267750263214,
+        0.528281569480896
+      ]
+    },
+    {
+      "scope": "historical-physical-source",
+      "id": "G08",
+      "status": "accepted_analytic",
+      "statement": "A=P_Bold(I-(1/K)sum Q_c)P_Bold on old-exterior L²; 0<=A<=I; T_R/K=<r,A r>.",
+      "deps": [
+        "G05",
+        "G07"
+      ],
+      "verified": false,
+      "dojoNoteDecision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.03106267750263214,
+        0.528281569480896
+      ]
+    },
+    {
+      "scope": "historical-physical-source",
+      "id": "G09",
+      "status": "accepted_analytic",
+      "statement": "Finite selected-coordinate DLR Haar-equivalence at fixed beta and finite spatial regulator; no product exterior law assumed.",
+      "deps": [
+        "G01",
+        "G04"
+      ],
+      "verified": false,
+      "dojoNoteDecision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.03106267750263214,
+        0.528281569480896
+      ]
+    },
+    {
+      "scope": "historical-physical-source",
+      "id": "G10",
+      "status": "accepted_analytic",
+      "statement": "From each singleton invariance, finite joint deletion using finite Haar equivalence and Fubini; completed sigma-field invariance.",
+      "deps": [
+        "G09"
+      ],
+      "verified": false,
+      "dojoNoteDecision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.03106267750263214,
+        0.528281569480896
+      ]
+    },
+    {
+      "scope": "historical-physical-source",
+      "id": "G11",
+      "status": "accepted_analytic",
+      "statement": "Relative temporal-tail triviality via actual finite-width conditional bridge at fixed regulator, all original time; constants not uniform physically.",
+      "deps": [
+        "G10"
+      ],
+      "verified": false,
+      "dojoNoteDecision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.03106267750263214,
+        0.528281569480896
+      ]
+    },
+    {
+      "scope": "historical-physical-source",
+      "id": "G12",
+      "status": "accepted_analytic",
+      "statement": "Define nonshell W=B_old\\S_R, B subset W; ker A=L²(W). W may strictly exceed B.",
+      "deps": [
+        "G08",
+        "G11"
+      ],
+      "verified": false,
+      "dojoNoteDecision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.03106267750263214,
+        0.528281569480896
+      ]
+    },
+    {
+      "scope": "historical-physical-source",
+      "id": "G13",
+      "status": "accepted_analytic",
+      "statement": "g_W=P_WF,s=f-g_W,d0=||g_W-g||²=J_W-J,d_*=||s||²; D=d_*+d0, ν_r=ν_s+d0δ0, ν_s({0})=0, positive-band measure unchanged.",
+      "deps": [
+        "G07",
+        "G12"
+      ],
+      "verified": false,
+      "dojoNoteDecision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.03106267750263214,
+        0.528281569480896
+      ]
+    },
+    {
+      "scope": "historical-physical-source",
+      "id": "G14",
+      "status": "accepted_analytic",
+      "statement": "Paid decrement D>=d0+(epsilon_beta/K)T_R=d0+epsilon_beta∫_(0,1]lambda dν_s; separate orthogonal decrement, no double counting.",
+      "deps": [
+        "G06",
+        "G08",
+        "G13"
+      ],
+      "verified": false,
+      "dojoNoteDecision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.03106267750263214,
+        0.528281569480896
+      ]
+    },
+    {
+      "scope": "historical-physical-source",
+      "id": "G15",
+      "status": "accepted_analytic",
+      "statement": "Canonical reciprocal high-loss upper ∫lambda/(1-lambda)dν<=A_old, no λ=1 atom; cannot invert it into low-loss exclusion.",
+      "deps": [
+        "G08"
+      ],
+      "verified": false,
+      "dojoNoteDecision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.03106267750263214,
+        0.528281569480896
+      ]
+    },
+    {
+      "scope": "historical-physical-source",
+      "id": "G16",
+      "status": "accepted_analytic",
+      "statement": "Graph erosion H_(n+1)=H_n∪S_n, B_(n+1)=W_n exactly; same operator convention per step gives zero atom; eligible containment H_out(R0+floor(n/6))⊂H_n⊂H_out(R0+n).",
+      "deps": [
+        "G03",
+        "G04",
+        "G12"
+      ],
+      "verified": false,
+      "dojoNoteDecision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.03106267750263214,
+        0.528281569480896
+      ]
+    },
+    {
+      "scope": "historical-physical-source",
+      "id": "G17",
+      "status": "accepted_analytic_alternative",
+      "statement": "Alternative reduced exterior E=B∨S_R retains f,g,r,D,T_R, removes zero atom via ker A0=L²(B), positive spectrum generally changes. Do not stack with graph route.",
+      "deps": [
+        "G03",
+        "G08",
+        "G11"
+      ],
+      "verified": false,
+      "dojoNoteDecision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.03106267750263214,
+        0.528281569480896
+      ]
+    },
+    {
+      "scope": "historical-physical-source",
+      "id": "H00",
+      "status": "open_unregistered",
+      "statement": "Explicitly bind generic Neo-17 V,W,Q,b,d,R,A,E to actual physical variables, or use the exact source-derived spectral route instead. No existing mapping permits claiming abstract hV,hQ,hd,hmargin,h1,h2 proven physically.",
+      "deps": [
+        "G07",
+        "G13",
+        "G14"
+      ],
+      "verified": false,
+      "dojoNoteDecision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.03106267750263214,
+        0.528281569480896
+      ]
+    },
+    {
+      "scope": "historical-physical-source",
+      "id": "C01",
+      "status": "ready_template",
+      "statement": "Conditional finite sum order (pad <=684 classes with zeros); exact Fin 684 template, not physical lower.",
+      "deps": [],
+      "verified": false,
+      "dojoNoteDecision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.03106267750263214,
+        0.528281569480896
+      ]
+    },
+    {
+      "scope": "historical-physical-source",
+      "id": "C02",
+      "status": "accepted_native_prior",
+      "statement": "Generic conditional absorption (b-d)V<=AE given hV,hQ,hd,hmargin,h1,h2; all hypotheses explicit.",
+      "deps": [],
+      "verified": false,
+      "dojoNoteDecision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.03106267750263214,
+        0.528281569480896
+      ]
+    },
+    {
+      "scope": "historical-physical-source",
+      "id": "C03",
+      "status": "ready_new_shape",
+      "statement": "Scalar intermediate branch: d0≥ηJ and D≥d0 imply D≥ηJ. Does not prove d0/J lower.",
+      "deps": [],
+      "verified": false,
+      "dojoNoteDecision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.03106267750263214,
+        0.528281569480896
+      ]
+    },
+    {
+      "scope": "historical-physical-source",
+      "id": "C04",
+      "status": "ready_new_shape",
+      "statement": "Scalar resolvent kernel: 0≤λ≤t, t>0 imply 1≤2t/(λ+t).",
+      "deps": [],
+      "verified": false,
+      "dojoNoteDecision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.03106267750263214,
+        0.528281569480896
+      ]
+    },
+    {
+      "scope": "historical-physical-source",
+      "id": "C05",
+      "status": "ready_new_shape",
+      "statement": "Scalar band subtraction: D_*≥ρJ and low≤(ρ−η)J imply D_*−low≥ηJ.",
+      "deps": [],
+      "verified": false,
+      "dojoNoteDecision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.03106267750263214,
+        0.528281569480896
+      ]
+    },
+    {
+      "scope": "historical-physical-source",
+      "id": "C06",
+      "status": "ready_new_shape",
+      "statement": "Scalar band-to-energy: t≥0, M≥ηJ, E≥tM imply E≥tηJ.",
+      "deps": [],
+      "verified": false,
+      "dojoNoteDecision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.03106267750263214,
+        0.528281569480896
+      ]
+    },
+    {
+      "scope": "historical-physical-source",
+      "id": "C07",
+      "status": "ready_new_shape",
+      "statement": "Scalar paid decrement: D≥d0+εE, d0≥0, ε≥0, E≥tηJ imply D≥ε(tηJ).",
+      "deps": [],
+      "verified": false,
+      "dojoNoteDecision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.03106267750263214,
+        0.528281569480896
+      ]
+    },
+    {
+      "scope": "historical-physical-source",
+      "id": "C08",
+      "status": "ready_new_shape",
+      "statement": "One-step algebra: D=J_old−J_new, D≥δJ_new imply J_old≥(1+δ)J_new.",
+      "deps": [],
+      "verified": false,
+      "dojoNoteDecision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.03106267750263214,
+        0.528281569480896
+      ]
+    },
+    {
+      "scope": "historical-physical-source",
+      "id": "C09",
+      "status": "ready_new_shape",
+      "statement": "Two-step product: J0≥(1+δ0)J1, J1≥(1+δ1)J2, δ0≥0 imply J0≥(1+δ0)(1+δ1)J2.",
+      "deps": [],
+      "verified": false,
+      "dojoNoteDecision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.03106267750263214,
+        0.528281569480896
+      ]
+    },
+    {
+      "scope": "historical-physical-source",
+      "id": "C10",
+      "status": "ready_new_shape",
+      "statement": "Outgoing bound transfer by order: J_out≤J_graph≤P implies J_out≤P.",
+      "deps": [],
+      "verified": false,
+      "dojoNoteDecision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.03106267750263214,
+        0.528281569480896
+      ]
+    },
+    {
+      "scope": "historical-physical-source",
+      "id": "S01",
+      "status": "open_unregistered",
+      "statement": "At each actual radius handle J=0 trivially; for J>0 determine whether d0/J actual intermediate decrement carries a measurable positive/cutoff-compatible fraction. No J floor assumed.",
+      "deps": [
+        "G07",
+        "G13"
+      ],
+      "verified": false,
+      "dojoNoteDecision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.03106267750263214,
+        0.528281569480896
+      ]
+    },
+    {
+      "scope": "historical-physical-source",
+      "id": "S02",
+      "status": "open_unregistered",
+      "statement": "Graph-erosion branch has d0=0, so require actual remaining mass d_*=||s||² relative surviving J (or a block-summed comparison). Establish source lower d_*≥ρJ or alternative joint physical fraction with verified schedule.",
+      "deps": [
+        "G13",
+        "G16"
+      ],
+      "verified": false,
+      "dojoNoteDecision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.03106267750263214,
+        0.528281569480896
+      ]
+    },
+    {
+      "scope": "historical-physical-source",
+      "id": "S03",
+      "status": "open_unregistered",
+      "statement": "Establish true canonical-source conditional response/regularized resolvent upper R_t=∫t/(λ+t)dν_s relative to actual J or d_*, uniformly in cutoff/geometry. Zero atom and high-loss upper do not imply this.",
+      "deps": [
+        "G02",
+        "G07",
+        "G13",
+        "G15"
+      ],
+      "verified": false,
+      "dojoNoteDecision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.03106267750263214,
+        0.528281569480896
+      ]
+    },
+    {
+      "scope": "historical-physical-source",
+      "id": "S04",
+      "status": "blocked",
+      "statement": "Integrate pointwise kernel comparison for 0<λ≤t: ν_s((0,t])≤2 R_t. Actual measure application must preserve the exact compressed operator and source; scalar proof alone insufficient.",
+      "deps": [
+        "S03",
+        "C04"
+      ],
+      "verified": false,
+      "dojoNoteDecision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.03106267750263214,
+        0.528281569480896
+      ]
+    },
+    {
+      "scope": "historical-physical-source",
+      "id": "S05",
+      "status": "blocked",
+      "statement": "Choose quantitative target 2 R_t≤(ρ−η)J. Then ν_s((t,1])≥ηJ. Need actual bounds, not an assumed favorable fraction.",
+      "deps": [
+        "S02",
+        "S04",
+        "C05"
+      ],
+      "verified": false,
+      "dojoNoteDecision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.03106267750263214,
+        0.528281569480896
+      ]
+    },
+    {
+      "scope": "historical-physical-source",
+      "id": "S06",
+      "status": "blocked",
+      "statement": "Integrate actual spectral energy ∫λdν_s≥t ν_s((t,1])≥tηJ, same ν_s convention, no source created by atom removal.",
+      "deps": [
+        "G08",
+        "G13",
+        "S05",
+        "C06"
+      ],
+      "verified": false,
+      "dojoNoteDecision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.03106267750263214,
+        0.528281569480896
+      ]
+    },
+    {
+      "scope": "historical-physical-source",
+      "id": "S07",
+      "status": "blocked",
+      "statement": "Alternative direct/intermediate branch: if actual d0/J meets required bound, its own decrement pays it; do not demand d0=0.",
+      "deps": [
+        "G07",
+        "S01",
+        "C03"
+      ],
+      "verified": false,
+      "dojoNoteDecision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.03106267750263214,
+        0.528281569480896
+      ]
+    },
+    {
+      "scope": "historical-physical-source",
+      "id": "M01",
+      "status": "open_unregistered",
+      "statement": "Freeze admissible schedules t>0,ρ≥η>0 and physical scale under which comparison constants are claimed; choose without assuming J positivity or source mass. Quantitative condition not supplied by v61.",
+      "deps": [
+        "G01",
+        "G06",
+        "G13"
+      ],
+      "verified": false,
+      "dojoNoteDecision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.03106267750263214,
+        0.528281569480896
+      ]
+    },
+    {
+      "scope": "historical-physical-source",
+      "id": "M02",
+      "status": "blocked",
+      "statement": "Prove actual positive-band/source margin under chosen schedules in the actual stationary model; if t,η vary, provide explicit lower rate. This is an open physical estimate, not an arithmetic proof.",
+      "deps": [
+        "M01",
+        "S05"
+      ],
+      "verified": false,
+      "dojoNoteDecision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.03106267750263214,
+        0.528281569480896
+      ]
+    },
+    {
+      "scope": "historical-physical-source",
+      "id": "M03",
+      "status": "blocked",
+      "statement": "Combine accepted εβ≥cβ^-3 and actual tη to δ=εβ tη>0, or use S07 direct d0 branch. Need actual cutoff-compatible δ, not generic positivity.",
+      "deps": [
+        "G14",
+        "M02",
+        "S06",
+        "C07"
+      ],
+      "verified": false,
+      "dojoNoteDecision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.03106267750263214,
+        0.528281569480896
+      ]
+    },
+    {
+      "scope": "historical-physical-source",
+      "id": "T01",
+      "status": "open_unregistered",
+      "statement": "Bind beta, a_lat, matching length L and source normalization to actual physical cutoff path; verify regimes and constants, no assuming β=O(log 1/a_lat) suffices.",
+      "deps": [
+        "G01",
+        "G02"
+      ],
+      "verified": false,
+      "dojoNoteDecision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.03106267750263214,
+        0.528281569480896
+      ]
+    },
+    {
+      "scope": "historical-physical-source",
+      "id": "T02",
+      "status": "blocked",
+      "statement": "For every eligible graph-shell step with actual source estimate establish D_n≥δ_n J_(n+1), hence J_n≥(1+δ_n)J_(n+1).",
+      "deps": [
+        "S06",
+        "M03",
+        "C08"
+      ],
+      "verified": false,
+      "dojoNoteDecision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.03106267750263214,
+        0.528281569480896
+      ]
+    },
+    {
+      "scope": "historical-physical-source",
+      "id": "T03",
+      "status": "blocked",
+      "statement": "Accumulate actual verified multi-step product J_N≤J_0 ∏(1+δ_n)^−1; control skipped/exceptional steps and never double count source losses.",
+      "deps": [
+        "T02",
+        "C09"
+      ],
+      "verified": false,
+      "dojoNoteDecision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.03106267750263214,
+        0.528281569480896
+      ]
+    },
+    {
+      "scope": "historical-physical-source",
+      "id": "T04",
+      "status": "open_unregistered",
+      "statement": "Prove eligible shell-density/coverage across physical radius, handle saturated/wrapping directions with actual geometry, not inferred from nonsaturating containment alone.",
+      "deps": [
+        "T01",
+        "G16"
+      ],
+      "verified": false,
+      "dojoNoteDecision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.03106267750263214,
+        0.528281569480896
+      ]
+    },
+    {
+      "scope": "historical-physical-source",
+      "id": "T05",
+      "status": "blocked",
+      "statement": "Actual cumulative lower ∑ log(1+δ_n)≥q log(1+N/L) (q>3, required normalization) or other cutoff-compatible decrement profile; no assumed favorable schedule.",
+      "deps": [
+        "T03",
+        "T04",
+        "T01"
+      ],
+      "verified": false,
+      "dojoNoteDecision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.03106267750263214,
+        0.528281569480896
+      ]
+    },
+    {
+      "scope": "historical-physical-source",
+      "id": "T06",
+      "status": "blocked",
+      "statement": "Transfer genuine graph-shell J_n profile to outgoing J_out(R0+n)≤J_n using accepted eligible geometry and actual amplitude/matching adjustment.",
+      "deps": [
+        "G16",
+        "T05",
+        "C10"
+      ],
+      "verified": false,
+      "dojoNoteDecision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.03106267750263214,
+        0.528281569480896
+      ]
+    },
+    {
+      "scope": "historical-physical-source",
+      "id": "T07",
+      "status": "blocked",
+      "statement": "Actual physical energy/upper comparison R≤AE for chosen binding, or exact alternative source transfer sufficient for full target; not supplied by template.",
+      "deps": [
+        "T06",
+        "H00"
+      ],
+      "verified": false,
+      "dojoNoteDecision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.03106267750263214,
+        0.528281569480896
+      ]
+    },
+    {
+      "scope": "historical-physical-source",
+      "id": "Z01",
+      "status": "blocked",
+      "statement": "Separate physical hidden-center/winding-sector recovery and full-field uniform gap, not a consequence of a reduced source profile alone.",
+      "deps": [
+        "T06"
+      ],
+      "verified": false,
+      "dojoNoteDecision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.03106267750263214,
+        0.528281569480896
+      ]
+    },
+    {
+      "scope": "historical-physical-source",
+      "id": "Z02",
+      "status": "blocked",
+      "statement": "Verify genuine tuned continuum construction, correct physical time, OS reconstruction and spectral comparison; both full G and C gates still open.",
+      "deps": [
+        "Z01",
+        "T01"
+      ],
+      "verified": false,
+      "dojoNoteDecision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.03106267750263214,
+        0.528281569480896
+      ]
+    },
+    {
+      "scope": "historical-physical-source",
+      "id": "Z03",
+      "status": "blocked",
+      "statement": "Full Clay Yang–Mills target only after complete physical and continuum hypotheses independently proved. No conclusion now.",
+      "deps": [
+        "Z01",
+        "Z02"
+      ],
+      "verified": false,
+      "dojoNoteDecision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.03106267750263214,
+        0.528281569480896
+      ]
+    },
+    {
+      "scope": "historical-physical-atomic",
+      "id": "H00.01",
+      "status": "accepted_analytic",
+      "statement": "Specify actual L²(μ_β), source F, old/new exterior sigma-fields, conditional-expectation projections; all symbols refer to the original raw law.",
+      "deps": [
+        "G01",
+        "G02",
+        "G03"
+      ],
+      "verified": false,
+      "dojoNoteDecision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.03106267750263214,
+        0.528281569480896
+      ]
+    },
+    {
+      "scope": "historical-physical-atomic",
+      "id": "H00.02",
+      "status": "accepted_analytic",
+      "statement": "Identify J=||g||², J_old=||f||², d0=||g_W−g||², d_*=||f−g_W||², D=d0+d_*; all nonnegative by square norms.",
+      "deps": [
+        "H00.01",
+        "G07",
+        "G13"
+      ],
+      "verified": false,
+      "dojoNoteDecision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.03106267750263214,
+        0.528281569480896
+      ]
+    },
+    {
+      "scope": "historical-physical-atomic",
+      "id": "H00.03",
+      "status": "accepted_native_conditional",
+      "statement": "Generic Neo17 absorption inequality (b−d)V≤AE from V=W+Q and explicit hQ,hd,hmargin,h1,h2.",
+      "deps": [
+        "C02"
+      ],
+      "verified": false,
+      "dojoNoteDecision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.03106267750263214,
+        0.528281569480896
+      ]
+    },
+    {
+      "scope": "historical-physical-atomic",
+      "id": "H00.04",
+      "status": "open",
+      "statement": "Choose exact actual V,W,Q on a single physical branch and prove the equality V=W+Q in that branch; candidate symbols must not conflate r with f or J with d_*.",
+      "deps": [
+        "H00.02",
+        "H00.03"
+      ],
+      "verified": false,
+      "dojoNoteDecision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.03106267750263214,
+        0.528281569480896
+      ]
+    },
+    {
+      "scope": "historical-physical-atomic",
+      "id": "H00.05",
+      "status": "open",
+      "statement": "Bind b,d,R,A,E to actual quantities of the same branch with compatible units and signs; R is not arbitrarily set to bV.",
+      "deps": [
+        "H00.04"
+      ],
+      "verified": false,
+      "dojoNoteDecision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.03106267750263214,
+        0.528281569480896
+      ]
+    },
+    {
+      "scope": "historical-physical-atomic",
+      "id": "H00.06",
+      "status": "open",
+      "statement": "Depending on chosen route, establish actual uniform b−d>0 and h1 source comparison without requiring mutually exclusive S01 and graph-erosion S02. Parent gate uses selected source branch, not literal conjunction.",
+      "deps": [
+        "H00.05",
+        "M01.03",
+        "M01.04"
+      ],
+      "verified": false,
+      "dojoNoteDecision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.03106267750263214,
+        0.528281569480896
+      ]
+    },
+    {
+      "scope": "historical-physical-atomic",
+      "id": "H00.07",
+      "status": "open",
+      "statement": "Establish actual h2 R≤AE in cutoff-compatible units with independently bounded constants.",
+      "deps": [
+        "H00.05",
+        "T01",
+        "T04"
+      ],
+      "verified": false,
+      "dojoNoteDecision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.03106267750263214,
+        0.528281569480896
+      ]
+    },
+    {
+      "scope": "historical-physical-atomic",
+      "id": "H00.08",
+      "status": "conditional",
+      "statement": "Instantiate generic absorption only after all six actual hypotheses are proved for one branch.",
+      "deps": [
+        "H00.03",
+        "H00.04",
+        "H00.05",
+        "H00.06",
+        "H00.07"
+      ],
+      "verified": false,
+      "dojoNoteDecision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.03106267750263214,
+        0.528281569480896
+      ]
+    },
+    {
+      "scope": "historical-physical-atomic",
+      "id": "H00.09",
+      "status": "accepted_analytic",
+      "statement": "Source-independent paid decrement identity/inequality D≥d0+εβ∫λ dν_s; no double counting.",
+      "deps": [
+        "H00.02",
+        "G14"
+      ],
+      "verified": false,
+      "dojoNoteDecision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.03106267750263214,
+        0.528281569480896
+      ]
+    },
+    {
+      "scope": "historical-physical-atomic",
+      "id": "H00.10",
+      "status": "conditional",
+      "statement": "Intermediate-radius direct branch: if d0≥ηJ for J>0, D≥ηJ.",
+      "deps": [
+        "H00.09",
+        "S01"
+      ],
+      "verified": false,
+      "dojoNoteDecision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.03106267750263214,
+        0.528281569480896
+      ]
+    },
+    {
+      "scope": "historical-physical-atomic",
+      "id": "H00.11",
+      "status": "conditional",
+      "statement": "Positive-band branch: if d_*≥ρJ and regularized low-loss budget excludes at most (ρ−η)J then band mass ≥ηJ and D≥εβ λ0 ηJ.",
+      "deps": [
+        "H00.09",
+        "S02",
+        "S03",
+        "M01"
+      ],
+      "verified": false,
+      "dojoNoteDecision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.03106267750263214,
+        0.528281569480896
+      ]
+    },
+    {
+      "scope": "historical-physical-atomic",
+      "id": "H00.12",
+      "status": "conditional",
+      "statement": "Direct route avoids generic mapping: prove selected branch, physical transfer and matching. OR branch between H00.10 and H00.11; unresolved conditions never inferred.",
+      "deps": [
+        "T01.05",
+        "T04.05"
+      ],
+      "verified": false,
+      "dojoNoteDecision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.03106267750263214,
+        0.528281569480896
+      ]
+    },
+    {
+      "scope": "historical-physical-atomic",
+      "id": "S01.01",
+      "status": "accepted_analytic",
+      "statement": "On a nested shell W and B, d0=J_W−J≥0; J=0 case D≥ηJ is tautological.",
+      "deps": [
+        "G07",
+        "G13"
+      ],
+      "verified": false,
+      "dojoNoteDecision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.03106267750263214,
+        0.528281569480896
+      ]
+    },
+    {
+      "scope": "historical-physical-atomic",
+      "id": "S01.02",
+      "status": "open",
+      "statement": "Classify actual ordinary nonsaturated shells with strict W⊃B (exclude W=B and graph-erosion branch).",
+      "deps": [
+        "S01.01",
+        "G03",
+        "G04"
+      ],
+      "verified": false,
+      "dojoNoteDecision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.03106267750263214,
+        0.528281569480896
+      ]
+    },
+    {
+      "scope": "historical-physical-atomic",
+      "id": "S01.03",
+      "status": "open",
+      "statement": "Establish actual source conditional variation on W\\B given B; d0=E Var(E[F|W]|B).",
+      "deps": [
+        "S01.02",
+        "G02"
+      ],
+      "verified": false,
+      "dojoNoteDecision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.03106267750263214,
+        0.528281569480896
+      ]
+    },
+    {
+      "scope": "historical-physical-atomic",
+      "id": "S01.04",
+      "status": "open",
+      "statement": "For J>0 derive a lower bound on this conditional variation relative to ||E[F|B]||², not source absolute variance.",
+      "deps": [
+        "S01.03"
+      ],
+      "verified": false,
+      "dojoNoteDecision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.03106267750263214,
+        0.528281569480896
+      ]
+    },
+    {
+      "scope": "historical-physical-atomic",
+      "id": "S01.05",
+      "status": "open",
+      "statement": "Proof that ratio lower bound η remains valid along chosen cutoff/volume/radius schedule (or identify admissible geometry where it need not).",
+      "deps": [
+        "S01.04",
+        "M01.03",
+        "T01.05"
+      ],
+      "verified": false,
+      "dojoNoteDecision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.03106267750263214,
+        0.528281569480896
+      ]
+    },
+    {
+      "scope": "historical-physical-atomic",
+      "id": "S01.06",
+      "status": "conditional",
+      "statement": "Use positive η to pay D≥d0≥ηJ on eligible direct shells; ineligible cases require alternative branch.",
+      "deps": [
+        "S01.05",
+        "H00.09"
+      ],
+      "verified": false,
+      "dojoNoteDecision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.03106267750263214,
+        0.528281569480896
+      ]
+    },
+    {
+      "scope": "historical-physical-atomic",
+      "id": "S02.01",
+      "status": "accepted_analytic",
+      "statement": "Graph erosion defines B_new=W, hence g_W=g, d0=0, D=d_* and no zero spectral atom.",
+      "deps": [
+        "G13",
+        "G16"
+      ],
+      "verified": false,
+      "dojoNoteDecision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.03106267750263214,
+        0.528281569480896
+      ]
+    },
+    {
+      "scope": "historical-physical-atomic",
+      "id": "S02.02",
+      "status": "accepted_analytic",
+      "statement": "J=0 handled trivially; for J>0, the ratio d_*/J refers to actual physical surviving variance, not arbitrary eigenvector norm.",
+      "deps": [
+        "S02.01"
+      ],
+      "verified": false,
+      "dojoNoteDecision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.03106267750263214,
+        0.528281569480896
+      ]
+    },
+    {
+      "scope": "historical-physical-atomic",
+      "id": "S02.03",
+      "status": "open",
+      "statement": "Derive actual conditional predictor variation under genuine eroded shell as functional of canonical F and original μ_β.",
+      "deps": [
+        "S02.02",
+        "G02",
+        "G05"
+      ],
+      "verified": false,
+      "dojoNoteDecision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.03106267750263214,
+        0.528281569480896
+      ]
+    },
+    {
+      "scope": "historical-physical-atomic",
+      "id": "S02.04",
+      "status": "open",
+      "statement": "Relate source-induced predictor variance on removed shell to surviving J, not local pair-channel variance alone.",
+      "deps": [
+        "S02.03",
+        "G06"
+      ],
+      "verified": false,
+      "dojoNoteDecision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.03106267750263214,
+        0.528281569480896
+      ]
+    },
+    {
+      "scope": "historical-physical-atomic",
+      "id": "S02.05",
+      "status": "open",
+      "statement": "Obtain lower fraction d_*≥ρJ uniformly for admissible erosion steps or construct rigorously bounded block-sum substitute.",
+      "deps": [
+        "S02.04",
+        "T04.04",
+        "M01.03"
+      ],
+      "verified": false,
+      "dojoNoteDecision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.03106267750263214,
+        0.528281569480896
+      ]
+    },
+    {
+      "scope": "historical-physical-atomic",
+      "id": "S02.06",
+      "status": "conditional",
+      "statement": "Combine remaining mass with low-loss exclusion to certify positive spectral mass; this is graph branch, not d0 direct.",
+      "deps": [
+        "S02.05",
+        "S03.08"
+      ],
+      "verified": false,
+      "dojoNoteDecision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.03106267750263214,
+        0.528281569480896
+      ]
+    },
+    {
+      "scope": "historical-physical-atomic",
+      "id": "S03.01",
+      "status": "accepted_analytic",
+      "statement": "0≤A≤I, ν_s finite nonnegative measure, total mass d_*, ν_s({0})=0 at fixed regulator.",
+      "deps": [
+        "G08",
+        "G13"
+      ],
+      "verified": false,
+      "dojoNoteDecision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.03106267750263214,
+        0.528281569480896
+      ]
+    },
+    {
+      "scope": "historical-physical-atomic",
+      "id": "S03.02",
+      "status": "accepted_analytic",
+      "statement": "Existing reciprocal high-loss upper ∫λ/(1−λ)dν_s≤A_old constrains high λ only; no near-zero lower spectral gap follows.",
+      "deps": [
+        "S03.01",
+        "G15"
+      ],
+      "verified": false,
+      "dojoNoteDecision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.03106267750263214,
+        0.528281569480896
+      ]
+    },
+    {
+      "scope": "historical-physical-atomic",
+      "id": "S03.03",
+      "status": "conditional",
+      "statement": "For t>0 and 0<λ0≤1, indicator_[0,λ0]≤(1+λ0/t)t/(λ+t); hence low-loss mass ≤(1+λ0/t)R_t.",
+      "deps": [
+        "S03.01"
+      ],
+      "verified": false,
+      "dojoNoteDecision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.03106267750263214,
+        0.528281569480896
+      ]
+    },
+    {
+      "scope": "historical-physical-atomic",
+      "id": "S03.04",
+      "status": "accepted_analytic_alternative",
+      "statement": "Reduced genuine exterior E=B∨S_R retains same f,g,D,T_R and no zero atom; regularized low-loss comparison is structural, not uniform. Its spectrum need not match original.",
+      "deps": [
+        "G17",
+        "S03.01"
+      ],
+      "verified": false,
+      "dojoNoteDecision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.03106267750263214,
+        0.528281569480896
+      ]
+    },
+    {
+      "scope": "historical-physical-atomic",
+      "id": "S03.05",
+      "status": "accepted_analytic",
+      "statement": "At fixed regulator and t>0, define u=(A+tI)⁻¹ s and actual R_t=t〈s,u〉 on old-exterior L². Show type/domain and positivity; this definition uses existing bounded operator resolvent, not physical source estimate.",
+      "deps": [
+        "S03.01",
+        "G02",
+        "G05"
+      ],
+      "verified": false,
+      "dojoNoteDecision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.03106267750263214,
+        0.528281569480896
+      ]
+    },
+    {
+      "scope": "historical-physical-atomic",
+      "id": "S03.06",
+      "status": "open",
+      "statement": "Derive upper R_t=t〈s,(A+tI)⁻¹s〉 relative to J or d_* using genuine canonical law, with constants not from abstract high-loss moment.",
+      "deps": [
+        "S03.05"
+      ],
+      "verified": false,
+      "dojoNoteDecision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.03106267750263214,
+        0.528281569480896
+      ]
+    },
+    {
+      "scope": "historical-physical-atomic",
+      "id": "S03.07",
+      "status": "open",
+      "statement": "Uniformly obtain R_t≤(ρ−η)/(1+λ0/t) J along chosen cutoff and radius path, or equivalent d_* ratio with same margin.",
+      "deps": [
+        "S03.06",
+        "M01.04",
+        "T01.05"
+      ],
+      "verified": false,
+      "dojoNoteDecision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.03106267750263214,
+        0.528281569480896
+      ]
+    },
+    {
+      "scope": "historical-physical-atomic",
+      "id": "S03.08",
+      "status": "conditional",
+      "statement": "Conclude ν_s([λ0,1])≥ηJ from d_*≥ρJ and R_t budget; for cutoff intervals endpoint convention consistent.",
+      "deps": [
+        "S03.03",
+        "S03.07",
+        "S02.05"
+      ],
+      "verified": false,
+      "dojoNoteDecision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.03106267750263214,
+        0.528281569480896
+      ]
+    },
+    {
+      "scope": "historical-physical-atomic",
+      "id": "S03.09",
+      "status": "conditional",
+      "statement": "Paid decrement D≥d0+εβ λ0 ηJ; no new raw sweep or spectral-gap assertion.",
+      "deps": [
+        "S03.08",
+        "H00.09"
+      ],
+      "verified": false,
+      "dojoNoteDecision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.03106267750263214,
+        0.528281569480896
+      ]
+    },
+    {
+      "scope": "historical-physical-atomic",
+      "id": "M01.01",
+      "status": "accepted_analytic",
+      "statement": "Local actual pair innovation εβ≥cβ⁻³ at β≥2; no J floor or source fraction supplied.",
+      "deps": [
+        "G06"
+      ],
+      "verified": false,
+      "dojoNoteDecision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.03106267750263214,
+        0.528281569480896
+      ]
+    },
+    {
+      "scope": "historical-physical-atomic",
+      "id": "M01.02",
+      "status": "definition",
+      "statement": "Define candidate admissible schedule tuple (β,a,R,t,λ0,ρ,η,K) with 0<λ0≤1,t>0,0<η≤ρ,K≤684 on eligible geometry.",
+      "deps": [
+        "G01",
+        "M01.01"
+      ],
+      "verified": false,
+      "dojoNoteDecision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.03106267750263214,
+        0.528281569480896
+      ]
+    },
+    {
+      "scope": "historical-physical-atomic",
+      "id": "M01.03",
+      "status": "open",
+      "statement": "Choose source fraction ρ≥η>0 independent of cutoffs in the asserted physical route, or exact cutoff-dependent functions with explicit product lower bound.",
+      "deps": [
+        "M01.02",
+        "T01.05"
+      ],
+      "verified": false,
+      "dojoNoteDecision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.03106267750263214,
+        0.528281569480896
+      ]
+    },
+    {
+      "scope": "historical-physical-atomic",
+      "id": "M01.04",
+      "status": "open",
+      "statement": "Choose t comparable to λ0 at eligible physical scale and prove regularized bound target with declared t/λ0 dependence.",
+      "deps": [
+        "M01.02",
+        "T01.05"
+      ],
+      "verified": false,
+      "dojoNoteDecision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.03106267750263214,
+        0.528281569480896
+      ]
+    },
+    {
+      "scope": "historical-physical-atomic",
+      "id": "M01.05",
+      "status": "conditional",
+      "statement": "Define positive local paid margin c_R=εβ λ0 η for spectral branch (or η for direct d0 branch); if all positive then each local decrement is nonzero.",
+      "deps": [
+        "M01.01",
+        "M01.03",
+        "M01.04"
+      ],
+      "verified": false,
+      "dojoNoteDecision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.03106267750263214,
+        0.528281569480896
+      ]
+    },
+    {
+      "scope": "historical-physical-atomic",
+      "id": "M01.06",
+      "status": "open",
+      "statement": "Prove cumulative admissible shell margin sum or product bound large enough on physical radius to meet selected q>3/exponential decay criterion.",
+      "deps": [
+        "M01.05",
+        "T04.05"
+      ],
+      "verified": false,
+      "dojoNoteDecision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.03106267750263214,
+        0.528281569480896
+      ]
+    },
+    {
+      "scope": "historical-physical-atomic",
+      "id": "T01.01",
+      "status": "definition",
+      "statement": "Specify directed cutoff path a_lat↓0, β(a_lat), spatial periods/volume limits, original Euclidean time and physical matching length L; define physical distance from lattice radius.",
+      "deps": [
+        "G01"
+      ],
+      "verified": false,
+      "dojoNoteDecision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.03106267750263214,
+        0.528281569480896
+      ]
+    },
+    {
+      "scope": "historical-physical-atomic",
+      "id": "T01.02",
+      "status": "open",
+      "statement": "Construct/tune actual Wilson family with a common physical calibration; prove relevant/marginal matching and controlled remainders (continuum C09–C11).",
+      "deps": [
+        "T01.01",
+        "G01"
+      ],
+      "verified": false,
+      "dojoNoteDecision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.03106267750263214,
+        0.528281569480896
+      ]
+    },
+    {
+      "scope": "historical-physical-atomic",
+      "id": "T01.03",
+      "status": "open",
+      "statement": "Match canonical source normalization/stencil to actual cutoff-independent physical observable; handle h=0 and scaling of J; preserve gauge invariance.",
+      "deps": [
+        "T01.01",
+        "G02"
+      ],
+      "verified": false,
+      "dojoNoteDecision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.03106267750263214,
+        0.528281569480896
+      ]
+    },
+    {
+      "scope": "historical-physical-atomic",
+      "id": "T01.04",
+      "status": "open",
+      "statement": "Control time/volume/cutoff interchange or chosen order using actual estimates uniform where needed.",
+      "deps": [
+        "T01.02",
+        "T01.03"
+      ],
+      "verified": false,
+      "dojoNoteDecision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.03106267750263214,
+        0.528281569480896
+      ]
+    },
+    {
+      "scope": "historical-physical-atomic",
+      "id": "T01.05",
+      "status": "open",
+      "statement": "Establish physical matching relation for β,a_lat,L and admissible radius/threshold schedules; state constant dependence exactly.",
+      "deps": [
+        "T01.04"
+      ],
+      "verified": false,
+      "dojoNoteDecision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.03106267750263214,
+        0.528281569480896
+      ]
+    },
+    {
+      "scope": "historical-physical-atomic",
+      "id": "T01.06",
+      "status": "conditional",
+      "statement": "Translate local decrement profile into physical bound, and quantify accumulation without double counting.",
+      "deps": [
+        "T01.05",
+        "M01.05",
+        "T04.05"
+      ],
+      "verified": false,
+      "dojoNoteDecision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.03106267750263214,
+        0.528281569480896
+      ]
+    },
+    {
+      "scope": "historical-physical-atomic",
+      "id": "T04.01",
+      "status": "accepted_analytic",
+      "statement": "Nonwrapped nonsaturating eligible containment H_out(R0+⌊n/6⌋)⊂H_n⊂H_out(R0+n), K≤684 matched-class ordinary geometry.",
+      "deps": [
+        "G04",
+        "G16"
+      ],
+      "verified": false,
+      "dojoNoteDecision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.03106267750263214,
+        0.528281569480896
+      ]
+    },
+    {
+      "scope": "historical-physical-atomic",
+      "id": "T04.02",
+      "status": "open",
+      "statement": "Classify all shell geometries along actual path incl seam, saturated and wrapped directions, preserving full original-time cross-section.",
+      "deps": [
+        "T04.01",
+        "G01"
+      ],
+      "verified": false,
+      "dojoNoteDecision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.03106267750263214,
+        0.528281569480896
+      ]
+    },
+    {
+      "scope": "historical-physical-atomic",
+      "id": "T04.03",
+      "status": "open",
+      "statement": "Prove matched-class cover and proper private mates for every additional eligible geometry not already covered by G04 ordinary/seam proof; or justify alternative shell route for exceptions.",
+      "deps": [
+        "T04.02",
+        "G04"
+      ],
+      "verified": false,
+      "dojoNoteDecision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.03106267750263214,
+        0.528281569480896
+      ]
+    },
+    {
+      "scope": "historical-physical-atomic",
+      "id": "T04.04",
+      "status": "open",
+      "statement": "Define and bound number of eligible steps versus physical radius uniformly in cutoff/volume, incl any skipped saturated/wrapped steps.",
+      "deps": [
+        "T04.03",
+        "T01.05"
+      ],
+      "verified": false,
+      "dojoNoteDecision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.03106267750263214,
+        0.528281569480896
+      ]
+    },
+    {
+      "scope": "historical-physical-atomic",
+      "id": "T04.05",
+      "status": "open",
+      "statement": "Bound total paid margins over actual eligible shells or blocks and control gaps; satisfy cumulative physical target.",
+      "deps": [
+        "T04.04",
+        "M01.05"
+      ],
+      "verified": false,
+      "dojoNoteDecision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.03106267750263214,
+        0.528281569480896
+      ]
+    },
+    {
+      "scope": "historical-physical-atomic",
+      "id": "T04.06",
+      "status": "conditional",
+      "statement": "Given nonnegative per-block eligible counts and explicit minimum bounds, sum bounds preserves aggregate count; no geometry proof supplied.",
+      "deps": [
+        "T04.04"
+      ],
+      "verified": false,
+      "dojoNoteDecision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.03106267750263214,
+        0.528281569480896
+      ]
+    },
+    {
+      "scope": "historical-physical-atomic",
+      "id": "T04.07",
+      "status": "conditional",
+      "statement": "Transfer cumulative bound to physical source shell decay using exact recurrence and physical distance conversion.",
+      "deps": [
+        "T04.05",
+        "T01.05"
+      ],
+      "verified": false,
+      "dojoNoteDecision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.03106267750263214,
+        0.528281569480896
+      ]
+    },
+    {
+      "scope": "historical-physical-atomic",
+      "id": "ALT.01",
+      "status": "definition",
+      "statement": "Alternative candidate: define finite projected-row Markov kernel K and stationary weights π for a chosen physical compression; state whether reversibility and source projection identities hold.",
+      "deps": [
+        "H00.01"
+      ],
+      "verified": false,
+      "dojoNoteDecision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.03106267750263214,
+        0.528281569480896
+      ]
+    },
+    {
+      "scope": "historical-physical-atomic",
+      "id": "ALT.02",
+      "status": "open",
+      "statement": "Prove actual projected row/kernel is well-defined and preserves physical measure, with appropriate reversibility/self-adjoint representation on chosen finite subspace.",
+      "deps": [
+        "ALT.01",
+        "T01.03"
+      ],
+      "verified": false,
+      "dojoNoteDecision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.03106267750263214,
+        0.528281569480896
+      ]
+    },
+    {
+      "scope": "historical-physical-atomic",
+      "id": "ALT.03",
+      "status": "open",
+      "statement": "Establish weighted divergence/Dirichlet form identity for actual row flows q(x,y)=π(x)K(x,y), including orientation, normalization, edge symmetry and boundary terms.",
+      "deps": [
+        "ALT.02"
+      ],
+      "verified": false,
+      "dojoNoteDecision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.03106267750263214,
+        0.528281569480896
+      ]
+    },
+    {
+      "scope": "historical-physical-atomic",
+      "id": "ALT.04",
+      "status": "open",
+      "statement": "Prove nonconstant spectrum lower bound of actual finite projected-row Dirichlet form in physical units and uniformly across cutoff/volume; link its accepted subspace to canonical source.",
+      "deps": [
+        "ALT.03",
+        "T01.05"
+      ],
+      "verified": false,
+      "dojoNoteDecision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.03106267750263214,
+        0.528281569480896
+      ]
+    },
+    {
+      "scope": "historical-physical-atomic",
+      "id": "ALT.05",
+      "status": "open",
+      "statement": "Show any verified projected-row bound transfers to original full gauge-invariant complement and correct source sector; unresolved winding/hidden modes remain.",
+      "deps": [
+        "ALT.04",
+        "G17"
+      ],
+      "verified": false,
+      "dojoNoteDecision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.03106267750263214,
+        0.528281569480896
+      ]
+    },
+    {
+      "scope": "historical-physical-atomic",
+      "id": "ALT.06",
+      "status": "accepted_native_conditional",
+      "statement": "External-paper comparison: scalar shifted two-sector positivity given both diagonal margins and determinant/coupling inequality, independently formalized by sibling worker.",
+      "deps": [
+        "H00.03"
+      ],
+      "verified": false,
+      "dojoNoteDecision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.03106267750263214,
+        0.528281569480896
+      ]
+    },
+    {
+      "scope": "historical-physical-atomic",
+      "id": "ALT.07",
+      "status": "open",
+      "statement": "Prove actual full/coarse/discarded-sector diagonal coercivities and offdiagonal coupling bounds entering shifted determinant branch in the same Wilson matching sequence.",
+      "deps": [
+        "ALT.06",
+        "T01.05"
+      ],
+      "verified": false,
+      "dojoNoteDecision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.03106267750263214,
+        0.528281569480896
+      ]
+    },
+    {
+      "scope": "historical-physical-atomic",
+      "id": "ALT.08",
+      "status": "accepted_native_conditional",
+      "statement": "External-paper comparison: weighted two-step reverse loss accounting, independently formalized; exact pullback ε=δ=0 alone insufficient to prove discarded-sector positivity.",
+      "deps": [
+        "H00.03"
+      ],
+      "verified": false,
+      "dojoNoteDecision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.03106267750263214,
+        0.528281569480896
+      ]
+    },
+    {
+      "scope": "historical-physical-atomic",
+      "id": "ALT.09",
+      "status": "open",
+      "statement": "Prove actual per-scale reverse losses, discarded-sector positivity and cumulative uniform margin along the same physical cutoff sequence.",
+      "deps": [
+        "ALT.07",
+        "ALT.08",
+        "T01.05"
+      ],
+      "verified": false,
+      "dojoNoteDecision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.03106267750263214,
+        0.528281569480896
+      ]
+    },
+    {
+      "scope": "historical-physical-atomic",
+      "id": "ALT.10",
+      "status": "open",
+      "statement": "Derive paper's six conditional hypotheses S2.22/23/24/26/27/28 with genuine full Wilson theory identification and same-sequence continuum reconstruction.",
+      "deps": [
+        "ALT.09"
+      ],
+      "verified": false,
+      "dojoNoteDecision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.03106267750263214,
+        0.528281569480896
+      ]
+    }
+  ],
+  "finiteReadyRequests": [
+    "FIN-C03.RP02d",
+    "FIN-C03.RP03",
+    "FIN-C03.RP05"
+  ],
+  "nextOwnerPriority": "site reflection before link reflection; eligible ready nodes are dependency-derived, not learned semantic ranking",
+  "limitations": "Source claims and edges come from canonical ledger. Non-native or legacy conditional results are not tagged native verified. Model selects retain/request/omit based on typed proof status; no learned semantic decomposition or mass gap conclusion."
+}

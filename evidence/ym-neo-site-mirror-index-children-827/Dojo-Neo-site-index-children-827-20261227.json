@@ -1,0 +1,219 @@
+{
+  "canonicalCommit": "89f0d34aaaad80f5ef32460c0ec9d6bf4d69083e",
+  "canonicalRootAudits": 827,
+  "device": "Device(gpu, 0)",
+  "modelSha256": "ceb9b50b5e59f14df5a2c7c6c96741db2e0eb4f3c65b4a7fef83a234d5e0be69",
+  "neoHeadsSHA256": "d6d49848c573438edfbc6aaf28c2e3c6011b17ad170bfb3416c423596ee7c299",
+  "notes": [
+    {
+      "id": "finiteSiteMirrorPositive_side",
+      "verified": true,
+      "dojoDecision": "retain",
+      "latent": [
+        0.45313990116119385,
+        0.7279546856880188,
+        0.053495943546295166,
+        0.5463376045227051
+      ]
+    },
+    {
+      "id": "finiteSiteMirrorNegative_side",
+      "verified": true,
+      "dojoDecision": "retain",
+      "latent": [
+        0.45313990116119385,
+        0.7279546856880188,
+        0.053495943546295166,
+        0.5463376045227051
+      ]
+    },
+    {
+      "id": "finiteSiteRawReflection_involutive",
+      "verified": true,
+      "dojoDecision": "retain",
+      "latent": [
+        0.45313990116119385,
+        0.7279546856880188,
+        0.053495943546295166,
+        0.5463376045227051
+      ]
+    },
+    {
+      "id": "FIN-C03.RP03.site.mirror.index.forward",
+      "verified": false,
+      "goal": "theorem finiteSiteMirrorForward_exists (k : Fin 3 → Nat) (t : Nat) : ∃ f : FiniteSitePositiveIndex k t → FiniteSiteNegativeIndex k t, ∀ l, (f l).1.1 = finiteReflectRawLink k t (finiteTimeReflectSite t) l.1.1",
+      "premises": [
+        "finiteSiteMirrorPositive_side"
+      ],
+      "dojoDecision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.03106267750263214,
+        0.528281569480896
+      ]
+    },
+    {
+      "id": "FIN-C03.RP03.site.mirror.index.backward",
+      "verified": false,
+      "goal": "theorem finiteSiteMirrorBackward_exists (k : Fin 3 → Nat) (t : Nat) : ∃ g : FiniteSiteNegativeIndex k t → FiniteSitePositiveIndex k t, ∀ l, (g l).1.1 = finiteReflectRawLink k t (finiteTimeReflectSite t) l.1.1",
+      "premises": [
+        "finiteSiteMirrorNegative_side"
+      ],
+      "dojoDecision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.03106267750263214,
+        0.528281569480896
+      ]
+    },
+    {
+      "id": "FIN-C03.RP03.site.mirror.index.inverse",
+      "verified": false,
+      "goal": "theorem finiteSiteMirrorMaps_inverse (k : Fin 3 → Nat) (t : Nat) (f : FiniteSitePositiveIndex k t → FiniteSiteNegativeIndex k t) (g : FiniteSiteNegativeIndex k t → FiniteSitePositiveIndex k t) (hf : ∀ l, (f l).1.1 = finiteReflectRawLink k t (finiteTimeReflectSite t) l.1.1) (hg : ∀ l, (g l).1.1 = finiteReflectRawLink k t (finiteTimeReflectSite t) l.1.1) : Function.LeftInverse g f ∧ Function.RightInverse g f",
+      "premises": [
+        "finiteSiteRawReflection_involutive"
+      ],
+      "dojoDecision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.03106267750263214,
+        0.528281569480896
+      ]
+    }
+  ],
+  "actualNeoProposals": [
+    {
+      "instance": "Neo-index-child-1",
+      "id": "FIN-C03.RP03.site.mirror.index.forward",
+      "goal": "theorem finiteSiteMirrorForward_exists (k : Fin 3 → Nat) (t : Nat) : ∃ f : FiniteSitePositiveIndex k t → FiniteSiteNegativeIndex k t, ∀ l, (f l).1.1 = finiteReflectRawLink k t (finiteTimeReflectSite t) l.1.1",
+      "proposal": {
+        "status": "proposal",
+        "tactic": "grind",
+        "verified": false
+      },
+      "rankedSavedActions": [
+        [
+          "grind",
+          4.67061115445096
+        ],
+        [
+          "simp",
+          -1.034735711332629
+        ],
+        [
+          "simp_all; omega",
+          -1.1635092891613836
+        ],
+        [
+          "intros; omega",
+          -1.1721269389720275
+        ],
+        [
+          "rfl",
+          -1.1782219754902312
+        ],
+        [
+          "exact?",
+          -1.283455891078156
+        ],
+        [
+          "decide",
+          -1.2918112654876468
+        ]
+      ],
+      "deterministicVerifiedPremises": [
+        "finiteSiteMirrorPositive_side"
+      ]
+    },
+    {
+      "instance": "Neo-index-child-2",
+      "id": "FIN-C03.RP03.site.mirror.index.backward",
+      "goal": "theorem finiteSiteMirrorBackward_exists (k : Fin 3 → Nat) (t : Nat) : ∃ g : FiniteSiteNegativeIndex k t → FiniteSitePositiveIndex k t, ∀ l, (g l).1.1 = finiteReflectRawLink k t (finiteTimeReflectSite t) l.1.1",
+      "proposal": {
+        "status": "proposal",
+        "tactic": "grind",
+        "verified": false
+      },
+      "rankedSavedActions": [
+        [
+          "grind",
+          4.693101460671159
+        ],
+        [
+          "simp",
+          -1.0433089356994032
+        ],
+        [
+          "simp_all; omega",
+          -1.1768227130377242
+        ],
+        [
+          "intros; omega",
+          -1.1872237770931329
+        ],
+        [
+          "rfl",
+          -1.188218089892672
+        ],
+        [
+          "decide",
+          -1.3019743525190965
+        ],
+        [
+          "exact?",
+          -1.3413004981941001
+        ]
+      ],
+      "deterministicVerifiedPremises": [
+        "finiteSiteMirrorNegative_side"
+      ]
+    },
+    {
+      "instance": "Neo-index-child-3",
+      "id": "FIN-C03.RP03.site.mirror.index.inverse",
+      "goal": "theorem finiteSiteMirrorMaps_inverse (k : Fin 3 → Nat) (t : Nat) (f : FiniteSitePositiveIndex k t → FiniteSiteNegativeIndex k t) (g : FiniteSiteNegativeIndex k t → FiniteSitePositiveIndex k t) (hf : ∀ l, (f l).1.1 = finiteReflectRawLink k t (finiteTimeReflectSite t) l.1.1) (hg : ∀ l, (g l).1.1 = finiteReflectRawLink k t (finiteTimeReflectSite t) l.1.1) : Function.LeftInverse g f ∧ Function.RightInverse g f",
+      "proposal": {
+        "status": "proposal",
+        "tactic": "grind",
+        "verified": false
+      },
+      "rankedSavedActions": [
+        [
+          "grind",
+          4.748503404026432
+        ],
+        [
+          "simp",
+          -1.0485410909404442
+        ],
+        [
+          "rfl",
+          -1.2285245434966041
+        ],
+        [
+          "simp_all; omega",
+          -1.2357350419105908
+        ],
+        [
+          "intros; omega",
+          -1.2434505032731467
+        ],
+        [
+          "decide",
+          -1.3595004078193582
+        ],
+        [
+          "exact?",
+          -1.5687297542173233
+        ]
+      ],
+      "deterministicVerifiedPremises": [
+        "finiteSiteRawReflection_involutive"
+      ]
+    }
+  ],
+  "scope": "Actual Dojo note decisions on exact witness-failure-led child statements; Neo tactic model on each; unverified proposals."
+}

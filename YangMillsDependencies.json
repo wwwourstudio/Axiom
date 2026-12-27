@@ -671,8 +671,10 @@
         "ledgerStatus": "I",
         "hasOpenComponent": false,
         "actualFiniteSU2Binding": {
-          "status": "open",
-          "node": "FIN-C02"
+          "status": "native_verified_finite_specialization",
+          "declaration": "AxiomWilsonStationaryCandidate.finiteSU2C02_verified",
+          "node": "FIN-C02",
+          "scope": "Actual finite SU2 constructed periodic lattice gauge invariance, not all groups or alltime physical stationary model."
         }
       },
       {
@@ -3240,30 +3242,32 @@
     }
   },
   "finiteSU2NativeBinding": {
-    "scope": "Current full root finite-regulator qualification; original generic Prop interfaces are historical ledger placeholders, not proofs. FIN-C01 is exact finite SU(2) specialization only. C02 onward, alltime stationary/continuum and physical mass gap remain open.",
-    "baseRootGitBlob": "4fe644a1324a9e2474f8fc919f92f4fc627def11",
-    "rootGitBlob": "5c820ca9d454cd7a2af258f4f3de5b59cf57d62c",
-    "rootSHA256": "a733be67388303439fdf2407d6bfb9f7c62f029e9c8ba3b54c926221365f8626",
-    "rootBytes": 476715,
-    "rootLines": 7893,
+    "scope": "Current complete native root: actual finite dyadic-periodic SU(2) C01 and C02 normalized measure and gauge invariance. Fixed concrete first-two ledger bindings, later fields unchanged. Original generic ledger remains historical conditional API. C03 reflection positivity, C04 transfer and alltime/physical/continuum remain open.",
+    "baseRootGitBlob": "5c820ca9d454cd7a2af258f4f3de5b59cf57d62c",
+    "rootGitBlob": "6e2b509fdb7a2542bc49dd14aea35bed691020da",
+    "rootSHA256": "485704f7a1cc807f9de01f6c2f5c4f2266f5fd727a472adc16293fb863f4a522",
+    "rootBytes": 483890,
+    "rootLines": 8027,
     "nativeLean": "4.37.0-rc2 (arm64-apple-darwin24.6.0)",
     "leanCommit": "97c12b4b3a30da846df0acb6ea9bedffa21428ea",
     "mathlibCommit": "0c200c9b54fe785fbaeea52be8f47c60245788bc",
     "nativeExit": 0,
     "nativeErrors": 0,
     "nativeWarnings": 0,
-    "finalArchiveTheoremsAxiomAudited": 649,
+    "finalArchiveTheoremsAxiomAudited": 672,
     "allowedAxioms": [
       "propext",
       "Classical.choice",
       "Quot.sound"
     ],
     "nativeLog": {
-      "path": "evidence/ym-native-root-finite-su2-c01/full-native.log",
-      "gitBlob": "f4db4ef0317a461908e26578a3dcdb9aa7b073de",
-      "sha256": "32a0764b0ff3a64156d8073523091e7296dc08c724675beffa8dbd2812c6011e"
+      "path": "evidence/ym-native-root-finite-su2-c02/full-native.log",
+      "gitBlob": "4005f7a1a464ef5a5f3e4b5f5b0b3a2bd0591302",
+      "sha256": "82add60f562a58c5ed28c8b580ef88bc3978bf9dd0bc1e05659f621c2ebeb38c",
+      "exitReceipt": 0,
+      "priorInterruptedLogIdentical": true
     },
-    "newExplicitTheorems": 7,
+    "newExplicitTheorems": 12,
     "newDefinitions": 3,
     "actualPhysicalProofsClosed": 0,
     "nodes": [
@@ -3316,20 +3320,132 @@
         "claim": "Actual quantified finite SU(2) C01 positive finite partition and normalized measure; beta≥0. Not an arbitrary caller proposition."
       },
       {
-        "id": "FIN-C02",
-        "status": "open",
+        "id": "FIN-C02.A1",
+        "status": "native_verified",
         "deps": [
           "FIN-C01"
         ],
-        "claim": "Actual finite gauge map preserves product Haar, plaquette action and resulting probability."
+        "declarations": [
+          "AxiomWilsonStationaryCandidate.finiteNext_distinct_commute"
+        ],
+        "claim": "Finite periodic distinct directions commute, actual coordinate definitions."
+      },
+      {
+        "id": "FIN-C02.A2",
+        "status": "native_verified",
+        "deps": [
+          "FIN-C02.A1"
+        ],
+        "declarations": [
+          "AxiomWilsonStationaryCandidate.finitePlaquetteHolonomy_gauge",
+          "AxiomWilsonStationaryCandidate.finitePlaquetteDefect_gauge"
+        ],
+        "claim": "Gauge action conjugates plaquette holonomy, normalized trace unchanged."
+      },
+      {
+        "id": "FIN-C02.A3",
+        "status": "native_verified",
+        "deps": [
+          "FIN-C02.A2"
+        ],
+        "declarations": [
+          "AxiomWilsonStationaryCandidate.finiteWilsonAction_gauge",
+          "AxiomWilsonStationaryCandidate.finiteWilsonWeight_gauge"
+        ],
+        "claim": "Whole finite Wilson action and exact Boltzmann weight invariant."
+      },
+      {
+        "id": "FIN-C02.H1",
+        "status": "native_verified",
+        "deps": [
+          "FIN-C01.01"
+        ],
+        "claim": "Actual normalized compact SU2 Haar left invariance, using exact Mathlib instance."
+      },
+      {
+        "id": "FIN-C02.H2.a",
+        "status": "native_verified",
+        "deps": [
+          "FIN-C02.H1"
+        ],
+        "declarations": [
+          "AxiomWilsonStationaryCandidate.su2NormalizedHaar_right_map_univ"
+        ],
+        "claim": "Right-translated actual Haar total mass remains 1 via measurable map."
+      },
+      {
+        "id": "FIN-C02.H2.b",
+        "status": "native_verified",
+        "deps": [
+          "FIN-C02.H2.a"
+        ],
+        "claim": "Right-translated Haar remains left invariant by Mathlib map_mul_right instance; normalized right translate is probability."
+      },
+      {
+        "id": "FIN-C02.H2",
+        "status": "native_verified",
+        "deps": [
+          "FIN-C02.H2.b"
+        ],
+        "declarations": [
+          "AxiomWilsonStationaryCandidate.su2NormalizedHaar_right_invariant"
+        ],
+        "claim": "Compact Haar uniqueness identifies right translate with actual normalized Haar."
+      },
+      {
+        "id": "FIN-C02.H3",
+        "status": "native_verified",
+        "deps": [
+          "FIN-C02.H2"
+        ],
+        "declarations": [
+          "AxiomWilsonStationaryCandidate.finiteProductHaar_gauge_preserving"
+        ],
+        "claim": "Independent finite product Haar invariant under actual coordinatewise left and right multiplications, no coupling independence assumption."
+      },
+      {
+        "id": "FIN-C02.H4",
+        "status": "native_verified",
+        "deps": [
+          "FIN-C02.H3",
+          "FIN-C02.A3"
+        ],
+        "declarations": [
+          "AxiomWilsonStationaryCandidate.finiteWilsonMeasure_gauge_preserving"
+        ],
+        "claim": "Product Haar preservation and invariant density imply map equality for actual normalized Wilson measure via set lower integral preimage."
+      },
+      {
+        "id": "FIN-C02",
+        "status": "native_verified",
+        "deps": [
+          "FIN-C02.H4"
+        ],
+        "claim": "Actual finite-period SU2 gauge invariance of the finite Wilson probability law; all gauge functions on finite vertices, all beta.",
+        "declarations": [
+          "AxiomWilsonStationaryCandidate.finiteSU2C02_verified"
+        ]
+      },
+      {
+        "id": "FIN-C01C02.BIND",
+        "status": "native_verified",
+        "deps": [
+          "FIN-C01",
+          "FIN-C02"
+        ],
+        "declarations": [
+          "AxiomWilsonStationaryCandidate.finiteSU2BindFirstTwo_c01",
+          "AxiomWilsonStationaryCandidate.finiteSU2BindFirstTwo_c02"
+        ],
+        "claim": "Fix historical first-two ledger propositions to actual finite SU2 predicates and prove each; all later fields unchanged, not continuum acceptance."
       },
       {
         "id": "FIN-C03",
-        "status": "blocked",
+        "status": "open",
         "deps": [
           "FIN-C02"
         ],
-        "claim": "Genuine finite-lattice time-reflection positivity; no scalar substitute."
+        "claim": "Next actual mathematical obligation: genuine reflection positivity for the finite time-site/time-link reflected quadratic forms on positive-time cylinders with exact finite Wilson law, not scalar exercise. No qualified proof yet."
       },
       {
         "id": "FIN-C04",
@@ -3339,6 +3455,83 @@
         ],
         "claim": "Actual physical finite-lattice transfer construction and vacuum."
       }
-    ]
+    ],
+    "failureDrivenGraph": {
+      "scope": "Manual source-to-native recursive atomization of exact first failure. This is not actual learned Dojo selection; no new learned action. Native import/startup tracked separately from proof attempts.",
+      "events": [
+        {
+          "node": "FIN-C02.H1",
+          "attempt": 1,
+          "firstError": "GaugeIsolated.lean:587:17 Function expected at IsMulLeftInvariant; unknown identifier",
+          "sourceSHA256": "d06a595021ceeaa2aa6951fce392ed7ebc2d6e2f6e977996cf8f3c1d3f729208",
+          "logSHA256": "c512f1f307e72531dde3cc876e33a379357da8cfbfdbb14a62a249c9d8ff9698",
+          "exit": 1,
+          "acceptedSubset": [
+            "FIN-C02.A1",
+            "FIN-C02.A2",
+            "FIN-C02.A3"
+          ],
+          "repair": "Use Measure.IsMulLeftInvariant and Measure.IsMulRightInvariant."
+        },
+        {
+          "node": "FIN-C02.H2.a",
+          "attempt": 1,
+          "firstError": "GaugeHaarLeaf.lean:130:8 Invalid rewrite argument: Expected an equality or iff proof or definition name, but ν is a value of type Measure SU2",
+          "sourceSHA256": "0ac2ae019be2dfc8772b20dbdcdc7f98bbfe09b9ac7907ba40092ae2a2e936b8",
+          "logSHA256": "9cfecc521ca9d0e60d6fe023468209ac8053ae93ee020f895b6860f84454d883",
+          "exit": 1,
+          "repair": "Atomize translate total mass and prove directly by measurable preimage of univ."
+        },
+        {
+          "node": "FIN-C02.H2.a",
+          "attempt": 2,
+          "exit": 0,
+          "sourceSHA256": "7d20f3f4c5f84389a40ab1c84288fc6aa52c0b585a042a043aabfd7823439cce",
+          "logSHA256": "4212eca5aecb9bb1b0a55015e0bb6d1ad692cbdfe0e76fb3dc20540e947b2ef6",
+          "warning": "Unused simp argument removed on later parent replay.",
+          "next": "FIN-C02.H2.b/H2"
+        },
+        {
+          "node": "FIN-C02.H2",
+          "attempt": 2,
+          "exit": 0,
+          "sourceSHA256": "5e13df01ce119a9800f283735c16c59a36ce8f7d749976b2385fa4879edadf80",
+          "logSHA256": "7df63a060ba736bfe60e0cb9c578e82588f7701d7d5a492eb68da277dd43f01b",
+          "next": "FIN-C02.H3/H4"
+        },
+        {
+          "node": "FIN-C02",
+          "attempt": 2,
+          "exit": 0,
+          "sourceSHA256": "4533a385f09a7c71c6bbc56b936ed2b091719589d972d784a7107e67f6521c02",
+          "logSHA256": "51a981d7d07659331e3a50d2fccec354774c7577dfc9071963429711fee7fde3",
+          "warnings": 0,
+          "errors": 0,
+          "sorryAx": 0,
+          "next": "Final full-root integrated gate."
+        },
+        {
+          "node": "FIN-C01C02.BIND",
+          "attempt": "final_complete_root",
+          "exit": 0,
+          "rootSHA256": "485704f7a1cc807f9de01f6c2f5c4f2266f5fd727a472adc16293fb863f4a522",
+          "nativeLogSHA256": "82add60f562a58c5ed28c8b580ef88bc3978bf9dd0bc1e05659f621c2ebeb38c",
+          "finalArchiveTheoremsAxiomAudited": 672,
+          "nativeWarnings": 0,
+          "nativeErrors": 0,
+          "sorryAx": 0,
+          "sourceCandidatePreserved": true
+        }
+      ]
+    },
+    "previousC01Root": {
+      "commit": "3867fc7ecb14c2584561660f9447ab0d56402033",
+      "gitBlob": "5c820ca9d454cd7a2af258f4f3de5b59cf57d62c",
+      "sha256": "a733be67388303439fdf2407d6bfb9f7c62f029e9c8ba3b54c926221365f8626",
+      "finalAuditCount": 649,
+      "nativeLogSHA256": "32a0764b0ff3a64156d8073523091e7296dc08c724675beffa8dbd2812c6011e"
+    },
+    "priorScopedFailureCandidate": "4ff3e0574718b21f7f031381c9b07588aa074f14",
+    "nextReady": "FIN-C03"
   }
 }

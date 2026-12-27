@@ -7886,6 +7886,140 @@ theorem finiteSU2C01_verified : finiteSU2C01 := by
   exact ⟨finiteWilsonZ_pos k t β, finiteWilsonZ_lt_top k t β hβ,
     finiteWilsonMeasure_probability k t β hβ⟩
 #print axioms finiteSU2C01_verified
+/-- Gauge transformation of the exact finite periodic raw configuration. -/
+def finiteGaugeTransform (k : Fin 3 → Nat) (t : Nat)
+    (G : FiniteOrigin k t → SU2) (u : FiniteRawLink k t → SU2) :
+    FiniteRawLink k t → SU2 :=
+  fun e => G e.1 * u e * (G (finiteNext k t e.1 e.2))⁻¹
+theorem finiteNext_distinct_commute (k : Fin 3 → Nat) (t : Nat)
+    (x : FiniteOrigin k t) (d e : FiniteDirection) (h : d ≠ e) :
+    finiteNext k t (finiteNext k t x d) e = finiteNext k t (finiteNext k t x e) d := by
+  cases d with
+  | inl i =>
+    cases e with
+    | inl j =>
+      have hij : i ≠ j := fun he => h (congrArg (Sum.inl : Fin 3 → FiniteDirection) he)
+      simp only [finiteNext, spatialNext_commute k x.2 i j hij]
+    | inr _ => rfl
+  | inr z =>
+    cases e with
+    | inl _ => rfl
+    | inr z' => exact False.elim (h (congrArg (Sum.inr : Unit → FiniteDirection) (Subsingleton.elim z z')))
+theorem finitePlaquetteHolonomy_gauge (k : Fin 3 → Nat) (t : Nat)
+    (G : FiniteOrigin k t → SU2) (u : FiniteRawLink k t → SU2)
+    (x : FiniteOrigin k t) (d e : FiniteDirection) (h : d ≠ e) :
+    finitePlaquetteHolonomy k t (finiteGaugeTransform k t G u) x d e h =
+      G x * finitePlaquetteHolonomy k t u x d e h * (G x)⁻¹ := by
+  simp [finitePlaquetteHolonomy, finitePlaquette, finiteGaugeTransform,
+    finiteNext_distinct_commute k t x d e h, mul_assoc, mul_inv_rev]
+theorem finitePlaquetteDefect_gauge (k : Fin 3 → Nat) (t : Nat)
+    (G : FiniteOrigin k t → SU2) (u : FiniteRawLink k t → SU2)
+    (x : FiniteOrigin k t) (d e : FiniteDirection) (h : d ≠ e) :
+    finitePlaquetteDefect k t (finiteGaugeTransform k t G u) x d e h =
+      finitePlaquetteDefect k t u x d e h := by
+  unfold finitePlaquetteDefect
+  rw [finitePlaquetteHolonomy_gauge]
+  let H := finitePlaquetteHolonomy k t u x d e h
+  have htrace : Matrix.trace ((G x * H * (G x)⁻¹ : SU2) : Mat2) =
+      Matrix.trace (H : Mat2) := by
+    calc
+      Matrix.trace ((G x * H * (G x)⁻¹ : SU2) : Mat2) =
+        Matrix.trace (((G x)⁻¹ * (G x * H) : SU2) : Mat2) := Matrix.trace_mul_comm _ _
+      _ = Matrix.trace (H : Mat2) := by rw [inv_mul_cancel_left]
+  rw [htrace]
+theorem finiteWilsonAction_gauge (k : Fin 3 → Nat) (t : Nat)
+    (G : FiniteOrigin k t → SU2) (u : FiniteRawLink k t → SU2) :
+    finiteWilsonAction k t (finiteGaugeTransform k t G u) = finiteWilsonAction k t u := by
+  unfold finiteWilsonAction
+  refine Finset.sum_congr rfl (fun x _ => Finset.sum_congr rfl (fun d _ =>
+    Finset.sum_congr rfl (fun e _ => ?_)))
+  by_cases h : finiteDirectionRank d < finiteDirectionRank e
+  · simp only [dite_eq_left h, finitePlaquetteDefect_gauge]
+  · simp only [dite_eq_right h]
+theorem finiteWilsonWeight_gauge (k : Fin 3 → Nat) (t : Nat) (β : ℝ)
+    (G : FiniteOrigin k t → SU2) (u : FiniteRawLink k t → SU2) :
+    finiteWilsonWeight k t β (finiteGaugeTransform k t G u) = finiteWilsonWeight k t β u := by
+  unfold finiteWilsonWeight
+  rw [finiteWilsonAction_gauge]
+#print axioms finiteNext_distinct_commute
+#print axioms finitePlaquetteHolonomy_gauge
+#print axioms finitePlaquetteDefect_gauge
+#print axioms finiteWilsonAction_gauge
+#print axioms finiteWilsonWeight_gauge
+
+local instance : Measure.IsMulLeftInvariant su2NormalizedHaar := by
+  unfold su2NormalizedHaar
+  infer_instance
+theorem su2NormalizedHaar_right_map_univ (g : SU2) :
+    (Measure.map (fun u : SU2 => u * g) su2NormalizedHaar) Set.univ = 1 := by
+  rw [Measure.map_apply (measurable_mul_const g) MeasurableSet.univ]
+  simp
+theorem su2NormalizedHaar_right_invariant : Measure.IsMulRightInvariant su2NormalizedHaar := by
+  constructor
+  intro g
+  let ν := Measure.map (fun u : SU2 => u * g) su2NormalizedHaar
+  have hν : ν Set.univ = 1 := su2NormalizedHaar_right_map_univ g
+  let _ : IsProbabilityMeasure ν := ⟨hν⟩
+  let _ : Measure.IsMulLeftInvariant ν := by
+    change Measure.IsMulLeftInvariant (Measure.map (fun u : SU2 => u * g) su2NormalizedHaar)
+    infer_instance
+  exact ((Measure.haarMeasure_eq_iff (⊤ : PositiveCompacts SU2) ν).2
+    (by change ν Set.univ = 1; exact hν)).symm
+local instance : Measure.IsMulRightInvariant su2NormalizedHaar := su2NormalizedHaar_right_invariant
+local instance (k : Fin 3 → Nat) (t : Nat) : Measure.IsMulLeftInvariant (finiteProductHaar k t) := by
+  unfold finiteProductHaar
+  infer_instance
+local instance (k : Fin 3 → Nat) (t : Nat) : Measure.IsMulRightInvariant (finiteProductHaar k t) := by
+  unfold finiteProductHaar
+  infer_instance
+theorem finiteProductHaar_gauge_preserving (k : Fin 3 → Nat) (t : Nat)
+    (G : FiniteOrigin k t → SU2) :
+    MeasurePreserving (finiteGaugeTransform k t G) (finiteProductHaar k t) (finiteProductHaar k t) := by
+  let L : FiniteRawLink k t → SU2 := fun e => G e.1
+  let R : FiniteRawLink k t → SU2 := fun e => (G (finiteNext k t e.1 e.2))⁻¹
+  exact (measurePreserving_mul_right (finiteProductHaar k t) R).comp
+    (measurePreserving_mul_left (finiteProductHaar k t) L)
+theorem finiteWilsonMeasure_gauge_preserving (k : Fin 3 → Nat) (t : Nat) (β : ℝ)
+    (G : FiniteOrigin k t → SU2) :
+    MeasurePreserving (finiteGaugeTransform k t G) (finiteWilsonMeasure k t β) (finiteWilsonMeasure k t β) := by
+  have hp := finiteProductHaar_gauge_preserving k t G
+  refine ⟨hp.measurable, ?_⟩
+  ext s hs
+  rw [Measure.map_apply hp.measurable hs]
+  simp only [finiteWilsonMeasure, smul_apply, withDensity_apply _ (hp.measurable hs),
+    withDensity_apply _ hs]
+  congr 1
+  simpa only [finiteWilsonWeight_gauge] using
+    hp.setLIntegral_comp_preimage hs (finiteWilsonWeight_measurable k t β)
+/-- Actual finite-period SU(2) specialization of continuum ledger C02. -/
+def finiteSU2C02 : Prop :=
+  ∀ (k : Fin 3 → Nat) (t : Nat) (β : ℝ) (G : FiniteOrigin k t → SU2),
+    MeasurePreserving (finiteGaugeTransform k t G)
+      (finiteWilsonMeasure k t β) (finiteWilsonMeasure k t β)
+theorem finiteSU2C02_verified : finiteSU2C02 := finiteWilsonMeasure_gauge_preserving
+#print axioms su2NormalizedHaar_right_map_univ
+#print axioms su2NormalizedHaar_right_invariant
+#print axioms finiteProductHaar_gauge_preserving
+#print axioms finiteWilsonMeasure_gauge_preserving
+#print axioms finiteSU2C02_verified
+/-! Concrete finite SU(2) interpretation of C01/C02. The historic
+ContinuumStatements API remains available as a conditional ledger only.
+The following constructor fixes its first two fields to proved actual
+finite statements; every later field remains exactly as supplied, hence
+this is not a proof of ContinuumAcceptance or physical Yang–Mills. -/
+def finiteSU2BindFirstTwo (p : MassGapFull.ContinuumStatements) :
+    MassGapFull.ContinuumStatements :=
+  { p with
+    c01_finiteWilsonNormalization := finiteSU2C01
+    c02_latticeGaugeInvariance := finiteSU2C02 }
+theorem finiteSU2BindFirstTwo_c01 (p : MassGapFull.ContinuumStatements) :
+    (finiteSU2BindFirstTwo p).c01_finiteWilsonNormalization :=
+  finiteSU2C01_verified
+theorem finiteSU2BindFirstTwo_c02 (p : MassGapFull.ContinuumStatements) :
+    (finiteSU2BindFirstTwo p).c02_latticeGaugeInvariance :=
+  finiteSU2C02_verified
+#print axioms finiteSU2BindFirstTwo_c01
+#print axioms finiteSU2BindFirstTwo_c02
 end
 end AxiomWilsonStationaryCandidate
 

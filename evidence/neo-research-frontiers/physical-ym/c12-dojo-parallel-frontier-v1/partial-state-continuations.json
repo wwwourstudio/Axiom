@@ -1,0 +1,314 @@
+{
+  "scope": "Actual native diagnostic unsolved residual prefix from exact frozen four-goal matrix. Only one changed printed residual, 8 equivalent simp variants. Full original theorem to be replayed under same pinned context, no source assumption injection; not a solved Lean proof.",
+  "sourceBlob": "6f7141fe6ad339b331284d5259c0567bb73c45fe",
+  "logBlob": "fcd4dab0ec02a5f86e5c5979cc3ec1ed50af489f",
+  "registryBlob": "97b7b4054e98ba1d124ebb8432cc7879a6a67235",
+  "goal": "transferStep_aeNorm_le_one",
+  "exactResidual": "k : Fin 3 → ℕ\nβ : ℝ\nhβ : 0 ≤ β\n⊢ ∀ (a b : Omega k), ∀ᵐ (a_1 : TemporalSlice k) ∂temporalHaar k, |stepWeight k β a a_1 b| ≤ 1",
+  "retiredDuplicatePrefixes": [
+    {
+      "id": "transferStep_aeNorm_le_one",
+      "attempt": "transferStep_aeNorm_le_one_try007",
+      "tactic": "simp [stepWeight_bounds, transferFloor_pos, Filter.Eventually.of_forall]",
+      "line": 197,
+      "state": "k : Fin 3 → ℕ\nβ : ℝ\nhβ : 0 ≤ β\n⊢ ∀ (a b : Omega k), ∀ᵐ (a_1 : TemporalSlice k) ∂temporalHaar k, |stepWeight k β a a_1 b| ≤ 1"
+    },
+    {
+      "id": "transferStep_aeNorm_le_one",
+      "attempt": "transferStep_aeNorm_le_one_try008",
+      "tactic": "simp [stepWeight_bounds, transferFloor_pos]",
+      "line": 204,
+      "state": "k : Fin 3 → ℕ\nβ : ℝ\nhβ : 0 ≤ β\n⊢ ∀ (a b : Omega k), ∀ᵐ (a_1 : TemporalSlice k) ∂temporalHaar k, |stepWeight k β a a_1 b| ≤ 1"
+    },
+    {
+      "id": "transferStep_aeNorm_le_one",
+      "attempt": "transferStep_aeNorm_le_one_try009",
+      "tactic": "simp [stepWeight_bounds, Filter.Eventually.of_forall]",
+      "line": 211,
+      "state": "k : Fin 3 → ℕ\nβ : ℝ\nhβ : 0 ≤ β\n⊢ ∀ (a b : Omega k), ∀ᵐ (a_1 : TemporalSlice k) ∂temporalHaar k, |stepWeight k β a a_1 b| ≤ 1"
+    },
+    {
+      "id": "transferStep_aeNorm_le_one",
+      "attempt": "transferStep_aeNorm_le_one_try010",
+      "tactic": "simp [transferFloor_pos, Filter.Eventually.of_forall]",
+      "line": 218,
+      "state": "k : Fin 3 → ℕ\nβ : ℝ\nhβ : 0 ≤ β\n⊢ ∀ (a b : Omega k), ∀ᵐ (a_1 : TemporalSlice k) ∂temporalHaar k, |stepWeight k β a a_1 b| ≤ 1"
+    },
+    {
+      "id": "transferStep_aeNorm_le_one",
+      "attempt": "transferStep_aeNorm_le_one_try011",
+      "tactic": "simp [stepWeight_bounds]",
+      "line": 225,
+      "state": "k : Fin 3 → ℕ\nβ : ℝ\nhβ : 0 ≤ β\n⊢ ∀ (a b : Omega k), ∀ᵐ (a_1 : TemporalSlice k) ∂temporalHaar k, |stepWeight k β a a_1 b| ≤ 1"
+    },
+    {
+      "id": "transferStep_aeNorm_le_one",
+      "attempt": "transferStep_aeNorm_le_one_try012",
+      "tactic": "simp [transferFloor_pos]",
+      "line": 232,
+      "state": "k : Fin 3 → ℕ\nβ : ℝ\nhβ : 0 ≤ β\n⊢ ∀ (a b : Omega k), ∀ᵐ (a_1 : TemporalSlice k) ∂temporalHaar k, |stepWeight k β a a_1 b| ≤ 1"
+    },
+    {
+      "id": "transferStep_aeNorm_le_one",
+      "attempt": "transferStep_aeNorm_le_one_try013",
+      "tactic": "simp [Filter.Eventually.of_forall]",
+      "line": 239,
+      "state": "k : Fin 3 → ℕ\nβ : ℝ\nhβ : 0 ≤ β\n⊢ ∀ (a b : Omega k), ∀ᵐ (a_1 : TemporalSlice k) ∂temporalHaar k, |stepWeight k β a a_1 b| ≤ 1"
+    }
+  ],
+  "representativePrefix": {
+    "id": "transferStep_aeNorm_le_one",
+    "attempt": "transferStep_aeNorm_le_one_try014",
+    "tactic": "simp",
+    "line": 246,
+    "state": "k : Fin 3 → ℕ\nβ : ℝ\nhβ : 0 ≤ β\n⊢ ∀ (a b : Omega k), ∀ᵐ (a_1 : TemporalSlice k) ∂temporalHaar k, |stepWeight k β a a_1 b| ≤ 1"
+  },
+  "modelHeadsSHA": "d6d49848c573438edfbc6aaf28c2e3c6011b17ad170bfb3416c423596ee7c299",
+  "ranking": [
+    {
+      "action": "grind",
+      "score": 4.561732157703659
+    },
+    {
+      "action": "simp",
+      "score": -1.0526283506692053
+    },
+    {
+      "action": "decide",
+      "score": -1.0803468102378337
+    },
+    {
+      "action": "rfl",
+      "score": -1.2654030038822377
+    },
+    {
+      "action": "intros; omega",
+      "score": -1.266344741672411
+    },
+    {
+      "action": "simp_all; omega",
+      "score": -1.2786556917868928
+    },
+    {
+      "action": "exact?",
+      "score": -1.7123524799036967
+    }
+  ],
+  "proposedContinuations": [
+    {
+      "prefix": "simp",
+      "continuation": "grind [stepWeight_bounds, transferFloor_pos]",
+      "modelLabel": "grind",
+      "modelScore": 4.561732157703659,
+      "verifiedPremises": [
+        "stepWeight_bounds",
+        "transferFloor_pos"
+      ],
+      "priorAttemptId": "transferStep_aeNorm_le_one_try000",
+      "status": "queued_not_native_checked_on_actual_residual"
+    },
+    {
+      "prefix": "simp",
+      "continuation": "grind [stepWeight_bounds, Filter.Eventually.of_forall]",
+      "modelLabel": "grind",
+      "modelScore": 4.561732157703659,
+      "verifiedPremises": [
+        "stepWeight_bounds",
+        "Filter.Eventually.of_forall"
+      ],
+      "priorAttemptId": "transferStep_aeNorm_le_one_try001",
+      "status": "queued_not_native_checked_on_actual_residual"
+    },
+    {
+      "prefix": "simp",
+      "continuation": "grind [transferFloor_pos, Filter.Eventually.of_forall]",
+      "modelLabel": "grind",
+      "modelScore": 4.561732157703659,
+      "verifiedPremises": [
+        "transferFloor_pos",
+        "Filter.Eventually.of_forall"
+      ],
+      "priorAttemptId": "transferStep_aeNorm_le_one_try002",
+      "status": "queued_not_native_checked_on_actual_residual"
+    },
+    {
+      "prefix": "simp",
+      "continuation": "grind [stepWeight_bounds]",
+      "modelLabel": "grind",
+      "modelScore": 4.561732157703659,
+      "verifiedPremises": [
+        "stepWeight_bounds"
+      ],
+      "priorAttemptId": "transferStep_aeNorm_le_one_try003",
+      "status": "queued_not_native_checked_on_actual_residual"
+    },
+    {
+      "prefix": "simp",
+      "continuation": "grind [transferFloor_pos]",
+      "modelLabel": "grind",
+      "modelScore": 4.561732157703659,
+      "verifiedPremises": [
+        "transferFloor_pos"
+      ],
+      "priorAttemptId": "transferStep_aeNorm_le_one_try004",
+      "status": "queued_not_native_checked_on_actual_residual"
+    },
+    {
+      "prefix": "simp",
+      "continuation": "grind [Filter.Eventually.of_forall]",
+      "modelLabel": "grind",
+      "modelScore": 4.561732157703659,
+      "verifiedPremises": [
+        "Filter.Eventually.of_forall"
+      ],
+      "priorAttemptId": "transferStep_aeNorm_le_one_try005",
+      "status": "queued_not_native_checked_on_actual_residual"
+    },
+    {
+      "prefix": "simp",
+      "continuation": "grind",
+      "modelLabel": "grind",
+      "modelScore": 4.561732157703659,
+      "verifiedPremises": [],
+      "priorAttemptId": "transferStep_aeNorm_le_one_try006",
+      "status": "queued_not_native_checked_on_actual_residual"
+    },
+    {
+      "prefix": "simp",
+      "continuation": "simp [stepWeight_bounds, transferFloor_pos, Filter.Eventually.of_forall]",
+      "modelLabel": "simp",
+      "modelScore": -1.0526283506692053,
+      "verifiedPremises": [
+        "stepWeight_bounds",
+        "transferFloor_pos",
+        "Filter.Eventually.of_forall"
+      ],
+      "priorAttemptId": "transferStep_aeNorm_le_one_try007",
+      "status": "queued_not_native_checked_on_actual_residual"
+    },
+    {
+      "prefix": "simp",
+      "continuation": "simp [stepWeight_bounds, transferFloor_pos]",
+      "modelLabel": "simp",
+      "modelScore": -1.0526283506692053,
+      "verifiedPremises": [
+        "stepWeight_bounds",
+        "transferFloor_pos"
+      ],
+      "priorAttemptId": "transferStep_aeNorm_le_one_try008",
+      "status": "queued_not_native_checked_on_actual_residual"
+    },
+    {
+      "prefix": "simp",
+      "continuation": "simp [stepWeight_bounds, Filter.Eventually.of_forall]",
+      "modelLabel": "simp",
+      "modelScore": -1.0526283506692053,
+      "verifiedPremises": [
+        "stepWeight_bounds",
+        "Filter.Eventually.of_forall"
+      ],
+      "priorAttemptId": "transferStep_aeNorm_le_one_try009",
+      "status": "queued_not_native_checked_on_actual_residual"
+    },
+    {
+      "prefix": "simp",
+      "continuation": "simp [transferFloor_pos, Filter.Eventually.of_forall]",
+      "modelLabel": "simp",
+      "modelScore": -1.0526283506692053,
+      "verifiedPremises": [
+        "transferFloor_pos",
+        "Filter.Eventually.of_forall"
+      ],
+      "priorAttemptId": "transferStep_aeNorm_le_one_try010",
+      "status": "queued_not_native_checked_on_actual_residual"
+    },
+    {
+      "prefix": "simp",
+      "continuation": "simp [stepWeight_bounds]",
+      "modelLabel": "simp",
+      "modelScore": -1.0526283506692053,
+      "verifiedPremises": [
+        "stepWeight_bounds"
+      ],
+      "priorAttemptId": "transferStep_aeNorm_le_one_try011",
+      "status": "queued_not_native_checked_on_actual_residual"
+    },
+    {
+      "prefix": "simp",
+      "continuation": "simp [transferFloor_pos]",
+      "modelLabel": "simp",
+      "modelScore": -1.0526283506692053,
+      "verifiedPremises": [
+        "transferFloor_pos"
+      ],
+      "priorAttemptId": "transferStep_aeNorm_le_one_try012",
+      "status": "queued_not_native_checked_on_actual_residual"
+    },
+    {
+      "prefix": "simp",
+      "continuation": "simp [Filter.Eventually.of_forall]",
+      "modelLabel": "simp",
+      "modelScore": -1.0526283506692053,
+      "verifiedPremises": [
+        "Filter.Eventually.of_forall"
+      ],
+      "priorAttemptId": "transferStep_aeNorm_le_one_try013",
+      "status": "queued_not_native_checked_on_actual_residual"
+    },
+    {
+      "prefix": "simp",
+      "continuation": "simp",
+      "modelLabel": "simp",
+      "modelScore": -1.0526283506692053,
+      "verifiedPremises": [],
+      "priorAttemptId": "transferStep_aeNorm_le_one_try014",
+      "status": "queued_not_native_checked_on_actual_residual"
+    },
+    {
+      "prefix": "simp",
+      "continuation": "decide",
+      "modelLabel": "decide",
+      "modelScore": -1.0803468102378337,
+      "verifiedPremises": [],
+      "priorAttemptId": "transferStep_aeNorm_le_one_try016",
+      "status": "queued_not_native_checked_on_actual_residual"
+    },
+    {
+      "prefix": "simp",
+      "continuation": "rfl",
+      "modelLabel": "rfl",
+      "modelScore": -1.2654030038822377,
+      "verifiedPremises": [],
+      "priorAttemptId": "transferStep_aeNorm_le_one_try019",
+      "status": "queued_not_native_checked_on_actual_residual"
+    },
+    {
+      "prefix": "simp",
+      "continuation": "intros; omega",
+      "modelLabel": "intros; omega",
+      "modelScore": -1.266344741672411,
+      "verifiedPremises": [],
+      "priorAttemptId": "transferStep_aeNorm_le_one_try017",
+      "status": "queued_not_native_checked_on_actual_residual"
+    },
+    {
+      "prefix": "simp",
+      "continuation": "simp_all; omega",
+      "modelLabel": "simp_all; omega",
+      "modelScore": -1.2786556917868928,
+      "verifiedPremises": [],
+      "priorAttemptId": "transferStep_aeNorm_le_one_try018",
+      "status": "queued_not_native_checked_on_actual_residual"
+    },
+    {
+      "prefix": "simp",
+      "continuation": "exact?",
+      "modelLabel": "exact?",
+      "modelScore": -1.7123524799036967,
+      "verifiedPremises": [],
+      "priorAttemptId": "transferStep_aeNorm_le_one_try015",
+      "status": "queued_not_native_checked_on_actual_residual"
+    }
+  ],
+  "remainingOtherGoals": "Continuity no successful reported partial state; rawRestrict parser repair pending; do not infer new states from failed grind/omega/exact? diagnostics."
+}

@@ -1,0 +1,134 @@
+{
+  "author": "Uncle Ted.",
+  "scope": "Actual vectorized NumPy score calculation on 3 remaining typed goals from original frozen local GPU receipt; identical goal inputs, not 3000 different proof strategies; no native runs here, original root unchanged. Accepted two retired from logical active capacity only pending canonical integration.",
+  "accepted_isolated_native_not_yet_integrated": [
+    "transferStep_aestronglyMeasurable",
+    "transferStep_bound_integrable"
+  ],
+  "remaining_goals": [
+    {
+      "id": "transferStep_aeNorm_le_one",
+      "goal": "theorem transferStep_aeNorm_le_one (k : Fin 3 → Nat) (β : ℝ) (hβ : 0 ≤ β) : ∀ (x : Omega k × Omega k), ∀ᵐ (a : TemporalSlice k) ∂temporalHaar k, ‖stepWeight k β x.1 a x.2‖ ≤ (1 : ℝ)",
+      "premises": [
+        "stepWeight_bounds",
+        "transferFloor_pos",
+        "Filter.Eventually.of_forall"
+      ],
+      "scores": {
+        "rfl": -1.1755071978736615,
+        "simp": -1.1009704682963695,
+        "intros; omega": -1.1575759844378544,
+        "decide": -1.1115889768585483,
+        "simp_all; omega": -1.165468973098971,
+        "exact?": -1.1019630171536394,
+        "grind": 4.8586649000078905
+      },
+      "ranked": [
+        "grind",
+        "simp",
+        "exact?",
+        "decide",
+        "intros; omega",
+        "simp_all; omega",
+        "rfl"
+      ],
+      "identical_slots": 1000,
+      "distinct_ranked_action_strings": 7
+    },
+    {
+      "id": "transferStep_aeContinuous",
+      "goal": "theorem transferStep_aeContinuous (k : Fin 3 → Nat) (β : ℝ) : ∀ᵐ (a : TemporalSlice k) ∂temporalHaar k, Continuous fun x : Omega k × Omega k => stepWeight k β x.1 a x.2",
+      "premises": [
+        "stepWeight_continuous",
+        "Filter.Eventually.of_forall",
+        "Continuous.comp"
+      ],
+      "scores": {
+        "rfl": -1.158201884957738,
+        "simp": -1.091193447836012,
+        "intros; omega": -1.154873674337038,
+        "decide": -1.1101301666346362,
+        "simp_all; omega": -1.1616597000014925,
+        "exact?": -1.1781025798209632,
+        "grind": 4.8513828539743855
+      },
+      "ranked": [
+        "grind",
+        "simp",
+        "decide",
+        "intros; omega",
+        "rfl",
+        "simp_all; omega",
+        "exact?"
+      ],
+      "identical_slots": 1000,
+      "distinct_ranked_action_strings": 7
+    },
+    {
+      "id": "rawRestrict_measurable",
+      "goal": "theorem rawRestrict_measurable (k : Fin 3 → Nat) (t : Nat) (E : Finset (FiniteRawLink k t)) : Measurable (fun u : Config k t => fun l : {l // l ∈ E} => u l.1)",
+      "premises": [
+        "measurable_pi_iff",
+        "rawRestrict_coordinate_measurable"
+      ],
+      "scores": {
+        "rfl": -1.1786390171373735,
+        "simp": -1.0680545355095457,
+        "intros; omega": -1.196232066627498,
+        "decide": -1.3848605619147634,
+        "simp_all; omega": -1.166105018709954,
+        "exact?": -1.2977644655485585,
+        "grind": 4.723253591574584
+      },
+      "ranked": [
+        "grind",
+        "simp",
+        "simp_all; omega",
+        "rfl",
+        "intros; omega",
+        "exact?",
+        "decide"
+      ],
+      "identical_slots": 1000,
+      "distinct_ranked_action_strings": 7
+    }
+  ],
+  "blocked_node_ids": [
+    "FIN-C03",
+    "FIN-C03.RP05",
+    "FIN-C03.RP06",
+    "FIN-C03.RP07",
+    "FIN-C03.RP08",
+    "FIN-C03.RP09",
+    "FIN-C03.RP10",
+    "FIN-C04",
+    "FIN-C04.TM03.positive",
+    "FIN-C04.TM04.compact-vacuum",
+    "C08",
+    "C09",
+    "C10",
+    "C11",
+    "C12"
+  ],
+  "capacity_slots": 18000,
+  "actual_score_rows": 3000,
+  "actual_score_values": 21000,
+  "unique_feature_vectors": 3,
+  "raw_unique_goal_action_pairs": 21,
+  "duplicate_raw_slots": 2979,
+  "blocked_unscored_slots": 15000,
+  "actual_native_compiles": 0,
+  "elapsed_model_seconds": 0.008828896000068198,
+  "cpu_gpu_archived_score_max_abs_difference": 8.881784197001252e-16,
+  "all_1000_scores_identical_within_each_goal": true,
+  "archive": {
+    "path": "instances-1000.jsonl.gz",
+    "sha256": "bbf2e7ba526c5671fe00cdf6db5407293cc37518485d349f2c3080e72be4ab89",
+    "bytes": 67211
+  },
+  "score_array_sha256": "f9efd4fc47a16d53e846b0de99337b0d18b5c36911dcc78bfb59c2123520f5cd",
+  "goal_receipt_sha256": "f2ab2adf847601b2d99253f5a0d5aeee4dd3b679c7465810af1c98bf3e4c36c8",
+  "heads_sha256": "d6d49848c573438edfbc6aaf28c2e3c6011b17ad170bfb3416c423596ee7c299",
+  "root_graph_sha256": "f5c868f5f9f374a1af928befb5d911ce8014d9ae1dc6595037ce214130e973c9",
+  "budget": "1000 logical slots per node, unspent if blocked/redundant; no multiplication into one million proof attempts"
+}

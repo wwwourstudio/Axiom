@@ -51,7 +51,10 @@ const samples = {
   axiom:manifest('axiom-research-offline','research','native-math-smoke','fixed-nat-proposal',true),
   workbenchq:manifest('workbenchq-offline','lab','research','formal-help'),
   rmi:manifest('rmi-offline','factory','coach','music-help'),
-  zeptoverse:manifest('zeptoverse-offline','world','studio','world-help')
+  zeptoverse:manifest('zeptoverse-offline','world','studio','world-help'),
+  gather:manifest('gather-offline','workspace','assistant','manual-help'),
+  gardenia:manifest('gardenia-offline','workspace','assistant','manual-help'),
+  cina:manifest('cina-offline','workspace','assistant','manual-help')
 };
 export const sampleManifests = () => clone(samples);
 const AXIOM_MANIFEST_DIGEST=digest(samples.axiom);

@@ -1,0 +1,107 @@
+{
+  "schema": "axiom-city-ambience-procedural-v1",
+  "status": "offline-source-numeric-only",
+  "node": "v24.24.0",
+  "tests_passed": 17,
+  "tests_failed": 0,
+  "artifacts": {
+    "city-ambience.mjs": {
+      "sha256": "4d40f13bd18936337918c44e71419e735e1aa5f95d17d29449198fb506a31e0f",
+      "bytes": 6248
+    },
+    "city-ambience.test.mjs": {
+      "sha256": "63fb1ce5bca77c2f468f2725b440c6885c51a213d7e41997ffd652bf3d387854",
+      "bytes": 4721
+    },
+    "README.md": {
+      "sha256": "5fdf338b82d165779956f137643097a2b9770d6f9764372a460e3e2566cd3830",
+      "bytes": 1772
+    },
+    "tests.txt": {
+      "sha256": "162a7b17a990232220e8f87d90a7219eccd40af185957aa0e1b663bf29b45803",
+      "bytes": 1230
+    }
+  },
+  "measurements": {
+    "metrics": [
+      {
+        "type": "engine_car",
+        "frames": 36000,
+        "peak": 0.14227205514907837,
+        "rms": 0.0773283305896582
+      },
+      {
+        "type": "engine_bus",
+        "frames": 40800,
+        "peak": 0.1591336578130722,
+        "rms": 0.0854224815215344
+      },
+      {
+        "type": "engine_truck",
+        "frames": 43200,
+        "peak": 0.1567711979150772,
+        "rms": 0.0854048084766835
+      },
+      {
+        "type": "engine_motorcycle",
+        "frames": 28800,
+        "peak": 0.11334358900785446,
+        "rms": 0.06163862567492807
+      },
+      {
+        "type": "horn_car",
+        "frames": 10080,
+        "peak": 0.19167475402355194,
+        "rms": 0.0880351786623731
+      },
+      {
+        "type": "horn_bus",
+        "frames": 14880,
+        "peak": 0.20917803049087524,
+        "rms": 0.0996816004295481
+      },
+      {
+        "type": "tire_pass",
+        "frames": 22800,
+        "peak": 0.0914880633354187,
+        "rms": 0.02667661980667824
+      },
+      {
+        "type": "footstep",
+        "frames": 6480,
+        "peak": 0.061493199318647385,
+        "rms": 0.00813896320138851
+      },
+      {
+        "type": "wind",
+        "frames": 48000,
+        "peak": 0.03334708884358406,
+        "rms": 0.008149821311950314
+      },
+      {
+        "type": "crowd_texture",
+        "frames": 36000,
+        "peak": 0.02780512161552906,
+        "rms": 0.006199342321680399
+      }
+    ],
+    "nearRms": 0.020978249241931656,
+    "farRms": 0.005244562310482914,
+    "maxConcurrent": {
+      "sampleRate": 24000,
+      "frames": 48000,
+      "muted": false,
+      "scheduled": 12,
+      "prePeak": 1.7749344110488892,
+      "peak": 0.9800000190734863,
+      "limiterScale": 0.552133078213788
+    },
+    "ratio": 4
+  },
+  "limits": [
+    "original synthetic nonmusic sound effects only",
+    "not listened to or rated as realistic city sound",
+    "no audio device, playback, WAV, speech, external AI, protected media, deployed app or network",
+    "fixed offline block limiter not streaming integration"
+  ]
+}

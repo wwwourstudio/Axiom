@@ -1,0 +1,44 @@
+{
+  "scope": "source-only deterministic structured recipe cache and simulated worker prefetch, no pixels or learned model",
+  "nativeRuntime": "Node v24.24.0 cloud CPU",
+  "publishedDependencies": {
+    "world-engine.mjs": {
+      "sha256": "21023033eb485ef7eee93a53445874d0b4b73c5f2940401ba7dbdbbed9bbd8fc",
+      "publishedCommit": "92f835dd38329d5821baf2defc1a1fb4d77488aa"
+    },
+    "persistent-world.mjs": {
+      "sha256": "cb58e5ae61682b8d0fa6f2072b24d224120e3e696a4a7000056821c6d709f07d",
+      "publishedCommit": "92f835dd38329d5821baf2defc1a1fb4d77488aa"
+    }
+  },
+  "files": {
+    "view-recipe-cache.mjs": {
+      "sha256": "e744de69b900d673a6ed3dbc2b96eeedfd5da2472286778232da876c251a715a",
+      "bytes": 14583
+    },
+    "qualify.mjs": {
+      "sha256": "7e4e51020e547069cecfb5799bc8d7184484c16eb41c8a817ba10b9b9ab6c3ba",
+      "bytes": 10594
+    },
+    "qualify-prefetch-retake.mjs": {
+      "sha256": "b0a124dd95767047eac6481f14216336dd4248855d53de1cc57c100a98529e2a",
+      "bytes": 5540
+    },
+    "results-aggressive-first.json": {
+      "sha256": "0caa0e05001378498bea5f3c7090595c0461fca13aadf920a71ae3d7a8188724",
+      "bytes": 6735
+    },
+    "results-final-core.json": {
+      "sha256": "3769537df7ba715447dacb343b8e722bc8257562e41bcba8bfb1196c644bd8ae",
+      "bytes": 6734
+    },
+    "results-prefetch-retake.json": {
+      "sha256": "75598b56f6a7a570f49edbc3bb882ab2739d5b9c261082d824cbf65be37d2198",
+      "bytes": 6785
+    },
+    "README.md": {
+      "sha256": "b1adb46c75d0b9ce46d1f37a0fe0ff41b710635542a29eee88f1d2fdb4c74f6a",
+      "bytes": 5743
+    }
+  }
+}

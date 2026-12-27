@@ -1,0 +1,260 @@
+{
+  "scope": "deterministic structured view recipe, simulated worker queue; no images/renderer/ML or real agent execution",
+  "identity": {
+    "worldId": "axiom-one-world-v1",
+    "seed": "axiom-one-world-v1",
+    "version": "axiom-street-v1",
+    "bounds": {
+      "minCx": -3,
+      "maxCx": 3,
+      "minCz": -3,
+      "maxCz": 3
+    }
+  },
+  "checks": 108,
+  "trajectory": {
+    "forwardPoses": 116,
+    "requests": 246,
+    "eventAt": 123,
+    "event": {
+      "cx": 0,
+      "cz": 0,
+      "kind": "local_door_toggle",
+      "doorId": "demo-door",
+      "state": "open"
+    },
+    "observationDigest": "ba2fed093552cf16d1b54d14434d39cc4c3985f0d29b10a1acba17610e8d9b31"
+  },
+  "localEvent": {
+    "event": {
+      "changed": true,
+      "id": "0:0",
+      "revision": 1,
+      "invalidatedViews": 1,
+      "invalidatedRegions": 1,
+      "cancelledTasks": 1
+    },
+    "regionRebuilds": 1,
+    "retained": 6,
+    "updated": [
+      "0:0"
+    ],
+    "unaffectedCachedViewRetained": true,
+    "staleClosedViewRejected": true,
+    "unchangedRepeatRejected": true,
+    "doorFixture": "metadata only, no physical door mesh/raycast/hand animation"
+  },
+  "comparisons": [
+    {
+      "mode": "baseline",
+      "elapsedMs": 429.69994599999995,
+      "fullRegionBytes": 6355016,
+      "deltaRegionBytes": 1151010,
+      "deltaRetained": 1452,
+      "eventReceipt": {
+        "changed": true,
+        "id": "0:0",
+        "revision": 1,
+        "invalidatedViews": 0,
+        "invalidatedRegions": 0,
+        "cancelledTasks": 0
+      },
+      "stats": {
+        "regionBuilds": 1776,
+        "regionHits": 0,
+        "viewBuilds": 246,
+        "demandRequests": 246,
+        "demandHits": 0,
+        "demandMisses": 246,
+        "prefetchEnqueued": 0,
+        "prefetchDedup": 0,
+        "queueRejected": 0,
+        "prefetchPrepared": 0,
+        "prefetchAccepted": 0,
+        "prefetchUsed": 0,
+        "cancelled": 0,
+        "staleOrForgedRejected": 0,
+        "events": 1,
+        "views": {
+          "entries": 0,
+          "bytes": 0,
+          "maxEntries": 0,
+          "maxBytes": 0,
+          "evictions": 0,
+          "rejected": 246,
+          "invalidated": 0
+        },
+        "regions": {
+          "entries": 0,
+          "bytes": 0,
+          "maxEntries": 0,
+          "maxBytes": 0,
+          "evictions": 0,
+          "rejected": 1776,
+          "invalidated": 0
+        },
+        "queue": {
+          "tasks": 0,
+          "bytes": 0,
+          "maxTasks": 0,
+          "maxTaskBytes": 262144,
+          "inFlight": 0,
+          "maxInFlight": 0
+        },
+        "world": {
+          "size": 41,
+          "hits": 1735,
+          "misses": 41,
+          "evictions": 0,
+          "maxCache": 49,
+          "uniqueChunks": 41,
+          "outsideRejections": 0,
+          "maxUniqueChunks": 49
+        }
+      }
+    },
+    {
+      "mode": "cache",
+      "elapsedMs": 150.83972999999992,
+      "fullRegionBytes": 6355016,
+      "deltaRegionBytes": 1151010,
+      "deltaRetained": 1452,
+      "eventReceipt": {
+        "changed": true,
+        "id": "0:0",
+        "revision": 1,
+        "invalidatedViews": 57,
+        "invalidatedRegions": 1,
+        "cancelledTasks": 0
+      },
+      "stats": {
+        "regionBuilds": 42,
+        "regionHits": 1368,
+        "viewBuilds": 194,
+        "demandRequests": 246,
+        "demandHits": 52,
+        "demandMisses": 194,
+        "prefetchEnqueued": 0,
+        "prefetchDedup": 0,
+        "queueRejected": 0,
+        "prefetchPrepared": 0,
+        "prefetchAccepted": 0,
+        "prefetchUsed": 0,
+        "cancelled": 0,
+        "staleOrForgedRejected": 0,
+        "events": 1,
+        "views": {
+          "entries": 96,
+          "bytes": 2718729,
+          "maxEntries": 96,
+          "maxBytes": 8388608,
+          "evictions": 41,
+          "rejected": 0,
+          "invalidated": 57
+        },
+        "regions": {
+          "entries": 41,
+          "bytes": 147371,
+          "maxEntries": 49,
+          "maxBytes": 524288,
+          "evictions": 0,
+          "rejected": 0,
+          "invalidated": 1
+        },
+        "queue": {
+          "tasks": 0,
+          "bytes": 0,
+          "maxTasks": 8,
+          "maxTaskBytes": 262144,
+          "inFlight": 0,
+          "maxInFlight": 2
+        },
+        "world": {
+          "size": 41,
+          "hits": 1,
+          "misses": 41,
+          "evictions": 0,
+          "maxCache": 49,
+          "uniqueChunks": 41,
+          "outsideRejections": 0,
+          "maxUniqueChunks": 49
+        }
+      }
+    },
+    {
+      "mode": "prefetch",
+      "elapsedMs": 376.95044599999994,
+      "fullRegionBytes": 6355016,
+      "deltaRegionBytes": 1151010,
+      "deltaRetained": 1452,
+      "eventReceipt": {
+        "changed": true,
+        "id": "0:0",
+        "revision": 1,
+        "invalidatedViews": 32,
+        "invalidatedRegions": 1,
+        "cancelledTasks": 0
+      },
+      "stats": {
+        "regionBuilds": 44,
+        "regionHits": 4052,
+        "viewBuilds": 547,
+        "demandRequests": 246,
+        "demandHits": 173,
+        "demandMisses": 73,
+        "prefetchEnqueued": 474,
+        "prefetchDedup": 186,
+        "queueRejected": 0,
+        "prefetchPrepared": 474,
+        "prefetchAccepted": 474,
+        "prefetchUsed": 141,
+        "cancelled": 0,
+        "staleOrForgedRejected": 0,
+        "events": 1,
+        "views": {
+          "entries": 96,
+          "bytes": 2786762,
+          "maxEntries": 96,
+          "maxBytes": 8388608,
+          "evictions": 419,
+          "rejected": 0,
+          "invalidated": 32
+        },
+        "regions": {
+          "entries": 43,
+          "bytes": 154808,
+          "maxEntries": 49,
+          "maxBytes": 524288,
+          "evictions": 0,
+          "rejected": 0,
+          "invalidated": 1
+        },
+        "queue": {
+          "tasks": 0,
+          "bytes": 0,
+          "maxTasks": 8,
+          "maxTaskBytes": 262144,
+          "inFlight": 0,
+          "maxInFlight": 2
+        },
+        "world": {
+          "size": 43,
+          "hits": 1,
+          "misses": 43,
+          "evictions": 0,
+          "maxCache": 49,
+          "uniqueChunks": 43,
+          "outsideRejections": 0,
+          "maxUniqueChunks": 49
+        }
+      }
+    }
+  ],
+  "limitations": [
+    "CPU elapsed includes all selected view construction, hashing, deltas and synchronous speculative work; not frame timing or energy",
+    "structured region JSON bytes only, not image tiles, GPU transfer or encoded network bytes",
+    "one fixed source world and synthetic local semantic event",
+    "no actual Neo jobs or learned prediction; forward-biased deterministic candidate policy",
+    "exact camera key; no approximate pose equivalence, no learned renderer"
+  ]
+}

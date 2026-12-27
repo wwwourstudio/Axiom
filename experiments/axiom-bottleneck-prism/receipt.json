@@ -1,0 +1,36 @@
+{
+  "schema": "axiom-bottleneck-prism-simulation-v1",
+  "status": "offline-local-source-only-qualification",
+  "node": "v24.24.0",
+  "tests_passed": 22,
+  "tests_failed": 0,
+  "randomized_sequences": 100,
+  "events_per_sequence": 150,
+  "transition_attempts": 15000,
+  "artifacts": {
+    "bottleneck-prism.mjs": {
+      "sha256": "2a06900fe16e39b1178b4298e92b1ff49442af19716da5f5233a56acb7e42f0f",
+      "bytes": 7553
+    },
+    "bottleneck-prism.test.mjs": {
+      "sha256": "bacf4844d4fed2fd08d5a4c2c203036168126c36a7d1b8830ba13e0395e5778e",
+      "bytes": 9456
+    },
+    "README.md": {
+      "sha256": "a33de19fc7f28ae5079ac1cbce7d43c8312f1ee73b52e6788f748c8fb086ada5",
+      "bytes": 1817
+    },
+    "tests.txt": {
+      "sha256": "ef2ff478dc43784e2a8ef6ec54ea35b4c7ffbb917ac5ec85c8ddabef71e9975c",
+      "bytes": 1678
+    }
+  },
+  "limitations": [
+    "fictional local state only",
+    "no actual model or Neo workspace dispatch",
+    "no renderer or 3D ray hit test",
+    "no physical or real-world attack behavior",
+    "no network or production deployment",
+    "no external data or assets"
+  ]
+}

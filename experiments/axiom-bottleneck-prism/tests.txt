@@ -1,0 +1,30 @@
+✔ initial ready; no real dispatch (3.223777ms)
+✔ invalid or out-of-bounds pick (1.669521ms)
+✔ miss consumes focus, starts cooldown and does not split (0.699056ms)
+✔ cooldown blocks actions until next logical tick (0.825015ms)
+✔ exactly one split despite duplicate and reused action (0.878356ms)
+✔ latest selection invalidates previous selection (0.334695ms)
+✔ stale epoch invalidates focus token (0.372673ms)
+✔ three distinct child dependencies and parent blocked (0.644383ms)
+✔ cap and no duplicate assignment (0.924105ms)
+✔ wrong child result rejected, returns worker and permits retry (1.047622ms)
+✔ non-finite and nonnumeric child results fail (0.676812ms)
+✔ cancel releases slot, invalidates receipt and leaves parent blocked (0.485453ms)
+✔ parent only clears after all three independent verification results (0.578183ms)
+✔ child user focus cannot bypass independent task checker (3.247423ms)
+✔ reset cancels pending workers and stale prior epoch results (0.425102ms)
+✔ external snapshots and task copies cannot mutate internal checker (0.201053ms)
+✔ bounded options and logical time (0.380384ms)
+✔ one-wide worker cap still resolves every atomic child in sequence (0.420695ms)
+✔ bounded action log fails closed and reset recovers (2.708168ms)
+✔ malformed event objects do not crash or mutate phase (0.290488ms)
+✔ target assigned after pick prevents stale hit even when cooldown expires (0.707819ms)
+✔ 100 seeded independent simulation sequences: no bypass, duplicates, over-cap or orphan workers (652.742604ms)
+ℹ tests 22
+ℹ suites 0
+ℹ pass 22
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 985.680634

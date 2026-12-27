@@ -1,0 +1,25 @@
+✔ all ten primitives finite, bounded, nonzero and exactly zero endpoints (127.970497ms)
+✔ seeded repeat exact and independent noise events differ (6.032967ms)
+✔ vehicle classes produce distinct waveform sequences (24.324903ms)
+✔ horn duration and pitches differ synthetically (4.816734ms)
+✔ envelope quiet at first/last intervals (13.09821ms)
+✔ zero gain yields exact silence (1.369086ms)
+✔ distance monotonic, direction equal power (1.871468ms)
+✔ camera yaw reverses stereo right-left geometry (0.396772ms)
+✔ default disabled, mute and volume zero exact silence (9.259796ms)
+✔ explicit enabled event nonzero, no clipping (24.070878ms)
+✔ distance effect observed numerically in stereo RMS (29.09094ms)
+✔ time offset silence before onset (5.860356ms)
+✔ moving source pans left then right (14.81231ms)
+✔ cap, duplicate IDs, malformed invalid source fail closed (2.385983ms)
+✔ maximum twelve concurrent events always below clipping budget (54.232112ms)
+✔ volume scaling and deterministic complete blocks (18.863041ms)
+✔ event outside render omitted and limits explicit (2.746074ms)
+ℹ tests 17
+ℹ suites 0
+ℹ pass 17
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 549.149502

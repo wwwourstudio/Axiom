@@ -1,0 +1,261 @@
+{
+  "scope": "fresh held-out one-world trajectory, retake deterministic prefetch budget; no models/images/agent execution",
+  "identity": {
+    "worldId": "axiom-one-world-v1",
+    "seed": "axiom-one-world-v1",
+    "version": "axiom-street-v1",
+    "bounds": {
+      "minCx": -3,
+      "maxCx": 3,
+      "minCz": -3,
+      "maxCz": 3
+    }
+  },
+  "checks": 45,
+  "trajectory": {
+    "forwardPoses": 170,
+    "requests": 368,
+    "eventAt": 184,
+    "observationDigest": "bc77e0a6d16f44acb60e0cb2c05139291f5a942f9eb190a631da09d254eab966"
+  },
+  "policy": "one candidate only after two identical position steps and unchanged optics/direction, or two consecutive same-direction quarter turns in place; otherwise no prefetch",
+  "comparisons": [
+    {
+      "mode": "baseline",
+      "elapsedMs": 578.546116,
+      "fullBytes": 7443240,
+      "deltaBytes": 1167284,
+      "stats": {
+        "regionBuilds": 2093,
+        "regionHits": 0,
+        "viewBuilds": 368,
+        "demandRequests": 368,
+        "demandHits": 0,
+        "demandMisses": 368,
+        "prefetchEnqueued": 0,
+        "prefetchDedup": 0,
+        "queueRejected": 0,
+        "prefetchPrepared": 0,
+        "prefetchAccepted": 0,
+        "prefetchUsed": 0,
+        "cancelled": 0,
+        "staleOrForgedRejected": 0,
+        "events": 1,
+        "views": {
+          "entries": 0,
+          "bytes": 0,
+          "maxEntries": 0,
+          "maxBytes": 0,
+          "evictions": 0,
+          "rejected": 368,
+          "invalidated": 0
+        },
+        "regions": {
+          "entries": 0,
+          "bytes": 0,
+          "maxEntries": 0,
+          "maxBytes": 0,
+          "evictions": 0,
+          "rejected": 2093,
+          "invalidated": 0
+        },
+        "queue": {
+          "tasks": 0,
+          "bytes": 0,
+          "maxTasks": 0,
+          "maxTaskBytes": 262144,
+          "inFlight": 0,
+          "maxInFlight": 0
+        },
+        "world": {
+          "size": 33,
+          "hits": 2060,
+          "misses": 33,
+          "evictions": 0,
+          "maxCache": 49,
+          "uniqueChunks": 33,
+          "outsideRejections": 0,
+          "maxUniqueChunks": 49
+        }
+      }
+    },
+    {
+      "mode": "cache",
+      "elapsedMs": 358.98168799999996,
+      "fullBytes": 7443240,
+      "deltaBytes": 1167284,
+      "stats": {
+        "regionBuilds": 34,
+        "regionHits": 1682,
+        "viewBuilds": 295,
+        "demandRequests": 368,
+        "demandHits": 73,
+        "demandMisses": 295,
+        "prefetchEnqueued": 0,
+        "prefetchDedup": 0,
+        "queueRejected": 0,
+        "prefetchPrepared": 0,
+        "prefetchAccepted": 0,
+        "prefetchUsed": 0,
+        "cancelled": 0,
+        "staleOrForgedRejected": 0,
+        "events": 1,
+        "views": {
+          "entries": 96,
+          "bytes": 2237684,
+          "maxEntries": 96,
+          "maxBytes": 8388608,
+          "evictions": 153,
+          "rejected": 0,
+          "invalidated": 46
+        },
+        "regions": {
+          "entries": 33,
+          "bytes": 119924,
+          "maxEntries": 49,
+          "maxBytes": 524288,
+          "evictions": 0,
+          "rejected": 0,
+          "invalidated": 1
+        },
+        "queue": {
+          "tasks": 0,
+          "bytes": 0,
+          "maxTasks": 8,
+          "maxTaskBytes": 262144,
+          "inFlight": 0,
+          "maxInFlight": 2
+        },
+        "world": {
+          "size": 33,
+          "hits": 1,
+          "misses": 33,
+          "evictions": 0,
+          "maxCache": 49,
+          "uniqueChunks": 33,
+          "outsideRejections": 0,
+          "maxUniqueChunks": 49
+        }
+      }
+    },
+    {
+      "mode": "aggressive",
+      "elapsedMs": 495.86168999999995,
+      "fullBytes": 7443240,
+      "deltaBytes": 1167284,
+      "stats": {
+        "regionBuilds": 41,
+        "regionHits": 4395,
+        "viewBuilds": 796,
+        "demandRequests": 368,
+        "demandHits": 255,
+        "demandMisses": 113,
+        "prefetchEnqueued": 683,
+        "prefetchDedup": 310,
+        "queueRejected": 0,
+        "prefetchPrepared": 683,
+        "prefetchAccepted": 683,
+        "prefetchUsed": 217,
+        "cancelled": 0,
+        "staleOrForgedRejected": 0,
+        "events": 1,
+        "views": {
+          "entries": 96,
+          "bytes": 2050097,
+          "maxEntries": 96,
+          "maxBytes": 8388608,
+          "evictions": 691,
+          "rejected": 0,
+          "invalidated": 9
+        },
+        "regions": {
+          "entries": 40,
+          "bytes": 143458,
+          "maxEntries": 49,
+          "maxBytes": 524288,
+          "evictions": 0,
+          "rejected": 0,
+          "invalidated": 1
+        },
+        "queue": {
+          "tasks": 0,
+          "bytes": 0,
+          "maxTasks": 8,
+          "maxTaskBytes": 262144,
+          "inFlight": 0,
+          "maxInFlight": 2
+        },
+        "world": {
+          "size": 40,
+          "hits": 1,
+          "misses": 40,
+          "evictions": 0,
+          "maxCache": 49,
+          "uniqueChunks": 40,
+          "outsideRejections": 0,
+          "maxUniqueChunks": 49
+        }
+      }
+    },
+    {
+      "mode": "conservative",
+      "elapsedMs": 282.999587,
+      "fullBytes": 7443240,
+      "deltaBytes": 1167284,
+      "stats": {
+        "regionBuilds": 35,
+        "regionHits": 1909,
+        "viewBuilds": 334,
+        "demandRequests": 368,
+        "demandHits": 205,
+        "demandMisses": 163,
+        "prefetchEnqueued": 171,
+        "prefetchDedup": 28,
+        "queueRejected": 0,
+        "prefetchPrepared": 171,
+        "prefetchAccepted": 171,
+        "prefetchUsed": 132,
+        "cancelled": 0,
+        "staleOrForgedRejected": 0,
+        "events": 1,
+        "views": {
+          "entries": 96,
+          "bytes": 2261519,
+          "maxEntries": 96,
+          "maxBytes": 8388608,
+          "evictions": 197,
+          "rejected": 0,
+          "invalidated": 41
+        },
+        "regions": {
+          "entries": 34,
+          "bytes": 123333,
+          "maxEntries": 49,
+          "maxBytes": 524288,
+          "evictions": 0,
+          "rejected": 0,
+          "invalidated": 1
+        },
+        "queue": {
+          "tasks": 0,
+          "bytes": 0,
+          "maxTasks": 8,
+          "maxTaskBytes": 262144,
+          "inFlight": 0,
+          "maxInFlight": 2
+        },
+        "world": {
+          "size": 34,
+          "hits": 1,
+          "misses": 34,
+          "evictions": 0,
+          "maxCache": 49,
+          "uniqueChunks": 34,
+          "outsideRejections": 0,
+          "maxUniqueChunks": 49
+        }
+      }
+    }
+  ],
+  "qualification": "reduce speculative work vs aggressive while improving demand hits over cache-only; total elapsed timing is CPU-host one-run comparison and may remain slower than no-speculation cache; no energy claim"
+}

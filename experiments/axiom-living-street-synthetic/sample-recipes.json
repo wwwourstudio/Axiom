@@ -1,0 +1,576 @@
+{
+  "sourceSha256": "7b97d050b325d836c5fac6d20459af550adf2820198881a27f7db370ac575dec",
+  "scope": "synthetic positions only",
+  "samples": [
+    {
+      "worldVersion": "living-street-synthetic-v1",
+      "seed": 21001,
+      "tick": 0,
+      "stateHash": "c17b71d81c4b15b06c44ca624d649328205ac2af59f42ee524d3e398359c1a09",
+      "agents": [
+        {
+          "id": "car:-1:0",
+          "kind": "car",
+          "xMm": 58733,
+          "yMm": -1524,
+          "orientation": "west"
+        },
+        {
+          "id": "car:-1:1",
+          "kind": "car",
+          "xMm": 43543,
+          "yMm": -1524,
+          "orientation": "west"
+        },
+        {
+          "id": "car:-1:2",
+          "kind": "car",
+          "xMm": 28365,
+          "yMm": -1524,
+          "orientation": "west"
+        },
+        {
+          "id": "car:-1:3",
+          "kind": "car",
+          "xMm": 13343,
+          "yMm": -1524,
+          "orientation": "west"
+        },
+        {
+          "id": "ped:-1:0",
+          "kind": "ped",
+          "xMm": 58757,
+          "yMm": -3810,
+          "orientation": "west"
+        },
+        {
+          "id": "ped:-1:1",
+          "kind": "ped",
+          "xMm": 38395,
+          "yMm": -3810,
+          "orientation": "west"
+        },
+        {
+          "id": "ped:-1:2",
+          "kind": "ped",
+          "xMm": 18369,
+          "yMm": -3810,
+          "orientation": "west"
+        },
+        {
+          "id": "car:1:0",
+          "kind": "car",
+          "xMm": 465,
+          "yMm": 1524,
+          "orientation": "east"
+        },
+        {
+          "id": "car:1:1",
+          "kind": "car",
+          "xMm": 15727,
+          "yMm": 1524,
+          "orientation": "east"
+        },
+        {
+          "id": "car:1:2",
+          "kind": "car",
+          "xMm": 30289,
+          "yMm": 1524,
+          "orientation": "east"
+        },
+        {
+          "id": "car:1:3",
+          "kind": "car",
+          "xMm": 45775,
+          "yMm": 1524,
+          "orientation": "east"
+        },
+        {
+          "id": "ped:1:0",
+          "kind": "ped",
+          "xMm": 729,
+          "yMm": 3810,
+          "orientation": "east"
+        },
+        {
+          "id": "ped:1:1",
+          "kind": "ped",
+          "xMm": 20339,
+          "yMm": 3810,
+          "orientation": "east"
+        },
+        {
+          "id": "ped:1:2",
+          "kind": "ped",
+          "xMm": 40757,
+          "yMm": 3810,
+          "orientation": "east"
+        },
+        {
+          "id": "crossing-ped",
+          "kind": "ped",
+          "xMm": 30000,
+          "yMm": -3268,
+          "orientation": "north"
+        }
+      ],
+      "signal": "idle"
+    },
+    {
+      "worldVersion": "living-street-synthetic-v1",
+      "seed": 21001,
+      "tick": 20,
+      "stateHash": "50a39e7cfa8dceedf7724aa32b7e6d260f798656143a1f9a3fe0f47a6014b555",
+      "agents": [
+        {
+          "id": "car:-1:0",
+          "kind": "car",
+          "xMm": 43273,
+          "yMm": -1524,
+          "orientation": "west"
+        },
+        {
+          "id": "car:-1:1",
+          "kind": "car",
+          "xMm": 25643,
+          "yMm": -1524,
+          "orientation": "west"
+        },
+        {
+          "id": "car:-1:2",
+          "kind": "car",
+          "xMm": 11645,
+          "yMm": -1524,
+          "orientation": "west"
+        },
+        {
+          "id": "car:-1:3",
+          "kind": "car",
+          "xMm": 56603,
+          "yMm": -1524,
+          "orientation": "west"
+        },
+        {
+          "id": "ped:-1:0",
+          "kind": "ped",
+          "xMm": 56537,
+          "yMm": -3810,
+          "orientation": "west"
+        },
+        {
+          "id": "ped:-1:1",
+          "kind": "ped",
+          "xMm": 35575,
+          "yMm": -3810,
+          "orientation": "west"
+        },
+        {
+          "id": "ped:-1:2",
+          "kind": "ped",
+          "xMm": 15249,
+          "yMm": -3810,
+          "orientation": "west"
+        },
+        {
+          "id": "car:1:0",
+          "kind": "car",
+          "xMm": 18285,
+          "yMm": 1524,
+          "orientation": "east"
+        },
+        {
+          "id": "car:1:1",
+          "kind": "car",
+          "xMm": 29927,
+          "yMm": 1524,
+          "orientation": "east"
+        },
+        {
+          "id": "car:1:2",
+          "kind": "car",
+          "xMm": 43329,
+          "yMm": 1524,
+          "orientation": "east"
+        },
+        {
+          "id": "car:1:3",
+          "kind": "car",
+          "xMm": 1715,
+          "yMm": 1524,
+          "orientation": "east"
+        },
+        {
+          "id": "ped:1:0",
+          "kind": "ped",
+          "xMm": 2689,
+          "yMm": 3810,
+          "orientation": "east"
+        },
+        {
+          "id": "ped:1:1",
+          "kind": "ped",
+          "xMm": 23459,
+          "yMm": 3810,
+          "orientation": "east"
+        },
+        {
+          "id": "ped:1:2",
+          "kind": "ped",
+          "xMm": 43857,
+          "yMm": 3810,
+          "orientation": "east"
+        },
+        {
+          "id": "crossing-ped",
+          "kind": "ped",
+          "xMm": 30000,
+          "yMm": -3268,
+          "orientation": "north"
+        }
+      ],
+      "signal": "idle"
+    },
+    {
+      "worldVersion": "living-street-synthetic-v1",
+      "seed": 21001,
+      "tick": 40,
+      "stateHash": "d5668890f2064de447c9ac39a8dcd65f4617529fad01be571b26062517850cf9",
+      "agents": [
+        {
+          "id": "car:-1:0",
+          "kind": "car",
+          "xMm": 34001,
+          "yMm": -1524,
+          "orientation": "west"
+        },
+        {
+          "id": "car:-1:1",
+          "kind": "car",
+          "xMm": 7743,
+          "yMm": -1524,
+          "orientation": "west"
+        },
+        {
+          "id": "car:-1:2",
+          "kind": "car",
+          "xMm": 54925,
+          "yMm": -1524,
+          "orientation": "west"
+        },
+        {
+          "id": "car:-1:3",
+          "kind": "car",
+          "xMm": 39863,
+          "yMm": -1524,
+          "orientation": "west"
+        },
+        {
+          "id": "ped:-1:0",
+          "kind": "ped",
+          "xMm": 54317,
+          "yMm": -3810,
+          "orientation": "west"
+        },
+        {
+          "id": "ped:-1:1",
+          "kind": "ped",
+          "xMm": 32755,
+          "yMm": -3810,
+          "orientation": "west"
+        },
+        {
+          "id": "ped:-1:2",
+          "kind": "ped",
+          "xMm": 12129,
+          "yMm": -3810,
+          "orientation": "west"
+        },
+        {
+          "id": "car:1:0",
+          "kind": "car",
+          "xMm": 25999,
+          "yMm": 1524,
+          "orientation": "east"
+        },
+        {
+          "id": "car:1:1",
+          "kind": "car",
+          "xMm": 44127,
+          "yMm": 1524,
+          "orientation": "east"
+        },
+        {
+          "id": "car:1:2",
+          "kind": "car",
+          "xMm": 56369,
+          "yMm": 1524,
+          "orientation": "east"
+        },
+        {
+          "id": "car:1:3",
+          "kind": "car",
+          "xMm": 17655,
+          "yMm": 1524,
+          "orientation": "east"
+        },
+        {
+          "id": "ped:1:0",
+          "kind": "ped",
+          "xMm": 4649,
+          "yMm": 3810,
+          "orientation": "east"
+        },
+        {
+          "id": "ped:1:1",
+          "kind": "ped",
+          "xMm": 26579,
+          "yMm": 3810,
+          "orientation": "east"
+        },
+        {
+          "id": "ped:1:2",
+          "kind": "ped",
+          "xMm": 46957,
+          "yMm": 3810,
+          "orientation": "east"
+        },
+        {
+          "id": "crossing-ped",
+          "kind": "ped",
+          "xMm": 30000,
+          "yMm": -1308,
+          "orientation": "north"
+        }
+      ],
+      "signal": "crossing"
+    },
+    {
+      "worldVersion": "living-street-synthetic-v1",
+      "seed": 21001,
+      "tick": 65,
+      "stateHash": "b4c21fc341fd425d6029aedaac200944ff1fd4bba38f68e7ddf8df2b2a13a3a7",
+      "agents": [
+        {
+          "id": "car:-1:0",
+          "kind": "car",
+          "xMm": 34001,
+          "yMm": -1524,
+          "orientation": "west"
+        },
+        {
+          "id": "car:-1:1",
+          "kind": "car",
+          "xMm": 51101,
+          "yMm": -1524,
+          "orientation": "west"
+        },
+        {
+          "id": "car:-1:2",
+          "kind": "car",
+          "xMm": 45401,
+          "yMm": -1524,
+          "orientation": "west"
+        },
+        {
+          "id": "car:-1:3",
+          "kind": "car",
+          "xMm": 39701,
+          "yMm": -1524,
+          "orientation": "west"
+        },
+        {
+          "id": "ped:-1:0",
+          "kind": "ped",
+          "xMm": 51542,
+          "yMm": -3810,
+          "orientation": "west"
+        },
+        {
+          "id": "ped:-1:1",
+          "kind": "ped",
+          "xMm": 29230,
+          "yMm": -3810,
+          "orientation": "west"
+        },
+        {
+          "id": "ped:-1:2",
+          "kind": "ped",
+          "xMm": 8229,
+          "yMm": -3810,
+          "orientation": "west"
+        },
+        {
+          "id": "car:1:0",
+          "kind": "car",
+          "xMm": 25999,
+          "yMm": 1524,
+          "orientation": "east"
+        },
+        {
+          "id": "car:1:1",
+          "kind": "car",
+          "xMm": 1877,
+          "yMm": 1524,
+          "orientation": "east"
+        },
+        {
+          "id": "car:1:2",
+          "kind": "car",
+          "xMm": 12669,
+          "yMm": 1524,
+          "orientation": "east"
+        },
+        {
+          "id": "car:1:3",
+          "kind": "car",
+          "xMm": 20299,
+          "yMm": 1524,
+          "orientation": "east"
+        },
+        {
+          "id": "ped:1:0",
+          "kind": "ped",
+          "xMm": 7099,
+          "yMm": 3810,
+          "orientation": "east"
+        },
+        {
+          "id": "ped:1:1",
+          "kind": "ped",
+          "xMm": 30479,
+          "yMm": 3810,
+          "orientation": "east"
+        },
+        {
+          "id": "ped:1:2",
+          "kind": "ped",
+          "xMm": 50832,
+          "yMm": 3810,
+          "orientation": "east"
+        },
+        {
+          "id": "crossing-ped",
+          "kind": "ped",
+          "xMm": 30000,
+          "yMm": 2192,
+          "orientation": "north"
+        }
+      ],
+      "signal": "crossing"
+    },
+    {
+      "worldVersion": "living-street-synthetic-v1",
+      "seed": 21001,
+      "tick": 120,
+      "stateHash": "039e1c4821e6a5159ee339308a6d890f36186bff1f078509dd2382e7c5395856",
+      "agents": [
+        {
+          "id": "car:-1:0",
+          "kind": "car",
+          "xMm": 57670,
+          "yMm": -1524,
+          "orientation": "west"
+        },
+        {
+          "id": "car:-1:1",
+          "kind": "car",
+          "xMm": 17089,
+          "yMm": -1524,
+          "orientation": "west"
+        },
+        {
+          "id": "car:-1:2",
+          "kind": "car",
+          "xMm": 10616,
+          "yMm": -1524,
+          "orientation": "west"
+        },
+        {
+          "id": "car:-1:3",
+          "kind": "car",
+          "xMm": 4143,
+          "yMm": -1524,
+          "orientation": "west"
+        },
+        {
+          "id": "ped:-1:0",
+          "kind": "ped",
+          "xMm": 45437,
+          "yMm": -3810,
+          "orientation": "west"
+        },
+        {
+          "id": "ped:-1:1",
+          "kind": "ped",
+          "xMm": 21475,
+          "yMm": -3810,
+          "orientation": "west"
+        },
+        {
+          "id": "ped:-1:2",
+          "kind": "ped",
+          "xMm": 59649,
+          "yMm": -3810,
+          "orientation": "west"
+        },
+        {
+          "id": "car:1:0",
+          "kind": "car",
+          "xMm": 7876,
+          "yMm": 1524,
+          "orientation": "east"
+        },
+        {
+          "id": "car:1:1",
+          "kind": "car",
+          "xMm": 37587,
+          "yMm": 1524,
+          "orientation": "east"
+        },
+        {
+          "id": "car:1:2",
+          "kind": "car",
+          "xMm": 43939,
+          "yMm": 1524,
+          "orientation": "east"
+        },
+        {
+          "id": "car:1:3",
+          "kind": "car",
+          "xMm": 56961,
+          "yMm": 1524,
+          "orientation": "east"
+        },
+        {
+          "id": "ped:1:0",
+          "kind": "ped",
+          "xMm": 12489,
+          "yMm": 3810,
+          "orientation": "east"
+        },
+        {
+          "id": "ped:1:1",
+          "kind": "ped",
+          "xMm": 39059,
+          "yMm": 3810,
+          "orientation": "east"
+        },
+        {
+          "id": "ped:1:2",
+          "kind": "ped",
+          "xMm": 59357,
+          "yMm": 3810,
+          "orientation": "east"
+        },
+        {
+          "id": "crossing-ped",
+          "kind": "ped",
+          "xMm": 30000,
+          "yMm": 3268,
+          "orientation": "south"
+        }
+      ],
+      "signal": "idle"
+    }
+  ]
+}

@@ -684,9 +684,11 @@
         "ledgerStatus": "I at stated discretization",
         "hasOpenComponent": false,
         "actualFiniteSU2Binding": {
-          "status": "open_native_RP01_RP02a_RP02b_only",
+          "status": "partially_native_verified_site_only",
           "node": "FIN-C03",
-          "scope": "Time site/link, raw oriented-link and gauge-valued config reflection plus reflected ordered-path holonomy verified; reanchored plaquette trace/action and measure reflection and true positivity remain open."
+          "siteNode": "FIN-C03.site",
+          "declaration": "AxiomWilsonStationaryCandidate.finiteSU2C03Site_verified",
+          "scope": "Actual constructed finite periodic SU2 site-plane bounded measurable closed-positive-half positivity, all real coupling; link-plane probability reflection and positivity still open. Full C03 not closed."
         }
       },
       {
@@ -694,7 +696,11 @@
         "statement": "Normalized symmetric positive transfer on the physical fixed-volume space has the specified stationary top singlet state; its time step is a.",
         "dependenciesText": "C01–03, strict kernel positivity and spectral construction",
         "ledgerStatus": "I, fixed cutoff",
-        "hasOpenComponent": false
+        "hasOpenComponent": false,
+        "actualFiniteSU2Binding": {
+          "status": "open",
+          "scope": "Actual positive transfer construction remains open; site positivity alone not joint C03."
+        }
       },
       {
         "id": "C05",
@@ -750,7 +756,11 @@
         "statement": "Prove terminal physical form gap, discarded-sector coercivity and reverse-transfer losses leaving a common strictly positive margin.",
         "dependenciesText": "C11; H.33–35; J.33 plus either J.10/J.18 or J.23/J.27",
         "ledgerStatus": "O; local raw-loop result does not fill this",
-        "hasOpenComponent": true
+        "hasOpenComponent": true,
+        "actualFiniteSU2Binding": {
+          "status": "open",
+          "scope": "Actual cutoff/volume-uniform physical gap remains open; finite site positivity gives no such bound."
+        }
       },
       {
         "id": "C13",
@@ -1038,7 +1048,7 @@
       "acceptance": "MassGapFull.LegacyConditionalContinuumAcceptance",
       "canonicalVerifiedFinitePrefix": "AxiomWilsonStationaryCandidate.FiniteSU2VerifiedContinuumPrefix",
       "unboundIDs": "C03–C52",
-      "status": "Legacy ledger remains caller-proposition schema only, not canonical acceptance. Actual finite SU2 C01/C02 fixed canonical prefix only."
+      "status": "Legacy caller-proposition schema only. Actual canonical typed finite prefix C01/C02, and separate actual finite C03Site verified; full C03–C52 unbound."
     }
   },
   "dispatchPolicy": {
@@ -3254,32 +3264,32 @@
     }
   },
   "finiteSU2NativeBinding": {
-    "scope": "Concrete finite SU2 C01/C02 prefix, C03 RP01/RP02a/b/c actual site action/weight, RP03.site links/support/action, RP02d.site actual compact Haar inversion and site Wilson probability reflection, and exact three-factor site product Haar reindexing. Mirrored half index equivalence/Haar, actual split density and conditional-square positivity remain open; link-specific probability reflection/character expansion/positivity, transfer/gap/continuum unresolved. Historical assistant-authored in-flight source completed before stop; no new Neo proof claim.",
-    "baseRootGitBlob": "9c4ec6a5543e40001c545c88112602ffc00bd2fe",
-    "rootGitBlob": "77f6831c77056ccc5aea47445ae19ae9acd11364",
-    "rootSHA256": "df40dc107d070ed16edb77e08dca7ff40dae5e7467269993e39ca6432405b716",
-    "rootBytes": 532582,
-    "rootLines": 8967,
+    "scope": "Actual finite SU2 C01/C02 canonical prefix and actual finite site reflection positivity C03Site native verified for bounded measurable closed-positive-half complex observables at every real coupling. Earlier canonical source and old graph evidence preserved. Link reflection Haar/weight-law preservation and link-plane positivity, transfer operator, gap, infinite/continuum unresolved. New site proof supplied by owner, not Neo or new mathematics.",
+    "baseRootGitBlob": "77f6831c77056ccc5aea47445ae19ae9acd11364",
+    "rootGitBlob": "bee39ce1426c90389cb53f8cc5f0aeca7937f6a0",
+    "rootSHA256": "465c3ab811f01d2c303b663f4e5d4d1463e1f6d3ebac648159f8a6574b854d08",
+    "rootBytes": 547637,
+    "rootLines": 9235,
     "nativeLean": "4.37.0-rc2 (arm64-apple-darwin24.6.0)",
     "leanCommit": "97c12b4b3a30da846df0acb6ea9bedffa21428ea",
     "mathlibCommit": "0c200c9b54fe785fbaeea52be8f47c60245788bc",
     "nativeExit": 0,
     "nativeErrors": 0,
     "nativeWarnings": 0,
-    "finalArchiveTheoremsAxiomAudited": 827,
+    "finalArchiveTheoremsAxiomAudited": 844,
     "allowedAxioms": [
       "propext",
       "Classical.choice",
       "Quot.sound"
     ],
     "nativeLog": {
-      "path": "evidence/ym-neo-site-mirror-parents-823/full-native-c03-neo-mirror-parents.log",
-      "gitBlob": "1f16329a84531e598419b5a68162b19f9e63d34f",
-      "sha256": "3076ed0b57ae328fd70590f476cf92ed245586aaeb06036f3490d43dcfc5e1ab",
+      "path": "evidence/ym-native-owner-supplied-site-positivity-844/full-native-owner-site-additive.log",
+      "gitBlob": "25c69765b02838128794df2ec624f867b1347aab",
+      "sha256": "b02f668f6d2a170d5f7cca931fc2fc6ef6951d7e8b22c832f0784787c34481f8",
       "exitReceipt": 0
     },
-    "newExplicitTheorems": 2,
-    "newDefinitions": 0,
+    "newExplicitTheorems": 11,
+    "newDefinitions": 4,
     "actualPhysicalProofsClosed": 0,
     "nodes": [
       {
@@ -3757,50 +3767,70 @@
       },
       {
         "id": "FIN-C03.RP03.site.mirror.index",
-        "status": "open_native_analytic_candidate",
+        "status": "superseded_optional_route_unproved",
         "deps": [
           "FIN-C03.RP03.site.mirror.positive",
           "FIN-C03.RP03.site.mirror.negative",
           "FIN-C03.RP02a"
         ],
-        "statement": "∀ (k : Fin 3 → Nat) (t : Nat), ∃ e : FiniteSitePositiveIndex k t ≃ FiniteSiteNegativeIndex k t, ∀ l, (e l).1.1 = finiteReflectRawLink k t (finiteTimeReflectSite t) l.1.1"
+        "statement": "∀ (k : Fin 3 → Nat) (t : Nat), ∃ e : FiniteSitePositiveIndex k t ≃ FiniteSiteNegativeIndex k t, ∀ l, (e l).1.1 = finiteReflectRawLink k t (finiteTimeReflectSite t) l.1.1",
+        "claim": "Explicit raw mirror index equivalence not proved here; direct actual reflected coordinate fold and pushforward proof bypass it for verified site positivity."
       },
       {
         "id": "FIN-C03.RP03.site.mirror.haar",
-        "status": "blocked_native_analytic_candidate",
+        "status": "native_verified",
         "deps": [
-          "FIN-C03.RP03.site.mirror.index",
-          "FIN-C03.RP02d.H1"
-        ],
-        "claim": "Actual reflected negative-to-positive interior coordinate map along exact raw mirror equivalence, inverting temporal coordinates only, preserves independent normalized Haar reference factors."
-      },
-      {
-        "id": "FIN-C03.RP04.site.density",
-        "status": "blocked_native_analytic_candidate",
-        "deps": [
-          "FIN-C03.RP03.site.mirror.haar",
-          "FIN-C03.RP03.site.action",
+          "FIN-C03.RP03.site.mirror.positive",
           "FIN-C03.RP03.site.haar",
           "FIN-C03.RP02d.site"
         ],
-        "claim": "Actual reflected coordinate identity and finite Wilson split density in fixed × (positive × mirrored positive) coordinates, using actual half-supported action. This establishes conditional product structure before any independence claim."
+        "claim": "Actual reflected negative-to-positive coordinate fold via full reflection and Haar-preserving coordinate maps; negative Haar pushforward equals positive Haar. No explicit index-equivalence witness required.",
+        "declarations": [
+          "AxiomWilsonStationaryCandidate.siteTheta_fixed",
+          "AxiomWilsonStationaryCandidate.siteTheta_congr",
+          "AxiomWilsonStationaryCandidate.siteFold_apply",
+          "AxiomWilsonStationaryCandidate.siteFold_measurable",
+          "AxiomWilsonStationaryCandidate.siteFold_haar_preserving"
+        ]
+      },
+      {
+        "id": "FIN-C03.RP04.site.density",
+        "status": "native_verified",
+        "deps": [
+          "FIN-C03.RP03.site.action",
+          "FIN-C03.RP02c"
+        ],
+        "claim": "Actual finite Wilson Boltzmann weight factors as siteHalfWeight(reflected u) times siteHalfWeight(u), with half-supported action and continuous real half weight. No asserted unrelated conditional independence.",
+        "declarations": [
+          "AxiomWilsonStationaryCandidate.finiteSiteActionPart_continuous",
+          "AxiomWilsonStationaryCandidate.siteHalfWeight_continuous",
+          "AxiomWilsonStationaryCandidate.siteHalfWeight_factor"
+        ]
       },
       {
         "id": "FIN-C03.RP04.site.square",
-        "status": "blocked_native_analytic_candidate",
+        "status": "native_verified",
         "deps": [
-          "FIN-C03.RP04.site.density"
+          "FIN-C03.RP03.site.mirror.haar",
+          "FIN-C03.RP04.site.density",
+          "FIN-C01"
         ],
-        "claim": "Actual Fubini conditional squared absolute integral for bounded measurable complex positive-half functions under true split-density actual Wilson law, finite site reflection positivity."
+        "claim": "Actual finite Haar Fubini squared norm and weighted normalized Wilson positivity for bounded measurable closed positive half complex F.",
+        "declarations": [
+          "AxiomWilsonStationaryCandidate.haar_site_reflection_square",
+          "AxiomWilsonStationaryCandidate.finiteWilsonMeasure_site_reflection_positive"
+        ]
       },
       {
         "id": "FIN-C03.RP04",
-        "status": "blocked_native_analytic_candidate",
+        "status": "native_verified",
         "deps": [
-          "FIN-C03.RP02",
-          "FIN-C03.RP03"
+          "FIN-C03.RP04.site.square"
         ],
-        "claim": "Site-positive half and fixed boundary partition, actual reflected product integral equals conditional square."
+        "claim": "Actual finite periodic SU2 site-plane reflection positivity; no link-plane positivity.",
+        "declarations": [
+          "AxiomWilsonStationaryCandidate.finiteSU2C03Site_verified"
+        ]
       },
       {
         "id": "FIN-C03.RP05",
@@ -3854,7 +3884,7 @@
           "FIN-C03.RP04",
           "FIN-C03.RP09"
         ],
-        "claim": "Actual typed site/link reflection positivity for bounded complex positive-half observables, link half excludes crossing links."
+        "claim": "Actual finite site bounded observable positivity verified separately; joint site/link typed positivity requires actual link proof."
       },
       {
         "id": "FIN-C03.RP11",
@@ -3867,11 +3897,11 @@
       },
       {
         "id": "FIN-C03",
-        "status": "blocked_native_analytic_candidate",
+        "status": "partially_native_verified",
         "deps": [
           "FIN-C03.RP10"
         ],
-        "claim": "Actual finite site/link reflection positivity; exact analytic candidate source but no native RP04/RP09/RP10 proof, not closed."
+        "claim": "Actual finite site-plane reflection positivity native verified, link-plane positivity and joint site/link acceptance remain blocked."
       },
       {
         "id": "FIN-C04",
@@ -3916,6 +3946,18 @@
         "declarations": [
           "AxiomWilsonStationaryCandidate.finiteSiteMirror_of_negative"
         ]
+      },
+      {
+        "id": "FIN-C03.site",
+        "status": "native_verified",
+        "deps": [
+          "FIN-C03.RP04"
+        ],
+        "claim": "Concrete finite site reflection positive normalized Wilson law for bounded measurable closed positive-half observables at every real coupling, exactly finiteSU2C03Site; link plane and continuum not covered.",
+        "declarations": [
+          "AxiomWilsonStationaryCandidate.finiteSU2C03Site_verified"
+        ],
+        "provenance": "Owner-supplied proof block independently native verified in additive full canonical file, no Neo attribution."
       }
     ],
     "failureDrivenGraph": {
@@ -3994,7 +4036,7 @@
       "nativeLogSHA256": "32a0764b0ff3a64156d8073523091e7296dc08c724675beffa8dbd2812c6011e"
     },
     "priorScopedFailureCandidate": "4ff3e0574718b21f7f031381c9b07588aa074f14",
-    "nextReady": "FIN-C03.RP03.site.mirror.index",
+    "nextReady": "FIN-C03.RP02d.link",
     "C03ReflectionCandidate": {
       "source": "def3401bf0d50c02f3704b1e42e7afa8954c9227/evidence/ym-independent-dependency-graphs/FINITE-SU2-REFLECTION-POSITIVITY-C03-CANDIDATE.md",
       "scope": "RP02d.site and site product Haar verified (pre-STOP accepted historical candidate); actual mirror index/half Haar/density/conditional square open. No claimed Neo authorship or semantic learned graph generation.",
@@ -4457,7 +4499,7 @@
       "modelSha256": "ceb9b50b5e59f14df5a2c7c6c96741db2e0eb4f3c65b4a7fef83a234d5e0be69",
       "scope": "Exact separate owner-root actual MLX GPU retain/request/omit inference on reduced proof-led 786-root site graph. It selected ready RP02d; no semantic edge/statement generation or proof. The simplified site-only C03 dependency in projection does not replace full canonical site+link C03 graph."
     },
-    "newAbbreviations": 0,
+    "newAbbreviations": 4,
     "failureDrivenRP02dSite": {
       "scope": "Historical assistant-authored mathematical proof attempts dispatched before owner STOP; all integrated exact native accepted in-flight leaves; no Neo-authorship claim or new proof after STOP.",
       "events": [
@@ -4637,6 +4679,29 @@
       ],
       "fullAuditCount": 827,
       "evidence": "evidence/ym-neo-site-mirror-parents-823"
+    },
+    "previousNeoMirrorParentsRoot": {
+      "commit": "f64e5f0006565527a9b992dd113a6484b3ab9bac",
+      "rootGitBlob": "77f6831c77056ccc5aea47445ae19ae9acd11364",
+      "rootSHA256": "df40dc107d070ed16edb77e08dca7ff40dae5e7467269993e39ca6432405b716",
+      "finalArchiveTheoremsAxiomAudited": 827,
+      "nativeLog": {
+        "path": "evidence/ym-neo-site-mirror-parents-823/full-native-c03-neo-mirror-parents.log",
+        "gitBlob": "1f16329a84531e598419b5a68162b19f9e63d34f",
+        "sha256": "3076ed0b57ae328fd70590f476cf92ed245586aaeb06036f3490d43dcfc5e1ab",
+        "exitReceipt": 0
+      }
+    },
+    "ownerSuppliedSiteProof": {
+      "source": "User supplied Library text, lines 8968–9233, exact 266-line block (not full inaccessible original attachment)",
+      "sourceUTF8Bytes": 15011,
+      "sourceSHA256": "162ac03b4b581a5b1f61d28521a0a893b2d91c1b0b864c13c530cf0f0a3c852d",
+      "sourceGitBlob": "1394f0e477cfa4eb056a17b9f437ac98c8975032",
+      "sourcePath": "evidence/ym-native-owner-supplied-site-positivity-844/OwnerSuppliedSitePositivityBlock.lean",
+      "merge": "Exact prior canonical bytes preserved, add user-specified import and exact proof block before terminal audit; merged 547637 bytes differs from original supplied 547636-byte attachment. No attachment reconstruction or assistant-authored proof.",
+      "nativeAudit": 844,
+      "explicitTheorems": 11,
+      "scope": "Known finite site positivity, not link positivity or continuum gap."
     }
   }
 }

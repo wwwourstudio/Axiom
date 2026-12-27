@@ -1,0 +1,138 @@
+{
+  "device": "Device(gpu, 0)",
+  "instruction": "Site proof accepted. Keep all verified math; do not redo solved site tasks; choose research questions after site proof. The three requested targets are open and not ranked by this checkpoint.",
+  "notes": [
+    {
+      "id": "canonical827",
+      "verified": true,
+      "detail": "Existing actual canonical finite SU(2) action split finiteWilsonAction_site_split, support finiteSiteActionPart_supported, Haar 3-factor; C01/C02 prefix verified. Site reflection invariance present.",
+      "dojoDecision": "retain",
+      "latent": [
+        0.45313990116119385,
+        0.7279546856880188,
+        0.053495943546295166,
+        0.5463376045227051
+      ]
+    },
+    {
+      "id": "provided_844_site_positivity",
+      "verified": true,
+      "detail": "User supplied candidate exact file attachment libfile_0278f95397388191a6f511703fc1e8cd. Report claims zero errors/warnings, 844 theorem checks, standard axioms only. 11 theorems and Mathlib.MeasureTheory.Integral.Prod added; independently verify exact file and preservation first.",
+      "dojoDecision": "retain",
+      "latent": [
+        0.45313990116119385,
+        0.7279546856880188,
+        0.053495943546295166,
+        0.5463376045227051
+      ],
+      "nativeEvidence": {
+        "candidateSha256": "465c3ab811f01d2c303b663f4e5d4d1463e1f6d3ebac648159f8a6574b854d08",
+        "auditLogSha256": "b02f668f6d2a170d5f7cca931fc2fc6ef6951d7e8b22c832f0784787c34481f8",
+        "declarations": 844,
+        "errors": 0,
+        "warnings": 0,
+        "sorryAx": false,
+        "provenance": "user-supplied exact new block integrated into exact prior canonical source"
+      }
+    },
+    {
+      "id": "haar_site_reflection_square",
+      "verified": true,
+      "detail": "User supplied candidate: reflected Haar integral equals integral of squared norm.",
+      "dojoDecision": "retain",
+      "latent": [
+        0.45313990116119385,
+        0.7279546856880188,
+        0.053495943546295166,
+        0.5463376045227051
+      ],
+      "nativeEvidence": {
+        "candidateSha256": "465c3ab811f01d2c303b663f4e5d4d1463e1f6d3ebac648159f8a6574b854d08",
+        "auditLogSha256": "b02f668f6d2a170d5f7cca931fc2fc6ef6951d7e8b22c832f0784787c34481f8",
+        "declarations": 844,
+        "errors": 0,
+        "warnings": 0,
+        "sorryAx": false,
+        "provenance": "user-supplied exact new block integrated into exact prior canonical source"
+      }
+    },
+    {
+      "id": "finiteWilsonMeasure_site_reflection_positive",
+      "verified": true,
+      "detail": "User supplied candidate: expectation conj(F reflected)*F real ≥0 for all bounded measurable F on closed positive half, all lattice sizes in family and real beta; check exact hypotheses and nontrivial observables.",
+      "dojoDecision": "retain",
+      "latent": [
+        0.45313990116119385,
+        0.7279546856880188,
+        0.053495943546295166,
+        0.5463376045227051
+      ],
+      "nativeEvidence": {
+        "candidateSha256": "465c3ab811f01d2c303b663f4e5d4d1463e1f6d3ebac648159f8a6574b854d08",
+        "auditLogSha256": "b02f668f6d2a170d5f7cca931fc2fc6ef6951d7e8b22c832f0784787c34481f8",
+        "declarations": 844,
+        "errors": 0,
+        "warnings": 0,
+        "sorryAx": false,
+        "provenance": "user-supplied exact new block integrated into exact prior canonical source"
+      }
+    },
+    {
+      "id": "finiteSU2C03Site_verified",
+      "verified": true,
+      "detail": "User supplied candidate ledger binding site reflection only. Full C03 needs link positivity too.",
+      "dojoDecision": "retain",
+      "latent": [
+        0.45313990116119385,
+        0.7279546856880188,
+        0.053495943546295166,
+        0.5463376045227051
+      ],
+      "nativeEvidence": {
+        "candidateSha256": "465c3ab811f01d2c303b663f4e5d4d1463e1f6d3ebac648159f8a6574b854d08",
+        "auditLogSha256": "b02f668f6d2a170d5f7cca931fc2fc6ef6951d7e8b22c832f0784787c34481f8",
+        "declarations": 844,
+        "errors": 0,
+        "warnings": 0,
+        "sorryAx": false,
+        "provenance": "user-supplied exact new block integrated into exact prior canonical source"
+      }
+    },
+    {
+      "id": "link_reflection_invariance",
+      "verified": false,
+      "detail": "Reviewer reports dropped link-reflection measure-invariance result; inspect original source/restore only actually verified theorem with no lost proofs.",
+      "dojoDecision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.03106267750263214,
+        0.528281569480896
+      ]
+    },
+    {
+      "id": "C04_transfer_operator",
+      "verified": false,
+      "detail": "User note: one-step transfer operator on single time slice and self-adjointness. Link reflection positivity using beta ≥ 0 and weight expansion needed for positive one-step operator; site alone two time steps.",
+      "dojoDecision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.03106267750263214,
+        0.528281569480896
+      ]
+    },
+    {
+      "id": "C12_uniform_continuum_gap",
+      "verified": false,
+      "detail": "Gap at fixed lattice size may follow positive lower kernel weight; that lower bound deteriorates with volume. Uniform continuum gap and nontrivial continuum construction remain open.",
+      "dojoDecision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.03106267750263214,
+        0.528281569480896
+      ]
+    }
+  ]
+}

@@ -1,0 +1,266 @@
+{
+  "schema": "axiom.dojo-transition-data-audit.v1",
+  "sourceGraphs": [
+    {
+      "ref": "3867fc7ecb14c2584561660f9447ab0d56402033",
+      "sha": "cb43a642f7fa93dd56b2c0a43d38f59f0dd82c07",
+      "audit": 649
+    },
+    {
+      "ref": "09ae829a2b75a572a26f6c91759693be54340786",
+      "sha": "b02a1176beaf44e4d869492f6325e78db0d95426",
+      "audit": 672
+    },
+    {
+      "ref": "efe4d1dd5edea1413ae63dd8483d7cef1254dd28",
+      "sha": "1813976bd47ccd01c2cc99b0b8c89cefcec3c435",
+      "audit": 692
+    },
+    {
+      "ref": "d81f7b931574280015cd0e83458cb19a78e4933f",
+      "sha": "bac5d29b9580e8525304d7592be892f670d94a36",
+      "audit": 702
+    },
+    {
+      "ref": "17e1ea7938f4437e777a3f081f402092b498f3eb",
+      "sha": "cb78fbf2447d64227215d7c707efb3dc728f1cca",
+      "audit": 705
+    },
+    {
+      "ref": "7450a3e0a1c649c452802e9e03c1ac96d7a91dd9",
+      "sha": "69c9ef3e729e12c0b372288fb69e54034e929cdf",
+      "audit": 714
+    },
+    {
+      "ref": "e8f044bfe0923e42742845202ff4fa66b02fa936",
+      "sha": "87362825d0f497202895baf22fb0dafacabb1812",
+      "audit": 731
+    },
+    {
+      "ref": "d561fd35055570d37aa0238aec3b2063ac1aef64",
+      "sha": "ab5420193596c50aca0d71aa0d2b9d2c3e1d5d90",
+      "audit": 786
+    },
+    {
+      "ref": "47b47420b0c6cd7d3eb5d9bb3728abd0e56abf5c",
+      "sha": "0b7f26b6983284dce6889a2bd3f28b784d0a9bca",
+      "audit": 817
+    }
+  ],
+  "neoReceipts": [
+    "d86cf0e8c7ca68672f1089651e9076b84fb7ad26",
+    "f72fb97ec7f77f83860bb3bffb358a7b979dac94"
+  ],
+  "families": [
+    {
+      "key": "failureDrivenGraph",
+      "events": 6,
+      "failed": 2,
+      "passed": 4,
+      "nonCompile": 0
+    },
+    {
+      "key": "failureDrivenRP01",
+      "events": 6,
+      "failed": 3,
+      "passed": 3,
+      "nonCompile": 0
+    },
+    {
+      "key": "failureDrivenRP02a",
+      "events": 3,
+      "failed": 0,
+      "passed": 2,
+      "nonCompile": 1
+    },
+    {
+      "key": "failureDrivenRP02b",
+      "events": 3,
+      "failed": 0,
+      "passed": 2,
+      "nonCompile": 1
+    },
+    {
+      "key": "failureDrivenRP02c",
+      "events": 5,
+      "failed": 1,
+      "passed": 4,
+      "nonCompile": 0
+    },
+    {
+      "key": "failureDrivenRP03Site",
+      "events": 6,
+      "failed": 2,
+      "passed": 4,
+      "nonCompile": 0
+    },
+    {
+      "key": "failureDrivenRP02dSite",
+      "events": 5,
+      "failed": 1,
+      "passed": 4,
+      "nonCompile": 0
+    }
+  ],
+  "finiteNodes": 52,
+  "edges": 84,
+  "status": {
+    "native_verified": 32,
+    "open_native_analytic_candidate": 5,
+    "partially_native_verified": 1,
+    "blocked_native_analytic_candidate": 12,
+    "blocked_optional_native": 1,
+    "blocked": 1
+  },
+  "physicalProofsClosed": 0,
+  "transitions": [
+    {
+      "from": 649,
+      "to": 672,
+      "ready": [
+        "FIN-C02"
+      ],
+      "joint": [
+        "FIN-C02"
+      ],
+      "evaluable": true,
+      "first": "FIN-C02",
+      "alphabetical": "FIN-C02",
+      "declared": null,
+      "pass": true,
+      "alpha": true,
+      "declaredPass": true
+    },
+    {
+      "from": 672,
+      "to": 692,
+      "ready": [
+        "FIN-C03"
+      ],
+      "joint": [],
+      "evaluable": false,
+      "first": "FIN-C03",
+      "alphabetical": "FIN-C03",
+      "declared": "FIN-C03",
+      "pass": false,
+      "alpha": false,
+      "declaredPass": false
+    },
+    {
+      "from": 692,
+      "to": 702,
+      "ready": [
+        "FIN-C03.RP02",
+        "FIN-C03.RP03",
+        "FIN-C03.RP05"
+      ],
+      "joint": [],
+      "evaluable": false,
+      "first": "FIN-C03.RP02",
+      "alphabetical": "FIN-C03.RP02",
+      "declared": "FIN-C03.RP02",
+      "pass": false,
+      "alpha": false,
+      "declaredPass": false
+    },
+    {
+      "from": 702,
+      "to": 705,
+      "ready": [
+        "FIN-C03.RP02b",
+        "FIN-C03.RP03",
+        "FIN-C03.RP05"
+      ],
+      "joint": [],
+      "evaluable": false,
+      "first": "FIN-C03.RP02b",
+      "alphabetical": "FIN-C03.RP02b",
+      "declared": "FIN-C03.RP02b",
+      "pass": false,
+      "alpha": false,
+      "declaredPass": false
+    },
+    {
+      "from": 705,
+      "to": 714,
+      "ready": [
+        "FIN-C03.RP02b",
+        "FIN-C03.RP03",
+        "FIN-C03.RP05"
+      ],
+      "joint": [
+        "FIN-C03.RP02b"
+      ],
+      "evaluable": true,
+      "first": "FIN-C03.RP02b",
+      "alphabetical": "FIN-C03.RP02b",
+      "declared": "FIN-C03.RP02b",
+      "pass": true,
+      "alpha": true,
+      "declaredPass": true
+    },
+    {
+      "from": 714,
+      "to": 731,
+      "ready": [
+        "FIN-C03.RP02c",
+        "FIN-C03.RP03",
+        "FIN-C03.RP05"
+      ],
+      "joint": [
+        "FIN-C03.RP02c"
+      ],
+      "evaluable": true,
+      "first": "FIN-C03.RP02c",
+      "alphabetical": "FIN-C03.RP02c",
+      "declared": "FIN-C03.RP02c",
+      "pass": true,
+      "alpha": true,
+      "declaredPass": true
+    },
+    {
+      "from": 731,
+      "to": 786,
+      "ready": [
+        "FIN-C03.RP02d",
+        "FIN-C03.RP03.site.links",
+        "FIN-C03.RP03",
+        "FIN-C03.RP05"
+      ],
+      "joint": [
+        "FIN-C03.RP03.site.links"
+      ],
+      "evaluable": true,
+      "first": "FIN-C03.RP02d",
+      "alphabetical": "FIN-C03.RP02d",
+      "declared": "FIN-C03.RP03.site.links",
+      "pass": false,
+      "alpha": false,
+      "declaredPass": true
+    },
+    {
+      "from": 786,
+      "to": 817,
+      "ready": [
+        "FIN-C03.RP02d",
+        "FIN-C03.RP03",
+        "FIN-C03.RP05"
+      ],
+      "joint": [],
+      "evaluable": false,
+      "first": "FIN-C03.RP02d",
+      "alphabetical": "FIN-C03.RP02d",
+      "declared": "FIN-C03.RP02d",
+      "pass": false,
+      "alpha": false,
+      "declaredPass": false
+    }
+  ],
+  "evaluable": 4,
+  "firstPass": 3,
+  "alphaPass": 3,
+  "declaredPass": 4,
+  "actualNeoProposalFailures": 2,
+  "eligibleIndependentFamilies": 0,
+  "fitPerformed": false
+}

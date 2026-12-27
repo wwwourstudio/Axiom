@@ -1,0 +1,714 @@
+'NeoYMSpectralCurriculum.one_mode_eventual_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NeoYMSpectralCurriculum.one_mode_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NeoYMSpectralCurriculum.finite_power_mixture_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NeoYMSpectralCurriculum.finite_power_mixture_envelope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NeoYMSpectralCurriculum.finite_power_mixture_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NeoYMSpectralCurriculum.finite_energy_covariance_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGapFull.ctl_C01_class_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGapFull.ctl_C02_neo17' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGapFull.ctl_C03_intermediate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGapFull.ctl_C04_resolvent_scalar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGapFull.ctl_C05_mass_subtraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGapFull.ctl_C06_band_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGapFull.ctl_C07_paid_decrement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGapFull.ctl_C08_one_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGapFull.ctl_C09_two_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGapFull.ctl_C10_outgoing_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGapFull.intermediate_source_branch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGapFull.conditional_positive_band_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGapFull.conditional_positive_band_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGapFull.conditional_shell_margin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGapFull.conditional_shell_recurrence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGapFull.conditional_product_profile' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGapFull.form_lower_bound_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGapFull.conditional_limit_form_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGapFull.continuum_open_labels_count' does not depend on any axioms
+'MassGapFull.source_open_labels_count' does not depend on any axioms
+'MassGapFull.source_blocked_labels_count' does not depend on any axioms
+'MassGapArchive.M001.YangMillsFrontier.transfer_uniform_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MassGapArchive.M001.YangMillsFrontier.continuum_coercivity_of_verified_inputs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MassGapArchive.M001.YangMillsFrontier.positive_energy_of_nonzero_excitation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MassGapArchive.M002.lesson_rule_0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGapArchive.M002.lesson_rule_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGapArchive.M003.neo_corrected_retake' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGapArchive.M004.NeoYMExamStrict.exam_cut_complement_invariance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MassGapArchive.M004.NeoYMExamStrict.exam_exp_positivity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGapArchive.M004.NeoYMExamStrict.exam_scaled_gap_positive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MassGapArchive.M004.NeoYMExamStrict.exam_variance_translation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MassGapArchive.M004.NeoYMExamStrict.exam_exponential_contraction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MassGapArchive.M004.NeoYMExamStrict.exam_transfer_semigroup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGapArchive.M004.NeoYMExamStrict.exam_generator_dominance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MassGapArchive.M004.NeoYMExamStrict.exam_sector_norm_coercivity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MassGapArchive.M004.NeoYMExamStrict.exam_perturbation_margin' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MassGapArchive.M004.NeoYMExamStrict.exam_two_step_loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGapArchive.M004.NeoYMExamStrict.exam_reversible_balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGapArchive.M004.NeoYMExamStrict.exam_scaled_time_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGapArchive.M005.NeoYMExamStrict.exam_cut_complement_invariance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MassGapArchive.M005.NeoYMExamStrict.exam_exp_positivity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGapArchive.M005.NeoYMExamStrict.exam_scaled_gap_positive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MassGapArchive.M005.NeoYMExamStrict.exam_variance_translation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MassGapArchive.M005.NeoYMExamStrict.exam_exponential_contraction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MassGapArchive.M005.NeoYMExamStrict.exam_transfer_semigroup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGapArchive.M005.NeoYMExamStrict.exam_generator_dominance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MassGapArchive.M005.NeoYMExamStrict.exam_sector_norm_coercivity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MassGapArchive.M005.NeoYMExamStrict.exam_perturbation_margin' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MassGapArchive.M005.NeoYMExamStrict.exam_two_step_loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGapArchive.M005.NeoYMExamStrict.exam_reversible_balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGapArchive.M005.NeoYMExamStrict.exam_scaled_time_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGapArchive.M006.neo_generator_retake' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGapArchive.M007.generator_rule_0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGapArchive.M007.generator_rule_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGapArchive.M008.neo_exp_retake' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGapArchive.M009.NeoYMMillionLessonRules.rule_0_0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGapArchive.M009.NeoYMMillionLessonRules.rule_0_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGapArchive.M009.NeoYMMillionLessonRules.rule_1_0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGapArchive.M009.NeoYMMillionLessonRules.rule_1_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGapArchive.M009.NeoYMMillionLessonRules.rule_2_0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGapArchive.M009.NeoYMMillionLessonRules.rule_2_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGapArchive.M009.NeoYMMillionLessonRules.rule_3_0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGapArchive.M009.NeoYMMillionLessonRules.rule_3_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGapArchive.M010.lesson_rule_0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGapArchive.M010.lesson_rule_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGapArchive.M011.neo_final_retake' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGapArchive.M012.lesson_rule_0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGapArchive.M012.lesson_rule_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGapArchive.M013.neo_final_retake' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGapArchive.M014.lesson_rule_0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGapArchive.M014.lesson_rule_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGapArchive.M015.neo_corrected_retake' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGapArchive.M016.neo_sector_retake' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGapArchive.M017.sector_rule_0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGapArchive.M017.sector_rule_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGapArchive.M018.semigroup_rule_0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGapArchive.M018.semigroup_rule_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGapArchive.M019.neo_semigroup_retake' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGapArchive.M025.NeoWilsonRowMoment.weighted_cut_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGapArchive.M025.NeoWilsonRowMoment.tilted_bad_probability_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MassGapArchive.M025.NeoWilsonRowMoment.positive_escape_constant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MassGapArchive.M027.WilsonMillion.teacher_dispatch_20070' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGapArchive.M028.WilsonMillion.teacher_dispatch_20071' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGapArchive.M029.WilsonMillion.teacher_dispatch_20072' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGapArchive.M030.WilsonMillion.pilot_practice_0_0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGapArchive.M030.WilsonMillion.pilot_practice_0_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGapArchive.M030.WilsonMillion.pilot_practice_1_0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGapArchive.M030.WilsonMillion.pilot_practice_1_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGapArchive.M030.WilsonMillion.pilot_practice_2_0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGapArchive.M030.WilsonMillion.pilot_practice_2_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGapArchive.M030.WilsonMillion.pilot_practice_3_0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGapArchive.M030.WilsonMillion.pilot_practice_3_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGapArchive.M030.WilsonMillion.pilot_practice_4_0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGapArchive.M030.WilsonMillion.pilot_practice_4_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGapArchive.M030.WilsonMillion.pilot_practice_5_0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGapArchive.M030.WilsonMillion.pilot_practice_5_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGapArchive.M030.WilsonMillion.pilot_practice_6_0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGapArchive.M030.WilsonMillion.pilot_practice_6_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGapArchive.M030.WilsonMillion.pilot_practice_7_0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGapArchive.M030.WilsonMillion.pilot_practice_7_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGapArchive.M030.WilsonMillion.pilot_practice_8_0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGapArchive.M030.WilsonMillion.pilot_practice_8_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGapArchive.M030.WilsonMillion.pilot_practice_9_0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGapArchive.M030.WilsonMillion.pilot_practice_9_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGapArchive.M030.WilsonMillion.pilot_practice_10_0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGapArchive.M030.WilsonMillion.pilot_practice_10_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGapArchive.M030.WilsonMillion.pilot_practice_11_0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGapArchive.M030.WilsonMillion.pilot_practice_11_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGapArchive.M030.WilsonMillion.pilot_practice_12_0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGapArchive.M030.WilsonMillion.pilot_practice_12_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGapArchive.M030.WilsonMillion.pilot_practice_13_0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGapArchive.M030.WilsonMillion.pilot_practice_13_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGapArchive.M030.WilsonMillion.pilot_practice_14_0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGapArchive.M030.WilsonMillion.pilot_practice_14_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGapArchive.M030.WilsonMillion.pilot_practice_15_0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGapArchive.M030.WilsonMillion.pilot_practice_15_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGapArchive.M030.WilsonMillion.pilot_practice_16_0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGapArchive.M030.WilsonMillion.pilot_practice_16_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGapArchive.M030.WilsonMillion.pilot_practice_17_0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGapArchive.M030.WilsonMillion.pilot_practice_17_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGapArchive.M030.WilsonMillion.pilot_cal_0_act_0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGapArchive.M030.WilsonMillion.pilot_cal_1_act_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGapArchive.M030.WilsonMillion.pilot_cal_2_act_6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGapArchive.M030.WilsonMillion.pilot_cal_3_act_8' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGapArchive.M030.WilsonMillion.pilot_cal_4_act_14' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGapArchive.M030.WilsonMillion.pilot_cal_5_act_17' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGapArchive.M032.neo_conductance_team_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGapArchive.M035.NeoYMConductanceRepair.neo_complement_half' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MassGapArchive.M035.NeoYMConductanceRepair.neo_product_nonnegative' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MassGapArchive.M035.NeoYMConductanceRepair.neo_monotone_half' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MassGapArchive.M035.NeoYMConductanceRepair.neo_half_reassociate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MassGapArchive.M035.NeoYMConductanceRepair.neo_flow_chain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGapArchive.M036.NeoYMObstructionAtoms.neo_threshold_eventual' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MassGapArchive.M037.NeoYMTenMillion.dep_convergence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGapArchive.M037.NeoYMTenMillion.dep_threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGapArchive.M037.NeoYMTenMillion.dep_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGapArchive.M037.NeoYMTenMillion.neo_assembly_finalist_8' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGapArchive.M038.NeoYMTwoMillion.neo_threshold_eventual_team_1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MassGapArchive.M038.NeoYMTwoMillion.neo_threshold_eventual_team_2' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MassGapArchive.M038.NeoYMTwoMillion.neo_threshold_eventual_team_3' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MassGapArchive.M038.NeoYMTwoMillion.neo_threshold_eventual_team_4' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MassGapArchive.M038.NeoYMTwoMillion.neo_eventual_witness_team_7' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MassGapArchive.M039.NeoYMVolumeObstruction.neo_positive_each' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MassGapArchive.M039.NeoYMVolumeObstruction.neo_vanishing_ratio' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MassGapArchive.M039.NeoYMVolumeObstruction.neo_ratio_formula' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MassGapArchive.M040.NeoYMVolumeRetake.neo_positive_each' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGapArchive.M040.NeoYMVolumeRetake.neo_vanishing_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGapArchive.M040.NeoYMVolumeRetake.neo_ratio_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+MassGapArchive.M041.YangMillsPhysicalConductanceTarget.UniformCutEscape.{u_1, u_2, u_3} {I : Type u_1}
+  {X : I → Type u_2} {Cell : I → Type u_3} [(i : I) → MeasurableSpace (X i)] (F : SliceFamily) : Prop
+MassGapArchive.M041.YangMillsPhysicalConductanceTarget.UniformCrossMinorization.{u_1, u_2, u_3} {I : Type u_1}
+  {X : I → Type u_2} {Cell : I → Type u_3} [(i : I) → MeasurableSpace (X i)] (F : SliceFamily) : Prop
+'MassGapArchive.M045.NeoYMSpectralCurriculum.one_mode_eventual_rate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MassGapArchive.M045.NeoYMSpectralCurriculum.one_mode_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGapArchive.M045.NeoYMSpectralCurriculum.finite_power_mixture_rate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MassGapArchive.M045.NeoYMSpectralCurriculum.finite_power_mixture_envelope' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MassGapArchive.M045.NeoYMSpectralCurriculum.finite_power_mixture_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MassGapArchive.M045.NeoYMSpectralCurriculum.finite_energy_covariance_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MassGapArchive.M046.YangMillsGapRoutes.route_kinetic_domination' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MassGapArchive.M046.YangMillsGapRoutes.route_relative_form' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGapArchive.M046.YangMillsGapRoutes.route_vacuum_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGapArchive.M046.YangMillsGapRoutes.route_sector_decomposition' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MassGapArchive.M046.YangMillsGapRoutes.positive_perturbation_can_close_gap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MassGapArchive.M047.YangMillsToyChain.weight_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGapArchive.M047.YangMillsToyChain.edge_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGapArchive.M047.YangMillsToyChain.row_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGapArchive.M047.YangMillsToyChain.chain_with_credit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGapArchive.M047.YangMillsToyChain.uniform_cutoff_form' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGapArchive.M048.YangMillsToyGapCertificate.young_first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGapArchive.M048.YangMillsToyGapCertificate.young_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGapArchive.M048.YangMillsToyGapCertificate.first_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGapArchive.M048.YangMillsToyGapCertificate.second_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGapArchive.M048.YangMillsToyGapCertificate.third_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGapArchive.M048.YangMillsToyGapCertificate.later_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGapArchive.M048.YangMillsToyGapCertificate.vacuum_trial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGapArchive.M048.YangMillsToyGapCertificate.exact_candidate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MassGapArchive.M048.YangMillsToyGapCertificate.candidate_exceeds_three' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MassGapArchive.M049.NeoYMAssemblyInstances.sq_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGapArchive.M049.NeoYMAssemblyInstances.mul_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGapArchive.M049.NeoYMAssemblyInstances.join_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGapArchive.M049.NeoYMAssemblyInstances.neo_assembled_dependency_search' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MassGapArchive.M049.NeoYMAssemblyInstances.neo_assembled_guided_search' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MassGapArchive.M049.NeoYMAssemblyInstances.neo_assembled_rewriting' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MassGapArchive.M049.NeoYMAssemblyInstances.neo_assembled_positivity_search' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MassGapArchive.M049.NeoYMAssemblyInstances.neo_assembled_nonlinear' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MassGapArchive.M049.NeoYMAssemblyInstances.neo_assembled_automation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MassGapArchive.M050.NeoYMJoinInstances.neo_join_nonlinear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGapArchive.M050.NeoYMJoinInstances.neo_join_normalization' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MassGapArchive.M050.NeoYMJoinInstances.neo_join_rewriting' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGapArchive.M050.NeoYMJoinInstances.neo_join_retrieval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGapArchive.M051.NeoYMSpectralFork.neo_ordered_retry_retrieval' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MassGapArchive.M051.NeoYMSpectralFork.neo_square_nonnegative_retrieval' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MassGapArchive.M051.NeoYMSpectralFork.neo_multiply_bound_retrieval' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MassGapArchive.M051.NeoYMSpectralFork.neo_multiply_bound_algebra_retry' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MassGapArchive.M051.NeoYMSpectralFork.neo_weighted_join_retrieval' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MassGapArchive.M052.NeoYMSpectralInstances.neo_eigenvector_action_simplification' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MassGapArchive.M052.NeoYMSpectralInstances.neo_eigenvector_action_automation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MassGapArchive.M052.NeoYMSpectralInstances.neo_unit_eigenvector_simplification' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MassGapArchive.M052.NeoYMSpectralInstances.neo_unit_eigenvector_automation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MassGapArchive.M052.NeoYMSpectralInstances.neo_orthogonal_pair_automation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MassGapArchive.M052.NeoYMSpectralInstances.neo_coordinate_cancel_algebra' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MassGapArchive.M053.NeoYMVerifiedInstances.verified_eigenvector_action' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MassGapArchive.M053.NeoYMVerifiedInstances.verified_unit_eigenvector' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MassGapArchive.M053.NeoYMVerifiedInstances.verified_orthogonal_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MassGapArchive.M053.NeoYMVerifiedInstances.verified_coordinate_cancel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MassGapArchive.M053.NeoYMVerifiedInstances.verified_sorted_spectrum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MassGapArchive.M053.NeoYMVerifiedInstances.sq_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGapArchive.M053.NeoYMVerifiedInstances.mul_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGapArchive.M053.NeoYMVerifiedInstances.join_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGapArchive.M053.NeoYMVerifiedInstances.verified_weighted_upper' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MassGapArchive.M054.YangMillsToyChain.weight_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGapArchive.M054.YangMillsToyChain.edge_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGapArchive.M054.YangMillsToyChain.row_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGapArchive.M054.YangMillsToyChain.chain_with_credit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGapArchive.M054.YangMillsToyChain.uniform_cutoff_form' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGapArchive.M054.YangMillsToySpectralBridge.cancel_coordinate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MassGapArchive.M054.YangMillsToySpectralBridge.coefficient_nonzero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MassGapArchive.M054.YangMillsToySpectralBridge.weighted_upper' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MassGapArchive.M054.YangMillsToySpectralBridge.lower_second_eigenvalue' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MassGapArchive.M054.YangMillsToySpectralBridge.bound_ground_from_trial' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MassGapArchive.M054.YangMillsToySpectralBridge.conditional_finite_gap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MassGapArchive.M054.YangMillsToyComplete.trial_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGapArchive.M054.YangMillsToyComplete.trial_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGapArchive.M054.YangMillsToyComplete.trial_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGapArchive.M054.YangMillsToyComplete.trial_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGapArchive.M054.YangMillsToyComplete.trial_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGapArchive.M054.YangMillsToyComplete.finite_chain_gap_from_spectral_data' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MassGapArchive.M055.YangMillsToySpectralBridge.cancel_coordinate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MassGapArchive.M055.YangMillsToySpectralBridge.coefficient_nonzero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MassGapArchive.M055.YangMillsToySpectralBridge.weighted_upper' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MassGapArchive.M055.YangMillsToySpectralBridge.lower_second_eigenvalue' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MassGapArchive.M055.YangMillsToySpectralBridge.bound_ground_from_trial' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MassGapArchive.M055.YangMillsToySpectralBridge.conditional_finite_gap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MassGapArchive.M057.DualMillion.native_gate_gate_0_20000001' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGapArchive.M057.DualMillion.native_gate_gate_0_20050000' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGapArchive.M057.DualMillion.native_gate_gate_1_20050001' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGapArchive.M057.DualMillion.native_gate_gate_1_20100000' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGapArchive.M057.DualMillion.native_gate_gate_2_20100001' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGapArchive.M057.DualMillion.native_gate_gate_2_20150000' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGapArchive.M057.DualMillion.native_gate_gate_3_20150001' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGapArchive.M057.DualMillion.native_gate_gate_3_20200000' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGapArchive.M057.DualMillion.native_gate_gate_4_20200001' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGapArchive.M057.DualMillion.native_gate_gate_4_20250000' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGapArchive.M057.DualMillion.native_gate_gate_5_20250001' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGapArchive.M057.DualMillion.native_gate_gate_5_20300000' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGapArchive.M057.DualMillion.native_gate_gate_6_20300001' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGapArchive.M057.DualMillion.native_gate_gate_6_20350000' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGapArchive.M057.DualMillion.native_gate_gate_7_20350001' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGapArchive.M057.DualMillion.native_gate_gate_7_20400000' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGapArchive.M057.DualMillion.native_gate_gate_8_20400001' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGapArchive.M057.DualMillion.native_gate_gate_8_20450000' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGapArchive.M057.DualMillion.native_gate_gate_9_20450001' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGapArchive.M057.DualMillion.native_gate_gate_9_20500000' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGapArchive.M057.DualMillion.native_gate_gate_10_20500001' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MassGapArchive.M057.DualMillion.native_gate_gate_10_20550000' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MassGapArchive.M057.DualMillion.native_gate_gate_11_20550001' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MassGapArchive.M057.DualMillion.native_gate_gate_11_20600000' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MassGapArchive.M057.DualMillion.native_gate_gate_12_20600001' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MassGapArchive.M057.DualMillion.native_gate_gate_12_20650000' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MassGapArchive.M057.DualMillion.native_gate_gate_13_20650001' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MassGapArchive.M057.DualMillion.native_gate_gate_13_20700000' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MassGapArchive.M057.DualMillion.native_gate_gate_14_20700001' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MassGapArchive.M057.DualMillion.native_gate_gate_14_20750000' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MassGapArchive.M057.DualMillion.native_gate_gate_15_20750001' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MassGapArchive.M057.DualMillion.native_gate_gate_15_20800000' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MassGapArchive.M057.DualMillion.native_gate_gate_16_20800001' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MassGapArchive.M057.DualMillion.native_gate_gate_16_20850000' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MassGapArchive.M057.DualMillion.native_gate_gate_17_20850001' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MassGapArchive.M057.DualMillion.native_gate_gate_17_20900000' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MassGapArchive.M057.DualMillion.native_gate_gate_18_20900001' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MassGapArchive.M057.DualMillion.native_gate_gate_18_20950000' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MassGapArchive.M057.DualMillion.native_gate_gate_19_20950001' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MassGapArchive.M057.DualMillion.native_gate_gate_19_21000000' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MassGapArchive.TransferLinked.YMTransfer.finite_mediator_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MassGapArchive.TransferLinked.YMTransfer.r2_energy_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGapArchive.M061.YMTransfer.Influence.likelihood_envelope' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MassGapArchive.M061.YMTransfer.Influence.likelihood_ratio_tv_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MassGapArchive.M061.YMTransfer.Influence.block_weighted_elimination' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MassGapArchive.M061.YMTransfer.Influence.two_projection_variance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MassGapArchive.M061.YMTransfer.Influence.min_sq_le_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGapArchive.M062.YMTransfer.Decomposition.triple_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGapArchive.M062.YMTransfer.Decomposition.coarse_bridge_from_edges' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MassGapArchive.M062.YMTransfer.Decomposition.partition_coarse_bridge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MassGapArchive.M062.YMTransfer.Decomposition.decomposition_gap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MassGapArchive.M063.YMTransfer.Training.reciprocal_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGapArchive.M063.YMTransfer.Training.restricted_mass_floor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MassGapArchive.M063.YMTransfer.Training.zero_loading' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGapArchive.M063.YMTransfer.Training.ratio_payload_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGapArchive.M063.YMTransfer.Training.edge_weight_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGapArchive.M063.YMTransfer.Training.weighted_midpoint_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MassGapArchive.TransferLinked.YMTransfer.overlap_mediator_exists' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MassGapArchive.TransferLinked.YMTransfer.finite_overlap_comparison' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MassGapArchive.SU2MatrixBridge.su2_norm_source' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGapArchive.SU2MatrixBridge.su2_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGapArchive.SU2MatrixBridge.M05_basis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGapArchive.SU2MatrixBridge.M06_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGapArchive.SU2MatrixBridge.M00_candidate_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGapArchive.SU2MatrixBridge.held_i_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGapArchive.SU2MatrixBridge.held_j_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGapArchive.SU2MatrixBridge.held_ij' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGapArchive.SU2MatrixBridge.held_ji' depends on axioms: [propext, Classical.choice, Quot.sound]
+ALL ARCHIVE THEOREMS AXIOM AUDITED: 494
+MassGapArchive.ConstructedDomain.RawLink (k : Fin 3 → ℕ) : Type
+MassGapArchive.ConstructedDomain.plaquette (k : Fin 3 → ℕ) (x : Origin k) (d e : Direction) :
+  d ≠ e → List (RawLink k × Bool)
+'MassGapArchive.ConstructedDomain.period_ge_four' depends on axioms: [propext]
+'MassGapArchive.ConstructedDomain.period_even' depends on axioms: [propext]
+'MassGapArchive.ConstructedDomain.next_temporal_time' depends on axioms: [propext]
+'MassGapArchive.ConstructedDomain.next_spatial_time' depends on axioms: [propext]
+'MassGapArchive.ConstructedDomain.spatialNext_other' depends on axioms: [propext]
+'MassGapArchive.ConstructedDomain.spatialNext_at_value' depends on axioms: [propext]
+'MassGapArchive.ConstructedDomain.spatialNext_commute' depends on axioms: [propext, Quot.sound]
+'MassGapArchive.ConstructedDomain.next_mixed_commute' depends on axioms: [propext]
+'MassGapArchive.ConstructedDomain.next_distinct_commute' depends on axioms: [propext, Quot.sound]
+'MassGapArchive.ConstructedDomain.plaquette_closed' depends on axioms: [propext, Quot.sound]
+'MassGapArchive.ConstructedDomain.outgoing_direction_distinct' depends on axioms: [propext]
+'MassGapArchive.ConstructedDomain.contains_first_iff' depends on axioms: [propext]
+'MassGapArchive.ConstructedDomain.contains_second_iff' depends on axioms: [propext]
+'MassGapArchive.ConstructedDomain.next_spatial_other_coordinate' depends on axioms: [propext]
+'MassGapArchive.ConstructedDomain.next_non_temporal_time' depends on axioms: [propext]
+'MassGapArchive.ConstructedDomain.raw_four_distinct_given_steps' depends on axioms: [propext]
+'MassGapArchive.ConstructedDomain.contains_direction' depends on axioms: [propext]
+'MassGapArchive.ConstructedDomain.moved_same_time' depends on axioms: [propext]
+'MassGapArchive.ConstructedDomain.moved_same_coordinate' depends on axioms: [propext]
+'MassGapArchive.ConstructedDomain.anchor_unique_distinct_direction' depends on axioms: [propext, Quot.sound]
+'MassGapArchive.ConstructedDomain.directionRank_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGapArchive.ConstructedDomain.pair_match' depends on axioms: [propext]
+'MassGapArchive.ConstructedDomain.canonical_shared_distinct_direction_unique' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MassGapArchive.ConstructedDomain.contains_swap_iff' depends on axioms: [propext]
+'MassGapArchive.ConstructedDomain.spatial_next_no_fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGapArchive.ConstructedDomain.next_no_fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGapArchive.ConstructedDomain.raw_four_distinct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGapArchive.ConstructedDomain.canonical_order_either' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGapArchive.ConstructedDomain.spatial_two_step_no_fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGapArchive.ConstructedDomain.next_distinct_no_two_return' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MassGapArchive.ConstructedDomain.next_temporal_twice_nonfixed' depends on axioms: [propext]
+'MassGapArchive.ConstructedDomain.next_two_step_no_return' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGapArchive.ConstructedDomain.same_direction_distinct_anchor' does not depend on any axioms
+'MassGapArchive.ConstructedDomain.two_choice_distinct_pair' does not depend on any axioms
+'MassGapArchive.ConstructedDomain.first_axis_opposite_anchors' depends on axioms: [propext]
+'MassGapArchive.ConstructedDomain.second_axis_opposite_anchors' depends on axioms: [propext]
+'MassGapArchive.ConstructedDomain.canonical_opposite_anchor_extraction' depends on axioms: [propext]
+'MassGapArchive.ConstructedDomain.spatial_next_own_coordinate_nonfixed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MassGapArchive.ConstructedDomain.next_temporal_ne_spatial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGapArchive.ConstructedDomain.next_spatial_ne_of_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGapArchive.ConstructedDomain.next_direction_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGapArchive.ConstructedDomain.opposite_same_orientation_unique' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MassGapArchive.ConstructedDomain.opposite_reversed_orientation_impossible' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MassGapArchive.ConstructedDomain.opposite_anchor_pair_unique' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MassGapArchive.ConstructedDomain.canonical_shared_same_direction_unique' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MassGapArchive.ConstructedDomain.canonical_shared_raw_link_unique' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AxiomWilsonStationaryCandidate.su2_subset_unit_box' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomWilsonStationaryCandidate.su2_set_compact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomWilsonStationaryCandidate.det_one_preimage_closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomWilsonStationaryCandidate.det_mker_eq_preimage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private._stdin.0.AxiomWilsonStationaryCandidate.su2_ambient_unitary_closed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AxiomWilsonStationaryCandidate.su2_set_closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomWilsonStationaryCandidate.su2_entry_norm_le_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomWilsonStationaryCandidate.su2_unit_box_compact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomWilsonStationaryCandidate.su2_subset_unit_box' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomWilsonStationaryCandidate.su2_set_compact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomWilsonStationaryCandidate.su2_compactSpace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomWilsonStationaryCandidate.su2_continuous_star' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomWilsonStationaryCandidate.su2_continuous_inv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomWilsonStationaryCandidate.su2_topological_group' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomWilsonStationaryCandidate.Omega' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomWilsonStationaryCandidate.su2_trace_defect_bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGapArchive.ConstructedDomain.finiteTimePeriod' depends on axioms: [propext]
+'MassGapArchive.ConstructedDomain.FiniteRawLink' depends on axioms: [propext]
+'MassGapArchive.ConstructedDomain.finiteDirectionToRaw' does not depend on any axioms
+'MassGapArchive.ConstructedDomain.finiteTimeNext' depends on axioms: [propext]
+'MassGapArchive.ConstructedDomain.finiteNext' depends on axioms: [propext]
+'MassGapArchive.ConstructedDomain.finitePlaquette' depends on axioms: [propext]
+'MassGapArchive.ConstructedDomain.finitePlaquetteHolonomy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGapArchive.ConstructedDomain.finiteDirectionRank' does not depend on any axioms
+'MassGapArchive.ConstructedDomain.finitePlaquetteDefect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGapArchive.ConstructedDomain.finiteWilsonAction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGapArchive.ConstructedDomain.finitePlaquetteHolonomy_continuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MassGapArchive.ConstructedDomain.finitePlaquetteDefect_continuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MassGapArchive.ConstructedDomain.finiteWilsonAction_continuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MassGapArchive.ConstructedDomain.finiteWilsonWeight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGapArchive.ConstructedDomain.finiteWilsonWeight_continuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MassGapArchive.ConstructedDomain.finiteWilsonWeight_measurable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MassGapArchive.ConstructedDomain.finiteWilsonWeight_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGapArchive.ConstructedDomain.finiteWilsonWeight_lt_top' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGapArchive.ConstructedDomain.finitePlaquetteDefect_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MassGapArchive.ConstructedDomain.finiteWilsonAction_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGapArchive.ConstructedDomain.finiteWilsonWeight_le_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomWilsonStationaryCandidate.su2NormalizedHaar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomWilsonStationaryCandidate.su2NormalizedHaar_univ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomWilsonStationaryCandidate.finiteProductHaar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomWilsonStationaryCandidate.finiteProductHaar_univ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomWilsonStationaryCandidate.finiteWilsonZ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomWilsonStationaryCandidate.finiteWilsonZ_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomWilsonStationaryCandidate.finiteWilsonZ_le_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomWilsonStationaryCandidate.finiteWilsonZ_lt_top' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomWilsonStationaryCandidate.finiteWilsonMeasure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomWilsonStationaryCandidate.finiteWilsonMeasure_univ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomWilsonStationaryCandidate.finiteWilsonMeasure_probability' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AxiomWilsonStationaryCandidate.finiteWilsonAction_le_two_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AxiomWilsonStationaryCandidate.finiteWilsonWeightFloor_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomWilsonStationaryCandidate.finiteWilsonWeight_ge_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomWilsonStationaryCandidate.finiteWilsonZ_ge_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomWilsonStationaryCandidate.finiteWilsonMeasure_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomWilsonStationaryCandidate.finiteWilsonMeasure_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomWilsonStationaryCandidate.finiteSU2C01_verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomWilsonStationaryCandidate.finiteNext_distinct_commute' depends on axioms: [propext, Quot.sound]
+'AxiomWilsonStationaryCandidate.finitePlaquetteHolonomy_gauge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AxiomWilsonStationaryCandidate.finitePlaquetteDefect_gauge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomWilsonStationaryCandidate.finiteWilsonAction_gauge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomWilsonStationaryCandidate.finiteWilsonWeight_gauge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomWilsonStationaryCandidate.su2NormalizedHaar_right_map_univ' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AxiomWilsonStationaryCandidate.su2NormalizedHaar_right_invariant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AxiomWilsonStationaryCandidate.finiteProductHaar_gauge_preserving' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AxiomWilsonStationaryCandidate.finiteWilsonMeasure_gauge_preserving' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AxiomWilsonStationaryCandidate.finiteSU2C02_verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomWilsonStationaryCandidate.finiteSU2BindFirstTwo_c01' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomWilsonStationaryCandidate.finiteSU2BindFirstTwo_c02' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGapArchive.ConstructedDomain.finiteTimeReflectLink_involutive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MassGapArchive.ConstructedDomain.finiteTimeReflectLink_reverse_next' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MassGapArchive.ConstructedDomain.finiteTimeNext_val_cases' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGapArchive.ConstructedDomain.finiteTimeReflectSite_val' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGapArchive.ConstructedDomain.finiteTimeReflectSite_involutive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MassGapArchive.ConstructedDomain.finiteTimeReflectSite_reverse_next' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MassGapArchive.ConstructedDomain.finiteReflectRawLink_involutive' depends on axioms: [propext]
+'MassGapArchive.ConstructedDomain.finiteReflectSignedLink_source' depends on axioms: [propext]
+'MassGapArchive.ConstructedDomain.finiteReflectSignedLink_target' depends on axioms: [propext]
+'MassGapArchive.ConstructedDomain.finiteSiteRawReflection_involutive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MassGapArchive.ConstructedDomain.finiteLinkRawReflection_involutive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ALL ARCHIVE THEOREMS AXIOM AUDITED: 702

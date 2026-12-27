@@ -8087,4 +8087,70 @@ theorem finiteTimeReflectLink_reverse_next (t : Nat) (x : FiniteTime t) :
 #print axioms finiteTimeReflectSite_reverse_next
 end MassGapArchive.ConstructedDomain
 
+
+/-! FIN-C03.RP02a Native raw oriented-link geometry only. No plaquette/action or measure reflection, and no positivity conclusion. -/
+namespace MassGapArchive.ConstructedDomain
+/-- Reflect time, preserving the spatial coordinate of a finite vertex. -/
+def finiteReflectOrigin (k : Fin 3 → Nat) (t : Nat) (r : FiniteTime t → FiniteTime t)
+    (x : FiniteOrigin k t) : FiniteOrigin k t := (r x.1, x.2)
+/-- Raw positively oriented representative after reflection. A temporal edge
+    has its reflected base at the original reflected endpoint, not its start. -/
+def finiteReflectRawLink (k : Fin 3 → Nat) (t : Nat) (r : FiniteTime t → FiniteTime t)
+    (l : FiniteRawLink k t) : FiniteRawLink k t :=
+  match l.2 with
+  | .inl i => (finiteReflectOrigin k t r l.1, .inl i)
+  | .inr v => (finiteReflectOrigin k t r (finiteNext k t l.1 (.inr v)), .inr v)
+theorem finiteReflectRawLink_involutive (k : Fin 3 → Nat) (t : Nat)
+    (r : FiniteTime t → FiniteTime t) (hr : Function.Involutive r)
+    (hrev : ∀ x, finiteTimeNext t (r (finiteTimeNext t x)) = r x) :
+    Function.Involutive (finiteReflectRawLink k t r) := by
+  intro l
+  rcases l with ⟨⟨j, x⟩, d⟩
+  cases d with
+  | inl i => simp [finiteReflectRawLink, finiteReflectOrigin, hr j]
+  | inr v => simp [finiteReflectRawLink, finiteReflectOrigin, finiteNext, hrev j, hr j]
+abbrev FiniteSignedLink (k : Fin 3 → Nat) (t : Nat) := FiniteRawLink k t × Bool
+def finiteSignedSource (k : Fin 3 → Nat) (t : Nat) (l : FiniteSignedLink k t) : FiniteOrigin k t :=
+  if l.2 then l.1.1 else finiteNext k t l.1.1 l.1.2
+def finiteSignedTarget (k : Fin 3 → Nat) (t : Nat) (l : FiniteSignedLink k t) : FiniteOrigin k t :=
+  if l.2 then finiteNext k t l.1.1 l.1.2 else l.1.1
+/-- Spatial orientation preserved, temporal orientation reversed. -/
+def finiteReflectSignedLink (k : Fin 3 → Nat) (t : Nat)
+    (r : FiniteTime t → FiniteTime t) (l : FiniteSignedLink k t) : FiniteSignedLink k t :=
+  (finiteReflectRawLink k t r l.1, match l.1.2 with
+    | .inl _ => l.2
+    | .inr _ => !l.2)
+theorem finiteReflectSignedLink_source (k : Fin 3 → Nat) (t : Nat)
+    (r : FiniteTime t → FiniteTime t)
+    (hrev : ∀ x, finiteTimeNext t (r (finiteTimeNext t x)) = r x)
+    (l : FiniteSignedLink k t) :
+    finiteSignedSource k t (finiteReflectSignedLink k t r l) =
+      finiteReflectOrigin k t r (finiteSignedSource k t l) := by
+  rcases l with ⟨⟨⟨j, x⟩, d⟩, b⟩
+  cases d <;> cases b <;>
+    simp [finiteSignedSource, finiteReflectSignedLink, finiteReflectRawLink, finiteReflectOrigin, finiteNext, hrev]
+theorem finiteReflectSignedLink_target (k : Fin 3 → Nat) (t : Nat)
+    (r : FiniteTime t → FiniteTime t)
+    (hrev : ∀ x, finiteTimeNext t (r (finiteTimeNext t x)) = r x)
+    (l : FiniteSignedLink k t) :
+    finiteSignedTarget k t (finiteReflectSignedLink k t r l) =
+      finiteReflectOrigin k t r (finiteSignedTarget k t l) := by
+  rcases l with ⟨⟨⟨j, x⟩, d⟩, b⟩
+  cases d <;> cases b <;>
+    simp [finiteSignedTarget, finiteReflectSignedLink, finiteReflectRawLink, finiteReflectOrigin, finiteNext, hrev]
+theorem finiteSiteRawReflection_involutive (k : Fin 3 → Nat) (t : Nat) :
+    Function.Involutive (finiteReflectRawLink k t (finiteTimeReflectSite t)) :=
+  finiteReflectRawLink_involutive k t _ (finiteTimeReflectSite_involutive t)
+    (finiteTimeReflectSite_reverse_next t)
+theorem finiteLinkRawReflection_involutive (k : Fin 3 → Nat) (t : Nat) :
+    Function.Involutive (finiteReflectRawLink k t (finiteTimeReflectLink t)) :=
+  finiteReflectRawLink_involutive k t _ (finiteTimeReflectLink_involutive t)
+    (finiteTimeReflectLink_reverse_next t)
+#print axioms finiteReflectRawLink_involutive
+#print axioms finiteReflectSignedLink_source
+#print axioms finiteReflectSignedLink_target
+#print axioms finiteSiteRawReflection_involutive
+#print axioms finiteLinkRawReflection_involutive
+end MassGapArchive.ConstructedDomain
+
 #massgapAuditAll

@@ -684,9 +684,9 @@
         "ledgerStatus": "I at stated discretization",
         "hasOpenComponent": false,
         "actualFiniteSU2Binding": {
-          "status": "open_native_RP01_only",
+          "status": "open_native_RP01_RP02a_only",
           "node": "FIN-C03",
-          "scope": "Both site/link finite temporal reflection involution and step reversal verified; exact raw reflection and half-support law/positivity unresolved, analytical candidate separate."
+          "scope": "Time site/link and raw oriented-link reflection geometry verified; configuration/action/measure reflection and true positivity remain open."
         }
       },
       {
@@ -3247,32 +3247,32 @@
     }
   },
   "finiteSU2NativeBinding": {
-    "scope": "Complete native root with actual finite dyadic-periodic SU(2) C01 and C02 fixed concrete ledger bindings, plus exact C03 RP01 site/link temporal reflection geometry. C03 reflection positivity itself, C04 transfer, stationary/physical/continuum unresolved.",
-    "baseRootGitBlob": "6e2b509fdb7a2542bc49dd14aea35bed691020da",
-    "rootGitBlob": "113102769a011d09b558b665b66060f3d394c24b",
-    "rootSHA256": "46411d999e72f8fd61d145df4c8becd335efceb0419a7551a8795fdbb2535a47",
-    "rootBytes": 486885,
-    "rootLines": 8091,
+    "scope": "Complete native finite SU2 C01/C02 concrete binding, C03 RP01 actual temporal reflections and RP02a actual raw oriented-link geometry. Reflection positivity, raw configuration/action/measure reflection, later transfer and continuum remain open.",
+    "baseRootGitBlob": "113102769a011d09b558b665b66060f3d394c24b",
+    "rootGitBlob": "5e8753a0ca414c5c3c68ac930df64f824a1d0966",
+    "rootSHA256": "fd3696f27f919ab7ae89da5f03823532cda99ea9b1f1c6f29cada0a640d7daee",
+    "rootBytes": 490803,
+    "rootLines": 8157,
     "nativeLean": "4.37.0-rc2 (arm64-apple-darwin24.6.0)",
     "leanCommit": "97c12b4b3a30da846df0acb6ea9bedffa21428ea",
     "mathlibCommit": "0c200c9b54fe785fbaeea52be8f47c60245788bc",
     "nativeExit": 0,
     "nativeErrors": 0,
     "nativeWarnings": 0,
-    "finalArchiveTheoremsAxiomAudited": 692,
+    "finalArchiveTheoremsAxiomAudited": 702,
     "allowedAxioms": [
       "propext",
       "Classical.choice",
       "Quot.sound"
     ],
     "nativeLog": {
-      "path": "evidence/ym-native-root-finite-su2-c03-rp01/full-native.log",
-      "gitBlob": "2df0fe9d5af712f3254ae275483918d3bddb85be",
-      "sha256": "8cf5fd3bb90f71f3cc1615c91b8f26bc3410a107c303131d1ab3fd2f70e9eacd",
+      "path": "evidence/ym-native-root-finite-su2-c03-rp02a/full-native.log",
+      "gitBlob": "8e53678b4422a1b8f628b636ae50af889d6b0fc1",
+      "sha256": "1da060225228c5f127c30525d04e37ddd02bb381e4c0df569c1d6a3347d32fa7",
       "exitReceipt": 0
     },
-    "newExplicitTheorems": 6,
-    "newDefinitions": 2,
+    "newExplicitTheorems": 5,
+    "newDefinitions": 5,
     "actualPhysicalProofsClosed": 0,
     "nodes": [
       {
@@ -3490,13 +3490,54 @@
         "claim": "Actual adjacent link-plane reflection j→1−j mod N is involutive and reverses step; site/link complete time-coordinate RP01 only."
       },
       {
-        "id": "FIN-C03.RP02",
+        "id": "FIN-C03.RP02a",
+        "status": "native_verified",
+        "deps": [
+          "FIN-C03.RP01"
+        ],
+        "declarations": [
+          "MassGapArchive.ConstructedDomain.finiteReflectRawLink_involutive",
+          "MassGapArchive.ConstructedDomain.finiteReflectSignedLink_source",
+          "MassGapArchive.ConstructedDomain.finiteReflectSignedLink_target",
+          "MassGapArchive.ConstructedDomain.finiteSiteRawReflection_involutive",
+          "MassGapArchive.ConstructedDomain.finiteLinkRawReflection_involutive"
+        ],
+        "claim": "Reflected finite raw positive representative preserves spatial direction and reflects temporal original endpoint; both actual raw permutations involutive, signed source and target identities."
+      },
+      {
+        "id": "FIN-C03.RP02b",
         "status": "open_native_analytic_candidate",
         "deps": [
-          "FIN-C03.RP01",
+          "FIN-C03.RP02a"
+        ],
+        "claim": "Actual gauge-configuration reflection on raw links with temporal inverse, involution, and signed holonomy transform."
+      },
+      {
+        "id": "FIN-C03.RP02c",
+        "status": "blocked_native_analytic_candidate",
+        "deps": [
+          "FIN-C03.RP02b",
           "FIN-C02"
         ],
-        "claim": "Actual raw signed-link reflection, exact holonomy trace reversal, Haar inversion/permutation and action invariance."
+        "claim": "Actual spatial and temporal plaquette holonomy reversal/reindexing and normalized real trace/action invariance."
+      },
+      {
+        "id": "FIN-C03.RP02d",
+        "status": "blocked_native_analytic_candidate",
+        "deps": [
+          "FIN-C03.RP02b",
+          "FIN-C03.RP02c",
+          "FIN-C01"
+        ],
+        "claim": "Actual compact Haar inversion, raw-coordinate permutation, exact Wilson normalized probability reflection invariance."
+      },
+      {
+        "id": "FIN-C03.RP02",
+        "status": "blocked_native_analytic_candidate",
+        "deps": [
+          "FIN-C03.RP02d"
+        ],
+        "claim": "Raw oriented-link geometry RP02a accepted, actual configurations, plaquette trace/action, Haar and invariant Wilson law remain unproved natively."
       },
       {
         "id": "FIN-C03.RP03",
@@ -3672,12 +3713,12 @@
       "nativeLogSHA256": "32a0764b0ff3a64156d8073523091e7296dc08c724675beffa8dbd2812c6011e"
     },
     "priorScopedFailureCandidate": "4ff3e0574718b21f7f031381c9b07588aa074f14",
-    "nextReady": "FIN-C03.RP02",
+    "nextReady": "FIN-C03.RP02b",
     "C03ReflectionCandidate": {
       "source": "def3401bf0d50c02f3704b1e42e7afa8954c9227/evidence/ym-independent-dependency-graphs/FINITE-SU2-REFLECTION-POSITIVITY-C03-CANDIDATE.md",
-      "scope": "Independent analytical candidate pending native proof encoding. Only RP01 time coordinate verified; no actual C03 closure. Link positive observables must exclude two crossing temporal layers; crossing-link raw beta=0 counterexample remains explicit.",
+      "scope": "Only RP01 time and RP02a raw oriented-link geometry accepted after integration, no actual C03 closure. Actual analytic candidate remains unqualified for positivity.",
       "readyNativeMathematical": [
-        "FIN-C03.RP02",
+        "FIN-C03.RP02b",
         "FIN-C03.RP03",
         "FIN-C03.RP05"
       ]
@@ -3749,6 +3790,45 @@
       "sha256": "485704f7a1cc807f9de01f6c2f5c4f2266f5fd727a472adc16293fb863f4a522",
       "finalAuditCount": 672,
       "nativeLogSHA256": "82add60f562a58c5ed28c8b580ef88bc3978bf9dd0bc1e05659f621c2ebeb38c"
+    },
+    "failureDrivenRP02a": {
+      "scope": "Exact previously staged RP02a source on reconnected Mac; no learned routing.",
+      "events": [
+        {
+          "attempt": "prior",
+          "status": "blocked_before_compile",
+          "candidateCommit": "1360722bc312c6af29ff52ec840e9d22cfc0b9db",
+          "isolatedBlob": "e7f8136c9a83bc6f4a2c995100c3d44ce86181f1",
+          "failure": "exec-server transport disconnected; Mac offline, no compiler diagnostic."
+        },
+        {
+          "attempt": "first_actual_compile",
+          "exit": 0,
+          "sourceSHA256": "920baaf7ad10624cfa10abc4790ff1b92c70e22789021f49062025034af328ec",
+          "nativeLogSHA256": "93588e5c7f9a874e1eaa956186a20a4a3d435ec69a4ba82498acc9dd6c589582",
+          "warnings": 0,
+          "errors": 0,
+          "sorryAx": 0,
+          "next": "Complete-root native audit."
+        },
+        {
+          "attempt": "complete_root",
+          "exit": 0,
+          "sourceSHA256": "fd3696f27f919ab7ae89da5f03823532cda99ea9b1f1c6f29cada0a640d7daee",
+          "logSHA256": "1da060225228c5f127c30525d04e37ddd02bb381e4c0df569c1d6a3347d32fa7",
+          "finalArchiveTheoremsAxiomAudited": 702,
+          "warnings": 0,
+          "errors": 0,
+          "sorryAx": 0
+        }
+      ]
+    },
+    "previousRP01Root": {
+      "commit": "efe4d1dd5edea1413ae63dd8483d7cef1254dd28",
+      "gitBlob": "113102769a011d09b558b665b66060f3d394c24b",
+      "sha256": "46411d999e72f8fd61d145df4c8becd335efceb0419a7551a8795fdbb2535a47",
+      "finalAuditCount": 692,
+      "nativeLogSHA256": "8cf5fd3bb90f71f3cc1615c91b8f26bc3410a107c303131d1ab3fd2f70e9eacd"
     }
   }
 }

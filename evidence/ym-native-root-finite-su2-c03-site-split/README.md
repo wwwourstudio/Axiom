@@ -1,0 +1,22 @@
+# Native finite SU(2) site reflection: actual half geometry and action split
+
+Author: Uncle Ted.
+
+Exact owner-directed site-reflection route; no character expansion used. Site reflection `j ↦ −j` fixes spatial edges at j=0,m=N/2 only; temporal edges are assigned by starting slice j<m or j≥m and reflect using the original endpoint with reversed orientation. A mixed plaquette may touch spatial edges in the fixed boundary, but cannot touch both strict interiors. No independence was assumed.
+
+## Native results
+Base complete verified root e8f044bfe0923e42742845202ff4fa66b02fa936, blob c31997c0a4bb5ae52a87317032da67a85763f516 (731 native final theorem audits). New exact additive whole root blob a805c9ca9830568b09b5725554adbb38a4a21e05, 520,465 bytes, 8739 lines, SHA256 b63d15125f5e138108d63d93e9e2ae1ef758fcd56e55b67c944ea393f9b60ccf. Native Lean 4.37.0-rc2 arm64 Apple Darwin commit 97c12b4b3a30da846df0acb6ea9bedffa21428ea, exact Mathlib 0c200c9b54fe785fbaeea52be8f47c60245788bc. Whole file exit 0, zero diagnostics or sorryAx, final global audit **786** (494 previous embedded historical core marker), standard axioms only. 17 explicit new theorems, six definitions, one finite site-side inductive type; audit count also includes automatically generated declarations. Full exact log a07ba2a6733fcfb28e2b4e888564ba650482be05 SHA256 93231580b50d60d5507914c5add0e41d7c6ac30b49434ad412177082b61cc7db.
+
+- Actual finiteSiteLinkSide classifies every raw edge into fixed, positive, negative. The fixed classification is iff spatial edge on slice 0 or midpoint. Actual reflected raw edge swaps interior sides, and fixes each fixed coordinate pointwise.
+- Actual finiteSitePlaquette_supported proves every signed edge of every canonical positive-direction plaquette lies in its assigned side or the fixed spatial boundary. The mixed endpoint bound handles temporal wrap.
+- Define finiteSiteActionPart as exact canonical term sum by the proved side. finiteWilsonAction_site_three_parts is exact sum of the three actual components. finiteSiteActionPart_reflect uses actual anchor bijection and proved normalized trace defects. Hence **finiteWilsonAction_site_split**:
+  `finiteWilsonAction k t u = finiteSiteActionPart k t u .fixed + finiteSiteActionPart k t u .positive + finiteSiteActionPart k t (finiteReflectConfiguration k t (finiteTimeReflectSite t) u) .positive`.
+- finiteSiteActionPart_supported proves the actual functional component only depends on its named side and shared fixed coordinates, not the strict other half.
+
+## Recursive first failures
+Isolated links leaf exit0. Actual endpoint support first failed on omega after simp_all lost the disjunctive endpoint constraint, line 539:47 and negative case 543:47. Split into exact fixed endpoint vs interior inequalities and temporal wrap cases; parent support passed. Actual three-part action sum passed; first reflected action candidate failed partial application of already-accepted mixed anchor involution due indentation at lines 622:13 / 623:6. Corrected the continuation only and rechecked dependent reflection, split and support. Exit0. Full root native gate after isolated proofs. Exact source/log hashes and first diagnostics in YangMillsDependencies.json; logs retained.
+
+## Next actual open leaf
+RP02d: actual normalized compact SU2 Haar inversion (right Haar already verified, transform to left invariant and total mass via pinned Mathlib), actual involutive raw-coordinate permutation and selective temporal inversion via product measure, normalized Wilson law preservation with existing invariant Boltzmann weight. Then actual product Haar reindexing into three factors by `measurePreserving_piEquivPiSubtypeProd` twice with precise subtype partitions. Only then actual split density yields the conditional square for bounded measurable F and finite site reflection positivity (RP04.site.square). Link crossing reflection proof remains separate. No C03 closure, no transfer operator C04, infinite-volume or continuum limit, no C12 uniform mass gap. The ten inactive modules remain untouched.
+
+Native proof route manually constructed from exact verified source/diagnostics and owner direction; no qualified learned semantic Dojo graph generation. The separate pinned MLX typed note selector replay and root's independently reported 32,764 synthetic M1 site geometry checks (zero violations) are separate evidence, not proof or learned semantic construction. The exact user notes and independent interpretation are in OWNER-HANDOFF.md.

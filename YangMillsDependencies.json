@@ -3254,32 +3254,32 @@
     }
   },
   "finiteSU2NativeBinding": {
-    "scope": "Concrete finite SU(2) C01/C02 prefix, C03 RP01/RP02a/b and RP02c actual canonical plaquette reanchoring, normalized real trace, finite Wilson action and Boltzmann weight under site reflection (generic reverse-next involution proven). Haar/reflected probability, site half support/action factorization, conditional square, link positivity and physical transfer/gap/continuum unresolved.",
-    "baseRootGitBlob": "d3fed16846a7b86bd40c72bdc8359fa8a3e6e2a4",
-    "rootGitBlob": "c31997c0a4bb5ae52a87317032da67a85763f516",
-    "rootSHA256": "d50dacdc4b4a86d763f2c4c812ec0791ff6497273153c4c82102fa8d9dd98f4b",
-    "rootBytes": 505368,
-    "rootLines": 8422,
+    "scope": "Concrete finite SU(2) C01/C02 prefix, C03 RP01/RP02a/b/c canonical reflected action/weight and RP03.site actual site raw fixed/half partition, canonical support and exact Wilson action split S=S₀+S₊+S₊∘Θ, each component depends only on named half/fixed. Actual reflected Haar/normalized probability, product decomposition/density disintegration and conditional square, link positivity, transfer/gap/continuum unresolved.",
+    "baseRootGitBlob": "c31997c0a4bb5ae52a87317032da67a85763f516",
+    "rootGitBlob": "a805c9ca9830568b09b5725554adbb38a4a21e05",
+    "rootSHA256": "b63d15125f5e138108d63d93e9e2ae1ef758fcd56e55b67c944ea393f9b60ccf",
+    "rootBytes": 520465,
+    "rootLines": 8739,
     "nativeLean": "4.37.0-rc2 (arm64-apple-darwin24.6.0)",
     "leanCommit": "97c12b4b3a30da846df0acb6ea9bedffa21428ea",
     "mathlibCommit": "0c200c9b54fe785fbaeea52be8f47c60245788bc",
     "nativeExit": 0,
     "nativeErrors": 0,
     "nativeWarnings": 0,
-    "finalArchiveTheoremsAxiomAudited": 731,
+    "finalArchiveTheoremsAxiomAudited": 786,
     "allowedAxioms": [
       "propext",
       "Classical.choice",
       "Quot.sound"
     ],
     "nativeLog": {
-      "path": "evidence/ym-native-root-finite-su2-c03-rp02c/full-native.log",
-      "gitBlob": "19f7fe137e4e145cde1d7c70f663ce77a6f8e297",
-      "sha256": "5bafa0f75161aecec1338cc51c017e55ba98db4c2f55a5b77e69706332e06cee",
+      "path": "evidence/ym-native-root-finite-su2-c03-site-split/full-native.log",
+      "gitBlob": "a07ba2a6733fcfb28e2b4e888564ba650482be05",
+      "sha256": "93231580b50d60d5507914c5add0e41d7c6ac30b49434ad412177082b61cc7db",
       "exitReceipt": 0
     },
-    "newExplicitTheorems": 13,
-    "newDefinitions": 0,
+    "newExplicitTheorems": 17,
+    "newDefinitions": 6,
     "actualPhysicalProofsClosed": 0,
     "nodes": [
       {
@@ -3612,21 +3612,53 @@
       },
       {
         "id": "FIN-C03.RP03.site.links",
-        "status": "open_native_analytic_candidate",
+        "status": "native_verified",
         "deps": [
           "FIN-C03.RP01",
           "FIN-C03.RP02a"
         ],
-        "claim": "Actual site θ0 fixed spatial slices 0,N/2, positive/negative raw link partition, temporal j=0..m−1, disjoint interiors and exact reflected half."
+        "claim": "Actual site θ0 fixed spatial slices j=0,N/2, positive/negative raw-link partition with temporal start j<m or ≥m, exact reflection of sides and pointwise fixed coordinates.",
+        "declarations": [
+          "MassGapArchive.ConstructedDomain.finiteTimePeriod_eq_two_half",
+          "MassGapArchive.ConstructedDomain.finiteSiteHalfPeriod_pos",
+          "MassGapArchive.ConstructedDomain.finiteSiteLinkSide_fixed_iff",
+          "MassGapArchive.ConstructedDomain.finiteSiteLinkSide_reflect",
+          "MassGapArchive.ConstructedDomain.finiteSiteRawLink_fixed_of_side"
+        ]
       },
       {
-        "id": "FIN-C03.RP03.site.action",
-        "status": "blocked_native_analytic_candidate",
+        "id": "FIN-C03.RP03.site.support",
+        "status": "native_verified",
         "deps": [
           "FIN-C03.RP03.site.links",
           "FIN-C03.RP02c"
         ],
-        "claim": "Actual support partition and S=S0+S+ + S+∘θ0, no crossing plaquette outside half."
+        "claim": "Actual canonical mixed plaquette endpoints lie in its temporal half or shared fixed spatial slices; every signed raw edge of every canonical plaquette lies in assigned side or fixed. Reflected anchor swaps side.",
+        "declarations": [
+          "MassGapArchive.ConstructedDomain.finiteSitePlaquetteAnchor_reflectSide",
+          "MassGapArchive.ConstructedDomain.finiteTimeNext_site_pos_upper",
+          "MassGapArchive.ConstructedDomain.finiteTimeNext_site_neg_endpoint",
+          "MassGapArchive.ConstructedDomain.finiteSiteSpatialEndpoint_side",
+          "MassGapArchive.ConstructedDomain.finiteSitePlaquette_supported"
+        ]
+      },
+      {
+        "id": "FIN-C03.RP03.site.action",
+        "status": "native_verified",
+        "deps": [
+          "FIN-C03.RP03.site.support",
+          "FIN-C03.RP02c"
+        ],
+        "claim": "Exact finiteWilsonAction decomposes as S0 + Spositive + Spositive∘actual site reflection; each actual action component depends only on its named side and fixed raw links. No density independence assumption.",
+        "declarations": [
+          "MassGapArchive.ConstructedDomain.finiteSitePlaquetteAnchor_involutive",
+          "MassGapArchive.ConstructedDomain.finitePlaquetteDefect_site_reanchor",
+          "MassGapArchive.ConstructedDomain.finiteWilsonAction_site_three_parts",
+          "MassGapArchive.ConstructedDomain.finiteSiteActionPart_reflect",
+          "MassGapArchive.ConstructedDomain.finiteWilsonAction_site_split",
+          "MassGapArchive.ConstructedDomain.finitePlaquetteDefect_congr_raw",
+          "MassGapArchive.ConstructedDomain.finiteSiteActionPart_supported"
+        ]
       },
       {
         "id": "FIN-C03.RP03.site.haar",
@@ -3646,6 +3678,16 @@
           "FIN-C03.RP01"
         ],
         "claim": "Reindex actual finite raw product Haar into spatial slices and temporal marked layers; exact Wilson density bond product."
+      },
+      {
+        "id": "FIN-C03.RP04.site.square",
+        "status": "blocked_native_analytic_candidate",
+        "deps": [
+          "FIN-C03.RP03.site.action",
+          "FIN-C03.RP03.site.haar",
+          "FIN-C03.RP02d"
+        ],
+        "claim": "Actual site conditional Fubini square for bounded measurable complex positive-half F under actual finite Wilson measure: integrate fixed coordinates and mirrored independent half conditional integrals after split density; positivity follows only after proof."
       },
       {
         "id": "FIN-C03.RP04",
@@ -3812,12 +3854,11 @@
       "nativeLogSHA256": "32a0764b0ff3a64156d8073523091e7296dc08c724675beffa8dbd2812c6011e"
     },
     "priorScopedFailureCandidate": "4ff3e0574718b21f7f031381c9b07588aa074f14",
-    "nextReady": "FIN-C03.RP03.site.links",
+    "nextReady": "FIN-C03.RP02d",
     "C03ReflectionCandidate": {
       "source": "def3401bf0d50c02f3704b1e42e7afa8954c9227/evidence/ym-independent-dependency-graphs/FINITE-SU2-REFLECTION-POSITIVITY-C03-CANDIDATE.md",
-      "scope": "RP01/RP02a/b/c verified. Site half-support/action split, reflected Haar law and conditional square open. Manual owner site-first route; no eligible trained Dojo action.",
+      "scope": "Actual RP01/RP02a/b/c and site-specific RP03.links/support/action verified: S=S0+S+ + S+∘Θ and exact half support. Actual Haar inversion/preserving reflection and split coordinates/conditional square remain open; site first by owner, no qualified learned Dojo action.",
       "readyNativeMathematical": [
-        "FIN-C03.RP03.site.links",
         "FIN-C03.RP02d",
         "FIN-C03.RP03",
         "FIN-C03.RP05"
@@ -4190,6 +4231,75 @@
           "next": "FIN-C03.RP03.site.links"
         }
       ]
+    },
+    "previousRP02cRoot": {
+      "commit": "e8f044bfe0923e42742845202ff4fa66b02fa936",
+      "gitBlob": "c31997c0a4bb5ae52a87317032da67a85763f516",
+      "sha256": "d50dacdc4b4a86d763f2c4c812ec0791ff6497273153c4c82102fa8d9dd98f4b",
+      "finalAuditCount": 731,
+      "nativeLogSHA256": "5bafa0f75161aecec1338cc51c017e55ba98db4c2f55a5b77e69706332e06cee"
+    },
+    "failureDrivenRP03Site": {
+      "scope": "Manual owner-directed site first mathematical route; native compiler not GPU theorem or learned model selection. First diagnostic checkpointed and smallest child corrected.",
+      "events": [
+        {
+          "node": "FIN-C03.RP03.site.links",
+          "attempt": 1,
+          "exit": 0,
+          "sourceSHA256": "be20452824c9ac40ad441f11c0ef345a55064a1204cc4ccb2d5236637ffcdf2e",
+          "logSHA256": "caba731abe484778c482811917d1cdcd8fc19a2faa73c0fb85f85c039d662aec",
+          "warnings": "Unused simp/tactic warnings removed in support2b"
+        },
+        {
+          "node": "FIN-C03.RP03.site.support",
+          "attempt": 1,
+          "exit": 1,
+          "sourceSHA256": "3e85e9dcef5ec9bd084ae6665768de21575a4b8654529efe37c3233f622b69a9",
+          "logSHA256": "94dfd942bab11b3c7602f05272ce3bb8491591bbb6d0b112576cea60bbcc85a1",
+          "firstError": "C03RP03SiteSupport2.lean:539:47 omega could not prove goal after simp_all eliminated the explicit mixed endpoint bound case; corresponding negative branch at 543:47.",
+          "repair": "Explicit fixed vs nonfixed disjunction, midpoint inequality and positive-wrap/negative-zero endpoint case; no changed statement."
+        },
+        {
+          "node": "FIN-C03.RP03.site.support",
+          "attempt": 2,
+          "exit": 0,
+          "sourceSHA256": "63073da11c33d44857952285d7709b5f578af5d0876c2a309d0bb5fe71a5b722",
+          "logSHA256": "e62a3f3029d0fecbff89c81cae4ec24b8a173a67f5baf0f964fcbe9ba1b8ba9a"
+        },
+        {
+          "node": "FIN-C03.RP03.site.action",
+          "attempt": 1,
+          "exit": 1,
+          "sourceSHA256": "6ff26994237ca449c4b925478add0e30154dddc9df01b01edcd1bd51e14b4c64",
+          "logSHA256": "5143e136d8a4b4c676515574c8cc0c10d27f027b2fc2ff0f36fa7631d07f02ad",
+          "firstError": "C03RP03SiteAction3.lean:622:13 Type mismatch partial application of already-proved finiteReflectMixedAnchor_involutive, 623:6 unexpected token '(' due indentation.",
+          "repair": "Indent exact mixed-anchor application on one line; all other math unchanged; site_three_parts accepted independently then parent recheck."
+        },
+        {
+          "node": "FIN-C03.RP03.site.action",
+          "attempt": 2,
+          "exit": 0,
+          "sourceSHA256": "a0d2e34e3460828c5b3105bf333066dd9f07fc28e5820d7556aa4836d9c79254",
+          "logSHA256": "294ac26c6c624d3cd2b73904c22e2f8291dda213d6b2f2099ffef559f76e4f5f"
+        },
+        {
+          "node": "FIN-C03.RP03.site.action",
+          "attempt": "complete_root",
+          "exit": 0,
+          "sourceSHA256": "b63d15125f5e138108d63d93e9e2ae1ef758fcd56e55b67c944ea393f9b60ccf",
+          "logSHA256": "93231580b50d60d5507914c5add0e41d7c6ac30b49434ad412177082b61cc7db",
+          "finalArchiveTheoremsAxiomAudited": 786,
+          "warnings": 0,
+          "errors": 0,
+          "sorryAx": 0,
+          "next": "FIN-C03.RP02d"
+        }
+      ]
+    },
+    "newInductiveTypes": 1,
+    "ownerHandoff": {
+      "path": "evidence/ym-native-root-finite-su2-c03-site-split/OWNER-HANDOFF.md",
+      "scope": "Owner's exact two typed chat notes and independently corrected interpretation. Graph assembled manually from native source/checker evidence; not learned semantic generation."
     }
   }
 }

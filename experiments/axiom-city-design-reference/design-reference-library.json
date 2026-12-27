@@ -1,0 +1,499 @@
+{
+  "schema": "axiom.design-reference-library.v1",
+  "scope": "Original NYC-inspired fictional street library; source-page metadata verified, no image bytes downloaded or analyzed. No model training, asset copies, deployment, or real-world exact recreation.",
+  "status": "Design recipe and training rubric; not validated render or actual Neo/Dojo training",
+  "rights": {
+    "mode": "reference_only",
+    "policy": "Do not harvest image pixels, trace photographs into assets, reproduce signage, trademarked art, recognizable people or license plates. Individual photo licenses do not clear depicted rights. If future reuse, check scope and preserve attribution/license/source/change notice; share-alike derivative review; separate dataset/training review.",
+    "licenseUrls": {
+      "CC BY 4.0": "https://creativecommons.org/licenses/by/4.0/",
+      "CC BY-SA 4.0": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "CC0 1.0": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
+  },
+  "references": [
+    {
+      "id": "road_texture",
+      "source": "https://commons.wikimedia.org/wiki/File:Cracked_Asphalt_Street_Pavement_in_Lower_Manhattan,_New_York_City_(MV-NYC-0009).jpg",
+      "date": "2026-10-20",
+      "credit": "Anastasia Zhuch for Maven Cost Segregation",
+      "license": "CC BY 4.0",
+      "pixels": [
+        6000,
+        4000
+      ],
+      "sourceDescription": "Worn/patched asphalt, fading crossing paint, curb, tree shade",
+      "designRecipe": "Layer independent stochastic crack, old repair, abrasion and shade masks in original material; no photo tracing.",
+      "mode": "reference_only",
+      "requestedCreditLine": "Photo by Maven Cost Segregation",
+      "creditUrl": "https://mavencostseg.com/free-real-estate-photos/#photo-MV-NYC-0009",
+      "licenseReview": "FlickreviewR confirmed 2026-12-01"
+    },
+    {
+      "id": "street_section",
+      "source": "https://commons.wikimedia.org/wiki/File:Quiet_Street_With_Stop_Markings_and_a_Sidewalk_Shed,_Upper_East_Side,_New_York_City_(MV-NYC-0640).jpg",
+      "date": "2026-10-23",
+      "credit": "Anastasia Zhuch for Maven Cost Segregation",
+      "license": "CC BY 4.0",
+      "pixels": [
+        6000,
+        4000
+      ],
+      "sourceDescription": "Stop markings, bike lane, institutional buildings and sidewalk shed",
+      "designRecipe": "Separate traffic paths, pedestrian path, optional temporary scaffolding template.",
+      "mode": "reference_only",
+      "requestedCreditLine": "Photo by Maven Cost Segregation",
+      "creditUrl": "https://mavencostseg.com/free-real-estate-photos/#photo-MV-NYC-0640",
+      "licenseReview": "FlickreviewR confirmed 2026-12-01"
+    },
+    {
+      "id": "mixed_use",
+      "source": "https://commons.wikimedia.org/wiki/File:Streetscapes_-_Brooklyn,_NY_-_Little_Pakistan.jpg",
+      "date": "2024-08-25",
+      "credit": "Bmzuckerman",
+      "license": "CC BY 4.0",
+      "pixels": [
+        2016,
+        1512
+      ],
+      "sourceDescription": "Coney Island Avenue at Foster Street, Brooklyn",
+      "designRecipe": "Varied original storefront rhythms and invented shop signs.",
+      "mode": "reference_only"
+    },
+    {
+      "id": "intersection",
+      "source": "https://commons.wikimedia.org/wiki/File:Fort_Greene_Brooklyn_January_2025_012.jpg",
+      "date": "2025-01-25",
+      "credit": "Kidfly182",
+      "license": "CC BY 4.0",
+      "pixels": [
+        4608,
+        2072
+      ],
+      "sourceDescription": "Fulton Street at South Oxford Street, Brooklyn",
+      "designRecipe": "Neighborhood corner type: separate corner frontage, crosswalk and ramps.",
+      "mode": "reference_only"
+    },
+    {
+      "id": "sidewalk",
+      "source": "https://commons.wikimedia.org/wiki/File:Granite_sidewalk_-_Manhattan,_New_York_City_-_DSC06868.jpg",
+      "date": "2020-02-06",
+      "credit": "Daderot",
+      "license": "CC0 1.0",
+      "pixels": [
+        5215,
+        3287
+      ],
+      "sourceDescription": "Granite sidewalk",
+      "designRecipe": "Create independent slab joint spacing, material contrast and slight variation.",
+      "mode": "reference_only"
+    },
+    {
+      "id": "signal",
+      "source": "https://commons.wikimedia.org/wiki/File:Traffic_light_NYC.jpg",
+      "date": "2026-02-17",
+      "credit": "DrewWilliam",
+      "license": "CC BY 4.0",
+      "pixels": [
+        3456,
+        5184
+      ],
+      "sourceDescription": "Traffic light among Manhattan buildings",
+      "designRecipe": "Model original recognizable traffic signal, mast and walk-signal geometry.",
+      "mode": "reference_only"
+    },
+    {
+      "id": "lamp",
+      "source": "https://commons.wikimedia.org/wiki/File:2024-05-20_11_25_08_LED_street_light_activated_during_daylight_at_East_10th_Street_pedestrian_overpass_over_the_Franklin_Delano_Roosevelt-East_River_Drive_in_Manhattan,_New_York_City,_New_York.jpg",
+      "date": "2024-05-20",
+      "credit": "Famartin",
+      "license": "CC BY-SA 4.0",
+      "pixels": [
+        4032,
+        3024
+      ],
+      "sourceDescription": "LED lamp on E10th Street pedestrian overpass",
+      "designRecipe": "Independent LED fixture shape, localized light pool.",
+      "mode": "reference_only"
+    },
+    {
+      "id": "midtown_night",
+      "source": "https://commons.wikimedia.org/wiki/File:View_East_on_44th_Street_at_Night,_2025.jpg",
+      "date": "2025-10-31",
+      "credit": "Julian Lupyan",
+      "license": "CC0 1.0",
+      "pixels": [
+        3209,
+        2926
+      ],
+      "sourceDescription": "44th Street night view",
+      "designRecipe": "Atmospheric light/dark layering only; explicit nonfree depicted billboards/posters/logos warning, never extract/copy.",
+      "mode": "reference_only"
+    },
+    {
+      "id": "village_night",
+      "source": "https://commons.wikimedia.org/wiki/File:MacDougal_Street_at_night,_New_York_City,_October_2024.jpg",
+      "date": "2024-10-30",
+      "credit": "NevinThompson",
+      "license": "CC BY-SA 4.0",
+      "pixels": [
+        5712,
+        4284
+      ],
+      "sourceDescription": "MacDougal Street at night",
+      "designRecipe": "Original lower-rise nighttime atmosphere with shop-window accents.",
+      "mode": "reference_only"
+    },
+    {
+      "id": "traffic",
+      "source": "https://commons.wikimedia.org/wiki/File:At_New_York_City_2024_093.jpg",
+      "date": "2024-03-02",
+      "credit": "Photograph by Mike Peel (www.mikepeel.net)",
+      "license": "CC BY-SA 4.0",
+      "pixels": [
+        4032,
+        3024
+      ],
+      "sourceDescription": "Traffic congestion outside Grand Central Terminal on East 42nd",
+      "designRecipe": "Model generalized queue spacing and mixed vehicle silhouettes, never infer counts or extract plate details.",
+      "mode": "reference_only"
+    }
+  ],
+  "sourceGeometry": [
+    {
+      "value_m": 3.048,
+      "original": "10 ft",
+      "meaning": "Typical moving vehicle lane",
+      "source": "https://www.nycstreetdesign.info/index.php/geometry/lanes"
+    },
+    {
+      "value_m": [
+        3.3528,
+        3.6576
+      ],
+      "original": "11–12 ft",
+      "meaning": "Bus/truck lane",
+      "source": "https://www.nycstreetdesign.info/index.php/geometry/lanes"
+    },
+    {
+      "value_m": 1.524,
+      "original": "5 ft",
+      "meaning": "Pedestrian access route minimum guideline; many corridors need greater width",
+      "source": "https://www.nycstreetdesign.info/index.php/geometry/accessibility-pedestrian-mobility-plan-pedestrian-access-routes"
+    },
+    {
+      "value_m": 0.4572,
+      "original": "18 in",
+      "meaning": "General street furniture minimum offset from curb",
+      "source": "https://www.nycstreetdesign.info/furniture/clear-path"
+    },
+    {
+      "value_m": 7.62,
+      "original": "25 ft",
+      "meaning": "Sidewalk width threshold above which separate clear paths described",
+      "source": "https://www.nycstreetdesign.info/node/76",
+      "additionalClearPath_m": 2.4384,
+      "additionalOriginal": "8 ft"
+    },
+    {
+      "meaning": "Marked crossings and sidewalk curb ramps are distinct; align ramps with crossings",
+      "source": "https://www.nycstreetdesign.info/node/76"
+    }
+  ],
+  "originalDesign": {
+    "disclaimer": "Authored game-scale targets, not photo-derived or city-wide standards. Fictional geometry, not a geospatial reconstruction.",
+    "units": "m",
+    "axis": {
+      "x": "cross-street from left facade to right facade",
+      "y": "elevation above road",
+      "z": "along-street"
+    },
+    "crossSection": [
+      {
+        "purpose": "left sidewalk",
+        "x": [
+          0,
+          3
+        ],
+        "width": 3
+      },
+      {
+        "purpose": "left parking",
+        "x": [
+          3,
+          5.1
+        ],
+        "width": 2.1
+      },
+      {
+        "purpose": "travel A",
+        "x": [
+          5.1,
+          8.148
+        ],
+        "width": 3.048
+      },
+      {
+        "purpose": "travel B",
+        "x": [
+          8.148,
+          11.196
+        ],
+        "width": 3.048
+      },
+      {
+        "purpose": "right parking",
+        "x": [
+          11.196,
+          13.296
+        ],
+        "width": 2.1
+      },
+      {
+        "purpose": "right sidewalk",
+        "x": [
+          13.296,
+          16.296
+        ],
+        "width": 3
+      }
+    ],
+    "width": 16.296,
+    "curbHeight": 0.15,
+    "clearSidewalkReserve": 1.8,
+    "furnitureBandWidth": 1.2,
+    "furnitureBandNote": "Maintain clear route ≥1.524 m even around props, place props ≥0.4572m from curb; use actual footprint/offset checks. If props don't fit, omit or widen sidewalk. No fixed site or real address.",
+    "facade": {
+      "bayWidth": 4,
+      "groundFloor": 4,
+      "upperFloor": 3.2,
+      "door": [
+        1,
+        2.2
+      ],
+      "upperWindow": [
+        1.3,
+        1.7
+      ],
+      "floorCount": [
+        3,
+        8
+      ],
+      "cornerBayWidth": 4.4,
+      "rule": "vary bay spacing, trims and material while respecting facade boundary, physical floor/collision plane; entries at sidewalk; use empty invented signage"
+    },
+    "camera": {
+      "eyeHeight": 1.65,
+      "horizontalFovDegrees": [
+        70,
+        90
+      ],
+      "pitchDegrees": [
+        -5,
+        5
+      ],
+      "note": "game camera targets, not measured photograph optics"
+    },
+    "traffic": {
+      "rule": "Vehicles follow opposing travel paths with positive clearance, stop at crossings/obstacles, park only inside bays. Avoid static overlap with curb/sidewalk/crossing; use fictional unbranded models. Congestion density is artistic, not sourced traffic counts."
+    },
+    "materials": {
+      "asphalt": {
+        "baseHex": "#303239",
+        "roughness": [
+          0.78,
+          0.98
+        ],
+        "cracks": "sparse fractal noise seams; no photo textures"
+      },
+      "pavement": {
+        "baseHex": "#AAA49A",
+        "roughness": [
+          0.65,
+          0.95
+        ],
+        "joints": "original slab grid and joints"
+      },
+      "brick": {
+        "baseHex": "#865D4D",
+        "roughness": [
+          0.72,
+          0.9
+        ],
+        "pattern": "original staggered brick grid"
+      },
+      "stone": {
+        "baseHex": "#B1A59A",
+        "roughness": [
+          0.65,
+          0.9
+        ]
+      },
+      "glass": {
+        "baseHex": "#647C89",
+        "roughness": [
+          0.08,
+          0.28
+        ],
+        "pattern": "bounded reflections"
+      },
+      "markings": {
+        "baseHex": "#EEEDE3",
+        "roughness": [
+          0.58,
+          0.85
+        ],
+        "wear": "procedural patchiness; crossings remain legible"
+      },
+      "meta": "Palette/roughness are artist starting values, not sampled photo colors."
+    },
+    "lighting": {
+      "day": {
+        "sky": "cool neutral ambient",
+        "sun": "warm-neutral, low-angle test and midday test",
+        "shadows": "soft material/contact shadows"
+      },
+      "night": {
+        "sky": "#101724",
+        "streetLampColor": "#DCEAFF",
+        "shopWindowColor": "#FFD6A0",
+        "emissiveBudget": "local accents only; avoid neon blanket/global bloom",
+        "rule": "readable curbs, crossings and silhouettes; do not copy billboard art or recreate distinctive commercial frontage"
+      },
+      "note": "Author-created lighting palette and controls; no photo-derived illuminance, temperature or exact positions."
+    }
+  },
+  "specialists": [
+    {
+      "role": "Architect Neo",
+      "input": "sourceGeometry and originalDesign cross-section; no photos needed",
+      "atoms": [
+        "exact additive lane/sidewalk widths",
+        "walkable continuous route and object footprints",
+        "modular bay/floor/window/door dimension checks",
+        "crossing and ramp adjacency",
+        "vehicle swept occupancy and safe visibility"
+      ],
+      "output": "Typed metric scene spec, collision bounds, evidence receipts. No image generation or self-approval."
+    },
+    {
+      "role": "Artist Neo",
+      "input": "approved metric scene and sourceDescription/designRecipe notes",
+      "atoms": [
+        "palette material separation",
+        "procedural texture variants by physically distinct surfaces",
+        "day/night readability and natural saturation",
+        "neighborhood-specific frontage variety"
+      ],
+      "output": "Original palette/material recipe and screenshots for review, no copied assets, no dimension changes without architect approval."
+    },
+    {
+      "role": "Dojo reviewer",
+      "input": "combined architect and artist outputs, checker metrics, visual review",
+      "atoms": [
+        "validate all hard dimensional gates",
+        "compare two original material alternatives at same geometry",
+        "log failures, one atom per Neo, don't learn from failed outputs as successes"
+      ],
+      "output": "Typed accepted/rejected notes; only human-approved art decisions advance. This recipe is teacher-supplied; no claim of actual Neo training."
+    }
+  ],
+  "acceptance": {
+    "screenshots": [
+      "day corner eye-level",
+      "day straight block left sidewalk",
+      "night same block same camera",
+      "night neighborhood variation"
+    ],
+    "hardGates": [
+      "All widths and units explicit; no gaps or overlapping intervals; sum equals 16.296m within 0.001m",
+      "Walkable sidewalk continuous ≥1.524m route; fixture bounding boxes stay clear",
+      "Doors/windows fit within storey and frontage; no geometry interpenetration",
+      "Crosswalks connect ramps and route; vehicles and other props do not overlap walking path",
+      "No photo texture/pixel/logotype/identifiable person or vehicle plate reproduction",
+      "Each scene source and original-design estimate distinguishable in manifest"
+    ],
+    "visualRubric": {
+      "scale": "1–5: eye-level viewpoint, relative vehicles/doors/windows/curbs believable",
+      "material": "1–5: asphalt, sidewalk, curb, brick, stone and glass distinguishable without oversaturated color",
+      "composition": "1–5: street depth, foreground detail, varied facades, readable crossings",
+      "night": "1–5: localized lamp and window glow, silhouette/curb readability, no excessive bloom",
+      "variety": "1–5: repeatable modular variation without obvious identical facades",
+      "decision": "Hard gates all pass; recommend ≥4/5 in each visual criterion by independent human reviewer; do not score unrendered scene."
+    }
+  },
+  "techniqueReferences": [
+    {
+      "id": "pcg_block_layout",
+      "source": "https://dev.epicgames.com/documentation/unreal-engine/city-sample-pcg-for-unreal-engine?lang=en-US",
+      "organization": "Epic Games",
+      "takeaway": "Hierarchical subdivision: arterial network, districts, blocks, lot footprints and buildings. Use original seeded geometry rules, not Epic graphs or assets.",
+      "validation": "Same seed produces same layout hash; no parcel overlaps or disconnected required routes.",
+      "mode": "link_only",
+      "rights": "Public documentation for conceptual research; no asset/media/code copied, no permission inferred to train on underlying content."
+    },
+    {
+      "id": "streamed_hlod",
+      "source": "https://dev.epicgames.com/documentation/unreal-engine/world-partition-hierarchical-level-of-detail-in-unreal-engine",
+      "organization": "Epic Games",
+      "takeaway": "Use grid-based streaming of nearby detail and lightweight distant visual proxies; original proxy meshes.",
+      "validation": "Nearby objects retain interactivity; far proxies preserve skyline; compare active meshes, draw calls/frame time and transitions against full-detail baseline.",
+      "mode": "link_only",
+      "rights": "Public documentation for conceptual research; no asset/media/code copied, no permission inferred to train on underlying content."
+    },
+    {
+      "id": "webgpu",
+      "source": "https://threejs.org/manual/pages/webgpurenderer",
+      "organization": "three.js project",
+      "takeaway": "Separate rendering backend from canonical world state. Node-based material authoring, asynchronous initialization and renderer fallback are useful browser patterns.",
+      "validation": "Test initialized backend selection and identical scene state/geometry on both WebGPU and WebGL2; record actual browser frame time, errors, visual parity; no unsupported claim.",
+      "mode": "link_only",
+      "rights": "Public documentation for conceptual research; no asset/media/code copied, no permission inferred to train on underlying content."
+    },
+    {
+      "id": "swept_character",
+      "source": "https://docs.godotengine.org/en/latest/tutorials/physics/using_character_body_2d.html",
+      "organization": "Godot Engine project",
+      "takeaway": "Character movement checks collision through intended displacement and responds via blocking or sliding; same principles in 3D despite 2D examples. Documentation is latest unstable version.",
+      "validation": "Test thin-wall fast movement, corner sliding, curb approach, slopes, no penetration, deterministic fixed-timestep behavior.",
+      "mode": "link_only",
+      "rights": "Public documentation for conceptual research; no asset/media/code copied, no permission inferred to train on underlying content."
+    },
+    {
+      "id": "urban_lighting",
+      "source": "https://dev.epicgames.com/documentation/unreal-engine/city-sample-project-unreal-engine-demonstration?lang=en-US",
+      "organization": "Epic Games",
+      "takeaway": "Urban reference demonstrates dynamic lighting, sky occlusion and exposure management; use original materials and no sample assets.",
+      "validation": "Same route day/night exposure avoids unreadable clipped shadows and saturated highlights; evaluate screenshot pairs.",
+      "mode": "link_only",
+      "rights": "Public documentation for conceptual research; no asset/media/code copied, no permission inferred to train on underlying content."
+    },
+    {
+      "id": "indirect_lighting",
+      "source": "https://dev.epicgames.com/documentation/unreal-engine/lumen-global-illumination-and-reflections-in-unreal-engine",
+      "organization": "Epic Games",
+      "takeaway": "Indirect light includes bounced color and occlusion; original approximation can separate sky, local lamp pools, material reflection and contact shade. Do not call approximated lighting Lumen.",
+      "validation": "Compare matte vs reflective surfaces near contrasting walls and shadowed recesses; assess readable depth and measured performance.",
+      "mode": "link_only",
+      "rights": "Public documentation for conceptual research; no asset/media/code copied, no permission inferred to train on underlying content."
+    },
+    {
+      "id": "postprocess",
+      "source": "https://dev.epicgames.com/documentation/unreal-engine/post-process-effects-in-unreal-engine",
+      "organization": "Epic Games",
+      "takeaway": "Separate exposure, reflections and post-processing from geometry/materials; restrained bloom and tone mapping.",
+      "validation": "Fixed camera/day-night pairs; mark illuminance unmeasured, record measured pixel saturation/exposure histograms and human readability; keep effects removable.",
+      "mode": "link_only",
+      "rights": "Public documentation for conceptual research; no asset/media/code copied, no permission inferred to train on underlying content."
+    },
+    {
+      "id": "world_model_reference",
+      "source": "https://deepmind.google/blog/genie-3-a-new-frontier-for-world-models/",
+      "organization": "Google DeepMind",
+      "takeaway": "Research description of interactive frame generation conditioned on past trajectory and actions. Inspiration for maintaining world-state continuity, not weights, model reuse, or proof that our engine is learned.",
+      "validation": "Leave/reenter a chunk and compare canonical geometry, object IDs, previously changed state and collisions; distinguish deterministic world persistence from learned generative prediction. Genie 4 not verified; no claim.",
+      "mode": "link_only",
+      "rights": "Public documentation for conceptual research; no asset/media/code copied, no permission inferred to train on underlying content."
+    }
+  ]
+}

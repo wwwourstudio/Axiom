@@ -1,0 +1,90 @@
+{
+  "scope": "Actual native read-only stdin verification of selected finite transfer joint continuity; no learned proof synthesis or physical spectral gap claim.",
+  "canonicalBase": "d91affa5f89ef937e1999e234abd966b6a1d9461",
+  "baseRootBlob": "e0422718198030df4549a9fba9ebd257efadba71",
+  "lean": {
+    "version": "4.37.0-rc2",
+    "commit": "97c12b4b3a30da846df0acb6ea9bedffa21428ea",
+    "mathlib": "0c200c9b54fe785fbaeea52be8f47c60245788bc",
+    "context": "C04NeoContinuityAcceptedTwo.olean",
+    "contextSHA256": "20d8babaaf0e6f1bc697a2392345f8c419b5f1622fb284fa623c04d5da15779f",
+    "contextParent": "C04NeoKernelContinuityContext.olean",
+    "contextParentSHA256": "71d6367838f93bb0622088053242a96c4e99219fba2cb44d0cde7850e92693b1"
+  },
+  "selection": {
+    "provenance": "Typed actual Dojo coordinator selected TK.07, after actual first failure split into TK.07a/b/c. It requested each ready leaf after prior exact native receipt. Proof terms use pinned library retrieval and typed context, not novel model-generated mathematical proof.",
+    "nodes": [
+      "TK.07a",
+      "TK.07b",
+      "TK.07c"
+    ]
+  },
+  "attempts": [
+    {
+      "id": "TK.07 initial",
+      "sourceSHA256": "04c311c987c6873411c43ef14b331308821a8ce42a1f1796736bfecc8eb8e232",
+      "source": "import C04NeoContinuityAcceptedTwo\nnamespace AxiomWilsonStationaryCandidate\nopen MeasureTheory TopologicalSpace MassGapArchive.ConstructedDomain\nopen scoped ENNReal ComplexConjugate\nlocal instance : CompactSpace SU2 := su2_compactSpace\nlocal instance : IsTopologicalGroup SU2 := su2_topological_group\nlocal instance : SecondCountableTopology Mat2 :=\n  inferInstanceAs (SecondCountableTopology (Fin 2 → Fin 2 → ℂ))\nlocal instance : SecondCountableTopology SU2 :=\n  Topology.IsInducing.subtypeVal.secondCountableTopology\nnoncomputable section\nlocal instance : MeasurableSpace SU2 := borel SU2\nlocal instance : BorelSpace SU2 := ⟨rfl⟩\nlocal instance : IsProbabilityMeasure su2NormalizedHaar := ⟨su2NormalizedHaar_univ⟩\nlocal instance : Measure.IsMulLeftInvariant su2NormalizedHaar := by\n  unfold su2NormalizedHaar\n  infer_instance\nlocal instance : Measure.IsMulRightInvariant su2NormalizedHaar := su2NormalizedHaar_right_invariant\n\nset_option maxHeartbeats 100000 in\ntheorem transferKernel_joint_continuous (k : Fin 3 → Nat) (β : ℝ) (hβ : 0 ≤ β) :\n    Continuous (fun x : Omega k × Omega k => transferKernel k β x.1 x.2) := by\n  unfold transferKernel\n  refine MeasureTheory.continuous_of_dominated\n    (bound := fun _ : TemporalSlice k => (1 : ℝ))\n    (transferStep_aestronglyMeasurable k β) ?_\n    (transferStep_bound_integrable k) ?_\n  · intro x\n    exact Filter.Eventually.of_forall fun V => by\n      rw [Real.norm_eq_abs,\n        abs_of_nonneg ((transferFloor_pos k β).le.trans (stepWeight_bounds k β hβ x.1 V x.2).1)]\n      exact (stepWeight_bounds k β hβ x.1 V x.2).2\n  · exact Filter.Eventually.of_forall fun V =>\n      (stepWeight_continuous k β).comp\n        ((continuous_id : Continuous (fun x : Omega k × Omega k => x)).prodMk\n          (continuous_const (y := V)))\n#print axioms transferKernel_joint_continuous\nend\nend AxiomWilsonStationaryCandidate\n",
+      "exit": 1,
+      "output": "<stdin>:34:6: error: (deterministic) timeout at `whnf`, maximum number of heartbeats (100000) has been reached\n\nNote: Use `set_option maxHeartbeats <num>` to set the limit.\n\nHint: Additional diagnostic information may be available using the `set_option diagnostics true` command.\n'AxiomWilsonStationaryCandidate.transferKernel_joint_continuous' depends on axioms: [propext,\n sorryAx,\n Classical.choice,\n Quot.sound]\n",
+      "accepted": false
+    },
+    {
+      "id": "TK.07a",
+      "sourceSHA256": "b98df41bf51be1b00eb5d3c70be7d8face9b935d6767006d206683a5847e0589",
+      "source": "import C04NeoContinuityAcceptedTwo\nnamespace AxiomWilsonStationaryCandidate\nopen MeasureTheory TopologicalSpace MassGapArchive.ConstructedDomain\nopen scoped ENNReal ComplexConjugate\nlocal instance : CompactSpace SU2 := su2_compactSpace\nlocal instance : IsTopologicalGroup SU2 := su2_topological_group\nlocal instance : SecondCountableTopology Mat2 :=\n  inferInstanceAs (SecondCountableTopology (Fin 2 → Fin 2 → ℂ))\nlocal instance : SecondCountableTopology SU2 :=\n  Topology.IsInducing.subtypeVal.secondCountableTopology\nnoncomputable section\nlocal instance : MeasurableSpace SU2 := borel SU2\nlocal instance : BorelSpace SU2 := ⟨rfl⟩\nlocal instance : IsProbabilityMeasure su2NormalizedHaar := ⟨su2NormalizedHaar_univ⟩\nlocal instance : Measure.IsMulLeftInvariant su2NormalizedHaar := by\n  unfold su2NormalizedHaar\n  infer_instance\nlocal instance : Measure.IsMulRightInvariant su2NormalizedHaar := su2NormalizedHaar_right_invariant\n\nset_option maxHeartbeats 100000 in\ntheorem transferStep_parameterInsert_continuous (k : Fin 3 → Nat) (V : TemporalSlice k) :\n    Continuous (fun q : Omega k × Omega k => ((q, V) : (Omega k × Omega k) × TemporalSlice k)) :=\n  (continuous_id : Continuous (fun q : Omega k × Omega k => q)).prodMk\n    (continuous_const : Continuous (fun _ : Omega k × Omega k => V))\n#print axioms transferStep_parameterInsert_continuous\nend\nend AxiomWilsonStationaryCandidate\n",
+      "exit": 0,
+      "output": "'AxiomWilsonStationaryCandidate.transferStep_parameterInsert_continuous' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n",
+      "accepted": true
+    },
+    {
+      "id": "TK.07b",
+      "sourceSHA256": "6cdc97820f7682c45e7b896724e0f52df5a5581e552a8d65aa6bb6346dbeeada",
+      "source": "import C04NeoContinuityAcceptedTwo\nnamespace AxiomWilsonStationaryCandidate\nopen MeasureTheory TopologicalSpace MassGapArchive.ConstructedDomain\nopen scoped ENNReal ComplexConjugate\nlocal instance : CompactSpace SU2 := su2_compactSpace\nlocal instance : IsTopologicalGroup SU2 := su2_topological_group\nlocal instance : SecondCountableTopology Mat2 :=\n  inferInstanceAs (SecondCountableTopology (Fin 2 → Fin 2 → ℂ))\nlocal instance : SecondCountableTopology SU2 :=\n  Topology.IsInducing.subtypeVal.secondCountableTopology\nnoncomputable section\nlocal instance : MeasurableSpace SU2 := borel SU2\nlocal instance : BorelSpace SU2 := ⟨rfl⟩\nlocal instance : IsProbabilityMeasure su2NormalizedHaar := ⟨su2NormalizedHaar_univ⟩\nlocal instance : Measure.IsMulLeftInvariant su2NormalizedHaar := by\n  unfold su2NormalizedHaar\n  infer_instance\nlocal instance : Measure.IsMulRightInvariant su2NormalizedHaar := su2NormalizedHaar_right_invariant\n\nset_option maxHeartbeats 100000 in\ntheorem transferStep_pairSection_continuous (k : Fin 3 → Nat) (β : ℝ) (V : TemporalSlice k) :\n    Continuous (fun q : Omega k × Omega k => stepWeight k β q.1 V q.2) := by\n  have hF : Continuous (fun q : (Omega k × Omega k) × TemporalSlice k =>\n      stepWeight k β q.1.1 q.2 q.1.2) := stepWeight_continuous k β\n  have hG : Continuous (fun q : Omega k × Omega k =>\n      ((q, V) : (Omega k × Omega k) × TemporalSlice k)) :=\n    (continuous_id : Continuous (fun q : Omega k × Omega k => q)).prodMk\n      (continuous_const : Continuous (fun _ : Omega k × Omega k => V))\n  exact Continuous.comp' (f := fun q : Omega k × Omega k => (q, V))\n    (g := fun q : (Omega k × Omega k) × TemporalSlice k => stepWeight k β q.1.1 q.2 q.1.2)\n    hF hG\n#print axioms transferStep_pairSection_continuous\nend\nend AxiomWilsonStationaryCandidate\n",
+      "exit": 0,
+      "output": "'AxiomWilsonStationaryCandidate.transferStep_pairSection_continuous' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n",
+      "accepted": true
+    },
+    {
+      "id": "TK.07c",
+      "sourceSHA256": "6a8b9ddcb5b9951895a8d43f78fe5504af179fe6e5abf726dab964464ede8aa8",
+      "source": "import C04NeoContinuityAcceptedTwo\nnamespace AxiomWilsonStationaryCandidate\nopen MeasureTheory TopologicalSpace MassGapArchive.ConstructedDomain\nopen scoped ENNReal ComplexConjugate\nlocal instance : CompactSpace SU2 := su2_compactSpace\nlocal instance : IsTopologicalGroup SU2 := su2_topological_group\nlocal instance : SecondCountableTopology Mat2 :=\n  inferInstanceAs (SecondCountableTopology (Fin 2 → Fin 2 → ℂ))\nlocal instance : SecondCountableTopology SU2 :=\n  Topology.IsInducing.subtypeVal.secondCountableTopology\nnoncomputable section\nlocal instance : MeasurableSpace SU2 := borel SU2\nlocal instance : BorelSpace SU2 := ⟨rfl⟩\nlocal instance : IsProbabilityMeasure su2NormalizedHaar := ⟨su2NormalizedHaar_univ⟩\nlocal instance : Measure.IsMulLeftInvariant su2NormalizedHaar := by\n  unfold su2NormalizedHaar\n  infer_instance\nlocal instance : Measure.IsMulRightInvariant su2NormalizedHaar := su2NormalizedHaar_right_invariant\n\nset_option maxHeartbeats 100000 in\ntheorem transferKernel_joint_continuous (k : Fin 3 → Nat) (β : ℝ) (hβ : 0 ≤ β) :\n    Continuous (fun x : Omega k × Omega k => transferKernel k β x.1 x.2) := by\n  have hMeas : ∀ x : Omega k × Omega k,\n      AEStronglyMeasurable (fun V : TemporalSlice k => stepWeight k β x.1 V x.2)\n        (temporalHaar k) := transferStep_aestronglyMeasurable k β\n  have hBound : ∀ x : Omega k × Omega k, ∀ᵐ V ∂(temporalHaar k),\n      ‖stepWeight k β x.1 V x.2‖ ≤ (1 : ℝ) := by\n    intro x\n    exact Filter.Eventually.of_forall fun V => by\n      rw [Real.norm_eq_abs,\n        abs_of_nonneg ((transferFloor_pos k β).le.trans (stepWeight_bounds k β hβ x.1 V x.2).1)]\n      exact (stepWeight_bounds k β hβ x.1 V x.2).2\n  have hSection : ∀ᵐ V ∂(temporalHaar k),\n      Continuous (fun q : Omega k × Omega k => stepWeight k β q.1 V q.2) :=\n    Filter.Eventually.of_forall fun V => by\n      have hF : Continuous (fun q : (Omega k × Omega k) × TemporalSlice k =>\n          stepWeight k β q.1.1 q.2 q.1.2) := stepWeight_continuous k β\n      have hG : Continuous (fun q : Omega k × Omega k =>\n          ((q, V) : (Omega k × Omega k) × TemporalSlice k)) :=\n        (continuous_id : Continuous (fun q : Omega k × Omega k => q)).prodMk\n          (continuous_const : Continuous (fun _ : Omega k × Omega k => V))\n      exact Continuous.comp' (f := fun q : Omega k × Omega k => (q, V))\n        (g := fun q : (Omega k × Omega k) × TemporalSlice k => stepWeight k β q.1.1 q.2 q.1.2)\n        hF hG\n  have hIntegral : Continuous (fun q : Omega k × Omega k =>\n      ∫ V : TemporalSlice k, stepWeight k β q.1 V q.2 ∂temporalHaar k) :=\n    MeasureTheory.continuous_of_dominated\n      (F := fun q : Omega k × Omega k => fun V : TemporalSlice k => stepWeight k β q.1 V q.2)\n      (μ := temporalHaar k) (bound := fun _ : TemporalSlice k => (1 : ℝ))\n      hMeas hBound (transferStep_bound_integrable k) hSection\n  exact hIntegral\n#print axioms transferKernel_joint_continuous\nend\nend AxiomWilsonStationaryCandidate\n",
+      "exit": 0,
+      "output": "'AxiomWilsonStationaryCandidate.transferKernel_joint_continuous' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n",
+      "accepted": true
+    }
+  ],
+  "integrated": {
+    "candidateSHA256": "f0c3783c9a8d0439c9710907df196d19400fcbb108ee03d22f30bc42db702cfb",
+    "candidateGitBlob": "f457f1da671c00936d493a3d8821ec8b8b2d06a5",
+    "blockSHA256": "b2355b388660c6c04593c3cd8cd4390516e07642cea59c9c7f2438380db6c9fd",
+    "blockGitBlob": "c90221c43d8a15d508e1a5667a74d76babd1aae4",
+    "bytes": 656897,
+    "lines": 10963,
+    "audit": {
+      "nChars": 68839,
+      "logSHA256": "f357a7ff5f232f60b2b8c542a699b84902bd9185b1558049075c87270a55f819",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "terminal": [
+        "494",
+        "957"
+      ],
+      "finiteExplicit": 76,
+      "actualThree": [
+        "transferStep_parameterInsert_continuous",
+        "transferStep_pairSection_continuous",
+        "transferKernel_joint_continuous"
+      ],
+      "errors": null,
+      "warnings": null,
+      "sorryAx": false,
+      "exit": 0,
+      "logGitBlob": "43eb731b6091725146212ad616c94cc3287eb7cd",
+      "profilerInterleave": true,
+      "note": "Lean stdout/stderr are merged in the tool capture; one profiling block bisected the token Classical.choice. Axiom scan excludes only that profiling block; exact original log preserved."
+    }
+  }
+}

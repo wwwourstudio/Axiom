@@ -1,0 +1,80 @@
+AxiomFiniteNeutralSourceTyping.retainedExtension (k : Fin 3 → ℕ) (t : ℕ) (E : Finset (FiniteRawLink k t))
+  (w : ↥E → SU2) : Config k t
+'AxiomFiniteNeutralSourceTyping.retainedExtension' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomFiniteNeutralSourceTyping.retainedPlaquetteTrace_congr' depends on axioms: [propext, Classical.choice, Quot.sound]
+theorem AxiomFiniteNeutralSourceTyping.retainedPlaquetteTrace_congr : ∀ (k : Fin 3 → ℕ) (t : ℕ) (m : Masks k t)
+  (u v : Config k t) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d ≠ e),
+  (∀ l ∈ m.E, u l = v l) →
+    ((∀ l ∈ finitePlaquette k t x d e hde, l.1 ∈ m.E) ∧ ∃ l ∈ finitePlaquette k t x d e hde, l.1 ∈ m.Q) →
+      preferredTrace k t x d e hde u = preferredTrace k t x d e hde v :=
+fun (k : Fin 3 → ℕ) (t : ℕ) (m : Masks k t) (u v : Config k t) (x : FiniteOrigin k t) (d e : FiniteDirection)
+    (hde : d ≠ e) (huv : ∀ l ∈ m.E, u l = v l)
+    (hkeep : (∀ l ∈ finitePlaquette k t x d e hde, l.1 ∈ m.E) ∧ ∃ l ∈ finitePlaquette k t x d e hde, l.1 ∈ m.Q) =>
+  retainedPlaquetteTrace_congr._proof_1_2 k t m u v x d e hde huv hkeep
+'AxiomFiniteNeutralSourceTyping.retainedExtension_agrees_coordinate' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoNestedEnergyFiberSecondAudit.lean:104:2: error: `grind` has failed, use `+verbose` to obtain diagnostic information
+'AxiomFiniteNeutralSourceTyping.retainedExtension_agrees_coordinate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AxiomFiniteNeutralSourceTyping.retainedExtension_agrees' depends on axioms: [propext, Classical.choice, Quot.sound]
+theorem AxiomFiniteNeutralSourceTyping.retainedExtension_agrees : ∀ (k : Fin 3 → ℕ) (t : ℕ)
+  (E : Finset (FiniteRawLink k t)) (u : Config k t), ∀ l ∈ E, u l = retainedExtension k t E (E.restrict u) l :=
+fun (k : Fin 3 → ℕ) (t : ℕ) (E : Finset (FiniteRawLink k t)) (u : Config k t) (l : FiniteRawLink k t) (a : l ∈ E) =>
+  retainedExtension_agrees_coordinate k t E u l a
+'AxiomFiniteNeutralSourceTyping.retainedExtension_measurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+theorem AxiomFiniteNeutralSourceTyping.retainedExtension_measurable : ∀ (k : Fin 3 → ℕ) (t : ℕ)
+  (E : Finset (FiniteRawLink k t)), Measurable (retainedExtension k t E) :=
+fun (k : Fin 3 → ℕ) (t : ℕ) (E : Finset (FiniteRawLink k t)) =>
+  Measurable.comp (measurable_piEquivPiSubtypeProd_symm (fun (i : FiniteRawLink k t) => SU2) (Membership.mem E))
+    measurable_prodMk_right
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoNestedEnergyFiberSecondAudit.lean:133:0: error: (deterministic) timeout at `whnf`, maximum number of heartbeats (100000) has been reached
+
+Note: Use `set_option maxHeartbeats <num>` to set the limit.
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+tactic execution of tacticVerified_fixed_sum_equality_Count_Using_ took 3.1s
+'AxiomFiniteNeutralSourceTyping.componentEnergy_congr_retained' does not depend on any axioms
+theorem AxiomFiniteNeutralSourceTyping.componentEnergy_congr_retained : sorry :=
+sorry
+'AxiomNativeFixedSumEqualityFixture.positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomNativeFixedSumEqualityFixture.negative' depends on axioms: [sorryAx]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoNestedEnergyFiberSecondAudit.lean:149:2: error: Tactic `apply` failed: could not unify the conclusion of 'Finset.sum_congr'
+  Finset.sum ?s₁ ?f = Finset.sum ?s₂ ?g
+with the goal
+  False
+
+Note: The full type of 'Finset.sum_congr' is
+  ∀ {ι : Type ?u.3} {M : Type ?u.2} {s₁ s₂ : Finset ι} [inst : AddCommMonoid M] {f g : ι → M},
+    s₁ = s₂ → (∀ x ∈ s₂, f x = g x) → s₁.sum f = s₂.sum g
+
+⊢ False
+cumulative profiling times:
+	attribute application 0.0312ms
+	congr simp thm 3.79ms
+	declTypeLinter 1.36ms
+	dsimp 0.548ms
+	elaboration 3.44ms
+	fix level params 0.0393ms
+	grind 85.1ms
+	grind ac 0.0127ms
+	grind cutsat 1.27ms
+	grind ematch 6.12ms
+	grind linarith 0.831ms
+	grind mark subsingleton 3.97ms
+	grind ring 1.3ms
+	grind simp 15.6ms
+	instantiate metavars 2.08ms
+	interpretation 0.0911ms
+	let-to-have transformation 0.0304ms
+	process pre-definitions 0.318ms
+	share common exprs 0.198ms
+	simp 30.2ms
+	sym canon 6.99ms
+	sym typeclass inference 21.4ms
+	tactic execution 3.15s
+	tacticAnalysis 1.86ms
+	type checking 12.2ms
+	typeclass inference 37.9ms

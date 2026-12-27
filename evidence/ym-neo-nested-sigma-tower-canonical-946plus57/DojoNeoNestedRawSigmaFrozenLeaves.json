@@ -1,0 +1,45 @@
+[
+  [
+    "rawRestrict_factorization",
+    "theorem rawRestrict_factorization (k : Fin 3 → Nat) (t : Nat) (E F : Finset (FiniteRawLink k t)) (hFE : F ⊆ E) : (F.restrict (π := fun _ : FiniteRawLink k t => SU2)) = (Finset.restrict₂ (π := fun _ : FiniteRawLink k t => SU2) hFE) ∘ E.restrict",
+    [
+      "Finset.restrict₂_comp_restrict",
+      "Eq.symm"
+    ],
+    []
+  ],
+  [
+    "rawSigma_mono",
+    "theorem rawSigma_mono (k : Fin 3 → Nat) (t : Nat) (E F : Finset (FiniteRawLink k t)) (hFE : F ⊆ E) : rawSigma k t F ≤ rawSigma k t E",
+    [
+      "MeasurableSpace.comap_le_comap_of_eq_comp",
+      "Finset.measurable_restrict₂",
+      "rawRestrict_factorization"
+    ],
+    [
+      "rawRestrict_factorization"
+    ]
+  ],
+  [
+    "rawSigma_mask_B_le",
+    "theorem rawSigma_mask_B_le (k : Fin 3 → Nat) (t : Nat) (m : Masks k t) : rawSigma k t m.B ≤ rawSigma k t m.E",
+    [
+      "rawSigma_mono",
+      "Masks.B_sub_E"
+    ],
+    [
+      "rawSigma_mono"
+    ]
+  ],
+  [
+    "rawSigma_mask_erased_le",
+    "theorem rawSigma_mask_erased_le (k : Fin 3 → Nat) (t : Nat) (m : Masks k t) : rawSigma k t (m.E \\ m.Q) ≤ rawSigma k t m.E",
+    [
+      "rawSigma_mono",
+      "Finset.sdiff_subset"
+    ],
+    [
+      "rawSigma_mono"
+    ]
+  ]
+]

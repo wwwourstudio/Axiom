@@ -1,0 +1,221 @@
+{
+  "scope": "actual saved M1 GPU Dojo/Neo on two finite actual Wilson μ a.e. tower identities with verified nesting and finite trim; no B≤fiber or physical rate",
+  "canonicalRoot": "0a14cac16682dfe5b6eeafb6ec5eb6213dbcc5f1",
+  "device": "Device(gpu, 0)",
+  "checkpointModelSHA": "ceb9b50b5e59f14df5a2c7c6c96741db2e0eb4f3c65b4a7fef83a234d5e0be69",
+  "neoHeadsSHA": "d6d49848c573438edfbc6aaf28c2e3c6011b17ad170bfb3416c423596ee7c299",
+  "frozenSHA256": "0ed5ef36ecf96f006aa7d155c4a61e35120a87b5ecdb561c58a79be868958589",
+  "notes": [
+    {
+      "id": "oldSource_project_B_ae_eq_new",
+      "verified": false,
+      "decision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.031062692403793335,
+        0.528281569480896
+      ]
+    },
+    {
+      "id": "MeasureTheory.condExp_condExp_of_le",
+      "verified": true,
+      "decision": "retain",
+      "latent": [
+        0.45313990116119385,
+        0.727954626083374,
+        0.053495943546295166,
+        0.5463376045227051
+      ]
+    },
+    {
+      "id": "rawSigma_mask_B_le",
+      "verified": true,
+      "decision": "retain",
+      "latent": [
+        0.45313990116119385,
+        0.727954626083374,
+        0.053495943546295166,
+        0.5463376045227051
+      ]
+    },
+    {
+      "id": "rawSigma_le",
+      "verified": true,
+      "decision": "retain",
+      "latent": [
+        0.45313990116119385,
+        0.727954626083374,
+        0.053495943546295166,
+        0.5463376045227051
+      ]
+    },
+    {
+      "id": "finiteMu_probability",
+      "verified": true,
+      "decision": "retain",
+      "latent": [
+        0.45313990116119385,
+        0.727954626083374,
+        0.053495943546295166,
+        0.5463376045227051
+      ]
+    },
+    {
+      "id": "rawSigmaTrim_sigmaFinite",
+      "verified": true,
+      "decision": "retain",
+      "latent": [
+        0.45313990116119385,
+        0.727954626083374,
+        0.053495943546295166,
+        0.5463376045227051
+      ]
+    },
+    {
+      "id": "neutralSource_integrable",
+      "verified": true,
+      "decision": "retain",
+      "latent": [
+        0.45313990116119385,
+        0.727954626083374,
+        0.053495943546295166,
+        0.5463376045227051
+      ]
+    },
+    {
+      "id": "energyFiberProjection_ae_eq_direct",
+      "verified": false,
+      "decision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.031062692403793335,
+        0.528281569480896
+      ]
+    },
+    {
+      "id": "energyFiberSigma_le_rawSigma",
+      "verified": true,
+      "decision": "retain",
+      "latent": [
+        0.45313990116119385,
+        0.727954626083374,
+        0.053495943546295166,
+        0.5463376045227051
+      ]
+    },
+    {
+      "id": "finiteSigmaValid_energyFiberSigma",
+      "verified": true,
+      "decision": "retain",
+      "latent": [
+        0.45313990116119385,
+        0.727954626083374,
+        0.053495943546295166,
+        0.5463376045227051
+      ]
+    }
+  ],
+  "actualNeoProposals": [
+    {
+      "id": "oldSource_project_B_ae_eq_new",
+      "goal": "theorem oldSource_project_B_ae_eq_new (k : Fin 3 → Nat) (t : Nat) (β h : ℝ) (hβ : 0 ≤ β) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d ≠ e) (m : Masks k t) : project k t β m.B (oldSource k t β h x d e hde m) =ᵐ[mu k t β] newSource k t β h x d e hde m",
+      "proposal": {
+        "status": "proposal",
+        "tactic": "grind",
+        "verified": false
+      },
+      "rankedSavedActions": [
+        [
+          "grind",
+          5.178855092679554
+        ],
+        [
+          "simp",
+          -1.1551414572522816
+        ],
+        [
+          "exact?",
+          -1.166302490543425
+        ],
+        [
+          "intros; omega",
+          -1.1992854745552508
+        ],
+        [
+          "simp_all; omega",
+          -1.213834491785433
+        ],
+        [
+          "rfl",
+          -1.2140838024955185
+        ],
+        [
+          "decide",
+          -1.3339912012541353
+        ]
+      ],
+      "prerequisites": [
+        "MeasureTheory.condExp_condExp_of_le",
+        "rawSigma_mask_B_le",
+        "rawSigma_le",
+        "finiteMu_probability",
+        "rawSigmaTrim_sigmaFinite",
+        "neutralSource_integrable"
+      ],
+      "blockedBy": [],
+      "readyNow": true
+    },
+    {
+      "id": "energyFiberProjection_ae_eq_direct",
+      "goal": "theorem energyFiberProjection_ae_eq_direct (k : Fin 3 → Nat) (t : Nat) (β h : ℝ) (hβ : 0 ≤ β) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d ≠ e) (m : Masks k t) : energyFiberProjection k t β h x d e hde m =ᵐ[mu k t β] MeasureTheory.condExp (energyFiberSigma k t m) (mu k t β) (neutralSource k t β h x d e hde)",
+      "proposal": {
+        "status": "proposal",
+        "tactic": "grind",
+        "verified": false
+      },
+      "rankedSavedActions": [
+        [
+          "grind",
+          5.117229619226018
+        ],
+        [
+          "simp",
+          -1.1371561596505884
+        ],
+        [
+          "intros; omega",
+          -1.23879614191124
+        ],
+        [
+          "rfl",
+          -1.2537583339169527
+        ],
+        [
+          "simp_all; omega",
+          -1.254630959364719
+        ],
+        [
+          "decide",
+          -1.3343959621291246
+        ],
+        [
+          "exact?",
+          -1.4232731099959874
+        ]
+      ],
+      "prerequisites": [
+        "MeasureTheory.condExp_condExp_of_le",
+        "energyFiberSigma_le_rawSigma",
+        "rawSigma_le",
+        "finiteMu_probability",
+        "rawSigmaTrim_sigmaFinite",
+        "finiteSigmaValid_energyFiberSigma",
+        "neutralSource_integrable"
+      ],
+      "blockedBy": [],
+      "readyNow": true
+    }
+  ]
+}

@@ -1,0 +1,143 @@
+AxiomFiniteNeutralSourceTyping.retainedExtension (k : Fin 3 → ℕ) (t : ℕ) (E : Finset (FiniteRawLink k t))
+  (w : ↥E → SU2) : Config k t
+'AxiomFiniteNeutralSourceTyping.retainedExtension' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomFiniteNeutralSourceTyping.retainedPlaquetteTrace_congr' depends on axioms: [propext, Classical.choice, Quot.sound]
+theorem AxiomFiniteNeutralSourceTyping.retainedPlaquetteTrace_congr : ∀ (k : Fin 3 → ℕ) (t : ℕ) (m : Masks k t)
+  (u v : Config k t) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d ≠ e),
+  (∀ l ∈ m.E, u l = v l) →
+    ((∀ l ∈ finitePlaquette k t x d e hde, l.1 ∈ m.E) ∧ ∃ l ∈ finitePlaquette k t x d e hde, l.1 ∈ m.Q) →
+      preferredTrace k t x d e hde u = preferredTrace k t x d e hde v :=
+fun (k : Fin 3 → ℕ) (t : ℕ) (m : Masks k t) (u v : Config k t) (x : FiniteOrigin k t) (d e : FiniteDirection)
+    (hde : d ≠ e) (huv : ∀ l ∈ m.E, u l = v l)
+    (hkeep : (∀ l ∈ finitePlaquette k t x d e hde, l.1 ∈ m.E) ∧ ∃ l ∈ finitePlaquette k t x d e hde, l.1 ∈ m.Q) =>
+  retainedPlaquetteTrace_congr._proof_1_2 k t m u v x d e hde huv hkeep
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoNestedEnergyFiberFirstAudit.lean:39:2: error: `grind` has failed, use `+verbose` to obtain diagnostic information
+'AxiomFiniteNeutralSourceTyping.retainedExtension_agrees' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+theorem AxiomFiniteNeutralSourceTyping.retainedExtension_agrees : ∀ (k : Fin 3 → ℕ) (t : ℕ)
+  (E : Finset (FiniteRawLink k t)) (u : Config k t), ∀ l ∈ E, u l = retainedExtension k t E (E.restrict u) l :=
+fun (k : Fin 3 → ℕ) (t : ℕ) (E : Finset (FiniteRawLink k t)) (u : Config k t) => sorry
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoNestedEnergyFiberFirstAudit.lean:48:44: error: invalid `grind` theorem, failed to find a usable pattern using different modifiers
+'AxiomFiniteNeutralSourceTyping.componentEnergy_congr_retained' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+theorem AxiomFiniteNeutralSourceTyping.componentEnergy_congr_retained : ∀ (k : Fin 3 → ℕ) (t : ℕ) (m : Masks k t)
+  (u v : Config k t), (∀ l ∈ m.E, u l = v l) → componentEnergy k t m u = componentEnergy k t m v :=
+fun (k : Fin 3 → ℕ) (t : ℕ) (m : Masks k t) (u v : Config k t) (huv : ∀ l ∈ m.E, u l = v l) => sorry
+'AxiomFiniteNeutralSourceTyping.retainedExtension_measurable' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoNestedEnergyFiberFirstAudit.lean:57:83: error: invalid `grind` theorem, failed to find a usable pattern using different modifiers
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoNestedEnergyFiberFirstAudit.lean:60:17: error(lean.unknownIdentifier): Unknown identifier `getEnv`
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoNestedEnergyFiberFirstAudit.lean:60:14: error(lean.invalidField): Invalid field notation: Type of
+  __do_lift✝
+is not known; cannot resolve field `contains`
+
+Hint: Consider replacing the field projection with a call to one of the following:
+  • `Array.contains`
+  • `ByteSlice.contains`
+  • `List.contains`
+  • `String.contains`
+  • `Subarray.contains`
+  • `Vector.contains`
+  • `Aesop.BaseRuleSet.contains`
+  • `Aesop.GlobalRuleSet.contains`
+  • `Aesop.LocalRuleSet.contains`
+  • `Aesop.OrderedHashSet.contains`
+  • `Aesop.UnorderedArraySet.contains`
+  • `Lean.AssocList.contains`
+  • `Lean.ConstMap.contains`
+  • `Lean.DeclKeyedMap.contains`
+  • `Lean.Environment.contains`
+  • `Lean.HasConstCache.contains`
+  • `Lean.ImportedDeclKeyedMap.contains`
+  • `Lean.KVMap.contains`
+  • `Lean.LocalContext.contains`
+  • `Lean.MapDeclarationExtension.contains`
+  • `Lean.NameHashSet.contains`
+  • `Lean.NameMap.contains`
+  • `Lean.NameSSet.contains`
+  • `Lean.NameSet.contains`
+  • `Lean.Options.contains`
+  • `Lean.PersistentHashMap.contains`
+  • `Lean.PersistentHashSet.contains`
+  • `Lean.PtrMap.contains`
+  • `Lean.PtrSet.contains`
+  • `Lean.SMap.contains`
+  • `Lean.SSet.contains`
+  • `Std.DHashMap.contains`
+  • `Std.DTreeMap.contains`
+  • `Std.ExtDHashMap.contains`
+  • `Std.ExtDTreeMap.contains`
+  • `Std.ExtHashMap.contains`
+  • `Std.ExtHashSet.contains`
+  • `Std.ExtTreeMap.contains`
+  • `Std.ExtTreeSet.contains`
+  • `Std.HashMap.contains`
+  • `Std.HashSet.contains`
+  • `Std.TreeMap.contains`
+  • `Std.TreeSet.contains`
+  • `String.Internal.contains`
+  • `String.Slice.contains`
+  • `Substring.Raw.contains`
+  • `Lean.Elab.Info.contains`
+  • `Lean.Lsp.RefInfo.contains`
+  • `Lean.Meta.FVarSubst.contains`
+  • `Lean.Meta.Occurrences.contains`
+  • `Lean.Meta.SimpLemmaNames.contains`
+  • `Lean.Meta.SimpTheorems.contains`
+  • `Lean.Syntax.Range.contains`
+  • `Std.DHashMap.Raw.contains`
+  • `Std.DTreeMap.Raw.contains`
+  • `Std.HashMap.Raw.contains`
+  • `Std.HashSet.Raw.contains`
+  • `Std.TreeMap.Raw.contains`
+  • `Std.TreeSet.Raw.contains`
+  • `Lean.Grind.AC.Seq.contains`
+  • `Lean.Meta.Ext.ExtTheorems.contains`
+  • `Lean.Meta.Grind.CasesTypes.contains`
+  • `Lean.Meta.Grind.SymbolPriorities.contains`
+  • `Lean.Meta.Grind.Theorems.contains`
+  • `Lean.Meta.Simp.UsedSimps.contains`
+  • `Mathlib.Tactic.Linarith.Linexp.contains`
+  • `Std.DHashMap.Internal.AssocList.contains`
+  • `Std.DHashMap.Internal.Raw₀.contains`
+  • `Std.DTreeMap.Internal.Cell.contains`
+  • `Std.DTreeMap.Internal.Impl.contains`
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoNestedEnergyFiberFirstAudit.lean:63:2: error: verified_two_premises: expected two native residuals, got 3
+'AxiomFiniteNeutralSourceTyping.retainedExtension_measurable' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+theorem AxiomFiniteNeutralSourceTyping.retainedExtension_measurable : ∀ (k : Fin 3 → ℕ) (t : ℕ)
+  (E : Finset (FiniteRawLink k t)), Measurable (retainedExtension k t E) :=
+fun (k : Fin 3 → ℕ) (t : ℕ) (E : Finset (FiniteRawLink k t)) => sorry
+cumulative profiling times:
+	attribute application 0.0322ms
+	congr simp thm 4.4ms
+	declTypeLinter 1.4ms
+	elaboration 0.806ms
+	fix level params 0.0342ms
+	grind 61.4ms
+	grind ac 0.0168ms
+	grind cutsat 0.64ms
+	grind ematch 5.3ms
+	grind linarith 0.878ms
+	grind mark subsingleton 3.82ms
+	grind ring 1.01ms
+	grind simp 17.4ms
+	instantiate metavars 0.842ms
+	let-to-have transformation 0.0287ms
+	process pre-definitions 0.364ms
+	share common exprs 0.166ms
+	simp 20.5ms
+	sym canon 8.24ms
+	sym typeclass inference 26.3ms
+	tactic execution 35.8ms
+	tacticAnalysis 1.74ms
+	type checking 10.4ms
+	typeclass inference 3.27ms

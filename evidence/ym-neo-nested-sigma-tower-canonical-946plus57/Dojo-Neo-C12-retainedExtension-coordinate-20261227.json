@@ -1,0 +1,92 @@
+{
+  "scope": "actual pointwise extension agreement with exact local membership, child of failed all-coordinate extension; deterministic completion typechecked in native first audit, no field law claim",
+  "device": "Device(gpu, 0)",
+  "checkpointModelSHA": "ceb9b50b5e59f14df5a2c7c6c96741db2e0eb4f3c65b4a7fef83a234d5e0be69",
+  "neoHeadsSHA": "d6d49848c573438edfbc6aaf28c2e3c6011b17ad170bfb3416c423596ee7c299",
+  "frozenSHA256": "08d1406e8b665f5be0570ad7e87cbe802576ac348577a8642cebb6b4d36f45ad",
+  "notes": [
+    {
+      "id": "retainedExtension",
+      "verified": true,
+      "decision": "retain",
+      "latent": [
+        0.45313990116119385,
+        0.727954626083374,
+        0.053495943546295166,
+        0.5463376045227051
+      ]
+    },
+    {
+      "id": "Equiv.piEquivPiSubtypeProd_symm_apply",
+      "verified": true,
+      "decision": "retain",
+      "latent": [
+        0.45313990116119385,
+        0.727954626083374,
+        0.053495943546295166,
+        0.5463376045227051
+      ]
+    },
+    {
+      "id": "Finset.restrict",
+      "verified": true,
+      "decision": "retain",
+      "latent": [
+        0.45313990116119385,
+        0.727954626083374,
+        0.053495943546295166,
+        0.5463376045227051
+      ]
+    },
+    {
+      "id": "retainedExtension_agrees_coordinate",
+      "verified": false,
+      "decision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.031062692403793335,
+        0.528281569480896
+      ]
+    }
+  ],
+  "actualNeoProposal": {
+    "id": "retainedExtension_agrees_coordinate",
+    "goal": "theorem retainedExtension_agrees_coordinate (k : Fin 3 → Nat) (t : Nat) (E : Finset (FiniteRawLink k t)) (u : Config k t) (l : FiniteRawLink k t) (hl : l ∈ E) : u l = retainedExtension k t E (E.restrict u) l",
+    "proposal": {
+      "status": "proposal",
+      "tactic": "grind",
+      "verified": false
+    },
+    "rankedSavedActions": [
+      [
+        "grind",
+        4.863012054422886
+      ],
+      [
+        "simp",
+        -1.0928349659494117
+      ],
+      [
+        "simp_all; omega",
+        -1.181243035917882
+      ],
+      [
+        "intros; omega",
+        -1.1933063758495588
+      ],
+      [
+        "rfl",
+        -1.194142119687348
+      ],
+      [
+        "exact?",
+        -1.3023197650671485
+      ],
+      [
+        "decide",
+        -1.3684460271600667
+      ]
+    ]
+  }
+}

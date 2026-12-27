@@ -1,0 +1,29 @@
+[
+  [
+    "oldSource_project_B_ae_eq_new",
+    "theorem oldSource_project_B_ae_eq_new (k : Fin 3 → Nat) (t : Nat) (β h : ℝ) (hβ : 0 ≤ β) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d ≠ e) (m : Masks k t) : project k t β m.B (oldSource k t β h x d e hde m) =ᵐ[mu k t β] newSource k t β h x d e hde m",
+    [
+      "MeasureTheory.condExp_condExp_of_le",
+      "rawSigma_mask_B_le",
+      "rawSigma_le",
+      "finiteMu_probability",
+      "rawSigmaTrim_sigmaFinite",
+      "neutralSource_integrable"
+    ],
+    []
+  ],
+  [
+    "energyFiberProjection_ae_eq_direct",
+    "theorem energyFiberProjection_ae_eq_direct (k : Fin 3 → Nat) (t : Nat) (β h : ℝ) (hβ : 0 ≤ β) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d ≠ e) (m : Masks k t) : energyFiberProjection k t β h x d e hde m =ᵐ[mu k t β] MeasureTheory.condExp (energyFiberSigma k t m) (mu k t β) (neutralSource k t β h x d e hde)",
+    [
+      "MeasureTheory.condExp_condExp_of_le",
+      "energyFiberSigma_le_rawSigma",
+      "rawSigma_le",
+      "finiteMu_probability",
+      "rawSigmaTrim_sigmaFinite",
+      "finiteSigmaValid_energyFiberSigma",
+      "neutralSource_integrable"
+    ],
+    []
+  ]
+]

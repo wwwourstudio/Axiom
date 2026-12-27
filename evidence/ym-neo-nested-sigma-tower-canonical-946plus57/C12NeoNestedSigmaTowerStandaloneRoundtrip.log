@@ -1,0 +1,59 @@
+'AxiomFiniteNeutralSourceTyping.rawRestrict_factorization' depends on axioms: [propext, Classical.choice, Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoNestedSigmaTowerStandaloneRoundtrip.lean:33:4: error: Application type mismatch: The argument
+  rawRestrict_factorization k t E F hFE
+has type
+  F.restrict = Finset.restrict₂ hFE ∘ E.restrict
+but is expected to have type
+  (fun u l => u ↑l) = ?m.21 ∘ fun u l => u ↑l
+in the application
+  MeasurableSpace.comap_le_comap_of_eq_comp ?m.21 ?m.27 (rawRestrict_factorization k t E F hFE)
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoNestedSigmaTowerStandaloneRoundtrip.lean:32:67: error: Application type mismatch: The argument
+  Finset.measurable_restrict₂ hFE
+has type
+  Measurable (Finset.restrict₂ hFE)
+but is expected to have type
+  Measurable ?m.21
+in the application
+  MeasurableSpace.comap_le_comap_of_eq_comp ?m.21 (Finset.measurable_restrict₂ hFE)
+'AxiomFiniteNeutralSourceTyping.rawSigma_mono' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'AxiomFiniteNeutralSourceTyping.rawSigma_mask_B_le' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'AxiomFiniteNeutralSourceTyping.rawSigma_mask_erased_le' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+'AxiomFiniteNeutralSourceTyping.retainedPlaquetteTrace_congr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomFiniteNeutralSourceTyping.retainedExtension_agrees_coordinate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AxiomFiniteNeutralSourceTyping.retainedExtension_agrees' depends on axioms: [propext, Classical.choice, Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoNestedSigmaTowerStandaloneRoundtrip.lean:69:62: warning: Variable name `i` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _i
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'AxiomFiniteNeutralSourceTyping.retainedExtension_measurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomFiniteNeutralSourceTyping.componentEnergy_congr_retained' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AxiomFiniteNeutralSourceTyping.componentEnergy_factorization' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AxiomFiniteNeutralSourceTyping.restrictedComponentEnergy_measurable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AxiomFiniteNeutralSourceTyping.componentEnergy_comap_le_rawSigma' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AxiomFiniteNeutralSourceTyping.energyFiberSigma_le_rawSigma' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+'AxiomFiniteNeutralSourceTyping.oldSource_project_B_ae_eq_new' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+'AxiomFiniteNeutralSourceTyping.energyFiberProjection_ae_eq_direct' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]

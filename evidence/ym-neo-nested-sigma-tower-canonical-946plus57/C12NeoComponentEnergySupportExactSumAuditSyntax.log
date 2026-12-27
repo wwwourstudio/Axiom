@@ -1,0 +1,66 @@
+RETAINED_LEAF AxiomFiniteNeutralSourceTyping.retainedPlaquetteTrace_congr
+case pos
+k : Fin 3 → ℕ
+t : ℕ
+m : Masks k t
+u v : Config k t
+huv : ∀ l ∈ m.E, u l = v l
+x✝² : FiniteOrigin k t
+a✝² : x✝² ∈ Finset.univ
+x✝¹ : FiniteDirection
+a✝¹ : x✝¹ ∈ Finset.univ
+x✝ : FiniteDirection
+a✝ : x✝ ∈ Finset.univ
+h✝¹ : finiteDirectionRank x✝¹ < finiteDirectionRank x✝
+h✝ : (∀ l ∈ finitePlaquette k t x✝² x✝¹ x✝ ⋯, l.1 ∈ m.E) ∧ ∃ l ∈ finitePlaquette k t x✝² x✝¹ x✝ ⋯, l.1 ∈ m.Q
+⊢ 1 - finitePlaquetteDefect k t u x✝² x✝¹ x✝ ⋯ = 1 - finitePlaquetteDefect k t v x✝² x✝¹ x✝ ⋯
+NATIVE_SYNTACTIC_REFLEXIVE_BRANCH
+'AxiomFiniteNeutralSourceTyping.componentEnergy_congr_retained' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+theorem AxiomFiniteNeutralSourceTyping.componentEnergy_congr_retained : ∀ (k : Fin 3 → ℕ) (t : ℕ) (m : Masks k t)
+  (u v : Config k t), (∀ l ∈ m.E, u l = v l) → componentEnergy k t m u = componentEnergy k t m v :=
+fun (k : Fin 3 → ℕ) (t : ℕ) (m : Masks k t) (u v : Config k t) (huv : ∀ l ∈ m.E, u l = v l) =>
+  id
+    (Finset.sum_congr (Eq.refl Finset.univ) fun (x : FiniteOrigin k t) (a : x ∈ Finset.univ) =>
+      Finset.sum_congr (Eq.refl Finset.univ) fun (x_1 : FiniteDirection) (a : x_1 ∈ Finset.univ) =>
+        Finset.sum_congr (Eq.refl Finset.univ) fun (x_2 : FiniteDirection) (a : x_2 ∈ Finset.univ) =>
+          if h : finiteDirectionRank x_1 < finiteDirectionRank x_2 then
+            Eq.mpr (id (congr (congrArg Eq (dite_eq_left h)) (dite_eq_left h)))
+              (id
+                (if h_1 :
+                    (∀ l ∈ finitePlaquette k t x x_1 x_2 (componentEnergy._proof_1 x_1 x_2 h), l.1 ∈ m.E) ∧
+                      ∃ l ∈ finitePlaquette k t x x_1 x_2 (componentEnergy._proof_1 x_1 x_2 h), l.1 ∈ m.Q then
+                  Eq.mpr (id (congr (congrArg Eq (ite_eq_left h_1)) (ite_eq_left h_1)))
+                    (retainedPlaquetteTrace_congr k t m u v x x_1 x_2 (componentEnergy._proof_1 x_1 x_2 h) huv h_1)
+                else Eq.mpr (id (congr (congrArg Eq (ite_eq_right h_1)) (ite_eq_right h_1))) (Eq.refl 0)))
+          else Eq.mpr (id (congr (congrArg Eq (dite_eq_right h)) (dite_eq_right h))) (Eq.refl 0))
+'AxiomNativeFixedSumEqualityExactFixture.positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomNativeFixedSumEqualityExactFixture.negative' depends on axioms: [sorryAx]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoComponentEnergySupportExactSumAuditSyntax.lean:93:2: error: Tactic `apply` failed: could not unify the conclusion of 'Finset.sum_congr'
+  Finset.sum ?s₁ ?f = Finset.sum ?s₂ ?g
+with the goal
+  False
+
+Note: The full type of 'Finset.sum_congr' is
+  ∀ {ι : Type ?u.3} {M : Type ?u.2} {s₁ s₂ : Finset ι} [inst : AddCommMonoid M] {f g : ι → M},
+    s₁ = s₂ → (∀ x ∈ s₂, f x = g x) → s₁.sum f = s₂.sum g
+
+⊢ False
+cumulative profiling times:
+	attribute application 0.00875ms
+	congr simp thm 2.29ms
+	declTypeLinter 1.36ms
+	dsimp 1.58ms
+	elaboration 2.29ms
+	fix level params 0.0417ms
+	instantiate metavars 0.0897ms
+	interpretation 0.212ms
+	let-to-have transformation 0.006ms
+	process pre-definitions 0.566ms
+	share common exprs 0.228ms
+	simp 22.3ms
+	tactic execution 69.1ms
+	tacticAnalysis 1.43ms
+	type checking 1.49ms
+	typeclass inference 39.2ms

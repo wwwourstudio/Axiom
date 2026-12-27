@@ -1,0 +1,45 @@
+'AxiomFiniteNeutralSourceTyping.rawRestrict_factorization' depends on axioms: [propext, Classical.choice, Quot.sound]
+theorem AxiomFiniteNeutralSourceTyping.rawRestrict_factorization : ∀ (k : Fin 3 → ℕ) (t : ℕ)
+  (E F : Finset (FiniteRawLink k t)) (hFE : F ⊆ E), F.restrict = Finset.restrict₂ hFE ∘ E.restrict :=
+fun (k : Fin 3 → ℕ) (t : ℕ) (E F : Finset (FiniteRawLink k t)) (hFE : F ⊆ E) =>
+  rawRestrict_factorization._proof_1_1 k t E F hFE
+'AxiomFiniteNeutralSourceTyping.rawSigma_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+theorem AxiomFiniteNeutralSourceTyping.rawSigma_mono : ∀ (k : Fin 3 → ℕ) (t : ℕ) (E F : Finset (FiniteRawLink k t)),
+  F ⊆ E → rawSigma k t F ≤ rawSigma k t E :=
+fun (k : Fin 3 → ℕ) (t : ℕ) (E F : Finset (FiniteRawLink k t)) (hFE : F ⊆ E) =>
+  MeasurableSpace.comap_le_comap_of_eq_comp (Finset.restrict₂ hFE) (Finset.measurable_restrict₂ hFE)
+    (rawRestrict_factorization k t E F hFE)
+'AxiomFiniteNeutralSourceTyping.rawSigma_mask_B_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+theorem AxiomFiniteNeutralSourceTyping.rawSigma_mask_B_le : ∀ (k : Fin 3 → ℕ) (t : ℕ) (m : Masks k t),
+  rawSigma k t m.B ≤ rawSigma k t m.E :=
+fun (k : Fin 3 → ℕ) (t : ℕ) (m : Masks k t) => rawSigma_mask_B_le._proof_1_1 k t m
+'AxiomFiniteNeutralSourceTyping.rawSigma_mask_erased_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+theorem AxiomFiniteNeutralSourceTyping.rawSigma_mask_erased_le : ∀ (k : Fin 3 → ℕ) (t : ℕ) (m : Masks k t),
+  rawSigma k t (m.E \ m.Q) ≤ rawSigma k t m.E :=
+fun (k : Fin 3 → ℕ) (t : ℕ) (m : Masks k t) => rawSigma_mask_erased_le._proof_1_1 k t m
+cumulative profiling times:
+	attribute application 0.0368ms
+	congr simp thm 0.799ms
+	declTypeLinter 0.67ms
+	elaboration 0.73ms
+	fix level params 0.0327ms
+	grind 15.8ms
+	grind ac 0.00613ms
+	grind cutsat 0.0503ms
+	grind ematch 0.552ms
+	grind linarith 0.00208ms
+	grind mark subsingleton 0.804ms
+	grind ring 0.0112ms
+	grind simp 6.36ms
+	instantiate metavars 0.106ms
+	interpretation 0.0262ms
+	let-to-have transformation 0.031ms
+	process pre-definitions 0.297ms
+	share common exprs 0.177ms
+	simp 8.1ms
+	sym canon 6.76ms
+	sym typeclass inference 47ms
+	tactic execution 29.3ms
+	tacticAnalysis 1.95ms
+	type checking 5.01ms
+	typeclass inference 6.04ms

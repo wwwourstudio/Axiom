@@ -1,0 +1,309 @@
+{
+  "scope": "actual saved Dojo note selector and Neo tactic ranking on literal finite nested raw sigma; not physical J estimate, not sigma_B≤fiber",
+  "canonicalRoot": "0a14cac16682dfe5b6eeafb6ec5eb6213dbcc5f1",
+  "device": "Device(gpu, 0)",
+  "checkpointModelSHA": "ceb9b50b5e59f14df5a2c7c6c96741db2e0eb4f3c65b4a7fef83a234d5e0be69",
+  "neoHeadsSHA": "d6d49848c573438edfbc6aaf28c2e3c6011b17ad170bfb3416c423596ee7c299",
+  "frozenSHA256": "247e0e5273e479d51264b03a237b1069bdb22415553b982c74e84ea75e741f72",
+  "notes": [
+    {
+      "id": "rawRestrict_factorization",
+      "verified": false,
+      "decision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.031062692403793335,
+        0.528281569480896
+      ]
+    },
+    {
+      "id": "Finset.restrict₂_comp_restrict",
+      "verified": true,
+      "decision": "retain",
+      "latent": [
+        0.45313990116119385,
+        0.727954626083374,
+        0.053495943546295166,
+        0.5463376045227051
+      ]
+    },
+    {
+      "id": "Eq.symm",
+      "verified": true,
+      "decision": "retain",
+      "latent": [
+        0.45313990116119385,
+        0.727954626083374,
+        0.053495943546295166,
+        0.5463376045227051
+      ]
+    },
+    {
+      "id": "rawSigma_mono",
+      "verified": false,
+      "decision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.031062692403793335,
+        0.528281569480896
+      ]
+    },
+    {
+      "id": "MeasurableSpace.comap_le_comap_of_eq_comp",
+      "verified": true,
+      "decision": "retain",
+      "latent": [
+        0.45313990116119385,
+        0.727954626083374,
+        0.053495943546295166,
+        0.5463376045227051
+      ]
+    },
+    {
+      "id": "Finset.measurable_restrict₂",
+      "verified": true,
+      "decision": "retain",
+      "latent": [
+        0.45313990116119385,
+        0.727954626083374,
+        0.053495943546295166,
+        0.5463376045227051
+      ]
+    },
+    {
+      "id": "rawSigma_mask_B_le",
+      "verified": false,
+      "decision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.031062692403793335,
+        0.528281569480896
+      ]
+    },
+    {
+      "id": "Masks.B_sub_E",
+      "verified": true,
+      "decision": "retain",
+      "latent": [
+        0.45313990116119385,
+        0.727954626083374,
+        0.053495943546295166,
+        0.5463376045227051
+      ]
+    },
+    {
+      "id": "rawSigma_mask_erased_le",
+      "verified": false,
+      "decision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.031062692403793335,
+        0.528281569480896
+      ]
+    },
+    {
+      "id": "Finset.sdiff_subset",
+      "verified": true,
+      "decision": "retain",
+      "latent": [
+        0.45313990116119385,
+        0.727954626083374,
+        0.053495943546295166,
+        0.5463376045227051
+      ]
+    }
+  ],
+  "actualNeoProposals": [
+    {
+      "id": "rawRestrict_factorization",
+      "goal": "theorem rawRestrict_factorization (k : Fin 3 → Nat) (t : Nat) (E F : Finset (FiniteRawLink k t)) (hFE : F ⊆ E) : (F.restrict (π := fun _ : FiniteRawLink k t => SU2)) = (Finset.restrict₂ (π := fun _ : FiniteRawLink k t => SU2) hFE) ∘ E.restrict",
+      "proposal": {
+        "status": "proposal",
+        "tactic": "grind",
+        "verified": false
+      },
+      "rankedSavedActions": [
+        [
+          "grind",
+          4.711828150036856
+        ],
+        [
+          "simp",
+          -1.0463931224345524
+        ],
+        [
+          "simp_all; omega",
+          -1.1954001861888015
+        ],
+        [
+          "rfl",
+          -1.1979767060368558
+        ],
+        [
+          "intros; omega",
+          -1.2046109782559755
+        ],
+        [
+          "decide",
+          -1.2196088163239043
+        ],
+        [
+          "exact?",
+          -1.4028574868852104
+        ]
+      ],
+      "prerequisites": [
+        "Finset.restrict₂_comp_restrict",
+        "Eq.symm"
+      ],
+      "blockedBy": [],
+      "readyNow": true
+    },
+    {
+      "id": "rawSigma_mono",
+      "goal": "theorem rawSigma_mono (k : Fin 3 → Nat) (t : Nat) (E F : Finset (FiniteRawLink k t)) (hFE : F ⊆ E) : rawSigma k t F ≤ rawSigma k t E",
+      "proposal": {
+        "status": "proposal",
+        "tactic": "grind",
+        "verified": false
+      },
+      "rankedSavedActions": [
+        [
+          "grind",
+          4.716111387699737
+        ],
+        [
+          "simp",
+          -1.0462844038205976
+        ],
+        [
+          "intros; omega",
+          -1.1996783015669312
+        ],
+        [
+          "simp_all; omega",
+          -1.2084650983292327
+        ],
+        [
+          "rfl",
+          -1.2143030583838508
+        ],
+        [
+          "decide",
+          -1.3498992452149516
+        ],
+        [
+          "exact?",
+          -1.5131582203672747
+        ]
+      ],
+      "prerequisites": [
+        "MeasurableSpace.comap_le_comap_of_eq_comp",
+        "Finset.measurable_restrict₂",
+        "rawRestrict_factorization"
+      ],
+      "blockedBy": [
+        "rawRestrict_factorization"
+      ],
+      "readyNow": false
+    },
+    {
+      "id": "rawSigma_mask_B_le",
+      "goal": "theorem rawSigma_mask_B_le (k : Fin 3 → Nat) (t : Nat) (m : Masks k t) : rawSigma k t m.B ≤ rawSigma k t m.E",
+      "proposal": {
+        "status": "proposal",
+        "tactic": "grind",
+        "verified": false
+      },
+      "rankedSavedActions": [
+        [
+          "grind",
+          4.471780800232481
+        ],
+        [
+          "simp",
+          -0.9876349020367375
+        ],
+        [
+          "intros; omega",
+          -1.150461314671345
+        ],
+        [
+          "rfl",
+          -1.1687467740311959
+        ],
+        [
+          "simp_all; omega",
+          -1.1725779011844342
+        ],
+        [
+          "decide",
+          -1.289525604256301
+        ],
+        [
+          "exact?",
+          -1.5474656839927774
+        ]
+      ],
+      "prerequisites": [
+        "rawSigma_mono",
+        "Masks.B_sub_E"
+      ],
+      "blockedBy": [
+        "rawSigma_mono"
+      ],
+      "readyNow": false
+    },
+    {
+      "id": "rawSigma_mask_erased_le",
+      "goal": "theorem rawSigma_mask_erased_le (k : Fin 3 → Nat) (t : Nat) (m : Masks k t) : rawSigma k t (m.E \\ m.Q) ≤ rawSigma k t m.E",
+      "proposal": {
+        "status": "proposal",
+        "tactic": "grind",
+        "verified": false
+      },
+      "rankedSavedActions": [
+        [
+          "grind",
+          4.55675327542042
+        ],
+        [
+          "simp",
+          -1.0246496423863707
+        ],
+        [
+          "rfl",
+          -1.1325128321073052
+        ],
+        [
+          "intros; omega",
+          -1.1381915146773407
+        ],
+        [
+          "simp_all; omega",
+          -1.1382921583656027
+        ],
+        [
+          "decide",
+          -1.3036657956840039
+        ],
+        [
+          "exact?",
+          -1.3153425579723164
+        ]
+      ],
+      "prerequisites": [
+        "rawSigma_mono",
+        "Finset.sdiff_subset"
+      ],
+      "blockedBy": [
+        "rawSigma_mono"
+      ],
+      "readyNow": false
+    }
+  ]
+}

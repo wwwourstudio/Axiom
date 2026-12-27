@@ -1,0 +1,95 @@
+[
+  [
+    "retainedPlaquetteTrace_congr",
+    "theorem retainedPlaquetteTrace_congr (k : Fin 3 → Nat) (t : Nat) (m : Masks k t) (u v : Config k t) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d ≠ e) (huv : ∀ l ∈ m.E, u l = v l) (hkeep : (∀ l ∈ finitePlaquette k t x d e hde, l.1 ∈ m.E) ∧ (∃ l ∈ finitePlaquette k t x d e hde, l.1 ∈ m.Q)) : preferredTrace k t x d e hde u = preferredTrace k t x d e hde v",
+    [
+      "finitePlaquetteDefect_congr_raw",
+      "preferredTrace"
+    ],
+    []
+  ],
+  [
+    "componentEnergy_congr_retained",
+    "theorem componentEnergy_congr_retained (k : Fin 3 → Nat) (t : Nat) (m : Masks k t) (u v : Config k t) (huv : ∀ l ∈ m.E, u l = v l) : componentEnergy k t m u = componentEnergy k t m v",
+    [
+      "componentEnergy",
+      "Finset.sum_congr",
+      "retainedPlaquetteTrace_congr",
+      "Eq.refl"
+    ],
+    [
+      "retainedPlaquetteTrace_congr"
+    ]
+  ],
+  [
+    "retainedExtension_agrees",
+    "theorem retainedExtension_agrees (k : Fin 3 → Nat) (t : Nat) (E : Finset (FiniteRawLink k t)) (u : Config k t) : ∀ l ∈ E, u l = retainedExtension k t E (E.restrict u) l",
+    [
+      "retainedExtension",
+      "Equiv.piEquivPiSubtypeProd_symm_apply",
+      "Finset.restrict"
+    ],
+    []
+  ],
+  [
+    "retainedExtension_measurable",
+    "theorem retainedExtension_measurable (k : Fin 3 → Nat) (t : Nat) (E : Finset (FiniteRawLink k t)) : Measurable (retainedExtension k t E)",
+    [
+      "Measurable.comp",
+      "measurable_piEquivPiSubtypeProd_symm",
+      "measurable_prodMk_right",
+      "retainedExtension"
+    ],
+    []
+  ],
+  [
+    "componentEnergy_factorization",
+    "theorem componentEnergy_factorization (k : Fin 3 → Nat) (t : Nat) (m : Masks k t) : componentEnergy k t m = (componentEnergy k t m ∘ retainedExtension k t m.E) ∘ m.E.restrict",
+    [
+      "funext",
+      "componentEnergy_congr_retained",
+      "retainedExtension_agrees"
+    ],
+    [
+      "componentEnergy_congr_retained",
+      "retainedExtension_agrees"
+    ]
+  ],
+  [
+    "restrictedComponentEnergy_measurable",
+    "theorem restrictedComponentEnergy_measurable (k : Fin 3 → Nat) (t : Nat) (m : Masks k t) : Measurable (componentEnergy k t m ∘ retainedExtension k t m.E)",
+    [
+      "Measurable.comp",
+      "componentEnergy_measurable",
+      "retainedExtension_measurable"
+    ],
+    [
+      "retainedExtension_measurable"
+    ]
+  ],
+  [
+    "componentEnergy_comap_le_rawSigma",
+    "theorem componentEnergy_comap_le_rawSigma (k : Fin 3 → Nat) (t : Nat) (m : Masks k t) : MeasurableSpace.comap (componentEnergy k t m) (inferInstance : MeasurableSpace ℝ) ≤ rawSigma k t m.E",
+    [
+      "MeasurableSpace.comap_le_comap_of_eq_comp",
+      "componentEnergy_factorization",
+      "restrictedComponentEnergy_measurable"
+    ],
+    [
+      "componentEnergy_factorization",
+      "restrictedComponentEnergy_measurable"
+    ]
+  ],
+  [
+    "energyFiberSigma_le_rawSigma",
+    "theorem energyFiberSigma_le_rawSigma (k : Fin 3 → Nat) (t : Nat) (m : Masks k t) : energyFiberSigma k t m ≤ rawSigma k t m.E",
+    [
+      "sup_le",
+      "rawSigma_mask_erased_le",
+      "componentEnergy_comap_le_rawSigma"
+    ],
+    [
+      "componentEnergy_comap_le_rawSigma"
+    ]
+  ]
+]

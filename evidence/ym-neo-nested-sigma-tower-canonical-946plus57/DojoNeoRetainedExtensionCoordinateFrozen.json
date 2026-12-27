@@ -1,0 +1,10 @@
+{
+  "id": "retainedExtension_agrees_coordinate",
+  "goal": "theorem retainedExtension_agrees_coordinate (k : Fin 3 → Nat) (t : Nat) (E : Finset (FiniteRawLink k t)) (u : Config k t) (l : FiniteRawLink k t) (hl : l ∈ E) : u l = retainedExtension k t E (E.restrict u) l",
+  "verifiedRetainedPremises": [
+    "retainedExtension",
+    "Equiv.piEquivPiSubtypeProd_symm_apply",
+    "Finset.restrict"
+  ],
+  "scope": "actual pointwise extension agreement with exact local membership, child of failed all-coordinate extension; deterministic completion typechecked in native first audit, no field law claim"
+}

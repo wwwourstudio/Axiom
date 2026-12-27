@@ -1,0 +1,37 @@
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoComponentEnergySupportExactSumAudit.lean:8:104: error: unexpected token ':'; expected ')'
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoComponentEnergySupportExactSumAudit.lean:78:3: error: unknown tactic
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoComponentEnergySupportExactSumAudit.lean:77:186: error: unsolved goals
+k : Fin 3 → ℕ
+t : ℕ
+m : Masks k t
+u v : Config k t
+huv : ∀ l ∈ m.E, u l = v l
+⊢ componentEnergy k t m u = componentEnergy k t m v
+'AxiomFiniteNeutralSourceTyping.componentEnergy_congr_retained' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+theorem AxiomFiniteNeutralSourceTyping.componentEnergy_congr_retained : ∀ (k : Fin 3 → ℕ) (t : ℕ) (m : Masks k t)
+  (u v : Config k t), (∀ l ∈ m.E, u l = v l) → componentEnergy k t m u = componentEnergy k t m v :=
+fun (k : Fin 3 → ℕ) (t : ℕ) (m : Masks k t) (u v : Config k t) (huv : ∀ l ∈ m.E, u l = v l) => sorry
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoComponentEnergySupportExactSumAudit.lean:89:3: error: unknown tactic
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoComponentEnergySupportExactSumAudit.lean:88:110: error: unsolved goals
+⊢ (∑ i, if i = 0 then 2 else 0) = ∑ i, if i = 0 then 1 + 1 else 0
+'AxiomNativeFixedSumEqualityExactFixture.positive' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoComponentEnergySupportExactSumAudit.lean:93:3: error: unknown tactic
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoComponentEnergySupportExactSumAudit.lean:92:28: error: unsolved goals
+⊢ False
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoComponentEnergySupportExactSumAudit.lean:94:14: error(lean.unknownIdentifier): Unknown constant `negative`
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoComponentEnergySupportExactSumAudit.lean:95:0: error: unexpected token '}'; expected command
+cumulative profiling times:
+	attribute application 0.00633ms
+	elaboration 2.7ms
+	fix level params 0.009ms
+	instantiate metavars 0.00354ms
+	interpretation 0.0303ms
+	let-to-have transformation 0.00479ms
+	process pre-definitions 0.069ms
+	share common exprs 0.0428ms
+	tactic execution 0.209ms
+	type checking 0.173ms
+	typeclass inference 1.85ms

@@ -1,0 +1,37 @@
+'AxiomFiniteNeutralSourceTyping.rawRestrict_factorization' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomFiniteNeutralSourceTyping.rawRestrict_factorization' depends on axioms: [propext, Classical.choice, Quot.sound]
+theorem AxiomFiniteNeutralSourceTyping.rawRestrict_factorization : ∀ (k : Fin 3 → ℕ) (t : ℕ)
+  (E F : Finset (FiniteRawLink k t)) (hFE : F ⊆ E), F.restrict = Finset.restrict₂ hFE ∘ E.restrict :=
+fun (k : Fin 3 → ℕ) (t : ℕ) (E F : Finset (FiniteRawLink k t)) (hFE : F ⊆ E) =>
+  Eq.symm (Finset.restrict₂_comp_restrict hFE)
+'AxiomFiniteNeutralSourceTyping.rawSigma_mono' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoNestedRawSigmaAudit.lean:207:2: error: `grind` has failed, use `+verbose` to obtain diagnostic information
+'AxiomFiniteNeutralSourceTyping.rawSigma_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+theorem AxiomFiniteNeutralSourceTyping.rawSigma_mono : ∀ (k : Fin 3 → ℕ) (t : ℕ) (E F : Finset (FiniteRawLink k t)),
+  F ⊆ E → rawSigma k t F ≤ rawSigma k t E :=
+fun (k : Fin 3 → ℕ) (t : ℕ) (E F : Finset (FiniteRawLink k t)) (hFE : F ⊆ E) =>
+  MeasurableSpace.comap_le_comap_of_eq_comp (Finset.restrict₂ hFE) (Finset.measurable_restrict₂ hFE)
+    (rawRestrict_factorization k t E F hFE)
+'AxiomFiniteNeutralSourceTyping.rawSigma_mask_B_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomFiniteNeutralSourceTyping.rawSigma_mask_B_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+theorem AxiomFiniteNeutralSourceTyping.rawSigma_mask_B_le : ∀ (k : Fin 3 → ℕ) (t : ℕ) (m : Masks k t),
+  rawSigma k t m.B ≤ rawSigma k t m.E :=
+fun (k : Fin 3 → ℕ) (t : ℕ) (m : Masks k t) => rawSigma_mono k t m.E m.B m.B_sub_E
+'AxiomFiniteNeutralSourceTyping.rawSigma_mask_erased_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomFiniteNeutralSourceTyping.rawSigma_mask_erased_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+theorem AxiomFiniteNeutralSourceTyping.rawSigma_mask_erased_le : ∀ (k : Fin 3 → ℕ) (t : ℕ) (m : Masks k t),
+  rawSigma k t (m.E \ m.Q) ≤ rawSigma k t m.E :=
+fun (k : Fin 3 → ℕ) (t : ℕ) (m : Masks k t) => rawSigma_mono k t m.E (m.E \ m.Q) Finset.sdiff_subset
+cumulative profiling times:
+	attribute application 0.0318ms
+	declTypeLinter 0.534ms
+	elaboration 0.635ms
+	fix level params 0.0348ms
+	instantiate metavars 0.0128ms
+	let-to-have transformation 0.0268ms
+	process pre-definitions 0.358ms
+	share common exprs 0.187ms
+	tactic execution 8.05ms
+	tacticAnalysis 0.47ms
+	type checking 1.05ms
+	typeclass inference 3.72ms

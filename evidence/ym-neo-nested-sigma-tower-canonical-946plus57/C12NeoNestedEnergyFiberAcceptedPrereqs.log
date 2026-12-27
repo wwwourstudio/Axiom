@@ -1,0 +1,52 @@
+AxiomFiniteNeutralSourceTyping.retainedExtension (k : Fin 3 → ℕ) (t : ℕ) (E : Finset (FiniteRawLink k t))
+  (w : ↥E → SU2) : Config k t
+'AxiomFiniteNeutralSourceTyping.retainedExtension' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomFiniteNeutralSourceTyping.retainedPlaquetteTrace_congr' depends on axioms: [propext, Classical.choice, Quot.sound]
+theorem AxiomFiniteNeutralSourceTyping.retainedPlaquetteTrace_congr : ∀ (k : Fin 3 → ℕ) (t : ℕ) (m : Masks k t)
+  (u v : Config k t) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d ≠ e),
+  (∀ l ∈ m.E, u l = v l) →
+    ((∀ l ∈ finitePlaquette k t x d e hde, l.1 ∈ m.E) ∧ ∃ l ∈ finitePlaquette k t x d e hde, l.1 ∈ m.Q) →
+      preferredTrace k t x d e hde u = preferredTrace k t x d e hde v :=
+fun (k : Fin 3 → ℕ) (t : ℕ) (m : Masks k t) (u v : Config k t) (x : FiniteOrigin k t) (d e : FiniteDirection)
+    (hde : d ≠ e) (huv : ∀ l ∈ m.E, u l = v l)
+    (hkeep : (∀ l ∈ finitePlaquette k t x d e hde, l.1 ∈ m.E) ∧ ∃ l ∈ finitePlaquette k t x d e hde, l.1 ∈ m.Q) =>
+  retainedPlaquetteTrace_congr._proof_1_2 k t m u v x d e hde huv hkeep
+'AxiomFiniteNeutralSourceTyping.retainedExtension_agrees_coordinate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AxiomFiniteNeutralSourceTyping.retainedExtension_agrees' depends on axioms: [propext, Classical.choice, Quot.sound]
+theorem AxiomFiniteNeutralSourceTyping.retainedExtension_agrees : ∀ (k : Fin 3 → ℕ) (t : ℕ)
+  (E : Finset (FiniteRawLink k t)) (u : Config k t), ∀ l ∈ E, u l = retainedExtension k t E (E.restrict u) l :=
+fun (k : Fin 3 → ℕ) (t : ℕ) (E : Finset (FiniteRawLink k t)) (u : Config k t) (l : FiniteRawLink k t) (a : l ∈ E) =>
+  retainedExtension_agrees_coordinate k t E u l a
+'AxiomFiniteNeutralSourceTyping.retainedExtension_measurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+theorem AxiomFiniteNeutralSourceTyping.retainedExtension_measurable : ∀ (k : Fin 3 → ℕ) (t : ℕ)
+  (E : Finset (FiniteRawLink k t)), Measurable (retainedExtension k t E) :=
+fun (k : Fin 3 → ℕ) (t : ℕ) (E : Finset (FiniteRawLink k t)) =>
+  Measurable.comp (measurable_piEquivPiSubtypeProd_symm (fun (i : FiniteRawLink k t) => SU2) (Membership.mem E))
+    measurable_prodMk_right
+cumulative profiling times:
+	attribute application 0.0263ms
+	congr simp thm 1.12ms
+	declTypeLinter 1.17ms
+	elaboration 0.67ms
+	fix level params 0.036ms
+	grind 41.8ms
+	grind ac 0.012ms
+	grind cutsat 0.0919ms
+	grind ematch 4.69ms
+	grind linarith 0.0377ms
+	grind mark subsingleton 3.38ms
+	grind ring 0.0794ms
+	grind simp 14.7ms
+	instantiate metavars 0.79ms
+	let-to-have transformation 0.0252ms
+	process pre-definitions 0.298ms
+	share common exprs 0.195ms
+	simp 7.33ms
+	sym canon 8.83ms
+	sym typeclass inference 39.8ms
+	tactic execution 29.8ms
+	tacticAnalysis 3.89ms
+	type checking 13.8ms
+	typeclass inference 4.44ms

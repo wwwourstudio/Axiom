@@ -1,0 +1,92 @@
+RETAINED_LEAF AxiomFiniteNeutralSourceTyping.retainedPlaquetteTrace_congr
+case pos
+k : Fin 3 → ℕ
+t : ℕ
+m : Masks k t
+u v : Config k t
+huv : ∀ l ∈ m.E, u l = v l
+x✝² : FiniteOrigin k t
+a✝² : x✝² ∈ Finset.univ
+x✝¹ : FiniteDirection
+a✝¹ : x✝¹ ∈ Finset.univ
+x✝ : FiniteDirection
+a✝ : x✝ ∈ Finset.univ
+h✝¹ : finiteDirectionRank x✝¹ < finiteDirectionRank x✝
+h✝ : (∀ l ∈ finitePlaquette k t x✝² x✝¹ x✝ ⋯, l.1 ∈ m.E) ∧ ∃ l ∈ finitePlaquette k t x✝² x✝¹ x✝ ⋯, l.1 ∈ m.Q
+⊢ 1 - finitePlaquetteDefect k t u x✝² x✝¹ x✝ ⋯ = 1 - finitePlaquetteDefect k t v x✝² x✝¹ x✝ ⋯
+NATIVE_SYNTACTIC_REFLEXIVE_BRANCH
+'AxiomFiniteNeutralSourceTyping.componentEnergy_congr_retained' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+theorem AxiomFiniteNeutralSourceTyping.componentEnergy_congr_retained : ∀ (k : Fin 3 → ℕ) (t : ℕ) (m : Masks k t)
+  (u v : Config k t), (∀ l ∈ m.E, u l = v l) → componentEnergy k t m u = componentEnergy k t m v :=
+fun (k : Fin 3 → ℕ) (t : ℕ) (m : Masks k t) (u v : Config k t) (huv : ∀ l ∈ m.E, u l = v l) =>
+  id
+    (Finset.sum_congr (Eq.refl Finset.univ) fun (x : FiniteOrigin k t) (a : x ∈ Finset.univ) =>
+      Finset.sum_congr (Eq.refl Finset.univ) fun (x_1 : FiniteDirection) (a : x_1 ∈ Finset.univ) =>
+        Finset.sum_congr (Eq.refl Finset.univ) fun (x_2 : FiniteDirection) (a : x_2 ∈ Finset.univ) =>
+          if h : finiteDirectionRank x_1 < finiteDirectionRank x_2 then
+            Eq.mpr (id (congr (congrArg Eq (dite_eq_left h)) (dite_eq_left h)))
+              (id
+                (if h_1 :
+                    (∀ l ∈ finitePlaquette k t x x_1 x_2 (componentEnergy._proof_1 x_1 x_2 h), l.1 ∈ m.E) ∧
+                      ∃ l ∈ finitePlaquette k t x x_1 x_2 (componentEnergy._proof_1 x_1 x_2 h), l.1 ∈ m.Q then
+                  Eq.mpr (id (congr (congrArg Eq (ite_eq_left h_1)) (ite_eq_left h_1)))
+                    (retainedPlaquetteTrace_congr k t m u v x x_1 x_2 (componentEnergy._proof_1 x_1 x_2 h) huv h_1)
+                else Eq.mpr (id (congr (congrArg Eq (ite_eq_right h_1)) (ite_eq_right h_1))) (Eq.refl 0)))
+          else Eq.mpr (id (congr (congrArg Eq (dite_eq_right h)) (dite_eq_right h))) (Eq.refl 0))
+'AxiomFiniteNeutralSourceTyping.componentEnergy_factorization' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+theorem AxiomFiniteNeutralSourceTyping.componentEnergy_factorization : ∀ (k : Fin 3 → ℕ) (t : ℕ) (m : Masks k t),
+  componentEnergy k t m = (componentEnergy k t m ∘ retainedExtension k t m.E) ∘ m.E.restrict :=
+fun (k : Fin 3 → ℕ) (t : ℕ) (m : Masks k t) =>
+  funext fun (x : Config k t) =>
+    componentEnergy_congr_retained k t m x (retainedExtension k t m.E (m.E.restrict x))
+      (retainedExtension_agrees k t m.E x)
+'AxiomFiniteNeutralSourceTyping.restrictedComponentEnergy_measurable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+theorem AxiomFiniteNeutralSourceTyping.restrictedComponentEnergy_measurable : ∀ (k : Fin 3 → ℕ) (t : ℕ) (m : Masks k t),
+  Measurable (componentEnergy k t m ∘ retainedExtension k t m.E) :=
+fun (k : Fin 3 → ℕ) (t : ℕ) (m : Masks k t) => restrictedComponentEnergy_measurable._proof_1_1 k t m
+'AxiomFiniteNeutralSourceTyping.componentEnergy_comap_le_rawSigma' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+theorem AxiomFiniteNeutralSourceTyping.componentEnergy_comap_le_rawSigma : ∀ (k : Fin 3 → ℕ) (t : ℕ) (m : Masks k t),
+  MeasurableSpace.comap (componentEnergy k t m) inferInstance ≤ rawSigma k t m.E :=
+fun (k : Fin 3 → ℕ) (t : ℕ) (m : Masks k t) =>
+  MeasurableSpace.comap_le_comap_of_eq_comp (componentEnergy k t m ∘ retainedExtension k t m.E)
+    (restrictedComponentEnergy_measurable k t m) (componentEnergy_factorization k t m)
+'AxiomFiniteNeutralSourceTyping.energyFiberSigma_le_rawSigma' depends on axioms: [propext, Classical.choice, Quot.sound]
+theorem AxiomFiniteNeutralSourceTyping.energyFiberSigma_le_rawSigma : ∀ (k : Fin 3 → ℕ) (t : ℕ) (m : Masks k t),
+  energyFiberSigma k t m ≤ rawSigma k t m.E :=
+fun (k : Fin 3 → ℕ) (t : ℕ) (m : Masks k t) =>
+  sup_le (rawSigma_mask_erased_le k t m) (componentEnergy_comap_le_rawSigma k t m)
+cumulative profiling times:
+	attribute application 0.0448ms
+	congr simp thm 2.68ms
+	declTypeLinter 1.31ms
+	dsimp 1.8ms
+	elaboration 2.84ms
+	fix level params 0.0744ms
+	grind 30.3ms
+	grind ac 0.00313ms
+	grind cutsat 0.623ms
+	grind ematch 2.55ms
+	grind linarith 0.00117ms
+	grind mark subsingleton 0.464ms
+	grind ring 0.329ms
+	grind simp 0.846ms
+	instantiate metavars 0.158ms
+	interpretation 0.552ms
+	let-to-have transformation 0.0283ms
+	process pre-definitions 0.969ms
+	share common exprs 0.401ms
+	simp 31.2ms
+	sym canon 5.39ms
+	sym typeclass inference 5.31ms
+	tactic execution 125ms
+	tacticAnalysis 1.91ms
+	type checking 4.33ms
+	typeclass inference 51ms

@@ -1,0 +1,44 @@
+'AxiomFiniteNeutralSourceTyping.oldSource_project_B_ae_eq_new' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoActualSourceTowerAudit.lean:22:79: error: invalid `grind` theorem, failed to find a usable pattern using different modifiers
+'AxiomFiniteNeutralSourceTyping.oldSource_project_B_ae_eq_new' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+theorem AxiomFiniteNeutralSourceTyping.oldSource_project_B_ae_eq_new : ∀ (k : Fin 3 → ℕ) (t : ℕ) (β h : ℝ),
+  0 ≤ β →
+    ∀ (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d ≠ e) (m : Masks k t),
+      project k t β m.B (oldSource k t β h x d e hde m) =ᵐ[mu k t β] newSource k t β h x d e hde m :=
+fun (k : Fin 3 → ℕ) (t : ℕ) (β h : ℝ) (hβ : 0 ≤ β) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d ≠ e)
+    (m : Masks k t) =>
+  condExp_condExp_of_le (rawSigma_mask_B_le k t m) (rawSigma_le k t m.E)
+'AxiomFiniteNeutralSourceTyping.energyFiberProjection_ae_eq_direct' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoActualSourceTowerAudit.lean:38:89: error: invalid `grind` theorem, failed to find a usable pattern using different modifiers
+'AxiomFiniteNeutralSourceTyping.energyFiberProjection_ae_eq_direct' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+theorem AxiomFiniteNeutralSourceTyping.energyFiberProjection_ae_eq_direct : ∀ (k : Fin 3 → ℕ) (t : ℕ) (β h : ℝ),
+  0 ≤ β →
+    ∀ (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d ≠ e) (m : Masks k t),
+      energyFiberProjection k t β h x d e hde m =ᵐ[mu k t β]
+        (mu k t β)[neutralSource k t β h x d e hde | energyFiberSigma k t m] :=
+fun (k : Fin 3 → ℕ) (t : ℕ) (β h : ℝ) (hβ : 0 ≤ β) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d ≠ e)
+    (m : Masks k t) =>
+  condExp_condExp_of_le (energyFiberSigma_le_rawSigma k t m) (rawSigma_le k t m.E)
+cumulative profiling times:
+	attribute application 0.0191ms
+	declTypeLinter 0.287ms
+	elaboration 0.526ms
+	fix level params 0.0351ms
+	instantiate metavars 0.01ms
+	let-to-have transformation 0.019ms
+	process pre-definitions 0.945ms
+	share common exprs 0.225ms
+	tactic execution 23.2ms
+	tacticAnalysis 1.25ms
+	type checking 6.8ms
+	typeclass inference 186ms

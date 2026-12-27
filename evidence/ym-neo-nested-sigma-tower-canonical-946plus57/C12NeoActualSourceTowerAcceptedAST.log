@@ -1,0 +1,66 @@
+'AxiomFiniteNeutralSourceTyping.oldSource_project_B_ae_eq_new' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+theorem AxiomFiniteNeutralSourceTyping.oldSource_project_B_ae_eq_new : ∀ (k : Fin 3 → ℕ) (t : ℕ) (β h : ℝ),
+  0 ≤ β →
+    ∀ (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d ≠ e) (m : Masks k t),
+      project k t β m.B (oldSource k t β h x d e hde m) =ᵐ[mu k t β] newSource k t β h x d e hde m :=
+fun (k : Fin 3 → ℕ) (t : ℕ) (β h : ℝ) (hβ : 0 ≤ β) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d ≠ e)
+    (m : Masks k t) =>
+  condExp_condExp_of_le (rawSigma_mask_B_le k t m) (rawSigma_le k t m.E)
+'AxiomFiniteNeutralSourceTyping.energyFiberProjection_ae_eq_direct' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+theorem AxiomFiniteNeutralSourceTyping.energyFiberProjection_ae_eq_direct : ∀ (k : Fin 3 → ℕ) (t : ℕ) (β h : ℝ),
+  0 ≤ β →
+    ∀ (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d ≠ e) (m : Masks k t),
+      energyFiberProjection k t β h x d e hde m =ᵐ[mu k t β]
+        (mu k t β)[neutralSource k t β h x d e hde | energyFiberSigma k t m] :=
+fun (k : Fin 3 → ℕ) (t : ℕ) (β h : ℝ) (hβ : 0 ≤ β) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d ≠ e)
+    (m : Masks k t) =>
+  condExp_condExp_of_le (energyFiberSigma_le_rawSigma k t m) (rawSigma_le k t m.E)
+NATIVE_AST AxiomFiniteNeutralSourceTyping.oldSource_project_B_ae_eq_new
+NATIVE_FOLD_DEF_EQ PASS
+NATIVE_TYPE_BEGIN
+∀ [retainedInstance : MeasureTheory.IsProbabilityMeasure (AxiomFiniteNeutralSourceTyping.mu k t β)],
+  AxiomFiniteNeutralSourceTyping.project k t β m.B
+      (AxiomFiniteNeutralSourceTyping.oldSource k t β h x d e hde m) =ᵐ[AxiomFiniteNeutralSourceTyping.mu k t β]
+    AxiomFiniteNeutralSourceTyping.newSource k t β h x d e hde m
+NATIVE_TYPE_END
+NATIVE_FN_BEGIN
+fun [MeasureTheory.IsProbabilityMeasure (AxiomFiniteNeutralSourceTyping.mu k t β)] =>
+  MeasureTheory.condExp_condExp_of_le (AxiomFiniteNeutralSourceTyping.rawSigma_mask_B_le k t m)
+    (AxiomFiniteNeutralSourceTyping.rawSigma_le k t m.E)
+NATIVE_FN_END
+NATIVE_ARG_BEGIN
+AxiomFiniteNeutralSourceTyping.finiteMu_probability k t β hβ
+NATIVE_ARG_END
+NATIVE_AST AxiomFiniteNeutralSourceTyping.energyFiberProjection_ae_eq_direct
+NATIVE_FOLD_DEF_EQ PASS
+NATIVE_TYPE_BEGIN
+∀ [retainedInstance : MeasureTheory.IsProbabilityMeasure (AxiomFiniteNeutralSourceTyping.mu k t β)],
+  AxiomFiniteNeutralSourceTyping.energyFiberProjection k t β h x d e hde m =ᵐ[AxiomFiniteNeutralSourceTyping.mu k t β]
+    (AxiomFiniteNeutralSourceTyping.mu k t β)[AxiomFiniteNeutralSourceTyping.neutralSource k t β h x d e hde |
+      AxiomFiniteNeutralSourceTyping.energyFiberSigma k t m]
+NATIVE_TYPE_END
+NATIVE_FN_BEGIN
+fun [MeasureTheory.IsProbabilityMeasure (AxiomFiniteNeutralSourceTyping.mu k t β)] =>
+  MeasureTheory.condExp_condExp_of_le (AxiomFiniteNeutralSourceTyping.energyFiberSigma_le_rawSigma k t m)
+    (AxiomFiniteNeutralSourceTyping.rawSigma_le k t m.E)
+NATIVE_FN_END
+NATIVE_ARG_BEGIN
+AxiomFiniteNeutralSourceTyping.finiteMu_probability k t β hβ
+NATIVE_ARG_END
+cumulative profiling times:
+	attribute application 0.0188ms
+	declTypeLinter 0.389ms
+	elaboration 0.559ms
+	fix level params 0.0353ms
+	instantiate metavars 0.00975ms
+	let-to-have transformation 0.0195ms
+	process pre-definitions 0.702ms
+	share common exprs 0.229ms
+	tactic execution 16ms
+	tacticAnalysis 0.882ms
+	type checking 5.76ms
+	typeclass inference 183ms

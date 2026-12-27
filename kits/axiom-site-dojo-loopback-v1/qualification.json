@@ -1,0 +1,113 @@
+{
+  "checks": 31,
+  "passed": [
+    "seven actual IPv4 loopback listeners, distinct approved Dojos",
+    "host rejects wrong opaque token or manifest binding",
+    "actual status no execution axiom",
+    "actual admitted synthetic readiness and clarify axiom",
+    "actual status no execution workbenchq",
+    "actual admitted synthetic readiness and clarify workbenchq",
+    "actual status no execution rmi",
+    "actual admitted synthetic readiness and clarify rmi",
+    "actual status no execution zeptoverse",
+    "actual admitted synthetic readiness and clarify zeptoverse",
+    "actual status no execution gather",
+    "actual admitted synthetic readiness and clarify gather",
+    "actual status no execution gardenia",
+    "actual admitted synthetic readiness and clarify gardenia",
+    "actual status no execution cina",
+    "actual admitted synthetic readiness and clarify cina",
+    "all 42 crossed actual HTTP site payloads denied",
+    "same external IDs isolated across sites and reserved readiness namespace",
+    "exact status and readiness replay no new instance",
+    "same site status request ID changed revision collision",
+    "new stale revision gets explicit nonexecuted status",
+    "reserved internal ID cannot be submitted externally",
+    "unsupported readiness fixture and stale revision deny",
+    "client owner/auth flags and arbitrary note/graph/receipt admission rejected",
+    "no Neo endpoint, proposal kind or raw prompt route",
+    "Host spoof, browser Origin, cookies, auth and forwarding headers denied",
+    "POST JSON only, bounded body and malformed JSON rejected",
+    "no CORS and no cached status",
+    "actual listener restart reopens same seven logical Dojos and state",
+    "actual HTTP status/readiness stable historical replay after restart",
+    "only synthetic metadata persisted, no direct worker records"
+  ],
+  "sites": [
+    "axiom",
+    "workbenchq",
+    "rmi",
+    "zeptoverse",
+    "gather",
+    "gardenia",
+    "cina"
+  ],
+  "distinctDojoCount": 7,
+  "orderedWrongSitePairs": 42,
+  "actualCrossedHTTPRequests": 84,
+  "readinessExample": {
+    "version": "axiom.site-dojo.loopback-fixture.v1",
+    "speaker": "site-dojo-controller",
+    "audience": "bound-synthetic-loopback-only",
+    "siteId": "gather-offline",
+    "sourceRevision": "c30dfefe34a10282bbf9026919e34a8413a132555349d11f80532f2f8f9ae57d",
+    "requestId": "same-id",
+    "kind": "readiness",
+    "status": "needs_clarification",
+    "reason": "synthetic_evidence_only_real_site_unapproved",
+    "execution": "none",
+    "proofVerified": false,
+    "productionAuthorized": false,
+    "boundaryReceiptHash": "c55cfff69e3b9a49412158a281a1eadde9f1d36fe5d59f9f1b896be523a648c4",
+    "evidence": {
+      "fixture": "synthetic-arithmetic-readiness-v1",
+      "fixtureOnly": true,
+      "checked": [
+        {
+          "fact": "synthetic-sum",
+          "valueDigest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+          "sources": [
+            {
+              "sourceDigest": "38780089f9b8bb7cd3217a18e686ed8eeba15fe38c9c92222e423ff6e47b4709",
+              "claimReceipt": "fixture-claim"
+            }
+          ]
+        }
+      ],
+      "heldCount": 0,
+      "missing": [
+        {
+          "nodeId": "site-readiness",
+          "premise": "real-site-approval"
+        }
+      ],
+      "runtimeStatus": "unavailable"
+    },
+    "summaryHash": "0273631371aac52579857faa5f51fb5ff0686516a1b547800110850dbd4c6394",
+    "replayed": false
+  },
+  "statusExample": {
+    "version": "axiom.site-dojo.loopback-fixture.v1",
+    "speaker": "site-dojo-controller",
+    "audience": "bound-synthetic-loopback-only",
+    "siteId": "gather-offline",
+    "sourceRevision": "c30dfefe34a10282bbf9026919e34a8413a132555349d11f80532f2f8f9ae57d",
+    "requestId": "same-id",
+    "kind": "status",
+    "status": "unavailable",
+    "reason": "no_qualified_private_runtime",
+    "execution": "none",
+    "proofVerified": false,
+    "productionAuthorized": false,
+    "boundaryReceiptHash": "9c2099901ccfd70896d1e8cf4b7ad77db281ffb418eeea1a5f359b64710effaf",
+    "evidence": null,
+    "summaryHash": "b3c859003ab8d81b74d8607d1ac82914d5a29fb5f8b54998409c48e67984a3cf",
+    "replayed": false
+  },
+  "workerInstances": 0,
+  "actualLearnedInference": false,
+  "productionAuthorized": false,
+  "networkScope": "actual local IPv4 loopback fixture sockets only; no outbound service calls",
+  "status": "verified_synthetic_loopback_only",
+  "state": "isolated private SQLite; removed after close"
+}

@@ -1,0 +1,46 @@
+{
+  "qualification": "metal-ray-intersection-v1",
+  "date": "2026-12-26",
+  "sourceSha256": "1cf18a7dede7905b34c541a089f1c9ddc659121738a7312a20aa6b093e288eb5",
+  "platform": {
+    "device": "Apple M1",
+    "architecture": "arm64",
+    "macOS": "27.0.1",
+    "hasUnifiedMemory": true,
+    "isLowPower": false,
+    "supportsRaytracing": true,
+    "compiler": "installed Xcode swiftc",
+    "target": "arm64-apple-macosx15.0"
+  },
+  "firstAttempt": {
+    "exit": 1,
+    "diagnostic": "unable to load standard library for target 'arm64-apple-macosx27.0.0'",
+    "fix": "explicit Xcode MacOSX SDK and arm64 macOS 15.0 target"
+  },
+  "result": {
+    "exit": 0,
+    "frames": 8,
+    "grid": [
+      96,
+      96
+    ],
+    "rays": 73728,
+    "hits": 7248,
+    "misses": 66480,
+    "mismatches": 0,
+    "maxAbsDepthError": 0.00001844602896161618,
+    "tolerance": 0.0001,
+    "gpuReportedMillis": 0.04787486977875233,
+    "elapsedMillisWithReadbackCPUCheck": 3.5119056701660156,
+    "mode": "Metal GPU compute shader analytic primary-ray sphere intersection, not hardware RT pipeline"
+  },
+  "limits": {
+    "browserWebGPUVerified": false,
+    "hardwareRayTracingPipelineVerified": false,
+    "fullCityVerified": false,
+    "externalCalls": 0,
+    "modelCalls": 0,
+    "privateInputs": 0,
+    "rustCompilerAvailable": false
+  }
+}

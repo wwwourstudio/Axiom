@@ -1,0 +1,2126 @@
+[
+  {
+    "id": "preferredTrace_continuous",
+    "attempt": "preferredTrace_continuous_try000",
+    "tactic": "grind [preferredTrace, finitePlaquetteDefect_continuous, Continuous.sub, continuous_const]",
+    "modelLabel": "grind",
+    "modelScore": 4.914972193873381,
+    "attachedVerifiedPremises": [
+      "preferredTrace",
+      "finitePlaquetteDefect_continuous",
+      "Continuous.sub",
+      "continuous_const"
+    ],
+    "goal": "theorem preferredTrace_continuous_try000 (k : Fin 3 \u2192 Nat) (t : Nat) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d \u2260 e) : Continuous (preferredTrace k t x d e hde)"
+  },
+  {
+    "id": "preferredTrace_continuous",
+    "attempt": "preferredTrace_continuous_try001",
+    "tactic": "simp [preferredTrace, finitePlaquetteDefect_continuous, Continuous.sub, continuous_const]",
+    "modelLabel": "simp",
+    "modelScore": -1.0846089415664062,
+    "attachedVerifiedPremises": [
+      "preferredTrace",
+      "finitePlaquetteDefect_continuous",
+      "Continuous.sub",
+      "continuous_const"
+    ],
+    "goal": "theorem preferredTrace_continuous_try001 (k : Fin 3 \u2192 Nat) (t : Nat) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d \u2260 e) : Continuous (preferredTrace k t x d e hde)"
+  },
+  {
+    "id": "preferredTrace_continuous",
+    "attempt": "preferredTrace_continuous_try002",
+    "tactic": "rfl",
+    "modelLabel": "rfl",
+    "modelScore": -1.2472583445455374,
+    "attachedVerifiedPremises": [],
+    "goal": "theorem preferredTrace_continuous_try002 (k : Fin 3 \u2192 Nat) (t : Nat) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d \u2260 e) : Continuous (preferredTrace k t x d e hde)"
+  },
+  {
+    "id": "preferredTrace_continuous",
+    "attempt": "preferredTrace_continuous_try003",
+    "tactic": "intros; omega",
+    "modelLabel": "intros; omega",
+    "modelScore": -1.2486720027339855,
+    "attachedVerifiedPremises": [],
+    "goal": "theorem preferredTrace_continuous_try003 (k : Fin 3 \u2192 Nat) (t : Nat) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d \u2260 e) : Continuous (preferredTrace k t x d e hde)"
+  },
+  {
+    "id": "preferredTrace_continuous",
+    "attempt": "preferredTrace_continuous_try004",
+    "tactic": "simp_all; omega",
+    "modelLabel": "simp_all; omega",
+    "modelScore": -1.2512004333226274,
+    "attachedVerifiedPremises": [],
+    "goal": "theorem preferredTrace_continuous_try004 (k : Fin 3 \u2192 Nat) (t : Nat) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d \u2260 e) : Continuous (preferredTrace k t x d e hde)"
+  },
+  {
+    "id": "preferredTrace_continuous",
+    "attempt": "preferredTrace_continuous_try005",
+    "tactic": "decide",
+    "modelLabel": "decide",
+    "modelScore": -1.3750389970662753,
+    "attachedVerifiedPremises": [],
+    "goal": "theorem preferredTrace_continuous_try005 (k : Fin 3 \u2192 Nat) (t : Nat) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d \u2260 e) : Continuous (preferredTrace k t x d e hde)"
+  },
+  {
+    "id": "preferredTrace_continuous",
+    "attempt": "preferredTrace_continuous_try006",
+    "tactic": "exact?",
+    "modelLabel": "exact?",
+    "modelScore": -1.5956573091180988,
+    "attachedVerifiedPremises": [],
+    "goal": "theorem preferredTrace_continuous_try006 (k : Fin 3 \u2192 Nat) (t : Nat) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d \u2260 e) : Continuous (preferredTrace k t x d e hde)"
+  },
+  {
+    "id": "preferredTrace_continuous",
+    "attempt": "preferredTrace_continuous_try007",
+    "tactic": "grind",
+    "modelLabel": "grind",
+    "modelScore": 4.914972193873381,
+    "attachedVerifiedPremises": [],
+    "goal": "theorem preferredTrace_continuous_try007 (k : Fin 3 \u2192 Nat) (t : Nat) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d \u2260 e) : Continuous (preferredTrace k t x d e hde)"
+  },
+  {
+    "id": "preferredTrace_continuous",
+    "attempt": "preferredTrace_continuous_try008",
+    "tactic": "simp",
+    "modelLabel": "simp",
+    "modelScore": -1.0846089415664062,
+    "attachedVerifiedPremises": [],
+    "goal": "theorem preferredTrace_continuous_try008 (k : Fin 3 \u2192 Nat) (t : Nat) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d \u2260 e) : Continuous (preferredTrace k t x d e hde)"
+  },
+  {
+    "id": "preferredTrace_continuous",
+    "attempt": "preferredTrace_continuous_try009",
+    "tactic": "grind [preferredTrace]",
+    "modelLabel": "grind",
+    "modelScore": 4.914972193873381,
+    "attachedVerifiedPremises": [
+      "preferredTrace"
+    ],
+    "goal": "theorem preferredTrace_continuous_try009 (k : Fin 3 \u2192 Nat) (t : Nat) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d \u2260 e) : Continuous (preferredTrace k t x d e hde)"
+  },
+  {
+    "id": "preferredTrace_continuous",
+    "attempt": "preferredTrace_continuous_try010",
+    "tactic": "simp [preferredTrace]",
+    "modelLabel": "simp",
+    "modelScore": -1.0846089415664062,
+    "attachedVerifiedPremises": [
+      "preferredTrace"
+    ],
+    "goal": "theorem preferredTrace_continuous_try010 (k : Fin 3 \u2192 Nat) (t : Nat) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d \u2260 e) : Continuous (preferredTrace k t x d e hde)"
+  },
+  {
+    "id": "preferredTrace_continuous",
+    "attempt": "preferredTrace_continuous_try011",
+    "tactic": "grind [finitePlaquetteDefect_continuous]",
+    "modelLabel": "grind",
+    "modelScore": 4.914972193873381,
+    "attachedVerifiedPremises": [
+      "finitePlaquetteDefect_continuous"
+    ],
+    "goal": "theorem preferredTrace_continuous_try011 (k : Fin 3 \u2192 Nat) (t : Nat) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d \u2260 e) : Continuous (preferredTrace k t x d e hde)"
+  },
+  {
+    "id": "preferredTrace_continuous",
+    "attempt": "preferredTrace_continuous_try012",
+    "tactic": "simp [finitePlaquetteDefect_continuous]",
+    "modelLabel": "simp",
+    "modelScore": -1.0846089415664062,
+    "attachedVerifiedPremises": [
+      "finitePlaquetteDefect_continuous"
+    ],
+    "goal": "theorem preferredTrace_continuous_try012 (k : Fin 3 \u2192 Nat) (t : Nat) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d \u2260 e) : Continuous (preferredTrace k t x d e hde)"
+  },
+  {
+    "id": "preferredTrace_continuous",
+    "attempt": "preferredTrace_continuous_try013",
+    "tactic": "grind [Continuous.sub]",
+    "modelLabel": "grind",
+    "modelScore": 4.914972193873381,
+    "attachedVerifiedPremises": [
+      "Continuous.sub"
+    ],
+    "goal": "theorem preferredTrace_continuous_try013 (k : Fin 3 \u2192 Nat) (t : Nat) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d \u2260 e) : Continuous (preferredTrace k t x d e hde)"
+  },
+  {
+    "id": "preferredTrace_continuous",
+    "attempt": "preferredTrace_continuous_try014",
+    "tactic": "simp [Continuous.sub]",
+    "modelLabel": "simp",
+    "modelScore": -1.0846089415664062,
+    "attachedVerifiedPremises": [
+      "Continuous.sub"
+    ],
+    "goal": "theorem preferredTrace_continuous_try014 (k : Fin 3 \u2192 Nat) (t : Nat) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d \u2260 e) : Continuous (preferredTrace k t x d e hde)"
+  },
+  {
+    "id": "preferredTrace_continuous",
+    "attempt": "preferredTrace_continuous_try015",
+    "tactic": "grind [continuous_const]",
+    "modelLabel": "grind",
+    "modelScore": 4.914972193873381,
+    "attachedVerifiedPremises": [
+      "continuous_const"
+    ],
+    "goal": "theorem preferredTrace_continuous_try015 (k : Fin 3 \u2192 Nat) (t : Nat) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d \u2260 e) : Continuous (preferredTrace k t x d e hde)"
+  },
+  {
+    "id": "preferredTrace_continuous",
+    "attempt": "preferredTrace_continuous_try016",
+    "tactic": "simp [continuous_const]",
+    "modelLabel": "simp",
+    "modelScore": -1.0846089415664062,
+    "attachedVerifiedPremises": [
+      "continuous_const"
+    ],
+    "goal": "theorem preferredTrace_continuous_try016 (k : Fin 3 \u2192 Nat) (t : Nat) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d \u2260 e) : Continuous (preferredTrace k t x d e hde)"
+  },
+  {
+    "id": "preferredTrace_continuous",
+    "attempt": "preferredTrace_continuous_try017",
+    "tactic": "grind [preferredTrace, finitePlaquetteDefect_continuous]",
+    "modelLabel": "grind",
+    "modelScore": 4.914972193873381,
+    "attachedVerifiedPremises": [
+      "preferredTrace",
+      "finitePlaquetteDefect_continuous"
+    ],
+    "goal": "theorem preferredTrace_continuous_try017 (k : Fin 3 \u2192 Nat) (t : Nat) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d \u2260 e) : Continuous (preferredTrace k t x d e hde)"
+  },
+  {
+    "id": "preferredTrace_continuous",
+    "attempt": "preferredTrace_continuous_try018",
+    "tactic": "simp [preferredTrace, finitePlaquetteDefect_continuous]",
+    "modelLabel": "simp",
+    "modelScore": -1.0846089415664062,
+    "attachedVerifiedPremises": [
+      "preferredTrace",
+      "finitePlaquetteDefect_continuous"
+    ],
+    "goal": "theorem preferredTrace_continuous_try018 (k : Fin 3 \u2192 Nat) (t : Nat) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d \u2260 e) : Continuous (preferredTrace k t x d e hde)"
+  },
+  {
+    "id": "preferredTrace_continuous",
+    "attempt": "preferredTrace_continuous_try019",
+    "tactic": "grind [preferredTrace, Continuous.sub]",
+    "modelLabel": "grind",
+    "modelScore": 4.914972193873381,
+    "attachedVerifiedPremises": [
+      "preferredTrace",
+      "Continuous.sub"
+    ],
+    "goal": "theorem preferredTrace_continuous_try019 (k : Fin 3 \u2192 Nat) (t : Nat) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d \u2260 e) : Continuous (preferredTrace k t x d e hde)"
+  },
+  {
+    "id": "preferredTrace_continuous",
+    "attempt": "preferredTrace_continuous_try020",
+    "tactic": "simp [preferredTrace, Continuous.sub]",
+    "modelLabel": "simp",
+    "modelScore": -1.0846089415664062,
+    "attachedVerifiedPremises": [
+      "preferredTrace",
+      "Continuous.sub"
+    ],
+    "goal": "theorem preferredTrace_continuous_try020 (k : Fin 3 \u2192 Nat) (t : Nat) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d \u2260 e) : Continuous (preferredTrace k t x d e hde)"
+  },
+  {
+    "id": "preferredTrace_continuous",
+    "attempt": "preferredTrace_continuous_try021",
+    "tactic": "grind [preferredTrace, continuous_const]",
+    "modelLabel": "grind",
+    "modelScore": 4.914972193873381,
+    "attachedVerifiedPremises": [
+      "preferredTrace",
+      "continuous_const"
+    ],
+    "goal": "theorem preferredTrace_continuous_try021 (k : Fin 3 \u2192 Nat) (t : Nat) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d \u2260 e) : Continuous (preferredTrace k t x d e hde)"
+  },
+  {
+    "id": "preferredTrace_continuous",
+    "attempt": "preferredTrace_continuous_try022",
+    "tactic": "simp [preferredTrace, continuous_const]",
+    "modelLabel": "simp",
+    "modelScore": -1.0846089415664062,
+    "attachedVerifiedPremises": [
+      "preferredTrace",
+      "continuous_const"
+    ],
+    "goal": "theorem preferredTrace_continuous_try022 (k : Fin 3 \u2192 Nat) (t : Nat) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d \u2260 e) : Continuous (preferredTrace k t x d e hde)"
+  },
+  {
+    "id": "preferredTrace_continuous",
+    "attempt": "preferredTrace_continuous_try023",
+    "tactic": "grind [finitePlaquetteDefect_continuous, Continuous.sub]",
+    "modelLabel": "grind",
+    "modelScore": 4.914972193873381,
+    "attachedVerifiedPremises": [
+      "finitePlaquetteDefect_continuous",
+      "Continuous.sub"
+    ],
+    "goal": "theorem preferredTrace_continuous_try023 (k : Fin 3 \u2192 Nat) (t : Nat) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d \u2260 e) : Continuous (preferredTrace k t x d e hde)"
+  },
+  {
+    "id": "preferredTrace_continuous",
+    "attempt": "preferredTrace_continuous_try024",
+    "tactic": "simp [finitePlaquetteDefect_continuous, Continuous.sub]",
+    "modelLabel": "simp",
+    "modelScore": -1.0846089415664062,
+    "attachedVerifiedPremises": [
+      "finitePlaquetteDefect_continuous",
+      "Continuous.sub"
+    ],
+    "goal": "theorem preferredTrace_continuous_try024 (k : Fin 3 \u2192 Nat) (t : Nat) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d \u2260 e) : Continuous (preferredTrace k t x d e hde)"
+  },
+  {
+    "id": "preferredTrace_continuous",
+    "attempt": "preferredTrace_continuous_try025",
+    "tactic": "grind [finitePlaquetteDefect_continuous, continuous_const]",
+    "modelLabel": "grind",
+    "modelScore": 4.914972193873381,
+    "attachedVerifiedPremises": [
+      "finitePlaquetteDefect_continuous",
+      "continuous_const"
+    ],
+    "goal": "theorem preferredTrace_continuous_try025 (k : Fin 3 \u2192 Nat) (t : Nat) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d \u2260 e) : Continuous (preferredTrace k t x d e hde)"
+  },
+  {
+    "id": "preferredTrace_continuous",
+    "attempt": "preferredTrace_continuous_try026",
+    "tactic": "simp [finitePlaquetteDefect_continuous, continuous_const]",
+    "modelLabel": "simp",
+    "modelScore": -1.0846089415664062,
+    "attachedVerifiedPremises": [
+      "finitePlaquetteDefect_continuous",
+      "continuous_const"
+    ],
+    "goal": "theorem preferredTrace_continuous_try026 (k : Fin 3 \u2192 Nat) (t : Nat) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d \u2260 e) : Continuous (preferredTrace k t x d e hde)"
+  },
+  {
+    "id": "preferredTrace_continuous",
+    "attempt": "preferredTrace_continuous_try027",
+    "tactic": "grind [Continuous.sub, continuous_const]",
+    "modelLabel": "grind",
+    "modelScore": 4.914972193873381,
+    "attachedVerifiedPremises": [
+      "Continuous.sub",
+      "continuous_const"
+    ],
+    "goal": "theorem preferredTrace_continuous_try027 (k : Fin 3 \u2192 Nat) (t : Nat) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d \u2260 e) : Continuous (preferredTrace k t x d e hde)"
+  },
+  {
+    "id": "preferredTrace_continuous",
+    "attempt": "preferredTrace_continuous_try028",
+    "tactic": "simp [Continuous.sub, continuous_const]",
+    "modelLabel": "simp",
+    "modelScore": -1.0846089415664062,
+    "attachedVerifiedPremises": [
+      "Continuous.sub",
+      "continuous_const"
+    ],
+    "goal": "theorem preferredTrace_continuous_try028 (k : Fin 3 \u2192 Nat) (t : Nat) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d \u2260 e) : Continuous (preferredTrace k t x d e hde)"
+  },
+  {
+    "id": "preferredTrace_continuous",
+    "attempt": "preferredTrace_continuous_try029",
+    "tactic": "grind [preferredTrace, finitePlaquetteDefect_continuous, Continuous.sub]",
+    "modelLabel": "grind",
+    "modelScore": 4.914972193873381,
+    "attachedVerifiedPremises": [
+      "preferredTrace",
+      "finitePlaquetteDefect_continuous",
+      "Continuous.sub"
+    ],
+    "goal": "theorem preferredTrace_continuous_try029 (k : Fin 3 \u2192 Nat) (t : Nat) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d \u2260 e) : Continuous (preferredTrace k t x d e hde)"
+  },
+  {
+    "id": "preferredTrace_continuous",
+    "attempt": "preferredTrace_continuous_try030",
+    "tactic": "simp [preferredTrace, finitePlaquetteDefect_continuous, Continuous.sub]",
+    "modelLabel": "simp",
+    "modelScore": -1.0846089415664062,
+    "attachedVerifiedPremises": [
+      "preferredTrace",
+      "finitePlaquetteDefect_continuous",
+      "Continuous.sub"
+    ],
+    "goal": "theorem preferredTrace_continuous_try030 (k : Fin 3 \u2192 Nat) (t : Nat) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d \u2260 e) : Continuous (preferredTrace k t x d e hde)"
+  },
+  {
+    "id": "preferredTrace_continuous",
+    "attempt": "preferredTrace_continuous_try031",
+    "tactic": "grind [preferredTrace, finitePlaquetteDefect_continuous, continuous_const]",
+    "modelLabel": "grind",
+    "modelScore": 4.914972193873381,
+    "attachedVerifiedPremises": [
+      "preferredTrace",
+      "finitePlaquetteDefect_continuous",
+      "continuous_const"
+    ],
+    "goal": "theorem preferredTrace_continuous_try031 (k : Fin 3 \u2192 Nat) (t : Nat) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d \u2260 e) : Continuous (preferredTrace k t x d e hde)"
+  },
+  {
+    "id": "preferredTrace_continuous",
+    "attempt": "preferredTrace_continuous_try032",
+    "tactic": "simp [preferredTrace, finitePlaquetteDefect_continuous, continuous_const]",
+    "modelLabel": "simp",
+    "modelScore": -1.0846089415664062,
+    "attachedVerifiedPremises": [
+      "preferredTrace",
+      "finitePlaquetteDefect_continuous",
+      "continuous_const"
+    ],
+    "goal": "theorem preferredTrace_continuous_try032 (k : Fin 3 \u2192 Nat) (t : Nat) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d \u2260 e) : Continuous (preferredTrace k t x d e hde)"
+  },
+  {
+    "id": "preferredTrace_continuous",
+    "attempt": "preferredTrace_continuous_try033",
+    "tactic": "grind [preferredTrace, Continuous.sub, continuous_const]",
+    "modelLabel": "grind",
+    "modelScore": 4.914972193873381,
+    "attachedVerifiedPremises": [
+      "preferredTrace",
+      "Continuous.sub",
+      "continuous_const"
+    ],
+    "goal": "theorem preferredTrace_continuous_try033 (k : Fin 3 \u2192 Nat) (t : Nat) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d \u2260 e) : Continuous (preferredTrace k t x d e hde)"
+  },
+  {
+    "id": "preferredTrace_continuous",
+    "attempt": "preferredTrace_continuous_try034",
+    "tactic": "simp [preferredTrace, Continuous.sub, continuous_const]",
+    "modelLabel": "simp",
+    "modelScore": -1.0846089415664062,
+    "attachedVerifiedPremises": [
+      "preferredTrace",
+      "Continuous.sub",
+      "continuous_const"
+    ],
+    "goal": "theorem preferredTrace_continuous_try034 (k : Fin 3 \u2192 Nat) (t : Nat) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d \u2260 e) : Continuous (preferredTrace k t x d e hde)"
+  },
+  {
+    "id": "preferredTrace_continuous",
+    "attempt": "preferredTrace_continuous_try035",
+    "tactic": "grind [finitePlaquetteDefect_continuous, Continuous.sub, continuous_const]",
+    "modelLabel": "grind",
+    "modelScore": 4.914972193873381,
+    "attachedVerifiedPremises": [
+      "finitePlaquetteDefect_continuous",
+      "Continuous.sub",
+      "continuous_const"
+    ],
+    "goal": "theorem preferredTrace_continuous_try035 (k : Fin 3 \u2192 Nat) (t : Nat) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d \u2260 e) : Continuous (preferredTrace k t x d e hde)"
+  },
+  {
+    "id": "preferredTrace_continuous",
+    "attempt": "preferredTrace_continuous_try036",
+    "tactic": "simp [finitePlaquetteDefect_continuous, Continuous.sub, continuous_const]",
+    "modelLabel": "simp",
+    "modelScore": -1.0846089415664062,
+    "attachedVerifiedPremises": [
+      "finitePlaquetteDefect_continuous",
+      "Continuous.sub",
+      "continuous_const"
+    ],
+    "goal": "theorem preferredTrace_continuous_try036 (k : Fin 3 \u2192 Nat) (t : Nat) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d \u2260 e) : Continuous (preferredTrace k t x d e hde)"
+  },
+  {
+    "id": "preferredTrace_abs_le_one",
+    "attempt": "preferredTrace_abs_le_one_try000",
+    "tactic": "grind [preferredTrace, finitePlaquetteDefect, su2_trace_defect_bounded, abs_le]",
+    "modelLabel": "grind",
+    "modelScore": 4.959899594559649,
+    "attachedVerifiedPremises": [
+      "preferredTrace",
+      "finitePlaquetteDefect",
+      "su2_trace_defect_bounded",
+      "abs_le"
+    ],
+    "goal": "theorem preferredTrace_abs_le_one_try000 (k : Fin 3 \u2192 Nat) (t : Nat) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d \u2260 e) (u : Config k t) : |preferredTrace k t x d e hde u| \u2264 (1 : \u211d)"
+  },
+  {
+    "id": "preferredTrace_abs_le_one",
+    "attempt": "preferredTrace_abs_le_one_try001",
+    "tactic": "simp [preferredTrace, finitePlaquetteDefect, su2_trace_defect_bounded, abs_le]",
+    "modelLabel": "simp",
+    "modelScore": -1.0930926523193965,
+    "attachedVerifiedPremises": [
+      "preferredTrace",
+      "finitePlaquetteDefect",
+      "su2_trace_defect_bounded",
+      "abs_le"
+    ],
+    "goal": "theorem preferredTrace_abs_le_one_try001 (k : Fin 3 \u2192 Nat) (t : Nat) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d \u2260 e) (u : Config k t) : |preferredTrace k t x d e hde u| \u2264 (1 : \u211d)"
+  },
+  {
+    "id": "preferredTrace_abs_le_one",
+    "attempt": "preferredTrace_abs_le_one_try002",
+    "tactic": "exact?",
+    "modelLabel": "exact?",
+    "modelScore": -1.0990794726593518,
+    "attachedVerifiedPremises": [],
+    "goal": "theorem preferredTrace_abs_le_one_try002 (k : Fin 3 \u2192 Nat) (t : Nat) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d \u2260 e) (u : Config k t) : |preferredTrace k t x d e hde u| \u2264 (1 : \u211d)"
+  },
+  {
+    "id": "preferredTrace_abs_le_one",
+    "attempt": "preferredTrace_abs_le_one_try003",
+    "tactic": "intros; omega",
+    "modelLabel": "intros; omega",
+    "modelScore": -1.1408793187606563,
+    "attachedVerifiedPremises": [],
+    "goal": "theorem preferredTrace_abs_le_one_try003 (k : Fin 3 \u2192 Nat) (t : Nat) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d \u2260 e) (u : Config k t) : |preferredTrace k t x d e hde u| \u2264 (1 : \u211d)"
+  },
+  {
+    "id": "preferredTrace_abs_le_one",
+    "attempt": "preferredTrace_abs_le_one_try004",
+    "tactic": "simp_all; omega",
+    "modelLabel": "simp_all; omega",
+    "modelScore": -1.1466212369902817,
+    "attachedVerifiedPremises": [],
+    "goal": "theorem preferredTrace_abs_le_one_try004 (k : Fin 3 \u2192 Nat) (t : Nat) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d \u2260 e) (u : Config k t) : |preferredTrace k t x d e hde u| \u2264 (1 : \u211d)"
+  },
+  {
+    "id": "preferredTrace_abs_le_one",
+    "attempt": "preferredTrace_abs_le_one_try005",
+    "tactic": "rfl",
+    "modelLabel": "rfl",
+    "modelScore": -1.1612114569960803,
+    "attachedVerifiedPremises": [],
+    "goal": "theorem preferredTrace_abs_le_one_try005 (k : Fin 3 \u2192 Nat) (t : Nat) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d \u2260 e) (u : Config k t) : |preferredTrace k t x d e hde u| \u2264 (1 : \u211d)"
+  },
+  {
+    "id": "preferredTrace_abs_le_one",
+    "attempt": "preferredTrace_abs_le_one_try006",
+    "tactic": "decide",
+    "modelLabel": "decide",
+    "modelScore": -1.3351844671048378,
+    "attachedVerifiedPremises": [],
+    "goal": "theorem preferredTrace_abs_le_one_try006 (k : Fin 3 \u2192 Nat) (t : Nat) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d \u2260 e) (u : Config k t) : |preferredTrace k t x d e hde u| \u2264 (1 : \u211d)"
+  },
+  {
+    "id": "preferredTrace_abs_le_one",
+    "attempt": "preferredTrace_abs_le_one_try007",
+    "tactic": "grind",
+    "modelLabel": "grind",
+    "modelScore": 4.959899594559649,
+    "attachedVerifiedPremises": [],
+    "goal": "theorem preferredTrace_abs_le_one_try007 (k : Fin 3 \u2192 Nat) (t : Nat) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d \u2260 e) (u : Config k t) : |preferredTrace k t x d e hde u| \u2264 (1 : \u211d)"
+  },
+  {
+    "id": "preferredTrace_abs_le_one",
+    "attempt": "preferredTrace_abs_le_one_try008",
+    "tactic": "simp",
+    "modelLabel": "simp",
+    "modelScore": -1.0930926523193965,
+    "attachedVerifiedPremises": [],
+    "goal": "theorem preferredTrace_abs_le_one_try008 (k : Fin 3 \u2192 Nat) (t : Nat) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d \u2260 e) (u : Config k t) : |preferredTrace k t x d e hde u| \u2264 (1 : \u211d)"
+  },
+  {
+    "id": "preferredTrace_abs_le_one",
+    "attempt": "preferredTrace_abs_le_one_try009",
+    "tactic": "grind [preferredTrace]",
+    "modelLabel": "grind",
+    "modelScore": 4.959899594559649,
+    "attachedVerifiedPremises": [
+      "preferredTrace"
+    ],
+    "goal": "theorem preferredTrace_abs_le_one_try009 (k : Fin 3 \u2192 Nat) (t : Nat) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d \u2260 e) (u : Config k t) : |preferredTrace k t x d e hde u| \u2264 (1 : \u211d)"
+  },
+  {
+    "id": "preferredTrace_abs_le_one",
+    "attempt": "preferredTrace_abs_le_one_try010",
+    "tactic": "simp [preferredTrace]",
+    "modelLabel": "simp",
+    "modelScore": -1.0930926523193965,
+    "attachedVerifiedPremises": [
+      "preferredTrace"
+    ],
+    "goal": "theorem preferredTrace_abs_le_one_try010 (k : Fin 3 \u2192 Nat) (t : Nat) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d \u2260 e) (u : Config k t) : |preferredTrace k t x d e hde u| \u2264 (1 : \u211d)"
+  },
+  {
+    "id": "preferredTrace_abs_le_one",
+    "attempt": "preferredTrace_abs_le_one_try011",
+    "tactic": "grind [finitePlaquetteDefect]",
+    "modelLabel": "grind",
+    "modelScore": 4.959899594559649,
+    "attachedVerifiedPremises": [
+      "finitePlaquetteDefect"
+    ],
+    "goal": "theorem preferredTrace_abs_le_one_try011 (k : Fin 3 \u2192 Nat) (t : Nat) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d \u2260 e) (u : Config k t) : |preferredTrace k t x d e hde u| \u2264 (1 : \u211d)"
+  },
+  {
+    "id": "preferredTrace_abs_le_one",
+    "attempt": "preferredTrace_abs_le_one_try012",
+    "tactic": "simp [finitePlaquetteDefect]",
+    "modelLabel": "simp",
+    "modelScore": -1.0930926523193965,
+    "attachedVerifiedPremises": [
+      "finitePlaquetteDefect"
+    ],
+    "goal": "theorem preferredTrace_abs_le_one_try012 (k : Fin 3 \u2192 Nat) (t : Nat) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d \u2260 e) (u : Config k t) : |preferredTrace k t x d e hde u| \u2264 (1 : \u211d)"
+  },
+  {
+    "id": "preferredTrace_abs_le_one",
+    "attempt": "preferredTrace_abs_le_one_try013",
+    "tactic": "grind [su2_trace_defect_bounded]",
+    "modelLabel": "grind",
+    "modelScore": 4.959899594559649,
+    "attachedVerifiedPremises": [
+      "su2_trace_defect_bounded"
+    ],
+    "goal": "theorem preferredTrace_abs_le_one_try013 (k : Fin 3 \u2192 Nat) (t : Nat) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d \u2260 e) (u : Config k t) : |preferredTrace k t x d e hde u| \u2264 (1 : \u211d)"
+  },
+  {
+    "id": "preferredTrace_abs_le_one",
+    "attempt": "preferredTrace_abs_le_one_try014",
+    "tactic": "simp [su2_trace_defect_bounded]",
+    "modelLabel": "simp",
+    "modelScore": -1.0930926523193965,
+    "attachedVerifiedPremises": [
+      "su2_trace_defect_bounded"
+    ],
+    "goal": "theorem preferredTrace_abs_le_one_try014 (k : Fin 3 \u2192 Nat) (t : Nat) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d \u2260 e) (u : Config k t) : |preferredTrace k t x d e hde u| \u2264 (1 : \u211d)"
+  },
+  {
+    "id": "preferredTrace_abs_le_one",
+    "attempt": "preferredTrace_abs_le_one_try015",
+    "tactic": "grind [abs_le]",
+    "modelLabel": "grind",
+    "modelScore": 4.959899594559649,
+    "attachedVerifiedPremises": [
+      "abs_le"
+    ],
+    "goal": "theorem preferredTrace_abs_le_one_try015 (k : Fin 3 \u2192 Nat) (t : Nat) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d \u2260 e) (u : Config k t) : |preferredTrace k t x d e hde u| \u2264 (1 : \u211d)"
+  },
+  {
+    "id": "preferredTrace_abs_le_one",
+    "attempt": "preferredTrace_abs_le_one_try016",
+    "tactic": "simp [abs_le]",
+    "modelLabel": "simp",
+    "modelScore": -1.0930926523193965,
+    "attachedVerifiedPremises": [
+      "abs_le"
+    ],
+    "goal": "theorem preferredTrace_abs_le_one_try016 (k : Fin 3 \u2192 Nat) (t : Nat) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d \u2260 e) (u : Config k t) : |preferredTrace k t x d e hde u| \u2264 (1 : \u211d)"
+  },
+  {
+    "id": "preferredTrace_abs_le_one",
+    "attempt": "preferredTrace_abs_le_one_try017",
+    "tactic": "grind [preferredTrace, finitePlaquetteDefect]",
+    "modelLabel": "grind",
+    "modelScore": 4.959899594559649,
+    "attachedVerifiedPremises": [
+      "preferredTrace",
+      "finitePlaquetteDefect"
+    ],
+    "goal": "theorem preferredTrace_abs_le_one_try017 (k : Fin 3 \u2192 Nat) (t : Nat) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d \u2260 e) (u : Config k t) : |preferredTrace k t x d e hde u| \u2264 (1 : \u211d)"
+  },
+  {
+    "id": "preferredTrace_abs_le_one",
+    "attempt": "preferredTrace_abs_le_one_try018",
+    "tactic": "simp [preferredTrace, finitePlaquetteDefect]",
+    "modelLabel": "simp",
+    "modelScore": -1.0930926523193965,
+    "attachedVerifiedPremises": [
+      "preferredTrace",
+      "finitePlaquetteDefect"
+    ],
+    "goal": "theorem preferredTrace_abs_le_one_try018 (k : Fin 3 \u2192 Nat) (t : Nat) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d \u2260 e) (u : Config k t) : |preferredTrace k t x d e hde u| \u2264 (1 : \u211d)"
+  },
+  {
+    "id": "preferredTrace_abs_le_one",
+    "attempt": "preferredTrace_abs_le_one_try019",
+    "tactic": "grind [preferredTrace, su2_trace_defect_bounded]",
+    "modelLabel": "grind",
+    "modelScore": 4.959899594559649,
+    "attachedVerifiedPremises": [
+      "preferredTrace",
+      "su2_trace_defect_bounded"
+    ],
+    "goal": "theorem preferredTrace_abs_le_one_try019 (k : Fin 3 \u2192 Nat) (t : Nat) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d \u2260 e) (u : Config k t) : |preferredTrace k t x d e hde u| \u2264 (1 : \u211d)"
+  },
+  {
+    "id": "preferredTrace_abs_le_one",
+    "attempt": "preferredTrace_abs_le_one_try020",
+    "tactic": "simp [preferredTrace, su2_trace_defect_bounded]",
+    "modelLabel": "simp",
+    "modelScore": -1.0930926523193965,
+    "attachedVerifiedPremises": [
+      "preferredTrace",
+      "su2_trace_defect_bounded"
+    ],
+    "goal": "theorem preferredTrace_abs_le_one_try020 (k : Fin 3 \u2192 Nat) (t : Nat) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d \u2260 e) (u : Config k t) : |preferredTrace k t x d e hde u| \u2264 (1 : \u211d)"
+  },
+  {
+    "id": "preferredTrace_abs_le_one",
+    "attempt": "preferredTrace_abs_le_one_try021",
+    "tactic": "grind [preferredTrace, abs_le]",
+    "modelLabel": "grind",
+    "modelScore": 4.959899594559649,
+    "attachedVerifiedPremises": [
+      "preferredTrace",
+      "abs_le"
+    ],
+    "goal": "theorem preferredTrace_abs_le_one_try021 (k : Fin 3 \u2192 Nat) (t : Nat) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d \u2260 e) (u : Config k t) : |preferredTrace k t x d e hde u| \u2264 (1 : \u211d)"
+  },
+  {
+    "id": "preferredTrace_abs_le_one",
+    "attempt": "preferredTrace_abs_le_one_try022",
+    "tactic": "simp [preferredTrace, abs_le]",
+    "modelLabel": "simp",
+    "modelScore": -1.0930926523193965,
+    "attachedVerifiedPremises": [
+      "preferredTrace",
+      "abs_le"
+    ],
+    "goal": "theorem preferredTrace_abs_le_one_try022 (k : Fin 3 \u2192 Nat) (t : Nat) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d \u2260 e) (u : Config k t) : |preferredTrace k t x d e hde u| \u2264 (1 : \u211d)"
+  },
+  {
+    "id": "preferredTrace_abs_le_one",
+    "attempt": "preferredTrace_abs_le_one_try023",
+    "tactic": "grind [finitePlaquetteDefect, su2_trace_defect_bounded]",
+    "modelLabel": "grind",
+    "modelScore": 4.959899594559649,
+    "attachedVerifiedPremises": [
+      "finitePlaquetteDefect",
+      "su2_trace_defect_bounded"
+    ],
+    "goal": "theorem preferredTrace_abs_le_one_try023 (k : Fin 3 \u2192 Nat) (t : Nat) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d \u2260 e) (u : Config k t) : |preferredTrace k t x d e hde u| \u2264 (1 : \u211d)"
+  },
+  {
+    "id": "preferredTrace_abs_le_one",
+    "attempt": "preferredTrace_abs_le_one_try024",
+    "tactic": "simp [finitePlaquetteDefect, su2_trace_defect_bounded]",
+    "modelLabel": "simp",
+    "modelScore": -1.0930926523193965,
+    "attachedVerifiedPremises": [
+      "finitePlaquetteDefect",
+      "su2_trace_defect_bounded"
+    ],
+    "goal": "theorem preferredTrace_abs_le_one_try024 (k : Fin 3 \u2192 Nat) (t : Nat) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d \u2260 e) (u : Config k t) : |preferredTrace k t x d e hde u| \u2264 (1 : \u211d)"
+  },
+  {
+    "id": "preferredTrace_abs_le_one",
+    "attempt": "preferredTrace_abs_le_one_try025",
+    "tactic": "grind [finitePlaquetteDefect, abs_le]",
+    "modelLabel": "grind",
+    "modelScore": 4.959899594559649,
+    "attachedVerifiedPremises": [
+      "finitePlaquetteDefect",
+      "abs_le"
+    ],
+    "goal": "theorem preferredTrace_abs_le_one_try025 (k : Fin 3 \u2192 Nat) (t : Nat) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d \u2260 e) (u : Config k t) : |preferredTrace k t x d e hde u| \u2264 (1 : \u211d)"
+  },
+  {
+    "id": "preferredTrace_abs_le_one",
+    "attempt": "preferredTrace_abs_le_one_try026",
+    "tactic": "simp [finitePlaquetteDefect, abs_le]",
+    "modelLabel": "simp",
+    "modelScore": -1.0930926523193965,
+    "attachedVerifiedPremises": [
+      "finitePlaquetteDefect",
+      "abs_le"
+    ],
+    "goal": "theorem preferredTrace_abs_le_one_try026 (k : Fin 3 \u2192 Nat) (t : Nat) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d \u2260 e) (u : Config k t) : |preferredTrace k t x d e hde u| \u2264 (1 : \u211d)"
+  },
+  {
+    "id": "preferredTrace_abs_le_one",
+    "attempt": "preferredTrace_abs_le_one_try027",
+    "tactic": "grind [su2_trace_defect_bounded, abs_le]",
+    "modelLabel": "grind",
+    "modelScore": 4.959899594559649,
+    "attachedVerifiedPremises": [
+      "su2_trace_defect_bounded",
+      "abs_le"
+    ],
+    "goal": "theorem preferredTrace_abs_le_one_try027 (k : Fin 3 \u2192 Nat) (t : Nat) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d \u2260 e) (u : Config k t) : |preferredTrace k t x d e hde u| \u2264 (1 : \u211d)"
+  },
+  {
+    "id": "preferredTrace_abs_le_one",
+    "attempt": "preferredTrace_abs_le_one_try028",
+    "tactic": "simp [su2_trace_defect_bounded, abs_le]",
+    "modelLabel": "simp",
+    "modelScore": -1.0930926523193965,
+    "attachedVerifiedPremises": [
+      "su2_trace_defect_bounded",
+      "abs_le"
+    ],
+    "goal": "theorem preferredTrace_abs_le_one_try028 (k : Fin 3 \u2192 Nat) (t : Nat) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d \u2260 e) (u : Config k t) : |preferredTrace k t x d e hde u| \u2264 (1 : \u211d)"
+  },
+  {
+    "id": "preferredTrace_abs_le_one",
+    "attempt": "preferredTrace_abs_le_one_try029",
+    "tactic": "grind [preferredTrace, finitePlaquetteDefect, su2_trace_defect_bounded]",
+    "modelLabel": "grind",
+    "modelScore": 4.959899594559649,
+    "attachedVerifiedPremises": [
+      "preferredTrace",
+      "finitePlaquetteDefect",
+      "su2_trace_defect_bounded"
+    ],
+    "goal": "theorem preferredTrace_abs_le_one_try029 (k : Fin 3 \u2192 Nat) (t : Nat) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d \u2260 e) (u : Config k t) : |preferredTrace k t x d e hde u| \u2264 (1 : \u211d)"
+  },
+  {
+    "id": "preferredTrace_abs_le_one",
+    "attempt": "preferredTrace_abs_le_one_try030",
+    "tactic": "simp [preferredTrace, finitePlaquetteDefect, su2_trace_defect_bounded]",
+    "modelLabel": "simp",
+    "modelScore": -1.0930926523193965,
+    "attachedVerifiedPremises": [
+      "preferredTrace",
+      "finitePlaquetteDefect",
+      "su2_trace_defect_bounded"
+    ],
+    "goal": "theorem preferredTrace_abs_le_one_try030 (k : Fin 3 \u2192 Nat) (t : Nat) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d \u2260 e) (u : Config k t) : |preferredTrace k t x d e hde u| \u2264 (1 : \u211d)"
+  },
+  {
+    "id": "preferredTrace_abs_le_one",
+    "attempt": "preferredTrace_abs_le_one_try031",
+    "tactic": "grind [preferredTrace, finitePlaquetteDefect, abs_le]",
+    "modelLabel": "grind",
+    "modelScore": 4.959899594559649,
+    "attachedVerifiedPremises": [
+      "preferredTrace",
+      "finitePlaquetteDefect",
+      "abs_le"
+    ],
+    "goal": "theorem preferredTrace_abs_le_one_try031 (k : Fin 3 \u2192 Nat) (t : Nat) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d \u2260 e) (u : Config k t) : |preferredTrace k t x d e hde u| \u2264 (1 : \u211d)"
+  },
+  {
+    "id": "preferredTrace_abs_le_one",
+    "attempt": "preferredTrace_abs_le_one_try032",
+    "tactic": "simp [preferredTrace, finitePlaquetteDefect, abs_le]",
+    "modelLabel": "simp",
+    "modelScore": -1.0930926523193965,
+    "attachedVerifiedPremises": [
+      "preferredTrace",
+      "finitePlaquetteDefect",
+      "abs_le"
+    ],
+    "goal": "theorem preferredTrace_abs_le_one_try032 (k : Fin 3 \u2192 Nat) (t : Nat) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d \u2260 e) (u : Config k t) : |preferredTrace k t x d e hde u| \u2264 (1 : \u211d)"
+  },
+  {
+    "id": "preferredTrace_abs_le_one",
+    "attempt": "preferredTrace_abs_le_one_try033",
+    "tactic": "grind [preferredTrace, su2_trace_defect_bounded, abs_le]",
+    "modelLabel": "grind",
+    "modelScore": 4.959899594559649,
+    "attachedVerifiedPremises": [
+      "preferredTrace",
+      "su2_trace_defect_bounded",
+      "abs_le"
+    ],
+    "goal": "theorem preferredTrace_abs_le_one_try033 (k : Fin 3 \u2192 Nat) (t : Nat) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d \u2260 e) (u : Config k t) : |preferredTrace k t x d e hde u| \u2264 (1 : \u211d)"
+  },
+  {
+    "id": "preferredTrace_abs_le_one",
+    "attempt": "preferredTrace_abs_le_one_try034",
+    "tactic": "simp [preferredTrace, su2_trace_defect_bounded, abs_le]",
+    "modelLabel": "simp",
+    "modelScore": -1.0930926523193965,
+    "attachedVerifiedPremises": [
+      "preferredTrace",
+      "su2_trace_defect_bounded",
+      "abs_le"
+    ],
+    "goal": "theorem preferredTrace_abs_le_one_try034 (k : Fin 3 \u2192 Nat) (t : Nat) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d \u2260 e) (u : Config k t) : |preferredTrace k t x d e hde u| \u2264 (1 : \u211d)"
+  },
+  {
+    "id": "preferredTrace_abs_le_one",
+    "attempt": "preferredTrace_abs_le_one_try035",
+    "tactic": "grind [finitePlaquetteDefect, su2_trace_defect_bounded, abs_le]",
+    "modelLabel": "grind",
+    "modelScore": 4.959899594559649,
+    "attachedVerifiedPremises": [
+      "finitePlaquetteDefect",
+      "su2_trace_defect_bounded",
+      "abs_le"
+    ],
+    "goal": "theorem preferredTrace_abs_le_one_try035 (k : Fin 3 \u2192 Nat) (t : Nat) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d \u2260 e) (u : Config k t) : |preferredTrace k t x d e hde u| \u2264 (1 : \u211d)"
+  },
+  {
+    "id": "preferredTrace_abs_le_one",
+    "attempt": "preferredTrace_abs_le_one_try036",
+    "tactic": "simp [finitePlaquetteDefect, su2_trace_defect_bounded, abs_le]",
+    "modelLabel": "simp",
+    "modelScore": -1.0930926523193965,
+    "attachedVerifiedPremises": [
+      "finitePlaquetteDefect",
+      "su2_trace_defect_bounded",
+      "abs_le"
+    ],
+    "goal": "theorem preferredTrace_abs_le_one_try036 (k : Fin 3 \u2192 Nat) (t : Nat) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d \u2260 e) (u : Config k t) : |preferredTrace k t x d e hde u| \u2264 (1 : \u211d)"
+  },
+  {
+    "id": "componentEnergy_continuous",
+    "attempt": "componentEnergy_continuous_try000",
+    "tactic": "grind [componentEnergy, finitePlaquetteDefect_continuous, continuous_finsetSum, Continuous.sub, continuous_const]",
+    "modelLabel": "grind",
+    "modelScore": 4.698902815046832,
+    "attachedVerifiedPremises": [
+      "componentEnergy",
+      "finitePlaquetteDefect_continuous",
+      "continuous_finsetSum",
+      "Continuous.sub",
+      "continuous_const"
+    ],
+    "goal": "theorem componentEnergy_continuous_try000 (k : Fin 3 \u2192 Nat) (t : Nat) (m : Masks k t) : Continuous (componentEnergy k t m)"
+  },
+  {
+    "id": "componentEnergy_continuous",
+    "attempt": "componentEnergy_continuous_try001",
+    "tactic": "exact?",
+    "modelLabel": "exact?",
+    "modelScore": -0.9493444018691568,
+    "attachedVerifiedPremises": [],
+    "goal": "theorem componentEnergy_continuous_try001 (k : Fin 3 \u2192 Nat) (t : Nat) (m : Masks k t) : Continuous (componentEnergy k t m)"
+  },
+  {
+    "id": "componentEnergy_continuous",
+    "attempt": "componentEnergy_continuous_try002",
+    "tactic": "simp [componentEnergy, finitePlaquetteDefect_continuous, continuous_finsetSum, Continuous.sub, continuous_const]",
+    "modelLabel": "simp",
+    "modelScore": -1.0631773109846177,
+    "attachedVerifiedPremises": [
+      "componentEnergy",
+      "finitePlaquetteDefect_continuous",
+      "continuous_finsetSum",
+      "Continuous.sub",
+      "continuous_const"
+    ],
+    "goal": "theorem componentEnergy_continuous_try002 (k : Fin 3 \u2192 Nat) (t : Nat) (m : Masks k t) : Continuous (componentEnergy k t m)"
+  },
+  {
+    "id": "componentEnergy_continuous",
+    "attempt": "componentEnergy_continuous_try003",
+    "tactic": "simp_all; omega",
+    "modelLabel": "simp_all; omega",
+    "modelScore": -1.0843433777515767,
+    "attachedVerifiedPremises": [],
+    "goal": "theorem componentEnergy_continuous_try003 (k : Fin 3 \u2192 Nat) (t : Nat) (m : Masks k t) : Continuous (componentEnergy k t m)"
+  },
+  {
+    "id": "componentEnergy_continuous",
+    "attempt": "componentEnergy_continuous_try004",
+    "tactic": "intros; omega",
+    "modelLabel": "intros; omega",
+    "modelScore": -1.0933900846530262,
+    "attachedVerifiedPremises": [],
+    "goal": "theorem componentEnergy_continuous_try004 (k : Fin 3 \u2192 Nat) (t : Nat) (m : Masks k t) : Continuous (componentEnergy k t m)"
+  },
+  {
+    "id": "componentEnergy_continuous",
+    "attempt": "componentEnergy_continuous_try005",
+    "tactic": "rfl",
+    "modelLabel": "rfl",
+    "modelScore": -1.0942718051841078,
+    "attachedVerifiedPremises": [],
+    "goal": "theorem componentEnergy_continuous_try005 (k : Fin 3 \u2192 Nat) (t : Nat) (m : Masks k t) : Continuous (componentEnergy k t m)"
+  },
+  {
+    "id": "componentEnergy_continuous",
+    "attempt": "componentEnergy_continuous_try006",
+    "tactic": "decide",
+    "modelLabel": "decide",
+    "modelScore": -1.2608232944942415,
+    "attachedVerifiedPremises": [],
+    "goal": "theorem componentEnergy_continuous_try006 (k : Fin 3 \u2192 Nat) (t : Nat) (m : Masks k t) : Continuous (componentEnergy k t m)"
+  },
+  {
+    "id": "componentEnergy_continuous",
+    "attempt": "componentEnergy_continuous_try007",
+    "tactic": "grind",
+    "modelLabel": "grind",
+    "modelScore": 4.698902815046832,
+    "attachedVerifiedPremises": [],
+    "goal": "theorem componentEnergy_continuous_try007 (k : Fin 3 \u2192 Nat) (t : Nat) (m : Masks k t) : Continuous (componentEnergy k t m)"
+  },
+  {
+    "id": "componentEnergy_continuous",
+    "attempt": "componentEnergy_continuous_try008",
+    "tactic": "simp",
+    "modelLabel": "simp",
+    "modelScore": -1.0631773109846177,
+    "attachedVerifiedPremises": [],
+    "goal": "theorem componentEnergy_continuous_try008 (k : Fin 3 \u2192 Nat) (t : Nat) (m : Masks k t) : Continuous (componentEnergy k t m)"
+  },
+  {
+    "id": "componentEnergy_continuous",
+    "attempt": "componentEnergy_continuous_try009",
+    "tactic": "grind [componentEnergy]",
+    "modelLabel": "grind",
+    "modelScore": 4.698902815046832,
+    "attachedVerifiedPremises": [
+      "componentEnergy"
+    ],
+    "goal": "theorem componentEnergy_continuous_try009 (k : Fin 3 \u2192 Nat) (t : Nat) (m : Masks k t) : Continuous (componentEnergy k t m)"
+  },
+  {
+    "id": "componentEnergy_continuous",
+    "attempt": "componentEnergy_continuous_try010",
+    "tactic": "simp [componentEnergy]",
+    "modelLabel": "simp",
+    "modelScore": -1.0631773109846177,
+    "attachedVerifiedPremises": [
+      "componentEnergy"
+    ],
+    "goal": "theorem componentEnergy_continuous_try010 (k : Fin 3 \u2192 Nat) (t : Nat) (m : Masks k t) : Continuous (componentEnergy k t m)"
+  },
+  {
+    "id": "componentEnergy_continuous",
+    "attempt": "componentEnergy_continuous_try011",
+    "tactic": "grind [finitePlaquetteDefect_continuous]",
+    "modelLabel": "grind",
+    "modelScore": 4.698902815046832,
+    "attachedVerifiedPremises": [
+      "finitePlaquetteDefect_continuous"
+    ],
+    "goal": "theorem componentEnergy_continuous_try011 (k : Fin 3 \u2192 Nat) (t : Nat) (m : Masks k t) : Continuous (componentEnergy k t m)"
+  },
+  {
+    "id": "componentEnergy_continuous",
+    "attempt": "componentEnergy_continuous_try012",
+    "tactic": "simp [finitePlaquetteDefect_continuous]",
+    "modelLabel": "simp",
+    "modelScore": -1.0631773109846177,
+    "attachedVerifiedPremises": [
+      "finitePlaquetteDefect_continuous"
+    ],
+    "goal": "theorem componentEnergy_continuous_try012 (k : Fin 3 \u2192 Nat) (t : Nat) (m : Masks k t) : Continuous (componentEnergy k t m)"
+  },
+  {
+    "id": "componentEnergy_continuous",
+    "attempt": "componentEnergy_continuous_try013",
+    "tactic": "grind [continuous_finsetSum]",
+    "modelLabel": "grind",
+    "modelScore": 4.698902815046832,
+    "attachedVerifiedPremises": [
+      "continuous_finsetSum"
+    ],
+    "goal": "theorem componentEnergy_continuous_try013 (k : Fin 3 \u2192 Nat) (t : Nat) (m : Masks k t) : Continuous (componentEnergy k t m)"
+  },
+  {
+    "id": "componentEnergy_continuous",
+    "attempt": "componentEnergy_continuous_try014",
+    "tactic": "simp [continuous_finsetSum]",
+    "modelLabel": "simp",
+    "modelScore": -1.0631773109846177,
+    "attachedVerifiedPremises": [
+      "continuous_finsetSum"
+    ],
+    "goal": "theorem componentEnergy_continuous_try014 (k : Fin 3 \u2192 Nat) (t : Nat) (m : Masks k t) : Continuous (componentEnergy k t m)"
+  },
+  {
+    "id": "componentEnergy_continuous",
+    "attempt": "componentEnergy_continuous_try015",
+    "tactic": "grind [Continuous.sub]",
+    "modelLabel": "grind",
+    "modelScore": 4.698902815046832,
+    "attachedVerifiedPremises": [
+      "Continuous.sub"
+    ],
+    "goal": "theorem componentEnergy_continuous_try015 (k : Fin 3 \u2192 Nat) (t : Nat) (m : Masks k t) : Continuous (componentEnergy k t m)"
+  },
+  {
+    "id": "componentEnergy_continuous",
+    "attempt": "componentEnergy_continuous_try016",
+    "tactic": "simp [Continuous.sub]",
+    "modelLabel": "simp",
+    "modelScore": -1.0631773109846177,
+    "attachedVerifiedPremises": [
+      "Continuous.sub"
+    ],
+    "goal": "theorem componentEnergy_continuous_try016 (k : Fin 3 \u2192 Nat) (t : Nat) (m : Masks k t) : Continuous (componentEnergy k t m)"
+  },
+  {
+    "id": "componentEnergy_continuous",
+    "attempt": "componentEnergy_continuous_try017",
+    "tactic": "grind [continuous_const]",
+    "modelLabel": "grind",
+    "modelScore": 4.698902815046832,
+    "attachedVerifiedPremises": [
+      "continuous_const"
+    ],
+    "goal": "theorem componentEnergy_continuous_try017 (k : Fin 3 \u2192 Nat) (t : Nat) (m : Masks k t) : Continuous (componentEnergy k t m)"
+  },
+  {
+    "id": "componentEnergy_continuous",
+    "attempt": "componentEnergy_continuous_try018",
+    "tactic": "simp [continuous_const]",
+    "modelLabel": "simp",
+    "modelScore": -1.0631773109846177,
+    "attachedVerifiedPremises": [
+      "continuous_const"
+    ],
+    "goal": "theorem componentEnergy_continuous_try018 (k : Fin 3 \u2192 Nat) (t : Nat) (m : Masks k t) : Continuous (componentEnergy k t m)"
+  },
+  {
+    "id": "componentEnergy_continuous",
+    "attempt": "componentEnergy_continuous_try019",
+    "tactic": "grind [componentEnergy, finitePlaquetteDefect_continuous]",
+    "modelLabel": "grind",
+    "modelScore": 4.698902815046832,
+    "attachedVerifiedPremises": [
+      "componentEnergy",
+      "finitePlaquetteDefect_continuous"
+    ],
+    "goal": "theorem componentEnergy_continuous_try019 (k : Fin 3 \u2192 Nat) (t : Nat) (m : Masks k t) : Continuous (componentEnergy k t m)"
+  },
+  {
+    "id": "componentEnergy_continuous",
+    "attempt": "componentEnergy_continuous_try020",
+    "tactic": "simp [componentEnergy, finitePlaquetteDefect_continuous]",
+    "modelLabel": "simp",
+    "modelScore": -1.0631773109846177,
+    "attachedVerifiedPremises": [
+      "componentEnergy",
+      "finitePlaquetteDefect_continuous"
+    ],
+    "goal": "theorem componentEnergy_continuous_try020 (k : Fin 3 \u2192 Nat) (t : Nat) (m : Masks k t) : Continuous (componentEnergy k t m)"
+  },
+  {
+    "id": "componentEnergy_continuous",
+    "attempt": "componentEnergy_continuous_try021",
+    "tactic": "grind [componentEnergy, continuous_finsetSum]",
+    "modelLabel": "grind",
+    "modelScore": 4.698902815046832,
+    "attachedVerifiedPremises": [
+      "componentEnergy",
+      "continuous_finsetSum"
+    ],
+    "goal": "theorem componentEnergy_continuous_try021 (k : Fin 3 \u2192 Nat) (t : Nat) (m : Masks k t) : Continuous (componentEnergy k t m)"
+  },
+  {
+    "id": "componentEnergy_continuous",
+    "attempt": "componentEnergy_continuous_try022",
+    "tactic": "simp [componentEnergy, continuous_finsetSum]",
+    "modelLabel": "simp",
+    "modelScore": -1.0631773109846177,
+    "attachedVerifiedPremises": [
+      "componentEnergy",
+      "continuous_finsetSum"
+    ],
+    "goal": "theorem componentEnergy_continuous_try022 (k : Fin 3 \u2192 Nat) (t : Nat) (m : Masks k t) : Continuous (componentEnergy k t m)"
+  },
+  {
+    "id": "componentEnergy_continuous",
+    "attempt": "componentEnergy_continuous_try023",
+    "tactic": "grind [componentEnergy, Continuous.sub]",
+    "modelLabel": "grind",
+    "modelScore": 4.698902815046832,
+    "attachedVerifiedPremises": [
+      "componentEnergy",
+      "Continuous.sub"
+    ],
+    "goal": "theorem componentEnergy_continuous_try023 (k : Fin 3 \u2192 Nat) (t : Nat) (m : Masks k t) : Continuous (componentEnergy k t m)"
+  },
+  {
+    "id": "componentEnergy_continuous",
+    "attempt": "componentEnergy_continuous_try024",
+    "tactic": "simp [componentEnergy, Continuous.sub]",
+    "modelLabel": "simp",
+    "modelScore": -1.0631773109846177,
+    "attachedVerifiedPremises": [
+      "componentEnergy",
+      "Continuous.sub"
+    ],
+    "goal": "theorem componentEnergy_continuous_try024 (k : Fin 3 \u2192 Nat) (t : Nat) (m : Masks k t) : Continuous (componentEnergy k t m)"
+  },
+  {
+    "id": "componentEnergy_continuous",
+    "attempt": "componentEnergy_continuous_try025",
+    "tactic": "grind [componentEnergy, continuous_const]",
+    "modelLabel": "grind",
+    "modelScore": 4.698902815046832,
+    "attachedVerifiedPremises": [
+      "componentEnergy",
+      "continuous_const"
+    ],
+    "goal": "theorem componentEnergy_continuous_try025 (k : Fin 3 \u2192 Nat) (t : Nat) (m : Masks k t) : Continuous (componentEnergy k t m)"
+  },
+  {
+    "id": "componentEnergy_continuous",
+    "attempt": "componentEnergy_continuous_try026",
+    "tactic": "simp [componentEnergy, continuous_const]",
+    "modelLabel": "simp",
+    "modelScore": -1.0631773109846177,
+    "attachedVerifiedPremises": [
+      "componentEnergy",
+      "continuous_const"
+    ],
+    "goal": "theorem componentEnergy_continuous_try026 (k : Fin 3 \u2192 Nat) (t : Nat) (m : Masks k t) : Continuous (componentEnergy k t m)"
+  },
+  {
+    "id": "componentEnergy_continuous",
+    "attempt": "componentEnergy_continuous_try027",
+    "tactic": "grind [finitePlaquetteDefect_continuous, continuous_finsetSum]",
+    "modelLabel": "grind",
+    "modelScore": 4.698902815046832,
+    "attachedVerifiedPremises": [
+      "finitePlaquetteDefect_continuous",
+      "continuous_finsetSum"
+    ],
+    "goal": "theorem componentEnergy_continuous_try027 (k : Fin 3 \u2192 Nat) (t : Nat) (m : Masks k t) : Continuous (componentEnergy k t m)"
+  },
+  {
+    "id": "componentEnergy_continuous",
+    "attempt": "componentEnergy_continuous_try028",
+    "tactic": "simp [finitePlaquetteDefect_continuous, continuous_finsetSum]",
+    "modelLabel": "simp",
+    "modelScore": -1.0631773109846177,
+    "attachedVerifiedPremises": [
+      "finitePlaquetteDefect_continuous",
+      "continuous_finsetSum"
+    ],
+    "goal": "theorem componentEnergy_continuous_try028 (k : Fin 3 \u2192 Nat) (t : Nat) (m : Masks k t) : Continuous (componentEnergy k t m)"
+  },
+  {
+    "id": "componentEnergy_continuous",
+    "attempt": "componentEnergy_continuous_try029",
+    "tactic": "grind [finitePlaquetteDefect_continuous, Continuous.sub]",
+    "modelLabel": "grind",
+    "modelScore": 4.698902815046832,
+    "attachedVerifiedPremises": [
+      "finitePlaquetteDefect_continuous",
+      "Continuous.sub"
+    ],
+    "goal": "theorem componentEnergy_continuous_try029 (k : Fin 3 \u2192 Nat) (t : Nat) (m : Masks k t) : Continuous (componentEnergy k t m)"
+  },
+  {
+    "id": "componentEnergy_continuous",
+    "attempt": "componentEnergy_continuous_try030",
+    "tactic": "simp [finitePlaquetteDefect_continuous, Continuous.sub]",
+    "modelLabel": "simp",
+    "modelScore": -1.0631773109846177,
+    "attachedVerifiedPremises": [
+      "finitePlaquetteDefect_continuous",
+      "Continuous.sub"
+    ],
+    "goal": "theorem componentEnergy_continuous_try030 (k : Fin 3 \u2192 Nat) (t : Nat) (m : Masks k t) : Continuous (componentEnergy k t m)"
+  },
+  {
+    "id": "componentEnergy_continuous",
+    "attempt": "componentEnergy_continuous_try031",
+    "tactic": "grind [finitePlaquetteDefect_continuous, continuous_const]",
+    "modelLabel": "grind",
+    "modelScore": 4.698902815046832,
+    "attachedVerifiedPremises": [
+      "finitePlaquetteDefect_continuous",
+      "continuous_const"
+    ],
+    "goal": "theorem componentEnergy_continuous_try031 (k : Fin 3 \u2192 Nat) (t : Nat) (m : Masks k t) : Continuous (componentEnergy k t m)"
+  },
+  {
+    "id": "componentEnergy_continuous",
+    "attempt": "componentEnergy_continuous_try032",
+    "tactic": "simp [finitePlaquetteDefect_continuous, continuous_const]",
+    "modelLabel": "simp",
+    "modelScore": -1.0631773109846177,
+    "attachedVerifiedPremises": [
+      "finitePlaquetteDefect_continuous",
+      "continuous_const"
+    ],
+    "goal": "theorem componentEnergy_continuous_try032 (k : Fin 3 \u2192 Nat) (t : Nat) (m : Masks k t) : Continuous (componentEnergy k t m)"
+  },
+  {
+    "id": "componentEnergy_continuous",
+    "attempt": "componentEnergy_continuous_try033",
+    "tactic": "grind [continuous_finsetSum, Continuous.sub]",
+    "modelLabel": "grind",
+    "modelScore": 4.698902815046832,
+    "attachedVerifiedPremises": [
+      "continuous_finsetSum",
+      "Continuous.sub"
+    ],
+    "goal": "theorem componentEnergy_continuous_try033 (k : Fin 3 \u2192 Nat) (t : Nat) (m : Masks k t) : Continuous (componentEnergy k t m)"
+  },
+  {
+    "id": "componentEnergy_continuous",
+    "attempt": "componentEnergy_continuous_try034",
+    "tactic": "simp [continuous_finsetSum, Continuous.sub]",
+    "modelLabel": "simp",
+    "modelScore": -1.0631773109846177,
+    "attachedVerifiedPremises": [
+      "continuous_finsetSum",
+      "Continuous.sub"
+    ],
+    "goal": "theorem componentEnergy_continuous_try034 (k : Fin 3 \u2192 Nat) (t : Nat) (m : Masks k t) : Continuous (componentEnergy k t m)"
+  },
+  {
+    "id": "componentEnergy_continuous",
+    "attempt": "componentEnergy_continuous_try035",
+    "tactic": "grind [continuous_finsetSum, continuous_const]",
+    "modelLabel": "grind",
+    "modelScore": 4.698902815046832,
+    "attachedVerifiedPremises": [
+      "continuous_finsetSum",
+      "continuous_const"
+    ],
+    "goal": "theorem componentEnergy_continuous_try035 (k : Fin 3 \u2192 Nat) (t : Nat) (m : Masks k t) : Continuous (componentEnergy k t m)"
+  },
+  {
+    "id": "componentEnergy_continuous",
+    "attempt": "componentEnergy_continuous_try036",
+    "tactic": "simp [continuous_finsetSum, continuous_const]",
+    "modelLabel": "simp",
+    "modelScore": -1.0631773109846177,
+    "attachedVerifiedPremises": [
+      "continuous_finsetSum",
+      "continuous_const"
+    ],
+    "goal": "theorem componentEnergy_continuous_try036 (k : Fin 3 \u2192 Nat) (t : Nat) (m : Masks k t) : Continuous (componentEnergy k t m)"
+  },
+  {
+    "id": "componentEnergy_continuous",
+    "attempt": "componentEnergy_continuous_try037",
+    "tactic": "grind [Continuous.sub, continuous_const]",
+    "modelLabel": "grind",
+    "modelScore": 4.698902815046832,
+    "attachedVerifiedPremises": [
+      "Continuous.sub",
+      "continuous_const"
+    ],
+    "goal": "theorem componentEnergy_continuous_try037 (k : Fin 3 \u2192 Nat) (t : Nat) (m : Masks k t) : Continuous (componentEnergy k t m)"
+  },
+  {
+    "id": "componentEnergy_continuous",
+    "attempt": "componentEnergy_continuous_try038",
+    "tactic": "simp [Continuous.sub, continuous_const]",
+    "modelLabel": "simp",
+    "modelScore": -1.0631773109846177,
+    "attachedVerifiedPremises": [
+      "Continuous.sub",
+      "continuous_const"
+    ],
+    "goal": "theorem componentEnergy_continuous_try038 (k : Fin 3 \u2192 Nat) (t : Nat) (m : Masks k t) : Continuous (componentEnergy k t m)"
+  },
+  {
+    "id": "componentEnergy_continuous",
+    "attempt": "componentEnergy_continuous_try039",
+    "tactic": "grind [componentEnergy, finitePlaquetteDefect_continuous, continuous_finsetSum]",
+    "modelLabel": "grind",
+    "modelScore": 4.698902815046832,
+    "attachedVerifiedPremises": [
+      "componentEnergy",
+      "finitePlaquetteDefect_continuous",
+      "continuous_finsetSum"
+    ],
+    "goal": "theorem componentEnergy_continuous_try039 (k : Fin 3 \u2192 Nat) (t : Nat) (m : Masks k t) : Continuous (componentEnergy k t m)"
+  },
+  {
+    "id": "componentEnergy_continuous",
+    "attempt": "componentEnergy_continuous_try040",
+    "tactic": "simp [componentEnergy, finitePlaquetteDefect_continuous, continuous_finsetSum]",
+    "modelLabel": "simp",
+    "modelScore": -1.0631773109846177,
+    "attachedVerifiedPremises": [
+      "componentEnergy",
+      "finitePlaquetteDefect_continuous",
+      "continuous_finsetSum"
+    ],
+    "goal": "theorem componentEnergy_continuous_try040 (k : Fin 3 \u2192 Nat) (t : Nat) (m : Masks k t) : Continuous (componentEnergy k t m)"
+  },
+  {
+    "id": "componentEnergy_continuous",
+    "attempt": "componentEnergy_continuous_try041",
+    "tactic": "grind [componentEnergy, finitePlaquetteDefect_continuous, Continuous.sub]",
+    "modelLabel": "grind",
+    "modelScore": 4.698902815046832,
+    "attachedVerifiedPremises": [
+      "componentEnergy",
+      "finitePlaquetteDefect_continuous",
+      "Continuous.sub"
+    ],
+    "goal": "theorem componentEnergy_continuous_try041 (k : Fin 3 \u2192 Nat) (t : Nat) (m : Masks k t) : Continuous (componentEnergy k t m)"
+  },
+  {
+    "id": "componentEnergy_continuous",
+    "attempt": "componentEnergy_continuous_try042",
+    "tactic": "simp [componentEnergy, finitePlaquetteDefect_continuous, Continuous.sub]",
+    "modelLabel": "simp",
+    "modelScore": -1.0631773109846177,
+    "attachedVerifiedPremises": [
+      "componentEnergy",
+      "finitePlaquetteDefect_continuous",
+      "Continuous.sub"
+    ],
+    "goal": "theorem componentEnergy_continuous_try042 (k : Fin 3 \u2192 Nat) (t : Nat) (m : Masks k t) : Continuous (componentEnergy k t m)"
+  },
+  {
+    "id": "componentEnergy_continuous",
+    "attempt": "componentEnergy_continuous_try043",
+    "tactic": "grind [componentEnergy, finitePlaquetteDefect_continuous, continuous_const]",
+    "modelLabel": "grind",
+    "modelScore": 4.698902815046832,
+    "attachedVerifiedPremises": [
+      "componentEnergy",
+      "finitePlaquetteDefect_continuous",
+      "continuous_const"
+    ],
+    "goal": "theorem componentEnergy_continuous_try043 (k : Fin 3 \u2192 Nat) (t : Nat) (m : Masks k t) : Continuous (componentEnergy k t m)"
+  },
+  {
+    "id": "componentEnergy_continuous",
+    "attempt": "componentEnergy_continuous_try044",
+    "tactic": "simp [componentEnergy, finitePlaquetteDefect_continuous, continuous_const]",
+    "modelLabel": "simp",
+    "modelScore": -1.0631773109846177,
+    "attachedVerifiedPremises": [
+      "componentEnergy",
+      "finitePlaquetteDefect_continuous",
+      "continuous_const"
+    ],
+    "goal": "theorem componentEnergy_continuous_try044 (k : Fin 3 \u2192 Nat) (t : Nat) (m : Masks k t) : Continuous (componentEnergy k t m)"
+  },
+  {
+    "id": "componentEnergy_continuous",
+    "attempt": "componentEnergy_continuous_try045",
+    "tactic": "grind [componentEnergy, continuous_finsetSum, Continuous.sub]",
+    "modelLabel": "grind",
+    "modelScore": 4.698902815046832,
+    "attachedVerifiedPremises": [
+      "componentEnergy",
+      "continuous_finsetSum",
+      "Continuous.sub"
+    ],
+    "goal": "theorem componentEnergy_continuous_try045 (k : Fin 3 \u2192 Nat) (t : Nat) (m : Masks k t) : Continuous (componentEnergy k t m)"
+  },
+  {
+    "id": "componentEnergy_continuous",
+    "attempt": "componentEnergy_continuous_try046",
+    "tactic": "simp [componentEnergy, continuous_finsetSum, Continuous.sub]",
+    "modelLabel": "simp",
+    "modelScore": -1.0631773109846177,
+    "attachedVerifiedPremises": [
+      "componentEnergy",
+      "continuous_finsetSum",
+      "Continuous.sub"
+    ],
+    "goal": "theorem componentEnergy_continuous_try046 (k : Fin 3 \u2192 Nat) (t : Nat) (m : Masks k t) : Continuous (componentEnergy k t m)"
+  },
+  {
+    "id": "componentEnergy_continuous",
+    "attempt": "componentEnergy_continuous_try047",
+    "tactic": "grind [componentEnergy, continuous_finsetSum, continuous_const]",
+    "modelLabel": "grind",
+    "modelScore": 4.698902815046832,
+    "attachedVerifiedPremises": [
+      "componentEnergy",
+      "continuous_finsetSum",
+      "continuous_const"
+    ],
+    "goal": "theorem componentEnergy_continuous_try047 (k : Fin 3 \u2192 Nat) (t : Nat) (m : Masks k t) : Continuous (componentEnergy k t m)"
+  },
+  {
+    "id": "componentEnergy_continuous",
+    "attempt": "componentEnergy_continuous_try048",
+    "tactic": "simp [componentEnergy, continuous_finsetSum, continuous_const]",
+    "modelLabel": "simp",
+    "modelScore": -1.0631773109846177,
+    "attachedVerifiedPremises": [
+      "componentEnergy",
+      "continuous_finsetSum",
+      "continuous_const"
+    ],
+    "goal": "theorem componentEnergy_continuous_try048 (k : Fin 3 \u2192 Nat) (t : Nat) (m : Masks k t) : Continuous (componentEnergy k t m)"
+  },
+  {
+    "id": "componentEnergy_continuous",
+    "attempt": "componentEnergy_continuous_try049",
+    "tactic": "grind [componentEnergy, Continuous.sub, continuous_const]",
+    "modelLabel": "grind",
+    "modelScore": 4.698902815046832,
+    "attachedVerifiedPremises": [
+      "componentEnergy",
+      "Continuous.sub",
+      "continuous_const"
+    ],
+    "goal": "theorem componentEnergy_continuous_try049 (k : Fin 3 \u2192 Nat) (t : Nat) (m : Masks k t) : Continuous (componentEnergy k t m)"
+  },
+  {
+    "id": "componentEnergy_continuous",
+    "attempt": "componentEnergy_continuous_try050",
+    "tactic": "simp [componentEnergy, Continuous.sub, continuous_const]",
+    "modelLabel": "simp",
+    "modelScore": -1.0631773109846177,
+    "attachedVerifiedPremises": [
+      "componentEnergy",
+      "Continuous.sub",
+      "continuous_const"
+    ],
+    "goal": "theorem componentEnergy_continuous_try050 (k : Fin 3 \u2192 Nat) (t : Nat) (m : Masks k t) : Continuous (componentEnergy k t m)"
+  },
+  {
+    "id": "componentEnergy_continuous",
+    "attempt": "componentEnergy_continuous_try051",
+    "tactic": "grind [finitePlaquetteDefect_continuous, continuous_finsetSum, Continuous.sub]",
+    "modelLabel": "grind",
+    "modelScore": 4.698902815046832,
+    "attachedVerifiedPremises": [
+      "finitePlaquetteDefect_continuous",
+      "continuous_finsetSum",
+      "Continuous.sub"
+    ],
+    "goal": "theorem componentEnergy_continuous_try051 (k : Fin 3 \u2192 Nat) (t : Nat) (m : Masks k t) : Continuous (componentEnergy k t m)"
+  },
+  {
+    "id": "componentEnergy_continuous",
+    "attempt": "componentEnergy_continuous_try052",
+    "tactic": "simp [finitePlaquetteDefect_continuous, continuous_finsetSum, Continuous.sub]",
+    "modelLabel": "simp",
+    "modelScore": -1.0631773109846177,
+    "attachedVerifiedPremises": [
+      "finitePlaquetteDefect_continuous",
+      "continuous_finsetSum",
+      "Continuous.sub"
+    ],
+    "goal": "theorem componentEnergy_continuous_try052 (k : Fin 3 \u2192 Nat) (t : Nat) (m : Masks k t) : Continuous (componentEnergy k t m)"
+  },
+  {
+    "id": "componentEnergy_continuous",
+    "attempt": "componentEnergy_continuous_try053",
+    "tactic": "grind [finitePlaquetteDefect_continuous, continuous_finsetSum, continuous_const]",
+    "modelLabel": "grind",
+    "modelScore": 4.698902815046832,
+    "attachedVerifiedPremises": [
+      "finitePlaquetteDefect_continuous",
+      "continuous_finsetSum",
+      "continuous_const"
+    ],
+    "goal": "theorem componentEnergy_continuous_try053 (k : Fin 3 \u2192 Nat) (t : Nat) (m : Masks k t) : Continuous (componentEnergy k t m)"
+  },
+  {
+    "id": "componentEnergy_continuous",
+    "attempt": "componentEnergy_continuous_try054",
+    "tactic": "simp [finitePlaquetteDefect_continuous, continuous_finsetSum, continuous_const]",
+    "modelLabel": "simp",
+    "modelScore": -1.0631773109846177,
+    "attachedVerifiedPremises": [
+      "finitePlaquetteDefect_continuous",
+      "continuous_finsetSum",
+      "continuous_const"
+    ],
+    "goal": "theorem componentEnergy_continuous_try054 (k : Fin 3 \u2192 Nat) (t : Nat) (m : Masks k t) : Continuous (componentEnergy k t m)"
+  },
+  {
+    "id": "componentEnergy_continuous",
+    "attempt": "componentEnergy_continuous_try055",
+    "tactic": "grind [finitePlaquetteDefect_continuous, Continuous.sub, continuous_const]",
+    "modelLabel": "grind",
+    "modelScore": 4.698902815046832,
+    "attachedVerifiedPremises": [
+      "finitePlaquetteDefect_continuous",
+      "Continuous.sub",
+      "continuous_const"
+    ],
+    "goal": "theorem componentEnergy_continuous_try055 (k : Fin 3 \u2192 Nat) (t : Nat) (m : Masks k t) : Continuous (componentEnergy k t m)"
+  },
+  {
+    "id": "componentEnergy_continuous",
+    "attempt": "componentEnergy_continuous_try056",
+    "tactic": "simp [finitePlaquetteDefect_continuous, Continuous.sub, continuous_const]",
+    "modelLabel": "simp",
+    "modelScore": -1.0631773109846177,
+    "attachedVerifiedPremises": [
+      "finitePlaquetteDefect_continuous",
+      "Continuous.sub",
+      "continuous_const"
+    ],
+    "goal": "theorem componentEnergy_continuous_try056 (k : Fin 3 \u2192 Nat) (t : Nat) (m : Masks k t) : Continuous (componentEnergy k t m)"
+  },
+  {
+    "id": "componentEnergy_continuous",
+    "attempt": "componentEnergy_continuous_try057",
+    "tactic": "grind [continuous_finsetSum, Continuous.sub, continuous_const]",
+    "modelLabel": "grind",
+    "modelScore": 4.698902815046832,
+    "attachedVerifiedPremises": [
+      "continuous_finsetSum",
+      "Continuous.sub",
+      "continuous_const"
+    ],
+    "goal": "theorem componentEnergy_continuous_try057 (k : Fin 3 \u2192 Nat) (t : Nat) (m : Masks k t) : Continuous (componentEnergy k t m)"
+  },
+  {
+    "id": "componentEnergy_continuous",
+    "attempt": "componentEnergy_continuous_try058",
+    "tactic": "simp [continuous_finsetSum, Continuous.sub, continuous_const]",
+    "modelLabel": "simp",
+    "modelScore": -1.0631773109846177,
+    "attachedVerifiedPremises": [
+      "continuous_finsetSum",
+      "Continuous.sub",
+      "continuous_const"
+    ],
+    "goal": "theorem componentEnergy_continuous_try058 (k : Fin 3 \u2192 Nat) (t : Nat) (m : Masks k t) : Continuous (componentEnergy k t m)"
+  },
+  {
+    "id": "componentEnergy_continuous",
+    "attempt": "componentEnergy_continuous_try059",
+    "tactic": "grind [componentEnergy, finitePlaquetteDefect_continuous, continuous_finsetSum, Continuous.sub]",
+    "modelLabel": "grind",
+    "modelScore": 4.698902815046832,
+    "attachedVerifiedPremises": [
+      "componentEnergy",
+      "finitePlaquetteDefect_continuous",
+      "continuous_finsetSum",
+      "Continuous.sub"
+    ],
+    "goal": "theorem componentEnergy_continuous_try059 (k : Fin 3 \u2192 Nat) (t : Nat) (m : Masks k t) : Continuous (componentEnergy k t m)"
+  },
+  {
+    "id": "componentEnergy_continuous",
+    "attempt": "componentEnergy_continuous_try060",
+    "tactic": "simp [componentEnergy, finitePlaquetteDefect_continuous, continuous_finsetSum, Continuous.sub]",
+    "modelLabel": "simp",
+    "modelScore": -1.0631773109846177,
+    "attachedVerifiedPremises": [
+      "componentEnergy",
+      "finitePlaquetteDefect_continuous",
+      "continuous_finsetSum",
+      "Continuous.sub"
+    ],
+    "goal": "theorem componentEnergy_continuous_try060 (k : Fin 3 \u2192 Nat) (t : Nat) (m : Masks k t) : Continuous (componentEnergy k t m)"
+  },
+  {
+    "id": "componentEnergy_continuous",
+    "attempt": "componentEnergy_continuous_try061",
+    "tactic": "grind [componentEnergy, finitePlaquetteDefect_continuous, continuous_finsetSum, continuous_const]",
+    "modelLabel": "grind",
+    "modelScore": 4.698902815046832,
+    "attachedVerifiedPremises": [
+      "componentEnergy",
+      "finitePlaquetteDefect_continuous",
+      "continuous_finsetSum",
+      "continuous_const"
+    ],
+    "goal": "theorem componentEnergy_continuous_try061 (k : Fin 3 \u2192 Nat) (t : Nat) (m : Masks k t) : Continuous (componentEnergy k t m)"
+  },
+  {
+    "id": "componentEnergy_continuous",
+    "attempt": "componentEnergy_continuous_try062",
+    "tactic": "simp [componentEnergy, finitePlaquetteDefect_continuous, continuous_finsetSum, continuous_const]",
+    "modelLabel": "simp",
+    "modelScore": -1.0631773109846177,
+    "attachedVerifiedPremises": [
+      "componentEnergy",
+      "finitePlaquetteDefect_continuous",
+      "continuous_finsetSum",
+      "continuous_const"
+    ],
+    "goal": "theorem componentEnergy_continuous_try062 (k : Fin 3 \u2192 Nat) (t : Nat) (m : Masks k t) : Continuous (componentEnergy k t m)"
+  },
+  {
+    "id": "componentEnergy_continuous",
+    "attempt": "componentEnergy_continuous_try063",
+    "tactic": "grind [componentEnergy, finitePlaquetteDefect_continuous, Continuous.sub, continuous_const]",
+    "modelLabel": "grind",
+    "modelScore": 4.698902815046832,
+    "attachedVerifiedPremises": [
+      "componentEnergy",
+      "finitePlaquetteDefect_continuous",
+      "Continuous.sub",
+      "continuous_const"
+    ],
+    "goal": "theorem componentEnergy_continuous_try063 (k : Fin 3 \u2192 Nat) (t : Nat) (m : Masks k t) : Continuous (componentEnergy k t m)"
+  },
+  {
+    "id": "componentEnergy_continuous",
+    "attempt": "componentEnergy_continuous_try064",
+    "tactic": "simp [componentEnergy, finitePlaquetteDefect_continuous, Continuous.sub, continuous_const]",
+    "modelLabel": "simp",
+    "modelScore": -1.0631773109846177,
+    "attachedVerifiedPremises": [
+      "componentEnergy",
+      "finitePlaquetteDefect_continuous",
+      "Continuous.sub",
+      "continuous_const"
+    ],
+    "goal": "theorem componentEnergy_continuous_try064 (k : Fin 3 \u2192 Nat) (t : Nat) (m : Masks k t) : Continuous (componentEnergy k t m)"
+  },
+  {
+    "id": "componentEnergy_continuous",
+    "attempt": "componentEnergy_continuous_try065",
+    "tactic": "grind [componentEnergy, continuous_finsetSum, Continuous.sub, continuous_const]",
+    "modelLabel": "grind",
+    "modelScore": 4.698902815046832,
+    "attachedVerifiedPremises": [
+      "componentEnergy",
+      "continuous_finsetSum",
+      "Continuous.sub",
+      "continuous_const"
+    ],
+    "goal": "theorem componentEnergy_continuous_try065 (k : Fin 3 \u2192 Nat) (t : Nat) (m : Masks k t) : Continuous (componentEnergy k t m)"
+  },
+  {
+    "id": "componentEnergy_continuous",
+    "attempt": "componentEnergy_continuous_try066",
+    "tactic": "simp [componentEnergy, continuous_finsetSum, Continuous.sub, continuous_const]",
+    "modelLabel": "simp",
+    "modelScore": -1.0631773109846177,
+    "attachedVerifiedPremises": [
+      "componentEnergy",
+      "continuous_finsetSum",
+      "Continuous.sub",
+      "continuous_const"
+    ],
+    "goal": "theorem componentEnergy_continuous_try066 (k : Fin 3 \u2192 Nat) (t : Nat) (m : Masks k t) : Continuous (componentEnergy k t m)"
+  },
+  {
+    "id": "componentEnergy_continuous",
+    "attempt": "componentEnergy_continuous_try067",
+    "tactic": "grind [finitePlaquetteDefect_continuous, continuous_finsetSum, Continuous.sub, continuous_const]",
+    "modelLabel": "grind",
+    "modelScore": 4.698902815046832,
+    "attachedVerifiedPremises": [
+      "finitePlaquetteDefect_continuous",
+      "continuous_finsetSum",
+      "Continuous.sub",
+      "continuous_const"
+    ],
+    "goal": "theorem componentEnergy_continuous_try067 (k : Fin 3 \u2192 Nat) (t : Nat) (m : Masks k t) : Continuous (componentEnergy k t m)"
+  },
+  {
+    "id": "componentEnergy_continuous",
+    "attempt": "componentEnergy_continuous_try068",
+    "tactic": "simp [finitePlaquetteDefect_continuous, continuous_finsetSum, Continuous.sub, continuous_const]",
+    "modelLabel": "simp",
+    "modelScore": -1.0631773109846177,
+    "attachedVerifiedPremises": [
+      "finitePlaquetteDefect_continuous",
+      "continuous_finsetSum",
+      "Continuous.sub",
+      "continuous_const"
+    ],
+    "goal": "theorem componentEnergy_continuous_try068 (k : Fin 3 \u2192 Nat) (t : Nat) (m : Masks k t) : Continuous (componentEnergy k t m)"
+  },
+  {
+    "id": "energyFiberSigma_le_of_measurable",
+    "attempt": "energyFiberSigma_le_of_measurable_try000",
+    "tactic": "grind [energyFiberSigma, rawSigma_le, measurable_iff_comap_le, sup_le_iff]",
+    "modelLabel": "grind",
+    "modelScore": 4.839896648921772,
+    "attachedVerifiedPremises": [
+      "energyFiberSigma",
+      "rawSigma_le",
+      "measurable_iff_comap_le",
+      "sup_le_iff"
+    ],
+    "goal": "theorem energyFiberSigma_le_of_measurable_try000 (k : Fin 3 \u2192 Nat) (t : Nat) (m : Masks k t) (hm : Measurable (componentEnergy k t m)) : energyFiberSigma k t m \u2264 (inferInstance : MeasurableSpace (Config k t))"
+  },
+  {
+    "id": "energyFiberSigma_le_of_measurable",
+    "attempt": "energyFiberSigma_le_of_measurable_try001",
+    "tactic": "exact?",
+    "modelLabel": "exact?",
+    "modelScore": -1.0802621445693952,
+    "attachedVerifiedPremises": [],
+    "goal": "theorem energyFiberSigma_le_of_measurable_try001 (k : Fin 3 \u2192 Nat) (t : Nat) (m : Masks k t) (hm : Measurable (componentEnergy k t m)) : energyFiberSigma k t m \u2264 (inferInstance : MeasurableSpace (Config k t))"
+  },
+  {
+    "id": "energyFiberSigma_le_of_measurable",
+    "attempt": "energyFiberSigma_le_of_measurable_try002",
+    "tactic": "simp [energyFiberSigma, rawSigma_le, measurable_iff_comap_le, sup_le_iff]",
+    "modelLabel": "simp",
+    "modelScore": -1.0819095589795582,
+    "attachedVerifiedPremises": [
+      "energyFiberSigma",
+      "rawSigma_le",
+      "measurable_iff_comap_le",
+      "sup_le_iff"
+    ],
+    "goal": "theorem energyFiberSigma_le_of_measurable_try002 (k : Fin 3 \u2192 Nat) (t : Nat) (m : Masks k t) (hm : Measurable (componentEnergy k t m)) : energyFiberSigma k t m \u2264 (inferInstance : MeasurableSpace (Config k t))"
+  },
+  {
+    "id": "energyFiberSigma_le_of_measurable",
+    "attempt": "energyFiberSigma_le_of_measurable_try003",
+    "tactic": "simp_all; omega",
+    "modelLabel": "simp_all; omega",
+    "modelScore": -1.127426193220551,
+    "attachedVerifiedPremises": [],
+    "goal": "theorem energyFiberSigma_le_of_measurable_try003 (k : Fin 3 \u2192 Nat) (t : Nat) (m : Masks k t) (hm : Measurable (componentEnergy k t m)) : energyFiberSigma k t m \u2264 (inferInstance : MeasurableSpace (Config k t))"
+  },
+  {
+    "id": "energyFiberSigma_le_of_measurable",
+    "attempt": "energyFiberSigma_le_of_measurable_try004",
+    "tactic": "intros; omega",
+    "modelLabel": "intros; omega",
+    "modelScore": -1.1370012739822677,
+    "attachedVerifiedPremises": [],
+    "goal": "theorem energyFiberSigma_le_of_measurable_try004 (k : Fin 3 \u2192 Nat) (t : Nat) (m : Masks k t) (hm : Measurable (componentEnergy k t m)) : energyFiberSigma k t m \u2264 (inferInstance : MeasurableSpace (Config k t))"
+  },
+  {
+    "id": "energyFiberSigma_le_of_measurable",
+    "attempt": "energyFiberSigma_le_of_measurable_try005",
+    "tactic": "rfl",
+    "modelLabel": "rfl",
+    "modelScore": -1.140765078464172,
+    "attachedVerifiedPremises": [],
+    "goal": "theorem energyFiberSigma_le_of_measurable_try005 (k : Fin 3 \u2192 Nat) (t : Nat) (m : Masks k t) (hm : Measurable (componentEnergy k t m)) : energyFiberSigma k t m \u2264 (inferInstance : MeasurableSpace (Config k t))"
+  },
+  {
+    "id": "energyFiberSigma_le_of_measurable",
+    "attempt": "energyFiberSigma_le_of_measurable_try006",
+    "tactic": "decide",
+    "modelLabel": "decide",
+    "modelScore": -1.399123946662025,
+    "attachedVerifiedPremises": [],
+    "goal": "theorem energyFiberSigma_le_of_measurable_try006 (k : Fin 3 \u2192 Nat) (t : Nat) (m : Masks k t) (hm : Measurable (componentEnergy k t m)) : energyFiberSigma k t m \u2264 (inferInstance : MeasurableSpace (Config k t))"
+  },
+  {
+    "id": "energyFiberSigma_le_of_measurable",
+    "attempt": "energyFiberSigma_le_of_measurable_try007",
+    "tactic": "grind",
+    "modelLabel": "grind",
+    "modelScore": 4.839896648921772,
+    "attachedVerifiedPremises": [],
+    "goal": "theorem energyFiberSigma_le_of_measurable_try007 (k : Fin 3 \u2192 Nat) (t : Nat) (m : Masks k t) (hm : Measurable (componentEnergy k t m)) : energyFiberSigma k t m \u2264 (inferInstance : MeasurableSpace (Config k t))"
+  },
+  {
+    "id": "energyFiberSigma_le_of_measurable",
+    "attempt": "energyFiberSigma_le_of_measurable_try008",
+    "tactic": "simp",
+    "modelLabel": "simp",
+    "modelScore": -1.0819095589795582,
+    "attachedVerifiedPremises": [],
+    "goal": "theorem energyFiberSigma_le_of_measurable_try008 (k : Fin 3 \u2192 Nat) (t : Nat) (m : Masks k t) (hm : Measurable (componentEnergy k t m)) : energyFiberSigma k t m \u2264 (inferInstance : MeasurableSpace (Config k t))"
+  },
+  {
+    "id": "energyFiberSigma_le_of_measurable",
+    "attempt": "energyFiberSigma_le_of_measurable_try009",
+    "tactic": "grind [energyFiberSigma]",
+    "modelLabel": "grind",
+    "modelScore": 4.839896648921772,
+    "attachedVerifiedPremises": [
+      "energyFiberSigma"
+    ],
+    "goal": "theorem energyFiberSigma_le_of_measurable_try009 (k : Fin 3 \u2192 Nat) (t : Nat) (m : Masks k t) (hm : Measurable (componentEnergy k t m)) : energyFiberSigma k t m \u2264 (inferInstance : MeasurableSpace (Config k t))"
+  },
+  {
+    "id": "energyFiberSigma_le_of_measurable",
+    "attempt": "energyFiberSigma_le_of_measurable_try010",
+    "tactic": "simp [energyFiberSigma]",
+    "modelLabel": "simp",
+    "modelScore": -1.0819095589795582,
+    "attachedVerifiedPremises": [
+      "energyFiberSigma"
+    ],
+    "goal": "theorem energyFiberSigma_le_of_measurable_try010 (k : Fin 3 \u2192 Nat) (t : Nat) (m : Masks k t) (hm : Measurable (componentEnergy k t m)) : energyFiberSigma k t m \u2264 (inferInstance : MeasurableSpace (Config k t))"
+  },
+  {
+    "id": "energyFiberSigma_le_of_measurable",
+    "attempt": "energyFiberSigma_le_of_measurable_try011",
+    "tactic": "grind [rawSigma_le]",
+    "modelLabel": "grind",
+    "modelScore": 4.839896648921772,
+    "attachedVerifiedPremises": [
+      "rawSigma_le"
+    ],
+    "goal": "theorem energyFiberSigma_le_of_measurable_try011 (k : Fin 3 \u2192 Nat) (t : Nat) (m : Masks k t) (hm : Measurable (componentEnergy k t m)) : energyFiberSigma k t m \u2264 (inferInstance : MeasurableSpace (Config k t))"
+  },
+  {
+    "id": "energyFiberSigma_le_of_measurable",
+    "attempt": "energyFiberSigma_le_of_measurable_try012",
+    "tactic": "simp [rawSigma_le]",
+    "modelLabel": "simp",
+    "modelScore": -1.0819095589795582,
+    "attachedVerifiedPremises": [
+      "rawSigma_le"
+    ],
+    "goal": "theorem energyFiberSigma_le_of_measurable_try012 (k : Fin 3 \u2192 Nat) (t : Nat) (m : Masks k t) (hm : Measurable (componentEnergy k t m)) : energyFiberSigma k t m \u2264 (inferInstance : MeasurableSpace (Config k t))"
+  },
+  {
+    "id": "energyFiberSigma_le_of_measurable",
+    "attempt": "energyFiberSigma_le_of_measurable_try013",
+    "tactic": "grind [measurable_iff_comap_le]",
+    "modelLabel": "grind",
+    "modelScore": 4.839896648921772,
+    "attachedVerifiedPremises": [
+      "measurable_iff_comap_le"
+    ],
+    "goal": "theorem energyFiberSigma_le_of_measurable_try013 (k : Fin 3 \u2192 Nat) (t : Nat) (m : Masks k t) (hm : Measurable (componentEnergy k t m)) : energyFiberSigma k t m \u2264 (inferInstance : MeasurableSpace (Config k t))"
+  },
+  {
+    "id": "energyFiberSigma_le_of_measurable",
+    "attempt": "energyFiberSigma_le_of_measurable_try014",
+    "tactic": "simp [measurable_iff_comap_le]",
+    "modelLabel": "simp",
+    "modelScore": -1.0819095589795582,
+    "attachedVerifiedPremises": [
+      "measurable_iff_comap_le"
+    ],
+    "goal": "theorem energyFiberSigma_le_of_measurable_try014 (k : Fin 3 \u2192 Nat) (t : Nat) (m : Masks k t) (hm : Measurable (componentEnergy k t m)) : energyFiberSigma k t m \u2264 (inferInstance : MeasurableSpace (Config k t))"
+  },
+  {
+    "id": "energyFiberSigma_le_of_measurable",
+    "attempt": "energyFiberSigma_le_of_measurable_try015",
+    "tactic": "grind [sup_le_iff]",
+    "modelLabel": "grind",
+    "modelScore": 4.839896648921772,
+    "attachedVerifiedPremises": [
+      "sup_le_iff"
+    ],
+    "goal": "theorem energyFiberSigma_le_of_measurable_try015 (k : Fin 3 \u2192 Nat) (t : Nat) (m : Masks k t) (hm : Measurable (componentEnergy k t m)) : energyFiberSigma k t m \u2264 (inferInstance : MeasurableSpace (Config k t))"
+  },
+  {
+    "id": "energyFiberSigma_le_of_measurable",
+    "attempt": "energyFiberSigma_le_of_measurable_try016",
+    "tactic": "simp [sup_le_iff]",
+    "modelLabel": "simp",
+    "modelScore": -1.0819095589795582,
+    "attachedVerifiedPremises": [
+      "sup_le_iff"
+    ],
+    "goal": "theorem energyFiberSigma_le_of_measurable_try016 (k : Fin 3 \u2192 Nat) (t : Nat) (m : Masks k t) (hm : Measurable (componentEnergy k t m)) : energyFiberSigma k t m \u2264 (inferInstance : MeasurableSpace (Config k t))"
+  },
+  {
+    "id": "energyFiberSigma_le_of_measurable",
+    "attempt": "energyFiberSigma_le_of_measurable_try017",
+    "tactic": "grind [energyFiberSigma, rawSigma_le]",
+    "modelLabel": "grind",
+    "modelScore": 4.839896648921772,
+    "attachedVerifiedPremises": [
+      "energyFiberSigma",
+      "rawSigma_le"
+    ],
+    "goal": "theorem energyFiberSigma_le_of_measurable_try017 (k : Fin 3 \u2192 Nat) (t : Nat) (m : Masks k t) (hm : Measurable (componentEnergy k t m)) : energyFiberSigma k t m \u2264 (inferInstance : MeasurableSpace (Config k t))"
+  },
+  {
+    "id": "energyFiberSigma_le_of_measurable",
+    "attempt": "energyFiberSigma_le_of_measurable_try018",
+    "tactic": "simp [energyFiberSigma, rawSigma_le]",
+    "modelLabel": "simp",
+    "modelScore": -1.0819095589795582,
+    "attachedVerifiedPremises": [
+      "energyFiberSigma",
+      "rawSigma_le"
+    ],
+    "goal": "theorem energyFiberSigma_le_of_measurable_try018 (k : Fin 3 \u2192 Nat) (t : Nat) (m : Masks k t) (hm : Measurable (componentEnergy k t m)) : energyFiberSigma k t m \u2264 (inferInstance : MeasurableSpace (Config k t))"
+  },
+  {
+    "id": "energyFiberSigma_le_of_measurable",
+    "attempt": "energyFiberSigma_le_of_measurable_try019",
+    "tactic": "grind [energyFiberSigma, measurable_iff_comap_le]",
+    "modelLabel": "grind",
+    "modelScore": 4.839896648921772,
+    "attachedVerifiedPremises": [
+      "energyFiberSigma",
+      "measurable_iff_comap_le"
+    ],
+    "goal": "theorem energyFiberSigma_le_of_measurable_try019 (k : Fin 3 \u2192 Nat) (t : Nat) (m : Masks k t) (hm : Measurable (componentEnergy k t m)) : energyFiberSigma k t m \u2264 (inferInstance : MeasurableSpace (Config k t))"
+  },
+  {
+    "id": "energyFiberSigma_le_of_measurable",
+    "attempt": "energyFiberSigma_le_of_measurable_try020",
+    "tactic": "simp [energyFiberSigma, measurable_iff_comap_le]",
+    "modelLabel": "simp",
+    "modelScore": -1.0819095589795582,
+    "attachedVerifiedPremises": [
+      "energyFiberSigma",
+      "measurable_iff_comap_le"
+    ],
+    "goal": "theorem energyFiberSigma_le_of_measurable_try020 (k : Fin 3 \u2192 Nat) (t : Nat) (m : Masks k t) (hm : Measurable (componentEnergy k t m)) : energyFiberSigma k t m \u2264 (inferInstance : MeasurableSpace (Config k t))"
+  },
+  {
+    "id": "energyFiberSigma_le_of_measurable",
+    "attempt": "energyFiberSigma_le_of_measurable_try021",
+    "tactic": "grind [energyFiberSigma, sup_le_iff]",
+    "modelLabel": "grind",
+    "modelScore": 4.839896648921772,
+    "attachedVerifiedPremises": [
+      "energyFiberSigma",
+      "sup_le_iff"
+    ],
+    "goal": "theorem energyFiberSigma_le_of_measurable_try021 (k : Fin 3 \u2192 Nat) (t : Nat) (m : Masks k t) (hm : Measurable (componentEnergy k t m)) : energyFiberSigma k t m \u2264 (inferInstance : MeasurableSpace (Config k t))"
+  },
+  {
+    "id": "energyFiberSigma_le_of_measurable",
+    "attempt": "energyFiberSigma_le_of_measurable_try022",
+    "tactic": "simp [energyFiberSigma, sup_le_iff]",
+    "modelLabel": "simp",
+    "modelScore": -1.0819095589795582,
+    "attachedVerifiedPremises": [
+      "energyFiberSigma",
+      "sup_le_iff"
+    ],
+    "goal": "theorem energyFiberSigma_le_of_measurable_try022 (k : Fin 3 \u2192 Nat) (t : Nat) (m : Masks k t) (hm : Measurable (componentEnergy k t m)) : energyFiberSigma k t m \u2264 (inferInstance : MeasurableSpace (Config k t))"
+  },
+  {
+    "id": "energyFiberSigma_le_of_measurable",
+    "attempt": "energyFiberSigma_le_of_measurable_try023",
+    "tactic": "grind [rawSigma_le, measurable_iff_comap_le]",
+    "modelLabel": "grind",
+    "modelScore": 4.839896648921772,
+    "attachedVerifiedPremises": [
+      "rawSigma_le",
+      "measurable_iff_comap_le"
+    ],
+    "goal": "theorem energyFiberSigma_le_of_measurable_try023 (k : Fin 3 \u2192 Nat) (t : Nat) (m : Masks k t) (hm : Measurable (componentEnergy k t m)) : energyFiberSigma k t m \u2264 (inferInstance : MeasurableSpace (Config k t))"
+  },
+  {
+    "id": "energyFiberSigma_le_of_measurable",
+    "attempt": "energyFiberSigma_le_of_measurable_try024",
+    "tactic": "simp [rawSigma_le, measurable_iff_comap_le]",
+    "modelLabel": "simp",
+    "modelScore": -1.0819095589795582,
+    "attachedVerifiedPremises": [
+      "rawSigma_le",
+      "measurable_iff_comap_le"
+    ],
+    "goal": "theorem energyFiberSigma_le_of_measurable_try024 (k : Fin 3 \u2192 Nat) (t : Nat) (m : Masks k t) (hm : Measurable (componentEnergy k t m)) : energyFiberSigma k t m \u2264 (inferInstance : MeasurableSpace (Config k t))"
+  },
+  {
+    "id": "energyFiberSigma_le_of_measurable",
+    "attempt": "energyFiberSigma_le_of_measurable_try025",
+    "tactic": "grind [rawSigma_le, sup_le_iff]",
+    "modelLabel": "grind",
+    "modelScore": 4.839896648921772,
+    "attachedVerifiedPremises": [
+      "rawSigma_le",
+      "sup_le_iff"
+    ],
+    "goal": "theorem energyFiberSigma_le_of_measurable_try025 (k : Fin 3 \u2192 Nat) (t : Nat) (m : Masks k t) (hm : Measurable (componentEnergy k t m)) : energyFiberSigma k t m \u2264 (inferInstance : MeasurableSpace (Config k t))"
+  },
+  {
+    "id": "energyFiberSigma_le_of_measurable",
+    "attempt": "energyFiberSigma_le_of_measurable_try026",
+    "tactic": "simp [rawSigma_le, sup_le_iff]",
+    "modelLabel": "simp",
+    "modelScore": -1.0819095589795582,
+    "attachedVerifiedPremises": [
+      "rawSigma_le",
+      "sup_le_iff"
+    ],
+    "goal": "theorem energyFiberSigma_le_of_measurable_try026 (k : Fin 3 \u2192 Nat) (t : Nat) (m : Masks k t) (hm : Measurable (componentEnergy k t m)) : energyFiberSigma k t m \u2264 (inferInstance : MeasurableSpace (Config k t))"
+  },
+  {
+    "id": "energyFiberSigma_le_of_measurable",
+    "attempt": "energyFiberSigma_le_of_measurable_try027",
+    "tactic": "grind [measurable_iff_comap_le, sup_le_iff]",
+    "modelLabel": "grind",
+    "modelScore": 4.839896648921772,
+    "attachedVerifiedPremises": [
+      "measurable_iff_comap_le",
+      "sup_le_iff"
+    ],
+    "goal": "theorem energyFiberSigma_le_of_measurable_try027 (k : Fin 3 \u2192 Nat) (t : Nat) (m : Masks k t) (hm : Measurable (componentEnergy k t m)) : energyFiberSigma k t m \u2264 (inferInstance : MeasurableSpace (Config k t))"
+  },
+  {
+    "id": "energyFiberSigma_le_of_measurable",
+    "attempt": "energyFiberSigma_le_of_measurable_try028",
+    "tactic": "simp [measurable_iff_comap_le, sup_le_iff]",
+    "modelLabel": "simp",
+    "modelScore": -1.0819095589795582,
+    "attachedVerifiedPremises": [
+      "measurable_iff_comap_le",
+      "sup_le_iff"
+    ],
+    "goal": "theorem energyFiberSigma_le_of_measurable_try028 (k : Fin 3 \u2192 Nat) (t : Nat) (m : Masks k t) (hm : Measurable (componentEnergy k t m)) : energyFiberSigma k t m \u2264 (inferInstance : MeasurableSpace (Config k t))"
+  },
+  {
+    "id": "energyFiberSigma_le_of_measurable",
+    "attempt": "energyFiberSigma_le_of_measurable_try029",
+    "tactic": "grind [energyFiberSigma, rawSigma_le, measurable_iff_comap_le]",
+    "modelLabel": "grind",
+    "modelScore": 4.839896648921772,
+    "attachedVerifiedPremises": [
+      "energyFiberSigma",
+      "rawSigma_le",
+      "measurable_iff_comap_le"
+    ],
+    "goal": "theorem energyFiberSigma_le_of_measurable_try029 (k : Fin 3 \u2192 Nat) (t : Nat) (m : Masks k t) (hm : Measurable (componentEnergy k t m)) : energyFiberSigma k t m \u2264 (inferInstance : MeasurableSpace (Config k t))"
+  },
+  {
+    "id": "energyFiberSigma_le_of_measurable",
+    "attempt": "energyFiberSigma_le_of_measurable_try030",
+    "tactic": "simp [energyFiberSigma, rawSigma_le, measurable_iff_comap_le]",
+    "modelLabel": "simp",
+    "modelScore": -1.0819095589795582,
+    "attachedVerifiedPremises": [
+      "energyFiberSigma",
+      "rawSigma_le",
+      "measurable_iff_comap_le"
+    ],
+    "goal": "theorem energyFiberSigma_le_of_measurable_try030 (k : Fin 3 \u2192 Nat) (t : Nat) (m : Masks k t) (hm : Measurable (componentEnergy k t m)) : energyFiberSigma k t m \u2264 (inferInstance : MeasurableSpace (Config k t))"
+  },
+  {
+    "id": "energyFiberSigma_le_of_measurable",
+    "attempt": "energyFiberSigma_le_of_measurable_try031",
+    "tactic": "grind [energyFiberSigma, rawSigma_le, sup_le_iff]",
+    "modelLabel": "grind",
+    "modelScore": 4.839896648921772,
+    "attachedVerifiedPremises": [
+      "energyFiberSigma",
+      "rawSigma_le",
+      "sup_le_iff"
+    ],
+    "goal": "theorem energyFiberSigma_le_of_measurable_try031 (k : Fin 3 \u2192 Nat) (t : Nat) (m : Masks k t) (hm : Measurable (componentEnergy k t m)) : energyFiberSigma k t m \u2264 (inferInstance : MeasurableSpace (Config k t))"
+  },
+  {
+    "id": "energyFiberSigma_le_of_measurable",
+    "attempt": "energyFiberSigma_le_of_measurable_try032",
+    "tactic": "simp [energyFiberSigma, rawSigma_le, sup_le_iff]",
+    "modelLabel": "simp",
+    "modelScore": -1.0819095589795582,
+    "attachedVerifiedPremises": [
+      "energyFiberSigma",
+      "rawSigma_le",
+      "sup_le_iff"
+    ],
+    "goal": "theorem energyFiberSigma_le_of_measurable_try032 (k : Fin 3 \u2192 Nat) (t : Nat) (m : Masks k t) (hm : Measurable (componentEnergy k t m)) : energyFiberSigma k t m \u2264 (inferInstance : MeasurableSpace (Config k t))"
+  },
+  {
+    "id": "energyFiberSigma_le_of_measurable",
+    "attempt": "energyFiberSigma_le_of_measurable_try033",
+    "tactic": "grind [energyFiberSigma, measurable_iff_comap_le, sup_le_iff]",
+    "modelLabel": "grind",
+    "modelScore": 4.839896648921772,
+    "attachedVerifiedPremises": [
+      "energyFiberSigma",
+      "measurable_iff_comap_le",
+      "sup_le_iff"
+    ],
+    "goal": "theorem energyFiberSigma_le_of_measurable_try033 (k : Fin 3 \u2192 Nat) (t : Nat) (m : Masks k t) (hm : Measurable (componentEnergy k t m)) : energyFiberSigma k t m \u2264 (inferInstance : MeasurableSpace (Config k t))"
+  },
+  {
+    "id": "energyFiberSigma_le_of_measurable",
+    "attempt": "energyFiberSigma_le_of_measurable_try034",
+    "tactic": "simp [energyFiberSigma, measurable_iff_comap_le, sup_le_iff]",
+    "modelLabel": "simp",
+    "modelScore": -1.0819095589795582,
+    "attachedVerifiedPremises": [
+      "energyFiberSigma",
+      "measurable_iff_comap_le",
+      "sup_le_iff"
+    ],
+    "goal": "theorem energyFiberSigma_le_of_measurable_try034 (k : Fin 3 \u2192 Nat) (t : Nat) (m : Masks k t) (hm : Measurable (componentEnergy k t m)) : energyFiberSigma k t m \u2264 (inferInstance : MeasurableSpace (Config k t))"
+  },
+  {
+    "id": "energyFiberSigma_le_of_measurable",
+    "attempt": "energyFiberSigma_le_of_measurable_try035",
+    "tactic": "grind [rawSigma_le, measurable_iff_comap_le, sup_le_iff]",
+    "modelLabel": "grind",
+    "modelScore": 4.839896648921772,
+    "attachedVerifiedPremises": [
+      "rawSigma_le",
+      "measurable_iff_comap_le",
+      "sup_le_iff"
+    ],
+    "goal": "theorem energyFiberSigma_le_of_measurable_try035 (k : Fin 3 \u2192 Nat) (t : Nat) (m : Masks k t) (hm : Measurable (componentEnergy k t m)) : energyFiberSigma k t m \u2264 (inferInstance : MeasurableSpace (Config k t))"
+  },
+  {
+    "id": "energyFiberSigma_le_of_measurable",
+    "attempt": "energyFiberSigma_le_of_measurable_try036",
+    "tactic": "simp [rawSigma_le, measurable_iff_comap_le, sup_le_iff]",
+    "modelLabel": "simp",
+    "modelScore": -1.0819095589795582,
+    "attachedVerifiedPremises": [
+      "rawSigma_le",
+      "measurable_iff_comap_le",
+      "sup_le_iff"
+    ],
+    "goal": "theorem energyFiberSigma_le_of_measurable_try036 (k : Fin 3 \u2192 Nat) (t : Nat) (m : Masks k t) (hm : Measurable (componentEnergy k t m)) : energyFiberSigma k t m \u2264 (inferInstance : MeasurableSpace (Config k t))"
+  }
+]

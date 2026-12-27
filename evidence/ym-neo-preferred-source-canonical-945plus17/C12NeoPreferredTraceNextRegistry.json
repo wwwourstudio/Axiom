@@ -1,0 +1,1245 @@
+[
+  {
+    "id": "preferredTrace_measurable",
+    "attempt": "preferredTrace_measurable_top",
+    "tactic": "grind [Continuous.measurable, preferredTrace_continuous]"
+  },
+  {
+    "id": "preferredTraceScaled_continuous",
+    "attempt": "preferredTraceScaled_continuous_top",
+    "tactic": "grind [Continuous.mul, continuous_const, preferredTrace_continuous]"
+  },
+  {
+    "id": "preferredTrace_abs_bounds",
+    "attempt": "preferredTrace_abs_bounds_try000",
+    "tactic": "grind [preferredTrace, finitePlaquetteDefect, su2_trace_defect_bounded, And.intro, And.left, And.right]",
+    "modelLabel": "grind",
+    "modelScore": 4.995832441435453,
+    "attachedVerifiedPremises": [
+      "preferredTrace",
+      "finitePlaquetteDefect",
+      "su2_trace_defect_bounded",
+      "And.intro",
+      "And.left",
+      "And.right"
+    ],
+    "goal": "theorem preferredTrace_abs_bounds_try000 (k : Fin 3 \u2192 Nat) (t : Nat) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d \u2260 e) (u : Config k t) : -1 \u2264 preferredTrace k t x d e hde u \u2227 preferredTrace k t x d e hde u \u2264 1"
+  },
+  {
+    "id": "preferredTrace_abs_bounds",
+    "attempt": "preferredTrace_abs_bounds_try001",
+    "tactic": "simp [preferredTrace, finitePlaquetteDefect, su2_trace_defect_bounded, And.intro, And.left, And.right]",
+    "modelLabel": "simp",
+    "modelScore": -1.1006200360342395,
+    "attachedVerifiedPremises": [
+      "preferredTrace",
+      "finitePlaquetteDefect",
+      "su2_trace_defect_bounded",
+      "And.intro",
+      "And.left",
+      "And.right"
+    ],
+    "goal": "theorem preferredTrace_abs_bounds_try001 (k : Fin 3 \u2192 Nat) (t : Nat) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d \u2260 e) (u : Config k t) : -1 \u2264 preferredTrace k t x d e hde u \u2227 preferredTrace k t x d e hde u \u2264 1"
+  },
+  {
+    "id": "preferredTrace_abs_bounds",
+    "attempt": "preferredTrace_abs_bounds_try002",
+    "tactic": "exact?",
+    "modelLabel": "exact?",
+    "modelScore": -1.1103367169013787,
+    "attachedVerifiedPremises": [],
+    "goal": "theorem preferredTrace_abs_bounds_try002 (k : Fin 3 \u2192 Nat) (t : Nat) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d \u2260 e) (u : Config k t) : -1 \u2264 preferredTrace k t x d e hde u \u2227 preferredTrace k t x d e hde u \u2264 1"
+  },
+  {
+    "id": "preferredTrace_abs_bounds",
+    "attempt": "preferredTrace_abs_bounds_try003",
+    "tactic": "intros; omega",
+    "modelLabel": "intros; omega",
+    "modelScore": -1.1479563101701957,
+    "attachedVerifiedPremises": [],
+    "goal": "theorem preferredTrace_abs_bounds_try003 (k : Fin 3 \u2192 Nat) (t : Nat) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d \u2260 e) (u : Config k t) : -1 \u2264 preferredTrace k t x d e hde u \u2227 preferredTrace k t x d e hde u \u2264 1"
+  },
+  {
+    "id": "preferredTrace_abs_bounds",
+    "attempt": "preferredTrace_abs_bounds_try004",
+    "tactic": "simp_all; omega",
+    "modelLabel": "simp_all; omega",
+    "modelScore": -1.1486332642266115,
+    "attachedVerifiedPremises": [],
+    "goal": "theorem preferredTrace_abs_bounds_try004 (k : Fin 3 \u2192 Nat) (t : Nat) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d \u2260 e) (u : Config k t) : -1 \u2264 preferredTrace k t x d e hde u \u2227 preferredTrace k t x d e hde u \u2264 1"
+  },
+  {
+    "id": "preferredTrace_abs_bounds",
+    "attempt": "preferredTrace_abs_bounds_try005",
+    "tactic": "rfl",
+    "modelLabel": "rfl",
+    "modelScore": -1.159506161233431,
+    "attachedVerifiedPremises": [],
+    "goal": "theorem preferredTrace_abs_bounds_try005 (k : Fin 3 \u2192 Nat) (t : Nat) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d \u2260 e) (u : Config k t) : -1 \u2264 preferredTrace k t x d e hde u \u2227 preferredTrace k t x d e hde u \u2264 1"
+  },
+  {
+    "id": "preferredTrace_abs_bounds",
+    "attempt": "preferredTrace_abs_bounds_try006",
+    "tactic": "decide",
+    "modelLabel": "decide",
+    "modelScore": -1.3779113789900381,
+    "attachedVerifiedPremises": [],
+    "goal": "theorem preferredTrace_abs_bounds_try006 (k : Fin 3 \u2192 Nat) (t : Nat) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d \u2260 e) (u : Config k t) : -1 \u2264 preferredTrace k t x d e hde u \u2227 preferredTrace k t x d e hde u \u2264 1"
+  },
+  {
+    "id": "preferredTrace_abs_bounds",
+    "attempt": "preferredTrace_abs_bounds_try007",
+    "tactic": "grind",
+    "modelLabel": "grind",
+    "modelScore": 4.995832441435453,
+    "attachedVerifiedPremises": [],
+    "goal": "theorem preferredTrace_abs_bounds_try007 (k : Fin 3 \u2192 Nat) (t : Nat) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d \u2260 e) (u : Config k t) : -1 \u2264 preferredTrace k t x d e hde u \u2227 preferredTrace k t x d e hde u \u2264 1"
+  },
+  {
+    "id": "preferredTrace_abs_bounds",
+    "attempt": "preferredTrace_abs_bounds_try008",
+    "tactic": "simp",
+    "modelLabel": "simp",
+    "modelScore": -1.1006200360342395,
+    "attachedVerifiedPremises": [],
+    "goal": "theorem preferredTrace_abs_bounds_try008 (k : Fin 3 \u2192 Nat) (t : Nat) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d \u2260 e) (u : Config k t) : -1 \u2264 preferredTrace k t x d e hde u \u2227 preferredTrace k t x d e hde u \u2264 1"
+  },
+  {
+    "id": "preferredTrace_abs_bounds",
+    "attempt": "preferredTrace_abs_bounds_try009",
+    "tactic": "grind [preferredTrace]",
+    "modelLabel": "grind",
+    "modelScore": 4.995832441435453,
+    "attachedVerifiedPremises": [
+      "preferredTrace"
+    ],
+    "goal": "theorem preferredTrace_abs_bounds_try009 (k : Fin 3 \u2192 Nat) (t : Nat) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d \u2260 e) (u : Config k t) : -1 \u2264 preferredTrace k t x d e hde u \u2227 preferredTrace k t x d e hde u \u2264 1"
+  },
+  {
+    "id": "preferredTrace_abs_bounds",
+    "attempt": "preferredTrace_abs_bounds_try010",
+    "tactic": "simp [preferredTrace]",
+    "modelLabel": "simp",
+    "modelScore": -1.1006200360342395,
+    "attachedVerifiedPremises": [
+      "preferredTrace"
+    ],
+    "goal": "theorem preferredTrace_abs_bounds_try010 (k : Fin 3 \u2192 Nat) (t : Nat) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d \u2260 e) (u : Config k t) : -1 \u2264 preferredTrace k t x d e hde u \u2227 preferredTrace k t x d e hde u \u2264 1"
+  },
+  {
+    "id": "preferredTrace_abs_bounds",
+    "attempt": "preferredTrace_abs_bounds_try011",
+    "tactic": "grind [finitePlaquetteDefect]",
+    "modelLabel": "grind",
+    "modelScore": 4.995832441435453,
+    "attachedVerifiedPremises": [
+      "finitePlaquetteDefect"
+    ],
+    "goal": "theorem preferredTrace_abs_bounds_try011 (k : Fin 3 \u2192 Nat) (t : Nat) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d \u2260 e) (u : Config k t) : -1 \u2264 preferredTrace k t x d e hde u \u2227 preferredTrace k t x d e hde u \u2264 1"
+  },
+  {
+    "id": "preferredTrace_abs_bounds",
+    "attempt": "preferredTrace_abs_bounds_try012",
+    "tactic": "simp [finitePlaquetteDefect]",
+    "modelLabel": "simp",
+    "modelScore": -1.1006200360342395,
+    "attachedVerifiedPremises": [
+      "finitePlaquetteDefect"
+    ],
+    "goal": "theorem preferredTrace_abs_bounds_try012 (k : Fin 3 \u2192 Nat) (t : Nat) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d \u2260 e) (u : Config k t) : -1 \u2264 preferredTrace k t x d e hde u \u2227 preferredTrace k t x d e hde u \u2264 1"
+  },
+  {
+    "id": "preferredTrace_abs_bounds",
+    "attempt": "preferredTrace_abs_bounds_try013",
+    "tactic": "grind [su2_trace_defect_bounded]",
+    "modelLabel": "grind",
+    "modelScore": 4.995832441435453,
+    "attachedVerifiedPremises": [
+      "su2_trace_defect_bounded"
+    ],
+    "goal": "theorem preferredTrace_abs_bounds_try013 (k : Fin 3 \u2192 Nat) (t : Nat) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d \u2260 e) (u : Config k t) : -1 \u2264 preferredTrace k t x d e hde u \u2227 preferredTrace k t x d e hde u \u2264 1"
+  },
+  {
+    "id": "preferredTrace_abs_bounds",
+    "attempt": "preferredTrace_abs_bounds_try014",
+    "tactic": "simp [su2_trace_defect_bounded]",
+    "modelLabel": "simp",
+    "modelScore": -1.1006200360342395,
+    "attachedVerifiedPremises": [
+      "su2_trace_defect_bounded"
+    ],
+    "goal": "theorem preferredTrace_abs_bounds_try014 (k : Fin 3 \u2192 Nat) (t : Nat) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d \u2260 e) (u : Config k t) : -1 \u2264 preferredTrace k t x d e hde u \u2227 preferredTrace k t x d e hde u \u2264 1"
+  },
+  {
+    "id": "preferredTrace_abs_bounds",
+    "attempt": "preferredTrace_abs_bounds_try015",
+    "tactic": "grind [And.intro]",
+    "modelLabel": "grind",
+    "modelScore": 4.995832441435453,
+    "attachedVerifiedPremises": [
+      "And.intro"
+    ],
+    "goal": "theorem preferredTrace_abs_bounds_try015 (k : Fin 3 \u2192 Nat) (t : Nat) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d \u2260 e) (u : Config k t) : -1 \u2264 preferredTrace k t x d e hde u \u2227 preferredTrace k t x d e hde u \u2264 1"
+  },
+  {
+    "id": "preferredTrace_abs_bounds",
+    "attempt": "preferredTrace_abs_bounds_try016",
+    "tactic": "simp [And.intro]",
+    "modelLabel": "simp",
+    "modelScore": -1.1006200360342395,
+    "attachedVerifiedPremises": [
+      "And.intro"
+    ],
+    "goal": "theorem preferredTrace_abs_bounds_try016 (k : Fin 3 \u2192 Nat) (t : Nat) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d \u2260 e) (u : Config k t) : -1 \u2264 preferredTrace k t x d e hde u \u2227 preferredTrace k t x d e hde u \u2264 1"
+  },
+  {
+    "id": "preferredTrace_abs_bounds",
+    "attempt": "preferredTrace_abs_bounds_try017",
+    "tactic": "grind [And.left]",
+    "modelLabel": "grind",
+    "modelScore": 4.995832441435453,
+    "attachedVerifiedPremises": [
+      "And.left"
+    ],
+    "goal": "theorem preferredTrace_abs_bounds_try017 (k : Fin 3 \u2192 Nat) (t : Nat) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d \u2260 e) (u : Config k t) : -1 \u2264 preferredTrace k t x d e hde u \u2227 preferredTrace k t x d e hde u \u2264 1"
+  },
+  {
+    "id": "preferredTrace_abs_bounds",
+    "attempt": "preferredTrace_abs_bounds_try018",
+    "tactic": "simp [And.left]",
+    "modelLabel": "simp",
+    "modelScore": -1.1006200360342395,
+    "attachedVerifiedPremises": [
+      "And.left"
+    ],
+    "goal": "theorem preferredTrace_abs_bounds_try018 (k : Fin 3 \u2192 Nat) (t : Nat) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d \u2260 e) (u : Config k t) : -1 \u2264 preferredTrace k t x d e hde u \u2227 preferredTrace k t x d e hde u \u2264 1"
+  },
+  {
+    "id": "preferredTrace_abs_bounds",
+    "attempt": "preferredTrace_abs_bounds_try019",
+    "tactic": "grind [And.right]",
+    "modelLabel": "grind",
+    "modelScore": 4.995832441435453,
+    "attachedVerifiedPremises": [
+      "And.right"
+    ],
+    "goal": "theorem preferredTrace_abs_bounds_try019 (k : Fin 3 \u2192 Nat) (t : Nat) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d \u2260 e) (u : Config k t) : -1 \u2264 preferredTrace k t x d e hde u \u2227 preferredTrace k t x d e hde u \u2264 1"
+  },
+  {
+    "id": "preferredTrace_abs_bounds",
+    "attempt": "preferredTrace_abs_bounds_try020",
+    "tactic": "simp [And.right]",
+    "modelLabel": "simp",
+    "modelScore": -1.1006200360342395,
+    "attachedVerifiedPremises": [
+      "And.right"
+    ],
+    "goal": "theorem preferredTrace_abs_bounds_try020 (k : Fin 3 \u2192 Nat) (t : Nat) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d \u2260 e) (u : Config k t) : -1 \u2264 preferredTrace k t x d e hde u \u2227 preferredTrace k t x d e hde u \u2264 1"
+  },
+  {
+    "id": "preferredTrace_abs_bounds",
+    "attempt": "preferredTrace_abs_bounds_try021",
+    "tactic": "grind [preferredTrace, finitePlaquetteDefect]",
+    "modelLabel": "grind",
+    "modelScore": 4.995832441435453,
+    "attachedVerifiedPremises": [
+      "preferredTrace",
+      "finitePlaquetteDefect"
+    ],
+    "goal": "theorem preferredTrace_abs_bounds_try021 (k : Fin 3 \u2192 Nat) (t : Nat) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d \u2260 e) (u : Config k t) : -1 \u2264 preferredTrace k t x d e hde u \u2227 preferredTrace k t x d e hde u \u2264 1"
+  },
+  {
+    "id": "preferredTrace_abs_bounds",
+    "attempt": "preferredTrace_abs_bounds_try022",
+    "tactic": "simp [preferredTrace, finitePlaquetteDefect]",
+    "modelLabel": "simp",
+    "modelScore": -1.1006200360342395,
+    "attachedVerifiedPremises": [
+      "preferredTrace",
+      "finitePlaquetteDefect"
+    ],
+    "goal": "theorem preferredTrace_abs_bounds_try022 (k : Fin 3 \u2192 Nat) (t : Nat) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d \u2260 e) (u : Config k t) : -1 \u2264 preferredTrace k t x d e hde u \u2227 preferredTrace k t x d e hde u \u2264 1"
+  },
+  {
+    "id": "preferredTrace_abs_bounds",
+    "attempt": "preferredTrace_abs_bounds_try023",
+    "tactic": "grind [preferredTrace, su2_trace_defect_bounded]",
+    "modelLabel": "grind",
+    "modelScore": 4.995832441435453,
+    "attachedVerifiedPremises": [
+      "preferredTrace",
+      "su2_trace_defect_bounded"
+    ],
+    "goal": "theorem preferredTrace_abs_bounds_try023 (k : Fin 3 \u2192 Nat) (t : Nat) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d \u2260 e) (u : Config k t) : -1 \u2264 preferredTrace k t x d e hde u \u2227 preferredTrace k t x d e hde u \u2264 1"
+  },
+  {
+    "id": "preferredTrace_abs_bounds",
+    "attempt": "preferredTrace_abs_bounds_try024",
+    "tactic": "simp [preferredTrace, su2_trace_defect_bounded]",
+    "modelLabel": "simp",
+    "modelScore": -1.1006200360342395,
+    "attachedVerifiedPremises": [
+      "preferredTrace",
+      "su2_trace_defect_bounded"
+    ],
+    "goal": "theorem preferredTrace_abs_bounds_try024 (k : Fin 3 \u2192 Nat) (t : Nat) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d \u2260 e) (u : Config k t) : -1 \u2264 preferredTrace k t x d e hde u \u2227 preferredTrace k t x d e hde u \u2264 1"
+  },
+  {
+    "id": "preferredTrace_abs_bounds",
+    "attempt": "preferredTrace_abs_bounds_try025",
+    "tactic": "grind [preferredTrace, And.intro]",
+    "modelLabel": "grind",
+    "modelScore": 4.995832441435453,
+    "attachedVerifiedPremises": [
+      "preferredTrace",
+      "And.intro"
+    ],
+    "goal": "theorem preferredTrace_abs_bounds_try025 (k : Fin 3 \u2192 Nat) (t : Nat) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d \u2260 e) (u : Config k t) : -1 \u2264 preferredTrace k t x d e hde u \u2227 preferredTrace k t x d e hde u \u2264 1"
+  },
+  {
+    "id": "preferredTrace_abs_bounds",
+    "attempt": "preferredTrace_abs_bounds_try026",
+    "tactic": "simp [preferredTrace, And.intro]",
+    "modelLabel": "simp",
+    "modelScore": -1.1006200360342395,
+    "attachedVerifiedPremises": [
+      "preferredTrace",
+      "And.intro"
+    ],
+    "goal": "theorem preferredTrace_abs_bounds_try026 (k : Fin 3 \u2192 Nat) (t : Nat) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d \u2260 e) (u : Config k t) : -1 \u2264 preferredTrace k t x d e hde u \u2227 preferredTrace k t x d e hde u \u2264 1"
+  },
+  {
+    "id": "preferredTrace_abs_bounds",
+    "attempt": "preferredTrace_abs_bounds_try027",
+    "tactic": "grind [preferredTrace, And.left]",
+    "modelLabel": "grind",
+    "modelScore": 4.995832441435453,
+    "attachedVerifiedPremises": [
+      "preferredTrace",
+      "And.left"
+    ],
+    "goal": "theorem preferredTrace_abs_bounds_try027 (k : Fin 3 \u2192 Nat) (t : Nat) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d \u2260 e) (u : Config k t) : -1 \u2264 preferredTrace k t x d e hde u \u2227 preferredTrace k t x d e hde u \u2264 1"
+  },
+  {
+    "id": "preferredTrace_abs_bounds",
+    "attempt": "preferredTrace_abs_bounds_try028",
+    "tactic": "simp [preferredTrace, And.left]",
+    "modelLabel": "simp",
+    "modelScore": -1.1006200360342395,
+    "attachedVerifiedPremises": [
+      "preferredTrace",
+      "And.left"
+    ],
+    "goal": "theorem preferredTrace_abs_bounds_try028 (k : Fin 3 \u2192 Nat) (t : Nat) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d \u2260 e) (u : Config k t) : -1 \u2264 preferredTrace k t x d e hde u \u2227 preferredTrace k t x d e hde u \u2264 1"
+  },
+  {
+    "id": "preferredTrace_abs_bounds",
+    "attempt": "preferredTrace_abs_bounds_try029",
+    "tactic": "grind [preferredTrace, And.right]",
+    "modelLabel": "grind",
+    "modelScore": 4.995832441435453,
+    "attachedVerifiedPremises": [
+      "preferredTrace",
+      "And.right"
+    ],
+    "goal": "theorem preferredTrace_abs_bounds_try029 (k : Fin 3 \u2192 Nat) (t : Nat) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d \u2260 e) (u : Config k t) : -1 \u2264 preferredTrace k t x d e hde u \u2227 preferredTrace k t x d e hde u \u2264 1"
+  },
+  {
+    "id": "preferredTrace_abs_bounds",
+    "attempt": "preferredTrace_abs_bounds_try030",
+    "tactic": "simp [preferredTrace, And.right]",
+    "modelLabel": "simp",
+    "modelScore": -1.1006200360342395,
+    "attachedVerifiedPremises": [
+      "preferredTrace",
+      "And.right"
+    ],
+    "goal": "theorem preferredTrace_abs_bounds_try030 (k : Fin 3 \u2192 Nat) (t : Nat) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d \u2260 e) (u : Config k t) : -1 \u2264 preferredTrace k t x d e hde u \u2227 preferredTrace k t x d e hde u \u2264 1"
+  },
+  {
+    "id": "preferredTrace_abs_bounds",
+    "attempt": "preferredTrace_abs_bounds_try031",
+    "tactic": "grind [finitePlaquetteDefect, su2_trace_defect_bounded]",
+    "modelLabel": "grind",
+    "modelScore": 4.995832441435453,
+    "attachedVerifiedPremises": [
+      "finitePlaquetteDefect",
+      "su2_trace_defect_bounded"
+    ],
+    "goal": "theorem preferredTrace_abs_bounds_try031 (k : Fin 3 \u2192 Nat) (t : Nat) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d \u2260 e) (u : Config k t) : -1 \u2264 preferredTrace k t x d e hde u \u2227 preferredTrace k t x d e hde u \u2264 1"
+  },
+  {
+    "id": "preferredTrace_abs_bounds",
+    "attempt": "preferredTrace_abs_bounds_try032",
+    "tactic": "simp [finitePlaquetteDefect, su2_trace_defect_bounded]",
+    "modelLabel": "simp",
+    "modelScore": -1.1006200360342395,
+    "attachedVerifiedPremises": [
+      "finitePlaquetteDefect",
+      "su2_trace_defect_bounded"
+    ],
+    "goal": "theorem preferredTrace_abs_bounds_try032 (k : Fin 3 \u2192 Nat) (t : Nat) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d \u2260 e) (u : Config k t) : -1 \u2264 preferredTrace k t x d e hde u \u2227 preferredTrace k t x d e hde u \u2264 1"
+  },
+  {
+    "id": "preferredTrace_abs_bounds",
+    "attempt": "preferredTrace_abs_bounds_try033",
+    "tactic": "grind [finitePlaquetteDefect, And.intro]",
+    "modelLabel": "grind",
+    "modelScore": 4.995832441435453,
+    "attachedVerifiedPremises": [
+      "finitePlaquetteDefect",
+      "And.intro"
+    ],
+    "goal": "theorem preferredTrace_abs_bounds_try033 (k : Fin 3 \u2192 Nat) (t : Nat) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d \u2260 e) (u : Config k t) : -1 \u2264 preferredTrace k t x d e hde u \u2227 preferredTrace k t x d e hde u \u2264 1"
+  },
+  {
+    "id": "preferredTrace_abs_bounds",
+    "attempt": "preferredTrace_abs_bounds_try034",
+    "tactic": "simp [finitePlaquetteDefect, And.intro]",
+    "modelLabel": "simp",
+    "modelScore": -1.1006200360342395,
+    "attachedVerifiedPremises": [
+      "finitePlaquetteDefect",
+      "And.intro"
+    ],
+    "goal": "theorem preferredTrace_abs_bounds_try034 (k : Fin 3 \u2192 Nat) (t : Nat) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d \u2260 e) (u : Config k t) : -1 \u2264 preferredTrace k t x d e hde u \u2227 preferredTrace k t x d e hde u \u2264 1"
+  },
+  {
+    "id": "preferredTrace_abs_bounds",
+    "attempt": "preferredTrace_abs_bounds_try035",
+    "tactic": "grind [finitePlaquetteDefect, And.left]",
+    "modelLabel": "grind",
+    "modelScore": 4.995832441435453,
+    "attachedVerifiedPremises": [
+      "finitePlaquetteDefect",
+      "And.left"
+    ],
+    "goal": "theorem preferredTrace_abs_bounds_try035 (k : Fin 3 \u2192 Nat) (t : Nat) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d \u2260 e) (u : Config k t) : -1 \u2264 preferredTrace k t x d e hde u \u2227 preferredTrace k t x d e hde u \u2264 1"
+  },
+  {
+    "id": "preferredTrace_abs_bounds",
+    "attempt": "preferredTrace_abs_bounds_try036",
+    "tactic": "simp [finitePlaquetteDefect, And.left]",
+    "modelLabel": "simp",
+    "modelScore": -1.1006200360342395,
+    "attachedVerifiedPremises": [
+      "finitePlaquetteDefect",
+      "And.left"
+    ],
+    "goal": "theorem preferredTrace_abs_bounds_try036 (k : Fin 3 \u2192 Nat) (t : Nat) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d \u2260 e) (u : Config k t) : -1 \u2264 preferredTrace k t x d e hde u \u2227 preferredTrace k t x d e hde u \u2264 1"
+  },
+  {
+    "id": "preferredTrace_abs_bounds",
+    "attempt": "preferredTrace_abs_bounds_try037",
+    "tactic": "grind [finitePlaquetteDefect, And.right]",
+    "modelLabel": "grind",
+    "modelScore": 4.995832441435453,
+    "attachedVerifiedPremises": [
+      "finitePlaquetteDefect",
+      "And.right"
+    ],
+    "goal": "theorem preferredTrace_abs_bounds_try037 (k : Fin 3 \u2192 Nat) (t : Nat) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d \u2260 e) (u : Config k t) : -1 \u2264 preferredTrace k t x d e hde u \u2227 preferredTrace k t x d e hde u \u2264 1"
+  },
+  {
+    "id": "preferredTrace_abs_bounds",
+    "attempt": "preferredTrace_abs_bounds_try038",
+    "tactic": "simp [finitePlaquetteDefect, And.right]",
+    "modelLabel": "simp",
+    "modelScore": -1.1006200360342395,
+    "attachedVerifiedPremises": [
+      "finitePlaquetteDefect",
+      "And.right"
+    ],
+    "goal": "theorem preferredTrace_abs_bounds_try038 (k : Fin 3 \u2192 Nat) (t : Nat) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d \u2260 e) (u : Config k t) : -1 \u2264 preferredTrace k t x d e hde u \u2227 preferredTrace k t x d e hde u \u2264 1"
+  },
+  {
+    "id": "preferredTrace_abs_bounds",
+    "attempt": "preferredTrace_abs_bounds_try039",
+    "tactic": "grind [su2_trace_defect_bounded, And.intro]",
+    "modelLabel": "grind",
+    "modelScore": 4.995832441435453,
+    "attachedVerifiedPremises": [
+      "su2_trace_defect_bounded",
+      "And.intro"
+    ],
+    "goal": "theorem preferredTrace_abs_bounds_try039 (k : Fin 3 \u2192 Nat) (t : Nat) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d \u2260 e) (u : Config k t) : -1 \u2264 preferredTrace k t x d e hde u \u2227 preferredTrace k t x d e hde u \u2264 1"
+  },
+  {
+    "id": "preferredTrace_abs_bounds",
+    "attempt": "preferredTrace_abs_bounds_try040",
+    "tactic": "simp [su2_trace_defect_bounded, And.intro]",
+    "modelLabel": "simp",
+    "modelScore": -1.1006200360342395,
+    "attachedVerifiedPremises": [
+      "su2_trace_defect_bounded",
+      "And.intro"
+    ],
+    "goal": "theorem preferredTrace_abs_bounds_try040 (k : Fin 3 \u2192 Nat) (t : Nat) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d \u2260 e) (u : Config k t) : -1 \u2264 preferredTrace k t x d e hde u \u2227 preferredTrace k t x d e hde u \u2264 1"
+  },
+  {
+    "id": "preferredTrace_abs_bounds",
+    "attempt": "preferredTrace_abs_bounds_try041",
+    "tactic": "grind [su2_trace_defect_bounded, And.left]",
+    "modelLabel": "grind",
+    "modelScore": 4.995832441435453,
+    "attachedVerifiedPremises": [
+      "su2_trace_defect_bounded",
+      "And.left"
+    ],
+    "goal": "theorem preferredTrace_abs_bounds_try041 (k : Fin 3 \u2192 Nat) (t : Nat) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d \u2260 e) (u : Config k t) : -1 \u2264 preferredTrace k t x d e hde u \u2227 preferredTrace k t x d e hde u \u2264 1"
+  },
+  {
+    "id": "preferredTrace_abs_bounds",
+    "attempt": "preferredTrace_abs_bounds_try042",
+    "tactic": "simp [su2_trace_defect_bounded, And.left]",
+    "modelLabel": "simp",
+    "modelScore": -1.1006200360342395,
+    "attachedVerifiedPremises": [
+      "su2_trace_defect_bounded",
+      "And.left"
+    ],
+    "goal": "theorem preferredTrace_abs_bounds_try042 (k : Fin 3 \u2192 Nat) (t : Nat) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d \u2260 e) (u : Config k t) : -1 \u2264 preferredTrace k t x d e hde u \u2227 preferredTrace k t x d e hde u \u2264 1"
+  },
+  {
+    "id": "preferredTrace_abs_bounds",
+    "attempt": "preferredTrace_abs_bounds_try043",
+    "tactic": "grind [su2_trace_defect_bounded, And.right]",
+    "modelLabel": "grind",
+    "modelScore": 4.995832441435453,
+    "attachedVerifiedPremises": [
+      "su2_trace_defect_bounded",
+      "And.right"
+    ],
+    "goal": "theorem preferredTrace_abs_bounds_try043 (k : Fin 3 \u2192 Nat) (t : Nat) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d \u2260 e) (u : Config k t) : -1 \u2264 preferredTrace k t x d e hde u \u2227 preferredTrace k t x d e hde u \u2264 1"
+  },
+  {
+    "id": "preferredTrace_abs_bounds",
+    "attempt": "preferredTrace_abs_bounds_try044",
+    "tactic": "simp [su2_trace_defect_bounded, And.right]",
+    "modelLabel": "simp",
+    "modelScore": -1.1006200360342395,
+    "attachedVerifiedPremises": [
+      "su2_trace_defect_bounded",
+      "And.right"
+    ],
+    "goal": "theorem preferredTrace_abs_bounds_try044 (k : Fin 3 \u2192 Nat) (t : Nat) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d \u2260 e) (u : Config k t) : -1 \u2264 preferredTrace k t x d e hde u \u2227 preferredTrace k t x d e hde u \u2264 1"
+  },
+  {
+    "id": "preferredTrace_abs_bounds",
+    "attempt": "preferredTrace_abs_bounds_try045",
+    "tactic": "grind [And.intro, And.left]",
+    "modelLabel": "grind",
+    "modelScore": 4.995832441435453,
+    "attachedVerifiedPremises": [
+      "And.intro",
+      "And.left"
+    ],
+    "goal": "theorem preferredTrace_abs_bounds_try045 (k : Fin 3 \u2192 Nat) (t : Nat) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d \u2260 e) (u : Config k t) : -1 \u2264 preferredTrace k t x d e hde u \u2227 preferredTrace k t x d e hde u \u2264 1"
+  },
+  {
+    "id": "preferredTrace_abs_bounds",
+    "attempt": "preferredTrace_abs_bounds_try046",
+    "tactic": "simp [And.intro, And.left]",
+    "modelLabel": "simp",
+    "modelScore": -1.1006200360342395,
+    "attachedVerifiedPremises": [
+      "And.intro",
+      "And.left"
+    ],
+    "goal": "theorem preferredTrace_abs_bounds_try046 (k : Fin 3 \u2192 Nat) (t : Nat) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d \u2260 e) (u : Config k t) : -1 \u2264 preferredTrace k t x d e hde u \u2227 preferredTrace k t x d e hde u \u2264 1"
+  },
+  {
+    "id": "preferredTrace_abs_bounds",
+    "attempt": "preferredTrace_abs_bounds_try047",
+    "tactic": "grind [And.intro, And.right]",
+    "modelLabel": "grind",
+    "modelScore": 4.995832441435453,
+    "attachedVerifiedPremises": [
+      "And.intro",
+      "And.right"
+    ],
+    "goal": "theorem preferredTrace_abs_bounds_try047 (k : Fin 3 \u2192 Nat) (t : Nat) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d \u2260 e) (u : Config k t) : -1 \u2264 preferredTrace k t x d e hde u \u2227 preferredTrace k t x d e hde u \u2264 1"
+  },
+  {
+    "id": "preferredTrace_abs_bounds",
+    "attempt": "preferredTrace_abs_bounds_try048",
+    "tactic": "simp [And.intro, And.right]",
+    "modelLabel": "simp",
+    "modelScore": -1.1006200360342395,
+    "attachedVerifiedPremises": [
+      "And.intro",
+      "And.right"
+    ],
+    "goal": "theorem preferredTrace_abs_bounds_try048 (k : Fin 3 \u2192 Nat) (t : Nat) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d \u2260 e) (u : Config k t) : -1 \u2264 preferredTrace k t x d e hde u \u2227 preferredTrace k t x d e hde u \u2264 1"
+  },
+  {
+    "id": "preferredTrace_abs_bounds",
+    "attempt": "preferredTrace_abs_bounds_try049",
+    "tactic": "grind [And.left, And.right]",
+    "modelLabel": "grind",
+    "modelScore": 4.995832441435453,
+    "attachedVerifiedPremises": [
+      "And.left",
+      "And.right"
+    ],
+    "goal": "theorem preferredTrace_abs_bounds_try049 (k : Fin 3 \u2192 Nat) (t : Nat) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d \u2260 e) (u : Config k t) : -1 \u2264 preferredTrace k t x d e hde u \u2227 preferredTrace k t x d e hde u \u2264 1"
+  },
+  {
+    "id": "preferredTrace_abs_bounds",
+    "attempt": "preferredTrace_abs_bounds_try050",
+    "tactic": "simp [And.left, And.right]",
+    "modelLabel": "simp",
+    "modelScore": -1.1006200360342395,
+    "attachedVerifiedPremises": [
+      "And.left",
+      "And.right"
+    ],
+    "goal": "theorem preferredTrace_abs_bounds_try050 (k : Fin 3 \u2192 Nat) (t : Nat) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d \u2260 e) (u : Config k t) : -1 \u2264 preferredTrace k t x d e hde u \u2227 preferredTrace k t x d e hde u \u2264 1"
+  },
+  {
+    "id": "preferredTrace_abs_bounds",
+    "attempt": "preferredTrace_abs_bounds_try051",
+    "tactic": "grind [preferredTrace, finitePlaquetteDefect, su2_trace_defect_bounded]",
+    "modelLabel": "grind",
+    "modelScore": 4.995832441435453,
+    "attachedVerifiedPremises": [
+      "preferredTrace",
+      "finitePlaquetteDefect",
+      "su2_trace_defect_bounded"
+    ],
+    "goal": "theorem preferredTrace_abs_bounds_try051 (k : Fin 3 \u2192 Nat) (t : Nat) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d \u2260 e) (u : Config k t) : -1 \u2264 preferredTrace k t x d e hde u \u2227 preferredTrace k t x d e hde u \u2264 1"
+  },
+  {
+    "id": "preferredTrace_abs_bounds",
+    "attempt": "preferredTrace_abs_bounds_try052",
+    "tactic": "simp [preferredTrace, finitePlaquetteDefect, su2_trace_defect_bounded]",
+    "modelLabel": "simp",
+    "modelScore": -1.1006200360342395,
+    "attachedVerifiedPremises": [
+      "preferredTrace",
+      "finitePlaquetteDefect",
+      "su2_trace_defect_bounded"
+    ],
+    "goal": "theorem preferredTrace_abs_bounds_try052 (k : Fin 3 \u2192 Nat) (t : Nat) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d \u2260 e) (u : Config k t) : -1 \u2264 preferredTrace k t x d e hde u \u2227 preferredTrace k t x d e hde u \u2264 1"
+  },
+  {
+    "id": "preferredTrace_abs_bounds",
+    "attempt": "preferredTrace_abs_bounds_try053",
+    "tactic": "grind [preferredTrace, finitePlaquetteDefect, And.intro]",
+    "modelLabel": "grind",
+    "modelScore": 4.995832441435453,
+    "attachedVerifiedPremises": [
+      "preferredTrace",
+      "finitePlaquetteDefect",
+      "And.intro"
+    ],
+    "goal": "theorem preferredTrace_abs_bounds_try053 (k : Fin 3 \u2192 Nat) (t : Nat) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d \u2260 e) (u : Config k t) : -1 \u2264 preferredTrace k t x d e hde u \u2227 preferredTrace k t x d e hde u \u2264 1"
+  },
+  {
+    "id": "preferredTrace_abs_bounds",
+    "attempt": "preferredTrace_abs_bounds_try054",
+    "tactic": "simp [preferredTrace, finitePlaquetteDefect, And.intro]",
+    "modelLabel": "simp",
+    "modelScore": -1.1006200360342395,
+    "attachedVerifiedPremises": [
+      "preferredTrace",
+      "finitePlaquetteDefect",
+      "And.intro"
+    ],
+    "goal": "theorem preferredTrace_abs_bounds_try054 (k : Fin 3 \u2192 Nat) (t : Nat) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d \u2260 e) (u : Config k t) : -1 \u2264 preferredTrace k t x d e hde u \u2227 preferredTrace k t x d e hde u \u2264 1"
+  },
+  {
+    "id": "preferredTrace_abs_bounds",
+    "attempt": "preferredTrace_abs_bounds_try055",
+    "tactic": "grind [preferredTrace, finitePlaquetteDefect, And.left]",
+    "modelLabel": "grind",
+    "modelScore": 4.995832441435453,
+    "attachedVerifiedPremises": [
+      "preferredTrace",
+      "finitePlaquetteDefect",
+      "And.left"
+    ],
+    "goal": "theorem preferredTrace_abs_bounds_try055 (k : Fin 3 \u2192 Nat) (t : Nat) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d \u2260 e) (u : Config k t) : -1 \u2264 preferredTrace k t x d e hde u \u2227 preferredTrace k t x d e hde u \u2264 1"
+  },
+  {
+    "id": "preferredTrace_abs_bounds",
+    "attempt": "preferredTrace_abs_bounds_try056",
+    "tactic": "simp [preferredTrace, finitePlaquetteDefect, And.left]",
+    "modelLabel": "simp",
+    "modelScore": -1.1006200360342395,
+    "attachedVerifiedPremises": [
+      "preferredTrace",
+      "finitePlaquetteDefect",
+      "And.left"
+    ],
+    "goal": "theorem preferredTrace_abs_bounds_try056 (k : Fin 3 \u2192 Nat) (t : Nat) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d \u2260 e) (u : Config k t) : -1 \u2264 preferredTrace k t x d e hde u \u2227 preferredTrace k t x d e hde u \u2264 1"
+  },
+  {
+    "id": "preferredTrace_abs_bounds",
+    "attempt": "preferredTrace_abs_bounds_try057",
+    "tactic": "grind [preferredTrace, finitePlaquetteDefect, And.right]",
+    "modelLabel": "grind",
+    "modelScore": 4.995832441435453,
+    "attachedVerifiedPremises": [
+      "preferredTrace",
+      "finitePlaquetteDefect",
+      "And.right"
+    ],
+    "goal": "theorem preferredTrace_abs_bounds_try057 (k : Fin 3 \u2192 Nat) (t : Nat) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d \u2260 e) (u : Config k t) : -1 \u2264 preferredTrace k t x d e hde u \u2227 preferredTrace k t x d e hde u \u2264 1"
+  },
+  {
+    "id": "preferredTrace_abs_bounds",
+    "attempt": "preferredTrace_abs_bounds_try058",
+    "tactic": "simp [preferredTrace, finitePlaquetteDefect, And.right]",
+    "modelLabel": "simp",
+    "modelScore": -1.1006200360342395,
+    "attachedVerifiedPremises": [
+      "preferredTrace",
+      "finitePlaquetteDefect",
+      "And.right"
+    ],
+    "goal": "theorem preferredTrace_abs_bounds_try058 (k : Fin 3 \u2192 Nat) (t : Nat) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d \u2260 e) (u : Config k t) : -1 \u2264 preferredTrace k t x d e hde u \u2227 preferredTrace k t x d e hde u \u2264 1"
+  },
+  {
+    "id": "preferredTrace_abs_bounds",
+    "attempt": "preferredTrace_abs_bounds_try059",
+    "tactic": "grind [preferredTrace, su2_trace_defect_bounded, And.intro]",
+    "modelLabel": "grind",
+    "modelScore": 4.995832441435453,
+    "attachedVerifiedPremises": [
+      "preferredTrace",
+      "su2_trace_defect_bounded",
+      "And.intro"
+    ],
+    "goal": "theorem preferredTrace_abs_bounds_try059 (k : Fin 3 \u2192 Nat) (t : Nat) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d \u2260 e) (u : Config k t) : -1 \u2264 preferredTrace k t x d e hde u \u2227 preferredTrace k t x d e hde u \u2264 1"
+  },
+  {
+    "id": "preferredTrace_abs_bounds",
+    "attempt": "preferredTrace_abs_bounds_try060",
+    "tactic": "simp [preferredTrace, su2_trace_defect_bounded, And.intro]",
+    "modelLabel": "simp",
+    "modelScore": -1.1006200360342395,
+    "attachedVerifiedPremises": [
+      "preferredTrace",
+      "su2_trace_defect_bounded",
+      "And.intro"
+    ],
+    "goal": "theorem preferredTrace_abs_bounds_try060 (k : Fin 3 \u2192 Nat) (t : Nat) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d \u2260 e) (u : Config k t) : -1 \u2264 preferredTrace k t x d e hde u \u2227 preferredTrace k t x d e hde u \u2264 1"
+  },
+  {
+    "id": "preferredTrace_abs_bounds",
+    "attempt": "preferredTrace_abs_bounds_try061",
+    "tactic": "grind [preferredTrace, su2_trace_defect_bounded, And.left]",
+    "modelLabel": "grind",
+    "modelScore": 4.995832441435453,
+    "attachedVerifiedPremises": [
+      "preferredTrace",
+      "su2_trace_defect_bounded",
+      "And.left"
+    ],
+    "goal": "theorem preferredTrace_abs_bounds_try061 (k : Fin 3 \u2192 Nat) (t : Nat) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d \u2260 e) (u : Config k t) : -1 \u2264 preferredTrace k t x d e hde u \u2227 preferredTrace k t x d e hde u \u2264 1"
+  },
+  {
+    "id": "preferredTrace_abs_bounds",
+    "attempt": "preferredTrace_abs_bounds_try062",
+    "tactic": "simp [preferredTrace, su2_trace_defect_bounded, And.left]",
+    "modelLabel": "simp",
+    "modelScore": -1.1006200360342395,
+    "attachedVerifiedPremises": [
+      "preferredTrace",
+      "su2_trace_defect_bounded",
+      "And.left"
+    ],
+    "goal": "theorem preferredTrace_abs_bounds_try062 (k : Fin 3 \u2192 Nat) (t : Nat) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d \u2260 e) (u : Config k t) : -1 \u2264 preferredTrace k t x d e hde u \u2227 preferredTrace k t x d e hde u \u2264 1"
+  },
+  {
+    "id": "preferredTrace_abs_bounds",
+    "attempt": "preferredTrace_abs_bounds_try063",
+    "tactic": "grind [preferredTrace, su2_trace_defect_bounded, And.right]",
+    "modelLabel": "grind",
+    "modelScore": 4.995832441435453,
+    "attachedVerifiedPremises": [
+      "preferredTrace",
+      "su2_trace_defect_bounded",
+      "And.right"
+    ],
+    "goal": "theorem preferredTrace_abs_bounds_try063 (k : Fin 3 \u2192 Nat) (t : Nat) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d \u2260 e) (u : Config k t) : -1 \u2264 preferredTrace k t x d e hde u \u2227 preferredTrace k t x d e hde u \u2264 1"
+  },
+  {
+    "id": "preferredTrace_abs_bounds",
+    "attempt": "preferredTrace_abs_bounds_try064",
+    "tactic": "simp [preferredTrace, su2_trace_defect_bounded, And.right]",
+    "modelLabel": "simp",
+    "modelScore": -1.1006200360342395,
+    "attachedVerifiedPremises": [
+      "preferredTrace",
+      "su2_trace_defect_bounded",
+      "And.right"
+    ],
+    "goal": "theorem preferredTrace_abs_bounds_try064 (k : Fin 3 \u2192 Nat) (t : Nat) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d \u2260 e) (u : Config k t) : -1 \u2264 preferredTrace k t x d e hde u \u2227 preferredTrace k t x d e hde u \u2264 1"
+  },
+  {
+    "id": "preferredTrace_abs_bounds",
+    "attempt": "preferredTrace_abs_bounds_try065",
+    "tactic": "grind [preferredTrace, And.intro, And.left]",
+    "modelLabel": "grind",
+    "modelScore": 4.995832441435453,
+    "attachedVerifiedPremises": [
+      "preferredTrace",
+      "And.intro",
+      "And.left"
+    ],
+    "goal": "theorem preferredTrace_abs_bounds_try065 (k : Fin 3 \u2192 Nat) (t : Nat) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d \u2260 e) (u : Config k t) : -1 \u2264 preferredTrace k t x d e hde u \u2227 preferredTrace k t x d e hde u \u2264 1"
+  },
+  {
+    "id": "preferredTrace_abs_bounds",
+    "attempt": "preferredTrace_abs_bounds_try066",
+    "tactic": "simp [preferredTrace, And.intro, And.left]",
+    "modelLabel": "simp",
+    "modelScore": -1.1006200360342395,
+    "attachedVerifiedPremises": [
+      "preferredTrace",
+      "And.intro",
+      "And.left"
+    ],
+    "goal": "theorem preferredTrace_abs_bounds_try066 (k : Fin 3 \u2192 Nat) (t : Nat) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d \u2260 e) (u : Config k t) : -1 \u2264 preferredTrace k t x d e hde u \u2227 preferredTrace k t x d e hde u \u2264 1"
+  },
+  {
+    "id": "preferredTrace_abs_bounds",
+    "attempt": "preferredTrace_abs_bounds_try067",
+    "tactic": "grind [preferredTrace, And.intro, And.right]",
+    "modelLabel": "grind",
+    "modelScore": 4.995832441435453,
+    "attachedVerifiedPremises": [
+      "preferredTrace",
+      "And.intro",
+      "And.right"
+    ],
+    "goal": "theorem preferredTrace_abs_bounds_try067 (k : Fin 3 \u2192 Nat) (t : Nat) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d \u2260 e) (u : Config k t) : -1 \u2264 preferredTrace k t x d e hde u \u2227 preferredTrace k t x d e hde u \u2264 1"
+  },
+  {
+    "id": "preferredTrace_abs_bounds",
+    "attempt": "preferredTrace_abs_bounds_try068",
+    "tactic": "simp [preferredTrace, And.intro, And.right]",
+    "modelLabel": "simp",
+    "modelScore": -1.1006200360342395,
+    "attachedVerifiedPremises": [
+      "preferredTrace",
+      "And.intro",
+      "And.right"
+    ],
+    "goal": "theorem preferredTrace_abs_bounds_try068 (k : Fin 3 \u2192 Nat) (t : Nat) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d \u2260 e) (u : Config k t) : -1 \u2264 preferredTrace k t x d e hde u \u2227 preferredTrace k t x d e hde u \u2264 1"
+  },
+  {
+    "id": "preferredTrace_abs_bounds",
+    "attempt": "preferredTrace_abs_bounds_try069",
+    "tactic": "grind [preferredTrace, And.left, And.right]",
+    "modelLabel": "grind",
+    "modelScore": 4.995832441435453,
+    "attachedVerifiedPremises": [
+      "preferredTrace",
+      "And.left",
+      "And.right"
+    ],
+    "goal": "theorem preferredTrace_abs_bounds_try069 (k : Fin 3 \u2192 Nat) (t : Nat) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d \u2260 e) (u : Config k t) : -1 \u2264 preferredTrace k t x d e hde u \u2227 preferredTrace k t x d e hde u \u2264 1"
+  },
+  {
+    "id": "preferredTrace_abs_bounds",
+    "attempt": "preferredTrace_abs_bounds_try070",
+    "tactic": "simp [preferredTrace, And.left, And.right]",
+    "modelLabel": "simp",
+    "modelScore": -1.1006200360342395,
+    "attachedVerifiedPremises": [
+      "preferredTrace",
+      "And.left",
+      "And.right"
+    ],
+    "goal": "theorem preferredTrace_abs_bounds_try070 (k : Fin 3 \u2192 Nat) (t : Nat) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d \u2260 e) (u : Config k t) : -1 \u2264 preferredTrace k t x d e hde u \u2227 preferredTrace k t x d e hde u \u2264 1"
+  },
+  {
+    "id": "preferredTrace_abs_bounds",
+    "attempt": "preferredTrace_abs_bounds_try071",
+    "tactic": "grind [finitePlaquetteDefect, su2_trace_defect_bounded, And.intro]",
+    "modelLabel": "grind",
+    "modelScore": 4.995832441435453,
+    "attachedVerifiedPremises": [
+      "finitePlaquetteDefect",
+      "su2_trace_defect_bounded",
+      "And.intro"
+    ],
+    "goal": "theorem preferredTrace_abs_bounds_try071 (k : Fin 3 \u2192 Nat) (t : Nat) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d \u2260 e) (u : Config k t) : -1 \u2264 preferredTrace k t x d e hde u \u2227 preferredTrace k t x d e hde u \u2264 1"
+  },
+  {
+    "id": "preferredTrace_abs_bounds",
+    "attempt": "preferredTrace_abs_bounds_try072",
+    "tactic": "simp [finitePlaquetteDefect, su2_trace_defect_bounded, And.intro]",
+    "modelLabel": "simp",
+    "modelScore": -1.1006200360342395,
+    "attachedVerifiedPremises": [
+      "finitePlaquetteDefect",
+      "su2_trace_defect_bounded",
+      "And.intro"
+    ],
+    "goal": "theorem preferredTrace_abs_bounds_try072 (k : Fin 3 \u2192 Nat) (t : Nat) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d \u2260 e) (u : Config k t) : -1 \u2264 preferredTrace k t x d e hde u \u2227 preferredTrace k t x d e hde u \u2264 1"
+  },
+  {
+    "id": "preferredTrace_abs_bounds",
+    "attempt": "preferredTrace_abs_bounds_try073",
+    "tactic": "grind [finitePlaquetteDefect, su2_trace_defect_bounded, And.left]",
+    "modelLabel": "grind",
+    "modelScore": 4.995832441435453,
+    "attachedVerifiedPremises": [
+      "finitePlaquetteDefect",
+      "su2_trace_defect_bounded",
+      "And.left"
+    ],
+    "goal": "theorem preferredTrace_abs_bounds_try073 (k : Fin 3 \u2192 Nat) (t : Nat) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d \u2260 e) (u : Config k t) : -1 \u2264 preferredTrace k t x d e hde u \u2227 preferredTrace k t x d e hde u \u2264 1"
+  },
+  {
+    "id": "preferredTrace_abs_bounds",
+    "attempt": "preferredTrace_abs_bounds_try074",
+    "tactic": "simp [finitePlaquetteDefect, su2_trace_defect_bounded, And.left]",
+    "modelLabel": "simp",
+    "modelScore": -1.1006200360342395,
+    "attachedVerifiedPremises": [
+      "finitePlaquetteDefect",
+      "su2_trace_defect_bounded",
+      "And.left"
+    ],
+    "goal": "theorem preferredTrace_abs_bounds_try074 (k : Fin 3 \u2192 Nat) (t : Nat) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d \u2260 e) (u : Config k t) : -1 \u2264 preferredTrace k t x d e hde u \u2227 preferredTrace k t x d e hde u \u2264 1"
+  },
+  {
+    "id": "preferredTrace_abs_bounds",
+    "attempt": "preferredTrace_abs_bounds_try075",
+    "tactic": "grind [finitePlaquetteDefect, su2_trace_defect_bounded, And.right]",
+    "modelLabel": "grind",
+    "modelScore": 4.995832441435453,
+    "attachedVerifiedPremises": [
+      "finitePlaquetteDefect",
+      "su2_trace_defect_bounded",
+      "And.right"
+    ],
+    "goal": "theorem preferredTrace_abs_bounds_try075 (k : Fin 3 \u2192 Nat) (t : Nat) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d \u2260 e) (u : Config k t) : -1 \u2264 preferredTrace k t x d e hde u \u2227 preferredTrace k t x d e hde u \u2264 1"
+  },
+  {
+    "id": "preferredTrace_abs_bounds",
+    "attempt": "preferredTrace_abs_bounds_try076",
+    "tactic": "simp [finitePlaquetteDefect, su2_trace_defect_bounded, And.right]",
+    "modelLabel": "simp",
+    "modelScore": -1.1006200360342395,
+    "attachedVerifiedPremises": [
+      "finitePlaquetteDefect",
+      "su2_trace_defect_bounded",
+      "And.right"
+    ],
+    "goal": "theorem preferredTrace_abs_bounds_try076 (k : Fin 3 \u2192 Nat) (t : Nat) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d \u2260 e) (u : Config k t) : -1 \u2264 preferredTrace k t x d e hde u \u2227 preferredTrace k t x d e hde u \u2264 1"
+  },
+  {
+    "id": "preferredTrace_abs_bounds",
+    "attempt": "preferredTrace_abs_bounds_try077",
+    "tactic": "grind [finitePlaquetteDefect, And.intro, And.left]",
+    "modelLabel": "grind",
+    "modelScore": 4.995832441435453,
+    "attachedVerifiedPremises": [
+      "finitePlaquetteDefect",
+      "And.intro",
+      "And.left"
+    ],
+    "goal": "theorem preferredTrace_abs_bounds_try077 (k : Fin 3 \u2192 Nat) (t : Nat) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d \u2260 e) (u : Config k t) : -1 \u2264 preferredTrace k t x d e hde u \u2227 preferredTrace k t x d e hde u \u2264 1"
+  },
+  {
+    "id": "preferredTrace_abs_bounds",
+    "attempt": "preferredTrace_abs_bounds_try078",
+    "tactic": "simp [finitePlaquetteDefect, And.intro, And.left]",
+    "modelLabel": "simp",
+    "modelScore": -1.1006200360342395,
+    "attachedVerifiedPremises": [
+      "finitePlaquetteDefect",
+      "And.intro",
+      "And.left"
+    ],
+    "goal": "theorem preferredTrace_abs_bounds_try078 (k : Fin 3 \u2192 Nat) (t : Nat) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d \u2260 e) (u : Config k t) : -1 \u2264 preferredTrace k t x d e hde u \u2227 preferredTrace k t x d e hde u \u2264 1"
+  },
+  {
+    "id": "preferredTrace_abs_bounds",
+    "attempt": "preferredTrace_abs_bounds_try079",
+    "tactic": "grind [finitePlaquetteDefect, And.intro, And.right]",
+    "modelLabel": "grind",
+    "modelScore": 4.995832441435453,
+    "attachedVerifiedPremises": [
+      "finitePlaquetteDefect",
+      "And.intro",
+      "And.right"
+    ],
+    "goal": "theorem preferredTrace_abs_bounds_try079 (k : Fin 3 \u2192 Nat) (t : Nat) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d \u2260 e) (u : Config k t) : -1 \u2264 preferredTrace k t x d e hde u \u2227 preferredTrace k t x d e hde u \u2264 1"
+  },
+  {
+    "id": "preferredTrace_abs_bounds",
+    "attempt": "preferredTrace_abs_bounds_try080",
+    "tactic": "simp [finitePlaquetteDefect, And.intro, And.right]",
+    "modelLabel": "simp",
+    "modelScore": -1.1006200360342395,
+    "attachedVerifiedPremises": [
+      "finitePlaquetteDefect",
+      "And.intro",
+      "And.right"
+    ],
+    "goal": "theorem preferredTrace_abs_bounds_try080 (k : Fin 3 \u2192 Nat) (t : Nat) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d \u2260 e) (u : Config k t) : -1 \u2264 preferredTrace k t x d e hde u \u2227 preferredTrace k t x d e hde u \u2264 1"
+  },
+  {
+    "id": "preferredTrace_abs_bounds",
+    "attempt": "preferredTrace_abs_bounds_try081",
+    "tactic": "grind [finitePlaquetteDefect, And.left, And.right]",
+    "modelLabel": "grind",
+    "modelScore": 4.995832441435453,
+    "attachedVerifiedPremises": [
+      "finitePlaquetteDefect",
+      "And.left",
+      "And.right"
+    ],
+    "goal": "theorem preferredTrace_abs_bounds_try081 (k : Fin 3 \u2192 Nat) (t : Nat) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d \u2260 e) (u : Config k t) : -1 \u2264 preferredTrace k t x d e hde u \u2227 preferredTrace k t x d e hde u \u2264 1"
+  },
+  {
+    "id": "preferredTrace_abs_bounds",
+    "attempt": "preferredTrace_abs_bounds_try082",
+    "tactic": "simp [finitePlaquetteDefect, And.left, And.right]",
+    "modelLabel": "simp",
+    "modelScore": -1.1006200360342395,
+    "attachedVerifiedPremises": [
+      "finitePlaquetteDefect",
+      "And.left",
+      "And.right"
+    ],
+    "goal": "theorem preferredTrace_abs_bounds_try082 (k : Fin 3 \u2192 Nat) (t : Nat) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d \u2260 e) (u : Config k t) : -1 \u2264 preferredTrace k t x d e hde u \u2227 preferredTrace k t x d e hde u \u2264 1"
+  },
+  {
+    "id": "preferredTrace_abs_bounds",
+    "attempt": "preferredTrace_abs_bounds_try083",
+    "tactic": "grind [su2_trace_defect_bounded, And.intro, And.left]",
+    "modelLabel": "grind",
+    "modelScore": 4.995832441435453,
+    "attachedVerifiedPremises": [
+      "su2_trace_defect_bounded",
+      "And.intro",
+      "And.left"
+    ],
+    "goal": "theorem preferredTrace_abs_bounds_try083 (k : Fin 3 \u2192 Nat) (t : Nat) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d \u2260 e) (u : Config k t) : -1 \u2264 preferredTrace k t x d e hde u \u2227 preferredTrace k t x d e hde u \u2264 1"
+  },
+  {
+    "id": "preferredTrace_abs_bounds",
+    "attempt": "preferredTrace_abs_bounds_try084",
+    "tactic": "simp [su2_trace_defect_bounded, And.intro, And.left]",
+    "modelLabel": "simp",
+    "modelScore": -1.1006200360342395,
+    "attachedVerifiedPremises": [
+      "su2_trace_defect_bounded",
+      "And.intro",
+      "And.left"
+    ],
+    "goal": "theorem preferredTrace_abs_bounds_try084 (k : Fin 3 \u2192 Nat) (t : Nat) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d \u2260 e) (u : Config k t) : -1 \u2264 preferredTrace k t x d e hde u \u2227 preferredTrace k t x d e hde u \u2264 1"
+  },
+  {
+    "id": "preferredTrace_abs_bounds",
+    "attempt": "preferredTrace_abs_bounds_try085",
+    "tactic": "grind [su2_trace_defect_bounded, And.intro, And.right]",
+    "modelLabel": "grind",
+    "modelScore": 4.995832441435453,
+    "attachedVerifiedPremises": [
+      "su2_trace_defect_bounded",
+      "And.intro",
+      "And.right"
+    ],
+    "goal": "theorem preferredTrace_abs_bounds_try085 (k : Fin 3 \u2192 Nat) (t : Nat) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d \u2260 e) (u : Config k t) : -1 \u2264 preferredTrace k t x d e hde u \u2227 preferredTrace k t x d e hde u \u2264 1"
+  },
+  {
+    "id": "preferredTrace_abs_bounds",
+    "attempt": "preferredTrace_abs_bounds_try086",
+    "tactic": "simp [su2_trace_defect_bounded, And.intro, And.right]",
+    "modelLabel": "simp",
+    "modelScore": -1.1006200360342395,
+    "attachedVerifiedPremises": [
+      "su2_trace_defect_bounded",
+      "And.intro",
+      "And.right"
+    ],
+    "goal": "theorem preferredTrace_abs_bounds_try086 (k : Fin 3 \u2192 Nat) (t : Nat) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d \u2260 e) (u : Config k t) : -1 \u2264 preferredTrace k t x d e hde u \u2227 preferredTrace k t x d e hde u \u2264 1"
+  },
+  {
+    "id": "preferredTrace_abs_bounds",
+    "attempt": "preferredTrace_abs_bounds_try087",
+    "tactic": "grind [su2_trace_defect_bounded, And.left, And.right]",
+    "modelLabel": "grind",
+    "modelScore": 4.995832441435453,
+    "attachedVerifiedPremises": [
+      "su2_trace_defect_bounded",
+      "And.left",
+      "And.right"
+    ],
+    "goal": "theorem preferredTrace_abs_bounds_try087 (k : Fin 3 \u2192 Nat) (t : Nat) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d \u2260 e) (u : Config k t) : -1 \u2264 preferredTrace k t x d e hde u \u2227 preferredTrace k t x d e hde u \u2264 1"
+  },
+  {
+    "id": "preferredTrace_abs_bounds",
+    "attempt": "preferredTrace_abs_bounds_try088",
+    "tactic": "simp [su2_trace_defect_bounded, And.left, And.right]",
+    "modelLabel": "simp",
+    "modelScore": -1.1006200360342395,
+    "attachedVerifiedPremises": [
+      "su2_trace_defect_bounded",
+      "And.left",
+      "And.right"
+    ],
+    "goal": "theorem preferredTrace_abs_bounds_try088 (k : Fin 3 \u2192 Nat) (t : Nat) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d \u2260 e) (u : Config k t) : -1 \u2264 preferredTrace k t x d e hde u \u2227 preferredTrace k t x d e hde u \u2264 1"
+  },
+  {
+    "id": "preferredTrace_abs_bounds",
+    "attempt": "preferredTrace_abs_bounds_try089",
+    "tactic": "grind [And.intro, And.left, And.right]",
+    "modelLabel": "grind",
+    "modelScore": 4.995832441435453,
+    "attachedVerifiedPremises": [
+      "And.intro",
+      "And.left",
+      "And.right"
+    ],
+    "goal": "theorem preferredTrace_abs_bounds_try089 (k : Fin 3 \u2192 Nat) (t : Nat) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d \u2260 e) (u : Config k t) : -1 \u2264 preferredTrace k t x d e hde u \u2227 preferredTrace k t x d e hde u \u2264 1"
+  },
+  {
+    "id": "preferredTrace_abs_bounds",
+    "attempt": "preferredTrace_abs_bounds_try090",
+    "tactic": "simp [And.intro, And.left, And.right]",
+    "modelLabel": "simp",
+    "modelScore": -1.1006200360342395,
+    "attachedVerifiedPremises": [
+      "And.intro",
+      "And.left",
+      "And.right"
+    ],
+    "goal": "theorem preferredTrace_abs_bounds_try090 (k : Fin 3 \u2192 Nat) (t : Nat) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d \u2260 e) (u : Config k t) : -1 \u2264 preferredTrace k t x d e hde u \u2227 preferredTrace k t x d e hde u \u2264 1"
+  },
+  {
+    "id": "preferredTrace_abs_bounds",
+    "attempt": "preferredTrace_abs_bounds_try091",
+    "tactic": "grind [preferredTrace, finitePlaquetteDefect, su2_trace_defect_bounded, And.intro]",
+    "modelLabel": "grind",
+    "modelScore": 4.995832441435453,
+    "attachedVerifiedPremises": [
+      "preferredTrace",
+      "finitePlaquetteDefect",
+      "su2_trace_defect_bounded",
+      "And.intro"
+    ],
+    "goal": "theorem preferredTrace_abs_bounds_try091 (k : Fin 3 \u2192 Nat) (t : Nat) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d \u2260 e) (u : Config k t) : -1 \u2264 preferredTrace k t x d e hde u \u2227 preferredTrace k t x d e hde u \u2264 1"
+  },
+  {
+    "id": "preferredTrace_abs_bounds",
+    "attempt": "preferredTrace_abs_bounds_try092",
+    "tactic": "simp [preferredTrace, finitePlaquetteDefect, su2_trace_defect_bounded, And.intro]",
+    "modelLabel": "simp",
+    "modelScore": -1.1006200360342395,
+    "attachedVerifiedPremises": [
+      "preferredTrace",
+      "finitePlaquetteDefect",
+      "su2_trace_defect_bounded",
+      "And.intro"
+    ],
+    "goal": "theorem preferredTrace_abs_bounds_try092 (k : Fin 3 \u2192 Nat) (t : Nat) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d \u2260 e) (u : Config k t) : -1 \u2264 preferredTrace k t x d e hde u \u2227 preferredTrace k t x d e hde u \u2264 1"
+  },
+  {
+    "id": "preferredTrace_abs_bounds",
+    "attempt": "preferredTrace_abs_bounds_try093",
+    "tactic": "grind [preferredTrace, finitePlaquetteDefect, su2_trace_defect_bounded, And.left]",
+    "modelLabel": "grind",
+    "modelScore": 4.995832441435453,
+    "attachedVerifiedPremises": [
+      "preferredTrace",
+      "finitePlaquetteDefect",
+      "su2_trace_defect_bounded",
+      "And.left"
+    ],
+    "goal": "theorem preferredTrace_abs_bounds_try093 (k : Fin 3 \u2192 Nat) (t : Nat) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d \u2260 e) (u : Config k t) : -1 \u2264 preferredTrace k t x d e hde u \u2227 preferredTrace k t x d e hde u \u2264 1"
+  },
+  {
+    "id": "preferredTrace_abs_bounds",
+    "attempt": "preferredTrace_abs_bounds_try094",
+    "tactic": "simp [preferredTrace, finitePlaquetteDefect, su2_trace_defect_bounded, And.left]",
+    "modelLabel": "simp",
+    "modelScore": -1.1006200360342395,
+    "attachedVerifiedPremises": [
+      "preferredTrace",
+      "finitePlaquetteDefect",
+      "su2_trace_defect_bounded",
+      "And.left"
+    ],
+    "goal": "theorem preferredTrace_abs_bounds_try094 (k : Fin 3 \u2192 Nat) (t : Nat) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d \u2260 e) (u : Config k t) : -1 \u2264 preferredTrace k t x d e hde u \u2227 preferredTrace k t x d e hde u \u2264 1"
+  },
+  {
+    "id": "preferredTrace_abs_bounds",
+    "attempt": "preferredTrace_abs_bounds_try095",
+    "tactic": "grind [preferredTrace, finitePlaquetteDefect, su2_trace_defect_bounded, And.right]",
+    "modelLabel": "grind",
+    "modelScore": 4.995832441435453,
+    "attachedVerifiedPremises": [
+      "preferredTrace",
+      "finitePlaquetteDefect",
+      "su2_trace_defect_bounded",
+      "And.right"
+    ],
+    "goal": "theorem preferredTrace_abs_bounds_try095 (k : Fin 3 \u2192 Nat) (t : Nat) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d \u2260 e) (u : Config k t) : -1 \u2264 preferredTrace k t x d e hde u \u2227 preferredTrace k t x d e hde u \u2264 1"
+  },
+  {
+    "id": "preferredTrace_abs_bounds",
+    "attempt": "preferredTrace_abs_bounds_try096",
+    "tactic": "simp [preferredTrace, finitePlaquetteDefect, su2_trace_defect_bounded, And.right]",
+    "modelLabel": "simp",
+    "modelScore": -1.1006200360342395,
+    "attachedVerifiedPremises": [
+      "preferredTrace",
+      "finitePlaquetteDefect",
+      "su2_trace_defect_bounded",
+      "And.right"
+    ],
+    "goal": "theorem preferredTrace_abs_bounds_try096 (k : Fin 3 \u2192 Nat) (t : Nat) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d \u2260 e) (u : Config k t) : -1 \u2264 preferredTrace k t x d e hde u \u2227 preferredTrace k t x d e hde u \u2264 1"
+  },
+  {
+    "id": "preferredTrace_abs_bounds",
+    "attempt": "preferredTrace_abs_bounds_try097",
+    "tactic": "grind [preferredTrace, finitePlaquetteDefect, And.intro, And.left]",
+    "modelLabel": "grind",
+    "modelScore": 4.995832441435453,
+    "attachedVerifiedPremises": [
+      "preferredTrace",
+      "finitePlaquetteDefect",
+      "And.intro",
+      "And.left"
+    ],
+    "goal": "theorem preferredTrace_abs_bounds_try097 (k : Fin 3 \u2192 Nat) (t : Nat) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d \u2260 e) (u : Config k t) : -1 \u2264 preferredTrace k t x d e hde u \u2227 preferredTrace k t x d e hde u \u2264 1"
+  },
+  {
+    "id": "preferredTrace_abs_bounds",
+    "attempt": "preferredTrace_abs_bounds_try098",
+    "tactic": "simp [preferredTrace, finitePlaquetteDefect, And.intro, And.left]",
+    "modelLabel": "simp",
+    "modelScore": -1.1006200360342395,
+    "attachedVerifiedPremises": [
+      "preferredTrace",
+      "finitePlaquetteDefect",
+      "And.intro",
+      "And.left"
+    ],
+    "goal": "theorem preferredTrace_abs_bounds_try098 (k : Fin 3 \u2192 Nat) (t : Nat) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d \u2260 e) (u : Config k t) : -1 \u2264 preferredTrace k t x d e hde u \u2227 preferredTrace k t x d e hde u \u2264 1"
+  },
+  {
+    "id": "preferredTrace_abs_bounds",
+    "attempt": "preferredTrace_abs_bounds_try099",
+    "tactic": "grind [preferredTrace, finitePlaquetteDefect, And.intro, And.right]",
+    "modelLabel": "grind",
+    "modelScore": 4.995832441435453,
+    "attachedVerifiedPremises": [
+      "preferredTrace",
+      "finitePlaquetteDefect",
+      "And.intro",
+      "And.right"
+    ],
+    "goal": "theorem preferredTrace_abs_bounds_try099 (k : Fin 3 \u2192 Nat) (t : Nat) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d \u2260 e) (u : Config k t) : -1 \u2264 preferredTrace k t x d e hde u \u2227 preferredTrace k t x d e hde u \u2264 1"
+  }
+]

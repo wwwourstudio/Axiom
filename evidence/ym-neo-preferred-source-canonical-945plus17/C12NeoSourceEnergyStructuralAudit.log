@@ -1,0 +1,65 @@
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoSourceEnergyStructuralAudit.lean:69:2: error(lean.unknownIdentifier): Unknown constant `AxiomWilsonStationaryCandidate.finitePlaquetteDefect_continuous`
+tactic execution of tacticVerified_two_premises_Using_,_ took 623ms
+'AxiomFiniteNeutralSourceTyping.preferredTrace_continuous' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoSourceEnergyStructuralAudit.lean:73:2: error(lean.unknownIdentifier): Unknown constant `AxiomWilsonStationaryCandidate.finitePlaquetteDefect_continuous`
+'AxiomFiniteNeutralSourceTyping.preferredTrace_continuous_reversed' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoSourceEnergyStructuralAudit.lean:77:2: error: diagnostic only: 1 residual goals, rollback
+k : Fin 3 → ℕ
+t : ℕ
+x : FiniteOrigin k t
+d e : FiniteDirection
+hde : d ≠ e
+u : Config k t
+⊢ -1 ≤ preferredTrace k t x d e hde u ∧ preferredTrace k t x d e hde u ≤ 1
+'AxiomFiniteNeutralSourceTyping.preferredTrace_abs_le_one' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoSourceEnergyStructuralAudit.lean:81:2: error: diagnostic only: 1 residual goals, rollback
+k : Fin 3 → ℕ
+t : ℕ
+m : Masks k t
+⊢ ∀ i ∈ Finset.univ,
+    Continuous fun a =>
+      ∑ d,
+        ∑ e,
+          if h : finiteDirectionRank d < finiteDirectionRank e then
+            have hde := ⋯;
+            if (∀ l ∈ finitePlaquette k t i d e hde, l.1 ∈ m.E) ∧ ∃ l ∈ finitePlaquette k t i d e hde, l.1 ∈ m.Q then
+              1 - finitePlaquetteDefect k t a i d e hde
+            else 0
+          else 0
+'AxiomFiniteNeutralSourceTyping.componentEnergy_continuous' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+'AxiomNativeTwoPremiseFixture.positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoSourceEnergyStructuralAudit.lean:92:2: error: Tactic `apply` failed: could not unify the conclusion of 'Continuous.add'
+  Continuous (?f + ?g)
+with the goal
+  False
+
+Note: The full type of 'Continuous.add' is
+  ∀ {M : Type ?u.3} [inst : TopologicalSpace M] [inst_1 : Add M] [ContinuousAdd M] {X : Type ?u.2}
+    [inst_3 : TopologicalSpace X] {f g : X → M}, Continuous f → Continuous g → Continuous (f + g)
+
+⊢ False
+'AxiomNativeTwoPremiseFixture.negative' depends on axioms: [sorryAx]
+cumulative profiling times:
+	attribute application 0.00762ms
+	declTypeLinter 0.198ms
+	elaboration 0.253ms
+	fix level params 0.0141ms
+	instantiate metavars 0.00321ms
+	let-to-have transformation 0.0103ms
+	process pre-definitions 0.246ms
+	share common exprs 0.0806ms
+	tactic execution 623ms
+	type checking 0.516ms
+	typeclass inference 3.46ms

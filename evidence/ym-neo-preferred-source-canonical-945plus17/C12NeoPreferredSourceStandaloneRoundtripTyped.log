@@ -1,0 +1,16 @@
+'AxiomFiniteNeutralSourceTyping.preferredTrace_continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomFiniteNeutralSourceTyping.preferredTrace_measurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomFiniteNeutralSourceTyping.preferredTraceScaled_continuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AxiomFiniteNeutralSourceTyping.preferredTraceExp_continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomFiniteNeutralSourceTyping.preferredTraceExp_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomFiniteNeutralSourceTyping.finiteSigmaValid_sourceComplement' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AxiomFiniteNeutralSourceTyping.preferredTrace_defect_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomFiniteNeutralSourceTyping.preferredTrace_abs_bounds_of_defect_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AxiomFiniteNeutralSourceTyping.preferredTrace_abs_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomFiniteNeutralSourceTyping.preferredTrace_abs_le_one' depends on axioms: [propext, Classical.choice, Quot.sound]

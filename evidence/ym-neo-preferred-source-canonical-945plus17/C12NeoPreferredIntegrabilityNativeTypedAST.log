@@ -1,0 +1,17 @@
+NATIVE_FN_TYPE_BEGIN
+∀ [retainedInstance : MeasureTheory.IsProbabilityMeasure (AxiomFiniteNeutralSourceTyping.mu k t β)],
+  MeasureTheory.Integrable
+    (fun (u : AxiomFiniteNeutralSourceTyping.Config k t) =>
+      Real.exp (h * AxiomFiniteNeutralSourceTyping.preferredTrace k t x d e hde u))
+    (AxiomFiniteNeutralSourceTyping.mu k t β)
+NATIVE_FN_TYPE_END
+NATIVE_FN_BEGIN
+fun [MeasureTheory.IsProbabilityMeasure (AxiomFiniteNeutralSourceTyping.mu k t β)] =>
+  Continuous.integrable_of_hasCompactSupport
+    (AxiomFiniteNeutralSourceTyping.preferredTraceExp_continuous k t x d e hde h)
+    (HasCompactSupport.of_compactSpace fun (u : AxiomFiniteNeutralSourceTyping.Config k t) =>
+      Real.exp (h * AxiomFiniteNeutralSourceTyping.preferredTrace k t x d e hde u))
+NATIVE_FN_END
+NATIVE_ARG_BEGIN
+AxiomFiniteNeutralSourceTyping.finiteMu_probability k t β hβ
+NATIVE_ARG_END

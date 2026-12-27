@@ -1,0 +1,56 @@
+NATIVE_FN_BEGIN
+fun [MeasureTheory.IsProbabilityMeasure (AxiomFiniteNeutralSourceTyping.mu k t β)] =>
+  Continuous.integrable_of_hasCompactSupport
+    (AxiomFiniteNeutralSourceTyping.preferredTraceExp_continuous k t x d e hde h)
+    (HasCompactSupport.of_compactSpace fun (u : AxiomFiniteNeutralSourceTyping.Config k t) =>
+      Real.exp (h * AxiomFiniteNeutralSourceTyping.preferredTrace k t x d e hde u))
+NATIVE_FN_END
+NATIVE_ARG_BEGIN
+AxiomFiniteNeutralSourceTyping.finiteMu_probability k t β hβ
+NATIVE_ARG_END
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoPreferredProofSerializationAndBoundsAudit.lean:18:2: error: invalid elab_rules alternative, multiple interpretations for pattern (solution: specify node kind using `elab_rules (kind := ...) ...`)
+'AxiomFiniteNeutralSourceTyping.finiteSigmaValid_sourceComplement' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+theorem AxiomFiniteNeutralSourceTyping.finiteSigmaValid_sourceComplement : ∀ (k : Fin 3 → ℕ) (t : ℕ) (β : ℝ),
+  0 ≤ β →
+    ∀ (x : FiniteOrigin k t) (d : FiniteDirection), finiteSigmaValid k t β (rawSigma k t (sourceComplement k t x d)) :=
+fun (k : Fin 3 → ℕ) (t : ℕ) (β : ℝ) (hβ : 0 ≤ β) (x : FiniteOrigin k t) (d : FiniteDirection) =>
+  finiteSigmaValid_rawSigma k t β hβ (sourceComplement k t x d)
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoPreferredProofSerializationAndBoundsAudit.lean:95:0: error: elaboration function for `«command#practice{_}_1»` has not been implemented
+'AxiomFiniteNeutralSourceTyping.preferredTrace_defect_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomFiniteNeutralSourceTyping.preferredTrace_abs_bounds_of_defect_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 133ms
+'AxiomFiniteNeutralSourceTyping.preferredTrace_abs_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomFiniteNeutralSourceTyping.preferredTrace_abs_le_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+cumulative profiling times:
+	attribute application 0.0352ms
+	congr simp thm 0.593ms
+	declTypeLinter 0.803ms
+	elaboration 174ms
+	fix level params 0.0358ms
+	grind 48ms
+	grind ac 0.00562ms
+	grind cutsat 1.3ms
+	grind ematch 1.16ms
+	grind linarith 2.06ms
+	grind mark subsingleton 1.94ms
+	grind ring 1.09ms
+	grind simp 4.36ms
+	instantiate metavars 0.165ms
+	interpretation 0.071ms
+	let-to-have transformation 0.029ms
+	linting 16ms
+	parsing 1.92ms
+	process pre-definitions 0.366ms
+	share common exprs 0.177ms
+	simp 0.952ms
+	stateful linting 0.126ms
+	sym canon 2.27ms
+	sym typeclass inference 18.4ms
+	tactic execution 26.6ms
+	tacticAnalysis 1.19ms
+	type checking 30.9ms
+	typeclass inference 4.22ms

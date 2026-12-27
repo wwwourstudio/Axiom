@@ -1,0 +1,24 @@
+'AxiomFiniteNeutralSourceTyping.preferredTraceExp_continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+Continuous.integrable_of_hasCompactSupport.{u_1, u_6} {X : Type u_1} {E : Type u_6} [MeasurableSpace X]
+  [TopologicalSpace X] [NormedAddCommGroup E] {μ : Measure X} [OpensMeasurableSpace X] {f : X → E}
+  [IsFiniteMeasureOnCompacts μ] (hf : Continuous f) (hcf : HasCompactSupport f) : Integrable f μ
+HasCompactSupport.of_compactSpace.{u_2, u_5} {α : Type u_2} {γ : Type u_5} [TopologicalSpace α] [Zero γ]
+  [CompactSpace α] (f : α → γ) : HasCompactSupport f
+'AxiomFiniteNeutralSourceTyping.preferredTraceExp_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 112ms
+cumulative profiling times:
+	attribute application 0.0127ms
+	declTypeLinter 0.876ms
+	elaboration 133ms
+	fix level params 0.0299ms
+	instantiate metavars 0.00842ms
+	let-to-have transformation 0.0186ms
+	linting 6.12ms
+	parsing 1ms
+	process pre-definitions 0.501ms
+	share common exprs 0.18ms
+	stateful linting 0.0453ms
+	tactic execution 10.7ms
+	tacticAnalysis 1.69ms
+	type checking 5.8ms
+	typeclass inference 101ms

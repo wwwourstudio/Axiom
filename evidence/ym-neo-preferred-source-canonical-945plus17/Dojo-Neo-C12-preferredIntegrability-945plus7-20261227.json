@@ -1,0 +1,199 @@
+{
+  "scope": "actual finite preferred source exponential integrability for arbitrary real h, and source-complement raw sigma validity; no condExp or physical bound",
+  "canonicalRoot": "09701f30e6ba1ef71890ffae812f328e5567d2c0",
+  "device": "Device(gpu, 0)",
+  "checkpointModelSHA": "ceb9b50b5e59f14df5a2c7c6c96741db2e0eb4f3c65b4a7fef83a234d5e0be69",
+  "neoHeadsSHA": "d6d49848c573438edfbc6aaf28c2e3c6011b17ad170bfb3416c423596ee7c299",
+  "notes": [
+    {
+      "id": "Continuous.integrable_of_hasCompactSupport",
+      "verified": true,
+      "decision": "retain",
+      "latent": [
+        0.45313990116119385,
+        0.7279546856880188,
+        0.053495943546295166,
+        0.5463376045227051
+      ]
+    },
+    {
+      "id": "preferredTraceExp_continuous",
+      "verified": true,
+      "decision": "retain",
+      "latent": [
+        0.45313990116119385,
+        0.7279546856880188,
+        0.053495943546295166,
+        0.5463376045227051
+      ]
+    },
+    {
+      "id": "HasCompactSupport.of_compactSpace",
+      "verified": true,
+      "decision": "retain",
+      "latent": [
+        0.45313990116119385,
+        0.7279546856880188,
+        0.053495943546295166,
+        0.5463376045227051
+      ]
+    },
+    {
+      "id": "finiteMu_probability",
+      "verified": true,
+      "decision": "retain",
+      "latent": [
+        0.45313990116119385,
+        0.7279546856880188,
+        0.053495943546295166,
+        0.5463376045227051
+      ]
+    },
+    {
+      "id": "su2_compactSpace",
+      "verified": true,
+      "decision": "retain",
+      "latent": [
+        0.45313990116119385,
+        0.7279546856880188,
+        0.053495943546295166,
+        0.5463376045227051
+      ]
+    },
+    {
+      "id": "preferredTraceExp_integrable",
+      "verified": false,
+      "decision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.03106267750263214,
+        0.528281569480896
+      ]
+    },
+    {
+      "id": "finiteSigmaValid_rawSigma",
+      "verified": true,
+      "decision": "retain",
+      "latent": [
+        0.45313990116119385,
+        0.7279546856880188,
+        0.053495943546295166,
+        0.5463376045227051
+      ]
+    },
+    {
+      "id": "sourceComplement",
+      "verified": true,
+      "decision": "retain",
+      "latent": [
+        0.45313990116119385,
+        0.7279546856880188,
+        0.053495943546295166,
+        0.5463376045227051
+      ]
+    },
+    {
+      "id": "finiteSigmaValid_sourceComplement",
+      "verified": false,
+      "decision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.03106267750263214,
+        0.528281569480896
+      ]
+    }
+  ],
+  "actualNeoProposals": [
+    {
+      "id": "preferredTraceExp_integrable",
+      "goal": "theorem preferredTraceExp_integrable (k : Fin 3 \u2192 Nat) (t : Nat) (\u03b2 h : \u211d) (h\u03b2 : 0 \u2264 \u03b2) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d \u2260 e) : Integrable (fun u : Config k t => Real.exp (h * preferredTrace k t x d e hde u)) (mu k t \u03b2)",
+      "proposal": {
+        "status": "proposal",
+        "tactic": "grind",
+        "verified": false
+      },
+      "rankedSavedActions": [
+        [
+          "grind",
+          4.965500712475272
+        ],
+        [
+          "exact?",
+          -0.692766846623557
+        ],
+        [
+          "simp_all; omega",
+          -1.0590696041504302
+        ],
+        [
+          "intros; omega",
+          -1.0669512616476173
+        ],
+        [
+          "rfl",
+          -1.0803136369820616
+        ],
+        [
+          "simp",
+          -1.0991934932277747
+        ],
+        [
+          "decide",
+          -1.2617326686077268
+        ]
+      ],
+      "deterministicVerifiedPremises": [
+        "Continuous.integrable_of_hasCompactSupport",
+        "preferredTraceExp_continuous",
+        "HasCompactSupport.of_compactSpace",
+        "finiteMu_probability",
+        "su2_compactSpace"
+      ]
+    },
+    {
+      "id": "finiteSigmaValid_sourceComplement",
+      "goal": "theorem finiteSigmaValid_sourceComplement (k : Fin 3 \u2192 Nat) (t : Nat) (\u03b2 : \u211d) (h\u03b2 : 0 \u2264 \u03b2) (x : FiniteOrigin k t) (d : FiniteDirection) : finiteSigmaValid k t \u03b2 (rawSigma k t (sourceComplement k t x d))",
+      "proposal": {
+        "status": "proposal",
+        "tactic": "grind",
+        "verified": false
+      },
+      "rankedSavedActions": [
+        [
+          "grind",
+          4.8018087736420965
+        ],
+        [
+          "simp",
+          -1.0988041503180845
+        ],
+        [
+          "intros; omega",
+          -1.296625181696824
+        ],
+        [
+          "simp_all; omega",
+          -1.301135787097049
+        ],
+        [
+          "rfl",
+          -1.304928149914736
+        ],
+        [
+          "decide",
+          -1.4512088701906614
+        ],
+        [
+          "exact?",
+          -1.730232477979158
+        ]
+      ],
+      "deterministicVerifiedPremises": [
+        "finiteSigmaValid_rawSigma",
+        "sourceComplement"
+      ]
+    }
+  ]
+}

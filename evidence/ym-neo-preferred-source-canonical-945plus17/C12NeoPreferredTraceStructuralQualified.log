@@ -1,0 +1,35 @@
+tactic execution of tacticVerified_two_premises_Using_,_ took 636ms
+'AxiomFiniteNeutralSourceTyping.preferredTrace_continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoPreferredTraceStructuralQualified.lean:73:2: error: Tactic `apply` failed: could not unify the conclusion of 'finitePlaquetteDefect_continuous'
+  Continuous fun u => finitePlaquetteDefect ?k ?t u ?x ?d ?e ?h
+with the goal
+  Continuous fun u => { cauchy := 1 }
+
+Note: The full type of 'finitePlaquetteDefect_continuous' is
+  ∀ (k : Fin 3 → ℕ) (t : ℕ) (x : FiniteOrigin k t) (d e : FiniteDirection) (h : d ≠ e),
+    Continuous fun u => finitePlaquetteDefect k t u x d e h
+
+case hf
+k : Fin 3 → ℕ
+t : ℕ
+x : FiniteOrigin k t
+d e : FiniteDirection
+hde : d ≠ e
+⊢ Continuous fun u => { cauchy := 1 }
+'AxiomFiniteNeutralSourceTyping.preferredTrace_continuous_reversed' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+cumulative profiling times:
+	attribute application 0.01ms
+	declTypeLinter 0.208ms
+	elaboration 0.27ms
+	fix level params 0.0168ms
+	instantiate metavars 0.00354ms
+	let-to-have transformation 0.0118ms
+	process pre-definitions 0.319ms
+	share common exprs 0.101ms
+	tactic execution 636ms
+	tacticAnalysis 0.496ms
+	type checking 13.8ms
+	typeclass inference 2.76ms

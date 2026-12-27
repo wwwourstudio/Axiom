@@ -1,0 +1,379 @@
+{
+  "scope": "actual finite V4 ready trace and energy sigma typing leaves, no conditional expectation or physical bound",
+  "canonicalRoot": "09701f30e6ba1ef71890ffae812f328e5567d2c0",
+  "device": "Device(gpu, 0)",
+  "checkpointModelSHA": "ceb9b50b5e59f14df5a2c7c6c96741db2e0eb4f3c65b4a7fef83a234d5e0be69",
+  "neoHeadsSHA": "d6d49848c573438edfbc6aaf28c2e3c6011b17ad170bfb3416c423596ee7c299",
+  "notes": [
+    {
+      "id": "preferredTrace",
+      "verified": true,
+      "decision": "retain",
+      "latent": [
+        0.45313990116119385,
+        0.7279546856880188,
+        0.053495943546295166,
+        0.5463376045227051
+      ]
+    },
+    {
+      "id": "finitePlaquetteDefect_continuous",
+      "verified": true,
+      "decision": "retain",
+      "latent": [
+        0.45313990116119385,
+        0.7279546856880188,
+        0.053495943546295166,
+        0.5463376045227051
+      ]
+    },
+    {
+      "id": "Continuous.sub",
+      "verified": true,
+      "decision": "retain",
+      "latent": [
+        0.45313990116119385,
+        0.7279546856880188,
+        0.053495943546295166,
+        0.5463376045227051
+      ]
+    },
+    {
+      "id": "continuous_const",
+      "verified": true,
+      "decision": "retain",
+      "latent": [
+        0.45313990116119385,
+        0.7279546856880188,
+        0.053495943546295166,
+        0.5463376045227051
+      ]
+    },
+    {
+      "id": "preferredTrace_continuous",
+      "verified": false,
+      "decision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.03106267750263214,
+        0.528281569480896
+      ]
+    },
+    {
+      "id": "finitePlaquetteDefect",
+      "verified": true,
+      "decision": "retain",
+      "latent": [
+        0.45313990116119385,
+        0.7279546856880188,
+        0.053495943546295166,
+        0.5463376045227051
+      ]
+    },
+    {
+      "id": "su2_trace_defect_bounded",
+      "verified": true,
+      "decision": "retain",
+      "latent": [
+        0.45313990116119385,
+        0.7279546856880188,
+        0.053495943546295166,
+        0.5463376045227051
+      ]
+    },
+    {
+      "id": "abs_le",
+      "verified": true,
+      "decision": "retain",
+      "latent": [
+        0.45313990116119385,
+        0.7279546856880188,
+        0.053495943546295166,
+        0.5463376045227051
+      ]
+    },
+    {
+      "id": "preferredTrace_abs_le_one",
+      "verified": false,
+      "decision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.03106267750263214,
+        0.528281569480896
+      ]
+    },
+    {
+      "id": "componentEnergy",
+      "verified": true,
+      "decision": "retain",
+      "latent": [
+        0.45313990116119385,
+        0.7279546856880188,
+        0.053495943546295166,
+        0.5463376045227051
+      ]
+    },
+    {
+      "id": "continuous_finsetSum",
+      "verified": true,
+      "decision": "retain",
+      "latent": [
+        0.45313990116119385,
+        0.7279546856880188,
+        0.053495943546295166,
+        0.5463376045227051
+      ]
+    },
+    {
+      "id": "componentEnergy_continuous",
+      "verified": false,
+      "decision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.03106267750263214,
+        0.528281569480896
+      ]
+    },
+    {
+      "id": "energyFiberSigma",
+      "verified": true,
+      "decision": "retain",
+      "latent": [
+        0.45313990116119385,
+        0.7279546856880188,
+        0.053495943546295166,
+        0.5463376045227051
+      ]
+    },
+    {
+      "id": "rawSigma_le",
+      "verified": true,
+      "decision": "retain",
+      "latent": [
+        0.45313990116119385,
+        0.7279546856880188,
+        0.053495943546295166,
+        0.5463376045227051
+      ]
+    },
+    {
+      "id": "measurable_iff_comap_le",
+      "verified": true,
+      "decision": "retain",
+      "latent": [
+        0.45313990116119385,
+        0.7279546856880188,
+        0.053495943546295166,
+        0.5463376045227051
+      ]
+    },
+    {
+      "id": "sup_le_iff",
+      "verified": true,
+      "decision": "retain",
+      "latent": [
+        0.45313990116119385,
+        0.7279546856880188,
+        0.053495943546295166,
+        0.5463376045227051
+      ]
+    },
+    {
+      "id": "energyFiberSigma_le_of_measurable",
+      "verified": false,
+      "decision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.03106267750263214,
+        0.528281569480896
+      ]
+    }
+  ],
+  "actualNeoProposals": [
+    {
+      "id": "preferredTrace_continuous",
+      "goal": "theorem preferredTrace_continuous (k : Fin 3 \u2192 Nat) (t : Nat) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d \u2260 e) : Continuous (preferredTrace k t x d e hde)",
+      "proposal": {
+        "status": "proposal",
+        "tactic": "grind",
+        "verified": false
+      },
+      "rankedSavedActions": [
+        [
+          "grind",
+          4.914972193873381
+        ],
+        [
+          "simp",
+          -1.0846089415664062
+        ],
+        [
+          "rfl",
+          -1.2472583445455374
+        ],
+        [
+          "intros; omega",
+          -1.2486720027339855
+        ],
+        [
+          "simp_all; omega",
+          -1.2512004333226274
+        ],
+        [
+          "decide",
+          -1.3750389970662753
+        ],
+        [
+          "exact?",
+          -1.5956573091180988
+        ]
+      ],
+      "deterministicVerifiedPremises": [
+        "preferredTrace",
+        "finitePlaquetteDefect_continuous",
+        "Continuous.sub",
+        "continuous_const"
+      ]
+    },
+    {
+      "id": "preferredTrace_abs_le_one",
+      "goal": "theorem preferredTrace_abs_le_one (k : Fin 3 \u2192 Nat) (t : Nat) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d \u2260 e) (u : Config k t) : |preferredTrace k t x d e hde u| \u2264 (1 : \u211d)",
+      "proposal": {
+        "status": "proposal",
+        "tactic": "grind",
+        "verified": false
+      },
+      "rankedSavedActions": [
+        [
+          "grind",
+          4.959899594559649
+        ],
+        [
+          "simp",
+          -1.0930926523193965
+        ],
+        [
+          "exact?",
+          -1.0990794726593518
+        ],
+        [
+          "intros; omega",
+          -1.1408793187606563
+        ],
+        [
+          "simp_all; omega",
+          -1.1466212369902817
+        ],
+        [
+          "rfl",
+          -1.1612114569960803
+        ],
+        [
+          "decide",
+          -1.3351844671048378
+        ]
+      ],
+      "deterministicVerifiedPremises": [
+        "preferredTrace",
+        "finitePlaquetteDefect",
+        "su2_trace_defect_bounded",
+        "abs_le"
+      ]
+    },
+    {
+      "id": "componentEnergy_continuous",
+      "goal": "theorem componentEnergy_continuous (k : Fin 3 \u2192 Nat) (t : Nat) (m : Masks k t) : Continuous (componentEnergy k t m)",
+      "proposal": {
+        "status": "proposal",
+        "tactic": "grind",
+        "verified": false
+      },
+      "rankedSavedActions": [
+        [
+          "grind",
+          4.698902815046832
+        ],
+        [
+          "exact?",
+          -0.9493444018691568
+        ],
+        [
+          "simp",
+          -1.0631773109846177
+        ],
+        [
+          "simp_all; omega",
+          -1.0843433777515767
+        ],
+        [
+          "intros; omega",
+          -1.0933900846530262
+        ],
+        [
+          "rfl",
+          -1.0942718051841078
+        ],
+        [
+          "decide",
+          -1.2608232944942415
+        ]
+      ],
+      "deterministicVerifiedPremises": [
+        "componentEnergy",
+        "finitePlaquetteDefect_continuous",
+        "continuous_finsetSum",
+        "Continuous.sub",
+        "continuous_const"
+      ]
+    },
+    {
+      "id": "energyFiberSigma_le_of_measurable",
+      "goal": "theorem energyFiberSigma_le_of_measurable (k : Fin 3 \u2192 Nat) (t : Nat) (m : Masks k t) (hm : Measurable (componentEnergy k t m)) : energyFiberSigma k t m \u2264 (inferInstance : MeasurableSpace (Config k t))",
+      "proposal": {
+        "status": "proposal",
+        "tactic": "grind",
+        "verified": false
+      },
+      "rankedSavedActions": [
+        [
+          "grind",
+          4.839896648921772
+        ],
+        [
+          "exact?",
+          -1.0802621445693952
+        ],
+        [
+          "simp",
+          -1.0819095589795582
+        ],
+        [
+          "simp_all; omega",
+          -1.127426193220551
+        ],
+        [
+          "intros; omega",
+          -1.1370012739822677
+        ],
+        [
+          "rfl",
+          -1.140765078464172
+        ],
+        [
+          "decide",
+          -1.399123946662025
+        ]
+      ],
+      "deterministicVerifiedPremises": [
+        "energyFiberSigma",
+        "rawSigma_le",
+        "measurable_iff_comap_le",
+        "sup_le_iff"
+      ]
+    }
+  ]
+}

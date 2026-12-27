@@ -1,0 +1,99 @@
+{
+  "scope": "actual finite preferred-trace exp continuity, no integrability or physical claim",
+  "device": "Device(gpu, 0)",
+  "canonicalRoot": "09701f30e6ba1ef71890ffae812f328e5567d2c0",
+  "checkpointModelSHA": "ceb9b50b5e59f14df5a2c7c6c96741db2e0eb4f3c65b4a7fef83a234d5e0be69",
+  "neoHeadsSHA": "d6d49848c573438edfbc6aaf28c2e3c6011b17ad170bfb3416c423596ee7c299",
+  "notes": [
+    {
+      "id": "Real.continuous_exp",
+      "verified": true,
+      "decision": "retain",
+      "latent": [
+        0.45313990116119385,
+        0.7279546856880188,
+        0.053495943546295166,
+        0.5463376045227051
+      ]
+    },
+    {
+      "id": "Continuous.comp'",
+      "verified": true,
+      "decision": "retain",
+      "latent": [
+        0.45313990116119385,
+        0.7279546856880188,
+        0.053495943546295166,
+        0.5463376045227051
+      ]
+    },
+    {
+      "id": "preferredTraceScaled_continuous",
+      "verified": true,
+      "decision": "retain",
+      "latent": [
+        0.45313990116119385,
+        0.7279546856880188,
+        0.053495943546295166,
+        0.5463376045227051
+      ]
+    },
+    {
+      "id": "preferredTraceExp_continuous",
+      "verified": false,
+      "decision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.03106267750263214,
+        0.528281569480896
+      ]
+    }
+  ],
+  "actualNeoProposals": [
+    {
+      "id": "preferredTraceExp_continuous",
+      "goal": "theorem preferredTraceExp_continuous (k : Fin 3 \u2192 Nat) (t : Nat) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d \u2260 e) (h : \u211d) : Continuous (fun u : Config k t => Real.exp (h * preferredTrace k t x d e hde u))",
+      "proposal": {
+        "status": "proposal",
+        "tactic": "grind",
+        "verified": false
+      },
+      "rankedSavedActions": [
+        [
+          "grind",
+          4.845334015538899
+        ],
+        [
+          "exact?",
+          -1.0688261943916182
+        ],
+        [
+          "simp",
+          -1.0694927955233828
+        ],
+        [
+          "simp_all; omega",
+          -1.1216725981174664
+        ],
+        [
+          "intros; omega",
+          -1.122475801690492
+        ],
+        [
+          "rfl",
+          -1.1314775767180465
+        ],
+        [
+          "decide",
+          -1.2627040125745232
+        ]
+      ],
+      "deterministicVerifiedPremises": [
+        "Real.continuous_exp",
+        "Continuous.comp'",
+        "preferredTraceScaled_continuous"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,151 @@
+{
+  "scope": "actual existing SU2 defect bound specialization and conditional linear arithmetic bridge; not physical",
+  "canonicalRoot": "09701f30e6ba1ef71890ffae812f328e5567d2c0",
+  "device": "Device(gpu, 0)",
+  "checkpointModelSHA": "ceb9b50b5e59f14df5a2c7c6c96741db2e0eb4f3c65b4a7fef83a234d5e0be69",
+  "neoHeadsSHA": "d6d49848c573438edfbc6aaf28c2e3c6011b17ad170bfb3416c423596ee7c299",
+  "notes": [
+    {
+      "id": "su2_trace_defect_bounded",
+      "verified": true,
+      "decision": "retain",
+      "latent": [
+        0.45313990116119385,
+        0.7279546856880188,
+        0.053495943546295166,
+        0.5463376045227051
+      ]
+    },
+    {
+      "id": "finitePlaquetteDefect",
+      "verified": true,
+      "decision": "retain",
+      "latent": [
+        0.45313990116119385,
+        0.7279546856880188,
+        0.053495943546295166,
+        0.5463376045227051
+      ]
+    },
+    {
+      "id": "preferredTrace_defect_bounds",
+      "verified": false,
+      "decision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.03106267750263214,
+        0.528281569480896
+      ]
+    },
+    {
+      "id": "preferredTrace",
+      "verified": true,
+      "decision": "retain",
+      "latent": [
+        0.45313990116119385,
+        0.7279546856880188,
+        0.053495943546295166,
+        0.5463376045227051
+      ]
+    },
+    {
+      "id": "preferredTrace_abs_bounds_of_defect_bounds",
+      "verified": false,
+      "decision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.03106267750263214,
+        0.528281569480896
+      ]
+    }
+  ],
+  "actualNeoProposals": [
+    {
+      "id": "preferredTrace_defect_bounds",
+      "goal": "theorem preferredTrace_defect_bounds (k : Fin 3 \u2192 Nat) (t : Nat) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d \u2260 e) (u : Config k t) : 0 \u2264 finitePlaquetteDefect k t u x d e hde \u2227 finitePlaquetteDefect k t u x d e hde \u2264 2",
+      "proposal": {
+        "status": "proposal",
+        "tactic": "grind",
+        "verified": false
+      },
+      "rankedSavedActions": [
+        [
+          "grind",
+          4.986334265948008
+        ],
+        [
+          "simp",
+          -1.1142537036494664
+        ],
+        [
+          "intros; omega",
+          -1.1856377250005714
+        ],
+        [
+          "rfl",
+          -1.193094747811545
+        ],
+        [
+          "simp_all; omega",
+          -1.195432468763503
+        ],
+        [
+          "exact?",
+          -1.2138172643752885
+        ],
+        [
+          "decide",
+          -1.371413699840166
+        ]
+      ],
+      "deterministicVerifiedPremises": [
+        "su2_trace_defect_bounded",
+        "finitePlaquetteDefect"
+      ]
+    },
+    {
+      "id": "preferredTrace_abs_bounds_of_defect_bounds",
+      "goal": "theorem preferredTrace_abs_bounds_of_defect_bounds (k : Fin 3 \u2192 Nat) (t : Nat) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d \u2260 e) (u : Config k t) (hb : 0 \u2264 finitePlaquetteDefect k t u x d e hde \u2227 finitePlaquetteDefect k t u x d e hde \u2264 2) : -1 \u2264 preferredTrace k t x d e hde u \u2227 preferredTrace k t x d e hde u \u2264 1",
+      "proposal": {
+        "status": "proposal",
+        "tactic": "grind",
+        "verified": false
+      },
+      "rankedSavedActions": [
+        [
+          "grind",
+          5.084219318139206
+        ],
+        [
+          "simp",
+          -1.1269571441681916
+        ],
+        [
+          "intros; omega",
+          -1.1878633831718284
+        ],
+        [
+          "rfl",
+          -1.1995396248106045
+        ],
+        [
+          "simp_all; omega",
+          -1.2016038383054743
+        ],
+        [
+          "exact?",
+          -1.21709952183806
+        ],
+        [
+          "decide",
+          -1.3984526899762593
+        ]
+      ],
+      "deterministicVerifiedPremises": [
+        "preferredTrace"
+      ]
+    }
+  ]
+}

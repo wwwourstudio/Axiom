@@ -1,0 +1,51 @@
+'AxiomFiniteNeutralSourceTyping.preferredTraceExp_continuous_top' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoPreferredTraceExpContinuityAudit.lean:27:48: error: invalid `grind` theorem, failed to find a usable pattern using different modifiers
+'AxiomFiniteNeutralSourceTyping.preferredTraceExp_continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+theorem AxiomFiniteNeutralSourceTyping.preferredTraceExp_continuous : ∀ (k : Fin 3 → ℕ) (t : ℕ) (x : FiniteOrigin k t)
+  (d e : FiniteDirection) (hde : d ≠ e) (h : ℝ),
+  Continuous fun (u : Config k t) => Real.exp (h * preferredTrace k t x d e hde u) :=
+fun (k : Fin 3 → ℕ) (t : ℕ) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d ≠ e) (h : ℝ) =>
+  Continuous.comp' Real.continuous_exp (preferredTraceScaled_continuous k t x d e hde h)
+'AxiomFiniteNeutralSourceTyping.preferredTraceExp_continuous_reversed' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoPreferredTraceExpContinuityAudit.lean:39:2: error: Tactic `apply` failed: could not unify the conclusion of 'preferredTraceScaled_continuous'
+  Continuous fun u => ?h * preferredTrace ?k ?t ?x ?d ?e ?hde u
+with the goal
+  Continuous Real.exp
+
+Note: The full type of 'preferredTraceScaled_continuous' is
+  ∀ (k : Fin 3 → ℕ) (t : ℕ) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d ≠ e) (h : ℝ),
+    Continuous fun u => h * preferredTrace k t x d e hde u
+
+case hg
+k : Fin 3 → ℕ
+t : ℕ
+x : FiniteOrigin k t
+d e : FiniteDirection
+hde : d ≠ e
+h : ℝ
+⊢ Continuous Real.exp
+cumulative profiling times:
+	attribute application 0.0203ms
+	congr simp thm 0.257ms
+	declTypeLinter 0.389ms
+	elaboration 45.5ms
+	fix level params 0.0404ms
+	instantiate metavars 0.0107ms
+	interpretation 0.11ms
+	let-to-have transformation 0.0305ms
+	linting 7.84ms
+	parsing 1.41ms
+	process pre-definitions 0.295ms
+	share common exprs 0.24ms
+	simp 3.85ms
+	stateful linting 0.0467ms
+	tactic execution 16.3ms
+	tacticAnalysis 1.62ms
+	type checking 1.78ms
+	typeclass inference 2.13ms

@@ -1,0 +1,986 @@
+'AxiomFiniteNeutralSourceTyping.preferredTrace_measurable_top' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AxiomFiniteNeutralSourceTyping.preferredTraceScaled_continuous_top' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoPreferredTraceNextAudit.lean:49:25: error: invalid `grind` theorem, failed to find a usable pattern using different modifiers
+'AxiomFiniteNeutralSourceTyping.preferredTrace_measurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomFiniteNeutralSourceTyping.preferredTraceScaled_continuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AxiomFiniteNeutralSourceTyping.preferredTraceScaled_continuous_reversed' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+elaboration took 342ms
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoPreferredTraceNextAudit.lean:63:2: error: Tactic `apply` failed: could not unify the conclusion of 'preferredTrace_continuous'
+  Continuous (preferredTrace ?k ?t ?x ?d ?e ?hde)
+with the goal
+  Continuous fun u => h
+
+Note: The full type of 'preferredTrace_continuous' is
+  ∀ (k : Fin 3 → ℕ) (t : ℕ) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d ≠ e),
+    Continuous (preferredTrace k t x d e hde)
+
+case hf
+k : Fin 3 → ℕ
+t : ℕ
+x : FiniteOrigin k t
+d e : FiniteDirection
+hde : d ≠ e
+h : ℝ
+⊢ Continuous fun u => h
+tactic execution of tacticVerified_two_premises_Using_,_ took 336ms
+'AxiomFiniteNeutralSourceTyping.preferredTrace_abs_bounds_try000' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoPreferredTraceNextAudit.lean:69:74: error: invalid `grind` theorem, failed to find a usable pattern using different modifiers
+'AxiomFiniteNeutralSourceTyping.preferredTrace_abs_bounds_try001' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+elaboration took 131ms
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoPreferredTraceNextAudit.lean:75:225: error: unsolved goals
+k : Fin 3 → ℕ
+t : ℕ
+x : FiniteOrigin k t
+d e : FiniteDirection
+hde : d ≠ e
+u : Config k t
+⊢ -1 ≤ (↑(finitePlaquetteHolonomy k t u x d e hde)).trace.re / 2 ∧
+    (↑(finitePlaquetteHolonomy k t u x d e hde)).trace.re / 2 ≤ 1
+simp took 110ms
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoPreferredTraceNextAudit.lean:76:47: warning: This simp argument is unused:
+  su2_trace_defect_bounded
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [preferredTrace, finitePlaquetteDefect, And.intro, And.left, And.right]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoPreferredTraceNextAudit.lean:76:73: warning: This simp argument is unused:
+  And.intro
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [preferredTrace, finitePlaquetteDefect, su2_trace_defect_bounded, And.left, And.right]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoPreferredTraceNextAudit.lean:76:84: warning: This simp argument is unused:
+  And.left
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [preferredTrace, finitePlaquetteDefect, su2_trace_defect_bounded, And.intro, And.right]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoPreferredTraceNextAudit.lean:76:94: warning: This simp argument is unused:
+  And.right
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [preferredTrace, finitePlaquetteDefect, su2_trace_defect_bounded, And.intro, And.left]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'AxiomFiniteNeutralSourceTyping.preferredTrace_abs_bounds_try002' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+elaboration took 13.7s
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoPreferredTraceNextAudit.lean:83:2: error: (deterministic) timeout at `whnf`, maximum number of heartbeats (100000) has been reached
+
+Note: Use `set_option maxHeartbeats <num>` to set the limit.
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+lazy discriminator import initialization took 10.5s
+librarySearch took 3.18s
+'AxiomFiniteNeutralSourceTyping.preferredTrace_abs_bounds_try003' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoPreferredTraceNextAudit.lean:90:10: error: omega could not prove the goal:
+No usable constraints found. You may need to unfold definitions so `omega` can see linear arithmetic facts about `Nat` and `Int`, which may also involve multiplication, division, and modular remainder by constants.
+'AxiomFiniteNeutralSourceTyping.preferredTrace_abs_bounds_try004' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+elaboration took 245ms
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoPreferredTraceNextAudit.lean:97:2: error: simp_all made no progress
+tactic execution of Lean.Parser.Tactic.simpAll took 226ms
+'AxiomFiniteNeutralSourceTyping.preferredTrace_abs_bounds_try005' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+elaboration took 1.09s
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoPreferredTraceNextAudit.lean:104:2: error: Tactic `rfl` failed: The left-hand side
+  -1 ≤ preferredTrace k t x d e hde u
+is not definitionally equal to the right-hand side
+  preferredTrace k t x d e hde u ≤ 1
+
+k : Fin 3 → ℕ
+t : ℕ
+x : FiniteOrigin k t
+d e : FiniteDirection
+hde : d ≠ e
+u : Config k t
+⊢ -1 ≤ preferredTrace k t x d e hde u ∧ preferredTrace k t x d e hde u ≤ 1
+tactic execution of Lean.Parser.Tactic.applyRfl took 1.08s
+'AxiomFiniteNeutralSourceTyping.preferredTrace_abs_bounds_try006' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoPreferredTraceNextAudit.lean:111:2: error: Expected type must not contain free variables
+  -1 ≤ preferredTrace k t x d e hde u ∧ preferredTrace k t x d e hde u ≤ 1
+
+Hint: Use the `+revert` option to automatically clean up and revert free variables
+'AxiomFiniteNeutralSourceTyping.preferredTrace_abs_bounds_try007' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoPreferredTraceNextAudit.lean:118:2: error: `grind` has failed, use `+verbose` to obtain diagnostic information
+'AxiomFiniteNeutralSourceTyping.preferredTrace_abs_bounds_try008' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoPreferredTraceNextAudit.lean:125:2: error: `simp` made no progress
+'AxiomFiniteNeutralSourceTyping.preferredTrace_abs_bounds_try009' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoPreferredTraceNextAudit.lean:132:2: error: `grind` has failed, use `+verbose` to obtain diagnostic information
+'AxiomFiniteNeutralSourceTyping.preferredTrace_abs_bounds_try010' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoPreferredTraceNextAudit.lean:138:225: error: unsolved goals
+k : Fin 3 → ℕ
+t : ℕ
+x : FiniteOrigin k t
+d e : FiniteDirection
+hde : d ≠ e
+u : Config k t
+⊢ finitePlaquetteDefect k t u x d e hde ≤ 1 + 1 ∧ 0 ≤ finitePlaquetteDefect k t u x d e hde
+'AxiomFiniteNeutralSourceTyping.preferredTrace_abs_bounds_try011' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoPreferredTraceNextAudit.lean:146:2: error: `grind` has failed, use `+verbose` to obtain diagnostic information
+'AxiomFiniteNeutralSourceTyping.preferredTrace_abs_bounds_try012' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoPreferredTraceNextAudit.lean:153:2: error: `simp` made no progress
+'AxiomFiniteNeutralSourceTyping.preferredTrace_abs_bounds_try013' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoPreferredTraceNextAudit.lean:160:2: error: `grind` has failed, use `+verbose` to obtain diagnostic information
+'AxiomFiniteNeutralSourceTyping.preferredTrace_abs_bounds_try014' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoPreferredTraceNextAudit.lean:167:2: error: `simp` made no progress
+'AxiomFiniteNeutralSourceTyping.preferredTrace_abs_bounds_try015' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoPreferredTraceNextAudit.lean:174:9: error: invalid `grind` theorem, failed to find a usable pattern using different modifiers
+'AxiomFiniteNeutralSourceTyping.preferredTrace_abs_bounds_try016' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoPreferredTraceNextAudit.lean:181:2: error: `simp` made no progress
+'AxiomFiniteNeutralSourceTyping.preferredTrace_abs_bounds_try017' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoPreferredTraceNextAudit.lean:188:9: error: invalid `grind` theorem, failed to find a usable pattern using different modifiers
+'AxiomFiniteNeutralSourceTyping.preferredTrace_abs_bounds_try018' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoPreferredTraceNextAudit.lean:195:2: error: `simp` made no progress
+'AxiomFiniteNeutralSourceTyping.preferredTrace_abs_bounds_try019' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoPreferredTraceNextAudit.lean:202:9: error: invalid `grind` theorem, failed to find a usable pattern using different modifiers
+'AxiomFiniteNeutralSourceTyping.preferredTrace_abs_bounds_try020' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoPreferredTraceNextAudit.lean:209:2: error: `simp` made no progress
+'AxiomFiniteNeutralSourceTyping.preferredTrace_abs_bounds_try021' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoPreferredTraceNextAudit.lean:216:2: error: `grind` has failed, use `+verbose` to obtain diagnostic information
+'AxiomFiniteNeutralSourceTyping.preferredTrace_abs_bounds_try022' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoPreferredTraceNextAudit.lean:222:225: error: unsolved goals
+k : Fin 3 → ℕ
+t : ℕ
+x : FiniteOrigin k t
+d e : FiniteDirection
+hde : d ≠ e
+u : Config k t
+⊢ -1 ≤ (↑(finitePlaquetteHolonomy k t u x d e hde)).trace.re / 2 ∧
+    (↑(finitePlaquetteHolonomy k t u x d e hde)).trace.re / 2 ≤ 1
+'AxiomFiniteNeutralSourceTyping.preferredTrace_abs_bounds_try023' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoPreferredTraceNextAudit.lean:230:2: error: `grind` has failed, use `+verbose` to obtain diagnostic information
+'AxiomFiniteNeutralSourceTyping.preferredTrace_abs_bounds_try024' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoPreferredTraceNextAudit.lean:236:225: error: unsolved goals
+k : Fin 3 → ℕ
+t : ℕ
+x : FiniteOrigin k t
+d e : FiniteDirection
+hde : d ≠ e
+u : Config k t
+⊢ finitePlaquetteDefect k t u x d e hde ≤ 1 + 1 ∧ 0 ≤ finitePlaquetteDefect k t u x d e hde
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoPreferredTraceNextAudit.lean:237:24: warning: This simp argument is unused:
+  su2_trace_defect_bounded
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [preferredTrace]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'AxiomFiniteNeutralSourceTyping.preferredTrace_abs_bounds_try025' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoPreferredTraceNextAudit.lean:244:25: error: invalid `grind` theorem, failed to find a usable pattern using different modifiers
+'AxiomFiniteNeutralSourceTyping.preferredTrace_abs_bounds_try026' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoPreferredTraceNextAudit.lean:250:225: error: unsolved goals
+k : Fin 3 → ℕ
+t : ℕ
+x : FiniteOrigin k t
+d e : FiniteDirection
+hde : d ≠ e
+u : Config k t
+⊢ finitePlaquetteDefect k t u x d e hde ≤ 1 + 1 ∧ 0 ≤ finitePlaquetteDefect k t u x d e hde
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoPreferredTraceNextAudit.lean:251:24: warning: This simp argument is unused:
+  And.intro
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [preferredTrace]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'AxiomFiniteNeutralSourceTyping.preferredTrace_abs_bounds_try027' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoPreferredTraceNextAudit.lean:258:25: error: invalid `grind` theorem, failed to find a usable pattern using different modifiers
+'AxiomFiniteNeutralSourceTyping.preferredTrace_abs_bounds_try028' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoPreferredTraceNextAudit.lean:264:225: error: unsolved goals
+k : Fin 3 → ℕ
+t : ℕ
+x : FiniteOrigin k t
+d e : FiniteDirection
+hde : d ≠ e
+u : Config k t
+⊢ finitePlaquetteDefect k t u x d e hde ≤ 1 + 1 ∧ 0 ≤ finitePlaquetteDefect k t u x d e hde
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoPreferredTraceNextAudit.lean:265:24: warning: This simp argument is unused:
+  And.left
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [preferredTrace]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'AxiomFiniteNeutralSourceTyping.preferredTrace_abs_bounds_try029' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoPreferredTraceNextAudit.lean:272:25: error: invalid `grind` theorem, failed to find a usable pattern using different modifiers
+'AxiomFiniteNeutralSourceTyping.preferredTrace_abs_bounds_try030' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoPreferredTraceNextAudit.lean:278:225: error: unsolved goals
+k : Fin 3 → ℕ
+t : ℕ
+x : FiniteOrigin k t
+d e : FiniteDirection
+hde : d ≠ e
+u : Config k t
+⊢ finitePlaquetteDefect k t u x d e hde ≤ 1 + 1 ∧ 0 ≤ finitePlaquetteDefect k t u x d e hde
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoPreferredTraceNextAudit.lean:279:24: warning: This simp argument is unused:
+  And.right
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [preferredTrace]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'AxiomFiniteNeutralSourceTyping.preferredTrace_abs_bounds_try031' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoPreferredTraceNextAudit.lean:286:2: error: `grind` has failed, use `+verbose` to obtain diagnostic information
+'AxiomFiniteNeutralSourceTyping.preferredTrace_abs_bounds_try032' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoPreferredTraceNextAudit.lean:293:2: error: `simp` made no progress
+'AxiomFiniteNeutralSourceTyping.preferredTrace_abs_bounds_try033' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoPreferredTraceNextAudit.lean:300:32: error: invalid `grind` theorem, failed to find a usable pattern using different modifiers
+'AxiomFiniteNeutralSourceTyping.preferredTrace_abs_bounds_try034' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoPreferredTraceNextAudit.lean:307:2: error: `simp` made no progress
+'AxiomFiniteNeutralSourceTyping.preferredTrace_abs_bounds_try035' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoPreferredTraceNextAudit.lean:314:32: error: invalid `grind` theorem, failed to find a usable pattern using different modifiers
+'AxiomFiniteNeutralSourceTyping.preferredTrace_abs_bounds_try036' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoPreferredTraceNextAudit.lean:321:2: error: `simp` made no progress
+'AxiomFiniteNeutralSourceTyping.preferredTrace_abs_bounds_try037' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoPreferredTraceNextAudit.lean:328:32: error: invalid `grind` theorem, failed to find a usable pattern using different modifiers
+'AxiomFiniteNeutralSourceTyping.preferredTrace_abs_bounds_try038' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoPreferredTraceNextAudit.lean:335:2: error: `simp` made no progress
+'AxiomFiniteNeutralSourceTyping.preferredTrace_abs_bounds_try039' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoPreferredTraceNextAudit.lean:342:35: error: invalid `grind` theorem, failed to find a usable pattern using different modifiers
+'AxiomFiniteNeutralSourceTyping.preferredTrace_abs_bounds_try040' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoPreferredTraceNextAudit.lean:349:2: error: `simp` made no progress
+'AxiomFiniteNeutralSourceTyping.preferredTrace_abs_bounds_try041' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoPreferredTraceNextAudit.lean:356:35: error: invalid `grind` theorem, failed to find a usable pattern using different modifiers
+'AxiomFiniteNeutralSourceTyping.preferredTrace_abs_bounds_try042' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoPreferredTraceNextAudit.lean:363:2: error: `simp` made no progress
+'AxiomFiniteNeutralSourceTyping.preferredTrace_abs_bounds_try043' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoPreferredTraceNextAudit.lean:370:35: error: invalid `grind` theorem, failed to find a usable pattern using different modifiers
+'AxiomFiniteNeutralSourceTyping.preferredTrace_abs_bounds_try044' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoPreferredTraceNextAudit.lean:377:2: error: `simp` made no progress
+'AxiomFiniteNeutralSourceTyping.preferredTrace_abs_bounds_try045' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoPreferredTraceNextAudit.lean:384:9: error: invalid `grind` theorem, failed to find a usable pattern using different modifiers
+'AxiomFiniteNeutralSourceTyping.preferredTrace_abs_bounds_try046' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoPreferredTraceNextAudit.lean:391:2: error: `simp` made no progress
+'AxiomFiniteNeutralSourceTyping.preferredTrace_abs_bounds_try047' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoPreferredTraceNextAudit.lean:398:9: error: invalid `grind` theorem, failed to find a usable pattern using different modifiers
+'AxiomFiniteNeutralSourceTyping.preferredTrace_abs_bounds_try048' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoPreferredTraceNextAudit.lean:405:2: error: `simp` made no progress
+'AxiomFiniteNeutralSourceTyping.preferredTrace_abs_bounds_try049' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoPreferredTraceNextAudit.lean:412:9: error: invalid `grind` theorem, failed to find a usable pattern using different modifiers
+'AxiomFiniteNeutralSourceTyping.preferredTrace_abs_bounds_try050' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoPreferredTraceNextAudit.lean:419:2: error: `simp` made no progress
+'AxiomFiniteNeutralSourceTyping.preferredTrace_abs_bounds_try051' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoPreferredTraceNextAudit.lean:426:2: error: `grind` has failed, use `+verbose` to obtain diagnostic information
+'AxiomFiniteNeutralSourceTyping.preferredTrace_abs_bounds_try052' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoPreferredTraceNextAudit.lean:432:225: error: unsolved goals
+k : Fin 3 → ℕ
+t : ℕ
+x : FiniteOrigin k t
+d e : FiniteDirection
+hde : d ≠ e
+u : Config k t
+⊢ -1 ≤ (↑(finitePlaquetteHolonomy k t u x d e hde)).trace.re / 2 ∧
+    (↑(finitePlaquetteHolonomy k t u x d e hde)).trace.re / 2 ≤ 1
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoPreferredTraceNextAudit.lean:433:47: warning: This simp argument is unused:
+  su2_trace_defect_bounded
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [preferredTrace, finitePlaquetteDefect]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'AxiomFiniteNeutralSourceTyping.preferredTrace_abs_bounds_try053' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoPreferredTraceNextAudit.lean:440:48: error: invalid `grind` theorem, failed to find a usable pattern using different modifiers
+'AxiomFiniteNeutralSourceTyping.preferredTrace_abs_bounds_try054' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoPreferredTraceNextAudit.lean:446:225: error: unsolved goals
+k : Fin 3 → ℕ
+t : ℕ
+x : FiniteOrigin k t
+d e : FiniteDirection
+hde : d ≠ e
+u : Config k t
+⊢ -1 ≤ (↑(finitePlaquetteHolonomy k t u x d e hde)).trace.re / 2 ∧
+    (↑(finitePlaquetteHolonomy k t u x d e hde)).trace.re / 2 ≤ 1
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoPreferredTraceNextAudit.lean:447:47: warning: This simp argument is unused:
+  And.intro
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [preferredTrace, finitePlaquetteDefect]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'AxiomFiniteNeutralSourceTyping.preferredTrace_abs_bounds_try055' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoPreferredTraceNextAudit.lean:454:48: error: invalid `grind` theorem, failed to find a usable pattern using different modifiers
+'AxiomFiniteNeutralSourceTyping.preferredTrace_abs_bounds_try056' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoPreferredTraceNextAudit.lean:460:225: error: unsolved goals
+k : Fin 3 → ℕ
+t : ℕ
+x : FiniteOrigin k t
+d e : FiniteDirection
+hde : d ≠ e
+u : Config k t
+⊢ -1 ≤ (↑(finitePlaquetteHolonomy k t u x d e hde)).trace.re / 2 ∧
+    (↑(finitePlaquetteHolonomy k t u x d e hde)).trace.re / 2 ≤ 1
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoPreferredTraceNextAudit.lean:461:47: warning: This simp argument is unused:
+  And.left
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [preferredTrace, finitePlaquetteDefect]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'AxiomFiniteNeutralSourceTyping.preferredTrace_abs_bounds_try057' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoPreferredTraceNextAudit.lean:468:48: error: invalid `grind` theorem, failed to find a usable pattern using different modifiers
+'AxiomFiniteNeutralSourceTyping.preferredTrace_abs_bounds_try058' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoPreferredTraceNextAudit.lean:474:225: error: unsolved goals
+k : Fin 3 → ℕ
+t : ℕ
+x : FiniteOrigin k t
+d e : FiniteDirection
+hde : d ≠ e
+u : Config k t
+⊢ -1 ≤ (↑(finitePlaquetteHolonomy k t u x d e hde)).trace.re / 2 ∧
+    (↑(finitePlaquetteHolonomy k t u x d e hde)).trace.re / 2 ≤ 1
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoPreferredTraceNextAudit.lean:475:47: warning: This simp argument is unused:
+  And.right
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [preferredTrace, finitePlaquetteDefect]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'AxiomFiniteNeutralSourceTyping.preferredTrace_abs_bounds_try059' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoPreferredTraceNextAudit.lean:482:51: error: invalid `grind` theorem, failed to find a usable pattern using different modifiers
+'AxiomFiniteNeutralSourceTyping.preferredTrace_abs_bounds_try060' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoPreferredTraceNextAudit.lean:488:225: error: unsolved goals
+k : Fin 3 → ℕ
+t : ℕ
+x : FiniteOrigin k t
+d e : FiniteDirection
+hde : d ≠ e
+u : Config k t
+⊢ finitePlaquetteDefect k t u x d e hde ≤ 1 + 1 ∧ 0 ≤ finitePlaquetteDefect k t u x d e hde
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoPreferredTraceNextAudit.lean:489:24: warning: This simp argument is unused:
+  su2_trace_defect_bounded
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [preferredTrace, And.intro]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoPreferredTraceNextAudit.lean:489:50: warning: This simp argument is unused:
+  And.intro
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [preferredTrace, su2_trace_defect_bounded]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'AxiomFiniteNeutralSourceTyping.preferredTrace_abs_bounds_try061' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoPreferredTraceNextAudit.lean:496:51: error: invalid `grind` theorem, failed to find a usable pattern using different modifiers
+'AxiomFiniteNeutralSourceTyping.preferredTrace_abs_bounds_try062' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoPreferredTraceNextAudit.lean:502:225: error: unsolved goals
+k : Fin 3 → ℕ
+t : ℕ
+x : FiniteOrigin k t
+d e : FiniteDirection
+hde : d ≠ e
+u : Config k t
+⊢ finitePlaquetteDefect k t u x d e hde ≤ 1 + 1 ∧ 0 ≤ finitePlaquetteDefect k t u x d e hde
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoPreferredTraceNextAudit.lean:503:24: warning: This simp argument is unused:
+  su2_trace_defect_bounded
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [preferredTrace, And.left]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoPreferredTraceNextAudit.lean:503:50: warning: This simp argument is unused:
+  And.left
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [preferredTrace, su2_trace_defect_bounded]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'AxiomFiniteNeutralSourceTyping.preferredTrace_abs_bounds_try063' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoPreferredTraceNextAudit.lean:510:51: error: invalid `grind` theorem, failed to find a usable pattern using different modifiers
+'AxiomFiniteNeutralSourceTyping.preferredTrace_abs_bounds_try064' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoPreferredTraceNextAudit.lean:516:225: error: unsolved goals
+k : Fin 3 → ℕ
+t : ℕ
+x : FiniteOrigin k t
+d e : FiniteDirection
+hde : d ≠ e
+u : Config k t
+⊢ finitePlaquetteDefect k t u x d e hde ≤ 1 + 1 ∧ 0 ≤ finitePlaquetteDefect k t u x d e hde
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoPreferredTraceNextAudit.lean:517:24: warning: This simp argument is unused:
+  su2_trace_defect_bounded
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [preferredTrace, And.right]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoPreferredTraceNextAudit.lean:517:50: warning: This simp argument is unused:
+  And.right
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [preferredTrace, su2_trace_defect_bounded]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'AxiomFiniteNeutralSourceTyping.preferredTrace_abs_bounds_try065' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoPreferredTraceNextAudit.lean:524:25: error: invalid `grind` theorem, failed to find a usable pattern using different modifiers
+'AxiomFiniteNeutralSourceTyping.preferredTrace_abs_bounds_try066' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoPreferredTraceNextAudit.lean:530:225: error: unsolved goals
+k : Fin 3 → ℕ
+t : ℕ
+x : FiniteOrigin k t
+d e : FiniteDirection
+hde : d ≠ e
+u : Config k t
+⊢ finitePlaquetteDefect k t u x d e hde ≤ 1 + 1 ∧ 0 ≤ finitePlaquetteDefect k t u x d e hde
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoPreferredTraceNextAudit.lean:531:24: warning: This simp argument is unused:
+  And.intro
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [preferredTrace, And.left]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoPreferredTraceNextAudit.lean:531:35: warning: This simp argument is unused:
+  And.left
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [preferredTrace, And.intro]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'AxiomFiniteNeutralSourceTyping.preferredTrace_abs_bounds_try067' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoPreferredTraceNextAudit.lean:538:25: error: invalid `grind` theorem, failed to find a usable pattern using different modifiers
+'AxiomFiniteNeutralSourceTyping.preferredTrace_abs_bounds_try068' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoPreferredTraceNextAudit.lean:544:225: error: unsolved goals
+k : Fin 3 → ℕ
+t : ℕ
+x : FiniteOrigin k t
+d e : FiniteDirection
+hde : d ≠ e
+u : Config k t
+⊢ finitePlaquetteDefect k t u x d e hde ≤ 1 + 1 ∧ 0 ≤ finitePlaquetteDefect k t u x d e hde
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoPreferredTraceNextAudit.lean:545:24: warning: This simp argument is unused:
+  And.intro
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [preferredTrace, And.right]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoPreferredTraceNextAudit.lean:545:35: warning: This simp argument is unused:
+  And.right
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [preferredTrace, And.intro]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'AxiomFiniteNeutralSourceTyping.preferredTrace_abs_bounds_try069' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoPreferredTraceNextAudit.lean:552:25: error: invalid `grind` theorem, failed to find a usable pattern using different modifiers
+'AxiomFiniteNeutralSourceTyping.preferredTrace_abs_bounds_try070' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoPreferredTraceNextAudit.lean:558:225: error: unsolved goals
+k : Fin 3 → ℕ
+t : ℕ
+x : FiniteOrigin k t
+d e : FiniteDirection
+hde : d ≠ e
+u : Config k t
+⊢ finitePlaquetteDefect k t u x d e hde ≤ 1 + 1 ∧ 0 ≤ finitePlaquetteDefect k t u x d e hde
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoPreferredTraceNextAudit.lean:559:24: warning: This simp argument is unused:
+  And.left
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [preferredTrace, And.right]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoPreferredTraceNextAudit.lean:559:34: warning: This simp argument is unused:
+  And.right
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [preferredTrace, And.left]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'AxiomFiniteNeutralSourceTyping.preferredTrace_abs_bounds_try071' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoPreferredTraceNextAudit.lean:566:58: error: invalid `grind` theorem, failed to find a usable pattern using different modifiers
+'AxiomFiniteNeutralSourceTyping.preferredTrace_abs_bounds_try072' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoPreferredTraceNextAudit.lean:573:2: error: `simp` made no progress
+'AxiomFiniteNeutralSourceTyping.preferredTrace_abs_bounds_try073' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoPreferredTraceNextAudit.lean:580:58: error: invalid `grind` theorem, failed to find a usable pattern using different modifiers
+'AxiomFiniteNeutralSourceTyping.preferredTrace_abs_bounds_try074' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoPreferredTraceNextAudit.lean:587:2: error: `simp` made no progress
+'AxiomFiniteNeutralSourceTyping.preferredTrace_abs_bounds_try075' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoPreferredTraceNextAudit.lean:594:58: error: invalid `grind` theorem, failed to find a usable pattern using different modifiers
+'AxiomFiniteNeutralSourceTyping.preferredTrace_abs_bounds_try076' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoPreferredTraceNextAudit.lean:601:2: error: `simp` made no progress
+'AxiomFiniteNeutralSourceTyping.preferredTrace_abs_bounds_try077' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoPreferredTraceNextAudit.lean:608:32: error: invalid `grind` theorem, failed to find a usable pattern using different modifiers
+'AxiomFiniteNeutralSourceTyping.preferredTrace_abs_bounds_try078' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoPreferredTraceNextAudit.lean:615:2: error: `simp` made no progress
+'AxiomFiniteNeutralSourceTyping.preferredTrace_abs_bounds_try079' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoPreferredTraceNextAudit.lean:622:32: error: invalid `grind` theorem, failed to find a usable pattern using different modifiers
+'AxiomFiniteNeutralSourceTyping.preferredTrace_abs_bounds_try080' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoPreferredTraceNextAudit.lean:629:2: error: `simp` made no progress
+'AxiomFiniteNeutralSourceTyping.preferredTrace_abs_bounds_try081' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoPreferredTraceNextAudit.lean:636:32: error: invalid `grind` theorem, failed to find a usable pattern using different modifiers
+'AxiomFiniteNeutralSourceTyping.preferredTrace_abs_bounds_try082' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoPreferredTraceNextAudit.lean:643:2: error: `simp` made no progress
+'AxiomFiniteNeutralSourceTyping.preferredTrace_abs_bounds_try083' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoPreferredTraceNextAudit.lean:650:35: error: invalid `grind` theorem, failed to find a usable pattern using different modifiers
+'AxiomFiniteNeutralSourceTyping.preferredTrace_abs_bounds_try084' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoPreferredTraceNextAudit.lean:657:2: error: `simp` made no progress
+'AxiomFiniteNeutralSourceTyping.preferredTrace_abs_bounds_try085' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoPreferredTraceNextAudit.lean:664:35: error: invalid `grind` theorem, failed to find a usable pattern using different modifiers
+'AxiomFiniteNeutralSourceTyping.preferredTrace_abs_bounds_try086' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoPreferredTraceNextAudit.lean:671:2: error: `simp` made no progress
+'AxiomFiniteNeutralSourceTyping.preferredTrace_abs_bounds_try087' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoPreferredTraceNextAudit.lean:678:35: error: invalid `grind` theorem, failed to find a usable pattern using different modifiers
+'AxiomFiniteNeutralSourceTyping.preferredTrace_abs_bounds_try088' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoPreferredTraceNextAudit.lean:685:2: error: `simp` made no progress
+'AxiomFiniteNeutralSourceTyping.preferredTrace_abs_bounds_try089' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoPreferredTraceNextAudit.lean:692:9: error: invalid `grind` theorem, failed to find a usable pattern using different modifiers
+'AxiomFiniteNeutralSourceTyping.preferredTrace_abs_bounds_try090' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoPreferredTraceNextAudit.lean:699:2: error: `simp` made no progress
+'AxiomFiniteNeutralSourceTyping.preferredTrace_abs_bounds_try091' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoPreferredTraceNextAudit.lean:706:74: error: invalid `grind` theorem, failed to find a usable pattern using different modifiers
+'AxiomFiniteNeutralSourceTyping.preferredTrace_abs_bounds_try092' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoPreferredTraceNextAudit.lean:712:225: error: unsolved goals
+k : Fin 3 → ℕ
+t : ℕ
+x : FiniteOrigin k t
+d e : FiniteDirection
+hde : d ≠ e
+u : Config k t
+⊢ -1 ≤ (↑(finitePlaquetteHolonomy k t u x d e hde)).trace.re / 2 ∧
+    (↑(finitePlaquetteHolonomy k t u x d e hde)).trace.re / 2 ≤ 1
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoPreferredTraceNextAudit.lean:713:47: warning: This simp argument is unused:
+  su2_trace_defect_bounded
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [preferredTrace, finitePlaquetteDefect, And.intro]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoPreferredTraceNextAudit.lean:713:73: warning: This simp argument is unused:
+  And.intro
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [preferredTrace, finitePlaquetteDefect, su2_trace_defect_bounded]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'AxiomFiniteNeutralSourceTyping.preferredTrace_abs_bounds_try093' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoPreferredTraceNextAudit.lean:720:74: error: invalid `grind` theorem, failed to find a usable pattern using different modifiers
+'AxiomFiniteNeutralSourceTyping.preferredTrace_abs_bounds_try094' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoPreferredTraceNextAudit.lean:726:225: error: unsolved goals
+k : Fin 3 → ℕ
+t : ℕ
+x : FiniteOrigin k t
+d e : FiniteDirection
+hde : d ≠ e
+u : Config k t
+⊢ -1 ≤ (↑(finitePlaquetteHolonomy k t u x d e hde)).trace.re / 2 ∧
+    (↑(finitePlaquetteHolonomy k t u x d e hde)).trace.re / 2 ≤ 1
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoPreferredTraceNextAudit.lean:727:47: warning: This simp argument is unused:
+  su2_trace_defect_bounded
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [preferredTrace, finitePlaquetteDefect, And.left]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoPreferredTraceNextAudit.lean:727:73: warning: This simp argument is unused:
+  And.left
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [preferredTrace, finitePlaquetteDefect, su2_trace_defect_bounded]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'AxiomFiniteNeutralSourceTyping.preferredTrace_abs_bounds_try095' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoPreferredTraceNextAudit.lean:734:74: error: invalid `grind` theorem, failed to find a usable pattern using different modifiers
+'AxiomFiniteNeutralSourceTyping.preferredTrace_abs_bounds_try096' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoPreferredTraceNextAudit.lean:740:225: error: unsolved goals
+k : Fin 3 → ℕ
+t : ℕ
+x : FiniteOrigin k t
+d e : FiniteDirection
+hde : d ≠ e
+u : Config k t
+⊢ -1 ≤ (↑(finitePlaquetteHolonomy k t u x d e hde)).trace.re / 2 ∧
+    (↑(finitePlaquetteHolonomy k t u x d e hde)).trace.re / 2 ≤ 1
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoPreferredTraceNextAudit.lean:741:47: warning: This simp argument is unused:
+  su2_trace_defect_bounded
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [preferredTrace, finitePlaquetteDefect, And.right]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoPreferredTraceNextAudit.lean:741:73: warning: This simp argument is unused:
+  And.right
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [preferredTrace, finitePlaquetteDefect, su2_trace_defect_bounded]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'AxiomFiniteNeutralSourceTyping.preferredTrace_abs_bounds_try097' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoPreferredTraceNextAudit.lean:748:48: error: invalid `grind` theorem, failed to find a usable pattern using different modifiers
+'AxiomFiniteNeutralSourceTyping.preferredTrace_abs_bounds_try098' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoPreferredTraceNextAudit.lean:754:225: error: unsolved goals
+k : Fin 3 → ℕ
+t : ℕ
+x : FiniteOrigin k t
+d e : FiniteDirection
+hde : d ≠ e
+u : Config k t
+⊢ -1 ≤ (↑(finitePlaquetteHolonomy k t u x d e hde)).trace.re / 2 ∧
+    (↑(finitePlaquetteHolonomy k t u x d e hde)).trace.re / 2 ≤ 1
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoPreferredTraceNextAudit.lean:755:47: warning: This simp argument is unused:
+  And.intro
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [preferredTrace, finitePlaquetteDefect, And.left]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoPreferredTraceNextAudit.lean:755:58: warning: This simp argument is unused:
+  And.left
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [preferredTrace, finitePlaquetteDefect, And.intro]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'AxiomFiniteNeutralSourceTyping.preferredTrace_abs_bounds_try099' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoPreferredTraceNextAudit.lean:762:48: error: invalid `grind` theorem, failed to find a usable pattern using different modifiers
+cumulative profiling times:
+	attribute application 2.18ms
+	build module discriminator tree 1.38ms
+	compilation (IR) 7.85ms
+	compilation (LCNF base) 136ms
+	compilation (LCNF impure) 23.5ms
+	compilation (LCNF mono) 48.3ms
+	congr simp thm 32.3ms
+	declTypeLinter 35.8ms
+	do element elaborator 66.2ms
+	elaboration 17.9s
+	fix level params 1.62ms
+	grind 111ms
+	grind ac 0.0364ms
+	grind cutsat 0.554ms
+	grind ematch 3.51ms
+	grind linarith 0.312ms
+	grind mark subsingleton 4.56ms
+	grind ring 0.376ms
+	grind simp 19.5ms
+	instantiate metavars 0.669ms
+	interpretation 15.8ms
+	lazy discriminator import initialization 10.5s
+	lazy discriminator local search 0.127ms
+	let-to-have transformation 0.681ms
+	librarySearch 3.18s
+	linting 197ms
+	module linting 12.1ms
+	parsing 43ms
+	process pre-definitions 29.4ms
+	share common exprs 10.2ms
+	simp 943ms
+	stateful linting 4.92ms
+	sym canon 15.8ms
+	sym typeclass inference 113ms
+	tactic execution 1.82s
+	tacticAnalysis 6.08ms
+	type checking 82.1ms
+	typeclass inference 400ms
+real 30.86
+user 12.96
+sys 3.98

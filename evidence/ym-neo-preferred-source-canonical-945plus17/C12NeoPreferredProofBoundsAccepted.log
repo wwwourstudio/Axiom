@@ -1,0 +1,81 @@
+NATIVE_FN_BEGIN
+fun [MeasureTheory.IsProbabilityMeasure (AxiomFiniteNeutralSourceTyping.mu k t β)] =>
+  Continuous.integrable_of_hasCompactSupport
+    (AxiomFiniteNeutralSourceTyping.preferredTraceExp_continuous k t x d e hde h)
+    (HasCompactSupport.of_compactSpace fun (u : AxiomFiniteNeutralSourceTyping.Config k t) =>
+      Real.exp (h * AxiomFiniteNeutralSourceTyping.preferredTrace k t x d e hde u))
+NATIVE_FN_END
+NATIVE_ARG_BEGIN
+AxiomFiniteNeutralSourceTyping.finiteMu_probability k t β hβ
+NATIVE_ARG_END
+'AxiomFiniteNeutralSourceTyping.finiteSigmaValid_sourceComplement' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+theorem AxiomFiniteNeutralSourceTyping.finiteSigmaValid_sourceComplement : ∀ (k : Fin 3 → ℕ) (t : ℕ) (β : ℝ),
+  0 ≤ β →
+    ∀ (x : FiniteOrigin k t) (d : FiniteDirection), finiteSigmaValid k t β (rawSigma k t (sourceComplement k t x d)) :=
+fun (k : Fin 3 → ℕ) (t : ℕ) (β : ℝ) (hβ : 0 ≤ β) (x : FiniteOrigin k t) (d : FiniteDirection) =>
+  finiteSigmaValid_rawSigma k t β hβ (sourceComplement k t x d)
+'AxiomFiniteNeutralSourceTyping.preferredTrace_defect_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomFiniteNeutralSourceTyping.preferredTrace_abs_bounds_of_defect_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AxiomFiniteNeutralSourceTyping.preferredTrace_abs_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomFiniteNeutralSourceTyping.preferredTrace_abs_le_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+theorem AxiomFiniteNeutralSourceTyping.preferredTrace_defect_bounds : ∀ (k : Fin 3 → ℕ) (t : ℕ)
+  (x : MassGapArchive.ConstructedDomain.FiniteOrigin k t) (d e : MassGapArchive.ConstructedDomain.FiniteDirection)
+  (hde : d ≠ e) (u : AxiomFiniteNeutralSourceTyping.Config k t),
+  0 ≤ MassGapArchive.ConstructedDomain.finitePlaquetteDefect k t u x d e hde ∧
+    MassGapArchive.ConstructedDomain.finitePlaquetteDefect k t u x d e hde ≤ 2 :=
+fun (k : Fin 3 → ℕ) (t : ℕ) (x : MassGapArchive.ConstructedDomain.FiniteOrigin k t)
+    (d e : MassGapArchive.ConstructedDomain.FiniteDirection) (hde : d ≠ e)
+    (u : AxiomFiniteNeutralSourceTyping.Config k t) =>
+  AxiomWilsonStationaryCandidate.su2_trace_defect_bounded
+    (MassGapArchive.ConstructedDomain.finitePlaquetteHolonomy k t u x d e hde)
+theorem AxiomFiniteNeutralSourceTyping.preferredTrace_abs_bounds : ∀ (k : Fin 3 → ℕ) (t : ℕ)
+  (x : MassGapArchive.ConstructedDomain.FiniteOrigin k t) (d e : MassGapArchive.ConstructedDomain.FiniteDirection)
+  (hde : d ≠ e) (u : AxiomFiniteNeutralSourceTyping.Config k t),
+  -1 ≤ AxiomFiniteNeutralSourceTyping.preferredTrace k t x d e hde u ∧
+    AxiomFiniteNeutralSourceTyping.preferredTrace k t x d e hde u ≤ 1 :=
+fun (k : Fin 3 → ℕ) (t : ℕ) (x : MassGapArchive.ConstructedDomain.FiniteOrigin k t)
+    (d e : MassGapArchive.ConstructedDomain.FiniteDirection) (hde : d ≠ e)
+    (u : AxiomFiniteNeutralSourceTyping.Config k t) =>
+  AxiomFiniteNeutralSourceTyping.preferredTrace_abs_bounds_of_defect_bounds k t x d e hde u
+    (AxiomFiniteNeutralSourceTyping.preferredTrace_defect_bounds k t x d e hde u)
+theorem AxiomFiniteNeutralSourceTyping.preferredTrace_abs_le_one : ∀ (k : Fin 3 → ℕ) (t : ℕ)
+  (x : MassGapArchive.ConstructedDomain.FiniteOrigin k t) (d e : MassGapArchive.ConstructedDomain.FiniteDirection)
+  (hde : d ≠ e) (u : AxiomFiniteNeutralSourceTyping.Config k t),
+  |AxiomFiniteNeutralSourceTyping.preferredTrace k t x d e hde u| ≤ 1 :=
+fun (k : Fin 3 → ℕ) (t : ℕ) (x : MassGapArchive.ConstructedDomain.FiniteOrigin k t)
+    (d e : MassGapArchive.ConstructedDomain.FiniteDirection) (hde : d ≠ e)
+    (u : AxiomFiniteNeutralSourceTyping.Config k t) =>
+  abs_le.mpr (AxiomFiniteNeutralSourceTyping.preferredTrace_abs_bounds k t x d e hde u)
+cumulative profiling times:
+	attribute application 0.0335ms
+	congr simp thm 0.166ms
+	declTypeLinter 0.761ms
+	elaboration 78.8ms
+	fix level params 0.0345ms
+	grind 9.82ms
+	grind ac 0.004ms
+	grind cutsat 0.0717ms
+	grind ematch 0.159ms
+	grind linarith 0.698ms
+	grind mark subsingleton 0.945ms
+	grind ring 0.0552ms
+	grind simp 2.45ms
+	instantiate metavars 0.163ms
+	interpretation 0.0527ms
+	let-to-have transformation 0.0295ms
+	linting 10.6ms
+	parsing 1.76ms
+	process pre-definitions 0.379ms
+	share common exprs 0.176ms
+	simp 0.126ms
+	stateful linting 0.106ms
+	sym canon 1.01ms
+	sym typeclass inference 11.9ms
+	tactic execution 7.79ms
+	tacticAnalysis 1.09ms
+	type checking 16.7ms
+	typeclass inference 3.17ms

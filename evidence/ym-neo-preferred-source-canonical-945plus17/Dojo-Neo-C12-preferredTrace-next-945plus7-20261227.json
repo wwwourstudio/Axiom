@@ -1,0 +1,288 @@
+{
+  "scope": "actual finite preferredTrace next native leaves; no conditional expectation source estimates",
+  "canonicalRoot": "09701f30e6ba1ef71890ffae812f328e5567d2c0",
+  "device": "Device(gpu, 0)",
+  "checkpointModelSHA": "ceb9b50b5e59f14df5a2c7c6c96741db2e0eb4f3c65b4a7fef83a234d5e0be69",
+  "neoHeadsSHA": "d6d49848c573438edfbc6aaf28c2e3c6011b17ad170bfb3416c423596ee7c299",
+  "notes": [
+    {
+      "id": "Continuous.measurable",
+      "verified": true,
+      "decision": "retain",
+      "latent": [
+        0.45313990116119385,
+        0.7279546856880188,
+        0.053495943546295166,
+        0.5463376045227051
+      ]
+    },
+    {
+      "id": "preferredTrace_continuous",
+      "verified": true,
+      "decision": "retain",
+      "latent": [
+        0.45313990116119385,
+        0.7279546856880188,
+        0.053495943546295166,
+        0.5463376045227051
+      ]
+    },
+    {
+      "id": "preferredTrace_measurable",
+      "verified": false,
+      "decision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.03106267750263214,
+        0.528281569480896
+      ]
+    },
+    {
+      "id": "Continuous.mul",
+      "verified": true,
+      "decision": "retain",
+      "latent": [
+        0.45313990116119385,
+        0.7279546856880188,
+        0.053495943546295166,
+        0.5463376045227051
+      ]
+    },
+    {
+      "id": "continuous_const",
+      "verified": true,
+      "decision": "retain",
+      "latent": [
+        0.45313990116119385,
+        0.7279546856880188,
+        0.053495943546295166,
+        0.5463376045227051
+      ]
+    },
+    {
+      "id": "preferredTraceScaled_continuous",
+      "verified": false,
+      "decision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.03106267750263214,
+        0.528281569480896
+      ]
+    },
+    {
+      "id": "preferredTrace",
+      "verified": true,
+      "decision": "retain",
+      "latent": [
+        0.45313990116119385,
+        0.7279546856880188,
+        0.053495943546295166,
+        0.5463376045227051
+      ]
+    },
+    {
+      "id": "finitePlaquetteDefect",
+      "verified": true,
+      "decision": "retain",
+      "latent": [
+        0.45313990116119385,
+        0.7279546856880188,
+        0.053495943546295166,
+        0.5463376045227051
+      ]
+    },
+    {
+      "id": "su2_trace_defect_bounded",
+      "verified": true,
+      "decision": "retain",
+      "latent": [
+        0.45313990116119385,
+        0.7279546856880188,
+        0.053495943546295166,
+        0.5463376045227051
+      ]
+    },
+    {
+      "id": "And.intro",
+      "verified": true,
+      "decision": "retain",
+      "latent": [
+        0.45313990116119385,
+        0.7279546856880188,
+        0.053495943546295166,
+        0.5463376045227051
+      ]
+    },
+    {
+      "id": "And.left",
+      "verified": true,
+      "decision": "retain",
+      "latent": [
+        0.45313990116119385,
+        0.7279546856880188,
+        0.053495943546295166,
+        0.5463376045227051
+      ]
+    },
+    {
+      "id": "And.right",
+      "verified": true,
+      "decision": "retain",
+      "latent": [
+        0.45313990116119385,
+        0.7279546856880188,
+        0.053495943546295166,
+        0.5463376045227051
+      ]
+    },
+    {
+      "id": "preferredTrace_abs_bounds",
+      "verified": false,
+      "decision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.03106267750263214,
+        0.528281569480896
+      ]
+    }
+  ],
+  "actualNeoProposals": [
+    {
+      "id": "preferredTrace_measurable",
+      "goal": "theorem preferredTrace_measurable (k : Fin 3 \u2192 Nat) (t : Nat) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d \u2260 e) : Measurable (preferredTrace k t x d e hde)",
+      "proposal": {
+        "status": "proposal",
+        "tactic": "grind",
+        "verified": false
+      },
+      "rankedSavedActions": [
+        [
+          "grind",
+          4.875987697533612
+        ],
+        [
+          "simp",
+          -1.0785342821437596
+        ],
+        [
+          "rfl",
+          -1.2373760949948438
+        ],
+        [
+          "simp_all; omega",
+          -1.2440194078231275
+        ],
+        [
+          "intros; omega",
+          -1.2463037283515608
+        ],
+        [
+          "decide",
+          -1.4450817564921539
+        ],
+        [
+          "exact?",
+          -1.5807716449333435
+        ]
+      ],
+      "deterministicVerifiedPremises": [
+        "Continuous.measurable",
+        "preferredTrace_continuous"
+      ]
+    },
+    {
+      "id": "preferredTraceScaled_continuous",
+      "goal": "theorem preferredTraceScaled_continuous (k : Fin 3 \u2192 Nat) (t : Nat) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d \u2260 e) (h : \u211d) : Continuous (fun u : Config k t => h * preferredTrace k t x d e hde u)",
+      "proposal": {
+        "status": "proposal",
+        "tactic": "grind",
+        "verified": false
+      },
+      "rankedSavedActions": [
+        [
+          "grind",
+          4.908287286494185
+        ],
+        [
+          "simp",
+          -1.085295854797657
+        ],
+        [
+          "simp_all; omega",
+          -1.1511834393258153
+        ],
+        [
+          "intros; omega",
+          -1.151478320657088
+        ],
+        [
+          "exact?",
+          -1.1531840330740692
+        ],
+        [
+          "rfl",
+          -1.1562672992771326
+        ],
+        [
+          "decide",
+          -1.2957861398691695
+        ]
+      ],
+      "deterministicVerifiedPremises": [
+        "Continuous.mul",
+        "continuous_const",
+        "preferredTrace_continuous"
+      ]
+    },
+    {
+      "id": "preferredTrace_abs_bounds",
+      "goal": "theorem preferredTrace_abs_bounds (k : Fin 3 \u2192 Nat) (t : Nat) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d \u2260 e) (u : Config k t) : -1 \u2264 preferredTrace k t x d e hde u \u2227 preferredTrace k t x d e hde u \u2264 1",
+      "proposal": {
+        "status": "proposal",
+        "tactic": "grind",
+        "verified": false
+      },
+      "rankedSavedActions": [
+        [
+          "grind",
+          4.995832441435453
+        ],
+        [
+          "simp",
+          -1.1006200360342395
+        ],
+        [
+          "exact?",
+          -1.1103367169013787
+        ],
+        [
+          "intros; omega",
+          -1.1479563101701957
+        ],
+        [
+          "simp_all; omega",
+          -1.1486332642266115
+        ],
+        [
+          "rfl",
+          -1.159506161233431
+        ],
+        [
+          "decide",
+          -1.3779113789900381
+        ]
+      ],
+      "deterministicVerifiedPremises": [
+        "preferredTrace",
+        "finitePlaquetteDefect",
+        "su2_trace_defect_bounded",
+        "And.intro",
+        "And.left",
+        "And.right"
+      ]
+    }
+  ]
+}

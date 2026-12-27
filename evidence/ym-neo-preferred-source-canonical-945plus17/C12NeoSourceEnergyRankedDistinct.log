@@ -1,0 +1,1227 @@
+'AxiomFiniteNeutralSourceTyping.preferredTrace_continuous_try000' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoSourceEnergyRankedDistinct.lean:27:25: error: invalid `grind` theorem, failed to find a usable pattern using different modifiers
+'AxiomFiniteNeutralSourceTyping.preferredTrace_continuous_try001' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoSourceEnergyRankedDistinct.lean:34:2: error: `simp` made no progress
+'AxiomFiniteNeutralSourceTyping.preferredTrace_continuous_try002' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoSourceEnergyRankedDistinct.lean:41:2: error: Tactic `rfl` failed: The left-hand side
+  PseudoMetricSpace.toUniformSpace.toTopologicalSpace
+is not definitionally equal to the right-hand side
+  preferredTrace k t x d e hde
+
+k : Fin 3 → ℕ
+t : ℕ
+x : FiniteOrigin k t
+d e : FiniteDirection
+hde : d ≠ e
+⊢ Continuous (preferredTrace k t x d e hde)
+'AxiomFiniteNeutralSourceTyping.preferredTrace_continuous_try003' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoSourceEnergyRankedDistinct.lean:48:10: error: omega could not prove the goal:
+No usable constraints found. You may need to unfold definitions so `omega` can see linear arithmetic facts about `Nat` and `Int`, which may also involve multiplication, division, and modular remainder by constants.
+'AxiomFiniteNeutralSourceTyping.preferredTrace_continuous_try004' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoSourceEnergyRankedDistinct.lean:55:2: error: simp_all made no progress
+'AxiomFiniteNeutralSourceTyping.preferredTrace_continuous_try005' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoSourceEnergyRankedDistinct.lean:62:2: error: Expected type must not contain free variables
+  Continuous (preferredTrace k t x d e hde)
+
+Hint: Use the `+revert` option to automatically clean up and revert free variables
+'AxiomFiniteNeutralSourceTyping.preferredTrace_continuous_try006' does not depend on any axioms
+elaboration took 14s
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoSourceEnergyRankedDistinct.lean:68:0: error: (deterministic) timeout at `whnf`, maximum number of heartbeats (100000) has been reached
+
+Note: Use `set_option maxHeartbeats <num>` to set the limit.
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+lazy discriminator import initialization took 10.9s
+librarySearch took 3.08s
+elaboration took 119ms
+'AxiomFiniteNeutralSourceTyping.preferredTrace_continuous_try007' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+elaboration took 176ms
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoSourceEnergyRankedDistinct.lean:76:2: error: `grind` has failed, use `+verbose` to obtain diagnostic information
+grind took 113ms
+'AxiomFiniteNeutralSourceTyping.preferredTrace_continuous_try008' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoSourceEnergyRankedDistinct.lean:83:2: error: `simp` made no progress
+'AxiomFiniteNeutralSourceTyping.preferredTrace_continuous_try009' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoSourceEnergyRankedDistinct.lean:90:2: error: `grind` has failed, use `+verbose` to obtain diagnostic information
+'AxiomFiniteNeutralSourceTyping.preferredTrace_continuous_try010' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoSourceEnergyRankedDistinct.lean:97:2: error: `simp` made no progress
+'AxiomFiniteNeutralSourceTyping.preferredTrace_continuous_try011' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoSourceEnergyRankedDistinct.lean:104:9: error: invalid `grind` theorem, failed to find a usable pattern using different modifiers
+'AxiomFiniteNeutralSourceTyping.preferredTrace_continuous_try012' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoSourceEnergyRankedDistinct.lean:111:2: error: `simp` made no progress
+'AxiomFiniteNeutralSourceTyping.preferredTrace_continuous_try013' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoSourceEnergyRankedDistinct.lean:118:2: error: `grind` has failed, use `+verbose` to obtain diagnostic information
+'AxiomFiniteNeutralSourceTyping.preferredTrace_continuous_try014' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoSourceEnergyRankedDistinct.lean:125:2: error: `simp` made no progress
+'AxiomFiniteNeutralSourceTyping.preferredTrace_continuous_try015' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoSourceEnergyRankedDistinct.lean:132:9: error: invalid `grind` theorem, failed to find a usable pattern using different modifiers
+'AxiomFiniteNeutralSourceTyping.preferredTrace_continuous_try016' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoSourceEnergyRankedDistinct.lean:139:2: error: `simp` made no progress
+'AxiomFiniteNeutralSourceTyping.preferredTrace_continuous_try017' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoSourceEnergyRankedDistinct.lean:146:25: error: invalid `grind` theorem, failed to find a usable pattern using different modifiers
+'AxiomFiniteNeutralSourceTyping.preferredTrace_continuous_try018' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoSourceEnergyRankedDistinct.lean:153:2: error: `simp` made no progress
+'AxiomFiniteNeutralSourceTyping.preferredTrace_continuous_try019' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoSourceEnergyRankedDistinct.lean:160:2: error: `grind` has failed, use `+verbose` to obtain diagnostic information
+'AxiomFiniteNeutralSourceTyping.preferredTrace_continuous_try020' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoSourceEnergyRankedDistinct.lean:167:2: error: `simp` made no progress
+'AxiomFiniteNeutralSourceTyping.preferredTrace_continuous_try021' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoSourceEnergyRankedDistinct.lean:174:25: error: invalid `grind` theorem, failed to find a usable pattern using different modifiers
+'AxiomFiniteNeutralSourceTyping.preferredTrace_continuous_try022' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoSourceEnergyRankedDistinct.lean:181:2: error: `simp` made no progress
+'AxiomFiniteNeutralSourceTyping.preferredTrace_continuous_try023' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoSourceEnergyRankedDistinct.lean:188:9: error: invalid `grind` theorem, failed to find a usable pattern using different modifiers
+'AxiomFiniteNeutralSourceTyping.preferredTrace_continuous_try024' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoSourceEnergyRankedDistinct.lean:195:2: error: `simp` made no progress
+'AxiomFiniteNeutralSourceTyping.preferredTrace_continuous_try025' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoSourceEnergyRankedDistinct.lean:202:9: error: invalid `grind` theorem, failed to find a usable pattern using different modifiers
+'AxiomFiniteNeutralSourceTyping.preferredTrace_continuous_try026' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoSourceEnergyRankedDistinct.lean:209:2: error: `simp` made no progress
+'AxiomFiniteNeutralSourceTyping.preferredTrace_continuous_try027' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoSourceEnergyRankedDistinct.lean:216:25: error: invalid `grind` theorem, failed to find a usable pattern using different modifiers
+'AxiomFiniteNeutralSourceTyping.preferredTrace_continuous_try028' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoSourceEnergyRankedDistinct.lean:223:2: error: `simp` made no progress
+'AxiomFiniteNeutralSourceTyping.preferredTrace_continuous_try029' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoSourceEnergyRankedDistinct.lean:230:25: error: invalid `grind` theorem, failed to find a usable pattern using different modifiers
+'AxiomFiniteNeutralSourceTyping.preferredTrace_continuous_try030' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoSourceEnergyRankedDistinct.lean:237:2: error: `simp` made no progress
+'AxiomFiniteNeutralSourceTyping.preferredTrace_continuous_try031' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoSourceEnergyRankedDistinct.lean:244:25: error: invalid `grind` theorem, failed to find a usable pattern using different modifiers
+'AxiomFiniteNeutralSourceTyping.preferredTrace_continuous_try032' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoSourceEnergyRankedDistinct.lean:251:2: error: `simp` made no progress
+'AxiomFiniteNeutralSourceTyping.preferredTrace_continuous_try033' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoSourceEnergyRankedDistinct.lean:258:41: error: invalid `grind` theorem, failed to find a usable pattern using different modifiers
+'AxiomFiniteNeutralSourceTyping.preferredTrace_continuous_try034' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoSourceEnergyRankedDistinct.lean:265:2: error: `simp` made no progress
+'AxiomFiniteNeutralSourceTyping.preferredTrace_continuous_try035' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoSourceEnergyRankedDistinct.lean:272:9: error: invalid `grind` theorem, failed to find a usable pattern using different modifiers
+'AxiomFiniteNeutralSourceTyping.preferredTrace_continuous_try036' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoSourceEnergyRankedDistinct.lean:279:2: error: `simp` made no progress
+'AxiomFiniteNeutralSourceTyping.preferredTrace_abs_le_one_try000' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+elaboration took 155ms
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoSourceEnergyRankedDistinct.lean:286:2: error: `grind` has failed, use `+verbose` to obtain diagnostic information
+'AxiomFiniteNeutralSourceTyping.preferredTrace_abs_le_one_try001' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+elaboration took 152ms
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoSourceEnergyRankedDistinct.lean:292:195: error: unsolved goals
+k : Fin 3 → ℕ
+t : ℕ
+x : FiniteOrigin k t
+d e : FiniteDirection
+hde : d ≠ e
+u : Config k t
+⊢ -1 ≤ (↑(finitePlaquetteHolonomy k t u x d e hde)).trace.re / 2 ∧
+    (↑(finitePlaquetteHolonomy k t u x d e hde)).trace.re / 2 ≤ 1
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoSourceEnergyRankedDistinct.lean:293:47: warning: This simp argument is unused:
+  su2_trace_defect_bounded
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [preferredTrace, finitePlaquetteDefect, abs_le]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'AxiomFiniteNeutralSourceTyping.preferredTrace_abs_le_one_try002' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+elaboration took 3.44s
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoSourceEnergyRankedDistinct.lean:300:2: error: (deterministic) timeout at `whnf`, maximum number of heartbeats (100000) has been reached
+
+Note: Use `set_option maxHeartbeats <num>` to set the limit.
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+librarySearch took 3.43s
+'AxiomFiniteNeutralSourceTyping.preferredTrace_abs_le_one_try003' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoSourceEnergyRankedDistinct.lean:307:10: error: omega could not prove the goal:
+No usable constraints found. You may need to unfold definitions so `omega` can see linear arithmetic facts about `Nat` and `Int`, which may also involve multiplication, division, and modular remainder by constants.
+'AxiomFiniteNeutralSourceTyping.preferredTrace_abs_le_one_try004' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoSourceEnergyRankedDistinct.lean:314:2: error: simp_all made no progress
+'AxiomFiniteNeutralSourceTyping.preferredTrace_abs_le_one_try005' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+elaboration took 652ms
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoSourceEnergyRankedDistinct.lean:321:2: error: Tactic `rfl` failed: The left-hand side
+  |preferredTrace k t x d e hde u|
+is not definitionally equal to the right-hand side
+  1
+
+k : Fin 3 → ℕ
+t : ℕ
+x : FiniteOrigin k t
+d e : FiniteDirection
+hde : d ≠ e
+u : Config k t
+⊢ |preferredTrace k t x d e hde u| ≤ 1
+tactic execution of Lean.Parser.Tactic.applyRfl took 648ms
+'AxiomFiniteNeutralSourceTyping.preferredTrace_abs_le_one_try006' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoSourceEnergyRankedDistinct.lean:328:2: error: Expected type must not contain free variables
+  |preferredTrace k t x d e hde u| ≤ 1
+
+Hint: Use the `+revert` option to automatically clean up and revert free variables
+'AxiomFiniteNeutralSourceTyping.preferredTrace_abs_le_one_try007' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoSourceEnergyRankedDistinct.lean:335:2: error: `grind` has failed, use `+verbose` to obtain diagnostic information
+'AxiomFiniteNeutralSourceTyping.preferredTrace_abs_le_one_try008' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoSourceEnergyRankedDistinct.lean:342:2: error: `simp` made no progress
+'AxiomFiniteNeutralSourceTyping.preferredTrace_abs_le_one_try009' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoSourceEnergyRankedDistinct.lean:349:2: error: `grind` has failed, use `+verbose` to obtain diagnostic information
+'AxiomFiniteNeutralSourceTyping.preferredTrace_abs_le_one_try010' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoSourceEnergyRankedDistinct.lean:355:195: error: unsolved goals
+k : Fin 3 → ℕ
+t : ℕ
+x : FiniteOrigin k t
+d e : FiniteDirection
+hde : d ≠ e
+u : Config k t
+⊢ |1 - finitePlaquetteDefect k t u x d e hde| ≤ 1
+'AxiomFiniteNeutralSourceTyping.preferredTrace_abs_le_one_try011' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoSourceEnergyRankedDistinct.lean:363:2: error: `grind` has failed, use `+verbose` to obtain diagnostic information
+'AxiomFiniteNeutralSourceTyping.preferredTrace_abs_le_one_try012' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoSourceEnergyRankedDistinct.lean:370:2: error: `simp` made no progress
+'AxiomFiniteNeutralSourceTyping.preferredTrace_abs_le_one_try013' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoSourceEnergyRankedDistinct.lean:377:2: error: `grind` has failed, use `+verbose` to obtain diagnostic information
+'AxiomFiniteNeutralSourceTyping.preferredTrace_abs_le_one_try014' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoSourceEnergyRankedDistinct.lean:384:2: error: `simp` made no progress
+'AxiomFiniteNeutralSourceTyping.preferredTrace_abs_le_one_try015' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoSourceEnergyRankedDistinct.lean:391:2: error: `grind` has failed, use `+verbose` to obtain diagnostic information
+'AxiomFiniteNeutralSourceTyping.preferredTrace_abs_le_one_try016' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoSourceEnergyRankedDistinct.lean:397:195: error: unsolved goals
+k : Fin 3 → ℕ
+t : ℕ
+x : FiniteOrigin k t
+d e : FiniteDirection
+hde : d ≠ e
+u : Config k t
+⊢ -1 ≤ preferredTrace k t x d e hde u ∧ preferredTrace k t x d e hde u ≤ 1
+'AxiomFiniteNeutralSourceTyping.preferredTrace_abs_le_one_try017' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoSourceEnergyRankedDistinct.lean:405:2: error: `grind` has failed, use `+verbose` to obtain diagnostic information
+'AxiomFiniteNeutralSourceTyping.preferredTrace_abs_le_one_try018' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoSourceEnergyRankedDistinct.lean:411:195: error: unsolved goals
+k : Fin 3 → ℕ
+t : ℕ
+x : FiniteOrigin k t
+d e : FiniteDirection
+hde : d ≠ e
+u : Config k t
+⊢ |(↑(finitePlaquetteHolonomy k t u x d e hde)).trace.re / 2| ≤ 1
+'AxiomFiniteNeutralSourceTyping.preferredTrace_abs_le_one_try019' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoSourceEnergyRankedDistinct.lean:419:2: error: `grind` has failed, use `+verbose` to obtain diagnostic information
+'AxiomFiniteNeutralSourceTyping.preferredTrace_abs_le_one_try020' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoSourceEnergyRankedDistinct.lean:425:195: error: unsolved goals
+k : Fin 3 → ℕ
+t : ℕ
+x : FiniteOrigin k t
+d e : FiniteDirection
+hde : d ≠ e
+u : Config k t
+⊢ |1 - finitePlaquetteDefect k t u x d e hde| ≤ 1
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoSourceEnergyRankedDistinct.lean:426:24: warning: This simp argument is unused:
+  su2_trace_defect_bounded
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [preferredTrace]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'AxiomFiniteNeutralSourceTyping.preferredTrace_abs_le_one_try021' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoSourceEnergyRankedDistinct.lean:433:2: error: `grind` has failed, use `+verbose` to obtain diagnostic information
+'AxiomFiniteNeutralSourceTyping.preferredTrace_abs_le_one_try022' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoSourceEnergyRankedDistinct.lean:439:195: error: unsolved goals
+k : Fin 3 → ℕ
+t : ℕ
+x : FiniteOrigin k t
+d e : FiniteDirection
+hde : d ≠ e
+u : Config k t
+⊢ finitePlaquetteDefect k t u x d e hde ≤ 1 + 1 ∧ 0 ≤ finitePlaquetteDefect k t u x d e hde
+'AxiomFiniteNeutralSourceTyping.preferredTrace_abs_le_one_try023' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoSourceEnergyRankedDistinct.lean:447:2: error: `grind` has failed, use `+verbose` to obtain diagnostic information
+'AxiomFiniteNeutralSourceTyping.preferredTrace_abs_le_one_try024' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoSourceEnergyRankedDistinct.lean:454:2: error: `simp` made no progress
+'AxiomFiniteNeutralSourceTyping.preferredTrace_abs_le_one_try025' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoSourceEnergyRankedDistinct.lean:461:2: error: `grind` has failed, use `+verbose` to obtain diagnostic information
+'AxiomFiniteNeutralSourceTyping.preferredTrace_abs_le_one_try026' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoSourceEnergyRankedDistinct.lean:467:195: error: unsolved goals
+k : Fin 3 → ℕ
+t : ℕ
+x : FiniteOrigin k t
+d e : FiniteDirection
+hde : d ≠ e
+u : Config k t
+⊢ -1 ≤ preferredTrace k t x d e hde u ∧ preferredTrace k t x d e hde u ≤ 1
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoSourceEnergyRankedDistinct.lean:468:8: warning: This simp argument is unused:
+  finitePlaquetteDefect
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [abs_le]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'AxiomFiniteNeutralSourceTyping.preferredTrace_abs_le_one_try027' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoSourceEnergyRankedDistinct.lean:475:2: error: `grind` has failed, use `+verbose` to obtain diagnostic information
+'AxiomFiniteNeutralSourceTyping.preferredTrace_abs_le_one_try028' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoSourceEnergyRankedDistinct.lean:481:195: error: unsolved goals
+k : Fin 3 → ℕ
+t : ℕ
+x : FiniteOrigin k t
+d e : FiniteDirection
+hde : d ≠ e
+u : Config k t
+⊢ -1 ≤ preferredTrace k t x d e hde u ∧ preferredTrace k t x d e hde u ≤ 1
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoSourceEnergyRankedDistinct.lean:482:8: warning: This simp argument is unused:
+  su2_trace_defect_bounded
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [abs_le]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'AxiomFiniteNeutralSourceTyping.preferredTrace_abs_le_one_try029' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoSourceEnergyRankedDistinct.lean:489:2: error: `grind` has failed, use `+verbose` to obtain diagnostic information
+'AxiomFiniteNeutralSourceTyping.preferredTrace_abs_le_one_try030' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoSourceEnergyRankedDistinct.lean:495:195: error: unsolved goals
+k : Fin 3 → ℕ
+t : ℕ
+x : FiniteOrigin k t
+d e : FiniteDirection
+hde : d ≠ e
+u : Config k t
+⊢ |(↑(finitePlaquetteHolonomy k t u x d e hde)).trace.re / 2| ≤ 1
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoSourceEnergyRankedDistinct.lean:496:47: warning: This simp argument is unused:
+  su2_trace_defect_bounded
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [preferredTrace, finitePlaquetteDefect]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'AxiomFiniteNeutralSourceTyping.preferredTrace_abs_le_one_try031' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoSourceEnergyRankedDistinct.lean:503:2: error: `grind` has failed, use `+verbose` to obtain diagnostic information
+'AxiomFiniteNeutralSourceTyping.preferredTrace_abs_le_one_try032' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoSourceEnergyRankedDistinct.lean:509:195: error: unsolved goals
+k : Fin 3 → ℕ
+t : ℕ
+x : FiniteOrigin k t
+d e : FiniteDirection
+hde : d ≠ e
+u : Config k t
+⊢ -1 ≤ (↑(finitePlaquetteHolonomy k t u x d e hde)).trace.re / 2 ∧
+    (↑(finitePlaquetteHolonomy k t u x d e hde)).trace.re / 2 ≤ 1
+'AxiomFiniteNeutralSourceTyping.preferredTrace_abs_le_one_try033' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoSourceEnergyRankedDistinct.lean:517:2: error: `grind` has failed, use `+verbose` to obtain diagnostic information
+'AxiomFiniteNeutralSourceTyping.preferredTrace_abs_le_one_try034' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoSourceEnergyRankedDistinct.lean:523:195: error: unsolved goals
+k : Fin 3 → ℕ
+t : ℕ
+x : FiniteOrigin k t
+d e : FiniteDirection
+hde : d ≠ e
+u : Config k t
+⊢ finitePlaquetteDefect k t u x d e hde ≤ 1 + 1 ∧ 0 ≤ finitePlaquetteDefect k t u x d e hde
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoSourceEnergyRankedDistinct.lean:524:24: warning: This simp argument is unused:
+  su2_trace_defect_bounded
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [preferredTrace, abs_le]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'AxiomFiniteNeutralSourceTyping.preferredTrace_abs_le_one_try035' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoSourceEnergyRankedDistinct.lean:531:2: error: `grind` has failed, use `+verbose` to obtain diagnostic information
+'AxiomFiniteNeutralSourceTyping.preferredTrace_abs_le_one_try036' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoSourceEnergyRankedDistinct.lean:537:195: error: unsolved goals
+k : Fin 3 → ℕ
+t : ℕ
+x : FiniteOrigin k t
+d e : FiniteDirection
+hde : d ≠ e
+u : Config k t
+⊢ -1 ≤ preferredTrace k t x d e hde u ∧ preferredTrace k t x d e hde u ≤ 1
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoSourceEnergyRankedDistinct.lean:538:8: warning: This simp argument is unused:
+  finitePlaquetteDefect
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [su2_trace_defect_bounded, abs_le]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoSourceEnergyRankedDistinct.lean:538:31: warning: This simp argument is unused:
+  su2_trace_defect_bounded
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [finitePlaquetteDefect, abs_le]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'AxiomFiniteNeutralSourceTyping.componentEnergy_continuous_try000' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoSourceEnergyRankedDistinct.lean:545:26: error: invalid `grind` theorem, failed to find a usable pattern using different modifiers
+'AxiomFiniteNeutralSourceTyping.componentEnergy_continuous_try001' does not depend on any axioms
+elaboration took 3.25s
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoSourceEnergyRankedDistinct.lean:551:0: error: (deterministic) timeout at `whnf`, maximum number of heartbeats (100000) has been reached
+
+Note: Use `set_option maxHeartbeats <num>` to set the limit.
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+librarySearch took 3.25s
+'AxiomFiniteNeutralSourceTyping.componentEnergy_continuous_try002' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoSourceEnergyRankedDistinct.lean:559:2: error: `simp` made no progress
+'AxiomFiniteNeutralSourceTyping.componentEnergy_continuous_try003' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoSourceEnergyRankedDistinct.lean:566:2: error: simp_all made no progress
+'AxiomFiniteNeutralSourceTyping.componentEnergy_continuous_try004' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoSourceEnergyRankedDistinct.lean:573:10: error: omega could not prove the goal:
+No usable constraints found. You may need to unfold definitions so `omega` can see linear arithmetic facts about `Nat` and `Int`, which may also involve multiplication, division, and modular remainder by constants.
+'AxiomFiniteNeutralSourceTyping.componentEnergy_continuous_try005' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoSourceEnergyRankedDistinct.lean:580:2: error: Tactic `rfl` failed: The left-hand side
+  PseudoMetricSpace.toUniformSpace.toTopologicalSpace
+is not definitionally equal to the right-hand side
+  componentEnergy k t m
+
+k : Fin 3 → ℕ
+t : ℕ
+m : Masks k t
+⊢ Continuous (componentEnergy k t m)
+'AxiomFiniteNeutralSourceTyping.componentEnergy_continuous_try006' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoSourceEnergyRankedDistinct.lean:587:2: error: Expected type must not contain free variables
+  Continuous (componentEnergy k t m)
+
+Hint: Use the `+revert` option to automatically clean up and revert free variables
+'AxiomFiniteNeutralSourceTyping.componentEnergy_continuous_try007' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoSourceEnergyRankedDistinct.lean:594:2: error: `grind` has failed, use `+verbose` to obtain diagnostic information
+'AxiomFiniteNeutralSourceTyping.componentEnergy_continuous_try008' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoSourceEnergyRankedDistinct.lean:601:2: error: `simp` made no progress
+'AxiomFiniteNeutralSourceTyping.componentEnergy_continuous_try009' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoSourceEnergyRankedDistinct.lean:608:2: error: `grind` has failed, use `+verbose` to obtain diagnostic information
+'AxiomFiniteNeutralSourceTyping.componentEnergy_continuous_try010' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoSourceEnergyRankedDistinct.lean:615:2: error: `simp` made no progress
+'AxiomFiniteNeutralSourceTyping.componentEnergy_continuous_try011' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoSourceEnergyRankedDistinct.lean:622:9: error: invalid `grind` theorem, failed to find a usable pattern using different modifiers
+'AxiomFiniteNeutralSourceTyping.componentEnergy_continuous_try012' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoSourceEnergyRankedDistinct.lean:629:2: error: `simp` made no progress
+'AxiomFiniteNeutralSourceTyping.componentEnergy_continuous_try013' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoSourceEnergyRankedDistinct.lean:636:9: error: invalid `grind` theorem, failed to find a usable pattern using different modifiers
+'AxiomFiniteNeutralSourceTyping.componentEnergy_continuous_try014' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoSourceEnergyRankedDistinct.lean:643:2: error: `simp` made no progress
+'AxiomFiniteNeutralSourceTyping.componentEnergy_continuous_try015' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoSourceEnergyRankedDistinct.lean:650:2: error: `grind` has failed, use `+verbose` to obtain diagnostic information
+'AxiomFiniteNeutralSourceTyping.componentEnergy_continuous_try016' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoSourceEnergyRankedDistinct.lean:657:2: error: `simp` made no progress
+'AxiomFiniteNeutralSourceTyping.componentEnergy_continuous_try017' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoSourceEnergyRankedDistinct.lean:664:9: error: invalid `grind` theorem, failed to find a usable pattern using different modifiers
+'AxiomFiniteNeutralSourceTyping.componentEnergy_continuous_try018' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoSourceEnergyRankedDistinct.lean:671:2: error: `simp` made no progress
+'AxiomFiniteNeutralSourceTyping.componentEnergy_continuous_try019' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoSourceEnergyRankedDistinct.lean:678:26: error: invalid `grind` theorem, failed to find a usable pattern using different modifiers
+'AxiomFiniteNeutralSourceTyping.componentEnergy_continuous_try020' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoSourceEnergyRankedDistinct.lean:685:2: error: `simp` made no progress
+'AxiomFiniteNeutralSourceTyping.componentEnergy_continuous_try021' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoSourceEnergyRankedDistinct.lean:692:26: error: invalid `grind` theorem, failed to find a usable pattern using different modifiers
+'AxiomFiniteNeutralSourceTyping.componentEnergy_continuous_try022' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoSourceEnergyRankedDistinct.lean:699:2: error: `simp` made no progress
+'AxiomFiniteNeutralSourceTyping.componentEnergy_continuous_try023' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoSourceEnergyRankedDistinct.lean:706:2: error: `grind` has failed, use `+verbose` to obtain diagnostic information
+'AxiomFiniteNeutralSourceTyping.componentEnergy_continuous_try024' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoSourceEnergyRankedDistinct.lean:713:2: error: `simp` made no progress
+'AxiomFiniteNeutralSourceTyping.componentEnergy_continuous_try025' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoSourceEnergyRankedDistinct.lean:720:26: error: invalid `grind` theorem, failed to find a usable pattern using different modifiers
+'AxiomFiniteNeutralSourceTyping.componentEnergy_continuous_try026' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoSourceEnergyRankedDistinct.lean:727:2: error: `simp` made no progress
+'AxiomFiniteNeutralSourceTyping.componentEnergy_continuous_try027' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoSourceEnergyRankedDistinct.lean:734:9: error: invalid `grind` theorem, failed to find a usable pattern using different modifiers
+'AxiomFiniteNeutralSourceTyping.componentEnergy_continuous_try028' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoSourceEnergyRankedDistinct.lean:741:2: error: `simp` made no progress
+'AxiomFiniteNeutralSourceTyping.componentEnergy_continuous_try029' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoSourceEnergyRankedDistinct.lean:748:9: error: invalid `grind` theorem, failed to find a usable pattern using different modifiers
+'AxiomFiniteNeutralSourceTyping.componentEnergy_continuous_try030' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoSourceEnergyRankedDistinct.lean:755:2: error: `simp` made no progress
+'AxiomFiniteNeutralSourceTyping.componentEnergy_continuous_try031' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoSourceEnergyRankedDistinct.lean:762:9: error: invalid `grind` theorem, failed to find a usable pattern using different modifiers
+'AxiomFiniteNeutralSourceTyping.componentEnergy_continuous_try032' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoSourceEnergyRankedDistinct.lean:769:2: error: `simp` made no progress
+'AxiomFiniteNeutralSourceTyping.componentEnergy_continuous_try033' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoSourceEnergyRankedDistinct.lean:776:9: error: invalid `grind` theorem, failed to find a usable pattern using different modifiers
+'AxiomFiniteNeutralSourceTyping.componentEnergy_continuous_try034' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoSourceEnergyRankedDistinct.lean:783:2: error: `simp` made no progress
+'AxiomFiniteNeutralSourceTyping.componentEnergy_continuous_try035' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoSourceEnergyRankedDistinct.lean:790:9: error: invalid `grind` theorem, failed to find a usable pattern using different modifiers
+'AxiomFiniteNeutralSourceTyping.componentEnergy_continuous_try036' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoSourceEnergyRankedDistinct.lean:797:2: error: `simp` made no progress
+'AxiomFiniteNeutralSourceTyping.componentEnergy_continuous_try037' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoSourceEnergyRankedDistinct.lean:804:25: error: invalid `grind` theorem, failed to find a usable pattern using different modifiers
+'AxiomFiniteNeutralSourceTyping.componentEnergy_continuous_try038' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoSourceEnergyRankedDistinct.lean:811:2: error: `simp` made no progress
+'AxiomFiniteNeutralSourceTyping.componentEnergy_continuous_try039' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoSourceEnergyRankedDistinct.lean:818:26: error: invalid `grind` theorem, failed to find a usable pattern using different modifiers
+'AxiomFiniteNeutralSourceTyping.componentEnergy_continuous_try040' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoSourceEnergyRankedDistinct.lean:825:2: error: `simp` made no progress
+'AxiomFiniteNeutralSourceTyping.componentEnergy_continuous_try041' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoSourceEnergyRankedDistinct.lean:832:26: error: invalid `grind` theorem, failed to find a usable pattern using different modifiers
+'AxiomFiniteNeutralSourceTyping.componentEnergy_continuous_try042' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoSourceEnergyRankedDistinct.lean:839:2: error: `simp` made no progress
+'AxiomFiniteNeutralSourceTyping.componentEnergy_continuous_try043' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoSourceEnergyRankedDistinct.lean:846:26: error: invalid `grind` theorem, failed to find a usable pattern using different modifiers
+'AxiomFiniteNeutralSourceTyping.componentEnergy_continuous_try044' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoSourceEnergyRankedDistinct.lean:853:2: error: `simp` made no progress
+'AxiomFiniteNeutralSourceTyping.componentEnergy_continuous_try045' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoSourceEnergyRankedDistinct.lean:860:26: error: invalid `grind` theorem, failed to find a usable pattern using different modifiers
+'AxiomFiniteNeutralSourceTyping.componentEnergy_continuous_try046' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoSourceEnergyRankedDistinct.lean:867:2: error: `simp` made no progress
+'AxiomFiniteNeutralSourceTyping.componentEnergy_continuous_try047' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoSourceEnergyRankedDistinct.lean:874:26: error: invalid `grind` theorem, failed to find a usable pattern using different modifiers
+'AxiomFiniteNeutralSourceTyping.componentEnergy_continuous_try048' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoSourceEnergyRankedDistinct.lean:881:2: error: `simp` made no progress
+'AxiomFiniteNeutralSourceTyping.componentEnergy_continuous_try049' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoSourceEnergyRankedDistinct.lean:888:42: error: invalid `grind` theorem, failed to find a usable pattern using different modifiers
+'AxiomFiniteNeutralSourceTyping.componentEnergy_continuous_try050' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoSourceEnergyRankedDistinct.lean:895:2: error: `simp` made no progress
+'AxiomFiniteNeutralSourceTyping.componentEnergy_continuous_try051' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoSourceEnergyRankedDistinct.lean:902:9: error: invalid `grind` theorem, failed to find a usable pattern using different modifiers
+'AxiomFiniteNeutralSourceTyping.componentEnergy_continuous_try052' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoSourceEnergyRankedDistinct.lean:909:2: error: `simp` made no progress
+'AxiomFiniteNeutralSourceTyping.componentEnergy_continuous_try053' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoSourceEnergyRankedDistinct.lean:916:9: error: invalid `grind` theorem, failed to find a usable pattern using different modifiers
+'AxiomFiniteNeutralSourceTyping.componentEnergy_continuous_try054' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoSourceEnergyRankedDistinct.lean:923:2: error: `simp` made no progress
+'AxiomFiniteNeutralSourceTyping.componentEnergy_continuous_try055' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoSourceEnergyRankedDistinct.lean:930:9: error: invalid `grind` theorem, failed to find a usable pattern using different modifiers
+'AxiomFiniteNeutralSourceTyping.componentEnergy_continuous_try056' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoSourceEnergyRankedDistinct.lean:937:2: error: `simp` made no progress
+'AxiomFiniteNeutralSourceTyping.componentEnergy_continuous_try057' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoSourceEnergyRankedDistinct.lean:944:9: error: invalid `grind` theorem, failed to find a usable pattern using different modifiers
+'AxiomFiniteNeutralSourceTyping.componentEnergy_continuous_try058' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoSourceEnergyRankedDistinct.lean:951:2: error: `simp` made no progress
+'AxiomFiniteNeutralSourceTyping.componentEnergy_continuous_try059' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoSourceEnergyRankedDistinct.lean:958:26: error: invalid `grind` theorem, failed to find a usable pattern using different modifiers
+'AxiomFiniteNeutralSourceTyping.componentEnergy_continuous_try060' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoSourceEnergyRankedDistinct.lean:965:2: error: `simp` made no progress
+'AxiomFiniteNeutralSourceTyping.componentEnergy_continuous_try061' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoSourceEnergyRankedDistinct.lean:972:26: error: invalid `grind` theorem, failed to find a usable pattern using different modifiers
+'AxiomFiniteNeutralSourceTyping.componentEnergy_continuous_try062' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoSourceEnergyRankedDistinct.lean:979:2: error: `simp` made no progress
+'AxiomFiniteNeutralSourceTyping.componentEnergy_continuous_try063' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoSourceEnergyRankedDistinct.lean:986:26: error: invalid `grind` theorem, failed to find a usable pattern using different modifiers
+'AxiomFiniteNeutralSourceTyping.componentEnergy_continuous_try064' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoSourceEnergyRankedDistinct.lean:993:2: error: `simp` made no progress
+'AxiomFiniteNeutralSourceTyping.componentEnergy_continuous_try065' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoSourceEnergyRankedDistinct.lean:1000:26: error: invalid `grind` theorem, failed to find a usable pattern using different modifiers
+'AxiomFiniteNeutralSourceTyping.componentEnergy_continuous_try066' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoSourceEnergyRankedDistinct.lean:1007:2: error: `simp` made no progress
+'AxiomFiniteNeutralSourceTyping.componentEnergy_continuous_try067' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoSourceEnergyRankedDistinct.lean:1014:9: error: invalid `grind` theorem, failed to find a usable pattern using different modifiers
+'AxiomFiniteNeutralSourceTyping.componentEnergy_continuous_try068' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoSourceEnergyRankedDistinct.lean:1021:2: error: `simp` made no progress
+'AxiomFiniteNeutralSourceTyping.energyFiberSigma_le_of_measurable_try000' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 150ms
+'AxiomFiniteNeutralSourceTyping.energyFiberSigma_le_of_measurable_try001' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+elaboration took 1.15s
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoSourceEnergyRankedDistinct.lean:1035:2: error: `exact?` could not close the goal. Try `apply?` to see partial suggestions.
+librarySearch took 800ms
+'AxiomFiniteNeutralSourceTyping.energyFiberSigma_le_of_measurable_try002' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoSourceEnergyRankedDistinct.lean:1041:212: error: unsolved goals
+k : Fin 3 → ℕ
+t : ℕ
+m : Masks k t
+hm : Measurable (componentEnergy k t m)
+⊢ MeasurableSpace.comap (componentEnergy k t m) inferInstance ≤ inferInstance
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoSourceEnergyRankedDistinct.lean:1042:39: warning: This simp argument is unused:
+  measurable_iff_comap_le
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [energyFiberSigma, rawSigma_le, sup_le_iff]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'AxiomFiniteNeutralSourceTyping.energyFiberSigma_le_of_measurable_try003' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoSourceEnergyRankedDistinct.lean:1049:2: error: simp_all made no progress
+'AxiomFiniteNeutralSourceTyping.energyFiberSigma_le_of_measurable_try004' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoSourceEnergyRankedDistinct.lean:1056:10: error: omega could not prove the goal:
+No usable constraints found. You may need to unfold definitions so `omega` can see linear arithmetic facts about `Nat` and `Int`, which may also involve multiplication, division, and modular remainder by constants.
+'AxiomFiniteNeutralSourceTyping.energyFiberSigma_le_of_measurable_try005' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoSourceEnergyRankedDistinct.lean:1063:2: error: Tactic `rfl` failed: The left-hand side
+  energyFiberSigma k t m
+is not definitionally equal to the right-hand side
+  inferInstance
+
+k : Fin 3 → ℕ
+t : ℕ
+m : Masks k t
+hm : Measurable (componentEnergy k t m)
+⊢ energyFiberSigma k t m ≤ inferInstance
+'AxiomFiniteNeutralSourceTyping.energyFiberSigma_le_of_measurable_try006' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoSourceEnergyRankedDistinct.lean:1070:2: error: Expected type must not contain free variables
+  energyFiberSigma k t m ≤ inferInstance
+
+Hint: Use the `+revert` option to automatically clean up and revert free variables
+'AxiomFiniteNeutralSourceTyping.energyFiberSigma_le_of_measurable_try007' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoSourceEnergyRankedDistinct.lean:1077:2: error: `grind` has failed, use `+verbose` to obtain diagnostic information
+'AxiomFiniteNeutralSourceTyping.energyFiberSigma_le_of_measurable_try008' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoSourceEnergyRankedDistinct.lean:1084:2: error: `simp` made no progress
+'AxiomFiniteNeutralSourceTyping.energyFiberSigma_le_of_measurable_try009' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoSourceEnergyRankedDistinct.lean:1091:2: error: `grind` has failed, use `+verbose` to obtain diagnostic information
+'AxiomFiniteNeutralSourceTyping.energyFiberSigma_le_of_measurable_try010' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoSourceEnergyRankedDistinct.lean:1097:212: error: unsolved goals
+k : Fin 3 → ℕ
+t : ℕ
+m : Masks k t
+hm : Measurable (componentEnergy k t m)
+⊢ rawSigma k t (m.E \ m.Q) ≤ inferInstance ∧ MeasurableSpace.comap (componentEnergy k t m) inferInstance ≤ inferInstance
+'AxiomFiniteNeutralSourceTyping.energyFiberSigma_le_of_measurable_try011' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoSourceEnergyRankedDistinct.lean:1105:2: error: `grind` has failed, use `+verbose` to obtain diagnostic information
+'AxiomFiniteNeutralSourceTyping.energyFiberSigma_le_of_measurable_try012' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoSourceEnergyRankedDistinct.lean:1112:2: error: `simp` made no progress
+'AxiomFiniteNeutralSourceTyping.energyFiberSigma_le_of_measurable_try013' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoSourceEnergyRankedDistinct.lean:1119:2: error: `grind` has failed, use `+verbose` to obtain diagnostic information
+'AxiomFiniteNeutralSourceTyping.energyFiberSigma_le_of_measurable_try014' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoSourceEnergyRankedDistinct.lean:1126:2: error: `simp` made no progress
+'AxiomFiniteNeutralSourceTyping.energyFiberSigma_le_of_measurable_try015' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoSourceEnergyRankedDistinct.lean:1133:2: error: `grind` has failed, use `+verbose` to obtain diagnostic information
+'AxiomFiniteNeutralSourceTyping.energyFiberSigma_le_of_measurable_try016' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoSourceEnergyRankedDistinct.lean:1140:2: error: `simp` made no progress
+'AxiomFiniteNeutralSourceTyping.energyFiberSigma_le_of_measurable_try017' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoSourceEnergyRankedDistinct.lean:1147:2: error: `grind` has failed, use `+verbose` to obtain diagnostic information
+'AxiomFiniteNeutralSourceTyping.energyFiberSigma_le_of_measurable_try018' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoSourceEnergyRankedDistinct.lean:1153:212: error: unsolved goals
+k : Fin 3 → ℕ
+t : ℕ
+m : Masks k t
+hm : Measurable (componentEnergy k t m)
+⊢ MeasurableSpace.comap (componentEnergy k t m) inferInstance ≤ inferInstance
+'AxiomFiniteNeutralSourceTyping.energyFiberSigma_le_of_measurable_try019' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoSourceEnergyRankedDistinct.lean:1161:2: error: `grind` has failed, use `+verbose` to obtain diagnostic information
+'AxiomFiniteNeutralSourceTyping.energyFiberSigma_le_of_measurable_try020' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoSourceEnergyRankedDistinct.lean:1167:212: error: unsolved goals
+k : Fin 3 → ℕ
+t : ℕ
+m : Masks k t
+hm : Measurable (componentEnergy k t m)
+⊢ rawSigma k t (m.E \ m.Q) ≤ inferInstance ∧ MeasurableSpace.comap (componentEnergy k t m) inferInstance ≤ inferInstance
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoSourceEnergyRankedDistinct.lean:1168:26: warning: This simp argument is unused:
+  measurable_iff_comap_le
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [energyFiberSigma]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'AxiomFiniteNeutralSourceTyping.energyFiberSigma_le_of_measurable_try021' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoSourceEnergyRankedDistinct.lean:1175:2: error: `grind` has failed, use `+verbose` to obtain diagnostic information
+'AxiomFiniteNeutralSourceTyping.energyFiberSigma_le_of_measurable_try022' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoSourceEnergyRankedDistinct.lean:1181:212: error: unsolved goals
+k : Fin 3 → ℕ
+t : ℕ
+m : Masks k t
+hm : Measurable (componentEnergy k t m)
+⊢ rawSigma k t (m.E \ m.Q) ≤ inferInstance ∧ MeasurableSpace.comap (componentEnergy k t m) inferInstance ≤ inferInstance
+'AxiomFiniteNeutralSourceTyping.energyFiberSigma_le_of_measurable_try023' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoSourceEnergyRankedDistinct.lean:1189:2: error: `grind` has failed, use `+verbose` to obtain diagnostic information
+'AxiomFiniteNeutralSourceTyping.energyFiberSigma_le_of_measurable_try024' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoSourceEnergyRankedDistinct.lean:1196:2: error: `simp` made no progress
+'AxiomFiniteNeutralSourceTyping.energyFiberSigma_le_of_measurable_try025' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoSourceEnergyRankedDistinct.lean:1203:2: error: `grind` has failed, use `+verbose` to obtain diagnostic information
+'AxiomFiniteNeutralSourceTyping.energyFiberSigma_le_of_measurable_try026' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoSourceEnergyRankedDistinct.lean:1210:2: error: `simp` made no progress
+'AxiomFiniteNeutralSourceTyping.energyFiberSigma_le_of_measurable_try027' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoSourceEnergyRankedDistinct.lean:1217:2: error: `grind` has failed, use `+verbose` to obtain diagnostic information
+'AxiomFiniteNeutralSourceTyping.energyFiberSigma_le_of_measurable_try028' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoSourceEnergyRankedDistinct.lean:1224:2: error: `simp` made no progress
+'AxiomFiniteNeutralSourceTyping.energyFiberSigma_le_of_measurable_try029' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoSourceEnergyRankedDistinct.lean:1231:2: error: `grind` has failed, use `+verbose` to obtain diagnostic information
+'AxiomFiniteNeutralSourceTyping.energyFiberSigma_le_of_measurable_try030' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoSourceEnergyRankedDistinct.lean:1237:212: error: unsolved goals
+k : Fin 3 → ℕ
+t : ℕ
+m : Masks k t
+hm : Measurable (componentEnergy k t m)
+⊢ MeasurableSpace.comap (componentEnergy k t m) inferInstance ≤ inferInstance
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoSourceEnergyRankedDistinct.lean:1238:39: warning: This simp argument is unused:
+  measurable_iff_comap_le
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [energyFiberSigma, rawSigma_le]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'AxiomFiniteNeutralSourceTyping.energyFiberSigma_le_of_measurable_try031' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoSourceEnergyRankedDistinct.lean:1245:2: error: `grind` has failed, use `+verbose` to obtain diagnostic information
+'AxiomFiniteNeutralSourceTyping.energyFiberSigma_le_of_measurable_try032' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoSourceEnergyRankedDistinct.lean:1251:212: error: unsolved goals
+k : Fin 3 → ℕ
+t : ℕ
+m : Masks k t
+hm : Measurable (componentEnergy k t m)
+⊢ MeasurableSpace.comap (componentEnergy k t m) inferInstance ≤ inferInstance
+'AxiomFiniteNeutralSourceTyping.energyFiberSigma_le_of_measurable_try033' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoSourceEnergyRankedDistinct.lean:1259:2: error: `grind` has failed, use `+verbose` to obtain diagnostic information
+'AxiomFiniteNeutralSourceTyping.energyFiberSigma_le_of_measurable_try034' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoSourceEnergyRankedDistinct.lean:1265:212: error: unsolved goals
+k : Fin 3 → ℕ
+t : ℕ
+m : Masks k t
+hm : Measurable (componentEnergy k t m)
+⊢ rawSigma k t (m.E \ m.Q) ≤ inferInstance ∧ MeasurableSpace.comap (componentEnergy k t m) inferInstance ≤ inferInstance
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoSourceEnergyRankedDistinct.lean:1266:26: warning: This simp argument is unused:
+  measurable_iff_comap_le
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [energyFiberSigma, sup_le_iff]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'AxiomFiniteNeutralSourceTyping.energyFiberSigma_le_of_measurable_try035' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoSourceEnergyRankedDistinct.lean:1273:2: error: `grind` has failed, use `+verbose` to obtain diagnostic information
+'AxiomFiniteNeutralSourceTyping.energyFiberSigma_le_of_measurable_try036' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoSourceEnergyRankedDistinct.lean:1280:2: error: `simp` made no progress
+cumulative profiling times:
+	attribute application 6.37ms
+	build module discriminator tree 0.848ms
+	compilation (IR) 13.8ms
+	compilation (LCNF base) 241ms
+	compilation (LCNF impure) 43.9ms
+	compilation (LCNF mono) 82.9ms
+	congr simp thm 30.3ms
+	declTypeLinter 50.6ms
+	do element elaborator 122ms
+	elaboration 26s
+	fix level params 2.92ms
+	grind 321ms
+	grind ac 1.81ms
+	grind cutsat 3.26ms
+	grind ematch 24.6ms
+	grind linarith 1.69ms
+	grind mark subsingleton 15.7ms
+	grind ring 2.94ms
+	grind simp 64.2ms
+	instantiate metavars 1.06ms
+	interpretation 8.03ms
+	lazy discriminator import initialization 10.9s
+	lazy discriminator local search 0.0576ms
+	let-to-have transformation 1.74ms
+	librarySearch 10.6s
+	linting 365ms
+	module linting 7.81ms
+	parsing 97.5ms
+	process pre-definitions 51.2ms
+	share common exprs 19.9ms
+	simp 389ms
+	stateful linting 8.78ms
+	sym canon 78.7ms
+	sym typeclass inference 382ms
+	tactic execution 1.03s
+	tacticAnalysis 87.7ms
+	type checking 141ms
+	typeclass inference 788ms
+real 41.20
+user 19.23
+sys 4.16

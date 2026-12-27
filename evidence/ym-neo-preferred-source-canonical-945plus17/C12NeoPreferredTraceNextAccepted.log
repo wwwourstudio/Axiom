@@ -1,0 +1,9 @@
+'AxiomFiniteNeutralSourceTyping.preferredTrace_measurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomFiniteNeutralSourceTyping.preferredTraceScaled_continuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+theorem AxiomFiniteNeutralSourceTyping.preferredTraceScaled_continuous : ∀ (k : Fin 3 → ℕ) (t : ℕ)
+  (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d ≠ e) (h : ℝ),
+  Continuous fun (u : Config k t) => h * preferredTrace k t x d e hde u :=
+fun (k : Fin 3 → ℕ) (t : ℕ) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d ≠ e) (h : ℝ) =>
+  Continuous.mul continuous_const (preferredTrace_continuous k t x d e hde)

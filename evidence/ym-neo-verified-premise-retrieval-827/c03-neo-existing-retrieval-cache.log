@@ -1,0 +1,17 @@
+'AxiomWilsonStationaryCandidate.finiteSiteMirrorRaw_twice' depends on axioms: [propext, Classical.choice, Quot.sound]
+cumulative profiling times:
+	attribute application 0.0142ms
+	declTypeLinter 2.76ms
+	elaboration 2.93ms
+	fix level params 0.00538ms
+	instantiate metavars 0.00683ms
+	let-to-have transformation 0.00867ms
+	process pre-definitions 0.0834ms
+	share common exprs 0.0176ms
+	tactic execution 5.17ms
+	tacticAnalysis 19.9ms
+	type checking 0.0964ms
+	typeclass inference 0.289ms
+real 30.72
+user 1.35
+sys 5.22

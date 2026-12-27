@@ -1,0 +1,79 @@
+found a partial proof, but the corresponding tactic failed:
+  (expose_names; refine Eq.symm ((fun {α β} {x y} => Prod.ext_iff.mpr) ?_))
+
+It may be possible to correct this proof by adding type annotations, explicitly specifying implicit arguments, or eliminating unnecessary function abstractions.
+Try this:
+  [apply] refine Prod.ext_iff.mpr ?_
+  -- Remaining subgoals:
+  -- ⊢ (finiteReflectRawLink k t (finiteTimeReflectSite t) (finiteReflectRawLink k t (finiteTimeReflectSite t) l)).1 =
+      l.1 ∧
+    (finiteReflectRawLink k t (finiteTimeReflectSite t) (finiteReflectRawLink k t (finiteTimeReflectSite t) l)).2 = l.2
+Try this:
+  [apply] refine Eq.symm (Prod.ext ?_ ?_)
+  -- Remaining subgoals:
+  -- ⊢ l.1 = (finiteReflectRawLink k t (finiteTimeReflectSite t) (finiteReflectRawLink k t (finiteTimeReflectSite t) l)).1
+  -- ⊢ l.2 = (finiteReflectRawLink k t (finiteTimeReflectSite t) (finiteReflectRawLink k t (finiteTimeReflectSite t) l)).2
+Try this:
+  [apply] refine Prod.ext ?_ ?_
+  -- Remaining subgoals:
+  -- ⊢ (finiteReflectRawLink k t (finiteTimeReflectSite t) (finiteReflectRawLink k t (finiteTimeReflectSite t) l)).1 = l.1
+  -- ⊢ (finiteReflectRawLink k t (finiteTimeReflectSite t) (finiteReflectRawLink k t (finiteTimeReflectSite t) l)).2 = l.2
+found a partial proof, but the corresponding tactic failed:
+  (expose_names; refine Eq.symm ((fun {α β} {p q} => Prod.swap_inj.mp) ?_))
+
+It may be possible to correct this proof by adding type annotations, explicitly specifying implicit arguments, or eliminating unnecessary function abstractions.
+Try this:
+  [apply] refine Prod.swap_inj.mp ?_
+  -- Remaining subgoals:
+  -- ⊢ Prod.swap
+      (finiteReflectRawLink k t (finiteTimeReflectSite t) (finiteReflectRawLink k t (finiteTimeReflectSite t) l)) =
+    Prod.swap l
+found a partial proof, but the corresponding tactic failed:
+  (expose_names; refine Eq.symm ((fun {α β} {x y} => Prod.toSigma_inj.mp) ?_))
+
+It may be possible to correct this proof by adding type annotations, explicitly specifying implicit arguments, or eliminating unnecessary function abstractions.
+Try this:
+  [apply] refine Prod.toSigma_inj.mp ?_
+  -- Remaining subgoals:
+  -- ⊢ Prod.toSigma
+      (finiteReflectRawLink k t (finiteTimeReflectSite t) (finiteReflectRawLink k t (finiteTimeReflectSite t) l)) =
+    Prod.toSigma l
+found a partial proof, but the corresponding tactic failed:
+  (expose_names; refine Eq.symm ((fun {α β} {p q} => Prod.eq_iff_fst_eq_snd_eq.mpr) ?_))
+
+It may be possible to correct this proof by adding type annotations, explicitly specifying implicit arguments, or eliminating unnecessary function abstractions.
+Try this:
+  [apply] refine Prod.eq_iff_fst_eq_snd_eq.mpr ?_
+  -- Remaining subgoals:
+  -- ⊢ (finiteReflectRawLink k t (finiteTimeReflectSite t) (finiteReflectRawLink k t (finiteTimeReflectSite t) l)).1 =
+      l.1 ∧
+    (finiteReflectRawLink k t (finiteTimeReflectSite t) (finiteReflectRawLink k t (finiteTimeReflectSite t) l)).2 = l.2
+lazy discriminator import initialization took 21.5s
+librarySearch took 125ms
+tactic execution of Lean.Parser.Tactic.apply? took 162ms
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C03NeoRawExistingLookupApplyDiagnostic.lean:7:8: warning: declaration uses `sorry`
+'AxiomWilsonStationaryCandidate.finiteSiteMirrorRaw_twice' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+cumulative profiling times:
+	attribute application 1.73ms
+	build module discriminator tree 0.58ms
+	declTypeLinter 79.8ms
+	elaboration 20.6ms
+	fix level params 0.272ms
+	instantiate metavars 0.276ms
+	interpretation 2.68ms
+	lazy discriminator import initialization 21.5s
+	lazy discriminator local search 0.025ms
+	let-to-have transformation 0.64ms
+	librarySearch 125ms
+	process pre-definitions 5.6ms
+	share common exprs 0.155ms
+	tactic execution 241ms
+	tacticAnalysis 58.4ms
+	type checking 1.99ms
+	typeclass inference 39.2ms
+real 57.97
+user 6.43
+sys 9.25

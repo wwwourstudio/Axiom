@@ -1,0 +1,29 @@
+'AxiomFiniteNeutralSourceTyping.rawRestrict_coordinate_measurable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AxiomFiniteNeutralSourceTyping.rawRestrict_measurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomFiniteNeutralSourceRetrievalFixture.unrelatedPositive' depends on axioms: [propext]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoRawRestrictIffRetrievalAuditSyntaxOnly.lean:60:2: error: Tactic `apply` failed: could not unify the conclusion of 'Eq.refl'
+  ?a = ?a
+with the goal
+  a = b
+
+Note: The full type of 'Eq.refl' is
+  ∀ {α : Sort ?u.5} (a : α), a = a
+
+a b : ℕ
+⊢ a = b
+'AxiomFiniteNeutralSourceRetrievalFixture.unrelatedNegative' depends on axioms: [sorryAx]
+cumulative profiling times:
+	attribute application 0.0118ms
+	declTypeLinter 1.01ms
+	elaboration 3ms
+	fix level params 0.0199ms
+	instantiate metavars 0.0156ms
+	let-to-have transformation 0.0132ms
+	process pre-definitions 0.167ms
+	share common exprs 0.0953ms
+	tactic execution 12.1ms
+	tacticAnalysis 2ms
+	type checking 0.448ms
+	typeclass inference 1.32ms

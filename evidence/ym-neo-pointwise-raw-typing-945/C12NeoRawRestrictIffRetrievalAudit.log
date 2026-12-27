@@ -1,0 +1,28 @@
+'AxiomFiniteNeutralSourceTyping.rawRestrict_coordinate_measurable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoRawRestrictIffRetrievalAudit.lean:26:9: error: unexpected token 'lemma'; expected '(', ':=', 'rec', '|', identifier or term
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoRawRestrictIffRetrievalAudit.lean:26:15: error: unexpected token '←'; expected identifier
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoRawRestrictIffRetrievalAudit.lean:27:38: error: unexpected token 'let'; expected identifier
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoRawRestrictIffRetrievalAudit.lean:49:2: error: Tactic `tacticVerified_iff_mpr_Via_` has not been implemented
+'AxiomFiniteNeutralSourceTyping.rawRestrict_measurable' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoRawRestrictIffRetrievalAudit.lean:56:2: error: Tactic `tacticVerified_iff_mpr_Via_` has not been implemented
+'AxiomFiniteNeutralSourceRetrievalFixture.unrelatedPositive' depends on axioms: [sorryAx]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoRawRestrictIffRetrievalAudit.lean:60:2: error: Tactic `tacticVerified_iff_mpr_Via_` has not been implemented
+'AxiomFiniteNeutralSourceRetrievalFixture.unrelatedNegative' depends on axioms: [sorryAx]
+cumulative profiling times:
+	attribute application 0.027ms
+	declTypeLinter 1.54ms
+	elaboration 4.33ms
+	fix level params 0.0249ms
+	instantiate metavars 0.0138ms
+	let-to-have transformation 0.0192ms
+	process pre-definitions 0.237ms
+	share common exprs 0.105ms
+	tactic execution 31.6ms
+	tacticAnalysis 19ms
+	type checking 1.13ms
+	typeclass inference 8.06ms

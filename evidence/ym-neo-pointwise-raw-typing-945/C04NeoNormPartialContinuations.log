@@ -1,0 +1,158 @@
+'AxiomWilsonStationaryCandidate.transferStep_aeNorm_le_one_partial000' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+elaboration took 225ms
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C04NeoNormPartialContinuations.lean:31:2: error: `grind` has failed, use `+verbose` to obtain diagnostic information
+'AxiomWilsonStationaryCandidate.transferStep_aeNorm_le_one_partial001' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C04NeoNormPartialContinuations.lean:39:2: error: `grind` has failed, use `+verbose` to obtain diagnostic information
+'AxiomWilsonStationaryCandidate.transferStep_aeNorm_le_one_partial002' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C04NeoNormPartialContinuations.lean:47:2: error: `grind` has failed, use `+verbose` to obtain diagnostic information
+'AxiomWilsonStationaryCandidate.transferStep_aeNorm_le_one_partial003' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C04NeoNormPartialContinuations.lean:55:2: error: `grind` has failed, use `+verbose` to obtain diagnostic information
+'AxiomWilsonStationaryCandidate.transferStep_aeNorm_le_one_partial004' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C04NeoNormPartialContinuations.lean:63:2: error: `grind` has failed, use `+verbose` to obtain diagnostic information
+'AxiomWilsonStationaryCandidate.transferStep_aeNorm_le_one_partial005' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C04NeoNormPartialContinuations.lean:71:2: error: `grind` has failed, use `+verbose` to obtain diagnostic information
+'AxiomWilsonStationaryCandidate.transferStep_aeNorm_le_one_partial006' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C04NeoNormPartialContinuations.lean:79:2: error: `grind` has failed, use `+verbose` to obtain diagnostic information
+'AxiomWilsonStationaryCandidate.transferStep_aeNorm_le_one_partial007' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C04NeoNormPartialContinuations.lean:87:2: error: `simp` made no progress
+'AxiomWilsonStationaryCandidate.transferStep_aeNorm_le_one_partial008' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C04NeoNormPartialContinuations.lean:95:2: error: `simp` made no progress
+'AxiomWilsonStationaryCandidate.transferStep_aeNorm_le_one_partial009' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C04NeoNormPartialContinuations.lean:103:2: error: `simp` made no progress
+'AxiomWilsonStationaryCandidate.transferStep_aeNorm_le_one_partial010' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C04NeoNormPartialContinuations.lean:111:2: error: `simp` made no progress
+'AxiomWilsonStationaryCandidate.transferStep_aeNorm_le_one_partial011' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C04NeoNormPartialContinuations.lean:119:2: error: `simp` made no progress
+'AxiomWilsonStationaryCandidate.transferStep_aeNorm_le_one_partial012' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C04NeoNormPartialContinuations.lean:127:2: error: `simp` made no progress
+'AxiomWilsonStationaryCandidate.transferStep_aeNorm_le_one_partial013' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C04NeoNormPartialContinuations.lean:135:2: error: `simp` made no progress
+'AxiomWilsonStationaryCandidate.transferStep_aeNorm_le_one_partial014' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C04NeoNormPartialContinuations.lean:143:2: error: `simp` made no progress
+'AxiomWilsonStationaryCandidate.transferStep_aeNorm_le_one_partial015' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C04NeoNormPartialContinuations.lean:151:2: error: Expected type must not contain free variables
+  ∀ (a b : Omega k), ∀ᵐ (a_1 : TemporalSlice k) ∂temporalHaar k, |stepWeight k β a a_1 b| ≤ 1
+
+Hint: Use the `+revert` option to automatically clean up and revert free variables
+'AxiomWilsonStationaryCandidate.transferStep_aeNorm_le_one_partial016' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C04NeoNormPartialContinuations.lean:159:2: error: Tactic `rfl` failed: Expected the goal to be a binary relation
+
+Hint: Reflexivity tactics can only be used on goals of the form `x ~ x` or `R x x`
+
+k : Fin 3 → ℕ
+β : ℝ
+hβ : 0 ≤ β
+⊢ ∀ (a b : Omega k), ∀ᵐ (a_1 : TemporalSlice k) ∂temporalHaar k, |stepWeight k β a a_1 b| ≤ 1
+'AxiomWilsonStationaryCandidate.transferStep_aeNorm_le_one_partial017' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C04NeoNormPartialContinuations.lean:167:10: error: omega could not prove the goal:
+No usable constraints found. You may need to unfold definitions so `omega` can see linear arithmetic facts about `Nat` and `Int`, which may also involve multiplication, division, and modular remainder by constants.
+'AxiomWilsonStationaryCandidate.transferStep_aeNorm_le_one_partial018' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C04NeoNormPartialContinuations.lean:175:2: error: simp_all made no progress
+'AxiomWilsonStationaryCandidate.transferStep_aeNorm_le_one_partial019' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+elaboration took 15s
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C04NeoNormPartialContinuations.lean:183:2: error: `exact?` could not close the goal. Try `apply?` to see partial suggestions.
+lazy discriminator import initialization took 12.9s
+librarySearch took 1.59s
+elaboration took 123ms
+cumulative profiling times:
+	attribute application 1.8ms
+	build module discriminator tree 0.662ms
+	compilation (IR) 6.07ms
+	compilation (LCNF base) 55.2ms
+	compilation (LCNF impure) 6.69ms
+	compilation (LCNF mono) 17.4ms
+	congr simp thm 4.38ms
+	declTypeLinter 22.5ms
+	do element elaborator 24.6ms
+	elaboration 16.8s
+	fix level params 0.449ms
+	grind 70.5ms
+	grind ac 1ms
+	grind cutsat 0.838ms
+	grind ematch 3.92ms
+	grind linarith 1.47ms
+	grind mark subsingleton 2.89ms
+	grind ring 1.02ms
+	grind simp 5.96ms
+	instantiate metavars 0.192ms
+	interpretation 0.817ms
+	lazy discriminator import initialization 12.9s
+	lazy discriminator local search 0.0447ms
+	let-to-have transformation 0.325ms
+	librarySearch 1.59s
+	linting 85.5ms
+	module linting 22.5ms
+	parsing 30.7ms
+	process pre-definitions 14.1ms
+	share common exprs 2.82ms
+	simp 442ms
+	stateful linting 2.77ms
+	sym canon 15.6ms
+	sym typeclass inference 78.4ms
+	tactic execution 55.2ms
+	tacticAnalysis 2.87ms
+	type checking 23.6ms
+	typeclass inference 1.33s
+real 30.90
+user 8.20
+sys 4.47

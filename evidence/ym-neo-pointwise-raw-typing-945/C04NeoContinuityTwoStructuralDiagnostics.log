@@ -1,0 +1,31 @@
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C04NeoContinuityTwoStructuralDiagnostics.lean:38:2: error: diagnostic only: 1 residual goals, transaction rolled back
+k : Fin 3 → ℕ
+β : ℝ
+hβ : 0 ≤ β
+x✝ : Omega k × Omega k
+⊢ ∀ (x : TemporalSlice k), ‖stepWeight k β x✝.1 x x✝.2‖ ≤ 1
+'AxiomWilsonStationaryCandidate.transferStep_aeNorm_le_one' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C04NeoContinuityTwoStructuralDiagnostics.lean:43:2: error: diagnostic only: 1 residual goals, transaction rolled back
+k : Fin 3 → ℕ
+β : ℝ
+⊢ ∀ (x : TemporalSlice k), Continuous fun x_1 => stepWeight k β x_1.1 x x_1.2
+'AxiomWilsonStationaryCandidate.transferStep_aeContinuous' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+cumulative profiling times:
+	attribute application 0.0171ms
+	declTypeLinter 0.18ms
+	elaboration 0.44ms
+	fix level params 0.0288ms
+	instantiate metavars 0.011ms
+	interpretation 0.0742ms
+	let-to-have transformation 0.0209ms
+	process pre-definitions 0.198ms
+	share common exprs 0.151ms
+	tactic execution 32.7ms
+	type checking 0.896ms
+	typeclass inference 8.36ms

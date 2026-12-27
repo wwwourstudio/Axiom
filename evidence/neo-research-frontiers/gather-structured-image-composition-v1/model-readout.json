@@ -1,0 +1,265 @@
+{
+  "learned_iou": 0.9676139041014568,
+  "fixed_circle_iou": 0.6927665963564152,
+  "analytic_oracle_iou": 1.0,
+  "alpha_mae": 0.0031305935117416084,
+  "palette_max_error": 4.023313522338867e-07,
+  "minimum_learned_iou": 0.9375,
+  "checkpoint_sha256": "7286756a2933dd898079a1cdb7807c6fe852181af314ff307af466fc68f7ee86",
+  "prereg_sha256": "05181b7e2fc2407ab22272841679b864b16ac3a9a2002cfcfd6cac7dad369b0f",
+  "cases": [
+    {
+      "id": "logo-0",
+      "target": "logo",
+      "style": "Monogram",
+      "shape": 0,
+      "color": 0,
+      "pose": 0,
+      "size": 0,
+      "slot": [
+        220,
+        78,
+        72,
+        72
+      ],
+      "accent": "#eb2630",
+      "learned_iou": 1.0,
+      "fixed_circle_iou": 1.0,
+      "analytic_oracle_iou": 1.0,
+      "alpha_mae": 0.0021075517870485783,
+      "palette_max_error": 3.5762786865234375e-07
+    },
+    {
+      "id": "logo-1",
+      "target": "logo",
+      "style": "Geometric mark",
+      "shape": 1,
+      "color": 4,
+      "pose": 1,
+      "size": 0,
+      "slot": [
+        220,
+        78,
+        72,
+        72
+      ],
+      "accent": "#ab4ae8",
+      "learned_iou": 0.9841269841269841,
+      "fixed_circle_iou": 0.7096774193548387,
+      "analytic_oracle_iou": 1.0,
+      "alpha_mae": 0.002871323376893997,
+      "palette_max_error": 3.5762786865234375e-07
+    },
+    {
+      "id": "logo-2",
+      "target": "logo",
+      "style": "Badge",
+      "shape": 2,
+      "color": 3,
+      "pose": 2,
+      "size": 1,
+      "slot": [
+        220,
+        78,
+        72,
+        72
+      ],
+      "accent": "#f5b524",
+      "learned_iou": 0.9375,
+      "fixed_circle_iou": 0.5555555555555556,
+      "analytic_oracle_iou": 1.0,
+      "alpha_mae": 0.003737495746463537,
+      "palette_max_error": 7.748603820800781e-07
+    },
+    {
+      "id": "logo-3",
+      "target": "logo",
+      "style": "Neon sign",
+      "shape": 3,
+      "color": 2,
+      "pose": 3,
+      "size": 1,
+      "slot": [
+        220,
+        78,
+        72,
+        72
+      ],
+      "accent": "#2ed157",
+      "learned_iou": 0.9722222222222222,
+      "fixed_circle_iou": 0.5254237288135594,
+      "analytic_oracle_iou": 1.0,
+      "alpha_mae": 0.005134747829288244,
+      "palette_max_error": 1.1920928955078125e-07
+    },
+    {
+      "id": "overlay-0",
+      "target": "overlay",
+      "style": "Corner accents",
+      "shape": 0,
+      "color": 0,
+      "pose": 1,
+      "size": 0,
+      "slot": [
+        1185,
+        2,
+        64,
+        64
+      ],
+      "accent": "#eb2630",
+      "learned_iou": 0.9777777777777777,
+      "fixed_circle_iou": 1.0,
+      "analytic_oracle_iou": 1.0,
+      "alpha_mae": 0.0019012272823601961,
+      "palette_max_error": 3.5762786865234375e-07
+    },
+    {
+      "id": "overlay-1",
+      "target": "overlay",
+      "style": "Lower-third",
+      "shape": 1,
+      "color": 4,
+      "pose": 2,
+      "size": 0,
+      "slot": [
+        1185,
+        2,
+        64,
+        64
+      ],
+      "accent": "#ab4ae8",
+      "learned_iou": 0.967741935483871,
+      "fixed_circle_iou": 0.7096774193548387,
+      "analytic_oracle_iou": 1.0,
+      "alpha_mae": 0.0021906644105911255,
+      "palette_max_error": 3.5762786865234375e-07
+    },
+    {
+      "id": "overlay-2",
+      "target": "overlay",
+      "style": "Soft edge glow",
+      "shape": 2,
+      "color": 3,
+      "pose": 3,
+      "size": 1,
+      "slot": [
+        1185,
+        2,
+        64,
+        64
+      ],
+      "accent": "#f5b524",
+      "learned_iou": 0.9375,
+      "fixed_circle_iou": 0.5555555555555556,
+      "analytic_oracle_iou": 1.0,
+      "alpha_mae": 0.005094545427709818,
+      "palette_max_error": 7.748603820800781e-07
+    },
+    {
+      "id": "overlay-3",
+      "target": "overlay",
+      "style": "Glass corner",
+      "shape": 3,
+      "color": 2,
+      "pose": 4,
+      "size": 1,
+      "slot": [
+        1185,
+        2,
+        64,
+        64
+      ],
+      "accent": "#2ed157",
+      "learned_iou": 0.9722222222222222,
+      "fixed_circle_iou": 0.47540983606557374,
+      "analytic_oracle_iou": 1.0,
+      "alpha_mae": 0.003232346149161458,
+      "palette_max_error": 1.1920928955078125e-07
+    },
+    {
+      "id": "cover-0",
+      "target": "cover",
+      "style": "Cinematic studio",
+      "shape": 0,
+      "color": 0,
+      "pose": 2,
+      "size": 0,
+      "slot": [
+        1000,
+        380,
+        128,
+        128
+      ],
+      "accent": "#eb2630",
+      "learned_iou": 0.9565217391304348,
+      "fixed_circle_iou": 1.0,
+      "analytic_oracle_iou": 1.0,
+      "alpha_mae": 0.0016633751802146435,
+      "palette_max_error": 3.5762786865234375e-07
+    },
+    {
+      "id": "cover-1",
+      "target": "cover",
+      "style": "Neon night",
+      "shape": 1,
+      "color": 4,
+      "pose": 3,
+      "size": 0,
+      "slot": [
+        1000,
+        380,
+        128,
+        128
+      ],
+      "accent": "#ab4ae8",
+      "learned_iou": 0.9682539682539683,
+      "fixed_circle_iou": 0.7096774193548387,
+      "analytic_oracle_iou": 1.0,
+      "alpha_mae": 0.0028760330751538277,
+      "palette_max_error": 3.5762786865234375e-07
+    },
+    {
+      "id": "cover-2",
+      "target": "cover",
+      "style": "Clean minimal",
+      "shape": 2,
+      "color": 3,
+      "pose": 4,
+      "size": 1,
+      "slot": [
+        1000,
+        380,
+        128,
+        128
+      ],
+      "accent": "#f5b524",
+      "learned_iou": 0.9375,
+      "fixed_circle_iou": 0.5555555555555556,
+      "analytic_oracle_iou": 1.0,
+      "alpha_mae": 0.004097637254744768,
+      "palette_max_error": 7.748603820800781e-07
+    },
+    {
+      "id": "cover-3",
+      "target": "cover",
+      "style": "Bold gradient",
+      "shape": 3,
+      "color": 2,
+      "pose": 0,
+      "size": 1,
+      "slot": [
+        1000,
+        380,
+        128,
+        128
+      ],
+      "accent": "#2ed157",
+      "learned_iou": 1.0,
+      "fixed_circle_iou": 0.5166666666666667,
+      "analytic_oracle_iou": 1.0,
+      "alpha_mae": 0.002660174621269107,
+      "palette_max_error": 1.1920928955078125e-07
+    }
+  ],
+  "shape_scope_pass": true
+}

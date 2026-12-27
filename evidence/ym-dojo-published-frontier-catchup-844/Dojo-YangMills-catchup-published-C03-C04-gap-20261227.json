@@ -1,0 +1,90 @@
+{
+  "device": "Device(gpu, 0)",
+  "instruction": "Owner requests known math supplied, not re-derived. Literature facts and existing native results remain distinct; only C12 novel research frontier; formal binding C03 link,C04 and finite gap still necessary. Dojo chooses research direction; Neo proof worker; native Lean audit exact versions.",
+  "notes": [
+    {
+      "id": "native844_site",
+      "verified": true,
+      "scope": "Native verified canonical",
+      "source": "https://github.com/wwwourstudio/Axiom/blob/6baaf1f272289a6d908a4b72c9ed7c8e52a48463/YangMills.lean",
+      "math": "C01/C02 finite SU2, C03Site yes. Actual Wilson action sums 1-Re tr(U_p)/2 over increasing direction pairs once, exp(-beta*S). Time link reflection j→1-j modulo time period. Existing link geometry/involution, site Haar and Wilson preservation; link measure preservation/positivity not native yet.",
+      "dojoDecision": "retain",
+      "latent": [
+        0.45313990116119385,
+        0.7279546856880188,
+        0.053495943546295166,
+        0.5463376045227051
+      ]
+    },
+    {
+      "id": "OS1978_link",
+      "verified": true,
+      "scope": "Established published mathematics, not a Lean proof in this project",
+      "source": "https://doi.org/10.1016/0003-4916(78)90039-8",
+      "math": "Wilson lattice reflection positivity and positive self-adjoint transfer operator; apply exact pure-gauge specialization, gauge-invariant observable class and two periodic cuts. Link-plane treatment splits crossing plaquettes, typically use temporal-link fixing with gauge covariance and positive expansion. Menotti/Pelissetto general site extension doi:10.1007/BF01221251. Do not assume arbitrary gauge-variant observables for the link plane without checking.",
+      "dojoDecision": "retain",
+      "latent": [
+        0.45313990116119385,
+        0.7279546856880188,
+        0.053495943546295166,
+        0.5463376045227051
+      ]
+    },
+    {
+      "id": "Luscher1977_transfer",
+      "verified": true,
+      "scope": "Established published theorem, not native bound",
+      "source": "https://bib-pubdb1.desy.de/record/396349/files/7611148.pdf",
+      "math": "Lüscher Proposition 1 and equations 17,20–23: transfer on finite spatial configuration space, symmetric multiplication half weights around gauge convolution, bounded self-adjoint, gauge invariant, strictly positive quadratic form at positive coupling. In pure-gauge SU2 normalization here: b(U)=exp(-beta*S_spatial(U)/2); C(U,V)=product_e exp[-beta*(1-Re tr(U_e† V_e)/2)]; T=B C B on physical gauge-invariant L²; Haar gauge projection P commutes with transfer factors, physical kernel of PTP obtained by integrating gauge transformations of V. Periodic finite-time trace identity and matching exact Wilson plaquette product required. At beta=0 PSD rank-one degenerate, not strict positivity. At beta>0 strict positivity does not mean bounded inverse.",
+      "dojoDecision": "retain",
+      "latent": [
+        0.45313990116119385,
+        0.7279546856880188,
+        0.053495943546295166,
+        0.5463376045227051
+      ]
+    },
+    {
+      "id": "SU2_positive_kernel",
+      "verified": true,
+      "scope": "Known analytic consequence of positive tensor-character expansion; not native theorem yet",
+      "source": "https://bib-pubdb1.desy.de/record/396349/files/7611148.pdf#page=10",
+      "math": "Normalized exp[-beta(1-Re tr(U†V)/2)] = e^-beta exp(beta q·r) for SU2 unit quaternion q,r; beta>=0. Power-series expansion e^-beta sum_n beta^n/n! <q^⊗n,r^⊗n> proves positive semidefinite finite Gram kernels (uniform abs convergence on S³). Equivalently positive character expansion exp[(beta/2) χ_1/2(g)] with coefficients from tensor powers; Schur orthogonality gives positive convolution. Integrability and projection needed for native RP and transfer proof.",
+      "dojoDecision": "retain",
+      "latent": [
+        0.45313990116119385,
+        0.7279546856880188,
+        0.053495943546295166,
+        0.5463376045227051
+      ]
+    },
+    {
+      "id": "finite_gap_Jentzsch",
+      "verified": true,
+      "scope": "Established positive compact kernel theorem conditional on matching T",
+      "source": "https://ems.press/content/serial-article-files/38172#page=27",
+      "math": "For fixed finite spatial graph and beta>0, gauge-averaged continuous strictly pointwise positive kernel on compact product Haar space is Hilbert-Schmidt, hence compact; Jentzsch positive kernel theorem gives simple positive dominant eigenvalue λ0 and spectral strict separation. Gauge-invariant ground state follows from commuting gauge action and uniqueness. For physical normalized T/λ0, r=||T/λ0 on vacuum-orthogonal sector||<1; physical gap m(a,L)=-(1/a) log r (if r=0, gap infinite). Do not confuse kernel pointwise positive with operator positivity; PSD follows via positive convolution above. No uniform bound as a→0,L→∞ from this argument.",
+      "dojoDecision": "retain",
+      "latent": [
+        0.45313990116119385,
+        0.7279546856880188,
+        0.053495943546295166,
+        0.5463376045227051
+      ]
+    },
+    {
+      "id": "C12",
+      "verified": false,
+      "scope": "Unsolved",
+      "source": "https://www.claymath.org/millennium/yang-mills-the-maths-gap/",
+      "math": "Nontrivial 4D continuum Yang–Mills existence and mass gap for compact simple group G. At physical scaling beta(a)→∞, need uniform physical mass m>0 so physical normalized transfer on vacuum complement has norm ≤ exp(-a*m) (and construct continuum with requisite field properties). Fixed volume strict separation alone not enough. Research open. Dojo choose direction; no assistant route ranking.",
+      "dojoDecision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.03106267750263214,
+        0.528281569480896
+      ]
+    }
+  ]
+}

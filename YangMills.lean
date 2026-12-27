@@ -1,3 +1,15 @@
+import Mathlib.Analysis.Complex.Norm
+import Mathlib.LinearAlgebra.Matrix.Trace
+import Mathlib.Data.Fintype.Pi
+import Mathlib.Data.Fintype.Sum
+import Mathlib.Data.Fintype.Prod
+import Mathlib.Basic.ENNReal.Real
+import Mathlib.Basic.ENNReal.Inv
+import Mathlib.Topology.Instances.ENNReal.Lemmas
+import Mathlib.MeasureTheory.Constructions.Pi
+import Mathlib.MeasureTheory.Measure.Haar.Basic
+import Mathlib.MeasureTheory.Measure.WithDensity
+import Mathlib.MeasureTheory.Integral.Lebesgue.Basic
 import Mathlib.Topology.Instances.Matrix
 import Mathlib.Analysis.CStarAlgebra.Matrix
 import Mathlib.Algebra.QuaternionBasis
@@ -473,7 +485,7 @@ structure ContinuumStatements where
   c11_tunedPhysicalCalibration : Prop
   /-- C12 [O; local raw-loop result does not fill this]. Dependencies: C11; H.33–35; J.33 plus either J.10/J.18 or J.23/J.27. Prove terminal physical form gap, discarded-sector coercivity and reverse-transfer losses leaving a common strictly positive margin. -/
   c12_terminalPhysicalGapAndComplement : Prop
-  /-- C13 [(I−P_a,V)u]. Dependencies: . On every sufficiently fine selected cutoff and all volumes, H_a,V form dominates m_* -/
+  /-- C13 [C; conditional on open C12 and J.35]. Dependencies: C12; J.35. On every sufficiently fine selected cutoff and all volumes, H_a,V form dominates m_*||(I−P_a,V)u||² with the same m_*>0. This interface remains blocked until the physical premises are established. -/
   c13_uniformCutoffEnergyFormBound : Prop
   /-- C14 [O]. Dependencies: C07,C11; K.8. Every fixed positive-resolution observable is a specified gauge-invariant smeared/regularized coordinate with cutoff-independent target topology; local unflowed fields are a separate family. -/
   c14_specifiedRegularizedObservables : Prop
@@ -543,7 +555,7 @@ structure ContinuumStatements where
   c46_commonCutoffAutocovarianceRate : Prop
   /-- C47 [C]. Dependencies: C46; spectral theorem. For each spectral interval (0,r] with r<m_*, positivity of spectral measure and C46 force spectral weight zero on dense centered core, hence everywhere. -/
   c47_denseSpectralExclusion : Prop
-  /-- C48 [(I−P)u]. Dependencies: . Cutoff form lower bound passes through recovery: E_a(u_a)→E(u), u_a→u and P_a u_a→Pu imply E(u)≥m_* -/
+  /-- C48 [C]. Dependencies: C13 or C47; C45. Cutoff form lower bound passes through recovery: E_a(u_a)→E(u), u_a→u and P_a u_a→Pu imply E(u)≥m_*||(I−P)u||². The conditional scalar result does not establish actual cutoff bounds or recovery. -/
   c48_continuumEnergyLowerBound : Prop
   /-- C49 [O (central independent interface)]. Dependencies: C37,C39,C41–43; M.29/K.43. Construct onto vacuum-preserving unitary W from full bounded comparison Hilbert space onto the cyclic local reconstruction, intertwining semigroups for every physical t≥0. -/
   c49_ontoBoundedLocalIntertwiner : Prop
@@ -610,6 +622,25 @@ structure ContinuumAcceptance (p : ContinuumStatements) : Prop where
 
 def continuumLedgerOpenIDs : List String :=
   ["C07", "C08", "C09", "C10", "C11", "C12", "C14", "C15", "C17", "C19", "C21", "C23", "C24", "C25", "C26", "C27", "C28", "C29", "C30", "C31", "C32", "C33", "C34", "C35", "C36", "C37", "C40", "C41", "C42", "C43", "C46", "C49", "C52"]
+
+/-- A conditional interface can be blocked by missing evidence without adding
+an independent direct-open component to the 33-label source registry.
+allOf lists required evidence; each group in oneOf requires at least one
+alternative. This is a targeted audit of C13 and C48, not an exhaustive
+transitive-closure ledger or a proof of any of their physical hypotheses. -/
+structure ContinuumBlockedDependency where
+  interfaceID : String
+  allOf : List String
+  oneOf : List (List String)
+
+def continuumLedgerAuditedBlockedDependencies : List ContinuumBlockedDependency :=
+  [{ interfaceID := "C13", allOf := ["C12", "J.35"], oneOf := [] },
+   { interfaceID := "C48", allOf := ["C45"], oneOf := [["C13", "C47"]] }]
+
+/-- These two audited conditional labels are deliberately distinct from the
+33 direct-open component labels. This asserts only list size. -/
+theorem continuum_audited_blocked_labels_count :
+    continuumLedgerAuditedBlockedDependencies.length = 2 := by decide
 
 /-- Machine-checkable dependency counts; counts are labels, not a proof-completion metric. -/
 theorem continuum_open_labels_count : continuumLedgerOpenIDs.length = 33 := by decide
@@ -774,7 +805,9 @@ theorem exam_cut_complement_invariance : ∀ p q c : ℝ, q = 1-p → p+q=1 → 
 
 set_option maxHeartbeats 35000 in
 theorem exam_exp_positivity : ∀ t m : ℝ, 0 < Real.exp (-t*m) := by
-  intros; exact?
+  -- Original search retained for provenance:
+  -- intros; exact?
+  intros; expose_names; exact Real.exp_pos (-t * m)
 #print axioms exam_exp_positivity
 
 set_option maxHeartbeats 35000 in
@@ -835,7 +868,9 @@ theorem exam_cut_complement_invariance : ∀ p q c : ℝ, q = 1-p → p+q=1 → 
 
 set_option maxHeartbeats 35000 in
 theorem exam_exp_positivity : ∀ t m : ℝ, 0 < Real.exp (-t*m) := by
-  intros; exact?
+  -- Original search retained for provenance:
+  -- intros; exact?
+  intros; expose_names; exact M004.NeoYMExamStrict.exam_exp_positivity t m
 #print axioms exam_exp_positivity
 
 set_option maxHeartbeats 35000 in
@@ -3136,17 +3171,19 @@ namespace NeoYMObstructionAtoms
 
 set_option maxHeartbeats 100000 in
 theorem neo_threshold_eventual : ∀ (f : ℕ → ℝ) (e : ℝ), Tendsto f atTop (𝓝 0) → 0 < e → ∀ᶠ n in atTop, f n < e := by
-  -- Historical proof-search fallback scripts (kept for provenance):
-  --   first
-  --     | (intros; solve_by_elim; done)
-  --     | (intros; aesop; done)
-  --     | (intros; first | solve_by_elim | exact?; done)
-  --     | (intros; exact?; done)
-  --     | (intros; apply?; done)
-  --     | (intros; first | exact? | assumption; done)
-  --     | (intros; grind; done)
-  --     | (intros; simp_all; done)
-  intros; first | solve_by_elim | exact?
+  -- Original search retained for provenance:
+  -- -- Historical proof-search fallback scripts (kept for provenance):
+  -- --   first
+  -- --     | (intros; solve_by_elim; done)
+  -- --     | (intros; aesop; done)
+  -- --     | (intros; first | solve_by_elim | exact?; done)
+  -- --     | (intros; exact?; done)
+  -- --     | (intros; apply?; done)
+  -- --     | (intros; first | exact? | assumption; done)
+  -- --     | (intros; grind; done)
+  -- --     | (intros; simp_all; done)
+  -- intros; first | solve_by_elim | exact?
+  intros; expose_names; exact Tendsto.eventually_lt_const h_1 h
 #print axioms neo_threshold_eventual
 
 -- set_option maxHeartbeats 100000 in
@@ -3184,31 +3221,33 @@ theorem dep_convergence : Tendsto (fun n : ℕ => (1/2:ℝ)^n) atTop (𝓝 0) :=
     | (intros; nlinarith; done)
     | (intros; positivity; done)
     | (intros; norm_num; done)
-    | (exact?; done)
-    | (intros; exact?; done)
+    -- Historical unselected fallback: | (exact?; done)
+    -- Historical unselected fallback: | (intros; exact?; done)
     | (intros; simp; done)
     | (intros; rw [← div_pow]; norm_num; done)
 #print axioms dep_convergence
 
 set_option maxHeartbeats 70000 in
 theorem dep_threshold : ∀ (f : ℕ → ℝ) (e : ℝ), Tendsto f atTop (𝓝 0) → 0 < e → ∀ᶠ n in atTop, f n < e := by
-  first
-    | (intros; exact?; done)
-    | (exact?; done)
-    | (apply?; done)
-    | (solve_by_elim; done)
-    | (intros; apply?; done)
+  -- Original search retained for provenance:
+  -- first
+  -- | (intros; exact?; done)
+  -- | (exact?; done)
+  -- | (apply?; done)
+  -- | (solve_by_elim; done)
+  -- | (intros; apply?; done)
+  intros; expose_names; exact M036.NeoYMObstructionAtoms.neo_threshold_eventual f e h h_1
 #print axioms dep_threshold
 
 set_option maxHeartbeats 70000 in
 theorem dep_witness : ∀ (P : ℕ → Prop), (∀ᶠ n in atTop, P n) → ∃ n, P n := by
   first
     | (intros; aesop; done)
-    | (exact?; done)
+    -- Historical unselected fallback: | (exact?; done)
     | (apply?; done)
     | (solve_by_elim; done)
-    | (intros; exact?; done)
-    | (intros; first | aesop | exact?; done)
+    -- Historical unselected fallback: | (intros; exact?; done)
+    -- Historical unselected fallback: | (intros; first | aesop | exact?; done)
 #print axioms dep_witness
 
 -- set_option maxHeartbeats 75000 in
@@ -3298,11 +3337,11 @@ set_option maxHeartbeats 75000 in
 theorem neo_assembly_finalist_8 : ∀ e : ℝ, 0 < e → ∃ n : ℕ, (1/2:ℝ)^n < e := by
   first
     | (intros; apply dep_witness; solve_by_elim [dep_threshold,dep_convergence]; done)
-    | (intros; exact?; done)
+    -- Historical unselected fallback: | (intros; exact?; done)
     | (intros; apply?; done)
     | (intros; simp_all; done)
     | (intros; positivity; done)
-    | (intros; first | exact? | assumption; done)
+    -- Historical unselected fallback: | (intros; first | exact? | assumption; done)
 #print axioms neo_assembly_finalist_8
 
 -- set_option maxHeartbeats 75000 in
@@ -3341,53 +3380,61 @@ namespace NeoYMTwoMillion
 
 set_option maxHeartbeats 70000 in
 theorem neo_threshold_eventual_team_1 : ∀ (f : ℕ → ℝ) (e : ℝ), Tendsto f atTop (𝓝 0) → 0 < e → ∀ᶠ n in atTop, f n < e := by
-  -- Historical proof-search fallback scripts (kept for provenance):
-  --   first
-  --     | (intros; exact?; done)
-  --     | (exact?; done)
-  --     | (apply?; done)
-  --     | (solve_by_elim; done)
-  --     | (intros; apply?; done)
-  intros; exact?
+  -- Original search retained for provenance:
+  -- -- Historical proof-search fallback scripts (kept for provenance):
+  -- --   first
+  -- --     | (intros; exact?; done)
+  -- --     | (exact?; done)
+  -- --     | (apply?; done)
+  -- --     | (solve_by_elim; done)
+  -- --     | (intros; apply?; done)
+  -- intros; exact?
+  intros; expose_names; exact M036.NeoYMObstructionAtoms.neo_threshold_eventual f e h h_1
 #print axioms neo_threshold_eventual_team_1
 
 set_option maxHeartbeats 70000 in
 theorem neo_threshold_eventual_team_2 : ∀ (f : ℕ → ℝ) (e : ℝ), Tendsto f atTop (𝓝 0) → 0 < e → ∀ᶠ n in atTop, f n < e := by
-  -- Historical proof-search fallback scripts (kept for provenance):
-  --   first
-  --     | (intros; solve_by_elim; done)
-  --     | (exact?; done)
-  --     | (apply?; done)
-  --     | (solve_by_elim; done)
-  --     | (intros; exact?; done)
-  --     | (intros; first | solve_by_elim | exact?; done)
-  exact?
+  -- Original search retained for provenance:
+  -- -- Historical proof-search fallback scripts (kept for provenance):
+  -- --   first
+  -- --     | (intros; solve_by_elim; done)
+  -- --     | (exact?; done)
+  -- --     | (apply?; done)
+  -- --     | (solve_by_elim; done)
+  -- --     | (intros; exact?; done)
+  -- --     | (intros; first | solve_by_elim | exact?; done)
+  -- exact?
+  exact fun f e a a_1 => M036.NeoYMObstructionAtoms.neo_threshold_eventual f e a a_1
 #print axioms neo_threshold_eventual_team_2
 
 set_option maxHeartbeats 70000 in
 theorem neo_threshold_eventual_team_3 : ∀ (f : ℕ → ℝ) (e : ℝ), Tendsto f atTop (𝓝 0) → 0 < e → ∀ᶠ n in atTop, f n < e := by
-  -- Historical proof-search fallback scripts (kept for provenance):
-  --   first
-  --     | (intros; aesop; done)
-  --     | (exact?; done)
-  --     | (apply?; done)
-  --     | (solve_by_elim; done)
-  --     | (intros; exact?; done)
-  --     | (intros; first | aesop | exact?; done)
-  exact?
+  -- Original search retained for provenance:
+  -- -- Historical proof-search fallback scripts (kept for provenance):
+  -- --   first
+  -- --     | (intros; aesop; done)
+  -- --     | (exact?; done)
+  -- --     | (apply?; done)
+  -- --     | (solve_by_elim; done)
+  -- --     | (intros; exact?; done)
+  -- --     | (intros; first | aesop | exact?; done)
+  -- exact?
+  exact fun f e a a_1 => M036.NeoYMObstructionAtoms.neo_threshold_eventual f e a a_1
 #print axioms neo_threshold_eventual_team_3
 
 set_option maxHeartbeats 70000 in
 theorem neo_threshold_eventual_team_4 : ∀ (f : ℕ → ℝ) (e : ℝ), Tendsto f atTop (𝓝 0) → 0 < e → ∀ᶠ n in atTop, f n < e := by
-  -- Historical proof-search fallback scripts (kept for provenance):
-  --   first
-  --     | (intros; simp_all; done)
-  --     | (exact?; done)
-  --     | (apply?; done)
-  --     | (solve_by_elim; done)
-  --     | (intros; exact?; done)
-  --     | (intros; first | simp_all | exact?; done)
-  exact?
+  -- Original search retained for provenance:
+  -- -- Historical proof-search fallback scripts (kept for provenance):
+  -- --   first
+  -- --     | (intros; simp_all; done)
+  -- --     | (exact?; done)
+  -- --     | (apply?; done)
+  -- --     | (solve_by_elim; done)
+  -- --     | (intros; exact?; done)
+  -- --     | (intros; first | simp_all | exact?; done)
+  -- exact?
+  exact fun f e a a_1 => M036.NeoYMObstructionAtoms.neo_threshold_eventual f e a a_1
 #print axioms neo_threshold_eventual_team_4
 
 -- set_option maxHeartbeats 70000 in
@@ -4619,7 +4666,9 @@ variable {d : ℕ} {T : E →ₗ[ℝ] E} (hT : T.IsSymmetric) (hn : Module.finra
 
 
 theorem sq_step : ∀ a : ℝ, 0 ≤ a^2 := by
-  exact?
+  -- Original search retained for provenance:
+  -- exact?
+  exact fun a => sq_nonneg a
 #print axioms sq_step
 
 theorem mul_step : ∀ a b z : ℝ, a ≤ b → 0 ≤ z → a*z ≤ b*z := by
@@ -4627,7 +4676,9 @@ theorem mul_step : ∀ a b z : ℝ, a ≤ b → 0 ≤ z → a*z ≤ b*z := by
 #print axioms mul_step
 
 theorem join_step : ∀ a b l0 l1 : ℝ, l0*a^2 ≤ l1*a^2 → l0*a^2+l1*b^2 ≤ l1*(a^2+b^2) := by
-  intros; rw [mul_add]; exact? 
+  -- Original search retained for provenance:
+  -- intros; rw [mul_add]; exact? 
+  intros; rw [mul_add]; expose_names; exact add_le_add_left h (l1 * b ^ 2)
 #print axioms join_step
 
 -- set_option maxHeartbeats 100000 in
@@ -4703,7 +4754,9 @@ theorem neo_join_rewriting : ∀ a b l0 l1 : ℝ, l0*a^2 ≤ l1*a^2 → l0*a^2+l
 
 set_option maxHeartbeats 100000 in
 theorem neo_join_retrieval : ∀ a b l0 l1 : ℝ, l0*a^2 ≤ l1*a^2 → l0*a^2+l1*b^2 ≤ l1*(a^2+b^2) := by
-  intros; rw [mul_add]; exact? 
+  -- Original search retained for provenance:
+  -- intros; rw [mul_add]; exact? 
+  intros; rw [mul_add]; expose_names; exact add_le_add_left h (l1 * b ^ 2)
 #print axioms neo_join_retrieval
 
 end NeoYMJoinInstances
@@ -4722,7 +4775,9 @@ variable {d : ℕ} {T : E →ₗ[ℝ] E} (hT : T.IsSymmetric) (hn : Module.finra
 
 set_option maxHeartbeats 100000 in
 theorem neo_ordered_retry_retrieval : Antitone (hT.eigenvalues hn) := by
-  exact?
+  -- Original search retained for provenance:
+  -- exact?
+  exact LinearMap.IsSymmetric.eigenvalues_antitone hT hn
 #print axioms neo_ordered_retry_retrieval
 
 -- set_option maxHeartbeats 100000 in
@@ -4745,7 +4800,9 @@ theorem neo_ordered_retry_retrieval : Antitone (hT.eigenvalues hn) := by
 
 set_option maxHeartbeats 100000 in
 theorem neo_square_nonnegative_retrieval : ∀ a : ℝ, 0 ≤ a^2 := by
-  exact?
+  -- Original search retained for provenance:
+  -- exact?
+  exact fun a => M049.NeoYMAssemblyInstances.sq_step a
 #print axioms neo_square_nonnegative_retrieval
 
 -- set_option maxHeartbeats 100000 in
@@ -4768,7 +4825,9 @@ theorem neo_square_nonnegative_retrieval : ∀ a : ℝ, 0 ≤ a^2 := by
 
 set_option maxHeartbeats 100000 in
 theorem neo_multiply_bound_retrieval : ∀ a b z : ℝ, a ≤ b → 0 ≤ z → a*z ≤ b*z := by
-  exact?
+  -- Original search retained for provenance:
+  -- exact?
+  exact fun a b z a_1 a_2 => M049.NeoYMAssemblyInstances.mul_step a b z a_1 a_2
 #print axioms neo_multiply_bound_retrieval
 
 -- set_option maxHeartbeats 100000 in
@@ -4790,7 +4849,9 @@ theorem neo_multiply_bound_algebra_retry : ∀ a b z : ℝ, a ≤ b → 0 ≤ z 
 
 set_option maxHeartbeats 100000 in
 theorem neo_weighted_join_retrieval : ∀ a b l0 l1 : ℝ, l0*a^2 ≤ l1*a^2 → l0*a^2+l1*b^2 ≤ l1*(a^2+b^2) := by
-  exact?
+  -- Original search retained for provenance:
+  -- exact?
+  exact fun a b l0 l1 a_1 => M049.NeoYMAssemblyInstances.join_step a b l0 l1 a_1
 #print axioms neo_weighted_join_retrieval
 
 -- set_option maxHeartbeats 100000 in
@@ -4995,11 +5056,15 @@ theorem verified_coordinate_cancel : ∀ u v : ℝ, v*u+(-u)*v=0 := by
 #print axioms verified_coordinate_cancel
 
 theorem verified_sorted_spectrum : Antitone (hT.eigenvalues hn) := by
-  exact?
+  -- Original search retained for provenance:
+  -- exact?
+  exact M051.NeoYMSpectralFork.neo_ordered_retry_retrieval hT hn
 #print axioms verified_sorted_spectrum
 
 theorem sq_step : ∀ a : ℝ, 0 ≤ a^2 := by
-  exact?
+  -- Original search retained for provenance:
+  -- exact?
+  exact fun a => M049.NeoYMAssemblyInstances.sq_step a
 #print axioms sq_step
 
 theorem mul_step : ∀ a b z : ℝ, a ≤ b → 0 ≤ z → a*z ≤ b*z := by
@@ -5007,7 +5072,9 @@ theorem mul_step : ∀ a b z : ℝ, a ≤ b → 0 ≤ z → a*z ≤ b*z := by
 #print axioms mul_step
 
 theorem join_step : ∀ a b l0 l1 : ℝ, l0*a^2 ≤ l1*a^2 → l0*a^2+l1*b^2 ≤ l1*(a^2+b^2) := by
-  intros; rw [mul_add]; exact? 
+  -- Original search retained for provenance:
+  -- intros; rw [mul_add]; exact? 
+  intros; rw [mul_add]; expose_names; exact add_le_add_left h (l1 * b ^ 2)
 #print axioms join_step
 
 
@@ -7506,6 +7573,240 @@ abbrev Omega (k : Fin 3 → Nat) := SpatialLink k → SU2
 #print axioms su2_continuous_inv
 #print axioms su2_topological_group
 #print axioms Omega
+end AxiomWilsonStationaryCandidate
+
+/-! Finite periodic Wilson probability model on constructed finite-time domain.
+Separate from original alltime stationary Wilson law, gauge/reflection positivity, physical gap and continuum identification.
+Exact standalone native certificate Lean 4.37.0-rc2, source SHA256 26632996d31d4ebe67773bf161b97737c94d093eb39f11a86ff60d056c156a81.
+-/ 
+namespace AxiomWilsonStationaryCandidate
+theorem su2_trace_defect_bounded (U : SU2) :
+    0 ≤ 1 - (Matrix.trace (U : Matrix (Fin 2) (Fin 2) ℂ)).re / 2 ∧
+      1 - (Matrix.trace (U : Matrix (Fin 2) (Fin 2) ℂ)).re / 2 ≤ 2 := by
+  have h0 := (Complex.abs_re_le_norm ((U : Matrix (Fin 2) (Fin 2) ℂ) 0 0)).trans
+    (su2_entry_norm_le_one U 0 0)
+  have h1 := (Complex.abs_re_le_norm ((U : Matrix (Fin 2) (Fin 2) ℂ) 1 1)).trans
+    (su2_entry_norm_le_one U 1 1)
+  grind [Matrix.trace_fin_two, Complex.add_re, abs_le]
+#print axioms su2_trace_defect_bounded
+end AxiomWilsonStationaryCandidate
+
+namespace MassGapArchive.ConstructedDomain
+def finiteTimePeriod (t : Nat) : Nat := 2 ^ (t + 2)
+abbrev FiniteTime (t : Nat) := Fin (finiteTimePeriod t)
+abbrev FiniteOrigin (k : Fin 3 → Nat) (t : Nat) := FiniteTime t × SpatialSite k
+abbrev FiniteDirection := Sum (Fin 3) Unit
+def finiteDirectionToRaw : FiniteDirection → Direction
+  | .inl i => .spatial i
+  | .inr _ => .temporal
+abbrev FiniteRawLink (k : Fin 3 → Nat) (t : Nat) := FiniteOrigin k t × FiniteDirection
+
+def finiteTimeNext (t : Nat) (x : FiniteTime t) : FiniteTime t :=
+  ⟨x.val.succ % finiteTimePeriod t,
+    Nat.mod_lt _ (Nat.lt_of_lt_of_le (by decide : 0 < 4) (period_ge_four (fun _ => t) 0))⟩
+def finiteNext (k : Fin 3 → Nat) (t : Nat) (x : FiniteOrigin k t) : FiniteDirection → FiniteOrigin k t
+  | .inl i => (x.1, spatialNext k x.2 i)
+  | .inr _ => (finiteTimeNext t x.1, x.2)
+def finitePlaquette (k : Fin 3 → Nat) (t : Nat) (x : FiniteOrigin k t)
+    (d e : FiniteDirection) (_ : d ≠ e) : List (FiniteRawLink k t × Bool) :=
+  [((x, d), true), ((finiteNext k t x d, e), true),
+   ((finiteNext k t x e, d), false), ((x, e), false)]
+abbrev FiniteGaugeGroup := ↥(Matrix.specialUnitaryGroup (Fin 2) ℂ)
+def finitePlaquetteHolonomy (k : Fin 3 → Nat) (t : Nat)
+    (u : FiniteRawLink k t → FiniteGaugeGroup) (x : FiniteOrigin k t)
+    (d e : FiniteDirection) (h : d ≠ e) : FiniteGaugeGroup :=
+  (finitePlaquette k t x d e h).foldl
+    (fun a edge => a * (if edge.2 then u edge.1 else (u edge.1)⁻¹)) 1
+-- v13 exact normalized SU2 plaquette defect, trace divided by rank 2.
+def finiteDirectionRank : FiniteDirection → Nat
+  | .inl i => i.val
+  | .inr _ => 3
+noncomputable def finitePlaquetteDefect (k : Fin 3 → Nat) (t : Nat)
+    (u : FiniteRawLink k t → FiniteGaugeGroup) (x : FiniteOrigin k t)
+    (d e : FiniteDirection) (h : d ≠ e) : ℝ :=
+  1 - (Matrix.trace (finitePlaquetteHolonomy k t u x d e h :
+    Matrix (Fin 2) (Fin 2) ℂ)).re / 2
+-- Sum each positive anchor and increasing direction pair once; coupling beta is separate.
+noncomputable def finiteWilsonAction (k : Fin 3 → Nat) (t : Nat)
+    (u : FiniteRawLink k t → FiniteGaugeGroup) : ℝ :=
+  ∑ x : FiniteOrigin k t, ∑ d : FiniteDirection, ∑ e : FiniteDirection,
+    if h : finiteDirectionRank d < finiteDirectionRank e then
+      finitePlaquetteDefect k t u x d e
+        (fun he => (Nat.ne_of_lt h) (congrArg finiteDirectionRank he))
+    else 0
+local instance : ContinuousInv FiniteGaugeGroup :=
+  ⟨continuous_induced_rng.mpr continuous_subtypeVal.star⟩
+local instance : IsTopologicalGroup FiniteGaugeGroup where
+theorem finitePlaquetteHolonomy_continuous (k : Fin 3 → Nat) (t : Nat)
+    (x : FiniteOrigin k t) (d e : FiniteDirection) (h : d ≠ e) :
+    Continuous (fun u : FiniteRawLink k t → FiniteGaugeGroup =>
+      finitePlaquetteHolonomy k t u x d e h) :=
+  ((((continuous_const : Continuous (fun _ : FiniteRawLink k t → FiniteGaugeGroup =>
+       (1 : FiniteGaugeGroup))).mul
+       (continuous_apply (x, d))).mul
+       (continuous_apply (finiteNext k t x d, e))).mul
+       (continuous_apply (finiteNext k t x e, d)).inv).mul
+       (continuous_apply (x, e)).inv
+theorem finitePlaquetteDefect_continuous (k : Fin 3 → Nat) (t : Nat)
+    (x : FiniteOrigin k t) (d e : FiniteDirection) (h : d ≠ e) :
+    Continuous (fun u : FiniteRawLink k t → FiniteGaugeGroup =>
+      finitePlaquetteDefect k t u x d e h) :=
+  continuous_const.sub ((Complex.continuous_re.comp
+    (finitePlaquetteHolonomy_continuous k t x d e h).subtypeVal.matrix_trace).div_const 2)
+theorem finiteWilsonAction_continuous (k : Fin 3 → Nat) (t : Nat) :
+    Continuous (finiteWilsonAction k t) := by
+  unfold finiteWilsonAction
+  refine continuous_finsetSum _ (fun x _ =>
+    continuous_finsetSum _ (fun d _ => continuous_finsetSum _ (fun e _ => ?_)))
+  by_cases h : finiteDirectionRank d < finiteDirectionRank e
+  · simpa only [dite_eq_left h] using
+      finitePlaquetteDefect_continuous k t x d e
+        (fun he => (Nat.ne_of_lt h) (congrArg finiteDirectionRank he))
+  · simpa only [dite_eq_right h] using
+      (continuous_const : Continuous (fun _ : FiniteRawLink k t → FiniteGaugeGroup => (0 : ℝ)))
+open scoped ENNReal
+open MeasureTheory TopologicalSpace
+local instance : SecondCountableTopology (Matrix (Fin 2) (Fin 2) ℂ) :=
+  inferInstanceAs (SecondCountableTopology (Fin 2 → Fin 2 → ℂ))
+local instance : SecondCountableTopology FiniteGaugeGroup :=
+  Topology.IsInducing.subtypeVal.secondCountableTopology
+noncomputable section
+local instance : MeasurableSpace FiniteGaugeGroup := borel FiniteGaugeGroup
+local instance : BorelSpace FiniteGaugeGroup := ⟨rfl⟩
+noncomputable def finiteWilsonWeight (k : Fin 3 → Nat) (t : Nat) (β : ℝ)
+    (u : FiniteRawLink k t → FiniteGaugeGroup) : ℝ≥0∞ :=
+  ENNReal.ofReal (Real.exp (-β * finiteWilsonAction k t u))
+theorem finiteWilsonWeight_continuous (k : Fin 3 → Nat) (t : Nat) (β : ℝ) :
+    Continuous (finiteWilsonWeight k t β) :=
+  ENNReal.continuous_ofReal.comp
+    (Real.continuous_exp.comp (continuous_const.mul (finiteWilsonAction_continuous k t)))
+theorem finiteWilsonWeight_measurable (k : Fin 3 → Nat) (t : Nat) (β : ℝ) :
+    Measurable (finiteWilsonWeight k t β) :=
+  (finiteWilsonWeight_continuous k t β).measurable
+theorem finiteWilsonWeight_pos (k : Fin 3 → Nat) (t : Nat) (β : ℝ)
+    (u : FiniteRawLink k t → FiniteGaugeGroup) :
+    0 < finiteWilsonWeight k t β u :=
+  ENNReal.ofReal_pos.mpr (Real.exp_pos _)
+theorem finiteWilsonWeight_lt_top (k : Fin 3 → Nat) (t : Nat) (β : ℝ)
+    (u : FiniteRawLink k t → FiniteGaugeGroup) :
+    finiteWilsonWeight k t β u < ⊤ :=
+  ENNReal.ofReal_lt_top
+theorem finitePlaquetteDefect_nonneg (k : Fin 3 → Nat) (t : Nat)
+    (u : FiniteRawLink k t → FiniteGaugeGroup) (x : FiniteOrigin k t)
+    (d e : FiniteDirection) (h : d ≠ e) :
+    0 ≤ finitePlaquetteDefect k t u x d e h :=
+  (AxiomWilsonStationaryCandidate.su2_trace_defect_bounded
+    (finitePlaquetteHolonomy k t u x d e h)).1
+theorem finiteWilsonAction_nonneg (k : Fin 3 → Nat) (t : Nat)
+    (u : FiniteRawLink k t → FiniteGaugeGroup) : 0 ≤ finiteWilsonAction k t u := by
+  unfold finiteWilsonAction
+  refine Finset.sum_nonneg (fun x _ =>
+    Finset.sum_nonneg (fun d _ => Finset.sum_nonneg (fun e _ => ?_)))
+  by_cases h : finiteDirectionRank d < finiteDirectionRank e
+  · simpa only [dite_eq_left h] using
+      finitePlaquetteDefect_nonneg k t u x d e
+        (fun he => (Nat.ne_of_lt h) (congrArg finiteDirectionRank he))
+  · simp only [dite_eq_right h, le_refl]
+theorem finiteWilsonWeight_le_one (k : Fin 3 → Nat) (t : Nat) (β : ℝ)
+    (hβ : 0 ≤ β) (u : FiniteRawLink k t → FiniteGaugeGroup) :
+    finiteWilsonWeight k t β u ≤ 1 :=
+  ENNReal.ofReal_le_one.mpr (Real.exp_le_one_iff.mpr
+    (mul_nonpos_of_nonpos_of_nonneg (neg_nonpos.mpr hβ) (finiteWilsonAction_nonneg k t u)))
+#print axioms finiteTimePeriod
+#print axioms FiniteRawLink
+#print axioms finiteDirectionToRaw
+#print axioms finiteTimeNext
+#print axioms finiteNext
+#print axioms finitePlaquette
+#print axioms finitePlaquetteHolonomy
+#print axioms finiteDirectionRank
+#print axioms finitePlaquetteDefect
+#print axioms finiteWilsonAction
+#print axioms finitePlaquetteHolonomy_continuous
+#print axioms finitePlaquetteDefect_continuous
+#print axioms finiteWilsonAction_continuous
+#print axioms finiteWilsonWeight
+#print axioms finiteWilsonWeight_continuous
+#print axioms finiteWilsonWeight_measurable
+#print axioms finiteWilsonWeight_pos
+#print axioms finiteWilsonWeight_lt_top
+#print axioms finitePlaquetteDefect_nonneg
+#print axioms finiteWilsonAction_nonneg
+#print axioms finiteWilsonWeight_le_one
+end
+end MassGapArchive.ConstructedDomain
+
+namespace AxiomWilsonStationaryCandidate
+open MeasureTheory TopologicalSpace
+open scoped ENNReal
+local instance : CompactSpace SU2 := su2_compactSpace
+local instance : IsTopologicalGroup SU2 := su2_topological_group
+local instance : SecondCountableTopology Mat2 :=
+  inferInstanceAs (SecondCountableTopology (Fin 2 → Fin 2 → ℂ))
+local instance : SecondCountableTopology SU2 :=
+  Topology.IsInducing.subtypeVal.secondCountableTopology
+noncomputable section
+local instance : MeasurableSpace SU2 := borel SU2
+local instance : BorelSpace SU2 := ⟨rfl⟩
+noncomputable def su2NormalizedHaar : Measure SU2 :=
+  Measure.haarMeasure (⊤ : PositiveCompacts SU2)
+theorem su2NormalizedHaar_univ : su2NormalizedHaar Set.univ = 1 :=
+  Measure.haarMeasure_self
+local instance : IsProbabilityMeasure su2NormalizedHaar := ⟨su2NormalizedHaar_univ⟩
+noncomputable def finiteProductHaar (k : Fin 3 → Nat) (t : Nat) :
+    Measure (MassGapArchive.ConstructedDomain.FiniteRawLink k t → SU2) :=
+  Measure.pi (fun _ : MassGapArchive.ConstructedDomain.FiniteRawLink k t => su2NormalizedHaar)
+theorem finiteProductHaar_univ (k : Fin 3 → Nat) (t : Nat) :
+    finiteProductHaar k t Set.univ = 1 :=
+  show (Measure.pi (fun _ : MassGapArchive.ConstructedDomain.FiniteRawLink k t => su2NormalizedHaar)) Set.univ = 1 from measure_univ
+local instance (k : Fin 3 → Nat) (t : Nat) : IsProbabilityMeasure (finiteProductHaar k t) :=
+  ⟨finiteProductHaar_univ k t⟩
+
+open MassGapArchive.ConstructedDomain
+noncomputable def finiteWilsonZ (k : Fin 3 → Nat) (t : Nat) (β : ℝ) : ℝ≥0∞ :=
+  ∫⁻ u, finiteWilsonWeight k t β u ∂finiteProductHaar k t
+theorem finiteWilsonZ_pos (k : Fin 3 → Nat) (t : Nat) (β : ℝ) :
+    0 < finiteWilsonZ k t β := by
+  unfold finiteWilsonZ
+  apply (lintegral_pos_iff_support (finiteWilsonWeight_measurable k t β)).mpr
+  rw [show Function.support (finiteWilsonWeight k t β) = Set.univ from
+      Set.eq_univ_of_forall (fun u => ne_of_gt (finiteWilsonWeight_pos k t β u))]
+  rw [finiteProductHaar_univ]
+  exact zero_lt_one
+#print axioms su2NormalizedHaar
+#print axioms su2NormalizedHaar_univ
+#print axioms finiteProductHaar
+#print axioms finiteProductHaar_univ
+#print axioms finiteWilsonZ
+#print axioms finiteWilsonZ_pos
+theorem finiteWilsonZ_le_one (k : Fin 3 → Nat) (t : Nat) (β : ℝ) (hβ : 0 ≤ β) :
+    finiteWilsonZ k t β ≤ 1 := by
+  calc
+    finiteWilsonZ k t β ≤ ∫⁻ _, (1 : ℝ≥0∞) ∂finiteProductHaar k t :=
+      lintegral_mono (finiteWilsonWeight_le_one k t β hβ)
+    _ = 1 := by simp [lintegral_const]
+#print axioms finiteWilsonZ_le_one
+theorem finiteWilsonZ_lt_top (k : Fin 3 → Nat) (t : Nat) (β : ℝ) (hβ : 0 ≤ β) :
+    finiteWilsonZ k t β < ⊤ :=
+  lt_of_le_of_lt (finiteWilsonZ_le_one k t β hβ) ENNReal.one_lt_top
+#print axioms finiteWilsonZ_lt_top
+noncomputable def finiteWilsonMeasure (k : Fin 3 → Nat) (t : Nat) (β : ℝ) :
+    Measure (FiniteRawLink k t → SU2) :=
+  (finiteWilsonZ k t β)⁻¹ • (finiteProductHaar k t).withDensity (finiteWilsonWeight k t β)
+theorem finiteWilsonMeasure_univ (k : Fin 3 → Nat) (t : Nat) (β : ℝ) (hβ : 0 ≤ β) :
+    finiteWilsonMeasure k t β Set.univ = 1 := by
+  rw [finiteWilsonMeasure, smul_apply, withDensity_apply _ MeasurableSet.univ,
+    Measure.restrict_univ]
+  change (finiteWilsonZ k t β)⁻¹ * finiteWilsonZ k t β = 1
+  exact ENNReal.inv_mul_cancel (ne_of_gt (finiteWilsonZ_pos k t β))
+    (ne_of_lt (finiteWilsonZ_lt_top k t β hβ))
+#print axioms finiteWilsonMeasure
+#print axioms finiteWilsonMeasure_univ
+theorem finiteWilsonMeasure_probability (k : Fin 3 → Nat) (t : Nat) (β : ℝ) (hβ : 0 ≤ β) :
+    IsProbabilityMeasure (finiteWilsonMeasure k t β) :=
+  ⟨finiteWilsonMeasure_univ k t β hβ⟩
+#print axioms finiteWilsonMeasure_probability
+end
 end AxiomWilsonStationaryCandidate
 
 #massgapAuditAll

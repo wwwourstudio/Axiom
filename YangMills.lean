@@ -8170,4 +8170,71 @@ theorem finiteLinkRawReflection_involutive (k : Fin 3 → Nat) (t : Nat) :
 #print axioms finiteLinkRawReflection_involutive
 end MassGapArchive.ConstructedDomain
 
+
+/-! FIN-C03.RP02b actual gauge-valued reflection and ordered signed path identity.
+No reanchored plaquette trace, action/measure invariance or reflection positivity is asserted. -/
+namespace MassGapArchive.ConstructedDomain
+/-- Actual finite SU(2) link configuration reflection. Spatial representatives
+    retain orientation, temporal representatives are inverted. -/
+def finiteReflectConfiguration (k : Fin 3 → Nat) (t : Nat)
+    (r : FiniteTime t → FiniteTime t) (u : FiniteRawLink k t → FiniteGaugeGroup) :
+    FiniteRawLink k t → FiniteGaugeGroup :=
+  fun l => match l.2 with
+    | .inl _ => u (finiteReflectRawLink k t r l)
+    | .inr _ => (u (finiteReflectRawLink k t r l))⁻¹
+theorem finiteReflectConfiguration_involutive (k : Fin 3 → Nat) (t : Nat)
+    (r : FiniteTime t → FiniteTime t) (hr : Function.Involutive r)
+    (hrev : ∀ x, finiteTimeNext t (r (finiteTimeNext t x)) = r x) :
+    Function.Involutive (finiteReflectConfiguration k t r) := by
+  intro u
+  funext l
+  rcases l with ⟨⟨j, x⟩, d⟩
+  cases d with
+  | inl i => simp [finiteReflectConfiguration, finiteReflectRawLink, finiteReflectOrigin, hr j]
+  | inr v => simp [finiteReflectConfiguration, finiteReflectRawLink, finiteReflectOrigin, finiteNext, hrev j, hr j]
+/-- Signed evaluation uses the identical value/inverse convention of the root finite plaquette. -/
+def finiteSignedValue (k : Fin 3 → Nat) (t : Nat)
+    (u : FiniteRawLink k t → FiniteGaugeGroup) (l : FiniteSignedLink k t) : FiniteGaugeGroup :=
+  if l.2 then u l.1 else (u l.1)⁻¹
+theorem finiteReflectConfiguration_signedValue (k : Fin 3 → Nat) (t : Nat)
+    (r : FiniteTime t → FiniteTime t) (u : FiniteRawLink k t → FiniteGaugeGroup)
+    (l : FiniteSignedLink k t) :
+    finiteSignedValue k t (finiteReflectConfiguration k t r u) l =
+      finiteSignedValue k t u (finiteReflectSignedLink k t r l) := by
+  rcases l with ⟨⟨⟨j,x⟩,d⟩,b⟩
+  cases d <;> cases b <;>
+    simp [finiteSignedValue, finiteReflectConfiguration, finiteReflectSignedLink]
+/-- Ordered path holonomy, with group multiplication in the actual orientation order. -/
+def finitePathHolonomy (k : Fin 3 → Nat) (t : Nat)
+    (u : FiniteRawLink k t → FiniteGaugeGroup)
+    (path : List (FiniteSignedLink k t)) : FiniteGaugeGroup :=
+  path.foldl (fun a l => a * finiteSignedValue k t u l) 1
+theorem finitePathHolonomy_reflect (k : Fin 3 → Nat) (t : Nat)
+    (r : FiniteTime t → FiniteTime t) (u : FiniteRawLink k t → FiniteGaugeGroup)
+    (path : List (FiniteSignedLink k t)) :
+    finitePathHolonomy k t (finiteReflectConfiguration k t r u) path =
+      finitePathHolonomy k t u (path.map (finiteReflectSignedLink k t r)) := by
+  simp only [finitePathHolonomy, List.foldl_map, finiteReflectConfiguration_signedValue]
+theorem finitePlaquetteHolonomy_reflect_path (k : Fin 3 → Nat) (t : Nat)
+    (r : FiniteTime t → FiniteTime t) (u : FiniteRawLink k t → FiniteGaugeGroup)
+    (x : FiniteOrigin k t) (d e : FiniteDirection) (h : d ≠ e) :
+    finitePlaquetteHolonomy k t (finiteReflectConfiguration k t r u) x d e h =
+      finitePathHolonomy k t u ((finitePlaquette k t x d e h).map (finiteReflectSignedLink k t r)) :=
+  finitePathHolonomy_reflect k t r u (finitePlaquette k t x d e h)
+theorem finiteSiteConfigurationReflection_involutive (k : Fin 3 → Nat) (t : Nat) :
+    Function.Involutive (finiteReflectConfiguration k t (finiteTimeReflectSite t)) :=
+  finiteReflectConfiguration_involutive k t _ (finiteTimeReflectSite_involutive t)
+    (finiteTimeReflectSite_reverse_next t)
+theorem finiteLinkConfigurationReflection_involutive (k : Fin 3 → Nat) (t : Nat) :
+    Function.Involutive (finiteReflectConfiguration k t (finiteTimeReflectLink t)) :=
+  finiteReflectConfiguration_involutive k t _ (finiteTimeReflectLink_involutive t)
+    (finiteTimeReflectLink_reverse_next t)
+#print axioms finiteReflectConfiguration_involutive
+#print axioms finiteReflectConfiguration_signedValue
+#print axioms finitePathHolonomy_reflect
+#print axioms finitePlaquetteHolonomy_reflect_path
+#print axioms finiteSiteConfigurationReflection_involutive
+#print axioms finiteLinkConfigurationReflection_involutive
+end MassGapArchive.ConstructedDomain
+
 #massgapAuditAll

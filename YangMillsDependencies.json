@@ -684,9 +684,9 @@
         "ledgerStatus": "I at stated discretization",
         "hasOpenComponent": false,
         "actualFiniteSU2Binding": {
-          "status": "open_native_RP01_RP02a_only",
+          "status": "open_native_RP01_RP02a_RP02b_only",
           "node": "FIN-C03",
-          "scope": "Time site/link and raw oriented-link reflection geometry verified; configuration/action/measure reflection and true positivity remain open."
+          "scope": "Time site/link, raw oriented-link and gauge-valued config reflection plus reflected ordered-path holonomy verified; reanchored plaquette trace/action and measure reflection and true positivity remain open."
         }
       },
       {
@@ -3254,32 +3254,32 @@
     }
   },
   "finiteSU2NativeBinding": {
-    "scope": "Complete native finite SU2 C01/C02 and canonical typed finite prefix, historical arbitrary Prop interface only under explicit legacy conditional names, C03 RP01/RP02a geometry verified. No canonical acceptance of C03–C52, actual reflection positivity and continuum open.",
-    "baseRootGitBlob": "5e8753a0ca414c5c3c68ac930df64f824a1d0966",
-    "rootGitBlob": "af5e34cceddc70e6ab5a20bd0f710a66c5c204d1",
-    "rootSHA256": "3b67e062cca591b95d4eca21ae8fe1cf49f633d1d4b96666278f3776f16cd82b",
-    "rootBytes": 491808,
-    "rootLines": 8174,
+    "scope": "Complete native finite SU2 typed C01/C02 prefix, C03 RP01/RP02a/RP02b actual temporal and raw/gauge-valued configuration reflection, signed ordered path identities. Actual plaquette reanchoring/trace/action/measure reflection and reflection positivity, transfer, uniform physical gap and continuum unresolved.",
+    "baseRootGitBlob": "af5e34cceddc70e6ab5a20bd0f710a66c5c204d1",
+    "rootGitBlob": "d3fed16846a7b86bd40c72bdc8359fa8a3e6e2a4",
+    "rootSHA256": "43402ad067e8f6f11127c36ca1e4c4416ef5c72a1651ca115e2278331904a881",
+    "rootBytes": 496003,
+    "rootLines": 8241,
     "nativeLean": "4.37.0-rc2 (arm64-apple-darwin24.6.0)",
     "leanCommit": "97c12b4b3a30da846df0acb6ea9bedffa21428ea",
     "mathlibCommit": "0c200c9b54fe785fbaeea52be8f47c60245788bc",
     "nativeExit": 0,
     "nativeErrors": 0,
     "nativeWarnings": 0,
-    "finalArchiveTheoremsAxiomAudited": 705,
+    "finalArchiveTheoremsAxiomAudited": 714,
     "allowedAxioms": [
       "propext",
       "Classical.choice",
       "Quot.sound"
     ],
     "nativeLog": {
-      "path": "evidence/ym-native-root-finite-su2-typed-prefix/full-native.log",
-      "gitBlob": "cd9116ce9e6fb1db3e1d3b7e9ba1e24e1661cbe1",
-      "sha256": "8d4ff7036df49e3eaecdca2fa735fe2607975afd8a92fe167b61a03b32b43fd5",
+      "path": "evidence/ym-native-root-finite-su2-c03-rp02b/full-native.log",
+      "gitBlob": "b9917475a1d16749b36bf20fed7e6d55e59f411a",
+      "sha256": "51770fcc1e231fc9067b52fca226580797a025c3ef293edb646a32439374310b",
       "exitReceipt": 0
     },
-    "newExplicitTheorems": 1,
-    "newDefinitions": 1,
+    "newExplicitTheorems": 6,
+    "newDefinitions": 3,
     "actualPhysicalProofsClosed": 0,
     "nodes": [
       {
@@ -3526,15 +3526,23 @@
       },
       {
         "id": "FIN-C03.RP02b",
-        "status": "open_native_analytic_candidate",
+        "status": "native_verified",
         "deps": [
           "FIN-C03.RP02a"
         ],
-        "claim": "Actual gauge-configuration reflection on raw links with temporal inverse, involution, and signed holonomy transform."
+        "claim": "Actual finite gauge-valued raw configuration reflection with temporal inversion, both site/link involutions; signed link values and ordered reflected path identity including actual plaquette list. No reanchored plaquette trace yet.",
+        "declarations": [
+          "MassGapArchive.ConstructedDomain.finiteReflectConfiguration_involutive",
+          "MassGapArchive.ConstructedDomain.finiteReflectConfiguration_signedValue",
+          "MassGapArchive.ConstructedDomain.finitePathHolonomy_reflect",
+          "MassGapArchive.ConstructedDomain.finitePlaquetteHolonomy_reflect_path",
+          "MassGapArchive.ConstructedDomain.finiteSiteConfigurationReflection_involutive",
+          "MassGapArchive.ConstructedDomain.finiteLinkConfigurationReflection_involutive"
+        ]
       },
       {
         "id": "FIN-C03.RP02c",
-        "status": "blocked_native_analytic_candidate",
+        "status": "open_native_analytic_candidate",
         "deps": [
           "FIN-C03.RP02b",
           "FIN-C02"
@@ -3557,7 +3565,7 @@
         "deps": [
           "FIN-C03.RP02d"
         ],
-        "claim": "Raw oriented-link geometry RP02a accepted, actual configurations, plaquette trace/action, Haar and invariant Wilson law remain unproved natively."
+        "claim": "RP02a raw oriented link and RP02b gauge configuration plus path holonomy verified after integration; actual plaquette reanchoring/trace/action and Haar invariant Wilson measure remain unproved natively."
       },
       {
         "id": "FIN-C03.RP03",
@@ -3733,12 +3741,12 @@
       "nativeLogSHA256": "32a0764b0ff3a64156d8073523091e7296dc08c724675beffa8dbd2812c6011e"
     },
     "priorScopedFailureCandidate": "4ff3e0574718b21f7f031381c9b07588aa074f14",
-    "nextReady": "FIN-C03.RP02b",
+    "nextReady": "FIN-C03.RP02c",
     "C03ReflectionCandidate": {
       "source": "def3401bf0d50c02f3704b1e42e7afa8954c9227/evidence/ym-independent-dependency-graphs/FINITE-SU2-REFLECTION-POSITIVITY-C03-CANDIDATE.md",
-      "scope": "Only RP01 time and RP02a raw oriented-link geometry accepted after integration, no actual C03 closure. Actual analytic candidate remains unqualified for positivity.",
+      "scope": "Only RP01 time and RP02a/RP02b raw oriented geometry, configuration reflection and signed path identity accepted after integration; no actual C03 closure.",
       "readyNativeMathematical": [
-        "FIN-C03.RP02b",
+        "FIN-C03.RP02c",
         "FIN-C03.RP03",
         "FIN-C03.RP05"
       ]
@@ -4011,6 +4019,43 @@
       "finalAuditCount": 702,
       "nativeLogSHA256": "1da060225228c5f127c30525d04e37ddd02bb381e4c0df569c1d6a3347d32fa7"
     },
-    "newStructures": 1
+    "newStructures": 1,
+    "failureDrivenRP02b": {
+      "scope": "Actual manually selected RP02b typed proof leaf, not learned routing.",
+      "events": [
+        {
+          "attempt": "initial_review",
+          "status": "approval_review_interrupted",
+          "failure": "Authorization changed before approval could be applied, action did not run, explicitly non-policy denial."
+        },
+        {
+          "attempt": "single_authorized_retry_first_actual_native",
+          "exit": 0,
+          "sourceSHA256": "6d1246488d1c6791a7ce5116b95d2a1d14656124599b534cade3f5550935e25b",
+          "nativeLogSHA256": "98655e2356897864816080c2f4b83a07864bfa5ad375f0c596ff7136090fc9d9",
+          "warnings": 0,
+          "errors": 0,
+          "sorryAx": 0,
+          "next": "Complete-root native audit."
+        },
+        {
+          "attempt": "complete_root",
+          "exit": 0,
+          "sourceSHA256": "43402ad067e8f6f11127c36ca1e4c4416ef5c72a1651ca115e2278331904a881",
+          "logSHA256": "51770fcc1e231fc9067b52fca226580797a025c3ef293edb646a32439374310b",
+          "finalArchiveTheoremsAxiomAudited": 714,
+          "warnings": 0,
+          "errors": 0,
+          "sorryAx": 0
+        }
+      ]
+    },
+    "previousTypedPrefixRoot": {
+      "commit": "17e1ea7938f4437e777a3f081f402092b498f3eb",
+      "gitBlob": "af5e34cceddc70e6ab5a20bd0f710a66c5c204d1",
+      "sha256": "3b67e062cca591b95d4eca21ae8fe1cf49f633d1d4b96666278f3776f16cd82b",
+      "finalAuditCount": 705,
+      "nativeLogSHA256": "8d4ff7036df49e3eaecdca2fa735fe2607975afd8a92fe167b61a03b32b43fd5"
+    }
   }
 }

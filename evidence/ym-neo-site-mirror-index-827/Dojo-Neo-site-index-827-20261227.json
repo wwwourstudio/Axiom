@@ -1,0 +1,107 @@
+{
+  "canonicalCommit": "f64e5f0006565527a9b992dd113a6484b3ab9bac",
+  "canonicalRootAudits": 827,
+  "device": "Device(gpu, 0)",
+  "modelSha256": "ceb9b50b5e59f14df5a2c7c6c96741db2e0eb4f3c65b4a7fef83a234d5e0be69",
+  "neoHeadsSHA256": "d6d49848c573438edfbc6aaf28c2e3c6011b17ad170bfb3416c423596ee7c299",
+  "notes": [
+    {
+      "id": "FIN-C03.RP03.site.mirror.positive",
+      "verified": true,
+      "dojoDecision": "retain",
+      "latent": [
+        0.45313990116119385,
+        0.7279546856880188,
+        0.053495943546295166,
+        0.5463376045227051
+      ]
+    },
+    {
+      "id": "FIN-C03.RP03.site.mirror.negative",
+      "verified": true,
+      "dojoDecision": "retain",
+      "latent": [
+        0.45313990116119385,
+        0.7279546856880188,
+        0.053495943546295166,
+        0.5463376045227051
+      ]
+    },
+    {
+      "id": "FIN-C03.RP02a",
+      "verified": true,
+      "dojoDecision": "retain",
+      "latent": [
+        0.45313990116119385,
+        0.7279546856880188,
+        0.053495943546295166,
+        0.5463376045227051
+      ]
+    },
+    {
+      "id": "FIN-C03.RP03.site.mirror.index",
+      "verified": false,
+      "goal": "theorem finiteSiteMirrorIndex_exists (k : Fin 3 → Nat) (t : Nat) : ∃ e : FiniteSitePositiveIndex k t ≃ FiniteSiteNegativeIndex k t, ∀ l, (e l).1.1 = finiteReflectRawLink k t (finiteTimeReflectSite t) l.1.1",
+      "premises": [
+        "finiteSiteMirrorPositive_side",
+        "finiteSiteMirrorNegative_side",
+        "finiteSiteRawReflection_involutive"
+      ],
+      "dojoDecision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.03106267750263214,
+        0.528281569480896
+      ]
+    }
+  ],
+  "actualNeoProposals": [
+    {
+      "instance": "Neo-index-1",
+      "id": "FIN-C03.RP03.site.mirror.index",
+      "goal": "theorem finiteSiteMirrorIndex_exists (k : Fin 3 → Nat) (t : Nat) : ∃ e : FiniteSitePositiveIndex k t ≃ FiniteSiteNegativeIndex k t, ∀ l, (e l).1.1 = finiteReflectRawLink k t (finiteTimeReflectSite t) l.1.1",
+      "proposal": {
+        "status": "proposal",
+        "tactic": "grind",
+        "verified": false
+      },
+      "rankedSavedActions": [
+        [
+          "grind",
+          4.619748650891185
+        ],
+        [
+          "simp",
+          -1.0302810270096874
+        ],
+        [
+          "simp_all; omega",
+          -1.1796717963733732
+        ],
+        [
+          "intros; omega",
+          -1.1896992801093142
+        ],
+        [
+          "rfl",
+          -1.1913912841156709
+        ],
+        [
+          "decide",
+          -1.2698282029382888
+        ],
+        [
+          "exact?",
+          -1.3746476281408726
+        ]
+      ],
+      "deterministicVerifiedPremises": [
+        "finiteSiteMirrorPositive_side",
+        "finiteSiteMirrorNegative_side",
+        "finiteSiteRawReflection_involutive"
+      ]
+    }
+  ],
+  "scope": "Actual Dojo note selection on ready proof-led graph; Neo tactic model with exact prior graph premises; proposal not verified."
+}

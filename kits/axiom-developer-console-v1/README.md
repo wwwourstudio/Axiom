@@ -124,3 +124,45 @@ clients are complementary future service layers. The only current SDK-like
 piece is the pinned offline typed validator source already linked here; no
 production SDK release, package download, service endpoint, rate, paid plan or
 authentication implementation is assumed.
+
+## Offline access-policy stress qualification (not enforcement)
+
+`access-policy.simulation.mjs` is a **separate test-only truth-table model**.
+It must never be imported by a production server or browser as an authorization
+function. It does not parse or verify Firebase ID tokens, WebAuthn assertions,
+cookies, passwords, device attestations, API keys, current registry state,
+license state, or local cache leases. All fixture flags are synthetic.
+`node --test access-policy.simulation.test.mjs` checked 14 action classes ×
+6 synthetic identity classes × 2^17 binary gate combinations independently:
+11,010,048 decisions; 17,152 eligible, 10,992,896 denied, zero mismatches.
+All results explicitly remain non-executing. This is consistency of the
+documented gate logic, not actual production security validation.
+
+- Ordinary owner-scoped metadata and license review may use accessible
+  authenticated sign-in (verified owner), without a biometric mandate.
+- Sensitive proposals (register, issue/revoke key, pair/revoke device,
+  license change) require an independent recent OS-backed device confirmation.
+  A permission decision is not a purchase, key issue, or actual execution.
+  Protective revocation and renewal review remain possible after license expiry.
+- Matrix admin additionally requires exact server-enrolled owner UID, verified
+  account, Matrix claim, current session, strong recent device confirmation,
+  and fresh authority registry. It grants no automatic cross-tenant access.
+- Site credentials cannot become owner sessions or Matrix administrator;
+  current registry, active unexpired key/version, explicit capability scope,
+  exact site/owner, and current license are required for their typed routes.
+- Offline grace never permits remote calls, key or device changes, payment,
+  recovery or administration. At most an already-authorized, verified owner
+  may read verified local cached metadata within a bounded valid lease; no
+  remote revocation freshness is claimed while disconnected. Real lease
+  issuance, local storage protections and clock/rollback behavior remain open.
+- Recovery review is a non-executing request and cannot restore an old
+  session or grant authority. Actual recovery must be independent, logged and
+  verified; revoke lost device sessions and re-enroll following owner approval.
+
+Required remediation before real use: exact Axiom Firebase project and emulator
+tests; server verification/revocation and trusted registry; native OS passkey
+challenge/authenticator validation and accessible ordinary sign-in; separate
+device-backed recovery; durable one-time issuance/revocation; offline lease
+integrity, expiry and clock/replay checks; per-tenant data isolation and actual
+browser/desktop end-to-end tests. No production access or claims are justified
+by this policy simulation.

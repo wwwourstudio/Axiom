@@ -2,7 +2,7 @@
 
 Author: Uncle Ted.
 
-Independent attack on [frozen actual v78 selection](https://github.com/wwwourstudio/Axiom/commit/2c3d45adf61613602b5297529db1545d7d5c230c), canonical v77 ledger c969d0e9. Inherit [actual two-link energy fiber geometry](https://github.com/wwwourstudio/Axiom/commit/f147c003e4782ab7cd39cd8f60278e7ec3fab2ed) (audit e20d12fe), [actual component gradient-span estimate](https://github.com/wwwourstudio/Axiom/commit/0d842b75501fc34208eff15131730d0d8bac2437), actual thermal source moments and genuine DLR. New result: a quantitative *function-level* conditional variance approximation by actual energy on a genuine two-link component. On a compact regular portion of its true energy fiber, an explicit Haar-coordinate conditional variance estimate is derived, then compared to actual finite-pair Wilson marginal and trimmed by actual source L4/thermal probabilities. No assumed all-fiber PI, no global graph fiber geometry, no source/J or physical attenuation claimed. Constants severe in β.
+Independent attack on [frozen actual v78 selection](https://github.com/wwwourstudio/Axiom/commit/2c3d45adf61613602b5297529db1545d7d5c230c), canonical v77 ledger c969d0e9. Inherit [actual two-link energy fiber geometry](https://github.com/wwwourstudio/Axiom/commit/f147c003e4782ab7cd39cd8f60278e7ec3fab2ed) (audit e20d12fe), [actual component gradient-span estimate](https://github.com/wwwourstudio/Axiom/commit/0d842b75501fc34208eff15131730d0d8bac2437), actual thermal source moments and genuine DLR. Independent coarea approach corroborated by audio and logical workers; shared mechanism counted once. Audio identified sharper base exponent, reflected below. New result: a quantitative *function-level* conditional variance approximation by actual energy on a genuine two-link component. On a compact regular portion of its true energy fiber, an explicit Haar-coordinate conditional variance estimate is derived, then compared to actual finite-pair Wilson marginal and trimmed by actual source L4/thermal probabilities. No assumed all-fiber PI, no global graph fiber geometry, no source/J or physical attenuation claimed. Constants severe in β.
 
 ## 1. True conditional two-link component and good fiber geometry
 
@@ -34,13 +34,13 @@ Use *reference* product Haar of two actual q variables merely for comparison. Gi
 
 - conditional ω uniform in U⊥ sphere, conditional η uniform in n(q2)⊥ sphere.
 
-These are exact reference disintegrations; actual Wilson law will be restored below. On K_δ, w between c δ^1.5 and C, as d≤2, H bounded and D≤25. Hence normalized x density relative uniform on convex K_δ has bounded oscillation ratio ≤C δ^-1.5 (ratio of extrema of w). For uniform on K_δ a direct elementary variance inequality is sufficient: for independent uniform x,y, fundamental theorem along their segment and Cauchy,
+These are exact reference disintegrations; actual Wilson law will be restored below. For d=1 or 2, on K_δ, w between c δ^((3−d)/2) and C, since H bounded and D≤25. Hence normalized x density relative uniform on convex K_δ has bounded oscillation ratio ≤C δ^-1 (rank two improves to δ^-1/2). In d=0 there is no base variance. For uniform on K_δ a direct elementary variance inequality is sufficient: for independent uniform x,y, fundamental theorem along their segment and Cauchy,
 
     |m(x)−m(y)|²≤diam(K_δ)²∫_0¹ |∇m((1−t)x+ty)|²dt.
 
 For t≤1/2 fix y, change x to z=(1−t)x+ty in subset of K_δ with Jacobian (1−t)^d≥2^-d; for t≥1/2 instead fix x. Integrating divided by uniform volume gives uniform variance≤C average squared gradient (d≤2 and diameter≤2), with no dependence on thin convex shape. For differentiable m on interior extends by usual integration or continuity to boundary; lower-dimensional zero-mass case omitted. Comparing weights yields
 
-    Var_w(m) ≤ C δ^-1.5 E_w |∇m|².                      (1)
+    Var_w(m) ≤ C δ^-1 E_w |∇m|².                      (1)
 
 Indeed variance infimum and energy comparison multiply the density extrema ratio, not a claimed unknown fiber PI.
 
@@ -52,10 +52,10 @@ For conditional angular spheres use their usual uniform sphere variance ≤ C me
 
 On the regular fiber write ∇_fib f for orthogonal projection of pair gradient onto ker dS in product Riemannian sphere tangent space. Its squared norm equals pointwise min_c Σ_i |∇_if−c∇_iS|². Any tangent lift derivative of f bounded by lift norm times |∇_fib f|. Differentiate conditional mean over η along the described transport (uniform measure preserved); Jensen bounds its squared derivative by corresponding mean of squared lift derivatives. Then differentiate over ω with fixed x similarly (no need globally choose η frames). For x-direction derivatives of the double angular mean use the x lift. Smoothness on regular region, bounded derivative lift for fixed δ, and compactness justify these differentiations under finite sphere integrals.
 
-Apply exact variance decomposition in this reference conditional law: first η variance, then ω variance of η mean, then x variance of double angular mean. The sphere inequalities and (1) respectively give bounds C, Cδ^-1, Cδ^-1.5×δ^-2 times the reference averaged |∇_fib f|². Thus
+Apply exact variance decomposition in this reference conditional law: first η variance, then ω variance of η mean, then x variance of double angular mean. The sphere inequalities and (1) respectively give bounds C, Cδ^-1, Cδ^-1×δ^-2 times the reference averaged |∇_fib f|². Thus
 
     **Var_Haar(f|X_r,S,good K_δ)
-           ≤ C δ^-7/2 E_Haar[|∇_fib f|²|X_r,S,good K_δ].** (2)
+           ≤ C δ^-3 E_Haar[|∇_fib f|²|X_r,S,good K_δ].** (2)
 
 This derives a good-region actual geometry fiber variance inequality from explicit coordinates, not an all-level or all-field PI. When d=0 discard base gradient term. At endpoint/critical s where good region lacks probability no conditional inequality needed. Energy-level disintegration holds almost everywhere in actual s by density equivalence, not claim a prescribed conditioning singleton with unspecified version.
 
@@ -63,7 +63,7 @@ This derives a good-region actual geometry fiber variance inequality from explic
 
 At each X_r, true conditional q-pair density p wrt product Haar bounded between e^(-Cβ),e^(Cβ) as above. Therefore on each energy level and good subset the normalized true conditional distribution has density proportional p wrt reference conditional law, extrema ratio ≤e^(Cβ), as follows by disintegrating the same density along S. Variance infimum and gradient integral conversion multiply this ratio; (2) becomes
 
-    Var_μ(f|Y,good) ≤ C e^(Cβ) δ^-7/2
+    Var_μ(f|Y,good) ≤ C e^(Cβ) δ^-3
                             E_μ[|∇_fib f|²|Y,good].     (3)
 
 Good event includes |a|≥3 and x∈K_δ. This comparison is severe β but independent of unselected total volume and no conditional independence of original pair marginal asserted.
@@ -81,10 +81,10 @@ To obtain full true conditional variance, let p(Y)=Pr(good|Y). On p≥1/2 choose
 Bad term averaged ≤2E[f²1_bad]+2E[c(Y)²(1−p)1_(p≥1/2)]. Actual conditional Jensen bounds c²≤2 E[f²|Y] on those histories; Cauchy gives second ≤C||f||₄² sqrt(Pr(bad)) as 0≤1−p≤1 and E(1−p)=Pr(bad). On p<1/2 use Var(f|Y)≤E[f²|Y]; probability of such histories≤2Pr(bad), again Cauchy. Genuine canonical L4 via projection gives ||f||₄²≤C_r A_h. Integrating (3) weighted p on good histories and using that good tangent gradient norm squared is actual pointwise minimum defining ℐ yields
 
     **||f−P_Y f||₂² = E Var(f|Y)
-        ≤ C e^(Cβ) δ^-7/2 ℐ
+        ≤ C e^(Cβ) δ^-3 ℐ
                 + C_r A_h sqrt(min(1,C[e^-cβ+β^1.5δ])).**     (5)
 
-All terms actual canonical f and true law. This is a quantitative function-level approximation by actual component energy Y, not merely gradient alignment or exact zero-kernel assertion. One can insert the v77 explicit component gradient-span upper (one shared mechanism, no added independent loss). Choosing δ trades true source trim against true tangent error; no assumed lower on J or A_h/J. The severe e^(Cβ) comparison and δ^-7/2 amplification remain explicit.
+All terms actual canonical f and true law. This is a quantitative function-level approximation by actual component energy Y, not merely gradient alignment or exact zero-kernel assertion. One can insert the v77 explicit component gradient-span upper (one shared mechanism, no added independent loss). Choosing δ trades true source trim against true tangent error; no assumed lower on J or A_h/J. The severe e^(Cβ) comparison and δ^-3 amplification remain explicit.
 
 ## Remaining red
 

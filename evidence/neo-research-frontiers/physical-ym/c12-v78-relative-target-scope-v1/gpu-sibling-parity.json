@@ -1,0 +1,183 @@
+{
+  "sourceInputBlob": "d79da9896686517fd795d9932a5de5d533bbb6b4",
+  "gpuReceiptBlob": "a6642ff3675e794b2fdb37460606ef59f72667ae",
+  "modelSHA": "ceb9b50b5e59f14df5a2c7c6c96741db2e0eb4f3c65b4a7fef83a234d5e0be69",
+  "device": "actual archived M1 GPU vs hosted JS arithmetic",
+  "rows": [
+    {
+      "id": "native-finite-source-validity",
+      "flags": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "decision": "retain",
+      "gpuDecision": "retain",
+      "latent": [
+        0.45313990665180715,
+        0.7279546851643317,
+        0.05349594977487629,
+        0.5463376393754338
+      ],
+      "maxDiff": 5.908095768170085e-8,
+      "exactId": true
+    },
+    {
+      "id": "native-finite-relative-target-definition",
+      "flags": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "decision": "retain",
+      "gpuDecision": "retain",
+      "latent": [
+        0.45313990665180715,
+        0.7279546851643317,
+        0.05349594977487629,
+        0.5463376393754338
+      ],
+      "maxDiff": 5.908095768170085e-8,
+      "exactId": true
+    },
+    {
+      "id": "v77-weighted-gradient-span",
+      "flags": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "decision": "retain",
+      "gpuDecision": "retain",
+      "latent": [
+        0.45313990665180715,
+        0.7279546851643317,
+        0.05349594977487629,
+        0.5463376393754338
+      ],
+      "maxDiff": 5.908095768170085e-8,
+      "exactId": true
+    },
+    {
+      "id": "v78-two-link-coarea",
+      "flags": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "decision": "retain",
+      "gpuDecision": "retain",
+      "latent": [
+        0.45313990665180715,
+        0.7279546851643317,
+        0.05349594977487629,
+        0.5463376393754338
+      ],
+      "maxDiff": 5.908095768170085e-8,
+      "exactId": true
+    },
+    {
+      "id": "v78-two-link-semialgebraic-path",
+      "flags": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "decision": "retain",
+      "gpuDecision": "retain",
+      "latent": [
+        0.45313990665180715,
+        0.7279546851643317,
+        0.05349594977487629,
+        0.5463376393754338
+      ],
+      "maxDiff": 5.908095768170085e-8,
+      "exactId": true
+    },
+    {
+      "id": "admissible-finite-relative-inequality-typed-budget",
+      "flags": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "decision": "request",
+      "gpuDecision": "request",
+      "latent": [
+        0.4727416584430575,
+        0.2114519094250883,
+        0.031062691117733354,
+        0.5282815880423198
+      ],
+      "maxDiff": 3.826396810513444e-8,
+      "exactId": true
+    },
+    {
+      "id": "larger-component-function-level-comparison",
+      "flags": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "decision": "request",
+      "gpuDecision": "request",
+      "latent": [
+        0.4727416584430575,
+        0.2114519094250883,
+        0.031062691117733354,
+        0.5282815880423198
+      ],
+      "maxDiff": 3.826396810513444e-8,
+      "exactId": true
+    },
+    {
+      "id": "actual-original-time-matched-geometry",
+      "flags": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "decision": "request",
+      "gpuDecision": "request",
+      "latent": [
+        0.4727416584430575,
+        0.2114519094250883,
+        0.031062691117733354,
+        0.5282815880423198
+      ],
+      "maxDiff": 3.826396810513444e-8,
+      "exactId": true
+    },
+    {
+      "id": "cutoff-compatible-q3-profile",
+      "flags": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "decision": "request",
+      "gpuDecision": "request",
+      "latent": [
+        0.4727416584430575,
+        0.2114519094250883,
+        0.031062691117733354,
+        0.5282815880423198
+      ],
+      "maxDiff": 3.826396810513444e-8,
+      "exactId": true
+    }
+  ],
+  "maxDiff": 5.908095768170085e-8,
+  "match": 9,
+  "eligibleNative": [],
+  "dispatch": "abstain; no qualified physical theorem statement"
+}

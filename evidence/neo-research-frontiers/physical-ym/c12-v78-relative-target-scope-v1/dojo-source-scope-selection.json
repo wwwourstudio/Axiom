@@ -1,0 +1,440 @@
+{
+  "rootBlob": "3c30bbd827f70998d802b4e6cdba59e96eeaa6c3",
+  "rootHead": "0a14cac16682dfe5b6eeafb6ec5eb6213dbcc5f1",
+  "checkpoint": "ceb9b50b5e59f14df5a2c7c6c96741db2e0eb4f3c65b4a7fef83a234d5e0be69",
+  "device": "actual hosted JavaScript frozen numeric selector on independently supplied flags, separate from Mac GPU dispatch",
+  "records": [
+    {
+      "id": "canonical-finiteSourceValidity",
+      "kind": "native canonical",
+      "source": "0a14cac16682dfe5b6eeafb6ec5eb6213dbcc5f1",
+      "statement": "β≥0 ∧ finiteComponentGeometry ⇒ finiteSourceValidity; all actual old/new/fiber squared integrability",
+      "before": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "y": [
+        0.45313990665180715,
+        0.7279546851643317,
+        0.05349594977487629,
+        0.5463376393754338
+      ],
+      "losses": [
+        0.08121351513784307,
+        0.5371228854665064,
+        0.662474517803672
+      ],
+      "decision": "retain",
+      "actualNewPhysicalProof": false
+    },
+    {
+      "id": "finiteRelativeFiberTarget-definition",
+      "kind": "native definition",
+      "source": "0a14cac16682dfe5b6eeafb6ec5eb6213dbcc5f1",
+      "statement": "Γ=∫(old−fiberProjection)^2≤ηJ is definition, NOT proved; η real, masks B⊂E,Q⊂E nonempty",
+      "before": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "y": [
+        0.45313990665180715,
+        0.7279546851643317,
+        0.05349594977487629,
+        0.5463376393754338
+      ],
+      "losses": [
+        0.08121351513784307,
+        0.5371228854665064,
+        0.662474517803672
+      ],
+      "decision": "retain",
+      "actualNewPhysicalProof": false
+    },
+    {
+      "id": "rawSigma-fiber-nesting",
+      "kind": "finite open interface",
+      "source": null,
+      "statement": "σ_B≤σ_E (B⊂E), σ_fiber≤σ_E needs actual componentEnergy measurable w.r.t rawSigma(E), not merely ambient; σ_B≤σ_fiber needs actual B⊂E\\Q extra",
+      "before": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "y": [
+        0.4727416584430575,
+        0.2114519094250883,
+        0.031062691117733354,
+        0.5282815880423198
+      ],
+      "losses": [
+        0.6243158473354453,
+        0.04721966618562188,
+        0.7491651360435378
+      ],
+      "decision": "request",
+      "actualNewPhysicalProof": false
+    },
+    {
+      "id": "v59-matched-shell",
+      "kind": "audited analytic",
+      "source": "adea2d11ef20ab160061bda13f621225435e75de",
+      "statement": "β≥2 alltime original μ, dyadic spatial periods even≥4, outgoing old shell S_R⊂B_old\\B, extra source halo, K≤684, no cross-class sum for free",
+      "before": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "y": [
+        0.45313990665180715,
+        0.7279546851643317,
+        0.05349594977487629,
+        0.5463376393754338
+      ],
+      "losses": [
+        0.08121351513784307,
+        0.5371228854665064,
+        0.662474517803672
+      ],
+      "decision": "retain",
+      "actualNewPhysicalProof": false
+    },
+    {
+      "id": "v76-local-gradient",
+      "kind": "audited analytic",
+      "source": "8d5ed5074df83713d68da0f69761c3d80170bc8c",
+      "statement": "B_ij=||1_good(c_i−c_j)|∇_i S|²|∇_j S|²||₂ ≤ C[β²A_h^3/8(N_i^1/8+N_j^1/8)+β A_h^1/4(N_i^1/4+N_j^1/4)]; genuine retained unique plaquette and posterior",
+      "before": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "y": [
+        0.45313990665180715,
+        0.7279546851643317,
+        0.05349594977487629,
+        0.5463376393754338
+      ],
+      "losses": [
+        0.08121351513784307,
+        0.5371228854665064,
+        0.662474517803672
+      ],
+      "decision": "retain",
+      "actualNewPhysicalProof": false
+    },
+    {
+      "id": "v77-component-gradient",
+      "kind": "audited analytic",
+      "source": "0d842b75501fc34208eff15131730d0d8bac2437",
+      "statement": "ℐ_C ≤C[β³ε^-2 A_h^1/2 Σ√N_i+n d_T β⁴ ε^-8 ΣB_ij²+nβ² A_h√p_bad], p_bad≤min(1,Cn(ε³+e^-cβ))",
+      "before": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "y": [
+        0.45313990665180715,
+        0.7279546851643317,
+        0.05349594977487629,
+        0.5463376393754338
+      ],
+      "losses": [
+        0.08121351513784307,
+        0.5371228854665064,
+        0.662474517803672
+      ],
+      "decision": "retain",
+      "actualNewPhysicalProof": false
+    },
+    {
+      "id": "v78-coarea-pair",
+      "kind": "audited analytic",
+      "source": "ad9047fcd02c08ca18eb0ee9a81a33c33d2bf5b8",
+      "statement": "Exactly two genuine linked old selected q1,q2; Γ≤C e^Cβ δ^-3 ℐ+C_r A_h sqrt(min(1,C[e^-cβ+β^1.5δ])); strong |a|≥3 and regular good trim, actual μ",
+      "before": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "y": [
+        0.45313990665180715,
+        0.7279546851643317,
+        0.05349594977487629,
+        0.5463376393754338
+      ],
+      "losses": [
+        0.08121351513784307,
+        0.5371228854665064,
+        0.662474517803672
+      ],
+      "decision": "retain",
+      "actualNewPhysicalProof": false
+    },
+    {
+      "id": "v78-path-pair",
+      "kind": "audited analytic",
+      "source": "ac2195efd9804c50d635300046546fa4bf872824",
+      "statement": "Alternative Γ≤C_r e^Cβ β^(7/2) A_h^(7/8) ℐ^(1/8), actual fixed two-link component only",
+      "before": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "y": [
+        0.45313990665180715,
+        0.7279546851643317,
+        0.05349594977487629,
+        0.5463376393754338
+      ],
+      "losses": [
+        0.08121351513784307,
+        0.5371228854665064,
+        0.662474517803672
+      ],
+      "decision": "retain",
+      "actualNewPhysicalProof": false
+    },
+    {
+      "id": "v74-current-recent",
+      "kind": "audited analytic",
+      "source": "537b22f00743db138b54b9507ab07afa7df83290",
+      "statement": "For compatible proper negative-face class/earlier inclusion, H_recent+N_rad≥V−R≥e^-L²[V_y−C_rA_h√N e^-c'L²]_+, 1≤L²≤c0β, true conditioned product only y",
+      "before": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "y": [
+        0.45313990665180715,
+        0.7279546851643317,
+        0.05349594977487629,
+        0.5463376393754338
+      ],
+      "losses": [
+        0.08121351513784307,
+        0.5371228854665064,
+        0.662474517803672
+      ],
+      "decision": "retain",
+      "actualNewPhysicalProof": false
+    },
+    {
+      "id": "J-zero-distinction",
+      "kind": "scope control",
+      "source": "8df4b86e9096615f165d1602a62b31b10a2ec530",
+      "statement": "J=0 lower D≥ηJ automatic; upper Γ≤ηJ requires Γ=0. h=0 actual source-zero special case, no floor on J.",
+      "before": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "y": [
+        0.45313990665180715,
+        0.7279546851643317,
+        0.05349594977487629,
+        0.5463376393754338
+      ],
+      "losses": [
+        0.08121351513784307,
+        0.5371228854665064,
+        0.662474517803672
+      ],
+      "decision": "retain",
+      "actualNewPhysicalProof": false
+    },
+    {
+      "id": "v78-physical-mask-binding",
+      "kind": "physical open",
+      "source": null,
+      "statement": "Actual alltime original Wilson source, exact outgoing S_R, selected Q⊂E\\B, finite component geometry, source/old→finite matching and two-link geometry where used. Existence, radius and scale not guaranteed by Masks.",
+      "before": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "y": [
+        0.4727416584430575,
+        0.2114519094250883,
+        0.031062691117733354,
+        0.5282815880423198
+      ],
+      "losses": [
+        0.6243158473354453,
+        0.04721966618562188,
+        0.7491651360435378
+      ],
+      "decision": "request",
+      "actualNewPhysicalProof": false
+    },
+    {
+      "id": "v78-relative-budget",
+      "kind": "physical open",
+      "source": null,
+      "statement": "η≥0 explicitly selected with actual Γ bound RHS≤ηJ, no favorable J/A_h; if J=0 need Γ=0 or use correct zero-branch for lower decrement.",
+      "before": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "y": [
+        0.4727416584430575,
+        0.2114519094250883,
+        0.031062691117733354,
+        0.5282815880423198
+      ],
+      "losses": [
+        0.6243158473354453,
+        0.04721966618562188,
+        0.7491651360435378
+      ],
+      "decision": "request",
+      "actualNewPhysicalProof": false
+    },
+    {
+      "id": "v78-larger-component",
+      "kind": "physical open",
+      "source": null,
+      "statement": "Quantitative actual conditional energy-fiber function estimate or radial attenuation on growing graph; source weighting and thermal trim, not repeated pair estimate",
+      "before": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "y": [
+        0.4727416584430575,
+        0.2114519094250883,
+        0.031062691117733354,
+        0.5282815880423198
+      ],
+      "losses": [
+        0.6243158473354453,
+        0.04721966618562188,
+        0.7491651360435378
+      ],
+      "decision": "request",
+      "actualNewPhysicalProof": false
+    },
+    {
+      "id": "v78-current-recent-relative",
+      "kind": "physical open",
+      "source": null,
+      "statement": "Prove actual source-sector mass/J and control N_rad, current/recent compatible budget, no sum across overlaps or hidden ζ product given X",
+      "before": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "y": [
+        0.4727416584430575,
+        0.2114519094250883,
+        0.031062691117733354,
+        0.5282815880423198
+      ],
+      "losses": [
+        0.6243158473354453,
+        0.04721966618562188,
+        0.7491651360435378
+      ],
+      "decision": "request",
+      "actualNewPhysicalProof": false
+    },
+    {
+      "id": "S03.06/.07-and-T01",
+      "kind": "physical open",
+      "source": null,
+      "statement": "Actual R_t≤(ρ−η)/(1+λ0/t)J, d*≥ρJ or d0 direct branch; matched scale β,a_lat,L, original time and cumulative q>3, hidden/full continuum",
+      "before": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "y": [
+        0.4727416584430575,
+        0.2114519094250883,
+        0.031062691117733354,
+        0.5282815880423198
+      ],
+      "losses": [
+        0.6243158473354453,
+        0.04721966618562188,
+        0.7491651360435378
+      ],
+      "decision": "request",
+      "actualNewPhysicalProof": false
+    },
+    {
+      "id": "arbitrary-eta-mask-universal",
+      "kind": "false inference",
+      "source": null,
+      "statement": "Unconditional ∀η/masks Γ≤ηJ is not supplied; arbitrary real η can be negative, B may empty; do not invent favorable floor",
+      "before": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "y": [
+        0.0447622338157978,
+        0.22061033297159072,
+        0.4675573419161559,
+        0.9537626259735756
+      ],
+      "losses": [
+        1.2392000655411732,
+        0.6804207314843547,
+        0.08325266443883025
+      ],
+      "decision": "omit",
+      "actualNewPhysicalProof": false
+    },
+    {
+      "id": "two-link-as-general-component",
+      "kind": "false inference",
+      "source": null,
+      "statement": "Two-link audited result does not establish arbitrary larger component or stationary limit from finite validity",
+      "before": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "y": [
+        0.0447622338157978,
+        0.22061033297159072,
+        0.4675573419161559,
+        0.9537626259735756
+      ],
+      "losses": [
+        1.2392000655411732,
+        0.6804207314843547,
+        0.08325266443883025
+      ],
+      "decision": "omit",
+      "actualNewPhysicalProof": false
+    }
+  ],
+  "counts": {
+    "retain": 9,
+    "request": 6,
+    "omit": 2
+  },
+  "eligibleNativePhysicalActions": 0,
+  "newProofs": 0
+}

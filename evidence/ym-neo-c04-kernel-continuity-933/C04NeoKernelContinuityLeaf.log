@@ -1,0 +1,28 @@
+AxiomWilsonStationaryCandidate.stepWeight_continuous (k : Fin 3 → ℕ) (β : ℝ) :
+  Continuous fun q => stepWeight k β q.1.1 q.2 q.1.2
+AxiomWilsonStationaryCandidate.stepWeight_bounds (k : Fin 3 → ℕ) (β : ℝ) (hβ : 0 ≤ β) (a : Omega k)
+  (V : TemporalSlice k) (b : Omega k) : transferFloor k β ≤ stepWeight k β a V b ∧ stepWeight k β a V b ≤ 1
+MeasureTheory.continuous_of_dominated.{u_1, u_5, u_6} {α : Type u_1} {G : Type u_5} [NormedAddCommGroup G]
+  [NormedSpace ℝ G] {m : MeasurableSpace α} {μ : Measure α} {X : Type u_6} [TopologicalSpace X]
+  [FirstCountableTopology X] {F : X → α → G} {bound : α → ℝ} (hF_meas : ∀ (x : X), AEStronglyMeasurable (F x) μ)
+  (h_bound : ∀ (x : X), ∀ᵐ (a : α) ∂μ, ‖F x a‖ ≤ bound a) (bound_integrable : Integrable bound μ)
+  (h_cont : ∀ᵐ (a : α) ∂μ, Continuous fun x => F x a) : Continuous fun x => ∫ (a : α), F x a ∂μ
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C04NeoKernelContinuityLeaf.lean:25:9: error: invalid `grind` theorem, failed to find a usable pattern using different modifiers
+'AxiomWilsonStationaryCandidate.transferKernel_continuous' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+cumulative profiling times:
+	attribute application 0.0102ms
+	congr simp thm 0.471ms
+	declTypeLinter 0.154ms
+	elaboration 1.72ms
+	fix level params 0.0165ms
+	instantiate metavars 0.00554ms
+	let-to-have transformation 0.0146ms
+	process pre-definitions 0.138ms
+	share common exprs 0.0985ms
+	simp 6.86ms
+	tactic execution 19.2ms
+	type checking 0.921ms
+	typeclass inference 5.89ms

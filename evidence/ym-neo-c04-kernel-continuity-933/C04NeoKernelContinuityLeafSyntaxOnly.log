@@ -1,0 +1,31 @@
+AxiomWilsonStationaryCandidate.stepWeight_continuous (k : Fin 3 → ℕ) (β : ℝ) :
+  Continuous fun q => stepWeight k β q.1.1 q.2 q.1.2
+AxiomWilsonStationaryCandidate.stepWeight_bounds (k : Fin 3 → ℕ) (β : ℝ) (hβ : 0 ≤ β) (a : Omega k)
+  (V : TemporalSlice k) (b : Omega k) : transferFloor k β ≤ stepWeight k β a V b ∧ stepWeight k β a V b ≤ 1
+MeasureTheory.continuous_of_dominated.{u_1, u_5, u_6} {α : Type u_1} {G : Type u_5} [NormedAddCommGroup G]
+  [NormedSpace ℝ G] {m : MeasurableSpace α} {μ : Measure α} {X : Type u_6} [TopologicalSpace X]
+  [FirstCountableTopology X] {F : X → α → G} {bound : α → ℝ} (hF_meas : ∀ (x : X), AEStronglyMeasurable (F x) μ)
+  (h_bound : ∀ (x : X), ∀ᵐ (a : α) ∂μ, ‖F x a‖ ≤ bound a) (bound_integrable : Integrable bound μ)
+  (h_cont : ∀ᵐ (a : α) ∂μ, Continuous fun x => F x a) : Continuous fun x => ∫ (a : α), F x a ∂μ
+typeclass inference of OfNat took 105ms
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C04NeoKernelContinuityLeafSyntaxOnly.lean:25:37: error: invalid `grind` theorem, failed to find a usable pattern using different modifiers
+tactic execution of Lean.Parser.Tactic.grind took 127ms
+'AxiomWilsonStationaryCandidate.transferKernel_continuous' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+cumulative profiling times:
+	attribute application 0.0733ms
+	congr simp thm 6.53ms
+	declTypeLinter 0.425ms
+	elaboration 2.36ms
+	fix level params 0.022ms
+	instantiate metavars 0.0095ms
+	interpretation 0.0347ms
+	let-to-have transformation 0.019ms
+	process pre-definitions 0.184ms
+	share common exprs 0.121ms
+	simp 11.5ms
+	tactic execution 128ms
+	type checking 1.27ms
+	typeclass inference 341ms

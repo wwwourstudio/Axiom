@@ -1,0 +1,107 @@
+{
+  "canonicalRoot": "06c165ff4bef89a9b5311a8da4cb3032010d1bda",
+  "canonicalAudit": 933,
+  "device": "Device(gpu, 0)",
+  "notes": [
+    {
+      "id": "stepWeight_continuous",
+      "verified": true,
+      "scope": "933 native actual transfer step weight continuity",
+      "dojoDecision": "retain",
+      "latent": [
+        0.45313990116119385,
+        0.7279546856880188,
+        0.053495943546295166,
+        0.5463376045227051
+      ]
+    },
+    {
+      "id": "stepWeight_bounds",
+      "verified": true,
+      "scope": "933 native finite kernel domination",
+      "dojoDecision": "retain",
+      "latent": [
+        0.45313990116119385,
+        0.7279546856880188,
+        0.053495943546295166,
+        0.5463376045227051
+      ]
+    },
+    {
+      "id": "MeasureTheory.continuous_of_dominated",
+      "verified": true,
+      "scope": "Pinned Mathlib lemma, exact signature validated by verifier before use",
+      "dojoDecision": "retain",
+      "latent": [
+        0.45313990116119385,
+        0.7279546856880188,
+        0.053495943546295166,
+        0.5463376045227051
+      ]
+    },
+    {
+      "id": "transferKernel_continuous",
+      "verified": false,
+      "goal": "theorem transferKernel_continuous (k : Fin 3 → Nat) (β : ℝ) (hβ : 0 ≤ β) : Continuous (fun q : Omega k × Omega k => transferKernel k β q.1 q.2)",
+      "premises": [
+        "stepWeight_continuous",
+        "stepWeight_bounds",
+        "MeasureTheory.continuous_of_dominated"
+      ],
+      "dojoDecision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.03106267750263214,
+        0.528281569480896
+      ]
+    }
+  ],
+  "actualNeoProposals": [
+    {
+      "id": "transferKernel_continuous",
+      "goal": "theorem transferKernel_continuous (k : Fin 3 → Nat) (β : ℝ) (hβ : 0 ≤ β) : Continuous (fun q : Omega k × Omega k => transferKernel k β q.1 q.2)",
+      "proposal": {
+        "status": "proposal",
+        "tactic": "grind",
+        "verified": false
+      },
+      "rankedSavedActions": [
+        [
+          "grind",
+          4.640980558438413
+        ],
+        [
+          "simp",
+          -1.0586469730129235
+        ],
+        [
+          "decide",
+          -1.1016730387127533
+        ],
+        [
+          "simp_all; omega",
+          -1.1888796980179768
+        ],
+        [
+          "intros; omega",
+          -1.1926764795531084
+        ],
+        [
+          "rfl",
+          -1.1977292389179057
+        ],
+        [
+          "exact?",
+          -1.4393844240803864
+        ]
+      ],
+      "deterministicVerifiedPremises": [
+        "stepWeight_continuous",
+        "stepWeight_bounds",
+        "MeasureTheory.continuous_of_dominated"
+      ]
+    }
+  ],
+  "scope": "Known compactness precursor, exact action only; no new continuum claim"
+}

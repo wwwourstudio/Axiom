@@ -1,0 +1,29 @@
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoRawSigmaRestrictLeaf.lean:13:2: error: `grind` has failed, use `+verbose` to obtain diagnostic information
+'AxiomFiniteNeutralSourceTyping.rawRestrict_measurable' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+cumulative profiling times:
+	attribute application 0.0156ms
+	congr simp thm 0.46ms
+	declTypeLinter 1.15ms
+	elaboration 3.3ms
+	fix level params 0.0144ms
+	grind 43.6ms
+	grind ac 0.00383ms
+	grind cutsat 0.614ms
+	grind ematch 3.17ms
+	grind linarith 0.00196ms
+	grind mark subsingleton 0.516ms
+	grind ring 0.331ms
+	grind simp 5.61ms
+	instantiate metavars 0.00458ms
+	let-to-have transformation 0.0114ms
+	process pre-definitions 0.16ms
+	share common exprs 0.0637ms
+	simp 7.47ms
+	sym canon 11.9ms
+	sym typeclass inference 28.8ms
+	tactic execution 29.7ms
+	type checking 0.435ms
+	typeclass inference 2.1ms

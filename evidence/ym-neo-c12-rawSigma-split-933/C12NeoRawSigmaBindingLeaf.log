@@ -1,0 +1,28 @@
+'AxiomFiniteNeutralSourceTyping.rawSigma_le_of_rawRestrict_measurable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+cumulative profiling times:
+	attribute application 0.00892ms
+	congr simp thm 0.222ms
+	declTypeLinter 0.874ms
+	elaboration 0.372ms
+	fix level params 0.0113ms
+	grind 12.3ms
+	grind ac 0.00246ms
+	grind cutsat 0.0338ms
+	grind ematch 0.269ms
+	grind linarith 0.001ms
+	grind mark subsingleton 0.243ms
+	grind ring 0.0107ms
+	grind simp 1.97ms
+	instantiate metavars 0.0656ms
+	let-to-have transformation 0.0116ms
+	process pre-definitions 0.0713ms
+	share common exprs 0.0586ms
+	simp 1.92ms
+	sym canon 7.42ms
+	sym typeclass inference 31.7ms
+	tactic execution 25.3ms
+	tacticAnalysis 4.42ms
+	type checking 1.98ms
+	typeclass inference 7.68ms

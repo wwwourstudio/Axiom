@@ -1,0 +1,173 @@
+{
+  "canonicalAudit": 933,
+  "cacheSha256": "d5250d634bc89ed199fd8beb119daef7edf3f71df1ff09f484aa27eb7fb07944",
+  "device": "Device(gpu, 0)",
+  "notes": [
+    {
+      "id": "rawSigma_def",
+      "verified": true,
+      "scope": "V4 cached actual finite source definition",
+      "dojoDecision": "retain",
+      "latent": [
+        0.45313990116119385,
+        0.7279546856880188,
+        0.053495943546295166,
+        0.5463376045227051
+      ]
+    },
+    {
+      "id": "measurable_pi_iff",
+      "verified": true,
+      "dojoDecision": "retain",
+      "latent": [
+        0.45313990116119385,
+        0.7279546856880188,
+        0.053495943546295166,
+        0.5463376045227051
+      ]
+    },
+    {
+      "id": "measurable_pi_apply",
+      "verified": true,
+      "dojoDecision": "retain",
+      "latent": [
+        0.45313990116119385,
+        0.7279546856880188,
+        0.053495943546295166,
+        0.5463376045227051
+      ]
+    },
+    {
+      "id": "measurable_iff_comap_le",
+      "verified": true,
+      "dojoDecision": "retain",
+      "latent": [
+        0.45313990116119385,
+        0.7279546856880188,
+        0.053495943546295166,
+        0.5463376045227051
+      ]
+    },
+    {
+      "id": "rawRestrict_measurable",
+      "verified": false,
+      "goal": "theorem rawRestrict_measurable (k : Fin 3 → Nat) (t : Nat) (E : Finset (FiniteRawLink k t)) : Measurable (fun u : Config k t => fun l : {l // l ∈ E} => u l.1)",
+      "premises": [
+        "measurable_pi_iff",
+        "measurable_pi_apply"
+      ],
+      "dojoDecision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.03106267750263214,
+        0.528281569480896
+      ]
+    },
+    {
+      "id": "rawSigma_le_of_rawRestrict_measurable",
+      "verified": false,
+      "goal": "theorem rawSigma_le_of_rawRestrict_measurable (k : Fin 3 → Nat) (t : Nat) (E : Finset (FiniteRawLink k t)) (hm : Measurable (fun u : Config k t => fun l : {l // l ∈ E} => u l.1)) : rawSigma k t E ≤ (inferInstance : MeasurableSpace (Config k t))",
+      "premises": [
+        "measurable_iff_comap_le",
+        "rawSigma"
+      ],
+      "dojoDecision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.03106267750263214,
+        0.528281569480896
+      ]
+    }
+  ],
+  "actualNeoProposals": [
+    {
+      "id": "rawRestrict_measurable",
+      "goal": "theorem rawRestrict_measurable (k : Fin 3 → Nat) (t : Nat) (E : Finset (FiniteRawLink k t)) : Measurable (fun u : Config k t => fun l : {l // l ∈ E} => u l.1)",
+      "proposal": {
+        "status": "proposal",
+        "tactic": "grind",
+        "verified": false
+      },
+      "rankedSavedActions": [
+        [
+          "grind",
+          4.723253591574584
+        ],
+        [
+          "simp",
+          -1.0680545355095457
+        ],
+        [
+          "simp_all; omega",
+          -1.166105018709954
+        ],
+        [
+          "rfl",
+          -1.1786390171373737
+        ],
+        [
+          "intros; omega",
+          -1.1962320666274977
+        ],
+        [
+          "exact?",
+          -1.2977644655485587
+        ],
+        [
+          "decide",
+          -1.3848605619147634
+        ]
+      ],
+      "deterministicVerifiedPremises": [
+        "measurable_pi_iff",
+        "measurable_pi_apply"
+      ]
+    },
+    {
+      "id": "rawSigma_le_of_rawRestrict_measurable",
+      "goal": "theorem rawSigma_le_of_rawRestrict_measurable (k : Fin 3 → Nat) (t : Nat) (E : Finset (FiniteRawLink k t)) (hm : Measurable (fun u : Config k t => fun l : {l // l ∈ E} => u l.1)) : rawSigma k t E ≤ (inferInstance : MeasurableSpace (Config k t))",
+      "proposal": {
+        "status": "proposal",
+        "tactic": "grind",
+        "verified": false
+      },
+      "rankedSavedActions": [
+        [
+          "grind",
+          4.742374211202078
+        ],
+        [
+          "simp",
+          -1.0634885220030146
+        ],
+        [
+          "simp_all; omega",
+          -1.1246860275099158
+        ],
+        [
+          "exact?",
+          -1.1385979999053137
+        ],
+        [
+          "rfl",
+          -1.138756048065632
+        ],
+        [
+          "intros; omega",
+          -1.1486374426496209
+        ],
+        [
+          "decide",
+          -1.3497666004045201
+        ]
+      ],
+      "deterministicVerifiedPremises": [
+        "measurable_iff_comap_le",
+        "rawSigma"
+      ]
+    }
+  ],
+  "scope": "Split exact compiler residual into map measurability and comap binding; native finite validity only"
+}

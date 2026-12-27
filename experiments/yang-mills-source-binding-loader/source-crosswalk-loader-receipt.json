@@ -1,0 +1,882 @@
+{
+  "schema": "axiom.ym.source-crosswalk-loader-audit.v1",
+  "scope": "Only independently verified candidate type formation, source metadata and native loader checks; not Yang-Mills physical identification or proof.",
+  "pin": {
+    "lean": "4.37.0-rc2",
+    "leanCommit": "97c12b4b3a30da846df0acb6ea9bedffa21428ea",
+    "mathlib": "0c200c9b54fe785fbaeea52be8f47c60245788bc",
+    "graphModelSha256": "abfe5ccf40c0bd8192052abba5f00203125aace1acfc1846ca60bfd92310e1dd",
+    "graphTeacherSha256": "d49a0e0421409cc17a394aba5809d5b13eeae666a76aaecccc3e958d2656e03a",
+    "graphSourceArchiveSha256": "22531b5bc0100abb34d3e296cda173fb2285da2103c871aa1b3b2f2721ba0c98",
+    "modelExactRestoreRuntime": "Node 24.24.0; canonical JSON 2068 bytes"
+  },
+  "sources": {
+    "v60": "https://github.com/wwwourstudio/Axiom/blob/829351b27b10492e34ee80297e0af8aa2fd132d7/evidence/ym-j18-transfer-comparison/TEACHER-SUMMED-MATCHED-CLASS-LOCAL-CONDITIONAL-EXTERIOR-LOSS.md#L9-L20",
+    "v68": "https://github.com/wwwourstudio/Axiom/blob/c3a3afca43450dd9967127cb380a08975043c90e/evidence/ym-j18-transfer-comparison/TEACHER-COLLECTIVE-RECENT-SHELL-ACTUAL-MATCHED-STAPLE-COMPRESSION.md#L9-L17",
+    "finite": "https://github.com/yang-mills-group/YM/blob/319ecd5274241200b27bb5b143a59133fd670ea6/submissions/openai-20261028/submission/PublicWilson.lean#L11-L32",
+    "zmod": "https://github.com/leanprover-community/mathlib4/blob/0c200c9b54fe785fbaeea52be8f47c60245788bc/Mathlib/Data/ZMod/Basic.lean#L22-L43",
+    "quat": "https://github.com/leanprover-community/mathlib4/blob/0c200c9b54fe785fbaeea52be8f47c60245788bc/Mathlib/Algebra/Quaternion.lean#L696-L711",
+    "norm": "https://github.com/leanprover-community/mathlib4/blob/0c200c9b54fe785fbaeea52be8f47c60245788bc/Mathlib/Algebra/Quaternion.lean#L994",
+    "matrix": "https://github.com/wwwourstudio/Axiom/blob/625bc1c60674503f36d5dad72005b3c06244bd07/YangMills.lean#L6668-L6726"
+  },
+  "nodes": [
+    {
+      "id": "S.v60",
+      "status": "analytic-source",
+      "statement": "Actual even dyadic spatial periods≥4, all original Euclidean times; three positive spatial link groups and positive time links across adjacent sheets, finite open interval."
+    },
+    {
+      "id": "S.v68",
+      "status": "analytic-source",
+      "statement": "Actual ordinary nonwrapping shell, q,w raw unit-quaternion coordinates, orientation/inversion isometries absorbed in actual T."
+    },
+    {
+      "id": "S.finite",
+      "status": "published-typed-source",
+      "statement": "Site l = Axis→ZMod l.val; finite links (Site l×Axis)→g.image; normalized finite Wilson law."
+    },
+    {
+      "id": "S.zmod",
+      "status": "stock-typed-source",
+      "statement": "Integers modulo n and Fin n equivalence for n≠0."
+    },
+    {
+      "id": "S.quat",
+      "status": "stock-typed-source",
+      "statement": "Quaternion algebra carrier and normSq."
+    },
+    {
+      "id": "S.matrix",
+      "status": "prior-native-receipt",
+      "statement": "su2_norm_source, su2_mem, M05_basis, M06_lift, M00_candidate_range; exact candidate scope, not full physical identification."
+    },
+    {
+      "id": "B.period",
+      "status": "open",
+      "statement": "Exact actual period parameter family and even/dyadic/nonzero/lower bound witnesses; no assumed same/independent axes."
+    },
+    {
+      "id": "B.spatial",
+      "status": "open",
+      "statement": "Actual three spatial factors and directed modular neighbor incidence; no finite 4-torus substitution."
+    },
+    {
+      "id": "B.time",
+      "status": "open",
+      "statement": "Typed original-time ℤ and nonperiodic positive temporal neighbor, exact open-window incidence."
+    },
+    {
+      "id": "B.carrier",
+      "status": "open",
+      "statement": "Actual physical raw q,w coincide with stock norm-one quaternion carrier; explicitly record multiplication, inverse, sign and coordinate order."
+    },
+    {
+      "id": "B.orientation",
+      "status": "open",
+      "statement": "Actual quaternion orientation matches candidate matrix lift and physical link inversion; exact group equivalence, not just forward membership."
+    },
+    {
+      "id": "B.config",
+      "status": "open",
+      "statement": "Combined actual raw group-valued alltime product type binding; distinct from finite isotropic torus config."
+    }
+  ],
+  "sourceDecisions": [
+    {
+      "from": "S.v60",
+      "to": "B.period",
+      "claim": "physical analytic regulator→typed witness",
+      "relevance": 1,
+      "before": [
+        0.25,
+        0.25,
+        0,
+        0
+      ],
+      "action": "request-evidence",
+      "latent": [
+        0.15687451524418786,
+        0.7020386182173598,
+        0.35688277137699115,
+        0.7557075600861417
+      ],
+      "gate": "request-evidence"
+    },
+    {
+      "from": "S.zmod",
+      "to": "B.period",
+      "claim": "nonzero source interaction; actual period proof missing",
+      "relevance": 1,
+      "before": [
+        0.25,
+        0.25,
+        0,
+        0
+      ],
+      "action": "request-evidence",
+      "latent": [
+        0.15687451524418786,
+        0.7020386182173598,
+        0.35688277137699115,
+        0.7557075600861417
+      ],
+      "gate": "request-evidence"
+    },
+    {
+      "from": "S.finite",
+      "to": "B.spatial",
+      "claim": "finite modular pattern; actual three-axis restriction/reindex missing",
+      "relevance": 1,
+      "before": [
+        0.25,
+        0.25,
+        0,
+        0
+      ],
+      "action": "request-evidence",
+      "latent": [
+        0.15687451524418786,
+        0.7020386182173598,
+        0.35688277137699115,
+        0.7557075600861417
+      ],
+      "gate": "request-evidence"
+    },
+    {
+      "from": "S.zmod",
+      "to": "B.spatial",
+      "claim": "stock modular neighbor pattern; actual incidence proof missing",
+      "relevance": 1,
+      "before": [
+        0.25,
+        0.25,
+        0,
+        0
+      ],
+      "action": "request-evidence",
+      "latent": [
+        0.15687451524418786,
+        0.7020386182173598,
+        0.35688277137699115,
+        0.7557075600861417
+      ],
+      "gate": "request-evidence"
+    },
+    {
+      "from": "S.v60",
+      "to": "B.spatial",
+      "claim": "three positive links actual orientation binding missing",
+      "relevance": 1,
+      "before": [
+        0.25,
+        0.25,
+        0,
+        0
+      ],
+      "action": "request-evidence",
+      "latent": [
+        0.15687451524418786,
+        0.7020386182173598,
+        0.35688277137699115,
+        0.7557075600861417
+      ],
+      "gate": "request-evidence"
+    },
+    {
+      "from": "S.v60",
+      "to": "B.time",
+      "claim": "original-time nonwrapping typed identification missing",
+      "relevance": 1,
+      "before": [
+        0.25,
+        0.25,
+        0,
+        0
+      ],
+      "action": "request-evidence",
+      "latent": [
+        0.15687451524418786,
+        0.7020386182173598,
+        0.35688277137699115,
+        0.7557075600861417
+      ],
+      "gate": "request-evidence"
+    },
+    {
+      "from": "S.v68",
+      "to": "B.carrier",
+      "claim": "actual raw coordinate carrier missing",
+      "relevance": 1,
+      "before": [
+        0.25,
+        0.25,
+        0,
+        0
+      ],
+      "action": "request-evidence",
+      "latent": [
+        0.15687451524418786,
+        0.7020386182173598,
+        0.35688277137699115,
+        0.7557075600861417
+      ],
+      "gate": "request-evidence"
+    },
+    {
+      "from": "S.quat",
+      "to": "B.carrier",
+      "claim": "norm-one stock type not physical equality",
+      "relevance": 1,
+      "before": [
+        0.25,
+        0.25,
+        0,
+        0
+      ],
+      "action": "request-evidence",
+      "latent": [
+        0.15687451524418786,
+        0.7020386182173598,
+        0.35688277137699115,
+        0.7557075600861417
+      ],
+      "gate": "request-evidence"
+    },
+    {
+      "from": "S.matrix",
+      "to": "B.orientation",
+      "claim": "verified finite candidate linear/multiplicative bridge; actual orientation missing",
+      "relevance": 1,
+      "before": [
+        0.25,
+        0.25,
+        0,
+        0
+      ],
+      "action": "request-evidence",
+      "latent": [
+        0.15687451524418786,
+        0.7020386182173598,
+        0.35688277137699115,
+        0.7557075600861417
+      ],
+      "gate": "request-evidence"
+    },
+    {
+      "from": "S.v68",
+      "to": "B.orientation",
+      "claim": "actual shared plaquette inversion/orientation connective map",
+      "relevance": 1,
+      "before": [
+        0.25,
+        0.25,
+        0,
+        0
+      ],
+      "action": "request-evidence",
+      "latent": [
+        0.15687451524418786,
+        0.7020386182173598,
+        0.35688277137699115,
+        0.7557075600861417
+      ],
+      "gate": "request-evidence"
+    },
+    {
+      "from": "B.spatial",
+      "to": "B.config",
+      "claim": "actual spatial binding must precede full configuration",
+      "relevance": 1,
+      "before": [
+        0.25,
+        0.25,
+        0,
+        0
+      ],
+      "action": "request-evidence",
+      "latent": [
+        0.15687451524418786,
+        0.7020386182173598,
+        0.35688277137699115,
+        0.7557075600861417
+      ],
+      "gate": "request-evidence"
+    },
+    {
+      "from": "B.time",
+      "to": "B.config",
+      "claim": "original-time type must precede full configuration",
+      "relevance": 1,
+      "before": [
+        0.25,
+        0.25,
+        0,
+        0
+      ],
+      "action": "request-evidence",
+      "latent": [
+        0.15687451524418786,
+        0.7020386182173598,
+        0.35688277137699115,
+        0.7557075600861417
+      ],
+      "gate": "request-evidence"
+    },
+    {
+      "from": "B.carrier",
+      "to": "B.config",
+      "claim": "actual group carrier must precede raw configuration",
+      "relevance": 1,
+      "before": [
+        0.25,
+        0.25,
+        0,
+        0
+      ],
+      "action": "request-evidence",
+      "latent": [
+        0.15687451524418786,
+        0.7020386182173598,
+        0.35688277137699115,
+        0.7557075600861417
+      ],
+      "gate": "request-evidence"
+    },
+    {
+      "from": "B.orientation",
+      "to": "B.config",
+      "claim": "actual directed inverse/link convention must precede full configuration",
+      "relevance": 1,
+      "before": [
+        0.25,
+        0.25,
+        0,
+        0
+      ],
+      "action": "request-evidence",
+      "latent": [
+        0.15687451524418786,
+        0.7020386182173598,
+        0.35688277137699115,
+        0.7557075600861417
+      ],
+      "gate": "request-evidence"
+    },
+    {
+      "from": "S.finite",
+      "to": "B.time",
+      "claim": "negative control: direct finite periodic time identification not equivalent to ℤ",
+      "relevance": 0,
+      "before": [
+        0,
+        0.25,
+        0,
+        0
+      ],
+      "action": "unrelated",
+      "latent": [
+        0.044168152315270354,
+        0.6918364280996638,
+        0.47306343472602047,
+        0.47407638150833
+      ],
+      "gate": "unrelated"
+    },
+    {
+      "from": "S.matrix",
+      "to": "B.period",
+      "claim": "negative control: finite matrix basis says nothing about actual period family",
+      "relevance": 0,
+      "before": [
+        0,
+        0.25,
+        0,
+        0
+      ],
+      "action": "unrelated",
+      "latent": [
+        0.044168152315270354,
+        0.6918364280996638,
+        0.47306343472602047,
+        0.47407638150833
+      ],
+      "gate": "unrelated"
+    }
+  ],
+  "nativeCandidates": [
+    {
+      "file": "SpatialPeriods.lean",
+      "source": "namespace AxiomCandidateRawSpace\nabbrev SpatialPeriods := Fin 3 → Nat\n#check SpatialPeriods\n#print axioms SpatialPeriods\nend AxiomCandidateRawSpace\n",
+      "exit": 0,
+      "output": "AxiomCandidateRawSpace.SpatialPeriods : Type; does not depend on any axioms",
+      "scope": "candidate type only, not actual regulator positivity/even dyadic family"
+    },
+    {
+      "file": "OriginalTimeIndex.lean",
+      "source": "namespace AxiomLoaderDiagnostic\nabbrev OriginalTimeIndex := Int\n#check OriginalTimeIndex\n#print axioms OriginalTimeIndex\nend AxiomLoaderDiagnostic\n",
+      "exit": 0,
+      "elapsed": 1.78,
+      "user": 0.1,
+      "sys": 0.32,
+      "output": "AxiomLoaderDiagnostic.OriginalTimeIndex : Type; does not depend on any axioms",
+      "scope": "candidate type only, not actual original physical time identification"
+    }
+  ],
+  "loader": {
+    "metadata": {
+      "fintypeDepsExit": 0,
+      "elapsed": 0.52,
+      "dependencyNames": [
+        "Init",
+        "Mathlib.Basic.Finite.Defs",
+        "Mathlib.Data.Finset.Filter",
+        "Mathlib.Order.Lex"
+      ],
+      "eightSearchPathDirectoriesExist": true,
+      "sixCheckedObjectNamesUnique": true,
+      "testedHeaderVersionAndCommitMatch": true,
+      "qualification": "metadata and tested header only; not complete object integrity"
+    },
+    "interrupted": [
+      {
+        "target": "Mathlib.Data.ZMod.Basic + SpatialSite candidate",
+        "leanExit": 130,
+        "scope": "bounded cancellation after two 5s polls, no diagnostic"
+      },
+      {
+        "target": "Mathlib.Data.ZMod.Basic import only",
+        "leanExit": 130,
+        "scope": "bounded cancellation, no diagnostic"
+      },
+      {
+        "target": "Mathlib.Data.Fintype.Defs import only",
+        "leanExit": 130,
+        "scope": "bounded cancellation, no diagnostic"
+      }
+    ],
+    "passed": [
+      {
+        "source": "import Batteries.Util.ExtendedBinder",
+        "deps": [
+          "Init.olean"
+        ],
+        "toolchain": "Lean4.37.0-rc2 commit97c12b4b",
+        "exit": 0,
+        "elapsed": 2,
+        "user": 0.14,
+        "sys": 0.45,
+        "scope": "one external cached module with exact package path only"
+      },
+      {
+        "source": "import Lean.Compiler.NoncomputableAttr",
+        "deps": [
+          "Lean.EnvExtension"
+        ],
+        "objectBytes": 10632,
+        "exit": 0,
+        "elapsed": 3.33,
+        "user": 0.18,
+        "sys": 0.62,
+        "scope": "stock Lean core object, shared dependency of Alias and Translate.Core"
+      }
+    ],
+    "routing": {
+      "diagnostic": [
+        {
+          "id": "R-core",
+          "evidence": "OriginalTimeIndex : Type, no axioms; native exit0 in 1.78s",
+          "before": [
+            0.25,
+            0.25,
+            1,
+            0
+          ],
+          "action": "prerequisite",
+          "latent": [
+            0.40853484863382017,
+            0.9190965445718646,
+            0.09686731497273404,
+            0.4965275581259906
+          ],
+          "scope": "current kernel and transport proof only"
+        },
+        {
+          "id": "R-deps",
+          "evidence": "Fintype.Defs --deps exit0 .52s; exact direct paths",
+          "before": [
+            0.25,
+            0.25,
+            1,
+            0
+          ],
+          "action": "prerequisite",
+          "latent": [
+            0.40853484863382017,
+            0.9190965445718646,
+            0.09686731497273404,
+            0.4965275581259906
+          ],
+          "scope": "metadata resolution only"
+        },
+        {
+          "id": "R-path",
+          "evidence": "Eight direct LEAN_PATH entries present, six exact tested modules one object each",
+          "before": [
+            0.25,
+            0.25,
+            1,
+            0
+          ],
+          "action": "prerequisite",
+          "latent": [
+            0.40853484863382017,
+            0.9190965445718646,
+            0.09686731497273404,
+            0.4965275581259906
+          ],
+          "scope": "tested direct paths only"
+        },
+        {
+          "id": "R-header",
+          "evidence": "Init and tested Mathlib artifact headers report 4.37.0-rc2 and exact toolchain commit",
+          "before": [
+            0.25,
+            0.25,
+            1,
+            0
+          ],
+          "action": "prerequisite",
+          "latent": [
+            0.40853484863382017,
+            0.9190965445718646,
+            0.09686731497273404,
+            0.4965275581259906
+          ],
+          "scope": "header version matches, not full body/closure integrity"
+        },
+        {
+          "id": "R-load",
+          "evidence": "Mathlib object closure/native import completion absent (earlier exit130 at timeout)",
+          "before": [
+            0.25,
+            0.25,
+            0,
+            0
+          ],
+          "action": "request-evidence",
+          "latent": [
+            0.15687451524418786,
+            0.7020386182173598,
+            0.35688277137699115,
+            0.7557075600861417
+          ],
+          "scope": "request load completion or verifiable error, no repeated imports"
+        }
+      ],
+      "extendedBinder": [
+        {
+          "id": "E00",
+          "fact": "Batteries.Util.ExtendedBinder metadata resolves only stock Init.olean twice; core verified",
+          "before": [
+            0.25,
+            0.25,
+            1,
+            0
+          ],
+          "gate": "ready import-only evidence check (not proof)",
+          "deps": [],
+          "output": "prerequisite",
+          "latent": [
+            0.40853484863382017,
+            0.9190965445718646,
+            0.09686731497273404,
+            0.4965275581259906
+          ],
+          "scores": [
+            {
+              "name": "prerequisite",
+              "d": 0.024306577577245712
+            },
+            {
+              "name": "unrelated",
+              "d": 0.7515982139361871
+            },
+            {
+              "name": "request-evidence",
+              "d": 0.7585430976842058
+            },
+            {
+              "name": "reuse-known",
+              "d": 0.862499666720975
+            }
+          ]
+        },
+        {
+          "id": "E01",
+          "fact": "Lean.Linter.Sets metadata resolves four different core module imports, not independently loaded",
+          "before": [
+            0.25,
+            0.25,
+            0,
+            0
+          ],
+          "gate": "blocked until required core objects checked or different route selected",
+          "deps": [],
+          "output": "request-evidence",
+          "latent": [
+            0.15687451524418786,
+            0.7020386182173598,
+            0.35688277137699115,
+            0.7557075600861417
+          ],
+          "scores": [
+            {
+              "name": "request-evidence",
+              "d": 0.14559055411207567
+            },
+            {
+              "name": "prerequisite",
+              "d": 0.3992677521136609
+            },
+            {
+              "name": "unrelated",
+              "d": 0.6570056742843591
+            },
+            {
+              "name": "reuse-known",
+              "d": 0.8033449885483803
+            }
+          ]
+        },
+        {
+          "id": "E02",
+          "fact": "Batteries.Util.ExtendedBinder native import completion",
+          "before": [
+            0.25,
+            0.25,
+            0,
+            0
+          ],
+          "gate": "request evidence from one isolated import-only probe",
+          "deps": [
+            "E00"
+          ],
+          "output": "request-evidence",
+          "latent": [
+            0.15687451524418786,
+            0.7020386182173598,
+            0.35688277137699115,
+            0.7557075600861417
+          ],
+          "scores": [
+            {
+              "name": "request-evidence",
+              "d": 0.14559055411207567
+            },
+            {
+              "name": "prerequisite",
+              "d": 0.3992677521136609
+            },
+            {
+              "name": "unrelated",
+              "d": 0.6570056742843591
+            },
+            {
+              "name": "reuse-known",
+              "d": 0.8033449885483803
+            }
+          ]
+        }
+      ],
+      "postExtendedBinder": {
+        "before": [
+          0.25,
+          0.25,
+          1,
+          1
+        ],
+        "action": "reuse-known",
+        "latent": [
+          0.5469319354649894,
+          0.3401302315607864,
+          -0.04698211167967148,
+          0.3042132492054459
+        ],
+        "scores": [
+          {
+            "name": "reuse-known",
+            "d": 0.15843095159265408
+          },
+          {
+            "name": "prerequisite",
+            "d": 0.47817048847108123
+          },
+          {
+            "name": "unrelated",
+            "d": 0.7164280163819744
+          },
+          {
+            "name": "request-evidence",
+            "d": 1.1080015179710825
+          }
+        ]
+      },
+      "sharedCore": [
+        {
+          "id": "C0",
+          "fact": "ExtendedBinder passed exact package-only import",
+          "before": [
+            0.25,
+            0.25,
+            1,
+            1
+          ],
+          "gate": "reuse receipt; no repeat",
+          "output": "reuse-known",
+          "latent": [
+            0.5469319354649894,
+            0.3401302315607864,
+            -0.04698211167967148,
+            0.3042132492054459
+          ],
+          "scores": [
+            {
+              "name": "reuse-known",
+              "d": 0.15843095159265408
+            },
+            {
+              "name": "prerequisite",
+              "d": 0.47817048847108123
+            },
+            {
+              "name": "unrelated",
+              "d": 0.7164280163819744
+            },
+            {
+              "name": "request-evidence",
+              "d": 1.1080015179710825
+            }
+          ]
+        },
+        {
+          "id": "C1",
+          "fact": "Source metadata verifies common Lean.Compiler.NoncomputableAttr dependency of Batteries.Tactic.Alias and Mathlib.Tactic.Translate.Core",
+          "before": [
+            0.5,
+            0.5,
+            1,
+            0
+          ],
+          "gate": "one source-supported shared core diagnostic; no proof claim",
+          "output": "prerequisite",
+          "latent": [
+            0.43845019445158495,
+            0.854719213864382,
+            0.05949999929984606,
+            0.6743397617898201
+          ],
+          "scores": [
+            {
+              "name": "prerequisite",
+              "d": 0.0588294878408438
+            },
+            {
+              "name": "request-evidence",
+              "d": 0.6181591350671446
+            },
+            {
+              "name": "reuse-known",
+              "d": 0.7682679155696078
+            },
+            {
+              "name": "unrelated",
+              "d": 0.9668386586467848
+            }
+          ]
+        },
+        {
+          "id": "C2",
+          "fact": "Lean.Compiler.NoncomputableAttr native import completion; source has only Lean.EnvExtension",
+          "before": [
+            0.25,
+            0.25,
+            0,
+            0
+          ],
+          "gate": "request scoped core import diagnostic",
+          "output": "request-evidence",
+          "latent": [
+            0.15687451524418786,
+            0.7020386182173598,
+            0.35688277137699115,
+            0.7557075600861417
+          ],
+          "scores": [
+            {
+              "name": "request-evidence",
+              "d": 0.14559055411207567
+            },
+            {
+              "name": "prerequisite",
+              "d": 0.3992677521136609
+            },
+            {
+              "name": "unrelated",
+              "d": 0.6570056742843591
+            },
+            {
+              "name": "reuse-known",
+              "d": 0.8033449885483803
+            }
+          ]
+        },
+        {
+          "id": "C3",
+          "fact": "ToDual and Mathlib.Init parent closures need many more dependencies",
+          "before": [
+            0.25,
+            0.25,
+            0,
+            0
+          ],
+          "gate": "blocked; no parent import",
+          "output": "request-evidence",
+          "latent": [
+            0.15687451524418786,
+            0.7020386182173598,
+            0.35688277137699115,
+            0.7557075600861417
+          ],
+          "scores": [
+            {
+              "name": "request-evidence",
+              "d": 0.14559055411207567
+            },
+            {
+              "name": "prerequisite",
+              "d": 0.3992677521136609
+            },
+            {
+              "name": "unrelated",
+              "d": 0.6570056742843591
+            },
+            {
+              "name": "reuse-known",
+              "d": 0.8033449885483803
+            }
+          ]
+        }
+      ]
+    },
+    "conclusion": "Core native executable, metadata resolution, a small external cached module, and a small stock Lean core module all load. Larger Mathlib transitive closure unresolved. No repeated parent import and no inferred physical proof."
+  },
+  "open": [
+    "actual even dyadic period family and positive witnesses",
+    "actual modular edge maps and source geometry",
+    "actual integer-time identification",
+    "actual quaternion carrier, orientation, group and Haar identification",
+    "full raw configuration space",
+    "stationary law and all physical gap inequalities"
+  ],
+  "physicalProofsClosed": 0
+}

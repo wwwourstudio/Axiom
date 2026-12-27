@@ -1,0 +1,484 @@
+{
+  "scope": "Fixed-token 2-4 learned flat synthetic objects; separate logical instance records, shared immutable weight and scene header, deterministic compositor; no new training, learned routing, full prompt comprehension, 3D or physically learned lighting.",
+  "frozen_checkpoint_sha256": "7286756a2933dd898079a1cdb7807c6fe852181af314ff307af466fc68f7ee86",
+  "seed": 27122027,
+  "scenes": 24,
+  "worker_notes": 72,
+  "unique_worker_ids": 72,
+  "overlap_scenes": 22,
+  "overlap_total_pixels": 1030,
+  "all_arrival_permutation_invariant": true,
+  "device": "cloud CPU NumPy 2.3.5",
+  "inference_seconds": 0.11289014099997985,
+  "mae": {
+    "depth_alpha": 0.002493438709886201,
+    "arrival": 0.013112612569481522,
+    "hard": 0.006584546674275771,
+    "top_only": 0.02524758432506739
+  },
+  "per_scene": [
+    {
+      "scene_id": "scene-00",
+      "objects": 2,
+      "oracle_overlapping_pixels": 56,
+      "error": {
+        "depth_alpha": 0.003591136308386922,
+        "arrival": 0.014551977626979351,
+        "hard": 0.006282059010118246,
+        "top_only": 0.035534560680389404
+      },
+      "output_sha256": {
+        "depth_alpha": "c954417803b7ae996899d18aa2d3955291646e8bd6b1e7f4da9d69bd16f27e37",
+        "arrival": "60ecb032114868adad442db8c7c4ff3f05695a01cc9b88277fbe9bcebf75e159",
+        "hard": "d768e1cd438cb101f65499eb377a678b9b1139035284d76ba6dcfbc6fc32ff95",
+        "top_only": "4921b4bda0a145ad967e09bc928064e80b52411ad9b5c9acf46cbdc42d656a08"
+      }
+    },
+    {
+      "scene_id": "scene-01",
+      "objects": 2,
+      "oracle_overlapping_pixels": 23,
+      "error": {
+        "depth_alpha": 0.001265377621166408,
+        "arrival": 0.00904222670942545,
+        "hard": 0.004222049377858639,
+        "top_only": 0.009112422354519367
+      },
+      "output_sha256": {
+        "depth_alpha": "b6ae2d57fe4c90b50979db7e201fbdd1cc2a00ac153f97b36a2f075151a08350",
+        "arrival": "6302b1a9845b368555cae9b03d85218d8e2f755ba0d2848f75be80a3a70c29a5",
+        "hard": "40aaea717dc7760c1393392cacea7676df4abbbb09adaf643cdad2da86803b4c",
+        "top_only": "aa3db39c4579f886d9a3591edca2aaad464569e1e26f4b5363615c20db4ffc78"
+      }
+    },
+    {
+      "scene_id": "scene-02",
+      "objects": 2,
+      "oracle_overlapping_pixels": 64,
+      "error": {
+        "depth_alpha": 0.0003246791020501405,
+        "arrival": 0.0003246791020501405,
+        "hard": 0.000967981293797493,
+        "top_only": 0.0016182539984583855
+      },
+      "output_sha256": {
+        "depth_alpha": "14af3606e44707eb353bc833b4fede654b906ed1411cfbecfb035d31af7bdd12",
+        "arrival": "14af3606e44707eb353bc833b4fede654b906ed1411cfbecfb035d31af7bdd12",
+        "hard": "ae188764cc316b0cf90141e3267d7754fd14d618c776e92fadd2fec9d7cade3e",
+        "top_only": "b02c17ccf9c3e46148b61276ef01de8c0d15ef9f39fb6b6f5a9bab02ea7c270b"
+      }
+    },
+    {
+      "scene_id": "scene-03",
+      "objects": 2,
+      "oracle_overlapping_pixels": 0,
+      "error": {
+        "depth_alpha": 0.0015054511604830623,
+        "arrival": 0.0015054508112370968,
+        "hard": 0.004802520852535963,
+        "top_only": 0.010973900556564331
+      },
+      "output_sha256": {
+        "depth_alpha": "e8d26dcd69ef1fee3b3fbc07918130f563cab34022c7f35991c267ce13d41fe9",
+        "arrival": "e8d26dcd69ef1fee3b3fbc07918130f563cab34022c7f35991c267ce13d41fe9",
+        "hard": "81ad59979ed30743d7a9668cf99eacd0b4614b05ef6c199229d05f499bac2d12",
+        "top_only": "0d9458a2a93db7bcf21406323ff1a24506bc71607f236ef08bc0e090d8565736"
+      }
+    },
+    {
+      "scene_id": "scene-04",
+      "objects": 2,
+      "oracle_overlapping_pixels": 60,
+      "error": {
+        "depth_alpha": 0.0015088889049366117,
+        "arrival": 0.04344669356942177,
+        "hard": 0.00269483239389956,
+        "top_only": 0.0015803639544174075
+      },
+      "output_sha256": {
+        "depth_alpha": "8ad96759bcc7dede33e8b6f1037fbe04fc4a1dae46a83e5f749ca83e4c6f9a4c",
+        "arrival": "ffe44e198a02430b8cab5f116974a5f25525cff4737acbaf0276ea4703cd9dac",
+        "hard": "98a1742230f37a3d694e54a54bf9048b1db547f557dec341562748746620666c",
+        "top_only": "e014cb161817f3df32ec14baa3dc68ec8a56db95f47523e6b7260918de8bc689"
+      }
+    },
+    {
+      "scene_id": "scene-05",
+      "objects": 2,
+      "oracle_overlapping_pixels": 0,
+      "error": {
+        "depth_alpha": 0.0025890679098665714,
+        "arrival": 0.0025890679098665714,
+        "hard": 0.007436680141836405,
+        "top_only": 0.013796941377222538
+      },
+      "output_sha256": {
+        "depth_alpha": "2c8f927f4bae2a60abbe9ecbcc3af3687e85b0b18fbeeafd5c3a88c486592514",
+        "arrival": "2c8f927f4bae2a60abbe9ecbcc3af3687e85b0b18fbeeafd5c3a88c486592514",
+        "hard": "58fb7246156653701fa246d3183fffc8ba6e3f7a2aff356040826498392b5130",
+        "top_only": "356c5602e48000aa9e89877e74806816ba28b91fc203c740d7bb6bf49c5688da"
+      }
+    },
+    {
+      "scene_id": "scene-06",
+      "objects": 2,
+      "oracle_overlapping_pixels": 24,
+      "error": {
+        "depth_alpha": 0.0013227268354967237,
+        "arrival": 0.012692284770309925,
+        "hard": 0.004201521631330252,
+        "top_only": 0.001457812380976975
+      },
+      "output_sha256": {
+        "depth_alpha": "b1641f8df747c66637e717dc4003866df917414418fa0fdab14462e980fa7350",
+        "arrival": "db4de4ef2200b30ce31a9b35f463b8be0a1d900571fe2aea886776e674122ad9",
+        "hard": "bf6d3ddc1eb2f1541d0a9f377aaff001c9567f49931b453767d259852f072a03",
+        "top_only": "573f3f78e30b26eb6c222b8329ca25180a55e8dd8ff57e8aa56df8d5c62ba4ac"
+      }
+    },
+    {
+      "scene_id": "scene-07",
+      "objects": 2,
+      "oracle_overlapping_pixels": 60,
+      "error": {
+        "depth_alpha": 0.001430136733688414,
+        "arrival": 0.024940377101302147,
+        "hard": 0.004310414660722017,
+        "top_only": 0.001539369928650558
+      },
+      "output_sha256": {
+        "depth_alpha": "76a1a154fa33364bc6b1d9adfe4d8581377ea87f5e26cf30cd42b81f360b4caf",
+        "arrival": "5218cdc584ffe1cc583af718be5703947ae546cc0b02cfd0dbe4568d55540c08",
+        "hard": "de5693bb5de8bf84703241937076393e81c5a01bd6766ba45b293d5b7f33cae6",
+        "top_only": "083420bcf7955b591f6826a228bb05e0331df9057f182b22c6007290e8955101"
+      }
+    },
+    {
+      "scene_id": "scene-08",
+      "objects": 3,
+      "oracle_overlapping_pixels": 62,
+      "error": {
+        "depth_alpha": 0.0025524392258375883,
+        "arrival": 0.0029271768871694803,
+        "hard": 0.009145109914243221,
+        "top_only": 0.041030824184417725
+      },
+      "output_sha256": {
+        "depth_alpha": "e0ea3e3378548e261f0b200017bf33eab479d34998393500b8e1ef96c3e0107a",
+        "arrival": "ade1bec426149d5a76c82de4a88eb444637fedb83f650308c2c670db763483f8",
+        "hard": "629cf55d889075f6046271b85a81cad3045111ee3e974a538c0b2e95274816e6",
+        "top_only": "c1dd142c528acff4710d892cb850e997925c8577bff0aff8aadfd022b6662c0d"
+      }
+    },
+    {
+      "scene_id": "scene-09",
+      "objects": 3,
+      "oracle_overlapping_pixels": 16,
+      "error": {
+        "depth_alpha": 0.001140985987149179,
+        "arrival": 0.001262515434063971,
+        "hard": 0.004498081281781197,
+        "top_only": 0.011875823140144348
+      },
+      "output_sha256": {
+        "depth_alpha": "ef7801a55d071523c51177e4b1f275bd2adcecf6d7861a5990e3cb5f49f34d5e",
+        "arrival": "9d9e61cdac1c4fd756c50d47deb71073ec041bcda6afcecb6142ab046061984e",
+        "hard": "366d7f7057016168d55447611d6e8c26bbe4fd3a2e6c67eb9b7f62f22289c21a",
+        "top_only": "e8194b82ef8586f55eb67579c0ef10f64e883aea1fe59ec95732a0e8f11b797b"
+      }
+    },
+    {
+      "scene_id": "scene-10",
+      "objects": 3,
+      "oracle_overlapping_pixels": 40,
+      "error": {
+        "depth_alpha": 0.0037234851624816656,
+        "arrival": 0.012676888145506382,
+        "hard": 0.008468457497656345,
+        "top_only": 0.034722987562417984
+      },
+      "output_sha256": {
+        "depth_alpha": "93b0bbc9b3aae0ecff8713865412b386aec91673d43598a2d8a0c68ee63524fd",
+        "arrival": "9c8d222ab65fe23225abd7693355b1f22409510d8dcea50bebc320a43473e6e1",
+        "hard": "dbb7ae4883d369e1eb377a9a609c7f2fa26878872a13b9b1671b308b7f64abfb",
+        "top_only": "ca175e276d60dea2b36c4bc59a0d88dc36ac7f3bedef190660f51cba91abf91b"
+      }
+    },
+    {
+      "scene_id": "scene-11",
+      "objects": 3,
+      "oracle_overlapping_pixels": 83,
+      "error": {
+        "depth_alpha": 0.003967678640037775,
+        "arrival": 0.025452198460698128,
+        "hard": 0.007157438900321722,
+        "top_only": 0.04813501238822937
+      },
+      "output_sha256": {
+        "depth_alpha": "2943a8a4711b1a911afd179a6da51b3685632f90226d59afcc6609dc220f7c16",
+        "arrival": "2a87dab3a158c366f7ef8f648cdd7e92693d8302d3411c53292dc1f02c1efedb",
+        "hard": "2e9a42769967a257a8a25bcecfc4f15e1224f62ea456dbc73c16b76b0e1edd66",
+        "top_only": "949f60f6f6e033534465b7afe3295c1d82d8a389c108cd1ece8eee26c3661e0b"
+      }
+    },
+    {
+      "scene_id": "scene-12",
+      "objects": 3,
+      "oracle_overlapping_pixels": 24,
+      "error": {
+        "depth_alpha": 0.0019936372991651297,
+        "arrival": 0.010515100322663784,
+        "hard": 0.005950818303972483,
+        "top_only": 0.018529841676354408
+      },
+      "output_sha256": {
+        "depth_alpha": "f27b55c7d10eedeb2fd3c612bc99f16be45f9bb5f24f86e56ff26f3998f999c8",
+        "arrival": "4102996b0397372d82e13dce027cc407faeafa1a99c8d7f697145621c75efc8a",
+        "hard": "478d3639c9cc00778e1ae04596addeaf70656c19c87dea56f3dfa6d1d8f25501",
+        "top_only": "72e4c0d0aa130c602d2bf890774aa508579c33c858e0806f9a22d019c1646365"
+      }
+    },
+    {
+      "scene_id": "scene-13",
+      "objects": 3,
+      "oracle_overlapping_pixels": 24,
+      "error": {
+        "depth_alpha": 0.0032987596932798624,
+        "arrival": 0.0032987596932798624,
+        "hard": 0.009326718747615814,
+        "top_only": 0.028281642124056816
+      },
+      "output_sha256": {
+        "depth_alpha": "a4f0417b0668b0af34e5922687f123330a40a9fb35a7ef590c3ba062eb469171",
+        "arrival": "a4f0417b0668b0af34e5922687f123330a40a9fb35a7ef590c3ba062eb469171",
+        "hard": "3f9c73149c83f6da61358913f5cf72259d7195fea6e40f1872ffee2da58100b4",
+        "top_only": "130bb6cdaa7b5b9bfa4f6c8b997829fd8c5022e71e6aa9e9653887aaf63900d0"
+      }
+    },
+    {
+      "scene_id": "scene-14",
+      "objects": 3,
+      "oracle_overlapping_pixels": 44,
+      "error": {
+        "depth_alpha": 0.0022500630002468824,
+        "arrival": 0.0022398442961275578,
+        "hard": 0.004109768662601709,
+        "top_only": 0.027444833889603615
+      },
+      "output_sha256": {
+        "depth_alpha": "36d5c2c420a564e17fb1e76d396f94292b9f145f7dff49b9a38a5069b9e3ba66",
+        "arrival": "c75818daaec2675ffacd4d449232d12c568eb5e671eddaaabdf992044c24a701",
+        "hard": "d3c1de039accfb3e2b1eb9c3d7631e09d705230a45461d731ed2f9d6e32400a9",
+        "top_only": "8821abf474fe21bf5083c5934342a951ee19fdff44f5d524c0cad39e5da6af3e"
+      }
+    },
+    {
+      "scene_id": "scene-15",
+      "objects": 3,
+      "oracle_overlapping_pixels": 55,
+      "error": {
+        "depth_alpha": 0.0031711412593722343,
+        "arrival": 0.026214944198727608,
+        "hard": 0.009574073366820812,
+        "top_only": 0.07148391753435135
+      },
+      "output_sha256": {
+        "depth_alpha": "a47c4b12b5131b6956318611920e58b7377e53f12dc86dd2364b11eea6380b16",
+        "arrival": "968fed2e51b3c4f18b9d4a7d5853a8077fdd3a81b92aa4b03ad594f4cae96e8a",
+        "hard": "615a9728afb50b961ec8cbc16a696ef9e368e6fe882fa891d833970dea7f7ade",
+        "top_only": "d815df93b6106350cdc253d791e1fe64580f38d3bc4b1adbffd2f07c2b649d86"
+      }
+    },
+    {
+      "scene_id": "scene-16",
+      "objects": 4,
+      "oracle_overlapping_pixels": 40,
+      "error": {
+        "depth_alpha": 0.0031116169411689043,
+        "arrival": 0.017206795513629913,
+        "hard": 0.009296045638620853,
+        "top_only": 0.017297610640525818
+      },
+      "output_sha256": {
+        "depth_alpha": "63e8df2442532789c4b7ca35893f44d7ce31d4103c2f95eaee24233b62d564e3",
+        "arrival": "0ccb0e04d9c32ca2e371f72f92fe7bbf030960f8c38f82207d68789d83095b36",
+        "hard": "89157ddcc35bc4ae86eb65136a8dfaa53a8477907c68f19f98e271f1ce603643",
+        "top_only": "f8477f6404cb9a81d06f2de05d9984804792224d72ec111d60d5866770c8d333"
+      }
+    },
+    {
+      "scene_id": "scene-17",
+      "objects": 4,
+      "oracle_overlapping_pixels": 40,
+      "error": {
+        "depth_alpha": 0.0023169361520558596,
+        "arrival": 0.015397104434669018,
+        "hard": 0.007619726005941629,
+        "top_only": 0.037752993404865265
+      },
+      "output_sha256": {
+        "depth_alpha": "d1910d405935000da478ec3c78550bb85fbbfa102286f02c1d82a70e2a279609",
+        "arrival": "f1cae9fa9151713440f00b8a8c98fb2c6f904c0992b1ab0167cf1bad6825178e",
+        "hard": "cd7751a4bb64536d23ed0e06d6883712a63f3c1c33986d8943790a9268ad0f00",
+        "top_only": "26b153990fd96574fa156a66df139fd69da000ef9b7229260f7ec612b286ef5b"
+      }
+    },
+    {
+      "scene_id": "scene-18",
+      "objects": 4,
+      "oracle_overlapping_pixels": 103,
+      "error": {
+        "depth_alpha": 0.002611018717288971,
+        "arrival": 0.039736587554216385,
+        "hard": 0.009002084843814373,
+        "top_only": 0.0341695211827755
+      },
+      "output_sha256": {
+        "depth_alpha": "883b7465375a9acbf002cf45135d787f069334fa3638d3ac59f9685d7e4fa4fa",
+        "arrival": "4ca690ea992b033363c0525a7d8ca0f5da997b7f2aaf13b59a257dca9fda85d2",
+        "hard": "77f595fc73e189cdfb1a5b264a718118c65019145a94a0eda3fcf00f83cd0a58",
+        "top_only": "15146cd93e0bd12819dacc0baa8953889d6859527eceb115563a649ee1dbfbe7"
+      }
+    },
+    {
+      "scene_id": "scene-19",
+      "objects": 4,
+      "oracle_overlapping_pixels": 36,
+      "error": {
+        "depth_alpha": 0.003157559549435973,
+        "arrival": 0.01570308208465576,
+        "hard": 0.00876206997781992,
+        "top_only": 0.029115930199623108
+      },
+      "output_sha256": {
+        "depth_alpha": "d40d1680b4ada788d95b726c60d005c2f0788423160317f294956cc43f966ad0",
+        "arrival": "4b31dc22d3d9e31771d25e81c728f58ed8fb1bed738ee9f6b77c92f3bb0dcbbd",
+        "hard": "7071ca8ac33914b92dd2f3025705a1316f4f4ae1654199702a1b5cf2bf0e191e",
+        "top_only": "f9680f00013e0587108ba17b6e7739cd330591bad7065810b4b40e3a01acde79"
+      }
+    },
+    {
+      "scene_id": "scene-20",
+      "objects": 4,
+      "oracle_overlapping_pixels": 42,
+      "error": {
+        "depth_alpha": 0.004232245031744242,
+        "arrival": 0.013610304333269596,
+        "hard": 0.007682040333747864,
+        "top_only": 0.02952544204890728
+      },
+      "output_sha256": {
+        "depth_alpha": "1b2e92ce2127b1da610f39b1c2b6e174e303ac875c245ecf9f91537f571a62cf",
+        "arrival": "1ba056117a11118bffbd071b7c0e65386df934e34851bffa4af25965de995458",
+        "hard": "30a669ebf89c18849a6e931920c3d4fbd1dd703abdbe611fb1060c9c99c30c97",
+        "top_only": "6756c27e09b45b910aa52b2cf8a1adc544f19e7b09636c918a7967767b69a971"
+      }
+    },
+    {
+      "scene_id": "scene-21",
+      "objects": 4,
+      "oracle_overlapping_pixels": 64,
+      "error": {
+        "depth_alpha": 0.0026565620210021734,
+        "arrival": 0.0026565620210021734,
+        "hard": 0.007646889891475439,
+        "top_only": 0.042151570320129395
+      },
+      "output_sha256": {
+        "depth_alpha": "37792226f75d4f843c779b865a90885ad849d9a4936378c857bafb0a2b4caf62",
+        "arrival": "37792226f75d4f843c779b865a90885ad849d9a4936378c857bafb0a2b4caf62",
+        "hard": "0f72b0edeaed3c046496333c2af3b798902b293778ce4c3dae07f2af74432aa1",
+        "top_only": "f403ca50c34bb39c77721897ad272b9b50ac7be9ede627c2ff5aec92c95e35b9"
+      }
+    },
+    {
+      "scene_id": "scene-22",
+      "objects": 4,
+      "oracle_overlapping_pixels": 60,
+      "error": {
+        "depth_alpha": 0.00233997474424541,
+        "arrival": 0.012738212943077087,
+        "hard": 0.006720633711665869,
+        "top_only": 0.026584668084979057
+      },
+      "output_sha256": {
+        "depth_alpha": "39f558d15fd5441db708a3525db9d937eabd311e8083512cfcddfe08c2ace5f3",
+        "arrival": "38ebfb090f3f87b61ad43e23f2604c2eaeea506b2e33b9f71a7a8db2e0d52735",
+        "hard": "841ba1a90aaecc8c9bc53a801fd2974ec01a3c79aa8f7e7e102e32f3de82123c",
+        "top_only": "7101dfef39a37b47bb8b350b045da08c3eb98e7887736ea7eeda23e31f4e9446"
+      }
+    },
+    {
+      "scene_id": "scene-23",
+      "objects": 4,
+      "oracle_overlapping_pixels": 10,
+      "error": {
+        "depth_alpha": 0.003780961036682129,
+        "arrival": 0.003973867744207382,
+        "hard": 0.008151103742420673,
+        "top_only": 0.03222578018903732
+      },
+      "output_sha256": {
+        "depth_alpha": "9169ccf2799838f8a5e06d934e2d566730084fad051fc6efc084525c178ca03a",
+        "arrival": "c5dc461c6ef117a8b5c6d58373106e1bae978acdacdde99655c9f022d5f017e0",
+        "hard": "9b11db48e73391c91245c7d0602c8d083164e400d7b65318ce2c9817f7227113",
+        "top_only": "be562e698c0f749cc5ac294d5d097c3ad558900f87600c151d6603276ff851b6"
+      }
+    }
+  ],
+  "invalid_note_tests": [
+    {
+      "case": "missing",
+      "rejected": true,
+      "reason": "missing/extra notes"
+    },
+    {
+      "case": "duplicate",
+      "rejected": true,
+      "reason": "duplicate/unexpected ID"
+    },
+    {
+      "case": "wrong scene",
+      "rejected": true,
+      "reason": "shared scene header mismatch"
+    },
+    {
+      "case": "wrong frame",
+      "rejected": true,
+      "reason": "shared scene header mismatch"
+    },
+    {
+      "case": "wrong light",
+      "rejected": true,
+      "reason": "shared scene header mismatch"
+    },
+    {
+      "case": "wrong depth",
+      "rejected": true,
+      "reason": "object descriptor conflict"
+    },
+    {
+      "case": "duplicate depth",
+      "rejected": true,
+      "reason": "ambiguous depth"
+    },
+    {
+      "case": "bad model",
+      "rejected": true,
+      "reason": "model or format mismatch"
+    },
+    {
+      "case": "alpha tamper",
+      "rejected": true,
+      "reason": "alpha integrity/range"
+    },
+    {
+      "case": "wrong RGB",
+      "rejected": true,
+      "reason": "RGB mismatch"
+    }
+  ],
+  "notes_sha256": "5dc1f04579a7a5326c5f64c9f7c2b7f21c19665c7e53fb016c698f5b0a09faef",
+  "contact_sheet_sha256": "82599499b7847ac4c831bb5a043a3942b7d3872c4d51bbcd787bcbff9c20b6f1",
+  "qualifies": true
+}

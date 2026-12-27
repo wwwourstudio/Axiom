@@ -1,89 +1,117 @@
-# The Matrix · Dojo · Neo
+# AXIOM
+## Intelligence you can verify. Worlds you can enter.
 
-> **Naming transition:** The Matrix is the universal coordinator, Dojo is the site-level brain and user interface, and Neo is the internal worker. The existing private GitHub repository/package name `Axiom`, the technical JEPA identifiers, source paths, checkpoint hashes and historical research titles are retained for compatibility. This documentation change does not rename the repository, imports or model artifacts.
+Axiom is a local-first research and development platform for building coordinated intelligence from independently verified skills. Its long-term goal is one canonical engine that can reason, learn, create, and help people operate their own software without relying on a different external AI provider for every application.
 
-A private, Lean-first research platform for **one canonical runtime, verified learning, and cost-aware task coordination**. The aim is to reason from explicit evidence, reuse verified work, and learn the next smallest unresolved obligation rather than repeat an entire task.
+**The Matrix · Dojo · Neo** are the architecture, not three competing products. The project name, technical JEPA identifiers, package paths, historical research titles, and existing checkpoint hashes are retained for compatibility.
 
-> **Research status:** This system is not a general-purpose production AI, a trained universal language or speech model, or a proof of Yang–Mills existence and mass gap. Specialized learned choices and deterministic infrastructure are separately qualified. Native Lean and independent domain checks remain the release authority. See the [qualification correction](QUALIFICATION_STATUS.md) and [verified frontier doctrine](docs/verified-frontier-training.md).
+> **Research status:** Axiom is an actively developing research system, not a qualified general-purpose AI, a finished photorealistic world model, a production voice assistant, or a proof of the Yang–Mills mass gap. The experiments below identify exactly what has been verified and what remains open. Read the [qualification ledger](QUALIFICATION_STATUS.md) and [verified-frontier training doctrine](docs/verified-frontier-training.md).
 
-## Architecture and authority
+---
 
-- **The Matrix (universal coordinator):** one shared, versioned coordination and learning layer. It receives permissioned, transferable verified lessons and aggregate resource/health signals; it suggests priorities and resource allocations. It does not remotely dictate or rewrite site Dojos, and it does not receive raw private site data.
-- **Dojo (site-level brain):** one isolated logical controller per authorized site/owner (legacy technical identifier: JEPA). It is the only interface that converses with that site's users, proposes work, constructs the dependency graph, reads and combines worker notes, and maintains the owner-scoped verified library. An owner may authorize a scoped request; another site's approval cannot be inferred.
-- **Neo:** one canonical Neo inside each site Dojo. Neo instances itself temporarily as work requires; the Dojo coordinates scoped instances on specific ready obligations or distinct approaches. They return typed evidence and failure notes immediately; they do not speak to users or retain a permanent duplicate of the full knowledge library.
-- **Independent verifier and permission gate:** verify every claim and actual input/output version, enforce site/owner scope, budgets, allowed operations and approval. A proposal is not execution. A verified local proof may be reusable without promoting model weights. Mandatory gates are not counted as learned model decisions.
-- **Thin integrations:** sites use a versioned, approved private connection to the canonical runtime, not separate model copies or hidden external inference fallbacks. Keep manual tools usable when Dojo lacks a qualified capability. No unverified site changes, publishing, payment, biometric or device access, or cross-site private-data sharing. Endpoint integration and production queue qualification are ongoing, not implied by this design.
+## One engine, three levels
 
-## Follow the energy: verified dependency frontier
-
-1. Start with a goal and a directed acyclic dependency graph (DAG) of atomic obligations. Name every assumption explicitly; unresolved premises remain open. The site Dojo is intended to construct and revise this graph itself; present learned experiments select typed candidate relations, not unrestricted natural-language graph generation.
-2. Read the library first. Reuse an exact verified statement or proof receipt only when its statement, hypotheses, scope, version and checker are compatible. Distinguish duplicate proof content from a genuinely novel proof of an existing statement.
-3. Merge shared blockers across failure graphs, deduplicate work and prioritize the prerequisite that unlocks the greatest verified frontier. Solve and verify bottom-up. Independent ready branches may run in parallel; blocked dependent branches wait rather than waste compute.
-4. **Ten-second rule:** after ten seconds without meaningful progress, checkpoint the actual diagnostic and current state. Continue useful work when justified; otherwise split the first failing obligation, inherit exact receipt/note IDs and use genuinely different approaches. Stop redundant branches when independent evidence succeeds.
-5. Verify independently. For formal math, compile the exact proof with pinned native Lean and audit transitive axioms. Do not accept `sorryAx`, unapproved trusted axioms, silently added hypotheses or teacher-authored answers as independent learner success. For other domains, use explicit independent domain-specific checkers.
-6. Neo immediately pushes the verified receipt, source/model/checker versions, hypotheses and relevant failure evidence upward. Site Dojo owns novelty, deduplication, note placement and dependent unlocks. Keep worker caches scoped and small. Preserve important unresolved lessons without keeping all raw conversation, media, credentials or redundant artifacts.
-7. Recheck only affected nodes, record receipts and normal versioned changes, and preserve rollback. Review qualification, permissions, retention and health periodically; compare against simple strong rules rather than only weak baselines.
-8. Train the first failed atomic skill on 100 distinct independently checked practice examples, then retry the original and an untouched fresh set. If needed, expand to 200 total, then branch by the actual failure rather than blindly raising volume. Preserve earlier qualified checkpoints. Pause or reject regressions and keep heldout answers out of training.
-
-**Energy discipline:** report verified work per unit of measured resources. A model's latent prediction error, toy compute unit, elapsed time, monetary cost, power and physical energy (joules) are different quantities. Do not convert one into another without measurements. Optimize correctness first, then cost at comparable coverage and confidence. No uncontrolled autonomous tool expansion or externally funded work.
-
-## What is actually qualified
-
-| Area | Verified result or observed limit |
+| Layer | Responsibility |
 | --- | --- |
-| Original premise ranker | Fresh random weights, CPU-only exploratory Mathlib source matching, not kernel-audited proof solving. See [first handoff](handoffs/0001.md). |
-| Native narrow proof-action learner | Independent divisibility retake accepted 25/25 native Lean proofs; that does not establish general reasoning. See [qualification ledger](QUALIFICATION_STATUS.md). |
-| Binder-aware action6/17 specialty | 100 fresh selected native proofs and 3 previously qualified original retakes; 103 native audits. 100 controlled alpha-name tests matched normalized input and decision, compared with 50/100 correct for lexical aliases; those alias tests are numerical, not separately native-compiled proofs. Exact lexical baseline on unrenamed inputs was 100/100. [Isolated qualification](experiments/neo-binder-aware-action6-17/README.md); no shared weight promotion. |
-| Structured worker-note selection | Actual pinned numerical teacher selected 100/100 fresh, 72/72 complete contrast and 120/120 aggregation cases (20 checked references retained, 20 supplied-prerequisite requests, 80 irrelevant/duplicate omitted). Five-note pool: one checked fact, two requests, two omissions. A typed adapter records actual selected actions and evidence IDs; no general language or prose decoder, new proof or production storage. Strong exact baseline also perfect. [Reproducible experiment](experiments/jepa-structured-worker-notes/README.md). |
-| Dependency and receipt coordination | Synthetic graph relation 106/112 raw, 112/112 after independent relevance guard (80 learned, 32 forced); scheduler fixture 20/20, five redundant attempts avoided. Novelty/receipt routing and ephemeral cache handoff tested in bounded synthetic rehearsals. Strong deterministic baseline is competitive; do not equate typed relation selection with general graph generation, actual durable proof library or real dispatch. [Evidence and limits](docs/verified-frontier-training.md). |
-| Compact canonical inference | Pin-preserving research package, typed math/Rust proposals and 8×8 vision estimates; separate heads, not a unified general model. The compact package cannot train. [Build and verify](kits/axiom-core-v1/README.md). |
-| Native verifier | Native Lean 4.37.0-rc2 with pinned Mathlib, on Mac and cloud in bounded tests. Selective import rehearsal restored 176 artifacts; missing or mismatched prerequisites still block verification. No claim of arbitrary environments or production continuous service. |
-| Bounded queue | Core two-worker synthetic queue fixture elapsed 1.36 s; actual receipt-gated Mac/cloud native rehearsals passed. This is not a persistent production queue or proof of general throughput. Durable recovery, leases, ownership, atomic receipt persistence, cancellation, retries and restart safety remain under implementation/qualification. |
-| Stock incremental proof snapshot | One stock incremental comparison: 0.747 s reuse vs 0.992 s rebuild; save cost 2.336 s, snapshot about 25 MB. Saving and loading costs must be included in end-to-end comparisons. No broad speedup or production snapshot integration established. |
-| Compact image memory | 25/25 synthetic CPU lossless checks; about 75–82% PNG storage savings on repeated, sparse-edit and scrolling fixtures, nearly zero gain on random data. Actual M1 WebGPU reconstruction: 507,083 pixels across five synthetic fixtures, zero mismatches. Keep an original-file fallback. No live/private site capture, production deployment or image-generation claim. |
+| **The Matrix** | Universal JEPA and overall coordinator. Observes verified progress, balances resources, prioritizes shared dependencies, and controls qualified repository publication. Receives only appropriate transferable evidence and aggregate signals, not private site data. |
+| **Dojo** | The local JEPA for one authorized owner/site. Learns from verified evidence, anticipates dependencies, selects and decomposes work, coordinates Neo instances, maintains its scoped notebook/library, and is the owner's communication interface. Dojo is the renamed JEPA, not an additional separate model. |
+| **Neo** | The canonical worker inside a Dojo. Neo instances itself temporarily for individual, independent tasks, gathers sources, builds or tests bounded proposals, and returns evidence and failure notes. Workers do not communicate directly with site users or retain copies of the entire library. |
 
-## Yang–Mills research: open obligations, not a solved prize
+One authorized logical Dojo per site, shared versioned knowledge only where permitted, and a thin site connector rather than a separate model integration for every customer. The Matrix advises and coordinates; a site Dojo retains its scoped decision authority. Only the Matrix's reviewed publication path may update canonical repositories.
 
-[YangMills.lean](YangMills.lean) is the consolidated conditional research source. Its stock-Mathlib portable qualification recorded 480 active theorem audits with no compile errors or `sorryAx`; the older separately restored reference-enabled 699-theorem version is preserved in history. External-dependent archive material remains inactive where not independently supported. These are conditional results and prerequisite tools, not the full continuum theorem.
+### Owner control
 
-[YangMillsDependencies.json](YangMillsDependencies.json) retains the source DAG and its expanded **110-node** physical dependency graph. **24 primary and 7 alternative physical child obligations remain open**; seven ready physical nodes are identified. The separate 52 continuum interfaces include 33 open components; these ledgers overlap and cannot be converted into a meaningful completion percentage. 
+The ambition is a single Axiom entry point across an owner's desktop, websites and devices: a private companion, scoped site keys, local processing where supported, and verified action receipts. A direct owner request authorizes the stated ordinary action once. Unrequested actions require explicit consent; sensitive and consequential operations have separate permission gates. No blanket access, hidden external AI fallback, unrestricted shell execution or collection of raw biometrics. Device-backed passkeys can protect administration; the platform must not store fingerprints.
 
-The next physical task is exact source binding: H00.04 must establish the actual branch-specific identification of V, W and Q and prove V = W + Q without interchanging distinct source quantities. G14 is an accepted analytic paid-decrement reference in the source graph, not automatic proof of the missing physical binding or of compatible uniform constants. A native negative-control diagnostic for the pinned root's `PhysicalOpenStatements` / `PhysicalOpenProofs` leaves `p.h00_actualAbsorptionBinding ∨ p.g14_actualPaidDecrementIdentification` as its first unsolved constructor goal. The positive conditional interface compiles, while the incomplete constructor is rejected. Its abstract proposition fields are not physical estimates. Neither actual source route is proved by this diagnostic. Actual source-specific proof routes, cutoff-compatible comparison, uniform positive margin and continuum construction remain unresolved. Conditional scalar or spectral lemmas cannot substitute for physical source estimates. The current [v65 frozen teacher decision](evidence/neo-research-frontiers/physical-ym/teacher-next-problem-routing-v65/README.md) retains native 2/6; its scores choose a registered problem, not a physical probability or a proof. No mass-gap solution, physical execution or prize claim.
+The [site contract](kits/axiom-site-v1/) and [developer console reference](kits/axiom-developer-console-v1/) are available as offline, bounded reference implementations. Live Firebase authentication, real API keys, subscription enforcement, desktop-to-site pairing, checkout and unrestricted model services are **not** established by those kits.
 
-## Reproduce and audit
+## Learn at the verified frontier
 
-Use the exact source revision, pinned compiler, pinned Mathlib, and independently reviewed receipts; never fetch or train on unidentified material. Original source-derived premise ranker (Node and Git, no package install or network required once Mathlib is local):
+Dojo does not simply try harder on the same failing task. It learns what is missing and makes the problem smaller.
+
+1. Audit the goal, sources, assumptions and versions. Represent its prerequisites as a directed acyclic dependency graph.
+2. Read the verified library first. Reuse an exact compatible receipt; do not rerun solved work or treat similar statements as identical.
+3. Send Neo instances ahead of the active frontier to prepare the next source, test, artifact or prerequisite. Assign each worker a distinct atomic obligation; blocked nodes wait instead of burning compute.
+4. **Ten-second / resource rule:** when meaningful progress stalls, record the actual diagnostic, stop redundant work, split the first unresolved dependency, and assign the independent ready children. Dojo decides priorities using evidence, useful downstream unlocks and measured resource costs.
+5. Independently verify the smallest active obligation. For math, compile only that leaf and its pinned verified prerequisites in native Lean; a whole-project compile is reserved for the final integration/publication gate. For software, graphics, language, or physics, use explicit domain-specific checks and empirical measurements where appropriate.
+6. Neo hands back the exact task, sources, versions, verified result or failure diagnostic, assumptions and useful lessons. Dojo retains relevant evidence, requests missing evidence, omits duplicates and unlocks the next parent. Preserve rejected attempts and rollback points.
+7. Train on independently checked practice cases, then retry the original and untouched fresh cases. The existing operating doctrine starts with 100 distinct examples and expands to 200 only when justified by the observed blocker. Never train on a held-out answer to manufacture a pass. A deterministic exact gate remains authoritative where applicable.
+8. Publish a tested, scoped change through Matrix using a normal non-force main-branch update with exact readback. Preserve concurrent owner changes. Do not silently change protocols, deploy, charge customers, or promote model weights just because an isolated fixture passed.
+
+**Energy discipline:** optimize independently verified useful work per measured resource. Wall time, latency, monetary cost, power, joules and model prediction loss are different quantities. No invented conversions, no duplicate work and no uncontrolled autonomous infrastructure.
+
+See the [verified-frontier doctrine](docs/verified-frontier-training.md) and [handoff template](handoffs/TEMPLATE.md).
+
+---
+
+## Axiom World: the world is the interface
+
+Axiom City is a research direction for a new kind of website: an explorable, persistent environment rather than a long scrolling page.
+
+The target is **one coherent original world**, not infinite generated worlds. A 360-degree Dojo environment serves as the in-world hub for learning, developer tools, site connections, and a future storefront. The city should offer realistic street-level experiences, accessible navigation, and useful interactions. The owner should ultimately be able to request changes from the paired Axiom Orb rather than operate a separate website chatbot.
+
+The local Dojo is intended to operate like a development studio. Specialist Neo roles include source researchers, artists, architects, builders, world-state engineers, graphics engineers, learning specialists, physics/kinematics validators, performance QA and security specialists. These are software worker specializations, not claims of human professional credentials.
+
+### The world-model research path
+
+- **Reference library:** study first-person movement, game-engine techniques, street-level scale, materials and lighting with exact source and rights records. The [city design library](experiments/axiom-city-design-reference/design-reference-library.json) contains ten credited New York reference photographs as links, official street-dimension references, original design requirements, and validation criteria. Protected film/game assets are not copied or treated as training data.
+- **Persistent memory:** give one world a fixed identity, versioned state, and repeatable location observations. Preserve streets, objects and prior views when the player turns around or returns. Neo prepares likely next observations before Dojo reaches that frontier.
+- **Action-conditioned prediction:** Dojo learns to predict a future latent state from observations and actions. Exact world-state/physics constraints and held-out tests independently verify its proposals. Prediction is not permission or proof.
+- **Image-first experience:** research the generation of visual frames from that state and memory rather than requiring a full mesh scene for every view. Use authorized original or appropriately licensed realistic training material; keep acquisition, rights, labels, and held-out viewpoints explicit.
+- **Local GPU:** use verified shader paths where supported, with CPU or lighter rendering fallbacks. Aim for low latency, view-dependent detail, culling, bounded caches, and measured frame timing. Rust/WASM, Three.js, WebGPU/WGSL, ray-based lighting and rendering techniques require separately verified implementations; hardware or browser support must be measured rather than assumed.
+- **Quality gate:** realistic visual quality, motion, collision, return-view consistency, accessibility, and performance are separate acceptance criteria. A playable low-poly experiment is not an AAA game. A photograph can ground an observation, but a single 360 panorama provides rotational views, not unrestricted positional navigation.
+
+Frontier research references include [Genie 4 and its model card](https://deepmind.google/models/model-cards/genie-4/), [Genie 2 action-conditioned dynamics](https://deepmind.google/blog/genie-2-a-large-scale-foundation-world-model/), [V-JEPA 2 action-conditioned planning](https://ai.meta.com/research/publications/v-jepa-2-self-supervised-video-models-enable-understanding-prediction-and-planning/), [Epic's Matrix Awakens world-building research](https://www.unrealengine.com/blog/introducing-the-matrix-awakens-an-unreal-engine-5-experience?lang=en-US), and [City Sample procedural construction](https://dev.epicgames.com/documentation/unreal-engine/city-sample-pcg-for-unreal-engine?lang=en-US). These are educational benchmarks, not Axiom model results, permission to copy proprietary assets, or a dependency on those external AI services.
+
+## Independently qualified research
+
+The following receipts establish **bounded** capabilities. A perfect synthetic test does not establish general intelligence, and a working mathematical primitive does not establish a wider physical or visual result.
+
+| Research area | Verified evidence and boundary |
+| --- | --- |
+| **Formal proof-action selection** | Independent divisibility retake 25/25 native Lean proofs; binder-aware specialist 103 native audits including fresh selected proofs. Controlled alpha-name tests compare against lexical baselines. [Qualification ledger](QUALIFICATION_STATUS.md), [binder-aware experiment](experiments/neo-binder-aware-action6-17/README.md). No general proof-solving claim. |
+| **Dojo structured worker notes** | Pinned numerical teacher selected 100/100 fresh, 72/72 contrast and 120/120 aggregation cases. Typed retain/request/omit actions, including exact competitive deterministic baseline. [Reproducible experiment](experiments/jepa-structured-worker-notes/README.md). Not general prose generation or unrestricted graph construction. |
+| **Dependency/receipt coordination** | Graph-relation and scheduler fixtures, actual bounded native Mac/cloud receipt-gated rehearsals, duplicate avoidance and restart/cancellation controls in isolated experiments. [Frontier doctrine](docs/verified-frontier-training.md), [Lean-ready frontier queue](experiments/lean-ready-frontier-queue/). Not a guaranteed continuously available production mesh. |
+| **Canonical compact inference** | Pin-preserving typed math/Rust proposals and 8×8 vision estimates, separate research heads, not a universal conversational model. [Core kit](kits/axiom-core-v1/README.md), [frozen source package](evidence/neo-research-frontiers/jepa-neo-package/README.md). |
+| **World transition learner** | Actual pinned Axiom teacher: 1,152/1,152 exact fresh synthetic next-neighbor proposals after training. Exact deterministic comparator was equally correct and faster. [World transition evidence](experiments/world-transition-v1/). |
+| **Persistent single-world teacher** | Fixed 224 m square original structured region (49 possible chunks): 120 camera poses, 40 exact revisits and 24 cold-restored observations matched. Finite boundary controls passed. This is a deterministic world/physics teacher, not an image renderer or actual NYC. [Single-world teacher kit](kits/structured-street-world-teacher-v1/). |
+| **Action-conditioned visual observations** | Actual pinned learner: 960/960 exact original 32×32 synthetic next RGB observations and 768/768 sequential steps using a **fixed encoder and raster decoder**. No learned raw-pixel decoder, realistic image generator, or Genie-level model established. [Frame evidence](experiments/world-transition-v1/). |
+| **First photographic appearance experiment** | A private, reproducible experiment fitted 1,275 Fourier RGB coefficients to a rights-reviewed single CC0 room panorama ([Lebombo, Greg Zaal](https://polyhaven.com/a/lebombo)). Held-out PSNR 22.88 dB, fresh-region 27.33 dB; the stronger linear interpolation baseline was better at 23.30 and 28.55 dB. Direct known-image sampling was also faster. Experimental representation only, not the canonical Dojo teacher or general visual generation; no promotion. |
+| **Native local GPU** | Apple M1 Metal 73,728 analytic ray intersections with zero CPU-reference mismatches; a separate fixed decoder reproduced 24/24 fresh synthetic frames, zero mismatches across 24,576 pixels. [Ray primitive](experiments/axiom-local-gpu-ray-intersections/), [raster decoder](experiments/axiom-metal-raster-decoder/). Not browser WGSL, whole-city ray tracing, or measured photoreal gameplay. |
+| **Thin site API** | 36/36 offline contract fixtures. Developer console offline policy tests cover 11,010,048 synthetic access decisions with zero unexpected outcomes. [Site contract](kits/axiom-site-v1/), [console reference](kits/axiom-developer-console-v1/). Not production authentication or billing. |
+| **Desktop captions and bounded input** | Separate native prototype's 40/40 tests cover local-only request configuration, supported-command routing, and one-use permissions using mock dispatch. [Caption preview source](kits/axiom-caption-preview-v1/). Live speech recognition, actual action execution and desktop pairing require real permission and separate qualification; no trained natural voice or general conversation claim. |
+| **Native verification and compact memory** | Pinned Lean and selective cache rehearsals; synthetic lossless image-tile checks and actual M1 GPU reconstruction, 507,083 pixels with zero mismatches across five fixtures. No universal verifier availability, arbitrary image generation, or capture of private site data. [Frontier research record](docs/verified-frontier-training.md). |
+
+### Yang–Mills remains an open mathematical problem
+
+[YangMills.lean](YangMills.lean) is the consolidated conditional research source. The latest native stock-Mathlib audit recorded **490 theorem constants checked**, zero errors and zero warnings, preserving the prior named axiom maps. The earlier 480- and separately restored reference-enabled 699-theorem qualifications remain historical, distinct scopes.
+
+[YangMillsDependencies.json](YangMillsDependencies.json) retains the 110-node physical dependency graph. The 24 primary and seven alternative physical obligations, and open continuum interfaces, overlap; there is no defensible completion percentage.
+
+The missing result is physical, not merely syntactic: exact source binding and compatibility of V, W and Q (H00.04), any actual G14 paid-decrement identification, construction of the original-time stationary Wilson law, a uniform positive spectral lower bound, and limit passage. Conditional estimates and a positive correlation scale do not by themselves prove a physical spectral mass gap.
+
+The [source-binding and loader experiment](experiments/yang-mills-source-binding-loader/) preserves exact source crosswalks, verified candidate core types, the pinned Dojo model and bounded import receipts. Two minimal loader dependencies passed; larger Mathlib object closures previously stalled. These technical receipts are not physical identification or a new mass-gap proof. The central Lean file and graph must not silently mark open obligations as solved.
+
+---
+
+## Reproduce, audit, contribute
+
+Use the exact revision and independently verified inputs. Once the pinned local Mathlib checkout exists, the original source-derived premise-ranker experiment can be run without additional network access:
 
 ```sh
 node src/run.mjs /path/to/mathlib4 EXACT_COMMIT_SHA
 node --test
-```
-
-The report includes source hashes, seeds, sample counts, metrics and candidate weights. The exploratory labels are noisy premise matches, not audited Lean proofs. Development selects the candidate; a fresh independent theorem-family final split is for reporting, not repeated tuning.
-
-Reproduce the isolated structured-note experiment (no network):
-
-```sh
 node experiments/jepa-structured-worker-notes/run.mjs
 ```
 
-For the compact original model package, pinned Python/NumPy, native Lean and exact artifact instructions see [core v1](kits/axiom-core-v1/README.md) and [original frozen package](evidence/neo-research-frontiers/jepa-neo-package/README.md). The compact core only accepts typed inference; use the full reviewed curriculum package for learning and native Lean as final checker. Binder-aware numerical replay and exact native qualification commands live in [the specialist README](experiments/neo-binder-aware-action6-17/README.md).
+The premise labels are exploratory source matches, not kernel-certified proofs. See [core v1](kits/axiom-core-v1/README.md) for execution pins and the [specialist qualification](experiments/neo-binder-aware-action6-17/README.md) for exact native verification. Each newer experiment directory contains its own reproducibility instructions, source/model pins, fixture splits and receipt boundaries.
 
-## Research references and implementation direction
+Additional research references: [cost-aware proof search](https://arxiv.org/abs/2610.11862), [cost-quality tradeoffs in agentic Lean provers](https://arxiv.org/abs/2606.04883v4), and [incremental Lean snapshotting](https://arxiv.org/abs/2605.25556). Reported external speedups are not measured Axiom results.
 
-- [LEVER: Adaptive Cost-Aware Proof Search Over AND/OR Graphs](https://arxiv.org/abs/2610.11862). The authors report 34% lower benchmark cost with solve rate increasing from 80% to 96% under matched budgets on PutnamBench; the design motivates objective-aware graph selection and Lean-checked correctness, not a measured project result.
-- [Optimizing the Cost-Quality Tradeoff of Agentic Theorem Provers in Lean (v4)](https://arxiv.org/abs/2606.04883v4). The authors report 28.2% average benchmark cost reduction against a fixed-step baseline on a PutnamBench subset; motivates using failed trajectories to guide continue-or-redecompose choices.
-- [Keep the Proof State Live: Snapshotting for Efficient Tactic Search in Lean 4](https://arxiv.org/abs/2605.25556). The authors report 5.6–50× wall-time improvements on their benchmark with a Lean language-server extension; this project's small stock snapshot rehearsal above is different and not a replication.
-- [Verified frontier research references and next work](docs/verified-frontier-training.md).
+### Publication and safety
 
-External papers are attributed reference material, not automatically accepted proofs, training labels, licensed code or measured physical energy. Check premises, licenses and hardware/resource conditions independently.
+Only independently verified and authorized source, sanitized notes, and transferable evidence join the canonical knowledge library. Private site records, user conversations, credentials, raw audio, biometric data, and unapproved corpora remain outside it. Owner permissions, retention, budgets, validation, and release authority must be enforced independently of learned predictions.
 
-## Operating record and safeguards
+Normal guarded non-force updates to main; preserve the previous revision, retain failure evidence, and never automatically promote shared weights. No unreviewed site deployment, payment, crypto issuance, live device actions or unrestricted self-modification. The project remains committed to local-first, evidence-first development.
 
-Every qualified research session records exact parent revision, frozen teacher/worker checkpoint, input/output hashes, checker/version, named hypotheses, fixture splits, resource limits, failure and independent retest. Use the [handoff template](handoffs/TEMPLATE.md). Separate practice answers, actual model outputs, deterministic checking/assembly and human/assistant changes. Admit only independently verified, authorized and sanitized learning; raw private site files, user chat, credentials, protected recordings or unapproved training corpora never join the universal library. Retention policies, consent, deduplication, and approval must be enforceable outside the model.
-
-Research directions include formal math and civilian introductory physics, owner-approved typed software/media metadata, and scoped voice/image experiments with independent provenance; do not infer full speech, video, music generation, unrestricted coding or general conversation from narrow tests. No unauthorized recording, corpus use, live crypto deployment, financial dispatch, silent self-modification, or unreviewed update. Keep manual workflows and original data recoverable.
-
-**Repository policy:** normal tested non-force main commits only; checkpoint qualified research artifacts without automatically replacing shared weights. Durable queue, real site connectors and production-grade owner-scoped receipt storage are next implementation gates, not deployed capabilities.
-
-Author: Uncle Ted (project direction).
+**Project direction: Uncle Ted.**

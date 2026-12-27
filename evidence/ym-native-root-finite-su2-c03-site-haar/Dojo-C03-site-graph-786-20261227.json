@@ -1,0 +1,219 @@
+{
+  "purpose": "C03 site reflection proof-led dependency graph with actual saved Dojo note selector",
+  "nativeRootSha256": "b63d15125f5e138108d63d93e9e2ae1ef758fcd56e55b67c944ea393f9b60ccf",
+  "nativeAuditCount": 786,
+  "modelSha256": "ceb9b50b5e59f14df5a2c7c6c96741db2e0eb4f3c65b4a7fef83a234d5e0be69",
+  "device": "Device(gpu, 0)",
+  "nodes": [
+    {
+      "id": "FIN-C01",
+      "status": "verified",
+      "deps": [],
+      "modelInput": [
+        1.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "dojoNoteDecision": "retain",
+      "latent": [
+        0.45313990116119385,
+        0.7279546856880188,
+        0.053495943546295166,
+        0.5463376045227051
+      ]
+    },
+    {
+      "id": "FIN-C02",
+      "status": "verified",
+      "deps": [
+        "FIN-C01"
+      ],
+      "modelInput": [
+        1.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "dojoNoteDecision": "retain",
+      "latent": [
+        0.45313990116119385,
+        0.7279546856880188,
+        0.053495943546295166,
+        0.5463376045227051
+      ]
+    },
+    {
+      "id": "FIN-C03.RP02c",
+      "status": "verified",
+      "deps": [
+        "FIN-C01",
+        "FIN-C02"
+      ],
+      "modelInput": [
+        1.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "dojoNoteDecision": "retain",
+      "latent": [
+        0.45313990116119385,
+        0.7279546856880188,
+        0.053495943546295166,
+        0.5463376045227051
+      ]
+    },
+    {
+      "id": "FIN-C03.RP03.site.links",
+      "status": "verified",
+      "deps": [
+        "FIN-C01"
+      ],
+      "modelInput": [
+        1.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "dojoNoteDecision": "retain",
+      "latent": [
+        0.45313990116119385,
+        0.7279546856880188,
+        0.053495943546295166,
+        0.5463376045227051
+      ]
+    },
+    {
+      "id": "FIN-C03.RP03.site.support",
+      "status": "verified",
+      "deps": [
+        "FIN-C03.RP03.site.links",
+        "FIN-C03.RP02c"
+      ],
+      "modelInput": [
+        1.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "dojoNoteDecision": "retain",
+      "latent": [
+        0.45313990116119385,
+        0.7279546856880188,
+        0.053495943546295166,
+        0.5463376045227051
+      ]
+    },
+    {
+      "id": "FIN-C03.RP03.site.action",
+      "status": "verified",
+      "deps": [
+        "FIN-C03.RP03.site.support",
+        "FIN-C03.RP02c"
+      ],
+      "modelInput": [
+        1.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "dojoNoteDecision": "retain",
+      "latent": [
+        0.45313990116119385,
+        0.7279546856880188,
+        0.053495943546295166,
+        0.5463376045227051
+      ]
+    },
+    {
+      "id": "FIN-C03.RP02d",
+      "status": "ready",
+      "deps": [
+        "FIN-C01",
+        "FIN-C03.RP02c"
+      ],
+      "modelInput": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "dojoNoteDecision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.03106267750263214,
+        0.528281569480896
+      ]
+    },
+    {
+      "id": "FIN-C03.RP03.site.haar",
+      "status": "blocked",
+      "deps": [
+        "FIN-C01",
+        "FIN-C03.RP03.site.links",
+        "FIN-C03.RP02d"
+      ],
+      "modelInput": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "dojoNoteDecision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.03106267750263214,
+        0.528281569480896
+      ]
+    },
+    {
+      "id": "FIN-C03.RP04.site.square",
+      "status": "blocked",
+      "deps": [
+        "FIN-C03.RP03.site.action",
+        "FIN-C03.RP03.site.haar",
+        "FIN-C03.RP02d"
+      ],
+      "modelInput": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "dojoNoteDecision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.03106267750263214,
+        0.528281569480896
+      ]
+    },
+    {
+      "id": "FIN-C03",
+      "status": "blocked",
+      "deps": [
+        "FIN-C03.RP04.site.square"
+      ],
+      "modelInput": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "dojoNoteDecision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.03106267750263214,
+        0.528281569480896
+      ]
+    }
+  ],
+  "dependencyReadyRequests": [
+    "FIN-C03.RP02d"
+  ],
+  "limitations": "Graph edges and verification statuses are supplied by native proof evidence; the learned model selects retain/request/omit, not new theorem text or semantic dependency edges."
+}

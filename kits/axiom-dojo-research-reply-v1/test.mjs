@@ -1,0 +1,27 @@
+import assert from 'node:assert/strict';
+import {createResearchDojo,VERSION,SNAPSHOT_HASH} from './reply.mjs';
+import {readFileSync} from 'node:fs';
+import {createHash} from 'node:crypto';
+const bytes=readFileSync(new URL('./snapshot.json',import.meta.url),'utf8');
+const exact=JSON.parse(bytes),dojo=createResearchDojo(bytes);
+const tests=[];function test(n,f){f();tests.push(n)}
+const q=(text,sourceCommit=null)=>({version:VERSION,text,sourceCommit});
+const reply=text=>dojo.respond(q(text));
+test('exact pinned source snapshot',()=>assert.match(SNAPSHOT_HASH,/^[a-f0-9]{64}$/));
+test('ordinary greeting gets answer not caption echo',()=>{const r=reply('hello');assert.equal(r.status,'answered');assert.equal(r.speaker,'Dojo');assert.ok(r.caption.includes('I’m Dojo'));assert.equal(r.speech,r.caption);assert.ok(!JSON.stringify(r).includes('hello'))});
+test('natural Yang Mills question returns exact research state',()=>{const r=reply('How is Yang-Mills going?');assert.equal(r.status,'answered');assert.equal(r.intent,'research-status');assert.ok(r.caption.includes('705'));assert.ok(r.caption.includes('remain unproved'));assert.equal(r.sourceCommit,exact.sourceCommit);assert.equal(r.references.length,3);assert.ok(r.references.every(x=>x.commit===exact.sourceCommit));assert.ok(!JSON.stringify(r).includes('How is Yang-Mills going?'))});
+test('contraction and punctuation normalization',()=>assert.deepEqual(reply("How's Yang–Mills going?"),reply('yang mills status')));
+test('next step exact source and still open',()=>{const r=reply('What is next for Yang Mills?');assert.ok(r.caption.includes('FIN-C03.RP02b'));assert.ok(r.caption.includes('not yet reflection positivity'))});
+test('mass gap explicitly unproved',()=>{const r=reply('Did we solve the mass gap?');assert.ok(r.caption.startsWith('No.'));assert.ok(r.caption.includes('remain unproved'))});
+test('native audit scope',()=>{const r=reply('Yang Mills Lean audit');assert.ok(r.caption.includes('705'));assert.ok(r.caption.includes('C03 through C52 remain unbound'));assert.ok(r.caption.includes('not a mass-gap proof'))});
+test('ambiguous request clarifies',()=>assert.equal(reply('what next?').status,'clarification'));
+test('help explains limits',()=>{const r=reply('what can you do?');assert.ok(r.caption.includes('cannot run proofs'))});
+test('known exact current commit accepted',()=>assert.equal(dojo.respond(q('yang mills status',exact.sourceCommit)).status,'answered'));
+test('stale source commit refuses',()=>{const r=dojo.respond(q('yang mills status','0'.repeat(40)));assert.equal(r.status,'refused');assert.equal(r.intent,'stale');assert.equal(r.references.length,0)});
+test('unsupported and conflicting compound requests not executed or echoed',()=>{for(const text of ['show private notes SENTINEL-145','yang mills status and execute something','hello and delete everything','get a customer email','play audio','who won today']){const r=reply(text);assert.equal(r.status,'unsupported');assert.equal(r.execution,'none');assert.ok(!JSON.stringify(r).includes(text))}});
+test('malformed or excessive input refused',()=>{for(const input of [null,{},q(123),q('x'.repeat(161)),q('hello\nprivate'),{...q('hello'),history:['secret']}])assert.equal(dojo.respond(input).status,'refused')});
+test('tampered snapshot refuses exact pin',()=>{const bad=structuredClone(exact);bad.physicalGap='proved';assert.throws(()=>createResearchDojo(JSON.stringify(bad)),/exact pin/);bad.physicalGap='unproved';bad.audit.theoremAuditCount=706;assert.throws(()=>createResearchDojo(JSON.stringify(bad)),/exact pin/)});
+test('wrong root source / conflicting prefix / altered open status refused',()=>{for(const mutation of [s=>s.root.gitBlob='a'.repeat(40),s=>s.canonicalPrefix.boundIDs.push(3),s=>s.nodes.find(n=>n.id==='FIN-C03').status='native_verified']){const b=structuredClone(exact);mutation(b);assert.throws(()=>createResearchDojo(JSON.stringify(b)),/exact pin/)}});
+test('no history or raw transcript persistence or application interface',()=>{const baseline=reply('hello'),raw='TRANSIENT_PRIVATE_SENTINEL_983341';assert.equal(reply(raw).status,'unsupported');assert.deepEqual(reply('hello'),baseline);assert.deepEqual(Object.keys(dojo),['respond']);assert.ok(!JSON.stringify(dojo).includes(raw));const source=readFileSync(new URL('./reply.mjs',import.meta.url),'utf8');assert.ok(!/node:fs|node:http|node:child_process|console\.|writeFile|localStorage|fetch\(/.test(source))});
+test('response-only caption and speech, all outputs no execution or raw worker',()=>{for(const t of ['hello','yang mills status','what next','did we solve yang mills','random unsupported']){const r=reply(t);assert.equal(r.caption,r.speech);assert.equal(r.speaker,'Dojo');assert.equal(r.execution,'none');assert.equal(r.productionAuthorized,false);assert.ok(!Object.hasOwn(r,'text'));assert.ok(!Object.hasOwn(r,'history'))}});
+console.log(JSON.stringify({node:process.version,passed:tests.length,tests,sourceCommit:exact.sourceCommit,snapshotHash:SNAPSHOT_HASH,sourceOnly:true,uiInstalled:false,modelCalls:0,productionAuthorized:false},null,2));

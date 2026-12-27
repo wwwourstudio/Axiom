@@ -1,0 +1,38 @@
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C03NeoRawInverseLeaf2Alternative.lean:7:418: error: unsolved goals
+k : Fin 3 → ℕ
+t : ℕ
+f : FiniteSitePositiveIndex k t → FiniteSiteNegativeIndex k t
+g : FiniteSiteNegativeIndex k t → FiniteSitePositiveIndex k t
+hf : ∀ (l : FiniteSitePositiveIndex k t), ↑↑(f l) = finiteReflectRawLink k t (finiteTimeReflectSite t) ↑↑l
+hg : ∀ (l : FiniteSiteNegativeIndex k t), ↑↑(g l) = finiteReflectRawLink k t (finiteTimeReflectSite t) ↑↑l
+l : FiniteSiteNegativeIndex k t
+⊢ finiteReflectRawLink k t (finiteTimeReflectSite t) (finiteReflectRawLink k t (finiteTimeReflectSite t) ↑↑l) = ↑↑l
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C03NeoRawInverseLeaf2Alternative.lean:8:8: warning: This simp argument is unused:
+  finiteSiteRawReflection_involutive
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hf, hg]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'AxiomWilsonStationaryCandidate.finiteSiteMirrorMaps_right_raw' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+cumulative profiling times:
+	attribute application 0.0143ms
+	congr simp thm 0.106ms
+	declTypeLinter 10.4ms
+	elaboration 0.682ms
+	fix level params 0.0289ms
+	instantiate metavars 0.00996ms
+	interpretation 0.24ms
+	let-to-have transformation 0.0192ms
+	process pre-definitions 0.15ms
+	share common exprs 0.116ms
+	simp 18ms
+	tactic execution 9.79ms
+	type checking 2.36ms
+	typeclass inference 1.42ms
+real 11.02
+user 0.85
+sys 2.03

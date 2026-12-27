@@ -1,0 +1,97 @@
+{
+  "parentReceiptSha256": "46035b83600d6059e893611a6224d9a8a74a42897b04e48ef8ae52302ca0e0b6",
+  "cacheSha256": "0bc47ba15c54c8dbdcc68fa83cc6ea93a6f3415f26e904f7a277f25ce6f9c8d7",
+  "failure": "Both cached grind attempts rejected at term-generation threshold, not timeout",
+  "results": [
+    {
+      "id": "finiteSiteMirrorMaps_left_raw",
+      "goal": "theorem finiteSiteMirrorMaps_left_raw (k : Fin 3 → Nat) (t : Nat) (f : FiniteSitePositiveIndex k t → FiniteSiteNegativeIndex k t) (g : FiniteSiteNegativeIndex k t → FiniteSitePositiveIndex k t) (hf : ∀ l, (f l).1.1 = finiteReflectRawLink k t (finiteTimeReflectSite t) l.1.1) (hg : ∀ l, (g l).1.1 = finiteReflectRawLink k t (finiteTimeReflectSite t) l.1.1) (l : FiniteSitePositiveIndex k t) : (g (f l)).1.1 = l.1.1",
+      "modelTop": "grind",
+      "alternative": "simp",
+      "score": -1.05265978547701,
+      "selection": "next model-ranked untried action after exact native grind failure; not top model output",
+      "rankedSavedActions": [
+        [
+          "grind",
+          4.752456818680815
+        ],
+        [
+          "simp",
+          -1.05265978547701
+        ],
+        [
+          "simp_all; omega",
+          -1.2203910855795415
+        ],
+        [
+          "rfl",
+          -1.2245287238655347
+        ],
+        [
+          "intros; omega",
+          -1.2326773491237892
+        ],
+        [
+          "decide",
+          -1.3178349625957555
+        ],
+        [
+          "exact?",
+          -1.49935085751225
+        ]
+      ],
+      "deterministicVerifiedPremises": [
+        "finiteSiteRawReflection_involutive"
+      ],
+      "knownLocalPremises": [
+        "hf",
+        "hg"
+      ]
+    },
+    {
+      "id": "finiteSiteMirrorMaps_right_raw",
+      "goal": "theorem finiteSiteMirrorMaps_right_raw (k : Fin 3 → Nat) (t : Nat) (f : FiniteSitePositiveIndex k t → FiniteSiteNegativeIndex k t) (g : FiniteSiteNegativeIndex k t → FiniteSitePositiveIndex k t) (hf : ∀ l, (f l).1.1 = finiteReflectRawLink k t (finiteTimeReflectSite t) l.1.1) (hg : ∀ l, (g l).1.1 = finiteReflectRawLink k t (finiteTimeReflectSite t) l.1.1) (l : FiniteSiteNegativeIndex k t) : (f (g l)).1.1 = l.1.1",
+      "modelTop": "grind",
+      "alternative": "simp",
+      "score": -1.0515825758615849,
+      "selection": "next model-ranked untried action after exact native grind failure; not top model output",
+      "rankedSavedActions": [
+        [
+          "grind",
+          4.7477362873963225
+        ],
+        [
+          "simp",
+          -1.0515825758615849
+        ],
+        [
+          "simp_all; omega",
+          -1.1912340680491096
+        ],
+        [
+          "rfl",
+          -1.197808140628318
+        ],
+        [
+          "intros; omega",
+          -1.2053958446093396
+        ],
+        [
+          "decide",
+          -1.2987418518239637
+        ],
+        [
+          "exact?",
+          -1.3807145081210652
+        ]
+      ],
+      "deterministicVerifiedPremises": [
+        "finiteSiteRawReflection_involutive"
+      ],
+      "knownLocalPremises": [
+        "hf",
+        "hg"
+      ]
+    }
+  ]
+}

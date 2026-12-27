@@ -1,0 +1,31 @@
+{
+  "author": "Uncle Ted.",
+  "sourceCommit": "12e46a9b752b9d4d030c32dd18405b343588ef03",
+  "independentCloudReplay": "26390cae7021e89d7f3f93d6ea8da75afc4793bf",
+  "actual": {
+    "machine": "arm64",
+    "metal_available": true,
+    "device": "{'device_name': 'Apple M1', 'max_recommended_working_set_size': 5726633984, 'memory_size': 8589934592, 'architecture': 'applegpu_g13g', 'max_buffer_length': 4294967296, 'resource_limit': 499000}",
+    "default_device": "Device(gpu, 0)",
+    "numpy": "2.5.5",
+    "heldout": 192,
+    "batch": 16,
+    "passes": 3,
+    "cpu_seconds": [
+      0.026444916962645948,
+      0.02498012501746416,
+      0.02489216602407396
+    ],
+    "gpu_seconds": [
+      0.012255832902155817,
+      0.012259166920557618,
+      0.012192082940600812
+    ],
+    "speedup": 2.0382233681621202,
+    "max_rgb_delta": 2.384185791015625e-7,
+    "mean_rgb_delta": 5.878683095872361e-10,
+    "sync": "mx.eval each batch and mx.synchronize; resident inputs/matrices; CPU and GPU exact same math; excludes feature creation/transfers",
+    "checkpoint_sha256": "7286756a2933dd898079a1cdb7807c6fe852181af314ff307af466fc68f7ee86"
+  },
+  "scope": "One actual bounded M1 resident inference diagnostic; three synchronized passes; no training, provider or generation capability promotion. Source imports exact base64 NPZ on stdin; actual run used identical bytes in memory. Excludes initial transfer and feature construction; not end-to-end or training acceleration. CPU uses NumPy, GPU MLX; no claim identical hardware kernel."
+}

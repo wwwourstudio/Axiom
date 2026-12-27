@@ -1,0 +1,66 @@
+{
+  "qualification": "original-synthetic-fixed-raster-decoder-metal-v1",
+  "date": "2026-12-26",
+  "upstream": {
+    "source": "frame-study.mjs",
+    "sha256": "fa7d62f1b77b78d6c5e4d0802f33f22a9e74afb80b25c60d893fc10a20264960",
+    "scope": "fixed render/map/paint functions only",
+    "seedCohorts": {
+      "train": [
+        13001,
+        13080
+      ],
+      "development": [
+        15001,
+        15020
+      ],
+      "holdout": [
+        17001,
+        17032
+      ],
+      "fresh": [
+        19001,
+        19032
+      ]
+    },
+    "newDecoderCohort": [
+      21001,
+      21024
+    ]
+  },
+  "platform": {
+    "device": "Apple M1",
+    "architecture": "arm64",
+    "macOS": "27.0.1",
+    "compiler": "installed Xcode Swift and Metal",
+    "target": "arm64-apple-macosx15.0"
+  },
+  "sourceSha256": "65c8b4cf882dde627886925f3dbd9b4881f20fbe9f7e436f1d355154a9fbcf91",
+  "fixturesSha256": "3d1f858a8371a553b5c3688abd54fa2f4d32230dcf8221bceb168d199e3cda4d",
+  "result": {
+    "exit": 0,
+    "frames": 24,
+    "pixels": 24576,
+    "rgbBytes": 73728,
+    "matchingJavaScriptFrameHashes": 24,
+    "frameHashMismatches": 0,
+    "pixelMismatches": 0,
+    "gpuReportedTotalMs": 0.12154178693890572,
+    "commandSubmitAndWaitTotalMs": 6.372332572937012,
+    "unpackCopyTotalMs": 0.043511390686035156,
+    "cpuHashAndPixelVerificationTotalMs": 2.590179443359375,
+    "setupCompileMs": 404.5090675354004,
+    "totalWallMs": 9.093999862670898,
+    "worstVerifiedFrameMs": 3.464937210083008
+  },
+  "limits": {
+    "privateInputs": 0,
+    "externalCalls": 0,
+    "modelCalls": 0,
+    "newTraining": false,
+    "learnedDecoder": false,
+    "browserWebGPUVerified": false,
+    "fullCityVerified": false,
+    "photorealGeneration": false
+  }
+}

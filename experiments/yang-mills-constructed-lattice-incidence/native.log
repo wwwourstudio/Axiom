@@ -1,0 +1,65 @@
+MassGapArchive.ConstructedDomain.RawLink (k : Fin 3 → Nat) : Type
+MassGapArchive.ConstructedDomain.plaquette (k : Fin 3 → Nat) (x : Origin k) (d e : Direction) :
+  d ≠ e → List (RawLink k × Bool)
+'MassGapArchive.ConstructedDomain.period_ge_four' does not depend on any axioms
+'MassGapArchive.ConstructedDomain.period_even' does not depend on any axioms
+'MassGapArchive.ConstructedDomain.next_temporal_time' does not depend on any axioms
+'MassGapArchive.ConstructedDomain.next_spatial_time' does not depend on any axioms
+'MassGapArchive.ConstructedDomain.spatialNext_other' depends on axioms: [propext]
+'MassGapArchive.ConstructedDomain.spatialNext_at_value' depends on axioms: [propext]
+'MassGapArchive.ConstructedDomain.spatialNext_commute' depends on axioms: [propext, Quot.sound]
+'MassGapArchive.ConstructedDomain.next_mixed_commute' does not depend on any axioms
+'MassGapArchive.ConstructedDomain.next_distinct_commute' depends on axioms: [propext, Quot.sound]
+'MassGapArchive.ConstructedDomain.plaquette_closed' depends on axioms: [propext, Quot.sound]
+'MassGapArchive.ConstructedDomain.outgoing_direction_distinct' does not depend on any axioms
+'MassGapArchive.ConstructedDomain.contains_first_iff' depends on axioms: [propext]
+'MassGapArchive.ConstructedDomain.contains_second_iff' depends on axioms: [propext]
+'MassGapArchive.ConstructedDomain.next_spatial_other_coordinate' depends on axioms: [propext]
+'MassGapArchive.ConstructedDomain.next_non_temporal_time' does not depend on any axioms
+'MassGapArchive.ConstructedDomain.raw_four_distinct_given_steps' depends on axioms: [propext]
+'MassGapArchive.ConstructedDomain.contains_direction' depends on axioms: [propext]
+'MassGapArchive.ConstructedDomain.moved_same_time' does not depend on any axioms
+'MassGapArchive.ConstructedDomain.moved_same_coordinate' depends on axioms: [propext]
+'MassGapArchive.ConstructedDomain.anchor_unique_distinct_direction' depends on axioms: [propext, Quot.sound]
+'MassGapArchive.ConstructedDomain.directionRank_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGapArchive.ConstructedDomain.pair_match' depends on axioms: [propext]
+'MassGapArchive.ConstructedDomain.canonical_shared_distinct_direction_unique' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MassGapArchive.ConstructedDomain.contains_swap_iff' depends on axioms: [propext]
+'MassGapArchive.ConstructedDomain.spatial_next_no_fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGapArchive.ConstructedDomain.next_no_fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGapArchive.ConstructedDomain.raw_four_distinct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGapArchive.ConstructedDomain.canonical_order_either' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGapArchive.ConstructedDomain.spatial_two_step_no_fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGapArchive.ConstructedDomain.next_distinct_no_two_return' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MassGapArchive.ConstructedDomain.next_temporal_twice_nonfixed' depends on axioms: [propext]
+'MassGapArchive.ConstructedDomain.next_two_step_no_return' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGapArchive.ConstructedDomain.same_direction_distinct_anchor' does not depend on any axioms
+'MassGapArchive.ConstructedDomain.two_choice_distinct_pair' does not depend on any axioms
+'MassGapArchive.ConstructedDomain.first_axis_opposite_anchors' depends on axioms: [propext]
+'MassGapArchive.ConstructedDomain.second_axis_opposite_anchors' depends on axioms: [propext]
+'MassGapArchive.ConstructedDomain.canonical_opposite_anchor_extraction' depends on axioms: [propext]
+'MassGapArchive.ConstructedDomain.spatial_next_own_coordinate_nonfixed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MassGapArchive.ConstructedDomain.next_temporal_ne_spatial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGapArchive.ConstructedDomain.next_spatial_ne_of_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGapArchive.ConstructedDomain.next_direction_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGapArchive.ConstructedDomain.opposite_same_orientation_unique' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MassGapArchive.ConstructedDomain.opposite_reversed_orientation_impossible' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MassGapArchive.ConstructedDomain.opposite_anchor_pair_unique' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MassGapArchive.ConstructedDomain.canonical_shared_same_direction_unique' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MassGapArchive.ConstructedDomain.canonical_shared_raw_link_unique' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

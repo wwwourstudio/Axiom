@@ -1,0 +1,124 @@
+{
+  "schema": "axiom.ym.constructed-lattice-incidence.native-receipt.v1",
+  "scope": "Constructed finite dyadic spatial lattice (three periodic coordinates period 2^(k_i+2), original integer time), raw positive links, canonical rank-ordered distinct-direction elementary squares. Unique shared incidence is constructed-domain geometry only.",
+  "nativeLean": "4.37.0-rc2 arm64-apple-darwin24.6.0 commit 97c12b4b3a30da846df0acb6ea9bedffa21428ea",
+  "nativeExit": 0,
+  "errors": 0,
+  "warnings": 0,
+  "axiomAuditLines": 46,
+  "standardAxioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "sorryAx": false,
+  "rootSourceUnmodified": true,
+  "rootBefore": {
+    "head": "0e2c8eb4f1e7b904a08ac88eff349ef897365f0f",
+    "YangMillsLeanGitBlob": "0c1d49adcbdc00102ecc22b0f027efc81cec4e5b"
+  },
+  "prior": {
+    "base32": "52079f1f26ecd2489743426a360f875f8d765310ac73c032e8aa9bac9c7e48cc",
+    "P13b01Atomic": "afee421255b14f9c8fe2f49ae092d12e6b3b7852deb77e040e911365b0fcf0cf",
+    "P13b01Extraction": "c5cd518d9326b359cee8068232140631e5a7f430cd54f751a960321a22b277fa",
+    "P13b01Combined": "991c1cbe4ab3fa1bf51674d5fc389fdfcf72b7ec79d3bde6bc65206ca6d9ac55",
+    "P13b02Suffix": "247bbd0ba5998485fb1fe773f27438df4c1c417104848f3b30e366fba4ced0c9",
+    "P13b02Combined": "2d96d49dadb70d5b1e14f1900856022125def5ca7b8d77a5dc0f85ad9a694bd3",
+    "merged41": "b759b3140630b5c53f5a039d2e8afca23be063c59a0e0f9be0b5a12ce9d68ce6",
+    "mergeDefinition": "P13b01Combined = base + LF + P13b01Atomic + LF + P13b01Extraction; merged41 = P13b01Combined + P13b02Suffix; native exit0, 41 audit lines"
+  },
+  "newSuffix": "748d244a642178bcb0804ce2814a2b0878d48868ee7d4928d5dd4c84a3978e94",
+  "files": {
+    "ConstructedLatticeIncidence.lean": {
+      "bytes": 27036,
+      "sha256": "10da6ccac5c29b9fcdb28f06a68becd4bc130c0e4aa7f634ab81220860499b90"
+    },
+    "native.log": {
+      "bytes": 4897,
+      "sha256": "c6d56dfe00f22da53ad61924515e699cb1626484ebf533db0a91f37b2f0edae2"
+    }
+  },
+  "dependencyGraph": [
+    {
+      "id": "P13b.01",
+      "result": "canonical_opposite_anchor_extraction",
+      "dependsOn": [
+        "contains_direction",
+        "contains_first_iff",
+        "contains_second_iff",
+        "two_choice_distinct_pair"
+      ],
+      "status": "prior native verified"
+    },
+    {
+      "id": "P13b.02",
+      "result": "next_direction_injective",
+      "dependsOn": [
+        "spatial_next_no_fixed",
+        "spatialNext_other",
+        "direction cases"
+      ],
+      "status": "prior native verified"
+    },
+    {
+      "id": "P13b.03",
+      "result": "next_two_step_no_return",
+      "dependsOn": [
+        "spatial_two_step_no_fixed",
+        "next_distinct_no_two_return",
+        "next_temporal_twice_nonfixed"
+      ],
+      "status": "prior native verified"
+    },
+    {
+      "id": "P13b.04/O1",
+      "result": "opposite_same_orientation_unique",
+      "dependsOn": [
+        "P13b.02",
+        "anchor equality"
+      ],
+      "status": "native verified"
+    },
+    {
+      "id": "P13b.04/O2",
+      "result": "opposite_reversed_orientation_impossible",
+      "dependsOn": [
+        "P13b.03",
+        "reversed anchor equations"
+      ],
+      "status": "native verified"
+    },
+    {
+      "id": "P13b.04",
+      "result": "opposite_anchor_pair_unique",
+      "dependsOn": [
+        "O1",
+        "O2",
+        "four orientation cases"
+      ],
+      "status": "native verified"
+    },
+    {
+      "id": "P13b.05",
+      "result": "canonical_shared_same_direction_unique",
+      "dependsOn": [
+        "P13b.01",
+        "P13b.04",
+        "canonical rank inequalities"
+      ],
+      "status": "native verified"
+    },
+    {
+      "id": "P13b.06",
+      "result": "canonical_shared_raw_link_unique",
+      "dependsOn": [
+        "P13b.05",
+        "canonical_shared_distinct_direction_unique",
+        "equal/different raw directions"
+      ],
+      "status": "native verified"
+    }
+  ],
+  "physicalSourceIdentity": "OPEN; constructed conventions not yet bound to actual Wilson/Haar v59 source; no Haar, transfer or mass-gap conclusion",
+  "provenance": "Assistant-authored new proofs, verified using native Lean; not autonomous Dojo/Neo generation."
+}

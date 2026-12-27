@@ -1,0 +1,523 @@
+{
+  "sourceSha256": "2e70777b9947b8a74809c22b9485bea6c4d67955e1ab2747507890b429eb1e9b",
+  "sourceDimensions": [
+    8192,
+    4096
+  ],
+  "sampleDimensions": [
+    256,
+    128
+  ],
+  "trainColumns": 220,
+  "holdoutRegions": {
+    "dev": [
+      40,
+      52
+    ],
+    "heldout": [
+      120,
+      132
+    ],
+    "fresh": [
+      208,
+      220
+    ]
+  },
+  "pixelSampling": "nearest source center, no cross-region filtering",
+  "modelSha256": "d6cb9faa418cd1508f03c590fc352064a6ec3e5404c31c1f778d62f4e37888b2",
+  "modelBytes": 29069,
+  "modelParameters": 1275,
+  "fitWallMs": 0.9835250002652174,
+  "validationCandidates": [
+    {
+      "kx": 12,
+      "ky": 16,
+      "ridge": 0.01,
+      "devMSE": 0.0054306200466988875
+    },
+    {
+      "kx": 24,
+      "ky": 32,
+      "ridge": 0.01,
+      "devMSE": 0.006833741267424389
+    },
+    {
+      "kx": 36,
+      "ky": 48,
+      "ridge": 0.01,
+      "devMSE": 0.04593691223107931
+    },
+    {
+      "kx": 24,
+      "ky": 32,
+      "ridge": 0.1,
+      "devMSE": 0.005835545704164215
+    },
+    {
+      "kx": 36,
+      "ky": 48,
+      "ridge": 0.1,
+      "devMSE": 0.016968755998941668
+    },
+    {
+      "kx": 48,
+      "ky": 64,
+      "ridge": 0.1,
+      "devMSE": 0.021837282197322547
+    }
+  ],
+  "selected": {
+    "kx": 12,
+    "ky": 16,
+    "ridge": 0.01
+  },
+  "zeroWeightTrain": {
+    "pixels": 28160,
+    "rgbMSE": 0.2463883937413349,
+    "psnrDb": 6.083797537024599,
+    "rgbMAE": 0.47146121137849084
+  },
+  "metrics": {
+    "zeroWeights": {
+      "train": {
+        "pixels": 28160,
+        "rgbMSE": 0.2463883937413349,
+        "psnrDb": 6.083797537024599,
+        "rgbMAE": 0.47146121137849084
+      },
+      "dev": {
+        "pixels": 1536,
+        "rgbMSE": 0.15845679679824,
+        "psnrDb": 8.000891275771059,
+        "rgbMAE": 0.3813810593681917
+      },
+      "heldout": {
+        "pixels": 1536,
+        "rgbMSE": 0.18086248878636424,
+        "psnrDb": 7.426514972770432,
+        "rgbMAE": 0.4063572303921569
+      },
+      "fresh": {
+        "pixels": 1536,
+        "rgbMSE": 0.3020693796990474,
+        "psnrDb": 5.198932962484854,
+        "rgbMAE": 0.536396207788671
+      }
+    },
+    "trainMean": {
+      "train": {
+        "pixels": 28160,
+        "rgbMSE": 0.019982491382726456,
+        "psnrDb": 16.99350365643718,
+        "rgbMAE": 0.10565374194730312
+      },
+      "dev": {
+        "pixels": 1536,
+        "rgbMSE": 0.015904214303095167,
+        "psnrDb": 17.984877809582912,
+        "rgbMAE": 0.10480831080509707
+      },
+      "heldout": {
+        "pixels": 1536,
+        "rgbMSE": 0.014205202777617292,
+        "psnrDb": 18.475525623935848,
+        "rgbMAE": 0.09483847618292761
+      },
+      "fresh": {
+        "pixels": 1536,
+        "rgbMSE": 0.013917232782708927,
+        "psnrDb": 18.564471085954153,
+        "rgbMAE": 0.09815782709814012
+      }
+    },
+    "nearestKnown": {
+      "train": {
+        "pixels": 28160,
+        "rgbMSE": 0.0,
+        "psnrDb": null,
+        "rgbMAE": 0.0
+      },
+      "dev": {
+        "pixels": 1536,
+        "rgbMSE": 0.004726874546114742,
+        "psnrDb": 23.254259239617596,
+        "rgbMAE": 0.033627791394335506
+      },
+      "heldout": {
+        "pixels": 1536,
+        "rgbMSE": 0.007840887852962535,
+        "psnrDb": 21.05634757747874,
+        "rgbMAE": 0.03760552832244009
+      },
+      "fresh": {
+        "pixels": 1536,
+        "rgbMSE": 0.0026419626265538894,
+        "psnrDb": 25.780733302476907,
+        "rgbMAE": 0.02339239515250545
+      }
+    },
+    "horizontalLinear": {
+      "train": {
+        "pixels": 28160,
+        "rgbMSE": 0.0,
+        "psnrDb": null,
+        "rgbMAE": 0.0
+      },
+      "dev": {
+        "pixels": 1536,
+        "rgbMSE": 0.0038739317266205963,
+        "psnrDb": 24.118480374664728,
+        "rgbMAE": 0.033696528825205296
+      },
+      "heldout": {
+        "pixels": 1536,
+        "rgbMSE": 0.004679129308418524,
+        "psnrDb": 23.298349528508517,
+        "rgbMAE": 0.03606109644712586
+      },
+      "fresh": {
+        "pixels": 1536,
+        "rgbMSE": 0.0013968069788247123,
+        "psnrDb": 28.548636037806222,
+        "rgbMAE": 0.01676807074325457
+      }
+    },
+    "learnedFourier": {
+      "train": {
+        "pixels": 28160,
+        "rgbMSE": 0.0015998315523617856,
+        "psnrDb": 27.95925742175921,
+        "rgbMAE": 0.021260354079060306
+      },
+      "dev": {
+        "pixels": 1536,
+        "rgbMSE": 0.0054306200466988875,
+        "psnrDb": 22.65150581555455,
+        "rgbMAE": 0.04134871732408499
+      },
+      "heldout": {
+        "pixels": 1536,
+        "rgbMSE": 0.0051523043005757725,
+        "psnrDb": 22.879984949964232,
+        "rgbMAE": 0.041548165724481535
+      },
+      "fresh": {
+        "pixels": 1536,
+        "rgbMSE": 0.0018477413023552148,
+        "psnrDb": 27.333588333454756,
+        "rgbMAE": 0.024304895287687006
+      }
+    },
+    "directSource": {
+      "train": {
+        "pixels": 28160,
+        "rgbMSE": 0.0,
+        "psnrDb": null,
+        "rgbMAE": 0.0
+      },
+      "dev": {
+        "pixels": 1536,
+        "rgbMSE": 0.0,
+        "psnrDb": null,
+        "rgbMAE": 0.0
+      },
+      "heldout": {
+        "pixels": 1536,
+        "rgbMSE": 0.0,
+        "psnrDb": null,
+        "rgbMAE": 0.0
+      },
+      "fresh": {
+        "pixels": 1536,
+        "rgbMSE": 0.0,
+        "psnrDb": null,
+        "rgbMAE": 0.0
+      }
+    }
+  },
+  "trajectories": {
+    "zeroWeights": {
+      "heldout": {
+        "centers": [
+          120,
+          121,
+          122,
+          123,
+          124,
+          125,
+          126,
+          125,
+          124,
+          123,
+          122,
+          121,
+          120
+        ],
+        "windowWidth": 6,
+        "frameRgbMSE": 0.18312392998090804,
+        "frameChangeRgbMSE": 0.0015930771818531335,
+        "maxSharedColumnDiscontinuity": 0.0,
+        "revisitExact": true
+      },
+      "fresh": {
+        "centers": [
+          208,
+          209,
+          210,
+          211,
+          212,
+          213,
+          214,
+          213,
+          212,
+          211,
+          210,
+          209,
+          208
+        ],
+        "windowWidth": 6,
+        "frameRgbMSE": 0.30628558172892084,
+        "frameChangeRgbMSE": 0.0009471328246258561,
+        "maxSharedColumnDiscontinuity": 0.0,
+        "revisitExact": true
+      }
+    },
+    "trainMean": {
+      "heldout": {
+        "centers": [
+          120,
+          121,
+          122,
+          123,
+          124,
+          125,
+          126,
+          125,
+          124,
+          123,
+          122,
+          121,
+          120
+        ],
+        "windowWidth": 6,
+        "frameRgbMSE": 0.011764820954263995,
+        "frameChangeRgbMSE": 0.0015930771818531335,
+        "maxSharedColumnDiscontinuity": 0.0,
+        "revisitExact": true
+      },
+      "fresh": {
+        "centers": [
+          208,
+          209,
+          210,
+          211,
+          212,
+          213,
+          214,
+          213,
+          212,
+          211,
+          210,
+          209,
+          208
+        ],
+        "windowWidth": 6,
+        "frameRgbMSE": 0.014465752753965586,
+        "frameChangeRgbMSE": 0.0009471328246258561,
+        "maxSharedColumnDiscontinuity": 0.0,
+        "revisitExact": true
+      }
+    },
+    "nearestKnown": {
+      "heldout": {
+        "centers": [
+          120,
+          121,
+          122,
+          123,
+          124,
+          125,
+          126,
+          125,
+          124,
+          123,
+          122,
+          121,
+          120
+        ],
+        "windowWidth": 6,
+        "frameRgbMSE": 0.010221358402586776,
+        "frameChangeRgbMSE": 0.0052629664338502274,
+        "maxSharedColumnDiscontinuity": 0.0,
+        "revisitExact": true
+      },
+      "fresh": {
+        "centers": [
+          208,
+          209,
+          210,
+          211,
+          212,
+          213,
+          214,
+          213,
+          212,
+          211,
+          210,
+          209,
+          208
+        ],
+        "windowWidth": 6,
+        "frameRgbMSE": 0.0035303452074645844,
+        "frameChangeRgbMSE": 0.0030561507237244936,
+        "maxSharedColumnDiscontinuity": 0.0,
+        "revisitExact": true
+      }
+    },
+    "horizontalLinear": {
+      "heldout": {
+        "centers": [
+          120,
+          121,
+          122,
+          123,
+          124,
+          125,
+          126,
+          125,
+          124,
+          123,
+          122,
+          121,
+          120
+        ],
+        "windowWidth": 6,
+        "frameRgbMSE": 0.005646167691057829,
+        "frameChangeRgbMSE": 0.0015518940986216886,
+        "maxSharedColumnDiscontinuity": 0.0,
+        "revisitExact": true
+      },
+      "fresh": {
+        "centers": [
+          208,
+          209,
+          210,
+          211,
+          212,
+          213,
+          214,
+          213,
+          212,
+          211,
+          210,
+          209,
+          208
+        ],
+        "windowWidth": 6,
+        "frameRgbMSE": 0.0017851043175586933,
+        "frameChangeRgbMSE": 0.0008223691593461541,
+        "maxSharedColumnDiscontinuity": 0.0,
+        "revisitExact": true
+      }
+    },
+    "learnedFourier": {
+      "heldout": {
+        "centers": [
+          120,
+          121,
+          122,
+          123,
+          124,
+          125,
+          126,
+          125,
+          124,
+          123,
+          122,
+          121,
+          120
+        ],
+        "windowWidth": 6,
+        "frameRgbMSE": 0.005835716802671671,
+        "frameChangeRgbMSE": 0.0015431667545509106,
+        "maxSharedColumnDiscontinuity": 0.0,
+        "revisitExact": true
+      },
+      "fresh": {
+        "centers": [
+          208,
+          209,
+          210,
+          211,
+          212,
+          213,
+          214,
+          213,
+          212,
+          211,
+          210,
+          209,
+          208
+        ],
+        "windowWidth": 6,
+        "frameRgbMSE": 0.00215201319033147,
+        "frameChangeRgbMSE": 0.0008264243335750652,
+        "maxSharedColumnDiscontinuity": 0.0,
+        "revisitExact": true
+      }
+    },
+    "directSource": {
+      "heldout": {
+        "centers": [
+          120,
+          121,
+          122,
+          123,
+          124,
+          125,
+          126,
+          125,
+          124,
+          123,
+          122,
+          121,
+          120
+        ],
+        "windowWidth": 6,
+        "frameRgbMSE": 0.0,
+        "frameChangeRgbMSE": 0.0,
+        "maxSharedColumnDiscontinuity": 0.0,
+        "revisitExact": true
+      },
+      "fresh": {
+        "centers": [
+          208,
+          209,
+          210,
+          211,
+          212,
+          213,
+          214,
+          213,
+          212,
+          211,
+          210,
+          209,
+          208
+        ],
+        "windowWidth": 6,
+        "frameRgbMSE": 0.0,
+        "frameChangeRgbMSE": 0.0,
+        "maxSharedColumnDiscontinuity": 0.0,
+        "revisitExact": true
+      }
+    }
+  },
+  "decodeWallMs": {
+    "learnedFullFrame": 0.6101255000066885,
+    "directSourceCopyFullFrame": 0.019757440004468663,
+    "directSourceViewCopy": 0.001577179991727462,
+    "cachedLearnedViewCopy": 0.0016336800035787746
+  },
+  "limits": "One fixed photo, no novel geometry, no photographic generation beyond coordinate regression. Baselines are not models; direct-source uses withheld ground truth. No action-conditioned learner, no general decoder, no proof."
+}

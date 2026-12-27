@@ -1,0 +1,25 @@
+{
+  "schema": "axiom-local-visual-training-input-v1",
+  "status": "admitted_one_scope_local_visual_experiment_only",
+  "asset": "Lebombo (8K tone-mapped JPEG)",
+  "creator": "Greg Zaal",
+  "source_page": "https://polyhaven.com/a/lebombo",
+  "source_download": "https://dl.polyhaven.org/file/ph-assets/HDRIs/extra/Tonemapped%20JPG/lebombo.jpg",
+  "license": "CC0 1.0",
+  "license_url": "https://polyhaven.com/license",
+  "cc0_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "projection_source": "https://docs.polyhaven.com/en/faq?q=commercial",
+  "sha256": "2e70777b9947b8a74809c22b9485bea6c4d67955e1ab2747507890b429eb1e9b",
+  "size_bytes": 1873244,
+  "format": "JPEG",
+  "width_px": 8192,
+  "height_px": 4096,
+  "aspect_ratio": "2:1",
+  "projection": "360x180 equirectangular per creator documentation; actual JPEG header and 2:1 aspect verified",
+  "visual_review": {
+    "method": "Full panorama visually inspected; floor, ceiling and all angular sectors visible in displayed equirectangular source. Windows show garden/brick structures, curtain and sky.",
+    "result": "No visible people, identifiable faces, vehicles, readable license plates, logos, posters or protected artwork identified in inspection. No claim of exhaustive legal clearance beyond observed contents and source license."
+  },
+  "content": "Empty sunlit room, wood flooring, glazed openings with curtains, painted walls, generic wall lamps, door, daylight shadows; use for measured local appearance training only.",
+  "scope": "Nathan authorized local training on realistic images. One source scene only; avoid identity/location inference or exact home recreation; no external AI transfer, no public repository upload, no production deployment. This is a tone-mapped RGB photo, not HDR radiometric light ground truth. Do not claim generalization from heldout patches of this single room; independent source scene needed."
+}

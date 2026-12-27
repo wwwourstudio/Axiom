@@ -1,0 +1,175 @@
+{
+  "author": "Uncle Ted.",
+  "adapterCommit": "205b244c67584dfb3cbcf3c280c2e3938b0bd547",
+  "scope": "independent offline review of Gather local qualification harness and fresh synthetic creative task orchestration only",
+  "modelReplay": {
+    "pin": "ceb9b50b5e59f14df5a2c7c6c96741db2e0eb4f3c65b4a7fef83a234d5e0be69",
+    "eligibleForRelease": false,
+    "correct": 12,
+    "n": 12,
+    "rows": [
+      {
+        "flags": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "actual": "omit",
+        "expected": "omit",
+        "cost": 0.08325266443883025,
+        "margin": 0.5971680670455244
+      },
+      {
+        "flags": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "actual": "request",
+        "expected": "request",
+        "cost": 0.04721966618562188,
+        "margin": 0.5770961811498234
+      },
+      {
+        "flags": [
+          0,
+          1,
+          0,
+          0
+        ],
+        "actual": "omit",
+        "expected": "omit",
+        "cost": 0.06720876643916471,
+        "margin": 0.5989256725519159
+      },
+      {
+        "flags": [
+          1,
+          1,
+          0,
+          0
+        ],
+        "actual": "retain",
+        "expected": "retain",
+        "cost": 0.08121351513784307,
+        "margin": 0.45590937032866335
+      },
+      {
+        "flags": [
+          0,
+          1,
+          1,
+          0
+        ],
+        "actual": "omit",
+        "expected": "omit",
+        "cost": 0.04856110561938365,
+        "margin": 1.3694150601746204
+      },
+      {
+        "flags": [
+          1,
+          1,
+          1,
+          0
+        ],
+        "actual": "omit",
+        "expected": "omit",
+        "cost": 0.020814619100464928,
+        "margin": 0.7419047474933911
+      },
+      {
+        "flags": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "actual": "omit",
+        "expected": "omit",
+        "cost": 0.08427737007272344,
+        "margin": 0.6001962198951739
+      },
+      {
+        "flags": [
+          1,
+          0,
+          0,
+          1
+        ],
+        "actual": "request",
+        "expected": "request",
+        "cost": 0.046344503315587364,
+        "margin": 0.583479542981496
+      },
+      {
+        "flags": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "actual": "omit",
+        "expected": "omit",
+        "cost": 0.06462177991112548,
+        "margin": 0.608553628532671
+      },
+      {
+        "flags": [
+          1,
+          1,
+          0,
+          1
+        ],
+        "actual": "retain",
+        "expected": "retain",
+        "cost": 0.08407174560670183,
+        "margin": 0.4484255213940136
+      },
+      {
+        "flags": [
+          0,
+          1,
+          1,
+          1
+        ],
+        "actual": "omit",
+        "expected": "omit",
+        "cost": 0.049291524651245505,
+        "margin": 1.37591475574687
+      },
+      {
+        "flags": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "actual": "omit",
+        "expected": "omit",
+        "cost": 0.020096575118304823,
+        "margin": 0.743800386778897
+      }
+    ]
+  },
+  "syntheticOrdinaryCases": {
+    "gates": 18,
+    "repetitions": 3000,
+    "stdout": "PASS gallery ambiguous format clarified; inventory independent\nPASS gallery checked brief unlocks candidate outline, not approved\nPASS gallery complete pool holds competing claims\nPASS gallery equal notes preserve independent source references\nPASS gallery other scope rejects own receipts\nPASS gallery 1000 repeated deterministic outputs\nPASS lesson ambiguous format clarified; inventory independent\nPASS lesson checked brief unlocks candidate outline, not approved\nPASS lesson complete pool holds competing claims\nPASS lesson equal notes preserve independent source references\nPASS lesson other scope rejects own receipts\nPASS lesson 1000 repeated deterministic outputs\nPASS notebook ambiguous format clarified; inventory independent\nPASS notebook checked brief unlocks candidate outline, not approved\nPASS notebook complete pool holds competing claims\nPASS notebook equal notes preserve independent source references\nPASS notebook other scope rejects own receipts\nPASS notebook 1000 repeated deterministic outputs\n{\"gates\":18,\"repeated\":3000,\"scope\":\"synthetic local candidate creative task metadata; no actual prose or creative generator\"}\n",
+    "runtime": "Node v24.24.0; imported existing adapter exact local copy; trusted registry interface fixture, no live service"
+  },
+  "gatherHarnessReview": {
+    "reportedGates": 14,
+    "scope": "source review only; primary worker executed local HTTP fixture",
+    "findings": [
+      "actual HTTP GET status compared with direct lib status and POST 503 refusal; no actual general chat",
+      "model encoder, tanh forward and nearest-class cost match pinned source",
+      "relevant/valid/nonduplicate/conflict input still retain; conflict does not alter trained target",
+      "full independently checked receipt pool required to quarantine contradictions; model-filtered pool alone is insufficient; retain duplicate provenance separately"
+    ]
+  },
+  "verdict": "PASS bounded deterministic proposal/receipt qualification and typed model selection; CREATIVE generation, ambiguity resolution via language, autonomous synthesis and production release NOT QUALIFIED",
+  "productionAuthorized": false
+}

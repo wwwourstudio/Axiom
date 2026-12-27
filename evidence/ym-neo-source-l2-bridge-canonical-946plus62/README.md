@@ -1,0 +1,9 @@
+# Actual finite Wilson L² bridge (946 + 62)
+
+Author: Uncle Ted.
+
+This revision adds five exact finite-regulator SU(2) helper theorems to canonical YangMills.lean, no assumptions beyond existing actual finite probability and β≥0. The previous 635343 bytes are preserved with one 5587-byte insertion before the terminal audit. Root SHA-256 `d63f4b6294b8f9df776e3c5b7066920380399bb934a9fd817c92f2cd9d582d97`; Git blob `09bc70c6d7bec812e97210b81ccf5eba2a916134`; 640930 bytes, 10758 lines. Independent exact byte/statement/native AST review PASS. The pinned Lean 4.37.0-rc2 / Mathlib 0c200c9 full audit exited 0 in 56.23 s: terminal macro 946, 62 separate explicit finite-helper theorem checks; all reported axioms are propext, Classical.choice, Quot.sound; zero warnings/errors/sorryAx. Standalone five checks also clean.
+
+Actual Dojo/Neo frozen GPU result and all native attempts (including rejected top grind actions, initial broad AE trans saturation and renderer failure, strict composition with controls, accepted AST and exact serialized block) are archived here. The four class-lambda witnesses are actual finiteMu_probability, with native definitional-equality folding to the exact target; the fifth is native exact retained AE transitivity. These are deterministic checked library retrievals, not new learned proof synthesis.
+
+Theorems: `oldSource_memLp_two`, `energyFiberProjection_memLp_two`, `oldSource_B_condExpL2_ae_eq_project`, `oldSource_fiber_condExpL2_ae_eq_projection`, `oldSource_B_condExpL2_ae_eq_new`. Actual old and fiber projections L²; B and energy-fiber conditional L² representatives coincide a.e. with the existing finite source functions, and the B representative equals newSource by the existing tower. No relationship B≤fiber or independence. Coercion-to-Lp equality and raw Pythagorean integral identity still open. No actual larger-component v78 attenuation, ηJ inequality, physical all-time or cutoff-uniform estimate, C12 or mass gap claim.

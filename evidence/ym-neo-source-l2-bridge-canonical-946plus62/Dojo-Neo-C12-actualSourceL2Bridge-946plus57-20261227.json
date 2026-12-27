@@ -1,0 +1,417 @@
+{
+  "scope": "actual saved Dojo/Neo finite source L² conditional projection bridge under proved raw/fiber nesting and β≥0; no physical estimate",
+  "canonicalRoot": "83360af01e5c5ae627dfa71c4018721beff1a9f0",
+  "device": "Device(gpu, 0)",
+  "checkpointModelSHA": "ceb9b50b5e59f14df5a2c7c6c96741db2e0eb4f3c65b4a7fef83a234d5e0be69",
+  "neoHeadsSHA": "d6d49848c573438edfbc6aaf28c2e3c6011b17ad170bfb3416c423596ee7c299",
+  "frozenSHA256": "6426f54b9888c9172a3fcf9734730e2051963f43c452cb62a1acac3f721938f0",
+  "notes": [
+    {
+      "id": "oldSource_memLp_two",
+      "verified": false,
+      "decision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.031062692403793335,
+        0.528281569480896
+      ]
+    },
+    {
+      "id": "MemLp.mono_exponent",
+      "verified": true,
+      "decision": "retain",
+      "latent": [
+        0.45313990116119385,
+        0.727954626083374,
+        0.053495943546295166,
+        0.5463376045227051
+      ]
+    },
+    {
+      "id": "oldSource_memLp_top",
+      "verified": true,
+      "decision": "retain",
+      "latent": [
+        0.45313990116119385,
+        0.727954626083374,
+        0.053495943546295166,
+        0.5463376045227051
+      ]
+    },
+    {
+      "id": "le_top",
+      "verified": true,
+      "decision": "retain",
+      "latent": [
+        0.45313990116119385,
+        0.727954626083374,
+        0.053495943546295166,
+        0.5463376045227051
+      ]
+    },
+    {
+      "id": "finiteMu_probability",
+      "verified": true,
+      "decision": "retain",
+      "latent": [
+        0.45313990116119385,
+        0.727954626083374,
+        0.053495943546295166,
+        0.5463376045227051
+      ]
+    },
+    {
+      "id": "energyFiberProjection_memLp_two",
+      "verified": false,
+      "decision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.031062692403793335,
+        0.528281569480896
+      ]
+    },
+    {
+      "id": "energyFiberProjection_memLp_top",
+      "verified": true,
+      "decision": "retain",
+      "latent": [
+        0.45313990116119385,
+        0.727954626083374,
+        0.053495943546295166,
+        0.5463376045227051
+      ]
+    },
+    {
+      "id": "oldSource_B_condExpL2_ae_eq_project",
+      "verified": false,
+      "decision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.031062692403793335,
+        0.528281569480896
+      ]
+    },
+    {
+      "id": "MemLp.condExpL2_ae_eq_condExp",
+      "verified": true,
+      "decision": "retain",
+      "latent": [
+        0.45313990116119385,
+        0.727954626083374,
+        0.053495943546295166,
+        0.5463376045227051
+      ]
+    },
+    {
+      "id": "rawSigma_le",
+      "verified": true,
+      "decision": "retain",
+      "latent": [
+        0.45313990116119385,
+        0.727954626083374,
+        0.053495943546295166,
+        0.5463376045227051
+      ]
+    },
+    {
+      "id": "oldSource_fiber_condExpL2_ae_eq_projection",
+      "verified": false,
+      "decision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.031062692403793335,
+        0.528281569480896
+      ]
+    },
+    {
+      "id": "energyFiberSigma_le",
+      "verified": true,
+      "decision": "retain",
+      "latent": [
+        0.45313990116119385,
+        0.727954626083374,
+        0.053495943546295166,
+        0.5463376045227051
+      ]
+    },
+    {
+      "id": "oldSource_B_condExpL2_ae_eq_new",
+      "verified": false,
+      "decision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.031062692403793335,
+        0.528281569480896
+      ]
+    },
+    {
+      "id": "Filter.EventuallyEq.trans",
+      "verified": true,
+      "decision": "retain",
+      "latent": [
+        0.45313990116119385,
+        0.727954626083374,
+        0.053495943546295166,
+        0.5463376045227051
+      ]
+    },
+    {
+      "id": "oldSource_project_B_ae_eq_new",
+      "verified": true,
+      "decision": "retain",
+      "latent": [
+        0.45313990116119385,
+        0.727954626083374,
+        0.053495943546295166,
+        0.5463376045227051
+      ]
+    }
+  ],
+  "actualNeoProposals": [
+    {
+      "id": "oldSource_memLp_two",
+      "goal": "theorem oldSource_memLp_two (k : Fin 3 → Nat) (t : Nat) (β h : ℝ) (hβ : 0 ≤ β) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d ≠ e) (m : Masks k t) : MemLp (oldSource k t β h x d e hde m) 2 (mu k t β)",
+      "proposal": {
+        "status": "proposal",
+        "tactic": "grind",
+        "verified": false
+      },
+      "rankedSavedActions": [
+        [
+          "grind",
+          4.969734196559962
+        ],
+        [
+          "exact?",
+          -1.1024056896479286
+        ],
+        [
+          "simp",
+          -1.1272162044826188
+        ],
+        [
+          "simp_all; omega",
+          -1.1745085909314397
+        ],
+        [
+          "intros; omega",
+          -1.177436531669906
+        ],
+        [
+          "rfl",
+          -1.1892812408955846
+        ],
+        [
+          "decide",
+          -1.4062671289789694
+        ]
+      ],
+      "prerequisites": [
+        "MemLp.mono_exponent",
+        "oldSource_memLp_top",
+        "le_top",
+        "finiteMu_probability"
+      ],
+      "blockedBy": [],
+      "readyNow": true
+    },
+    {
+      "id": "energyFiberProjection_memLp_two",
+      "goal": "theorem energyFiberProjection_memLp_two (k : Fin 3 → Nat) (t : Nat) (β h : ℝ) (hβ : 0 ≤ β) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d ≠ e) (m : Masks k t) : MemLp (energyFiberProjection k t β h x d e hde m) 2 (mu k t β)",
+      "proposal": {
+        "status": "proposal",
+        "tactic": "grind",
+        "verified": false
+      },
+      "rankedSavedActions": [
+        [
+          "grind",
+          5.029821508930345
+        ],
+        [
+          "simp",
+          -1.121006959223614
+        ],
+        [
+          "intros; omega",
+          -1.2129609839983369
+        ],
+        [
+          "simp_all; omega",
+          -1.2212849621907926
+        ],
+        [
+          "rfl",
+          -1.2238535255593073
+        ],
+        [
+          "exact?",
+          -1.3033684137921284
+        ],
+        [
+          "decide",
+          -1.3564648725470794
+        ]
+      ],
+      "prerequisites": [
+        "MemLp.mono_exponent",
+        "energyFiberProjection_memLp_top",
+        "le_top",
+        "finiteMu_probability"
+      ],
+      "blockedBy": [],
+      "readyNow": true
+    },
+    {
+      "id": "oldSource_B_condExpL2_ae_eq_project",
+      "goal": "theorem oldSource_B_condExpL2_ae_eq_project (k : Fin 3 → Nat) (t : Nat) (β h : ℝ) (hβ : 0 ≤ β) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d ≠ e) (m : Masks k t) : ((MeasureTheory.condExpL2 ℝ ℝ (rawSigma_le k t m.B) ((oldSource_memLp_two k t β h hβ x d e hde m).toLp (oldSource k t β h x d e hde m)) : MeasureTheory.Lp ℝ 2 (mu k t β)) : Config k t → ℝ) =ᵐ[mu k t β] project k t β m.B (oldSource k t β h x d e hde m)",
+      "proposal": {
+        "status": "proposal",
+        "tactic": "grind",
+        "verified": false
+      },
+      "rankedSavedActions": [
+        [
+          "grind",
+          5.206417765726088
+        ],
+        [
+          "exact?",
+          -0.7200331145974492
+        ],
+        [
+          "intros; omega",
+          -1.0895772878089969
+        ],
+        [
+          "simp_all; omega",
+          -1.1046646286232773
+        ],
+        [
+          "rfl",
+          -1.1120464219860349
+        ],
+        [
+          "simp",
+          -1.1516917383512593
+        ],
+        [
+          "decide",
+          -1.2564453188760625
+        ]
+      ],
+      "prerequisites": [
+        "MemLp.condExpL2_ae_eq_condExp",
+        "oldSource_memLp_two",
+        "rawSigma_le",
+        "finiteMu_probability"
+      ],
+      "blockedBy": [
+        "oldSource_memLp_two"
+      ],
+      "readyNow": false
+    },
+    {
+      "id": "oldSource_fiber_condExpL2_ae_eq_projection",
+      "goal": "theorem oldSource_fiber_condExpL2_ae_eq_projection (k : Fin 3 → Nat) (t : Nat) (β h : ℝ) (hβ : 0 ≤ β) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d ≠ e) (m : Masks k t) : ((MeasureTheory.condExpL2 ℝ ℝ (energyFiberSigma_le k t m) ((oldSource_memLp_two k t β h hβ x d e hde m).toLp (oldSource k t β h x d e hde m)) : MeasureTheory.Lp ℝ 2 (mu k t β)) : Config k t → ℝ) =ᵐ[mu k t β] energyFiberProjection k t β h x d e hde m",
+      "proposal": {
+        "status": "proposal",
+        "tactic": "grind",
+        "verified": false
+      },
+      "rankedSavedActions": [
+        [
+          "grind",
+          5.231064351567762
+        ],
+        [
+          "exact?",
+          -0.7848543243859745
+        ],
+        [
+          "intros; omega",
+          -1.1103409658559102
+        ],
+        [
+          "simp_all; omega",
+          -1.1214975643936103
+        ],
+        [
+          "rfl",
+          -1.1288781451833925
+        ],
+        [
+          "simp",
+          -1.1532794087151703
+        ],
+        [
+          "decide",
+          -1.2679796442819757
+        ]
+      ],
+      "prerequisites": [
+        "MemLp.condExpL2_ae_eq_condExp",
+        "oldSource_memLp_two",
+        "energyFiberSigma_le",
+        "finiteMu_probability"
+      ],
+      "blockedBy": [
+        "oldSource_memLp_two"
+      ],
+      "readyNow": false
+    },
+    {
+      "id": "oldSource_B_condExpL2_ae_eq_new",
+      "goal": "theorem oldSource_B_condExpL2_ae_eq_new (k : Fin 3 → Nat) (t : Nat) (β h : ℝ) (hβ : 0 ≤ β) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d ≠ e) (m : Masks k t) : ((MeasureTheory.condExpL2 ℝ ℝ (rawSigma_le k t m.B) ((oldSource_memLp_two k t β h hβ x d e hde m).toLp (oldSource k t β h x d e hde m)) : MeasureTheory.Lp ℝ 2 (mu k t β)) : Config k t → ℝ) =ᵐ[mu k t β] newSource k t β h x d e hde m",
+      "proposal": {
+        "status": "proposal",
+        "tactic": "grind",
+        "verified": false
+      },
+      "rankedSavedActions": [
+        [
+          "grind",
+          5.160583005782439
+        ],
+        [
+          "exact?",
+          -0.8138692905672984
+        ],
+        [
+          "intros; omega",
+          -1.1079760503543186
+        ],
+        [
+          "simp_all; omega",
+          -1.1177274933076375
+        ],
+        [
+          "rfl",
+          -1.1282211255772983
+        ],
+        [
+          "simp",
+          -1.1472930437944182
+        ],
+        [
+          "decide",
+          -1.2746714071470944
+        ]
+      ],
+      "prerequisites": [
+        "Filter.EventuallyEq.trans",
+        "oldSource_B_condExpL2_ae_eq_project",
+        "oldSource_project_B_ae_eq_new"
+      ],
+      "blockedBy": [
+        "oldSource_B_condExpL2_ae_eq_project"
+      ],
+      "readyNow": false
+    }
+  ]
+}

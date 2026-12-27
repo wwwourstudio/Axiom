@@ -1,0 +1,87 @@
+'AxiomFiniteNeutralSourceTyping.oldSource_memLp_two' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoActualSourceL2BridgeAudit.lean:22:2: error: `grind` has failed, use `+verbose` to obtain diagnostic information
+'AxiomFiniteNeutralSourceTyping.oldSource_memLp_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+theorem AxiomFiniteNeutralSourceTyping.oldSource_memLp_two : ∀ (k : Fin 3 → ℕ) (t : ℕ) (β h : ℝ),
+  0 ≤ β →
+    ∀ (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d ≠ e) (m : Masks k t),
+      MemLp (oldSource k t β h x d e hde m) 2 (mu k t β) :=
+fun (k : Fin 3 → ℕ) (t : ℕ) (β h : ℝ) (hβ : 0 ≤ β) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d ≠ e)
+    (m : Masks k t) =>
+  MemLp.mono_exponent (oldSource_memLp_top k t β h hβ x d e hde m) le_top
+'AxiomFiniteNeutralSourceTyping.energyFiberProjection_memLp_two' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoActualSourceL2BridgeAudit.lean:38:2: error: `grind` has failed, use `+verbose` to obtain diagnostic information
+'AxiomFiniteNeutralSourceTyping.energyFiberProjection_memLp_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+theorem AxiomFiniteNeutralSourceTyping.energyFiberProjection_memLp_two : ∀ (k : Fin 3 → ℕ) (t : ℕ) (β h : ℝ),
+  0 ≤ β →
+    ∀ (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d ≠ e) (m : Masks k t),
+      MemLp (energyFiberProjection k t β h x d e hde m) 2 (mu k t β) :=
+fun (k : Fin 3 → ℕ) (t : ℕ) (β h : ℝ) (hβ : 0 ≤ β) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d ≠ e)
+    (m : Masks k t) =>
+  MemLp.mono_exponent (energyFiberProjection_memLp_top k t β h hβ x d e hde m) le_top
+'AxiomFiniteNeutralSourceTyping.oldSource_B_condExpL2_ae_eq_project' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoActualSourceL2BridgeAudit.lean:54:2: error: `grind` has failed, use `+verbose` to obtain diagnostic information
+'AxiomFiniteNeutralSourceTyping.oldSource_B_condExpL2_ae_eq_project' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+theorem AxiomFiniteNeutralSourceTyping.oldSource_B_condExpL2_ae_eq_project : ∀ (k : Fin 3 → ℕ) (t : ℕ) (β h : ℝ)
+  (hβ : 0 ≤ β) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d ≠ e) (m : Masks k t),
+  ↑↑↑((condExpL2 ℝ ℝ ⋯) (MemLp.toLp (oldSource k t β h x d e hde m) ⋯)) =ᵐ[mu k t β]
+    project k t β m.B (oldSource k t β h x d e hde m) :=
+fun (k : Fin 3 → ℕ) (t : ℕ) (β h : ℝ) (hβ : 0 ≤ β) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d ≠ e)
+    (m : Masks k t) =>
+  MemLp.condExpL2_ae_eq_condExp (rawSigma_le k t m.B) (oldSource_memLp_two k t β h hβ x d e hde m)
+'AxiomFiniteNeutralSourceTyping.oldSource_fiber_condExpL2_ae_eq_projection' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoActualSourceL2BridgeAudit.lean:70:2: error: `grind` has failed, use `+verbose` to obtain diagnostic information
+'AxiomFiniteNeutralSourceTyping.oldSource_fiber_condExpL2_ae_eq_projection' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+theorem AxiomFiniteNeutralSourceTyping.oldSource_fiber_condExpL2_ae_eq_projection : ∀ (k : Fin 3 → ℕ) (t : ℕ) (β h : ℝ)
+  (hβ : 0 ≤ β) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d ≠ e) (m : Masks k t),
+  ↑↑↑((condExpL2 ℝ ℝ ⋯) (MemLp.toLp (oldSource k t β h x d e hde m) ⋯)) =ᵐ[mu k t β]
+    energyFiberProjection k t β h x d e hde m :=
+fun (k : Fin 3 → ℕ) (t : ℕ) (β h : ℝ) (hβ : 0 ≤ β) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d ≠ e)
+    (m : Masks k t) =>
+  MemLp.condExpL2_ae_eq_condExp (energyFiberSigma_le k t m) (oldSource_memLp_two k t β h hβ x d e hde m)
+'AxiomFiniteNeutralSourceTyping.oldSource_B_condExpL2_ae_eq_new' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoActualSourceL2BridgeAudit.lean:93:2: error: (deterministic) timeout at `isDefEq`, maximum number of heartbeats (100000) has been reached
+
+Note: Use `set_option maxHeartbeats <num>` to set the limit.
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+tactic execution of tacticVerified_saturate_Using_,_ took 4.28s
+'AxiomFiniteNeutralSourceTyping.oldSource_B_condExpL2_ae_eq_new' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+theorem AxiomFiniteNeutralSourceTyping.oldSource_B_condExpL2_ae_eq_new : ∀ (k : Fin 3 → ℕ) (t : ℕ) (β h : ℝ)
+  (hβ : 0 ≤ β) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d ≠ e) (m : Masks k t),
+  ↑↑↑((condExpL2 ℝ ℝ ⋯) (MemLp.toLp (oldSource k t β h x d e hde m) ⋯)) =ᵐ[mu k t β] newSource k t β h x d e hde m :=
+fun (k : Fin 3 → ℕ) (t : ℕ) (β h : ℝ) (hβ : 0 ≤ β) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d ≠ e)
+    (m : Masks k t) =>
+  Filter.EventuallyEq.trans (oldSource_B_condExpL2_ae_eq_project k t β h hβ x d e hde m) sorry
+cumulative profiling times:
+	attribute application 0.0384ms
+	declTypeLinter 0.891ms
+	elaboration 2.08ms
+	fix level params 0.139ms
+	instantiate metavars 0.0371ms
+	let-to-have transformation 0.136ms
+	process pre-definitions 1.14ms
+	share common exprs 0.84ms
+	tactic execution 4.3s
+	tacticAnalysis 1.55ms
+	type checking 29.5ms
+	typeclass inference 35.3ms

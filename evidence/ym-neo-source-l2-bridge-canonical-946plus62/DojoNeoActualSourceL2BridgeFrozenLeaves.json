@@ -1,0 +1,62 @@
+[
+  [
+    "oldSource_memLp_two",
+    "theorem oldSource_memLp_two (k : Fin 3 → Nat) (t : Nat) (β h : ℝ) (hβ : 0 ≤ β) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d ≠ e) (m : Masks k t) : MemLp (oldSource k t β h x d e hde m) 2 (mu k t β)",
+    [
+      "MemLp.mono_exponent",
+      "oldSource_memLp_top",
+      "le_top",
+      "finiteMu_probability"
+    ],
+    []
+  ],
+  [
+    "energyFiberProjection_memLp_two",
+    "theorem energyFiberProjection_memLp_two (k : Fin 3 → Nat) (t : Nat) (β h : ℝ) (hβ : 0 ≤ β) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d ≠ e) (m : Masks k t) : MemLp (energyFiberProjection k t β h x d e hde m) 2 (mu k t β)",
+    [
+      "MemLp.mono_exponent",
+      "energyFiberProjection_memLp_top",
+      "le_top",
+      "finiteMu_probability"
+    ],
+    []
+  ],
+  [
+    "oldSource_B_condExpL2_ae_eq_project",
+    "theorem oldSource_B_condExpL2_ae_eq_project (k : Fin 3 → Nat) (t : Nat) (β h : ℝ) (hβ : 0 ≤ β) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d ≠ e) (m : Masks k t) : ((MeasureTheory.condExpL2 ℝ ℝ (rawSigma_le k t m.B) ((oldSource_memLp_two k t β h hβ x d e hde m).toLp (oldSource k t β h x d e hde m)) : MeasureTheory.Lp ℝ 2 (mu k t β)) : Config k t → ℝ) =ᵐ[mu k t β] project k t β m.B (oldSource k t β h x d e hde m)",
+    [
+      "MemLp.condExpL2_ae_eq_condExp",
+      "oldSource_memLp_two",
+      "rawSigma_le",
+      "finiteMu_probability"
+    ],
+    [
+      "oldSource_memLp_two"
+    ]
+  ],
+  [
+    "oldSource_fiber_condExpL2_ae_eq_projection",
+    "theorem oldSource_fiber_condExpL2_ae_eq_projection (k : Fin 3 → Nat) (t : Nat) (β h : ℝ) (hβ : 0 ≤ β) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d ≠ e) (m : Masks k t) : ((MeasureTheory.condExpL2 ℝ ℝ (energyFiberSigma_le k t m) ((oldSource_memLp_two k t β h hβ x d e hde m).toLp (oldSource k t β h x d e hde m)) : MeasureTheory.Lp ℝ 2 (mu k t β)) : Config k t → ℝ) =ᵐ[mu k t β] energyFiberProjection k t β h x d e hde m",
+    [
+      "MemLp.condExpL2_ae_eq_condExp",
+      "oldSource_memLp_two",
+      "energyFiberSigma_le",
+      "finiteMu_probability"
+    ],
+    [
+      "oldSource_memLp_two"
+    ]
+  ],
+  [
+    "oldSource_B_condExpL2_ae_eq_new",
+    "theorem oldSource_B_condExpL2_ae_eq_new (k : Fin 3 → Nat) (t : Nat) (β h : ℝ) (hβ : 0 ≤ β) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d ≠ e) (m : Masks k t) : ((MeasureTheory.condExpL2 ℝ ℝ (rawSigma_le k t m.B) ((oldSource_memLp_two k t β h hβ x d e hde m).toLp (oldSource k t β h x d e hde m)) : MeasureTheory.Lp ℝ 2 (mu k t β)) : Config k t → ℝ) =ᵐ[mu k t β] newSource k t β h x d e hde m",
+    [
+      "Filter.EventuallyEq.trans",
+      "oldSource_B_condExpL2_ae_eq_project",
+      "oldSource_project_B_ae_eq_new"
+    ],
+    [
+      "oldSource_B_condExpL2_ae_eq_project"
+    ]
+  ]
+]

@@ -1,0 +1,67 @@
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoActualSourceL2BridgeComposeAudit.lean:23:2: error(lean.unknownIdentifier): Unknown identifier `liftMetaTactic`
+'AxiomFiniteNeutralSourceTyping.oldSource_memLp_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+theorem AxiomFiniteNeutralSourceTyping.oldSource_memLp_two : ∀ (k : Fin 3 → ℕ) (t : ℕ) (β h : ℝ),
+  0 ≤ β →
+    ∀ (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d ≠ e) (m : Masks k t),
+      MemLp (oldSource k t β h x d e hde m) 2 (mu k t β) :=
+fun (k : Fin 3 → ℕ) (t : ℕ) (β h : ℝ) (hβ : 0 ≤ β) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d ≠ e)
+    (m : Masks k t) =>
+  MemLp.mono_exponent (oldSource_memLp_top k t β h hβ x d e hde m) le_top
+'AxiomFiniteNeutralSourceTyping.energyFiberProjection_memLp_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+theorem AxiomFiniteNeutralSourceTyping.energyFiberProjection_memLp_two : ∀ (k : Fin 3 → ℕ) (t : ℕ) (β h : ℝ),
+  0 ≤ β →
+    ∀ (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d ≠ e) (m : Masks k t),
+      MemLp (energyFiberProjection k t β h x d e hde m) 2 (mu k t β) :=
+fun (k : Fin 3 → ℕ) (t : ℕ) (β h : ℝ) (hβ : 0 ≤ β) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d ≠ e)
+    (m : Masks k t) =>
+  MemLp.mono_exponent (energyFiberProjection_memLp_top k t β h hβ x d e hde m) le_top
+'AxiomFiniteNeutralSourceTyping.oldSource_B_condExpL2_ae_eq_project' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+theorem AxiomFiniteNeutralSourceTyping.oldSource_B_condExpL2_ae_eq_project : ∀ (k : Fin 3 → ℕ) (t : ℕ) (β h : ℝ)
+  (hβ : 0 ≤ β) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d ≠ e) (m : Masks k t),
+  ↑↑↑((condExpL2 ℝ ℝ ⋯) (MemLp.toLp (oldSource k t β h x d e hde m) ⋯)) =ᵐ[mu k t β]
+    project k t β m.B (oldSource k t β h x d e hde m) :=
+fun (k : Fin 3 → ℕ) (t : ℕ) (β h : ℝ) (hβ : 0 ≤ β) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d ≠ e)
+    (m : Masks k t) =>
+  MemLp.condExpL2_ae_eq_condExp (rawSigma_le k t m.B) (oldSource_memLp_two k t β h hβ x d e hde m)
+'AxiomFiniteNeutralSourceTyping.oldSource_fiber_condExpL2_ae_eq_projection' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+theorem AxiomFiniteNeutralSourceTyping.oldSource_fiber_condExpL2_ae_eq_projection : ∀ (k : Fin 3 → ℕ) (t : ℕ) (β h : ℝ)
+  (hβ : 0 ≤ β) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d ≠ e) (m : Masks k t),
+  ↑↑↑((condExpL2 ℝ ℝ ⋯) (MemLp.toLp (oldSource k t β h x d e hde m) ⋯)) =ᵐ[mu k t β]
+    energyFiberProjection k t β h x d e hde m :=
+fun (k : Fin 3 → ℕ) (t : ℕ) (β h : ℝ) (hβ : 0 ≤ β) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d ≠ e)
+    (m : Masks k t) =>
+  MemLp.condExpL2_ae_eq_condExp (energyFiberSigma_le k t m) (oldSource_memLp_two k t β h hβ x d e hde m)
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoActualSourceL2BridgeComposeAudit.lean:96:2: error: Tactic `«tacticVerified_compose_retained_Using_,_»` has not been implemented
+'AxiomFiniteNeutralSourceTyping.oldSource_B_condExpL2_ae_eq_new' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+theorem AxiomFiniteNeutralSourceTyping.oldSource_B_condExpL2_ae_eq_new : ∀ (k : Fin 3 → ℕ) (t : ℕ) (β h : ℝ)
+  (hβ : 0 ≤ β) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d ≠ e) (m : Masks k t),
+  ↑↑↑((condExpL2 ℝ ℝ ⋯) (MemLp.toLp (oldSource k t β h x d e hde m) ⋯)) =ᵐ[mu k t β] newSource k t β h x d e hde m :=
+fun (k : Fin 3 → ℕ) (t : ℕ) (β h : ℝ) (hβ : 0 ≤ β) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d ≠ e)
+    (m : Masks k t) =>
+  sorry
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoActualSourceL2BridgeComposeAudit.lean:106:2: error: Tactic `«tacticVerified_compose_retained_Using_,_»` has not been implemented
+'AxiomNativeComposeRetainedFixture.positive' depends on axioms: [sorryAx]
+'AxiomNativeComposeRetainedFixture.negative' depends on axioms: [sorryAx]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoActualSourceL2BridgeComposeAudit.lean:110:2: error: Tactic `«tacticVerified_compose_retained_Using_,_»` has not been implemented
+cumulative profiling times:
+	attribute application 0.0501ms
+	declTypeLinter 0.748ms
+	elaboration 2.03ms
+	fix level params 0.142ms
+	instantiate metavars 0.0215ms
+	let-to-have transformation 0.14ms
+	process pre-definitions 0.955ms
+	share common exprs 0.8ms
+	tactic execution 21.5ms
+	tacticAnalysis 0.879ms
+	type checking 31.7ms
+	typeclass inference 63.5ms

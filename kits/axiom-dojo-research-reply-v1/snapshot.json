@@ -1,0 +1,170 @@
+{
+  "schema": "axiom.dojo.research.snapshot.v1",
+  "sourceCommit": "17e1ea7938f4437e777a3f081f402092b498f3eb",
+  "root": {
+    "path": "YangMills.lean",
+    "gitBlob": "af5e34cceddc70e6ab5a20bd0f710a66c5c204d1",
+    "sha256": "3b67e062cca591b95d4eca21ae8fe1cf49f633d1d4b96666278f3776f16cd82b"
+  },
+  "graph": {
+    "path": "YangMillsDependencies.json",
+    "gitBlob": "cb78fbf2447d64227215d7c707efb3dc728f1cca"
+  },
+  "audit": {
+    "path": "evidence/ym-native-root-finite-su2-typed-prefix/full-native.log",
+    "gitBlob": "cd9116ce9e6fb1db3e1d3b7e9ba1e24e1661cbe1",
+    "sha256": "8d4ff7036df49e3eaecdca2fa735fe2607975afd8a92fe167b61a03b32b43fd5",
+    "exit": 0,
+    "theoremAuditCount": 705,
+    "warnings": 0,
+    "errors": 0,
+    "sorryAx": 0
+  },
+  "canonicalPrefix": {
+    "theorem": "finiteSU2VerifiedContinuumPrefix_verified",
+    "boundIDs": [
+      1,
+      2
+    ],
+    "unboundIDs": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52
+    ]
+  },
+  "nodes": [
+    {
+      "id": "FIN-C01",
+      "status": "native_verified",
+      "claim": "Actual quantified finite SU(2) C01 positive finite partition and normalized measure; beta≥0. Not an arbitrary caller proposition.",
+      "deps": [
+        "FIN-C01.01"
+      ]
+    },
+    {
+      "id": "FIN-C02",
+      "status": "native_verified",
+      "claim": "Actual finite-period SU2 gauge invariance of the finite Wilson probability law; all gauge functions on finite vertices, all beta.",
+      "deps": [
+        "FIN-C02.H4"
+      ]
+    },
+    {
+      "id": "FIN-C01C02.PREFIX",
+      "status": "native_verified",
+      "claim": "Canonical verified finite prefix is the actual fixed finite SU2 C01 and C02 propositions, with no caller-selectable propositions. Theorem constructs it without premises. C03–C52 are unbound metadata only.",
+      "deps": [
+        "FIN-C01",
+        "FIN-C02"
+      ]
+    },
+    {
+      "id": "FIN-C03.RP01",
+      "status": "native_verified",
+      "claim": "Actual adjacent link-plane reflection j→1−j mod N is involutive and reverses step; site/link complete time-coordinate RP01 only.",
+      "deps": [
+        "FIN-C03.RP01.c"
+      ]
+    },
+    {
+      "id": "FIN-C03.RP02a",
+      "status": "native_verified",
+      "claim": "Reflected finite raw positive representative preserves spatial direction and reflects temporal original endpoint; both actual raw permutations involutive, signed source and target identities.",
+      "deps": [
+        "FIN-C03.RP01"
+      ]
+    },
+    {
+      "id": "FIN-C03.RP02b",
+      "status": "open_native_analytic_candidate",
+      "claim": "Actual gauge-configuration reflection on raw links with temporal inverse, involution, and signed holonomy transform.",
+      "deps": [
+        "FIN-C03.RP02a"
+      ]
+    },
+    {
+      "id": "FIN-C03.RP03",
+      "status": "open_native_analytic_candidate",
+      "claim": "Reindex actual finite raw product Haar into spatial slices and temporal marked layers; exact Wilson density bond product.",
+      "deps": [
+        "FIN-C01",
+        "FIN-C03.RP01"
+      ]
+    },
+    {
+      "id": "FIN-C03.RP05",
+      "status": "open_native_analytic_candidate",
+      "claim": "Real normalized coordinate matrix-entry trace/dot identity and actual fixed norm E.",
+      "deps": [
+        "FIN-C01"
+      ]
+    },
+    {
+      "id": "FIN-C03",
+      "status": "blocked_native_analytic_candidate",
+      "claim": "Actual finite site/link reflection positivity; exact analytic candidate source but no native RP04/RP09/RP10 proof, not closed.",
+      "deps": [
+        "FIN-C03.RP10"
+      ]
+    },
+    {
+      "id": "FIN-C04",
+      "status": "blocked",
+      "claim": "RP12: actual physical finite-lattice transfer operator and vacuum, independent further construction.",
+      "deps": [
+        "FIN-C03"
+      ]
+    }
+  ],
+  "nextReady": "FIN-C03.RP02b",
+  "actualPhysicalProofsClosed": 0,
+  "physicalGap": "unproved",
+  "continuum": "unproved"
+}

@@ -1,0 +1,151 @@
+'AxiomFiniteNeutralSourceTyping.preferredTraceExp_memLp_top' depends on axioms: [propext, Classical.choice, Quot.sound]
+theorem AxiomFiniteNeutralSourceTyping.preferredTraceExp_memLp_top : ∀ (k : Fin 3 → ℕ) (t : ℕ) (β h : ℝ)
+  (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d ≠ e),
+  MemLp (fun (u : Config k t) => Real.exp (h * preferredTrace k t x d e hde u)) ∞ (mu k t β) :=
+fun (k : Fin 3 → ℕ) (t : ℕ) (β h : ℝ) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d ≠ e) =>
+  Continuous.memLp_top_of_hasCompactSupport (preferredTraceExp_continuous k t x d e hde h)
+    (HasCompactSupport.of_compactSpace fun (u : Config k t) => Real.exp (h * preferredTrace k t x d e hde u)) (mu k t β)
+'AxiomFiniteNeutralSourceTyping.sourceExpProjection_memLp_top' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+theorem AxiomFiniteNeutralSourceTyping.sourceExpProjection_memLp_top : ∀ (k : Fin 3 → ℕ) (t : ℕ) (β h : ℝ)
+  (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d ≠ e),
+  MemLp (project k t β (sourceComplement k t x d) fun (u : Config k t) => Real.exp (h * preferredTrace k t x d e hde u))
+    ∞ (mu k t β) :=
+fun (k : Fin 3 → ℕ) (t : ℕ) (β h : ℝ) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d ≠ e) =>
+  MemLp.condExp le_top (preferredTraceExp_memLp_top k t β h x d e hde)
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoNeutralSourceDelayedClassDiagnostic.lean:142:2: error: diagnostic only: 5 native residuals, rollback
+case hφ
+k : Fin 3 → ℕ
+t : ℕ
+β h : ℝ
+x : FiniteOrigin k t
+d e : FiniteDirection
+hde : d ≠ e
+⊢ MemLp
+    (Bool.rec (motive := fun x_1 =>
+      x_1.Reflects (rawSigma k t (sourceComplement k t x d) ≤ MeasurableSpace.pi) → Config k t → ℝ) (fun hm => 0)
+      (fun hm =>
+        if h_1 :
+            SigmaFinite ((mu k t β).trim hm) ∧
+              Integrable (fun v => Real.exp (h * preferredTrace k t x d e hde v)) (mu k t β) then
+          if StronglyMeasurable fun v => Real.exp (h * preferredTrace k t x d e hde v) then fun v =>
+            Real.exp (h * preferredTrace k t x d e hde v)
+          else
+            have this := ⋯;
+            AEStronglyMeasurable.mk ↑↑(condExpL1 hm (mu k t β) fun v => Real.exp (h * preferredTrace k t x d e hde v)) ⋯
+        else 0)
+      (decide (rawSigma k t (sourceComplement k t x d) ≤ MeasurableSpace.pi)) ⋯)
+    ?p (mu k t β)
+---
+case hf
+k : Fin 3 → ℕ
+t : ℕ
+β h : ℝ
+x : FiniteOrigin k t
+d e : FiniteDirection
+hde : d ≠ e
+⊢ MemLp
+    (Bool.rec (motive := fun x_1 =>
+      x_1.Reflects (rawSigma k t (sourceComplement k t x d) ≤ MeasurableSpace.pi) → Config k t → ℝ) (fun hm => 0)
+      (fun hm =>
+        if h_1 :
+            SigmaFinite ((mu k t β).trim hm) ∧
+              Integrable (fun v => Real.exp (-h * preferredTrace k t x d e hde v)) (mu k t β) then
+          if StronglyMeasurable fun v => Real.exp (-h * preferredTrace k t x d e hde v) then fun v =>
+            Real.exp (-h * preferredTrace k t x d e hde v)
+          else
+            have this := ⋯;
+            AEStronglyMeasurable.mk ↑↑(condExpL1 hm (mu k t β) fun v => Real.exp (-h * preferredTrace k t x d e hde v))
+              ⋯
+        else 0)
+      (decide (rawSigma k t (sourceComplement k t x d) ≤ MeasurableSpace.pi)) ⋯)
+    ?q (mu k t β)
+---
+case hpqr
+k : Fin 3 → ℕ
+t : ℕ
+β h : ℝ
+x : FiniteOrigin k t
+d e : FiniteDirection
+hde : d ≠ e
+⊢ ENNReal.HolderTriple ?p ?q ∞
+---
+case p
+k : Fin 3 → ℕ
+t : ℕ
+β h : ℝ
+x : FiniteOrigin k t
+d e : FiniteDirection
+hde : d ≠ e
+⊢ ℝ≥0∞
+---
+case q
+k : Fin 3 → ℕ
+t : ℕ
+β h : ℝ
+x : FiniteOrigin k t
+d e : FiniteDirection
+hde : d ≠ e
+⊢ ℝ≥0∞
+'AxiomFiniteNeutralSourceTyping.neutralMark_memLp_top' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoNeutralSourceDelayedClassDiagnostic.lean:146:2: error: diagnostic only: 4 native residuals, rollback
+case hq1
+k : Fin 3 → ℕ
+t : ℕ
+β h : ℝ
+hβ : 0 ≤ β
+x : FiniteOrigin k t
+d e : FiniteDirection
+hde : d ≠ e
+⊢ 1 ≤ ?q
+---
+case inst
+k : Fin 3 → ℕ
+t : ℕ
+β h : ℝ
+hβ : 0 ≤ β
+x : FiniteOrigin k t
+d e : FiniteDirection
+hde : d ≠ e
+⊢ IsFiniteMeasure (mu k t β)
+---
+case hfq
+k : Fin 3 → ℕ
+t : ℕ
+β h : ℝ
+hβ : 0 ≤ β
+x : FiniteOrigin k t
+d e : FiniteDirection
+hde : d ≠ e
+⊢ MemLp (neutralMark k t β h x d e hde) ?q (mu k t β)
+---
+case q
+k : Fin 3 → ℕ
+t : ℕ
+β h : ℝ
+hβ : 0 ≤ β
+x : FiniteOrigin k t
+d e : FiniteDirection
+hde : d ≠ e
+⊢ ℝ≥0∞
+'AxiomFiniteNeutralSourceTyping.neutralMark_integrable' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+cumulative profiling times:
+	attribute application 0.0278ms
+	declTypeLinter 0.325ms
+	elaboration 0.635ms
+	fix level params 0.0265ms
+	instantiate metavars 0.048ms
+	let-to-have transformation 0.0257ms
+	process pre-definitions 0.336ms
+	share common exprs 0.191ms
+	tactic execution 8.46ms
+	tacticAnalysis 0.685ms
+	type checking 4.49ms
+	typeclass inference 11.4ms

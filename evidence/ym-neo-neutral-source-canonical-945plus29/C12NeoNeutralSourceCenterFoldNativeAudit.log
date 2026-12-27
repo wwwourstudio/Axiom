@@ -1,0 +1,7 @@
+NATIVE_FOLD_DEF_EQ PASS\nFOLDED_TYPE_BEGIN\n∀
+  [retainedInstance : MeasureTheory.IsProbabilityMeasure (AxiomFiniteNeutralSourceTyping.mu k t β)],
+  MeasureTheory.MemLp (AxiomFiniteNeutralSourceTyping.neutralSource k t β h x d e hde) ⊤
+    (AxiomFiniteNeutralSourceTyping.mu k t
+      β)\nFOLDED_TYPE_END\nFOLDED_INTEGRAL_BEGIN\n∫ (v : AxiomFiniteNeutralSourceTyping.Config k t),
+  AxiomFiniteNeutralSourceTyping.neutralMark k t β h x d e hde
+    v ∂AxiomFiniteNeutralSourceTyping.mu k t β\nFOLDED_INTEGRAL_END

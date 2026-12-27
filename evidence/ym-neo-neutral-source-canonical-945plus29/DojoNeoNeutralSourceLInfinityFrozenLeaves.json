@@ -1,0 +1,80 @@
+[
+  [
+    "preferredTraceExp_memLp_top",
+    "theorem preferredTraceExp_memLp_top (k : Fin 3 → Nat) (t : Nat) (β h : ℝ) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d ≠ e) : MemLp (fun u : Config k t => Real.exp (h * preferredTrace k t x d e hde u)) ∞ (mu k t β)",
+    [
+      "Continuous.memLp_top_of_hasCompactSupport",
+      "preferredTraceExp_continuous",
+      "HasCompactSupport.of_compactSpace"
+    ],
+    []
+  ],
+  [
+    "sourceExpProjection_memLp_top",
+    "theorem sourceExpProjection_memLp_top (k : Fin 3 → Nat) (t : Nat) (β h : ℝ) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d ≠ e) : MemLp (project k t β (sourceComplement k t x d) (fun u : Config k t => Real.exp (h * preferredTrace k t x d e hde u))) ∞ (mu k t β)",
+    [
+      "MemLp.condExp",
+      "le_top",
+      "preferredTraceExp_memLp_top",
+      "finiteSigmaValid_sourceComplement",
+      "preferredTraceExp_integrable",
+      "project"
+    ],
+    [
+      "preferredTraceExp_memLp_top"
+    ]
+  ],
+  [
+    "neutralMark_memLp_top",
+    "theorem neutralMark_memLp_top (k : Fin 3 → Nat) (t : Nat) (β h : ℝ) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d ≠ e) : MemLp (neutralMark k t β h x d e hde) ∞ (mu k t β)",
+    [
+      "MemLp.mul",
+      "sourceExpProjection_memLp_top",
+      "neutralMark",
+      "ENNReal.HolderTriple.instInfty"
+    ],
+    [
+      "sourceExpProjection_memLp_top"
+    ]
+  ],
+  [
+    "neutralMark_integrable",
+    "theorem neutralMark_integrable (k : Fin 3 → Nat) (t : Nat) (β h : ℝ) (hβ : 0 ≤ β) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d ≠ e) : Integrable (neutralMark k t β h x d e hde) (mu k t β)",
+    [
+      "MemLp.integrable",
+      "le_top",
+      "neutralMark_memLp_top",
+      "finiteMu_probability"
+    ],
+    [
+      "neutralMark_memLp_top"
+    ]
+  ],
+  [
+    "neutralSource_memLp_top",
+    "theorem neutralSource_memLp_top (k : Fin 3 → Nat) (t : Nat) (β h : ℝ) (hβ : 0 ≤ β) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d ≠ e) : MemLp (neutralSource k t β h x d e hde) ∞ (mu k t β)",
+    [
+      "MemLp.sub",
+      "memLp_const",
+      "neutralMark_memLp_top",
+      "finiteMu_probability",
+      "neutralSource"
+    ],
+    [
+      "neutralMark_memLp_top"
+    ]
+  ],
+  [
+    "neutralSource_integrable",
+    "theorem neutralSource_integrable (k : Fin 3 → Nat) (t : Nat) (β h : ℝ) (hβ : 0 ≤ β) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d ≠ e) : Integrable (neutralSource k t β h x d e hde) (mu k t β)",
+    [
+      "MemLp.integrable",
+      "le_top",
+      "neutralSource_memLp_top",
+      "finiteMu_probability"
+    ],
+    [
+      "neutralSource_memLp_top"
+    ]
+  ]
+]

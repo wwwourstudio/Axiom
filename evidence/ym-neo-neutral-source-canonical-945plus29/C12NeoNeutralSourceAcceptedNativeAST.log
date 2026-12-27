@@ -1,0 +1,244 @@
+'AxiomFiniteNeutralSourceTyping.preferredTraceExp_memLp_top' depends on axioms: [propext, Classical.choice, Quot.sound]
+theorem AxiomFiniteNeutralSourceTyping.preferredTraceExp_memLp_top : ∀ (k : Fin 3 → ℕ) (t : ℕ) (β h : ℝ)
+  (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d ≠ e),
+  MemLp (fun (u : Config k t) => Real.exp (h * preferredTrace k t x d e hde u)) ∞ (mu k t β) :=
+fun (k : Fin 3 → ℕ) (t : ℕ) (β h : ℝ) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d ≠ e) =>
+  Continuous.memLp_top_of_hasCompactSupport (preferredTraceExp_continuous k t x d e hde h)
+    (HasCompactSupport.of_compactSpace fun (u : Config k t) => Real.exp (h * preferredTrace k t x d e hde u)) (mu k t β)
+'AxiomFiniteNeutralSourceTyping.sourceExpProjection_memLp_top' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+theorem AxiomFiniteNeutralSourceTyping.sourceExpProjection_memLp_top : ∀ (k : Fin 3 → ℕ) (t : ℕ) (β h : ℝ)
+  (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d ≠ e),
+  MemLp (project k t β (sourceComplement k t x d) fun (u : Config k t) => Real.exp (h * preferredTrace k t x d e hde u))
+    ∞ (mu k t β) :=
+fun (k : Fin 3 → ℕ) (t : ℕ) (β h : ℝ) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d ≠ e) =>
+  MemLp.condExp le_top (preferredTraceExp_memLp_top k t β h x d e hde)
+'AxiomFiniteNeutralSourceTyping.neutralMark_memLp_top' depends on axioms: [propext, Classical.choice, Quot.sound]
+theorem AxiomFiniteNeutralSourceTyping.neutralMark_memLp_top : ∀ (k : Fin 3 → ℕ) (t : ℕ) (β h : ℝ)
+  (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d ≠ e), MemLp (neutralMark k t β h x d e hde) ∞ (mu k t β) :=
+fun (k : Fin 3 → ℕ) (t : ℕ) (β h : ℝ) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d ≠ e) =>
+  MemLp.mul (sourceExpProjection_memLp_top k t β h x d e hde) (sourceExpProjection_memLp_top k t β (-h) x d e hde)
+'AxiomFiniteNeutralSourceTyping.neutralMark_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+theorem AxiomFiniteNeutralSourceTyping.neutralMark_integrable : ∀ (k : Fin 3 → ℕ) (t : ℕ) (β h : ℝ),
+  0 ≤ β →
+    ∀ (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d ≠ e),
+      Integrable (neutralMark k t β h x d e hde) (mu k t β) :=
+fun (k : Fin 3 → ℕ) (t : ℕ) (β h : ℝ) (hβ : 0 ≤ β) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d ≠ e) =>
+  MemLp.integrable le_top (neutralMark_memLp_top k t β h x d e hde)
+'AxiomFiniteNeutralSourceTyping.neutralSource_memLp_top' depends on axioms: [propext, Classical.choice, Quot.sound]
+theorem AxiomFiniteNeutralSourceTyping.neutralSource_memLp_top : ∀ (k : Fin 3 → ℕ) (t : ℕ) (β h : ℝ),
+  0 ≤ β →
+    ∀ (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d ≠ e),
+      MemLp (neutralSource k t β h x d e hde) ∞ (mu k t β) :=
+fun (k : Fin 3 → ℕ) (t : ℕ) (β h : ℝ) (hβ : 0 ≤ β) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d ≠ e) =>
+  MemLp.sub (neutralMark_memLp_top k t β h x d e hde)
+    (memLp_const
+      (Bool.rec (motive := fun (x : Bool) => x.Reflects (CompleteSpace ℝ) → ℝ) (fun (x : ¬CompleteSpace ℝ) => 0)
+        (fun (x_1 : CompleteSpace ℝ) =>
+          if hf : Integrable (fun (v : Config k t) => neutralMark k t β h x d e hde v) (mu k t β) then
+            L1.integral (Integrable.toL1 (fun (v : Config k t) => neutralMark k t β h x d e hde v) hf)
+          else 0)
+        (decide (CompleteSpace ℝ)) (Decidable.reflects_decide (CompleteSpace ℝ))))
+'AxiomFiniteNeutralSourceTyping.neutralSource_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+theorem AxiomFiniteNeutralSourceTyping.neutralSource_integrable : ∀ (k : Fin 3 → ℕ) (t : ℕ) (β h : ℝ),
+  0 ≤ β →
+    ∀ (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d ≠ e),
+      Integrable (neutralSource k t β h x d e hde) (mu k t β) :=
+fun (k : Fin 3 → ℕ) (t : ℕ) (β h : ℝ) (hβ : 0 ≤ β) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d ≠ e) =>
+  MemLp.integrable le_top (neutralSource_memLp_top k t β h hβ x d e hde)
+NATIVE_AST AxiomFiniteNeutralSourceTyping.neutralMark_integrable
+NATIVE_TYPE_BEGIN
+∀ [retainedInstance : MeasureTheory.IsProbabilityMeasure (AxiomFiniteNeutralSourceTyping.mu k t β)],
+  MeasureTheory.Integrable (AxiomFiniteNeutralSourceTyping.neutralMark k t β h x d e hde)
+    (AxiomFiniteNeutralSourceTyping.mu k t β)
+NATIVE_TYPE_END
+NATIVE_FN_BEGIN
+fun [MeasureTheory.IsProbabilityMeasure (AxiomFiniteNeutralSourceTyping.mu k t β)] =>
+  MeasureTheory.MemLp.integrable le_top (AxiomFiniteNeutralSourceTyping.neutralMark_memLp_top k t β h x d e hde)
+NATIVE_FN_END
+NATIVE_ARG_BEGIN
+AxiomFiniteNeutralSourceTyping.finiteMu_probability k t β hβ
+NATIVE_ARG_END
+NATIVE_AST AxiomFiniteNeutralSourceTyping.neutralSource_memLp_top
+NATIVE_TYPE_BEGIN
+∀ [retainedInstance : MeasureTheory.IsProbabilityMeasure (AxiomFiniteNeutralSourceTyping.mu k t β)],
+  MeasureTheory.MemLp
+    ((fun (u : AxiomFiniteNeutralSourceTyping.Config k t) =>
+        {
+          cauchy :=
+            (Bool.rec (motive := fun (x_1 : Bool) =>
+                  x_1.Reflects
+                      (AxiomFiniteNeutralSourceTyping.rawSigma k t
+                          (AxiomFiniteNeutralSourceTyping.sourceComplement k t x d) ≤
+                        MeasurableSpace.pi) →
+                    AxiomFiniteNeutralSourceTyping.Config k t → ℝ)
+                  (fun
+                      (hm :
+                        ¬AxiomFiniteNeutralSourceTyping.rawSigma k t
+                              (AxiomFiniteNeutralSourceTyping.sourceComplement k t x d) ≤
+                            MeasurableSpace.pi) =>
+                    0)
+                  (fun
+                      (hm :
+                        AxiomFiniteNeutralSourceTyping.rawSigma k t
+                            (AxiomFiniteNeutralSourceTyping.sourceComplement k t x d) ≤
+                          MeasurableSpace.pi) =>
+                    if h_1 :
+                        MeasureTheory.SigmaFinite ((AxiomFiniteNeutralSourceTyping.mu k t β).trim hm) ∧
+                          MeasureTheory.Integrable
+                            (fun (v : AxiomFiniteNeutralSourceTyping.Config k t) =>
+                              Real.exp (h * AxiomFiniteNeutralSourceTyping.preferredTrace k t x d e hde v))
+                            (AxiomFiniteNeutralSourceTyping.mu k t β) then
+                      if
+                          MeasureTheory.StronglyMeasurable fun (v : AxiomFiniteNeutralSourceTyping.Config k t) =>
+                            Real.exp (h * AxiomFiniteNeutralSourceTyping.preferredTrace k t x d e hde v) then
+                        fun (v : AxiomFiniteNeutralSourceTyping.Config k t) =>
+                        Real.exp (h * AxiomFiniteNeutralSourceTyping.preferredTrace k t x d e hde v)
+                      else
+                        have this :=
+                          MeasureTheory.condExp._proof_1✝
+                            (AxiomFiniteNeutralSourceTyping.rawSigma k t
+                              (AxiomFiniteNeutralSourceTyping.sourceComplement k t x d))
+                            (AxiomFiniteNeutralSourceTyping.mu k t β)
+                            (fun (v : AxiomFiniteNeutralSourceTyping.Config k t) =>
+                              Real.exp (h * AxiomFiniteNeutralSourceTyping.preferredTrace k t x d e hde v))
+                            hm h_1;
+                        MeasureTheory.AEStronglyMeasurable.mk
+                          (↑(↑(MeasureTheory.condExpL1 hm (AxiomFiniteNeutralSourceTyping.mu k t β)
+                                    fun (v : AxiomFiniteNeutralSourceTyping.Config k t) =>
+                                    Real.exp (h * AxiomFiniteNeutralSourceTyping.preferredTrace k t x d e hde v)) :
+                                AxiomFiniteNeutralSourceTyping.Config k t →ₘ[AxiomFiniteNeutralSourceTyping.mu k t β]
+                                  ℝ) :
+                            AxiomFiniteNeutralSourceTyping.Config k t → ℝ)
+                          MeasureTheory.aestronglyMeasurable_condExpL1
+                    else 0)
+                  (decide
+                    (AxiomFiniteNeutralSourceTyping.rawSigma k t
+                        (AxiomFiniteNeutralSourceTyping.sourceComplement k t x d) ≤
+                      MeasurableSpace.pi))
+                  (Decidable.reflects_decide
+                    (AxiomFiniteNeutralSourceTyping.rawSigma k t
+                        (AxiomFiniteNeutralSourceTyping.sourceComplement k t x d) ≤
+                      MeasurableSpace.pi))
+                  u).cauchy *
+              (Bool.rec (motive := fun (x_1 : Bool) =>
+                  x_1.Reflects
+                      (AxiomFiniteNeutralSourceTyping.rawSigma k t
+                          (AxiomFiniteNeutralSourceTyping.sourceComplement k t x d) ≤
+                        MeasurableSpace.pi) →
+                    AxiomFiniteNeutralSourceTyping.Config k t → ℝ)
+                  (fun
+                      (hm :
+                        ¬AxiomFiniteNeutralSourceTyping.rawSigma k t
+                              (AxiomFiniteNeutralSourceTyping.sourceComplement k t x d) ≤
+                            MeasurableSpace.pi) =>
+                    0)
+                  (fun
+                      (hm :
+                        AxiomFiniteNeutralSourceTyping.rawSigma k t
+                            (AxiomFiniteNeutralSourceTyping.sourceComplement k t x d) ≤
+                          MeasurableSpace.pi) =>
+                    if h_1 :
+                        MeasureTheory.SigmaFinite ((AxiomFiniteNeutralSourceTyping.mu k t β).trim hm) ∧
+                          MeasureTheory.Integrable
+                            (fun (v : AxiomFiniteNeutralSourceTyping.Config k t) =>
+                              Real.exp (-h * AxiomFiniteNeutralSourceTyping.preferredTrace k t x d e hde v))
+                            (AxiomFiniteNeutralSourceTyping.mu k t β) then
+                      if
+                          MeasureTheory.StronglyMeasurable fun (v : AxiomFiniteNeutralSourceTyping.Config k t) =>
+                            Real.exp (-h * AxiomFiniteNeutralSourceTyping.preferredTrace k t x d e hde v) then
+                        fun (v : AxiomFiniteNeutralSourceTyping.Config k t) =>
+                        Real.exp (-h * AxiomFiniteNeutralSourceTyping.preferredTrace k t x d e hde v)
+                      else
+                        have this :=
+                          MeasureTheory.condExp._proof_1✝
+                            (AxiomFiniteNeutralSourceTyping.rawSigma k t
+                              (AxiomFiniteNeutralSourceTyping.sourceComplement k t x d))
+                            (AxiomFiniteNeutralSourceTyping.mu k t β)
+                            (fun (v : AxiomFiniteNeutralSourceTyping.Config k t) =>
+                              Real.exp (-h * AxiomFiniteNeutralSourceTyping.preferredTrace k t x d e hde v))
+                            hm h_1;
+                        MeasureTheory.AEStronglyMeasurable.mk
+                          (↑(↑(MeasureTheory.condExpL1 hm (AxiomFiniteNeutralSourceTyping.mu k t β)
+                                    fun (v : AxiomFiniteNeutralSourceTyping.Config k t) =>
+                                    Real.exp (-h * AxiomFiniteNeutralSourceTyping.preferredTrace k t x d e hde v)) :
+                                AxiomFiniteNeutralSourceTyping.Config k t →ₘ[AxiomFiniteNeutralSourceTyping.mu k t β]
+                                  ℝ) :
+                            AxiomFiniteNeutralSourceTyping.Config k t → ℝ)
+                          MeasureTheory.aestronglyMeasurable_condExpL1
+                    else 0)
+                  (decide
+                    (AxiomFiniteNeutralSourceTyping.rawSigma k t
+                        (AxiomFiniteNeutralSourceTyping.sourceComplement k t x d) ≤
+                      MeasurableSpace.pi))
+                  (Decidable.reflects_decide
+                    (AxiomFiniteNeutralSourceTyping.rawSigma k t
+                        (AxiomFiniteNeutralSourceTyping.sourceComplement k t x d) ≤
+                      MeasurableSpace.pi))
+                  u).cauchy }) -
+      fun (u : AxiomFiniteNeutralSourceTyping.Config k t) =>
+      Bool.rec (motive := fun (x : Bool) => x.Reflects (CompleteSpace ℝ) → ℝ) (fun (x : ¬CompleteSpace ℝ) => 0)
+        (fun (x_1 : CompleteSpace ℝ) =>
+          if hf :
+              MeasureTheory.Integrable
+                (fun (v : AxiomFiniteNeutralSourceTyping.Config k t) =>
+                  AxiomFiniteNeutralSourceTyping.neutralMark k t β h x d e hde v)
+                (AxiomFiniteNeutralSourceTyping.mu k t β) then
+            MeasureTheory.L1.integral
+              (MeasureTheory.Integrable.toL1
+                (fun (v : AxiomFiniteNeutralSourceTyping.Config k t) =>
+                  AxiomFiniteNeutralSourceTyping.neutralMark k t β h x d e hde v)
+                hf)
+          else 0)
+        (decide (CompleteSpace ℝ)) (Decidable.reflects_decide (CompleteSpace ℝ)))
+    ⊤ (AxiomFiniteNeutralSourceTyping.mu k t β)
+NATIVE_TYPE_END
+NATIVE_FN_BEGIN
+fun [MeasureTheory.IsProbabilityMeasure (AxiomFiniteNeutralSourceTyping.mu k t β)] =>
+  MeasureTheory.MemLp.sub (AxiomFiniteNeutralSourceTyping.neutralMark_memLp_top k t β h x d e hde)
+    (MeasureTheory.memLp_const
+      (Bool.rec (motive := fun (x : Bool) => x.Reflects (CompleteSpace ℝ) → ℝ) (fun (x : ¬CompleteSpace ℝ) => 0)
+        (fun (x_1 : CompleteSpace ℝ) =>
+          if hf :
+              MeasureTheory.Integrable
+                (fun (v : AxiomFiniteNeutralSourceTyping.Config k t) =>
+                  AxiomFiniteNeutralSourceTyping.neutralMark k t β h x d e hde v)
+                (AxiomFiniteNeutralSourceTyping.mu k t β) then
+            MeasureTheory.L1.integral
+              (MeasureTheory.Integrable.toL1
+                (fun (v : AxiomFiniteNeutralSourceTyping.Config k t) =>
+                  AxiomFiniteNeutralSourceTyping.neutralMark k t β h x d e hde v)
+                hf)
+          else 0)
+        (decide (CompleteSpace ℝ)) (Decidable.reflects_decide (CompleteSpace ℝ))))
+NATIVE_FN_END
+NATIVE_ARG_BEGIN
+AxiomFiniteNeutralSourceTyping.finiteMu_probability k t β hβ
+NATIVE_ARG_END
+NATIVE_AST AxiomFiniteNeutralSourceTyping.neutralSource_integrable
+NATIVE_TYPE_BEGIN
+∀ [retainedInstance : MeasureTheory.IsProbabilityMeasure (AxiomFiniteNeutralSourceTyping.mu k t β)],
+  MeasureTheory.Integrable (AxiomFiniteNeutralSourceTyping.neutralSource k t β h x d e hde)
+    (AxiomFiniteNeutralSourceTyping.mu k t β)
+NATIVE_TYPE_END
+NATIVE_FN_BEGIN
+fun [MeasureTheory.IsProbabilityMeasure (AxiomFiniteNeutralSourceTyping.mu k t β)] =>
+  MeasureTheory.MemLp.integrable le_top (AxiomFiniteNeutralSourceTyping.neutralSource_memLp_top k t β h hβ x d e hde)
+NATIVE_FN_END
+NATIVE_ARG_BEGIN
+AxiomFiniteNeutralSourceTyping.finiteMu_probability k t β hβ
+NATIVE_ARG_END
+cumulative profiling times:
+	attribute application 0.0503ms
+	declTypeLinter 0.835ms
+	elaboration 1.35ms
+	fix level params 0.102ms
+	instantiate metavars 0.0231ms
+	let-to-have transformation 0.046ms
+	process pre-definitions 0.966ms
+	share common exprs 0.724ms
+	tactic execution 25.1ms
+	tacticAnalysis 1.12ms
+	type checking 18.8ms
+	typeclass inference 17.6ms

@@ -1,0 +1,548 @@
+{
+  "scope": "actual read-only saved Dojo note selector and Neo tactic scores on frozen source L-infinity finite typing obligations; proof-led graph, only first ready; no proof or training",
+  "canonicalRoot": "fa8a453d2fc4b60eebed9679005cd04230125d95",
+  "device": "Device(gpu, 0)",
+  "checkpointModelSHA": "ceb9b50b5e59f14df5a2c7c6c96741db2e0eb4f3c65b4a7fef83a234d5e0be69",
+  "neoHeadsSHA": "d6d49848c573438edfbc6aaf28c2e3c6011b17ad170bfb3416c423596ee7c299",
+  "frozenSHA256": "7548c8fd536bee97fa206dab882777bc93908b43784ee3ba899e5a522a3a268d",
+  "notes": [
+    {
+      "id": "preferredTraceExp_memLp_top",
+      "verified": false,
+      "decision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.031062692403793335,
+        0.528281569480896
+      ]
+    },
+    {
+      "id": "Continuous.memLp_top_of_hasCompactSupport",
+      "verified": true,
+      "decision": "retain",
+      "latent": [
+        0.45313990116119385,
+        0.727954626083374,
+        0.053495943546295166,
+        0.5463376045227051
+      ]
+    },
+    {
+      "id": "preferredTraceExp_continuous",
+      "verified": true,
+      "decision": "retain",
+      "latent": [
+        0.45313990116119385,
+        0.727954626083374,
+        0.053495943546295166,
+        0.5463376045227051
+      ]
+    },
+    {
+      "id": "HasCompactSupport.of_compactSpace",
+      "verified": true,
+      "decision": "retain",
+      "latent": [
+        0.45313990116119385,
+        0.727954626083374,
+        0.053495943546295166,
+        0.5463376045227051
+      ]
+    },
+    {
+      "id": "sourceExpProjection_memLp_top",
+      "verified": false,
+      "decision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.031062692403793335,
+        0.528281569480896
+      ]
+    },
+    {
+      "id": "MemLp.condExp",
+      "verified": true,
+      "decision": "retain",
+      "latent": [
+        0.45313990116119385,
+        0.727954626083374,
+        0.053495943546295166,
+        0.5463376045227051
+      ]
+    },
+    {
+      "id": "le_top",
+      "verified": true,
+      "decision": "retain",
+      "latent": [
+        0.45313990116119385,
+        0.727954626083374,
+        0.053495943546295166,
+        0.5463376045227051
+      ]
+    },
+    {
+      "id": "finiteSigmaValid_sourceComplement",
+      "verified": true,
+      "decision": "retain",
+      "latent": [
+        0.45313990116119385,
+        0.727954626083374,
+        0.053495943546295166,
+        0.5463376045227051
+      ]
+    },
+    {
+      "id": "preferredTraceExp_integrable",
+      "verified": true,
+      "decision": "retain",
+      "latent": [
+        0.45313990116119385,
+        0.727954626083374,
+        0.053495943546295166,
+        0.5463376045227051
+      ]
+    },
+    {
+      "id": "project",
+      "verified": true,
+      "decision": "retain",
+      "latent": [
+        0.45313990116119385,
+        0.727954626083374,
+        0.053495943546295166,
+        0.5463376045227051
+      ]
+    },
+    {
+      "id": "neutralMark_memLp_top",
+      "verified": false,
+      "decision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.031062692403793335,
+        0.528281569480896
+      ]
+    },
+    {
+      "id": "MemLp.mul",
+      "verified": true,
+      "decision": "retain",
+      "latent": [
+        0.45313990116119385,
+        0.727954626083374,
+        0.053495943546295166,
+        0.5463376045227051
+      ]
+    },
+    {
+      "id": "neutralMark",
+      "verified": true,
+      "decision": "retain",
+      "latent": [
+        0.45313990116119385,
+        0.727954626083374,
+        0.053495943546295166,
+        0.5463376045227051
+      ]
+    },
+    {
+      "id": "ENNReal.HolderTriple.instInfty",
+      "verified": true,
+      "decision": "retain",
+      "latent": [
+        0.45313990116119385,
+        0.727954626083374,
+        0.053495943546295166,
+        0.5463376045227051
+      ]
+    },
+    {
+      "id": "neutralMark_integrable",
+      "verified": false,
+      "decision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.031062692403793335,
+        0.528281569480896
+      ]
+    },
+    {
+      "id": "MemLp.integrable",
+      "verified": true,
+      "decision": "retain",
+      "latent": [
+        0.45313990116119385,
+        0.727954626083374,
+        0.053495943546295166,
+        0.5463376045227051
+      ]
+    },
+    {
+      "id": "finiteMu_probability",
+      "verified": true,
+      "decision": "retain",
+      "latent": [
+        0.45313990116119385,
+        0.727954626083374,
+        0.053495943546295166,
+        0.5463376045227051
+      ]
+    },
+    {
+      "id": "neutralSource_memLp_top",
+      "verified": false,
+      "decision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.031062692403793335,
+        0.528281569480896
+      ]
+    },
+    {
+      "id": "MemLp.sub",
+      "verified": true,
+      "decision": "retain",
+      "latent": [
+        0.45313990116119385,
+        0.727954626083374,
+        0.053495943546295166,
+        0.5463376045227051
+      ]
+    },
+    {
+      "id": "memLp_const",
+      "verified": true,
+      "decision": "retain",
+      "latent": [
+        0.45313990116119385,
+        0.727954626083374,
+        0.053495943546295166,
+        0.5463376045227051
+      ]
+    },
+    {
+      "id": "neutralSource",
+      "verified": true,
+      "decision": "retain",
+      "latent": [
+        0.45313990116119385,
+        0.727954626083374,
+        0.053495943546295166,
+        0.5463376045227051
+      ]
+    },
+    {
+      "id": "neutralSource_integrable",
+      "verified": false,
+      "decision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.031062692403793335,
+        0.528281569480896
+      ]
+    }
+  ],
+  "actualNeoProposals": [
+    {
+      "id": "preferredTraceExp_memLp_top",
+      "goal": "theorem preferredTraceExp_memLp_top (k : Fin 3 → Nat) (t : Nat) (β h : ℝ) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d ≠ e) : MemLp (fun u : Config k t => Real.exp (h * preferredTrace k t x d e hde u)) ∞ (mu k t β)",
+      "proposal": {
+        "status": "proposal",
+        "tactic": "grind",
+        "verified": false
+      },
+      "rankedSavedActions": [
+        [
+          "grind",
+          4.923135262033397
+        ],
+        [
+          "exact?",
+          -0.7288993628709755
+        ],
+        [
+          "intros; omega",
+          -1.0625506199063945
+        ],
+        [
+          "simp_all; omega",
+          -1.064246653166467
+        ],
+        [
+          "rfl",
+          -1.0808159032329143
+        ],
+        [
+          "simp",
+          -1.0898627212986969
+        ],
+        [
+          "decide",
+          -1.2873491604321912
+        ]
+      ],
+      "prerequisites": [
+        "Continuous.memLp_top_of_hasCompactSupport",
+        "preferredTraceExp_continuous",
+        "HasCompactSupport.of_compactSpace"
+      ],
+      "blockedBy": [],
+      "readyNow": true
+    },
+    {
+      "id": "sourceExpProjection_memLp_top",
+      "goal": "theorem sourceExpProjection_memLp_top (k : Fin 3 → Nat) (t : Nat) (β h : ℝ) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d ≠ e) : MemLp (project k t β (sourceComplement k t x d) (fun u : Config k t => Real.exp (h * preferredTrace k t x d e hde u))) ∞ (mu k t β)",
+      "proposal": {
+        "status": "proposal",
+        "tactic": "grind",
+        "verified": false
+      },
+      "rankedSavedActions": [
+        [
+          "grind",
+          5.061093799076214
+        ],
+        [
+          "exact?",
+          -0.9591326686630861
+        ],
+        [
+          "simp",
+          -1.133112999278865
+        ],
+        [
+          "intros; omega",
+          -1.1445508692701107
+        ],
+        [
+          "simp_all; omega",
+          -1.154871258466251
+        ],
+        [
+          "rfl",
+          -1.1600172535754378
+        ],
+        [
+          "decide",
+          -1.357942408801973
+        ]
+      ],
+      "prerequisites": [
+        "MemLp.condExp",
+        "le_top",
+        "preferredTraceExp_memLp_top",
+        "finiteSigmaValid_sourceComplement",
+        "preferredTraceExp_integrable",
+        "project"
+      ],
+      "blockedBy": [
+        "preferredTraceExp_memLp_top"
+      ],
+      "readyNow": false
+    },
+    {
+      "id": "neutralMark_memLp_top",
+      "goal": "theorem neutralMark_memLp_top (k : Fin 3 → Nat) (t : Nat) (β h : ℝ) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d ≠ e) : MemLp (neutralMark k t β h x d e hde) ∞ (mu k t β)",
+      "proposal": {
+        "status": "proposal",
+        "tactic": "grind",
+        "verified": false
+      },
+      "rankedSavedActions": [
+        [
+          "grind",
+          4.882929604521212
+        ],
+        [
+          "simp",
+          -1.1017714063408262
+        ],
+        [
+          "intros; omega",
+          -1.2801097892794728
+        ],
+        [
+          "rfl",
+          -1.2822995906873147
+        ],
+        [
+          "simp_all; omega",
+          -1.2867056709475695
+        ],
+        [
+          "decide",
+          -1.4576487200820347
+        ],
+        [
+          "exact?",
+          -1.6768200860897424
+        ]
+      ],
+      "prerequisites": [
+        "MemLp.mul",
+        "sourceExpProjection_memLp_top",
+        "neutralMark",
+        "ENNReal.HolderTriple.instInfty"
+      ],
+      "blockedBy": [
+        "sourceExpProjection_memLp_top"
+      ],
+      "readyNow": false
+    },
+    {
+      "id": "neutralMark_integrable",
+      "goal": "theorem neutralMark_integrable (k : Fin 3 → Nat) (t : Nat) (β h : ℝ) (hβ : 0 ≤ β) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d ≠ e) : Integrable (neutralMark k t β h x d e hde) (mu k t β)",
+      "proposal": {
+        "status": "proposal",
+        "tactic": "grind",
+        "verified": false
+      },
+      "rankedSavedActions": [
+        [
+          "grind",
+          4.926601543982074
+        ],
+        [
+          "simp",
+          -1.1087335172242099
+        ],
+        [
+          "simp_all; omega",
+          -1.26646882460795
+        ],
+        [
+          "rfl",
+          -1.269859282239083
+        ],
+        [
+          "intros; omega",
+          -1.2722327333029244
+        ],
+        [
+          "decide",
+          -1.404658047153017
+        ],
+        [
+          "exact?",
+          -1.589723535633869
+        ]
+      ],
+      "prerequisites": [
+        "MemLp.integrable",
+        "le_top",
+        "neutralMark_memLp_top",
+        "finiteMu_probability"
+      ],
+      "blockedBy": [
+        "neutralMark_memLp_top"
+      ],
+      "readyNow": false
+    },
+    {
+      "id": "neutralSource_memLp_top",
+      "goal": "theorem neutralSource_memLp_top (k : Fin 3 → Nat) (t : Nat) (β h : ℝ) (hβ : 0 ≤ β) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d ≠ e) : MemLp (neutralSource k t β h x d e hde) ∞ (mu k t β)",
+      "proposal": {
+        "status": "proposal",
+        "tactic": "grind",
+        "verified": false
+      },
+      "rankedSavedActions": [
+        [
+          "grind",
+          4.885563715837519
+        ],
+        [
+          "simp",
+          -1.1117833743640804
+        ],
+        [
+          "intros; omega",
+          -1.2517171951020472
+        ],
+        [
+          "simp_all; omega",
+          -1.2643902776741793
+        ],
+        [
+          "rfl",
+          -1.2676607231399388
+        ],
+        [
+          "decide",
+          -1.4590219631233987
+        ],
+        [
+          "exact?",
+          -1.5255910054197925
+        ]
+      ],
+      "prerequisites": [
+        "MemLp.sub",
+        "memLp_const",
+        "neutralMark_memLp_top",
+        "finiteMu_probability",
+        "neutralSource"
+      ],
+      "blockedBy": [
+        "neutralMark_memLp_top"
+      ],
+      "readyNow": false
+    },
+    {
+      "id": "neutralSource_integrable",
+      "goal": "theorem neutralSource_integrable (k : Fin 3 → Nat) (t : Nat) (β h : ℝ) (hβ : 0 ≤ β) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d ≠ e) : Integrable (neutralSource k t β h x d e hde) (mu k t β)",
+      "proposal": {
+        "status": "proposal",
+        "tactic": "grind",
+        "verified": false
+      },
+      "rankedSavedActions": [
+        [
+          "grind",
+          4.943728822569725
+        ],
+        [
+          "simp",
+          -1.1151274328409533
+        ],
+        [
+          "intros; omega",
+          -1.2433060104905571
+        ],
+        [
+          "simp_all; omega",
+          -1.2457101558455839
+        ],
+        [
+          "rfl",
+          -1.2517677527972757
+        ],
+        [
+          "decide",
+          -1.4207892770610264
+        ],
+        [
+          "exact?",
+          -1.4511433517767203
+        ]
+      ],
+      "prerequisites": [
+        "MemLp.integrable",
+        "le_top",
+        "neutralSource_memLp_top",
+        "finiteMu_probability"
+      ],
+      "blockedBy": [
+        "neutralSource_memLp_top"
+      ],
+      "readyNow": false
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+'AxiomFiniteNeutralSourceTyping.preferredTraceExp_memLp_top' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomFiniteNeutralSourceTyping.sourceExpProjection_memLp_top' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AxiomFiniteNeutralSourceTyping.neutralMark_memLp_top' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomFiniteNeutralSourceTyping.neutralMark_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomFiniteNeutralSourceTyping.neutralSource_memLp_top' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomFiniteNeutralSourceTyping.neutralSource_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]

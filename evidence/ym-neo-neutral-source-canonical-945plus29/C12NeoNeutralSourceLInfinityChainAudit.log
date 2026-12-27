@@ -1,0 +1,93 @@
+'AxiomFiniteNeutralSourceTyping.preferredTraceExp_memLp_top' depends on axioms: [propext, Classical.choice, Quot.sound]
+theorem AxiomFiniteNeutralSourceTyping.preferredTraceExp_memLp_top : ∀ (k : Fin 3 → ℕ) (t : ℕ) (β h : ℝ)
+  (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d ≠ e),
+  MemLp (fun (u : Config k t) => Real.exp (h * preferredTrace k t x d e hde u)) ∞ (mu k t β) :=
+fun (k : Fin 3 → ℕ) (t : ℕ) (β h : ℝ) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d ≠ e) =>
+  Continuous.memLp_top_of_hasCompactSupport (preferredTraceExp_continuous k t x d e hde h)
+    (HasCompactSupport.of_compactSpace fun (u : Config k t) => Real.exp (h * preferredTrace k t x d e hde u)) (mu k t β)
+'AxiomFiniteNeutralSourceTyping.sourceExpProjection_memLp_top' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoNeutralSourceLInfinityChainAudit.lean:121:32: error: invalid `grind` theorem, failed to find a usable pattern using different modifiers
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoNeutralSourceLInfinityChainAudit.lean:128:2: error(lean.unknownIdentifier): Unknown constant `MemLp.condExp`
+'AxiomFiniteNeutralSourceTyping.sourceExpProjection_memLp_top' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+theorem AxiomFiniteNeutralSourceTyping.sourceExpProjection_memLp_top : ∀ (k : Fin 3 → ℕ) (t : ℕ) (β h : ℝ)
+  (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d ≠ e),
+  MemLp (project k t β (sourceComplement k t x d) fun (u : Config k t) => Real.exp (h * preferredTrace k t x d e hde u))
+    ∞ (mu k t β) :=
+fun (k : Fin 3 → ℕ) (t : ℕ) (β h : ℝ) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d ≠ e) => sorry
+'AxiomFiniteNeutralSourceTyping.neutralMark_memLp_top' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoNeutralSourceLInfinityChainAudit.lean:137:20: error: invalid `grind` theorem, failed to find a usable pattern using different modifiers
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoNeutralSourceLInfinityChainAudit.lean:144:2: error(lean.unknownIdentifier): Unknown constant `MemLp.mul`
+'AxiomFiniteNeutralSourceTyping.neutralMark_memLp_top' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+theorem AxiomFiniteNeutralSourceTyping.neutralMark_memLp_top : ∀ (k : Fin 3 → ℕ) (t : ℕ) (β h : ℝ)
+  (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d ≠ e), MemLp (neutralMark k t β h x d e hde) ∞ (mu k t β) :=
+fun (k : Fin 3 → ℕ) (t : ℕ) (β h : ℝ) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d ≠ e) => sorry
+'AxiomFiniteNeutralSourceTyping.neutralMark_integrable' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoNeutralSourceLInfinityChainAudit.lean:153:2: error: `grind` has failed, use `+verbose` to obtain diagnostic information
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoNeutralSourceLInfinityChainAudit.lean:160:2: error(lean.unknownIdentifier): Unknown constant `MemLp.integrable`
+'AxiomFiniteNeutralSourceTyping.neutralMark_integrable' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+theorem AxiomFiniteNeutralSourceTyping.neutralMark_integrable : ∀ (k : Fin 3 → ℕ) (t : ℕ) (β h : ℝ),
+  0 ≤ β →
+    ∀ (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d ≠ e),
+      Integrable (neutralMark k t β h x d e hde) (mu k t β) :=
+fun (k : Fin 3 → ℕ) (t : ℕ) (β h : ℝ) (hβ : 0 ≤ β) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d ≠ e) => sorry
+'AxiomFiniteNeutralSourceTyping.neutralSource_memLp_top' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoNeutralSourceLInfinityChainAudit.lean:169:20: error: invalid `grind` theorem, failed to find a usable pattern using different modifiers
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoNeutralSourceLInfinityChainAudit.lean:176:2: error(lean.unknownIdentifier): Unknown constant `MemLp.sub`
+'AxiomFiniteNeutralSourceTyping.neutralSource_memLp_top' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+theorem AxiomFiniteNeutralSourceTyping.neutralSource_memLp_top : ∀ (k : Fin 3 → ℕ) (t : ℕ) (β h : ℝ),
+  0 ≤ β →
+    ∀ (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d ≠ e),
+      MemLp (neutralSource k t β h x d e hde) ∞ (mu k t β) :=
+fun (k : Fin 3 → ℕ) (t : ℕ) (β h : ℝ) (hβ : 0 ≤ β) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d ≠ e) => sorry
+'AxiomFiniteNeutralSourceTyping.neutralSource_integrable' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoNeutralSourceLInfinityChainAudit.lean:185:2: error: `grind` has failed, use `+verbose` to obtain diagnostic information
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoNeutralSourceLInfinityChainAudit.lean:192:2: error(lean.unknownIdentifier): Unknown constant `MemLp.integrable`
+'AxiomFiniteNeutralSourceTyping.neutralSource_integrable' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+theorem AxiomFiniteNeutralSourceTyping.neutralSource_integrable : ∀ (k : Fin 3 → ℕ) (t : ℕ) (β h : ℝ),
+  0 ≤ β →
+    ∀ (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d ≠ e),
+      Integrable (neutralSource k t β h x d e hde) (mu k t β) :=
+fun (k : Fin 3 → ℕ) (t : ℕ) (β h : ℝ) (hβ : 0 ≤ β) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d ≠ e) => sorry
+cumulative profiling times:
+	attribute application 0.035ms
+	declTypeLinter 1.43ms
+	elaboration 1.35ms
+	fix level params 0.073ms
+	instantiate metavars 0.0249ms
+	let-to-have transformation 0.0489ms
+	process pre-definitions 0.57ms
+	share common exprs 0.431ms
+	tactic execution 9.61ms
+	tacticAnalysis 1.23ms
+	type checking 4.36ms
+	typeclass inference 13ms

@@ -1,0 +1,25 @@
+'AxiomFiniteNeutralSourceTyping.preferredTraceExp_memLp_top' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoNeutralSourceExpLInfinityAudit.lean:63:52: error: invalid `grind` theorem, failed to find a usable pattern using different modifiers
+'AxiomFiniteNeutralSourceTyping.preferredTraceExp_memLp_top' depends on axioms: [propext, Classical.choice, Quot.sound]
+theorem AxiomFiniteNeutralSourceTyping.preferredTraceExp_memLp_top : ∀ (k : Fin 3 → ℕ) (t : ℕ) (β h : ℝ)
+  (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d ≠ e),
+  MemLp (fun (u : Config k t) => Real.exp (h * preferredTrace k t x d e hde u)) ∞ (mu k t β) :=
+fun (k : Fin 3 → ℕ) (t : ℕ) (β h : ℝ) (x : FiniteOrigin k t) (d e : FiniteDirection) (hde : d ≠ e) =>
+  Continuous.memLp_top_of_hasCompactSupport (preferredTraceExp_continuous k t x d e hde h)
+    (HasCompactSupport.of_compactSpace fun (u : Config k t) => Real.exp (h * preferredTrace k t x d e hde u)) (mu k t β)
+cumulative profiling times:
+	attribute application 0.0119ms
+	declTypeLinter 0.117ms
+	elaboration 0.223ms
+	fix level params 0.0151ms
+	instantiate metavars 0.00458ms
+	let-to-have transformation 0.00875ms
+	process pre-definitions 0.163ms
+	share common exprs 0.105ms
+	tactic execution 5.16ms
+	tacticAnalysis 1.06ms
+	type checking 3.39ms
+	typeclass inference 5.87ms

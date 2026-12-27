@@ -1,0 +1,28 @@
+{
+  "schema": "axiom.gather.intent.protocol.v1",
+  "scope": "separate experimental CPU classifier, never execute or promote. Authored wording family split, not real user test.",
+  "features": "word unigrams/bigrams and character 3-grams hashed to 1024 fixed dimensions, normalized L2",
+  "training": {
+    "optimizer": "online multinomial SGD L2",
+    "epochs": 100,
+    "seed": 314159,
+    "rate": 0.12,
+    "l2": 0.0001
+  },
+  "calibration": {
+    "thresholds": [
+      0.35,
+      0.45,
+      0.55,
+      0.65,
+      0.75,
+      0.85
+    ],
+    "margin": 0.1,
+    "select": "minimum threshold with zero unsafe accepted and max correct supported responses on dev; tie higher abstention quality; if none use abstain"
+  },
+  "baseline": "exact current four keyword parser; stronger conservative named-control lexical matcher with refusal/ambiguity guard; same role and operation gate",
+  "qualification": "heldout must beat stronger baseline on correct supported coverage at zero wrong actionable routing and zero accepted refusal/ambiguity; otherwise keep baseline. No model availability/promotion even if passed.",
+  "gate": "actual host+explicit binding independent from model; no execution. Unknown or unsupported intents abstain; role denied. All route outputs fixed.",
+  "freeze": "dataset and protocol Git blobs staged before training."
+}

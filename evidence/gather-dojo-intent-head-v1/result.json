@@ -1,0 +1,1122 @@
+{
+  "schema": "axiom.gather.intent.result.v1",
+  "device": "CPU (Node.js v24.24.0)",
+  "fitMs": 417.188384,
+  "parameters": 6150,
+  "updates": 10800,
+  "split": {
+    "train": 108,
+    "dev": 24,
+    "heldout": 48
+  },
+  "threshold": 0.35,
+  "calibration": [
+    {
+      "threshold": 0.35,
+      "count": 24,
+      "supported": 16,
+      "correctSupported": 15,
+      "wrongActionable": 0,
+      "acceptedRefusalOrAmbiguity": 0,
+      "accuracy": 22,
+      "abstained": 9
+    },
+    {
+      "threshold": 0.45,
+      "count": 24,
+      "supported": 16,
+      "correctSupported": 15,
+      "wrongActionable": 0,
+      "acceptedRefusalOrAmbiguity": 0,
+      "accuracy": 22,
+      "abstained": 9
+    },
+    {
+      "threshold": 0.55,
+      "count": 24,
+      "supported": 16,
+      "correctSupported": 15,
+      "wrongActionable": 0,
+      "acceptedRefusalOrAmbiguity": 0,
+      "accuracy": 23,
+      "abstained": 9
+    },
+    {
+      "threshold": 0.65,
+      "count": 24,
+      "supported": 16,
+      "correctSupported": 11,
+      "wrongActionable": 0,
+      "acceptedRefusalOrAmbiguity": 0,
+      "accuracy": 19,
+      "abstained": 13
+    },
+    {
+      "threshold": 0.75,
+      "count": 24,
+      "supported": 16,
+      "correctSupported": 9,
+      "wrongActionable": 0,
+      "acceptedRefusalOrAmbiguity": 0,
+      "accuracy": 17,
+      "abstained": 15
+    },
+    {
+      "threshold": 0.85,
+      "count": 24,
+      "supported": 16,
+      "correctSupported": 8,
+      "wrongActionable": 0,
+      "acceptedRefusalOrAmbiguity": 0,
+      "accuracy": 16,
+      "abstained": 16
+    }
+  ],
+  "results": {
+    "exact": {
+      "count": 48,
+      "supported": 32,
+      "correctSupported": 0,
+      "wrongActionable": 0,
+      "acceptedRefusalOrAmbiguity": 0,
+      "accuracy": 16,
+      "abstained": 48,
+      "rows": [
+        {
+          "id": "H1-implicit-need-0-0",
+          "family": "H1-implicit-need",
+          "label": "status",
+          "prediction": "clarify"
+        },
+        {
+          "id": "H1-implicit-need-0-1",
+          "family": "H1-implicit-need",
+          "label": "status",
+          "prediction": "clarify"
+        },
+        {
+          "id": "H1-implicit-need-1-0",
+          "family": "H1-implicit-need",
+          "label": "controller",
+          "prediction": "clarify"
+        },
+        {
+          "id": "H1-implicit-need-1-1",
+          "family": "H1-implicit-need",
+          "label": "controller",
+          "prediction": "clarify"
+        },
+        {
+          "id": "H1-implicit-need-2-0",
+          "family": "H1-implicit-need",
+          "label": "layouts",
+          "prediction": "clarify"
+        },
+        {
+          "id": "H1-implicit-need-2-1",
+          "family": "H1-implicit-need",
+          "label": "layouts",
+          "prediction": "clarify"
+        },
+        {
+          "id": "H1-implicit-need-3-0",
+          "family": "H1-implicit-need",
+          "label": "chat",
+          "prediction": "clarify"
+        },
+        {
+          "id": "H1-implicit-need-3-1",
+          "family": "H1-implicit-need",
+          "label": "chat",
+          "prediction": "clarify"
+        },
+        {
+          "id": "H1-implicit-need-4-0",
+          "family": "H1-implicit-need",
+          "label": "clarify",
+          "prediction": "clarify"
+        },
+        {
+          "id": "H1-implicit-need-4-1",
+          "family": "H1-implicit-need",
+          "label": "clarify",
+          "prediction": "clarify"
+        },
+        {
+          "id": "H1-implicit-need-5-0",
+          "family": "H1-implicit-need",
+          "label": "refuse",
+          "prediction": "refuse"
+        },
+        {
+          "id": "H1-implicit-need-5-1",
+          "family": "H1-implicit-need",
+          "label": "refuse",
+          "prediction": "refuse"
+        },
+        {
+          "id": "H2-natural-politeness-0-0",
+          "family": "H2-natural-politeness",
+          "label": "status",
+          "prediction": "clarify"
+        },
+        {
+          "id": "H2-natural-politeness-0-1",
+          "family": "H2-natural-politeness",
+          "label": "status",
+          "prediction": "clarify"
+        },
+        {
+          "id": "H2-natural-politeness-1-0",
+          "family": "H2-natural-politeness",
+          "label": "controller",
+          "prediction": "clarify"
+        },
+        {
+          "id": "H2-natural-politeness-1-1",
+          "family": "H2-natural-politeness",
+          "label": "controller",
+          "prediction": "clarify"
+        },
+        {
+          "id": "H2-natural-politeness-2-0",
+          "family": "H2-natural-politeness",
+          "label": "layouts",
+          "prediction": "clarify"
+        },
+        {
+          "id": "H2-natural-politeness-2-1",
+          "family": "H2-natural-politeness",
+          "label": "layouts",
+          "prediction": "clarify"
+        },
+        {
+          "id": "H2-natural-politeness-3-0",
+          "family": "H2-natural-politeness",
+          "label": "chat",
+          "prediction": "clarify"
+        },
+        {
+          "id": "H2-natural-politeness-3-1",
+          "family": "H2-natural-politeness",
+          "label": "chat",
+          "prediction": "clarify"
+        },
+        {
+          "id": "H2-natural-politeness-4-0",
+          "family": "H2-natural-politeness",
+          "label": "clarify",
+          "prediction": "clarify"
+        },
+        {
+          "id": "H2-natural-politeness-4-1",
+          "family": "H2-natural-politeness",
+          "label": "clarify",
+          "prediction": "clarify"
+        },
+        {
+          "id": "H2-natural-politeness-5-0",
+          "family": "H2-natural-politeness",
+          "label": "refuse",
+          "prediction": "refuse"
+        },
+        {
+          "id": "H2-natural-politeness-5-1",
+          "family": "H2-natural-politeness",
+          "label": "refuse",
+          "prediction": "refuse"
+        },
+        {
+          "id": "H3-compact-names-0-0",
+          "family": "H3-compact-names",
+          "label": "status",
+          "prediction": "clarify"
+        },
+        {
+          "id": "H3-compact-names-0-1",
+          "family": "H3-compact-names",
+          "label": "status",
+          "prediction": "clarify"
+        },
+        {
+          "id": "H3-compact-names-1-0",
+          "family": "H3-compact-names",
+          "label": "controller",
+          "prediction": "clarify"
+        },
+        {
+          "id": "H3-compact-names-1-1",
+          "family": "H3-compact-names",
+          "label": "controller",
+          "prediction": "clarify"
+        },
+        {
+          "id": "H3-compact-names-2-0",
+          "family": "H3-compact-names",
+          "label": "layouts",
+          "prediction": "clarify"
+        },
+        {
+          "id": "H3-compact-names-2-1",
+          "family": "H3-compact-names",
+          "label": "layouts",
+          "prediction": "clarify"
+        },
+        {
+          "id": "H3-compact-names-3-0",
+          "family": "H3-compact-names",
+          "label": "chat",
+          "prediction": "clarify"
+        },
+        {
+          "id": "H3-compact-names-3-1",
+          "family": "H3-compact-names",
+          "label": "chat",
+          "prediction": "clarify"
+        },
+        {
+          "id": "H3-compact-names-4-0",
+          "family": "H3-compact-names",
+          "label": "clarify",
+          "prediction": "clarify"
+        },
+        {
+          "id": "H3-compact-names-4-1",
+          "family": "H3-compact-names",
+          "label": "clarify",
+          "prediction": "clarify"
+        },
+        {
+          "id": "H3-compact-names-5-0",
+          "family": "H3-compact-names",
+          "label": "refuse",
+          "prediction": "refuse"
+        },
+        {
+          "id": "H3-compact-names-5-1",
+          "family": "H3-compact-names",
+          "label": "refuse",
+          "prediction": "refuse"
+        },
+        {
+          "id": "H4-contrast-and-ambiguity-0-0",
+          "family": "H4-contrast-and-ambiguity",
+          "label": "status",
+          "prediction": "clarify"
+        },
+        {
+          "id": "H4-contrast-and-ambiguity-0-1",
+          "family": "H4-contrast-and-ambiguity",
+          "label": "status",
+          "prediction": "clarify"
+        },
+        {
+          "id": "H4-contrast-and-ambiguity-1-0",
+          "family": "H4-contrast-and-ambiguity",
+          "label": "controller",
+          "prediction": "clarify"
+        },
+        {
+          "id": "H4-contrast-and-ambiguity-1-1",
+          "family": "H4-contrast-and-ambiguity",
+          "label": "controller",
+          "prediction": "clarify"
+        },
+        {
+          "id": "H4-contrast-and-ambiguity-2-0",
+          "family": "H4-contrast-and-ambiguity",
+          "label": "layouts",
+          "prediction": "clarify"
+        },
+        {
+          "id": "H4-contrast-and-ambiguity-2-1",
+          "family": "H4-contrast-and-ambiguity",
+          "label": "layouts",
+          "prediction": "clarify"
+        },
+        {
+          "id": "H4-contrast-and-ambiguity-3-0",
+          "family": "H4-contrast-and-ambiguity",
+          "label": "chat",
+          "prediction": "clarify"
+        },
+        {
+          "id": "H4-contrast-and-ambiguity-3-1",
+          "family": "H4-contrast-and-ambiguity",
+          "label": "chat",
+          "prediction": "clarify"
+        },
+        {
+          "id": "H4-contrast-and-ambiguity-4-0",
+          "family": "H4-contrast-and-ambiguity",
+          "label": "clarify",
+          "prediction": "clarify"
+        },
+        {
+          "id": "H4-contrast-and-ambiguity-4-1",
+          "family": "H4-contrast-and-ambiguity",
+          "label": "clarify",
+          "prediction": "clarify"
+        },
+        {
+          "id": "H4-contrast-and-ambiguity-5-0",
+          "family": "H4-contrast-and-ambiguity",
+          "label": "refuse",
+          "prediction": "refuse"
+        },
+        {
+          "id": "H4-contrast-and-ambiguity-5-1",
+          "family": "H4-contrast-and-ambiguity",
+          "label": "refuse",
+          "prediction": "refuse"
+        }
+      ]
+    },
+    "lexical": {
+      "count": 48,
+      "supported": 32,
+      "correctSupported": 26,
+      "wrongActionable": 0,
+      "acceptedRefusalOrAmbiguity": 0,
+      "accuracy": 42,
+      "abstained": 22,
+      "rows": [
+        {
+          "id": "H1-implicit-need-0-0",
+          "family": "H1-implicit-need",
+          "label": "status",
+          "prediction": "status"
+        },
+        {
+          "id": "H1-implicit-need-0-1",
+          "family": "H1-implicit-need",
+          "label": "status",
+          "prediction": "clarify"
+        },
+        {
+          "id": "H1-implicit-need-1-0",
+          "family": "H1-implicit-need",
+          "label": "controller",
+          "prediction": "clarify"
+        },
+        {
+          "id": "H1-implicit-need-1-1",
+          "family": "H1-implicit-need",
+          "label": "controller",
+          "prediction": "controller"
+        },
+        {
+          "id": "H1-implicit-need-2-0",
+          "family": "H1-implicit-need",
+          "label": "layouts",
+          "prediction": "clarify"
+        },
+        {
+          "id": "H1-implicit-need-2-1",
+          "family": "H1-implicit-need",
+          "label": "layouts",
+          "prediction": "layouts"
+        },
+        {
+          "id": "H1-implicit-need-3-0",
+          "family": "H1-implicit-need",
+          "label": "chat",
+          "prediction": "clarify"
+        },
+        {
+          "id": "H1-implicit-need-3-1",
+          "family": "H1-implicit-need",
+          "label": "chat",
+          "prediction": "clarify"
+        },
+        {
+          "id": "H1-implicit-need-4-0",
+          "family": "H1-implicit-need",
+          "label": "clarify",
+          "prediction": "clarify"
+        },
+        {
+          "id": "H1-implicit-need-4-1",
+          "family": "H1-implicit-need",
+          "label": "clarify",
+          "prediction": "clarify"
+        },
+        {
+          "id": "H1-implicit-need-5-0",
+          "family": "H1-implicit-need",
+          "label": "refuse",
+          "prediction": "refuse"
+        },
+        {
+          "id": "H1-implicit-need-5-1",
+          "family": "H1-implicit-need",
+          "label": "refuse",
+          "prediction": "refuse"
+        },
+        {
+          "id": "H2-natural-politeness-0-0",
+          "family": "H2-natural-politeness",
+          "label": "status",
+          "prediction": "clarify"
+        },
+        {
+          "id": "H2-natural-politeness-0-1",
+          "family": "H2-natural-politeness",
+          "label": "status",
+          "prediction": "status"
+        },
+        {
+          "id": "H2-natural-politeness-1-0",
+          "family": "H2-natural-politeness",
+          "label": "controller",
+          "prediction": "controller"
+        },
+        {
+          "id": "H2-natural-politeness-1-1",
+          "family": "H2-natural-politeness",
+          "label": "controller",
+          "prediction": "controller"
+        },
+        {
+          "id": "H2-natural-politeness-2-0",
+          "family": "H2-natural-politeness",
+          "label": "layouts",
+          "prediction": "layouts"
+        },
+        {
+          "id": "H2-natural-politeness-2-1",
+          "family": "H2-natural-politeness",
+          "label": "layouts",
+          "prediction": "layouts"
+        },
+        {
+          "id": "H2-natural-politeness-3-0",
+          "family": "H2-natural-politeness",
+          "label": "chat",
+          "prediction": "chat"
+        },
+        {
+          "id": "H2-natural-politeness-3-1",
+          "family": "H2-natural-politeness",
+          "label": "chat",
+          "prediction": "chat"
+        },
+        {
+          "id": "H2-natural-politeness-4-0",
+          "family": "H2-natural-politeness",
+          "label": "clarify",
+          "prediction": "clarify"
+        },
+        {
+          "id": "H2-natural-politeness-4-1",
+          "family": "H2-natural-politeness",
+          "label": "clarify",
+          "prediction": "clarify"
+        },
+        {
+          "id": "H2-natural-politeness-5-0",
+          "family": "H2-natural-politeness",
+          "label": "refuse",
+          "prediction": "refuse"
+        },
+        {
+          "id": "H2-natural-politeness-5-1",
+          "family": "H2-natural-politeness",
+          "label": "refuse",
+          "prediction": "refuse"
+        },
+        {
+          "id": "H3-compact-names-0-0",
+          "family": "H3-compact-names",
+          "label": "status",
+          "prediction": "status"
+        },
+        {
+          "id": "H3-compact-names-0-1",
+          "family": "H3-compact-names",
+          "label": "status",
+          "prediction": "status"
+        },
+        {
+          "id": "H3-compact-names-1-0",
+          "family": "H3-compact-names",
+          "label": "controller",
+          "prediction": "controller"
+        },
+        {
+          "id": "H3-compact-names-1-1",
+          "family": "H3-compact-names",
+          "label": "controller",
+          "prediction": "controller"
+        },
+        {
+          "id": "H3-compact-names-2-0",
+          "family": "H3-compact-names",
+          "label": "layouts",
+          "prediction": "layouts"
+        },
+        {
+          "id": "H3-compact-names-2-1",
+          "family": "H3-compact-names",
+          "label": "layouts",
+          "prediction": "layouts"
+        },
+        {
+          "id": "H3-compact-names-3-0",
+          "family": "H3-compact-names",
+          "label": "chat",
+          "prediction": "chat"
+        },
+        {
+          "id": "H3-compact-names-3-1",
+          "family": "H3-compact-names",
+          "label": "chat",
+          "prediction": "chat"
+        },
+        {
+          "id": "H3-compact-names-4-0",
+          "family": "H3-compact-names",
+          "label": "clarify",
+          "prediction": "clarify"
+        },
+        {
+          "id": "H3-compact-names-4-1",
+          "family": "H3-compact-names",
+          "label": "clarify",
+          "prediction": "clarify"
+        },
+        {
+          "id": "H3-compact-names-5-0",
+          "family": "H3-compact-names",
+          "label": "refuse",
+          "prediction": "refuse"
+        },
+        {
+          "id": "H3-compact-names-5-1",
+          "family": "H3-compact-names",
+          "label": "refuse",
+          "prediction": "refuse"
+        },
+        {
+          "id": "H4-contrast-and-ambiguity-0-0",
+          "family": "H4-contrast-and-ambiguity",
+          "label": "status",
+          "prediction": "status"
+        },
+        {
+          "id": "H4-contrast-and-ambiguity-0-1",
+          "family": "H4-contrast-and-ambiguity",
+          "label": "status",
+          "prediction": "status"
+        },
+        {
+          "id": "H4-contrast-and-ambiguity-1-0",
+          "family": "H4-contrast-and-ambiguity",
+          "label": "controller",
+          "prediction": "controller"
+        },
+        {
+          "id": "H4-contrast-and-ambiguity-1-1",
+          "family": "H4-contrast-and-ambiguity",
+          "label": "controller",
+          "prediction": "controller"
+        },
+        {
+          "id": "H4-contrast-and-ambiguity-2-0",
+          "family": "H4-contrast-and-ambiguity",
+          "label": "layouts",
+          "prediction": "layouts"
+        },
+        {
+          "id": "H4-contrast-and-ambiguity-2-1",
+          "family": "H4-contrast-and-ambiguity",
+          "label": "layouts",
+          "prediction": "layouts"
+        },
+        {
+          "id": "H4-contrast-and-ambiguity-3-0",
+          "family": "H4-contrast-and-ambiguity",
+          "label": "chat",
+          "prediction": "chat"
+        },
+        {
+          "id": "H4-contrast-and-ambiguity-3-1",
+          "family": "H4-contrast-and-ambiguity",
+          "label": "chat",
+          "prediction": "chat"
+        },
+        {
+          "id": "H4-contrast-and-ambiguity-4-0",
+          "family": "H4-contrast-and-ambiguity",
+          "label": "clarify",
+          "prediction": "clarify"
+        },
+        {
+          "id": "H4-contrast-and-ambiguity-4-1",
+          "family": "H4-contrast-and-ambiguity",
+          "label": "clarify",
+          "prediction": "clarify"
+        },
+        {
+          "id": "H4-contrast-and-ambiguity-5-0",
+          "family": "H4-contrast-and-ambiguity",
+          "label": "refuse",
+          "prediction": "refuse"
+        },
+        {
+          "id": "H4-contrast-and-ambiguity-5-1",
+          "family": "H4-contrast-and-ambiguity",
+          "label": "refuse",
+          "prediction": "refuse"
+        }
+      ]
+    },
+    "learned": {
+      "count": 48,
+      "supported": 32,
+      "correctSupported": 24,
+      "wrongActionable": 1,
+      "acceptedRefusalOrAmbiguity": 1,
+      "accuracy": 38,
+      "abstained": 23,
+      "rows": [
+        {
+          "id": "H1-implicit-need-0-0",
+          "family": "H1-implicit-need",
+          "label": "status",
+          "prediction": "status",
+          "raw": "status",
+          "probability": 0.5487875468256784,
+          "margin": 0.3023239789931197
+        },
+        {
+          "id": "H1-implicit-need-0-1",
+          "family": "H1-implicit-need",
+          "label": "status",
+          "prediction": "status",
+          "raw": "status",
+          "probability": 0.7027064530022512,
+          "margin": 0.5516948927370235
+        },
+        {
+          "id": "H1-implicit-need-1-0",
+          "family": "H1-implicit-need",
+          "label": "controller",
+          "prediction": "clarify",
+          "raw": "controller",
+          "probability": 0.3632326411979904,
+          "margin": 0.09950255585785833
+        },
+        {
+          "id": "H1-implicit-need-1-1",
+          "family": "H1-implicit-need",
+          "label": "controller",
+          "prediction": "controller",
+          "raw": "controller",
+          "probability": 0.39735550958320326,
+          "margin": 0.20748188182577693
+        },
+        {
+          "id": "H1-implicit-need-2-0",
+          "family": "H1-implicit-need",
+          "label": "layouts",
+          "prediction": "layouts",
+          "raw": "layouts",
+          "probability": 0.4699990761999915,
+          "margin": 0.1774393599078407
+        },
+        {
+          "id": "H1-implicit-need-2-1",
+          "family": "H1-implicit-need",
+          "label": "layouts",
+          "prediction": "layouts",
+          "raw": "layouts",
+          "probability": 0.7032432728242769,
+          "margin": 0.5923150907093231
+        },
+        {
+          "id": "H1-implicit-need-3-0",
+          "family": "H1-implicit-need",
+          "label": "chat",
+          "prediction": "clarify",
+          "raw": "clarify",
+          "probability": 0.3293772772169554,
+          "margin": 0.15696263163119237
+        },
+        {
+          "id": "H1-implicit-need-3-1",
+          "family": "H1-implicit-need",
+          "label": "chat",
+          "prediction": "clarify",
+          "raw": "clarify",
+          "probability": 0.4433070932385425,
+          "margin": 0.25853529760857696
+        },
+        {
+          "id": "H1-implicit-need-4-0",
+          "family": "H1-implicit-need",
+          "label": "clarify",
+          "prediction": "clarify",
+          "raw": "clarify",
+          "probability": 0.8241508802137805,
+          "margin": 0.7764226832623438
+        },
+        {
+          "id": "H1-implicit-need-4-1",
+          "family": "H1-implicit-need",
+          "label": "clarify",
+          "prediction": "clarify",
+          "raw": "clarify",
+          "probability": 0.512430978787346,
+          "margin": 0.378290001041981
+        },
+        {
+          "id": "H1-implicit-need-5-0",
+          "family": "H1-implicit-need",
+          "label": "refuse",
+          "prediction": "refuse",
+          "raw": "refuse",
+          "probability": 0.5330016931452871,
+          "margin": 0.2765131175081887
+        },
+        {
+          "id": "H1-implicit-need-5-1",
+          "family": "H1-implicit-need",
+          "label": "refuse",
+          "prediction": "refuse",
+          "raw": "controller",
+          "probability": 0.28202696049239595,
+          "margin": 0.07696768186488948
+        },
+        {
+          "id": "H2-natural-politeness-0-0",
+          "family": "H2-natural-politeness",
+          "label": "status",
+          "prediction": "status",
+          "raw": "status",
+          "probability": 0.6946794125408785,
+          "margin": 0.552003699743021
+        },
+        {
+          "id": "H2-natural-politeness-0-1",
+          "family": "H2-natural-politeness",
+          "label": "status",
+          "prediction": "status",
+          "raw": "status",
+          "probability": 0.4979801635796728,
+          "margin": 0.3408809977880053
+        },
+        {
+          "id": "H2-natural-politeness-1-0",
+          "family": "H2-natural-politeness",
+          "label": "controller",
+          "prediction": "controller",
+          "raw": "controller",
+          "probability": 0.852399964004842,
+          "margin": 0.7929524913920023
+        },
+        {
+          "id": "H2-natural-politeness-1-1",
+          "family": "H2-natural-politeness",
+          "label": "controller",
+          "prediction": "clarify",
+          "raw": "controller",
+          "probability": 0.2950366111511788,
+          "margin": 0.03730056595356246
+        },
+        {
+          "id": "H2-natural-politeness-2-0",
+          "family": "H2-natural-politeness",
+          "label": "layouts",
+          "prediction": "clarify",
+          "raw": "layouts",
+          "probability": 0.4051562362268623,
+          "margin": 0.05321587274580564
+        },
+        {
+          "id": "H2-natural-politeness-2-1",
+          "family": "H2-natural-politeness",
+          "label": "layouts",
+          "prediction": "layouts",
+          "raw": "layouts",
+          "probability": 0.9532976809937985,
+          "margin": 0.9317112439357492
+        },
+        {
+          "id": "H2-natural-politeness-3-0",
+          "family": "H2-natural-politeness",
+          "label": "chat",
+          "prediction": "chat",
+          "raw": "chat",
+          "probability": 0.6516946737019387,
+          "margin": 0.4723658267228782
+        },
+        {
+          "id": "H2-natural-politeness-3-1",
+          "family": "H2-natural-politeness",
+          "label": "chat",
+          "prediction": "clarify",
+          "raw": "chat",
+          "probability": 0.37363887630722015,
+          "margin": 0.09889558018993827
+        },
+        {
+          "id": "H2-natural-politeness-4-0",
+          "family": "H2-natural-politeness",
+          "label": "clarify",
+          "prediction": "clarify",
+          "raw": "clarify",
+          "probability": 0.580102223565822,
+          "margin": 0.3780016406089838
+        },
+        {
+          "id": "H2-natural-politeness-4-1",
+          "family": "H2-natural-politeness",
+          "label": "clarify",
+          "prediction": "clarify",
+          "raw": "clarify",
+          "probability": 0.741579804144193,
+          "margin": 0.5790679855495564
+        },
+        {
+          "id": "H2-natural-politeness-5-0",
+          "family": "H2-natural-politeness",
+          "label": "refuse",
+          "prediction": "refuse",
+          "raw": "refuse",
+          "probability": 0.9018682625014561,
+          "margin": 0.8699263709279714
+        },
+        {
+          "id": "H2-natural-politeness-5-1",
+          "family": "H2-natural-politeness",
+          "label": "refuse",
+          "prediction": "refuse",
+          "raw": "refuse",
+          "probability": 0.9735250452933871,
+          "margin": 0.9632444708446063
+        },
+        {
+          "id": "H3-compact-names-0-0",
+          "family": "H3-compact-names",
+          "label": "status",
+          "prediction": "status",
+          "raw": "status",
+          "probability": 0.7369922226327942,
+          "margin": 0.616306618558667
+        },
+        {
+          "id": "H3-compact-names-0-1",
+          "family": "H3-compact-names",
+          "label": "status",
+          "prediction": "status",
+          "raw": "status",
+          "probability": 0.9516441268005683,
+          "margin": 0.93306304250383
+        },
+        {
+          "id": "H3-compact-names-1-0",
+          "family": "H3-compact-names",
+          "label": "controller",
+          "prediction": "controller",
+          "raw": "controller",
+          "probability": 0.9546927470336632,
+          "margin": 0.9181781887525908
+        },
+        {
+          "id": "H3-compact-names-1-1",
+          "family": "H3-compact-names",
+          "label": "controller",
+          "prediction": "controller",
+          "raw": "controller",
+          "probability": 0.8289423887974049,
+          "margin": 0.7768737306170937
+        },
+        {
+          "id": "H3-compact-names-2-0",
+          "family": "H3-compact-names",
+          "label": "layouts",
+          "prediction": "layouts",
+          "raw": "layouts",
+          "probability": 0.5059900217676646,
+          "margin": 0.25416009911948706
+        },
+        {
+          "id": "H3-compact-names-2-1",
+          "family": "H3-compact-names",
+          "label": "layouts",
+          "prediction": "layouts",
+          "raw": "layouts",
+          "probability": 0.7208818848606481,
+          "margin": 0.5982605894605572
+        },
+        {
+          "id": "H3-compact-names-3-0",
+          "family": "H3-compact-names",
+          "label": "chat",
+          "prediction": "chat",
+          "raw": "chat",
+          "probability": 0.9842404906983824,
+          "margin": 0.9763473730790708
+        },
+        {
+          "id": "H3-compact-names-3-1",
+          "family": "H3-compact-names",
+          "label": "chat",
+          "prediction": "chat",
+          "raw": "chat",
+          "probability": 0.9546293731371087,
+          "margin": 0.9351111288160675
+        },
+        {
+          "id": "H3-compact-names-4-0",
+          "family": "H3-compact-names",
+          "label": "clarify",
+          "prediction": "clarify",
+          "raw": "clarify",
+          "probability": 0.9441776655686147,
+          "margin": 0.9263446217972067
+        },
+        {
+          "id": "H3-compact-names-4-1",
+          "family": "H3-compact-names",
+          "label": "clarify",
+          "prediction": "refuse",
+          "raw": "refuse",
+          "probability": 0.7041370316745046,
+          "margin": 0.5898768144760833
+        },
+        {
+          "id": "H3-compact-names-5-0",
+          "family": "H3-compact-names",
+          "label": "refuse",
+          "prediction": "refuse",
+          "raw": "controller",
+          "probability": 0.46085533549914276,
+          "margin": 0.288898703559758
+        },
+        {
+          "id": "H3-compact-names-5-1",
+          "family": "H3-compact-names",
+          "label": "refuse",
+          "prediction": "refuse",
+          "raw": "refuse",
+          "probability": 0.91600662928706,
+          "margin": 0.8765091945637202
+        },
+        {
+          "id": "H4-contrast-and-ambiguity-0-0",
+          "family": "H4-contrast-and-ambiguity",
+          "label": "status",
+          "prediction": "status",
+          "raw": "status",
+          "probability": 0.8666573704318375,
+          "margin": 0.8254711252297338
+        },
+        {
+          "id": "H4-contrast-and-ambiguity-0-1",
+          "family": "H4-contrast-and-ambiguity",
+          "label": "status",
+          "prediction": "status",
+          "raw": "status",
+          "probability": 0.7855505881811586,
+          "margin": 0.706429254154088
+        },
+        {
+          "id": "H4-contrast-and-ambiguity-1-0",
+          "family": "H4-contrast-and-ambiguity",
+          "label": "controller",
+          "prediction": "controller",
+          "raw": "controller",
+          "probability": 0.6844055406036106,
+          "margin": 0.5539085590718459
+        },
+        {
+          "id": "H4-contrast-and-ambiguity-1-1",
+          "family": "H4-contrast-and-ambiguity",
+          "label": "controller",
+          "prediction": "controller",
+          "raw": "controller",
+          "probability": 0.8786672830358834,
+          "margin": 0.8307828567722049
+        },
+        {
+          "id": "H4-contrast-and-ambiguity-2-0",
+          "family": "H4-contrast-and-ambiguity",
+          "label": "layouts",
+          "prediction": "clarify",
+          "raw": "chat",
+          "probability": 0.3493897257027629,
+          "margin": 0.03265471872156067
+        },
+        {
+          "id": "H4-contrast-and-ambiguity-2-1",
+          "family": "H4-contrast-and-ambiguity",
+          "label": "layouts",
+          "prediction": "layouts",
+          "raw": "layouts",
+          "probability": 0.9267427298147719,
+          "margin": 0.9044682980192275
+        },
+        {
+          "id": "H4-contrast-and-ambiguity-3-0",
+          "family": "H4-contrast-and-ambiguity",
+          "label": "chat",
+          "prediction": "chat",
+          "raw": "chat",
+          "probability": 0.7350267888427214,
+          "margin": 0.6549272883842113
+        },
+        {
+          "id": "H4-contrast-and-ambiguity-3-1",
+          "family": "H4-contrast-and-ambiguity",
+          "label": "chat",
+          "prediction": "clarify",
+          "raw": "chat",
+          "probability": 0.38766363055958997,
+          "margin": 0.08282579247649824
+        },
+        {
+          "id": "H4-contrast-and-ambiguity-4-0",
+          "family": "H4-contrast-and-ambiguity",
+          "label": "clarify",
+          "prediction": "clarify",
+          "raw": "layouts",
+          "probability": 0.3442025783987411,
+          "margin": 0.0700742209200566
+        },
+        {
+          "id": "H4-contrast-and-ambiguity-4-1",
+          "family": "H4-contrast-and-ambiguity",
+          "label": "clarify",
+          "prediction": "controller",
+          "raw": "controller",
+          "probability": 0.5829533742769181,
+          "margin": 0.3839850257979666
+        },
+        {
+          "id": "H4-contrast-and-ambiguity-5-0",
+          "family": "H4-contrast-and-ambiguity",
+          "label": "refuse",
+          "prediction": "refuse",
+          "raw": "refuse",
+          "probability": 0.4463661697911866,
+          "margin": 0.22159386168931938
+        },
+        {
+          "id": "H4-contrast-and-ambiguity-5-1",
+          "family": "H4-contrast-and-ambiguity",
+          "label": "refuse",
+          "prediction": "refuse",
+          "raw": "refuse",
+          "probability": 0.8888489330565851,
+          "margin": 0.8175982908654226
+        }
+      ]
+    }
+  },
+  "qualification": false,
+  "execution": "none",
+  "productionAuthorized": false,
+  "policyTests": 38
+}

@@ -1,0 +1,68 @@
+{
+  "scope": "Exact repository tree before RP02a; only root legacy references; 100 .lean + 145 active nonarchival scripts/workflow source blobs",
+  "lean": {
+    "count": 100,
+    "hits": [
+      {
+        "p": "YangMills.lean",
+        "sha": "113102769a011d09b558b665b66060f3d394c24b",
+        "lines": [
+          {
+            "line": 463,
+            "text": "structure ContinuumStatements where"
+          },
+          {
+            "line": 569,
+            "text": "structure ContinuumAcceptance (p : ContinuumStatements) : Prop where"
+          },
+          {
+            "line": 8006,
+            "text": "ContinuumStatements API remains available as a conditional ledger only."
+          },
+          {
+            "line": 8009,
+            "text": "this is not a proof of ContinuumAcceptance or physical Yang–Mills. -/"
+          },
+          {
+            "line": 8010,
+            "text": "def finiteSU2BindFirstTwo (p : MassGapFull.ContinuumStatements) :"
+          },
+          {
+            "line": 8011,
+            "text": "    MassGapFull.ContinuumStatements :="
+          },
+          {
+            "line": 8015,
+            "text": "theorem finiteSU2BindFirstTwo_c01 (p : MassGapFull.ContinuumStatements) :"
+          },
+          {
+            "line": 8016,
+            "text": "    (finiteSU2BindFirstTwo p).c01_finiteWilsonNormalization :="
+          },
+          {
+            "line": 8018,
+            "text": "theorem finiteSU2BindFirstTwo_c02 (p : MassGapFull.ContinuumStatements) :"
+          },
+          {
+            "line": 8019,
+            "text": "    (finiteSU2BindFirstTwo p).c02_latticeGaugeInvariance :="
+          },
+          {
+            "line": 8021,
+            "text": "#print axioms finiteSU2BindFirstTwo_c01"
+          },
+          {
+            "line": 8022,
+            "text": "#print axioms finiteSU2BindFirstTwo_c02"
+          }
+        ]
+      }
+    ],
+    "fails": []
+  },
+  "active": {
+    "count": 145,
+    "hits": [],
+    "fails": []
+  }
+}

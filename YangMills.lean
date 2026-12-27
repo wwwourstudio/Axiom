@@ -460,7 +460,7 @@ I = inherited mathematical method at stated assumptions; C = conditional join;
 O = actual model input open in the ledger. These Prop fields name all the
 requested interfaces, not definitions of actual Wilson measures or fields.
 They are not silently assumed; each proof field below must be supplied. -/
-structure ContinuumStatements where
+structure LegacyConditionalContinuumStatements where
   /-- C01 [I]. Dependencies: compact G, continuous finite action. Finite compact-link Wilson partition function Z is finite and positive; normalized measure exists relative to product Haar. -/
   c01_finiteWilsonNormalization : Prop
   /-- C02 [I]. Dependencies: C01. Exact lattice gauge transformation on links preserves Haar and all plaquette trace factors, hence the law. -/
@@ -566,7 +566,7 @@ structure ContinuumStatements where
   /-- C52 [O, final target]. Dependencies: C01–51; Clay §4. All above statements hold for each compact simple G with same theory identification, physical units, unbounded spatial exhaustion and required axiomatic endpoint. -/
   c52_allCompactSimpleGroupsEndpoint : Prop
 
-structure ContinuumAcceptance (p : ContinuumStatements) : Prop where
+structure LegacyConditionalContinuumAcceptance (p : LegacyConditionalContinuumStatements) : Prop where
   c01 : p.c01_finiteWilsonNormalization
   c02 : p.c02_latticeGaugeInvariance
   c03 : p.c03_latticeReflectionPositivity
@@ -8002,24 +8002,41 @@ theorem finiteSU2C02_verified : finiteSU2C02 := finiteWilsonMeasure_gauge_preser
 #print axioms finiteProductHaar_gauge_preserving
 #print axioms finiteWilsonMeasure_gauge_preserving
 #print axioms finiteSU2C02_verified
+/-! Canonical verified finite SU(2) continuum prefix. These fields are
+the actual fixed finite statements, not caller-chosen propositions.
+C03–C52 are intentionally unbound here: they remain mathematical
+obligations and do not become accepted by a legacy ledger witness. -/
+structure FiniteSU2VerifiedContinuumPrefix : Prop where
+  c01 : finiteSU2C01
+  c02 : finiteSU2C02
+
+theorem finiteSU2VerifiedContinuumPrefix_verified :
+    FiniteSU2VerifiedContinuumPrefix :=
+  ⟨finiteSU2C01_verified, finiteSU2C02_verified⟩
+
+/-- Metadata only: all later continuum interface IDs are unbound. -/
+def finiteSU2CanonicalUnboundIDs : List Nat :=
+  (List.range 50).map (fun i => i + 3)
+
+#print axioms finiteSU2VerifiedContinuumPrefix_verified
 /-! Concrete finite SU(2) interpretation of C01/C02. The historic
-ContinuumStatements API remains available as a conditional ledger only.
+LegacyConditionalContinuumStatements API remains available as a conditional ledger only.
 The following constructor fixes its first two fields to proved actual
 finite statements; every later field remains exactly as supplied, hence
-this is not a proof of ContinuumAcceptance or physical Yang–Mills. -/
-def finiteSU2BindFirstTwo (p : MassGapFull.ContinuumStatements) :
-    MassGapFull.ContinuumStatements :=
+this is not a proof of LegacyConditionalContinuumAcceptance or physical Yang–Mills. -/
+def legacyConditionalBindFiniteSU2FirstTwo (p : MassGapFull.LegacyConditionalContinuumStatements) :
+    MassGapFull.LegacyConditionalContinuumStatements :=
   { p with
     c01_finiteWilsonNormalization := finiteSU2C01
     c02_latticeGaugeInvariance := finiteSU2C02 }
-theorem finiteSU2BindFirstTwo_c01 (p : MassGapFull.ContinuumStatements) :
-    (finiteSU2BindFirstTwo p).c01_finiteWilsonNormalization :=
+theorem legacyConditionalBindFiniteSU2FirstTwo_c01 (p : MassGapFull.LegacyConditionalContinuumStatements) :
+    (legacyConditionalBindFiniteSU2FirstTwo p).c01_finiteWilsonNormalization :=
   finiteSU2C01_verified
-theorem finiteSU2BindFirstTwo_c02 (p : MassGapFull.ContinuumStatements) :
-    (finiteSU2BindFirstTwo p).c02_latticeGaugeInvariance :=
+theorem legacyConditionalBindFiniteSU2FirstTwo_c02 (p : MassGapFull.LegacyConditionalContinuumStatements) :
+    (legacyConditionalBindFiniteSU2FirstTwo p).c02_latticeGaugeInvariance :=
   finiteSU2C02_verified
-#print axioms finiteSU2BindFirstTwo_c01
-#print axioms finiteSU2BindFirstTwo_c02
+#print axioms legacyConditionalBindFiniteSU2FirstTwo_c01
+#print axioms legacyConditionalBindFiniteSU2FirstTwo_c02
 end
 end AxiomWilsonStationaryCandidate
 

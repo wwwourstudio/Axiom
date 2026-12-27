@@ -1032,7 +1032,14 @@
         "ledgerStatus": "O, final target",
         "hasOpenComponent": true
       }
-    ]
+    ],
+    "legacyConditionalAPI": {
+      "statements": "MassGapFull.LegacyConditionalContinuumStatements",
+      "acceptance": "MassGapFull.LegacyConditionalContinuumAcceptance",
+      "canonicalVerifiedFinitePrefix": "AxiomWilsonStationaryCandidate.FiniteSU2VerifiedContinuumPrefix",
+      "unboundIDs": "C03–C52",
+      "status": "Legacy ledger remains caller-proposition schema only, not canonical acceptance. Actual finite SU2 C01/C02 fixed canonical prefix only."
+    }
   },
   "dispatchPolicy": {
     "fullGraphAccess": "JEPA only",
@@ -3247,32 +3254,32 @@
     }
   },
   "finiteSU2NativeBinding": {
-    "scope": "Complete native finite SU2 C01/C02 concrete binding, C03 RP01 actual temporal reflections and RP02a actual raw oriented-link geometry. Reflection positivity, raw configuration/action/measure reflection, later transfer and continuum remain open.",
-    "baseRootGitBlob": "113102769a011d09b558b665b66060f3d394c24b",
-    "rootGitBlob": "5e8753a0ca414c5c3c68ac930df64f824a1d0966",
-    "rootSHA256": "fd3696f27f919ab7ae89da5f03823532cda99ea9b1f1c6f29cada0a640d7daee",
-    "rootBytes": 490803,
-    "rootLines": 8157,
+    "scope": "Complete native finite SU2 C01/C02 and canonical typed finite prefix, historical arbitrary Prop interface only under explicit legacy conditional names, C03 RP01/RP02a geometry verified. No canonical acceptance of C03–C52, actual reflection positivity and continuum open.",
+    "baseRootGitBlob": "5e8753a0ca414c5c3c68ac930df64f824a1d0966",
+    "rootGitBlob": "af5e34cceddc70e6ab5a20bd0f710a66c5c204d1",
+    "rootSHA256": "3b67e062cca591b95d4eca21ae8fe1cf49f633d1d4b96666278f3776f16cd82b",
+    "rootBytes": 491808,
+    "rootLines": 8174,
     "nativeLean": "4.37.0-rc2 (arm64-apple-darwin24.6.0)",
     "leanCommit": "97c12b4b3a30da846df0acb6ea9bedffa21428ea",
     "mathlibCommit": "0c200c9b54fe785fbaeea52be8f47c60245788bc",
     "nativeExit": 0,
     "nativeErrors": 0,
     "nativeWarnings": 0,
-    "finalArchiveTheoremsAxiomAudited": 702,
+    "finalArchiveTheoremsAxiomAudited": 705,
     "allowedAxioms": [
       "propext",
       "Classical.choice",
       "Quot.sound"
     ],
     "nativeLog": {
-      "path": "evidence/ym-native-root-finite-su2-c03-rp02a/full-native.log",
-      "gitBlob": "8e53678b4422a1b8f628b636ae50af889d6b0fc1",
-      "sha256": "1da060225228c5f127c30525d04e37ddd02bb381e4c0df569c1d6a3347d32fa7",
+      "path": "evidence/ym-native-root-finite-su2-typed-prefix/full-native.log",
+      "gitBlob": "cd9116ce9e6fb1db3e1d3b7e9ba1e24e1661cbe1",
+      "sha256": "8d4ff7036df49e3eaecdca2fa735fe2607975afd8a92fe167b61a03b32b43fd5",
       "exitReceipt": 0
     },
-    "newExplicitTheorems": 5,
-    "newDefinitions": 5,
+    "newExplicitTheorems": 1,
+    "newDefinitions": 1,
     "actualPhysicalProofsClosed": 0,
     "nodes": [
       {
@@ -3438,10 +3445,23 @@
           "FIN-C02"
         ],
         "declarations": [
-          "AxiomWilsonStationaryCandidate.finiteSU2BindFirstTwo_c01",
-          "AxiomWilsonStationaryCandidate.finiteSU2BindFirstTwo_c02"
+          "AxiomWilsonStationaryCandidate.legacyConditionalBindFiniteSU2FirstTwo_c01",
+          "AxiomWilsonStationaryCandidate.legacyConditionalBindFiniteSU2FirstTwo_c02"
         ],
-        "claim": "Fix historical first-two ledger propositions to actual finite SU2 predicates and prove each; all later fields unchanged, not continuum acceptance."
+        "claim": "Legacy conditional ledger may be populated with actual fixed finite C01/C02, but remaining fields explicitly caller propositions and this is not canonical acceptance."
+      },
+      {
+        "id": "FIN-C01C02.PREFIX",
+        "status": "native_verified",
+        "deps": [
+          "FIN-C01",
+          "FIN-C02"
+        ],
+        "declarations": [
+          "AxiomWilsonStationaryCandidate.FiniteSU2VerifiedContinuumPrefix",
+          "AxiomWilsonStationaryCandidate.finiteSU2VerifiedContinuumPrefix_verified"
+        ],
+        "claim": "Canonical verified finite prefix is the actual fixed finite SU2 C01 and C02 propositions, with no caller-selectable propositions. Theorem constructs it without premises. C03–C52 are unbound metadata only."
       },
       {
         "id": "FIN-C03.RP01.a",
@@ -3829,6 +3849,168 @@
       "sha256": "46411d999e72f8fd61d145df4c8becd335efceb0419a7551a8795fdbb2535a47",
       "finalAuditCount": 692,
       "nativeLogSHA256": "8cf5fd3bb90f71f3cc1615c91b8f26bc3410a107c303131d1ab3fd2f70e9eacd"
-    }
+    },
+    "canonicalTypedPrefix": {
+      "namespace": "AxiomWilsonStationaryCandidate",
+      "structure": "FiniteSU2VerifiedContinuumPrefix",
+      "theorem": "finiteSU2VerifiedContinuumPrefix_verified",
+      "boundIDs": [
+        1,
+        2
+      ],
+      "unboundIDs": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52
+      ],
+      "unboundMetadataDeclaration": "finiteSU2CanonicalUnboundIDs",
+      "legacyConditionalNames": [
+        "MassGapFull.LegacyConditionalContinuumStatements",
+        "MassGapFull.LegacyConditionalContinuumAcceptance",
+        "AxiomWilsonStationaryCandidate.legacyConditionalBindFiniteSU2FirstTwo"
+      ],
+      "noOldAmbiguousAliases": true,
+      "consumerInventory": {
+        "allLeanFiles": {
+          "count": 100,
+          "hits": [
+            {
+              "p": "YangMills.lean",
+              "sha": "113102769a011d09b558b665b66060f3d394c24b",
+              "lines": [
+                {
+                  "line": 463,
+                  "text": "structure ContinuumStatements where"
+                },
+                {
+                  "line": 569,
+                  "text": "structure ContinuumAcceptance (p : ContinuumStatements) : Prop where"
+                },
+                {
+                  "line": 8006,
+                  "text": "ContinuumStatements API remains available as a conditional ledger only."
+                },
+                {
+                  "line": 8009,
+                  "text": "this is not a proof of ContinuumAcceptance or physical Yang–Mills. -/"
+                },
+                {
+                  "line": 8010,
+                  "text": "def finiteSU2BindFirstTwo (p : MassGapFull.ContinuumStatements) :"
+                },
+                {
+                  "line": 8011,
+                  "text": "    MassGapFull.ContinuumStatements :="
+                },
+                {
+                  "line": 8015,
+                  "text": "theorem finiteSU2BindFirstTwo_c01 (p : MassGapFull.ContinuumStatements) :"
+                },
+                {
+                  "line": 8016,
+                  "text": "    (finiteSU2BindFirstTwo p).c01_finiteWilsonNormalization :="
+                },
+                {
+                  "line": 8018,
+                  "text": "theorem finiteSU2BindFirstTwo_c02 (p : MassGapFull.ContinuumStatements) :"
+                },
+                {
+                  "line": 8019,
+                  "text": "    (finiteSU2BindFirstTwo p).c02_latticeGaugeInvariance :="
+                },
+                {
+                  "line": 8021,
+                  "text": "#print axioms finiteSU2BindFirstTwo_c01"
+                },
+                {
+                  "line": 8022,
+                  "text": "#print axioms finiteSU2BindFirstTwo_c02"
+                }
+              ]
+            }
+          ],
+          "fails": []
+        },
+        "nonarchivalExecutableSources": {
+          "count": 145,
+          "hits": [],
+          "fails": []
+        },
+        "scope": "Exact visible tree before RP02a; no outside matches in 100 Lean files or 145 active executable/workflow sources; no global downstream consumer claim."
+      },
+      "preservation": "Removing typed-prefix additive source and applying inverse mechanical names yields exact prior RP02a bytes; all historical 52 generic Prop fields retained but explicitly LegacyConditional; no root C03 proof closure.",
+      "isolatedNative": {
+        "exit": 0,
+        "sourceSHA256": "8c1575d4d0f2ec2e213677aab3ad61c9f2babaa5dc1e430743e14913aee07c11",
+        "logSHA256": "2be605ba027df21103904f20357b92ee12e7a63d66aa12c3b17b283f47fdae12",
+        "warnings": 0,
+        "errors": 0,
+        "sorryAx": 0
+      },
+      "completeRootNative": {
+        "exit": 0,
+        "sourceSHA256": "3b67e062cca591b95d4eca21ae8fe1cf49f633d1d4b96666278f3776f16cd82b",
+        "logSHA256": "8d4ff7036df49e3eaecdca2fa735fe2607975afd8a92fe167b61a03b32b43fd5",
+        "finalArchiveTheoremsAxiomAudited": 705,
+        "warnings": 0,
+        "errors": 0,
+        "sorryAx": 0
+      }
+    },
+    "previousRP02aRoot": {
+      "commit": "d81f7b931574280015cd0e83458cb19a78e4933f",
+      "gitBlob": "5e8753a0ca414c5c3c68ac930df64f824a1d0966",
+      "sha256": "fd3696f27f919ab7ae89da5f03823532cda99ea9b1f1c6f29cada0a640d7daee",
+      "finalAuditCount": 702,
+      "nativeLogSHA256": "1da060225228c5f127c30525d04e37ddd02bb381e4c0df569c1d6a3347d32fa7"
+    },
+    "newStructures": 1
   }
 }

@@ -1,0 +1,9 @@
+'axiomCurriculumPriorProofSentinel' depends on axioms: [axiomCurriculumLeakSentinel, axiomCurriculumPriorProofSentinel]
+LEAK SENTINEL PASS: proof absent
+'axiomCurriculumShouldReject' depends on axioms: [axiomCurriculumLeakSentinel, sorryAx]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumLeakSentinel.lean:31:74: error: `exact?` could not close the goal. Try `apply?` to see partial suggestions.
+'axiomCurriculumShouldAlsoReject' depends on axioms: [axiomCurriculumLeakSentinel, sorryAx]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumLeakSentinel.lean:35:78: error: `grind` has failed, use `+verbose` to obtain diagnostic information
+real 18.19
+user 3.40
+sys 3.61

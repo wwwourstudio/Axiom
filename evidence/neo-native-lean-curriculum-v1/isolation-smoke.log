@@ -1,0 +1,19 @@
+'axiomCurriculumIsolationWitness' does not depend on any axioms
+ISOLATION PASS: no prior theorem constant
+'axiomCurriculumIsolationWitness' does not depend on any axioms
+ISOLATION PASS: repeated theorem name absent
+'axiomCurriculumTacticSimp' depends on axioms: [propext]
+'axiomCurriculumTacticOmega' depends on axioms: [propext, Classical.choice, Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumIsolationSmoke.lean:43:79: warning: Unused tactic linter: `intros` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'axiomCurriculumTacticGrind' depends on axioms: [propext, Classical.choice, Quot.sound]
+'axiomCurriculumTacticExact' depends on axioms: [propext, Quot.sound]
+Try this:
+  [apply] exact List.map_inj.mp rfl
+'axiomCurriculumTacticDecide' does not depend on any axioms
+'axiomCurriculumTacticSimpAll' depends on axioms: [sorryAx]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumIsolationSmoke.lean:59:81: error: simp_all made no progress
+real 30.36
+user 3.24
+sys 5.67

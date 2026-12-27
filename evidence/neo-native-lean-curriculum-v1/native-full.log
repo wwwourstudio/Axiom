@@ -1,0 +1,1247 @@
+'AxiomLeanCurriculumV1.practice_p000_a0' depends on axioms: [sorryAx]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumV1IsolatedFrozen.lean:20:69: error: Tactic `rfl` failed: The left-hand side
+  a + 2
+is not definitionally equal to the right-hand side
+  b + 2
+
+a b : ℕ
+h : a ≤ b
+⊢ a + 2 ≤ b + 2
+'AxiomLeanCurriculumV1.practice_p000_a1' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumV1IsolatedFrozen.lean:26:66: error: unsolved goals
+a b : ℕ
+h : a ≤ b
+⊢ a ≤ b
+'AxiomLeanCurriculumV1.practice_p000_a2' depends on axioms: [propext, Classical.choice, Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumV1IsolatedFrozen.lean:32:69: warning: Unused tactic linter: `intros` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'AxiomLeanCurriculumV1.practice_p000_a3' depends on axioms: [sorryAx]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumV1IsolatedFrozen.lean:38:69: error: Expected type must not contain free variables
+  a + 2 ≤ b + 2
+
+Hint: Use the `+revert` option to automatically clean up and revert free variables
+'AxiomLeanCurriculumV1.practice_p000_a4' depends on axioms: [propext, Classical.choice, Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumV1IsolatedFrozen.lean:44:79: error: No goals to be solved
+'AxiomLeanCurriculumV1.practice_p000_a5' does not depend on any axioms
+Try this:
+  [apply] exact Nat.add_le_add_right h 2
+'AxiomLeanCurriculumV1.practice_p000_a6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomLeanCurriculumV1.practice_p001_a0' depends on axioms: [sorryAx]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumV1IsolatedFrozen.lean:62:67: error: Tactic `rfl` failed: The left-hand side
+  a + 1
+is not definitionally equal to the right-hand side
+  b
+
+a b : ℕ
+h : a < b
+⊢ a + 1 ≤ b
+'AxiomLeanCurriculumV1.practice_p001_a1' depends on axioms: [sorryAx]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumV1IsolatedFrozen.lean:68:67: error: `simp` made no progress
+'AxiomLeanCurriculumV1.practice_p001_a2' depends on axioms: [propext, Classical.choice, Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumV1IsolatedFrozen.lean:74:67: warning: Unused tactic linter: `intros` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'AxiomLeanCurriculumV1.practice_p001_a3' depends on axioms: [sorryAx]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumV1IsolatedFrozen.lean:80:67: error: Expected type must not contain free variables
+  a + 1 ≤ b
+
+Hint: Use the `+revert` option to automatically clean up and revert free variables
+'AxiomLeanCurriculumV1.practice_p001_a4' depends on axioms: [sorryAx]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumV1IsolatedFrozen.lean:86:67: error: simp_all made no progress
+'AxiomLeanCurriculumV1.practice_p001_a5' does not depend on any axioms
+Try this:
+  [apply] exact Nat.succ_le_of_lt h
+'AxiomLeanCurriculumV1.practice_p001_a6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomLeanCurriculumV1.practice_p002_a0' depends on axioms: [sorryAx]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumV1IsolatedFrozen.lean:104:67: error: Tactic `rfl` failed: The left-hand side
+  b
+is not definitionally equal to the right-hand side
+  a
+
+a b : ℕ
+h : a ≥ b + 4
+⊢ b < a
+'AxiomLeanCurriculumV1.practice_p002_a1' depends on axioms: [sorryAx]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumV1IsolatedFrozen.lean:110:67: error: `simp` made no progress
+'AxiomLeanCurriculumV1.practice_p002_a2' depends on axioms: [propext, Classical.choice, Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumV1IsolatedFrozen.lean:116:67: warning: Unused tactic linter: `intros` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'AxiomLeanCurriculumV1.practice_p002_a3' depends on axioms: [sorryAx]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumV1IsolatedFrozen.lean:122:67: error: Expected type must not contain free variables
+  b < a
+
+Hint: Use the `+revert` option to automatically clean up and revert free variables
+'AxiomLeanCurriculumV1.practice_p002_a4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomLeanCurriculumV1.practice_p002_a5' does not depend on any axioms
+Try this:
+  [apply] exact Nat.lt_of_add_right_lt h
+'AxiomLeanCurriculumV1.practice_p002_a6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomLeanCurriculumV1.practice_p003_a0' depends on axioms: [sorryAx]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumV1IsolatedFrozen.lean:146:72: error: Tactic `rfl` failed: The left-hand side
+  p
+is not definitionally equal to the right-hand side
+  q
+
+p q : Prop
+hp : p
+hq : q
+⊢ p ∧ q
+'AxiomLeanCurriculumV1.practice_p003_a1' depends on axioms: [sorryAx]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumV1IsolatedFrozen.lean:152:72: error: `simp` made no progress
+'AxiomLeanCurriculumV1.practice_p003_a2' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumV1IsolatedFrozen.lean:158:80: error: omega could not prove the goal:
+No usable constraints found. You may need to unfold definitions so `omega` can see linear arithmetic facts about `Nat` and `Int`, which may also involve multiplication, division, and modular remainder by constants.
+'AxiomLeanCurriculumV1.practice_p003_a3' depends on axioms: [sorryAx]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumV1IsolatedFrozen.lean:164:72: error: Expected type must not contain free variables
+  p ∧ q
+
+Hint: Use the `+revert` option to automatically clean up and revert free variables
+'AxiomLeanCurriculumV1.practice_p003_a4' depends on axioms: [propext]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumV1IsolatedFrozen.lean:170:82: error: No goals to be solved
+'AxiomLeanCurriculumV1.practice_p003_a5' does not depend on any axioms
+Try this:
+  [apply] exact ⟨hp, hq⟩
+'AxiomLeanCurriculumV1.practice_p003_a6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomLeanCurriculumV1.practice_p004_a0' depends on axioms: [sorryAx]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumV1IsolatedFrozen.lean:188:79: error: Tactic `rfl` failed: The left-hand side
+  p ∧ q
+is not definitionally equal to the right-hand side
+  r
+
+p q r : Prop
+hp : p
+hq : q
+hr : r
+⊢ (p ∧ q) ∧ r
+'AxiomLeanCurriculumV1.practice_p004_a1' depends on axioms: [sorryAx]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumV1IsolatedFrozen.lean:194:79: error: `simp` made no progress
+'AxiomLeanCurriculumV1.practice_p004_a2' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumV1IsolatedFrozen.lean:200:87: error: omega could not prove the goal:
+No usable constraints found. You may need to unfold definitions so `omega` can see linear arithmetic facts about `Nat` and `Int`, which may also involve multiplication, division, and modular remainder by constants.
+'AxiomLeanCurriculumV1.practice_p004_a3' depends on axioms: [sorryAx]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumV1IsolatedFrozen.lean:206:79: error: Expected type must not contain free variables
+  (p ∧ q) ∧ r
+
+Hint: Use the `+revert` option to automatically clean up and revert free variables
+'AxiomLeanCurriculumV1.practice_p004_a4' depends on axioms: [propext]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumV1IsolatedFrozen.lean:212:89: error: No goals to be solved
+'AxiomLeanCurriculumV1.practice_p004_a5' depends on axioms: [sorryAx]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumV1IsolatedFrozen.lean:218:79: error: `exact?` could not close the goal. Try `apply?` to see partial suggestions.
+'AxiomLeanCurriculumV1.practice_p004_a6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomLeanCurriculumV1.practice_p005_a0' depends on axioms: [sorryAx]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumV1IsolatedFrozen.lean:230:62: error: Tactic `rfl` failed: Expected the goal to be a binary relation
+
+Hint: Reflexivity tactics can only be used on goals of the form `x ~ x` or `R x x`
+
+p q : Prop
+⊢ p → q → p ∧ q
+'AxiomLeanCurriculumV1.practice_p005_a1' depends on axioms: [sorryAx]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumV1IsolatedFrozen.lean:236:62: error: `simp` made no progress
+'AxiomLeanCurriculumV1.practice_p005_a2' depends on axioms: [sorryAx]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumV1IsolatedFrozen.lean:242:70: error: omega could not prove the goal:
+No usable constraints found. You may need to unfold definitions so `omega` can see linear arithmetic facts about `Nat` and `Int`, which may also involve multiplication, division, and modular remainder by constants.
+'AxiomLeanCurriculumV1.practice_p005_a3' depends on axioms: [sorryAx]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumV1IsolatedFrozen.lean:248:62: error: Expected type must not contain free variables
+  p → q → p ∧ q
+
+Hint: Use the `+revert` option to automatically clean up and revert free variables
+'AxiomLeanCurriculumV1.practice_p005_a4' depends on axioms: [propext]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumV1IsolatedFrozen.lean:254:72: error: No goals to be solved
+'AxiomLeanCurriculumV1.practice_p005_a5' does not depend on any axioms
+Try this:
+  [apply] exact fun a a_1 => ⟨a, a_1⟩
+'AxiomLeanCurriculumV1.practice_p005_a6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomLeanCurriculumV1.practice_p006_a0' does not depend on any axioms
+'AxiomLeanCurriculumV1.practice_p006_a1' depends on axioms: [propext]
+'AxiomLeanCurriculumV1.practice_p006_a2' depends on axioms: [sorryAx]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumV1IsolatedFrozen.lean:284:65: error: omega could not prove the goal:
+No usable constraints found. You may need to unfold definitions so `omega` can see linear arithmetic facts about `Nat` and `Int`, which may also involve multiplication, division, and modular remainder by constants.
+'AxiomLeanCurriculumV1.practice_p006_a3' does not depend on any axioms
+'AxiomLeanCurriculumV1.practice_p006_a4' depends on axioms: [propext]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumV1IsolatedFrozen.lean:296:67: error: No goals to be solved
+'AxiomLeanCurriculumV1.practice_p006_a5' does not depend on any axioms
+Try this:
+  [apply] exact Bool.not_false
+'AxiomLeanCurriculumV1.practice_p006_a6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomLeanCurriculumV1.practice_p007_a0' does not depend on any axioms
+'AxiomLeanCurriculumV1.practice_p007_a1' depends on axioms: [propext]
+'AxiomLeanCurriculumV1.practice_p007_a2' depends on axioms: [sorryAx]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumV1IsolatedFrozen.lean:326:67: error: omega could not prove the goal:
+No usable constraints found. You may need to unfold definitions so `omega` can see linear arithmetic facts about `Nat` and `Int`, which may also involve multiplication, division, and modular remainder by constants.
+'AxiomLeanCurriculumV1.practice_p007_a3' does not depend on any axioms
+'AxiomLeanCurriculumV1.practice_p007_a4' depends on axioms: [propext]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumV1IsolatedFrozen.lean:338:69: error: No goals to be solved
+'AxiomLeanCurriculumV1.practice_p007_a5' does not depend on any axioms
+Try this:
+  [apply] exact Bool.and_false true
+'AxiomLeanCurriculumV1.practice_p007_a6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomLeanCurriculumV1.practice_p008_a0' does not depend on any axioms
+'AxiomLeanCurriculumV1.practice_p008_a1' depends on axioms: [propext]
+'AxiomLeanCurriculumV1.practice_p008_a2' depends on axioms: [sorryAx]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumV1IsolatedFrozen.lean:368:66: error: omega could not prove the goal:
+No usable constraints found. You may need to unfold definitions so `omega` can see linear arithmetic facts about `Nat` and `Int`, which may also involve multiplication, division, and modular remainder by constants.
+'AxiomLeanCurriculumV1.practice_p008_a3' does not depend on any axioms
+'AxiomLeanCurriculumV1.practice_p008_a4' depends on axioms: [propext]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumV1IsolatedFrozen.lean:380:68: error: No goals to be solved
+'AxiomLeanCurriculumV1.practice_p008_a5' does not depend on any axioms
+Try this:
+  [apply] exact Bool.or_true false
+'AxiomLeanCurriculumV1.practice_p008_a6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomLeanCurriculumV1.practice_p009_a0' does not depend on any axioms
+'AxiomLeanCurriculumV1.practice_p009_a1' depends on axioms: [propext]
+'AxiomLeanCurriculumV1.practice_p009_a2' depends on axioms: [sorryAx]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumV1IsolatedFrozen.lean:410:73: error: omega could not prove the goal:
+No usable constraints found. You may need to unfold definitions so `omega` can see linear arithmetic facts about `Nat` and `Int`, which may also involve multiplication, division, and modular remainder by constants.
+'AxiomLeanCurriculumV1.practice_p009_a3' depends on axioms: [sorryAx]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumV1IsolatedFrozen.lean:416:65: error: Expected type must not contain free variables
+  [] ++ xs = xs
+
+Hint: Use the `+revert` option to automatically clean up and revert free variables
+'AxiomLeanCurriculumV1.practice_p009_a4' depends on axioms: [propext]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumV1IsolatedFrozen.lean:422:75: error: No goals to be solved
+'AxiomLeanCurriculumV1.practice_p009_a5' does not depend on any axioms
+Try this:
+  [apply] exact List.nil_append xs
+'AxiomLeanCurriculumV1.practice_p009_a6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomLeanCurriculumV1.practice_p010_a0' depends on axioms: [sorryAx]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumV1IsolatedFrozen.lean:440:65: error: Tactic `rfl` failed: The left-hand side
+  xs ++ []
+is not definitionally equal to the right-hand side
+  xs
+
+xs : List ℕ
+⊢ xs ++ [] = xs
+'AxiomLeanCurriculumV1.practice_p010_a1' depends on axioms: [propext]
+'AxiomLeanCurriculumV1.practice_p010_a2' depends on axioms: [sorryAx]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumV1IsolatedFrozen.lean:452:73: error: omega could not prove the goal:
+No usable constraints found. You may need to unfold definitions so `omega` can see linear arithmetic facts about `Nat` and `Int`, which may also involve multiplication, division, and modular remainder by constants.
+'AxiomLeanCurriculumV1.practice_p010_a3' depends on axioms: [sorryAx]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumV1IsolatedFrozen.lean:458:65: error: Expected type must not contain free variables
+  xs ++ [] = xs
+
+Hint: Use the `+revert` option to automatically clean up and revert free variables
+'AxiomLeanCurriculumV1.practice_p010_a4' depends on axioms: [propext]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumV1IsolatedFrozen.lean:464:75: error: No goals to be solved
+'AxiomLeanCurriculumV1.practice_p010_a5' depends on axioms: [propext]
+Try this:
+  [apply] exact List.append_nil xs
+'AxiomLeanCurriculumV1.practice_p010_a6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomLeanCurriculumV1.practice_p011_a0' does not depend on any axioms
+'AxiomLeanCurriculumV1.practice_p011_a1' depends on axioms: [propext]
+'AxiomLeanCurriculumV1.practice_p011_a2' depends on axioms: [sorryAx]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumV1IsolatedFrozen.lean:494:102: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  b ≥ 0
+  a ≥ 0
+  a - b ≥ 0
+where
+ a := ↑xs.length
+ b := ↑(x :: xs).length
+'AxiomLeanCurriculumV1.practice_p011_a3' depends on axioms: [sorryAx]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumV1IsolatedFrozen.lean:500:94: error: Expected type must not contain free variables
+  (x :: xs).length = xs.length + 1
+
+Hint: Use the `+revert` option to automatically clean up and revert free variables
+'AxiomLeanCurriculumV1.practice_p011_a4' depends on axioms: [propext]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumV1IsolatedFrozen.lean:506:104: error: No goals to be solved
+'AxiomLeanCurriculumV1.practice_p011_a5' does not depend on any axioms
+Try this:
+  [apply] exact Eq.symm (Nat.add_succ xs.length 0)
+'AxiomLeanCurriculumV1.practice_p011_a6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomLeanCurriculumV1.practice_p012_a0' does not depend on any axioms
+'AxiomLeanCurriculumV1.practice_p012_a1' depends on axioms: [propext]
+'AxiomLeanCurriculumV1.practice_p012_a2' depends on axioms: [sorryAx]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumV1IsolatedFrozen.lean:536:84: error: omega could not prove the goal:
+No usable constraints found. You may need to unfold definitions so `omega` can see linear arithmetic facts about `Nat` and `Int`, which may also involve multiplication, division, and modular remainder by constants.
+'AxiomLeanCurriculumV1.practice_p012_a3' depends on axioms: [sorryAx]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumV1IsolatedFrozen.lean:542:76: error: Expected type must not contain free variables
+  Option.map f none = none
+
+Hint: Use the `+revert` option to automatically clean up and revert free variables
+'AxiomLeanCurriculumV1.practice_p012_a4' depends on axioms: [propext]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumV1IsolatedFrozen.lean:548:86: error: No goals to be solved
+'AxiomLeanCurriculumV1.practice_p012_a5' does not depend on any axioms
+Try this:
+  [apply] exact Option.map_none f
+'AxiomLeanCurriculumV1.practice_p012_a6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomLeanCurriculumV1.practice_p013_a0' does not depend on any axioms
+'AxiomLeanCurriculumV1.practice_p013_a1' depends on axioms: [propext]
+'AxiomLeanCurriculumV1.practice_p013_a2' depends on axioms: [sorryAx]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumV1IsolatedFrozen.lean:578:80: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  b ≥ 0
+  a ≥ 0
+  a - b ≥ 1
+where
+ a := ↑x
+ b := ↑((some x).getD 0)
+'AxiomLeanCurriculumV1.practice_p013_a3' depends on axioms: [sorryAx]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumV1IsolatedFrozen.lean:584:72: error: Expected type must not contain free variables
+  (some x).getD 0 = x
+
+Hint: Use the `+revert` option to automatically clean up and revert free variables
+'AxiomLeanCurriculumV1.practice_p013_a4' depends on axioms: [propext]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumV1IsolatedFrozen.lean:590:82: error: No goals to be solved
+'AxiomLeanCurriculumV1.practice_p013_a5' does not depend on any axioms
+Try this:
+  [apply] exact Option.getD_some
+'AxiomLeanCurriculumV1.practice_p013_a6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomLeanCurriculumV1.practice_p014_a0' does not depend on any axioms
+'AxiomLeanCurriculumV1.practice_p014_a1' depends on axioms: [propext]
+'AxiomLeanCurriculumV1.practice_p014_a2' depends on axioms: [sorryAx]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumV1IsolatedFrozen.lean:620:104: error: omega could not prove the goal:
+No usable constraints found. You may need to unfold definitions so `omega` can see linear arithmetic facts about `Nat` and `Int`, which may also involve multiplication, division, and modular remainder by constants.
+'AxiomLeanCurriculumV1.practice_p014_a3' depends on axioms: [sorryAx]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumV1IsolatedFrozen.lean:626:96: error: Expected type must not contain free variables
+  Option.map f (some x) = some (f x)
+
+Hint: Use the `+revert` option to automatically clean up and revert free variables
+'AxiomLeanCurriculumV1.practice_p014_a4' depends on axioms: [propext]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumV1IsolatedFrozen.lean:632:106: error: No goals to be solved
+'AxiomLeanCurriculumV1.practice_p014_a5' does not depend on any axioms
+Try this:
+  [apply] exact Option.map_some x f
+'AxiomLeanCurriculumV1.practice_p014_a6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomLeanCurriculumV1.practice_p015_a0' depends on axioms: [sorryAx]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumV1IsolatedFrozen.lean:650:71: error: Tactic `rfl` failed: The left-hand side
+  a + c
+is not definitionally equal to the right-hand side
+  b + c
+
+a b c : ℕ
+h : a = b
+⊢ a + c = b + c
+'AxiomLeanCurriculumV1.practice_p015_a1' depends on axioms: [propext, sorryAx]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumV1IsolatedFrozen.lean:656:68: error: unsolved goals
+a b c : ℕ
+h : a = b
+⊢ a = b
+'AxiomLeanCurriculumV1.practice_p015_a2' depends on axioms: [propext, Classical.choice, Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumV1IsolatedFrozen.lean:662:71: warning: Unused tactic linter: `intros` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'AxiomLeanCurriculumV1.practice_p015_a3' depends on axioms: [sorryAx]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumV1IsolatedFrozen.lean:668:71: error: Expected type must not contain free variables
+  a + c = b + c
+
+Hint: Use the `+revert` option to automatically clean up and revert free variables
+'AxiomLeanCurriculumV1.practice_p015_a4' depends on axioms: [propext]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumV1IsolatedFrozen.lean:674:81: error: No goals to be solved
+'AxiomLeanCurriculumV1.practice_p015_a5' depends on axioms: [propext]
+Try this:
+  [apply] exact Nat.add_left_inj.mpr h
+'AxiomLeanCurriculumV1.practice_p015_a6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomLeanCurriculumV1.practice_p016_a0' depends on axioms: [sorryAx]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumV1IsolatedFrozen.lean:692:75: error: Tactic `rfl` failed: The left-hand side
+  a
+is not definitionally equal to the right-hand side
+  c
+
+a b c : ℕ
+h₁ : a = b
+h₂ : b = c
+⊢ a = c
+'AxiomLeanCurriculumV1.practice_p016_a1' depends on axioms: [sorryAx]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumV1IsolatedFrozen.lean:698:75: error: `simp` made no progress
+'AxiomLeanCurriculumV1.practice_p016_a2' depends on axioms: [propext, Classical.choice, Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumV1IsolatedFrozen.lean:704:75: warning: Unused tactic linter: `intros` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'AxiomLeanCurriculumV1.practice_p016_a3' depends on axioms: [sorryAx]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumV1IsolatedFrozen.lean:710:75: error: Expected type must not contain free variables
+  a = c
+
+Hint: Use the `+revert` option to automatically clean up and revert free variables
+'AxiomLeanCurriculumV1.practice_p016_a4' depends on axioms: [propext]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumV1IsolatedFrozen.lean:716:85: error: No goals to be solved
+'AxiomLeanCurriculumV1.practice_p016_a5' depends on axioms: [sorryAx]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumV1IsolatedFrozen.lean:722:75: error: `exact?` could not close the goal. Try `apply?` to see partial suggestions.
+'AxiomLeanCurriculumV1.practice_p016_a6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomLeanCurriculumV1.practice_p017_a0' depends on axioms: [sorryAx]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumV1IsolatedFrozen.lean:734:83: error: Tactic `rfl` failed: The left-hand side
+  f x
+is not definitionally equal to the right-hand side
+  f y
+
+f : ℕ → ℕ
+x y : ℕ
+h : x = y
+⊢ f x = f y
+'AxiomLeanCurriculumV1.practice_p017_a1' depends on axioms: [sorryAx]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumV1IsolatedFrozen.lean:740:83: error: `simp` made no progress
+'AxiomLeanCurriculumV1.practice_p017_a2' depends on axioms: [sorryAx]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumV1IsolatedFrozen.lean:746:91: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  c ≥ 0
+  b ≥ 0
+  b - c ≥ 1
+  a ≥ 0
+where
+ a := ↑y
+ b := ↑(f y)
+ c := ↑(f x)
+'AxiomLeanCurriculumV1.practice_p017_a3' depends on axioms: [sorryAx]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumV1IsolatedFrozen.lean:752:83: error: Expected type must not contain free variables
+  f x = f y
+
+Hint: Use the `+revert` option to automatically clean up and revert free variables
+'AxiomLeanCurriculumV1.practice_p017_a4' depends on axioms: [propext]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumV1IsolatedFrozen.lean:758:93: error: No goals to be solved
+'AxiomLeanCurriculumV1.practice_p017_a5' depends on axioms: [propext]
+Try this:
+  [apply] exact Nat.add_right_cancel (congrFun (congrArg HAdd.hAdd (congrArg f h)) x)
+'AxiomLeanCurriculumV1.practice_p017_a6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomLeanCurriculumV1.practice_p018_a0' depends on axioms: [sorryAx]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumV1IsolatedFrozen.lean:776:67: error: Tactic `rfl` failed: The left-hand side
+  a
+is not definitionally equal to the right-hand side
+  b
+
+a b : ℤ
+h : a + 5 ≤ b
+⊢ a < b
+'AxiomLeanCurriculumV1.practice_p018_a1' depends on axioms: [sorryAx]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumV1IsolatedFrozen.lean:782:67: error: `simp` made no progress
+'AxiomLeanCurriculumV1.practice_p018_a2' depends on axioms: [propext, Classical.choice, Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumV1IsolatedFrozen.lean:788:67: warning: Unused tactic linter: `intros` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'AxiomLeanCurriculumV1.practice_p018_a3' depends on axioms: [sorryAx]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumV1IsolatedFrozen.lean:794:67: error: Expected type must not contain free variables
+  a < b
+
+Hint: Use the `+revert` option to automatically clean up and revert free variables
+'AxiomLeanCurriculumV1.practice_p018_a4' depends on axioms: [sorryAx]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumV1IsolatedFrozen.lean:800:67: error: simp_all made no progress
+'AxiomLeanCurriculumV1.practice_p018_a5' depends on axioms: [sorryAx]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumV1IsolatedFrozen.lean:806:67: error: `exact?` could not close the goal. Try `apply?` to see partial suggestions.
+'AxiomLeanCurriculumV1.practice_p018_a6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomLeanCurriculumV1.practice_p019_a0' depends on axioms: [sorryAx]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumV1IsolatedFrozen.lean:818:63: error: Tactic `rfl` failed: The left-hand side
+  -b
+is not definitionally equal to the right-hand side
+  -a
+
+a b : ℤ
+h : a ≤ b
+⊢ -b ≤ -a
+'AxiomLeanCurriculumV1.practice_p019_a1' depends on axioms: [propext, sorryAx]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumV1IsolatedFrozen.lean:824:60: error: unsolved goals
+a b : ℤ
+h : a ≤ b
+⊢ a ≤ b
+'AxiomLeanCurriculumV1.practice_p019_a2' depends on axioms: [propext, Classical.choice, Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumV1IsolatedFrozen.lean:830:63: warning: Unused tactic linter: `intros` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'AxiomLeanCurriculumV1.practice_p019_a3' depends on axioms: [sorryAx]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumV1IsolatedFrozen.lean:836:63: error: Expected type must not contain free variables
+  -b ≤ -a
+
+Hint: Use the `+revert` option to automatically clean up and revert free variables
+'AxiomLeanCurriculumV1.practice_p019_a4' depends on axioms: [propext]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumV1IsolatedFrozen.lean:842:73: error: No goals to be solved
+'AxiomLeanCurriculumV1.practice_p019_a5' depends on axioms: [propext]
+Try this:
+  [apply] exact Int.neg_le_neg h
+'AxiomLeanCurriculumV1.practice_p019_a6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomLeanCurriculumV1.practice_p020_a0' depends on axioms: [sorryAx]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumV1IsolatedFrozen.lean:860:69: error: Tactic `rfl` failed: The left-hand side
+  a
+is not definitionally equal to the right-hand side
+  b
+
+a b : ℤ
+h₁ : a ≤ b
+h₂ : b ≤ a
+⊢ a = b
+'AxiomLeanCurriculumV1.practice_p020_a1' depends on axioms: [sorryAx]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumV1IsolatedFrozen.lean:866:69: error: `simp` made no progress
+'AxiomLeanCurriculumV1.practice_p020_a2' depends on axioms: [propext, Classical.choice, Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumV1IsolatedFrozen.lean:872:69: warning: Unused tactic linter: `intros` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'AxiomLeanCurriculumV1.practice_p020_a3' depends on axioms: [sorryAx]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumV1IsolatedFrozen.lean:878:69: error: Expected type must not contain free variables
+  a = b
+
+Hint: Use the `+revert` option to automatically clean up and revert free variables
+'AxiomLeanCurriculumV1.practice_p020_a4' depends on axioms: [sorryAx]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumV1IsolatedFrozen.lean:884:69: error: simp_all made no progress
+'AxiomLeanCurriculumV1.practice_p020_a5' depends on axioms: [propext]
+Try this:
+  [apply] exact Int.le_antisymm h₁ h₂
+'AxiomLeanCurriculumV1.practice_p020_a6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomLeanCurriculumV1.practice_p021_a0' depends on axioms: [sorryAx]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumV1IsolatedFrozen.lean:902:48: error: Tactic `rfl` failed: The left-hand side
+  7
+is not definitionally equal to the right-hand side
+  12
+
+⊢ 7 < 12
+'AxiomLeanCurriculumV1.practice_p021_a1' depends on axioms: [propext]
+'AxiomLeanCurriculumV1.practice_p021_a2' depends on axioms: [propext, Classical.choice, Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumV1IsolatedFrozen.lean:914:48: warning: Unused tactic linter: `intros` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'AxiomLeanCurriculumV1.practice_p021_a3' does not depend on any axioms
+'AxiomLeanCurriculumV1.practice_p021_a4' depends on axioms: [propext]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumV1IsolatedFrozen.lean:926:58: error: No goals to be solved
+'AxiomLeanCurriculumV1.practice_p021_a5' depends on axioms: [propext]
+Try this:
+  [apply] exact Nat.lt_of_sub_eq_succ rfl
+'AxiomLeanCurriculumV1.practice_p021_a6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomLeanCurriculumV1.practice_p022_a0' does not depend on any axioms
+'AxiomLeanCurriculumV1.practice_p022_a1' depends on axioms: [propext]
+'AxiomLeanCurriculumV1.practice_p022_a2' depends on axioms: [propext, Classical.choice, Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumV1IsolatedFrozen.lean:956:52: warning: Unused tactic linter: `intros` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'AxiomLeanCurriculumV1.practice_p022_a3' does not depend on any axioms
+'AxiomLeanCurriculumV1.practice_p022_a4' depends on axioms: [propext]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumV1IsolatedFrozen.lean:968:62: error: No goals to be solved
+'AxiomLeanCurriculumV1.practice_p022_a5' does not depend on any axioms
+Try this:
+  [apply] exact Int.neg_inj.mp rfl
+'AxiomLeanCurriculumV1.practice_p022_a6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomLeanCurriculumV1.practice_p023_a0' does not depend on any axioms
+'AxiomLeanCurriculumV1.practice_p023_a1' depends on axioms: [propext]
+'AxiomLeanCurriculumV1.practice_p023_a2' depends on axioms: [propext, Classical.choice, Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumV1IsolatedFrozen.lean:998:51: warning: Unused tactic linter: `intros` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'AxiomLeanCurriculumV1.practice_p023_a3' does not depend on any axioms
+'AxiomLeanCurriculumV1.practice_p023_a4' depends on axioms: [propext]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumV1IsolatedFrozen.lean:1010:61: error: No goals to be solved
+'AxiomLeanCurriculumV1.practice_p023_a5' does not depend on any axioms
+Try this:
+  [apply] exact Eq.symm (Nat.eq_of_beq_eq_true rfl)
+'AxiomLeanCurriculumV1.practice_p023_a6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomLeanCurriculumV1.practice_p024_a0' depends on axioms: [sorryAx]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumV1IsolatedFrozen.lean:1028:58: error: Tactic `rfl` failed: Expected the goal to be a binary relation
+
+Hint: Reflexivity tactics can only be used on goals of the form `x ~ x` or `R x x`
+
+p q : Prop
+h : p ∧ q
+⊢ p
+'AxiomLeanCurriculumV1.practice_p024_a1' depends on axioms: [sorryAx]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumV1IsolatedFrozen.lean:1034:58: error: `simp` made no progress
+'AxiomLeanCurriculumV1.practice_p024_a2' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumV1IsolatedFrozen.lean:1040:66: error: omega could not prove the goal:
+No usable constraints found. You may need to unfold definitions so `omega` can see linear arithmetic facts about `Nat` and `Int`, which may also involve multiplication, division, and modular remainder by constants.
+'AxiomLeanCurriculumV1.practice_p024_a3' depends on axioms: [sorryAx]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumV1IsolatedFrozen.lean:1046:58: error: Expected type must not contain free variables
+  p
+
+Hint: Use the `+revert` option to automatically clean up and revert free variables
+'AxiomLeanCurriculumV1.practice_p024_a4' does not depend on any axioms
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumV1IsolatedFrozen.lean:1052:68: error: No goals to be solved
+'AxiomLeanCurriculumV1.practice_p024_a5' does not depend on any axioms
+Try this:
+  [apply] exact h.left
+'AxiomLeanCurriculumV1.practice_p024_a6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomLeanCurriculumV1.practice_p025_a0' depends on axioms: [sorryAx]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumV1IsolatedFrozen.lean:1070:58: error: Tactic `rfl` failed: Expected the goal to be a binary relation
+
+Hint: Reflexivity tactics can only be used on goals of the form `x ~ x` or `R x x`
+
+p q : Prop
+h : p ∧ q
+⊢ q
+'AxiomLeanCurriculumV1.practice_p025_a1' depends on axioms: [sorryAx]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumV1IsolatedFrozen.lean:1076:58: error: `simp` made no progress
+'AxiomLeanCurriculumV1.practice_p025_a2' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumV1IsolatedFrozen.lean:1082:66: error: omega could not prove the goal:
+No usable constraints found. You may need to unfold definitions so `omega` can see linear arithmetic facts about `Nat` and `Int`, which may also involve multiplication, division, and modular remainder by constants.
+'AxiomLeanCurriculumV1.practice_p025_a3' depends on axioms: [sorryAx]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumV1IsolatedFrozen.lean:1088:58: error: Expected type must not contain free variables
+  q
+
+Hint: Use the `+revert` option to automatically clean up and revert free variables
+'AxiomLeanCurriculumV1.practice_p025_a4' does not depend on any axioms
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumV1IsolatedFrozen.lean:1094:68: error: No goals to be solved
+'AxiomLeanCurriculumV1.practice_p025_a5' does not depend on any axioms
+Try this:
+  [apply] exact (id (And.symm h)).left
+'AxiomLeanCurriculumV1.practice_p025_a6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomLeanCurriculumV1.practice_p026_a0' depends on axioms: [sorryAx]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumV1IsolatedFrozen.lean:1112:62: error: Tactic `rfl` failed: Expected the goal to be a binary relation
+
+Hint: Reflexivity tactics can only be used on goals of the form `x ~ x` or `R x x`
+
+p q r : Prop
+h : p ∧ q ∧ r
+⊢ r
+'AxiomLeanCurriculumV1.practice_p026_a1' depends on axioms: [sorryAx]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumV1IsolatedFrozen.lean:1118:62: error: `simp` made no progress
+'AxiomLeanCurriculumV1.practice_p026_a2' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumV1IsolatedFrozen.lean:1124:70: error: omega could not prove the goal:
+No usable constraints found. You may need to unfold definitions so `omega` can see linear arithmetic facts about `Nat` and `Int`, which may also involve multiplication, division, and modular remainder by constants.
+'AxiomLeanCurriculumV1.practice_p026_a3' depends on axioms: [sorryAx]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumV1IsolatedFrozen.lean:1130:62: error: Expected type must not contain free variables
+  r
+
+Hint: Use the `+revert` option to automatically clean up and revert free variables
+'AxiomLeanCurriculumV1.practice_p026_a4' does not depend on any axioms
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumV1IsolatedFrozen.lean:1136:72: error: No goals to be solved
+'AxiomLeanCurriculumV1.practice_p026_a5' depends on axioms: [sorryAx]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumV1IsolatedFrozen.lean:1142:62: error: `exact?` could not close the goal. Try `apply?` to see partial suggestions.
+'AxiomLeanCurriculumV1.practice_p026_a6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomLeanCurriculumV1.practice_p027_a0' depends on axioms: [sorryAx]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumV1IsolatedFrozen.lean:1154:65: error: Tactic `rfl` failed: The left-hand side
+  a - b + b
+is not definitionally equal to the right-hand side
+  a
+
+a b : ℕ
+h : b ≤ a
+⊢ a - b + b = a
+'AxiomLeanCurriculumV1.practice_p027_a1' depends on axioms: [sorryAx]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumV1IsolatedFrozen.lean:1160:65: error: `simp` made no progress
+'AxiomLeanCurriculumV1.practice_p027_a2' depends on axioms: [propext, Classical.choice, Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumV1IsolatedFrozen.lean:1166:65: warning: Unused tactic linter: `intros` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'AxiomLeanCurriculumV1.practice_p027_a3' depends on axioms: [sorryAx]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumV1IsolatedFrozen.lean:1172:65: error: Expected type must not contain free variables
+  a - b + b = a
+
+Hint: Use the `+revert` option to automatically clean up and revert free variables
+'AxiomLeanCurriculumV1.practice_p027_a4' depends on axioms: [propext]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumV1IsolatedFrozen.lean:1178:75: error: No goals to be solved
+'AxiomLeanCurriculumV1.practice_p027_a5' depends on axioms: [propext]
+Try this:
+  [apply] exact Nat.sub_add_cancel h
+'AxiomLeanCurriculumV1.practice_p027_a6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomLeanCurriculumV1.practice_p028_a0' depends on axioms: [sorryAx]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumV1IsolatedFrozen.lean:1196:63: error: Tactic `rfl` failed: The left-hand side
+  a - b
+is not definitionally equal to the right-hand side
+  0
+
+a b : ℕ
+h : a ≤ b
+⊢ a - b = 0
+'AxiomLeanCurriculumV1.practice_p028_a1' depends on axioms: [sorryAx]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumV1IsolatedFrozen.lean:1202:63: error: `simp` made no progress
+'AxiomLeanCurriculumV1.practice_p028_a2' depends on axioms: [propext, Classical.choice, Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumV1IsolatedFrozen.lean:1208:63: warning: Unused tactic linter: `intros` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'AxiomLeanCurriculumV1.practice_p028_a3' depends on axioms: [sorryAx]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumV1IsolatedFrozen.lean:1214:63: error: Expected type must not contain free variables
+  a - b = 0
+
+Hint: Use the `+revert` option to automatically clean up and revert free variables
+'AxiomLeanCurriculumV1.practice_p028_a4' depends on axioms: [propext]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumV1IsolatedFrozen.lean:1220:73: error: No goals to be solved
+'AxiomLeanCurriculumV1.practice_p028_a5' depends on axioms: [propext]
+Try this:
+  [apply] exact Nat.sub_eq_zero_of_le h
+'AxiomLeanCurriculumV1.practice_p028_a6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomLeanCurriculumV1.practice_p029_a0' depends on axioms: [sorryAx]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumV1IsolatedFrozen.lean:1238:65: error: Tactic `rfl` failed: The left-hand side
+  b - a
+is not definitionally equal to the right-hand side
+  3
+
+a b : ℕ
+h : a + 3 = b
+⊢ b - a = 3
+'AxiomLeanCurriculumV1.practice_p029_a1' depends on axioms: [sorryAx]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumV1IsolatedFrozen.lean:1244:65: error: `simp` made no progress
+'AxiomLeanCurriculumV1.practice_p029_a2' depends on axioms: [propext, Classical.choice, Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumV1IsolatedFrozen.lean:1250:65: warning: Unused tactic linter: `intros` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'AxiomLeanCurriculumV1.practice_p029_a3' depends on axioms: [sorryAx]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumV1IsolatedFrozen.lean:1256:65: error: Expected type must not contain free variables
+  b - a = 3
+
+Hint: Use the `+revert` option to automatically clean up and revert free variables
+'AxiomLeanCurriculumV1.practice_p029_a4' depends on axioms: [sorryAx]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumV1IsolatedFrozen.lean:1262:65: error: simp_all made no progress
+'AxiomLeanCurriculumV1.practice_p029_a5' depends on axioms: [propext, Classical.choice, Quot.sound]
+Try this:
+  [apply] exact Eq.symm (Nat.eq_sub_of_add_eq' h)
+'AxiomLeanCurriculumV1.practice_p029_a6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomLeanCurriculumV1.practice_p030_a0' does not depend on any axioms
+'AxiomLeanCurriculumV1.practice_p030_a1' depends on axioms: [propext]
+'AxiomLeanCurriculumV1.practice_p030_a2' depends on axioms: [propext, Classical.choice, Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumV1IsolatedFrozen.lean:1292:55: warning: Unused tactic linter: `intros` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'AxiomLeanCurriculumV1.practice_p030_a3' depends on axioms: [sorryAx]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumV1IsolatedFrozen.lean:1298:55: error: Expected type must not contain free variables
+  (x, y).1 = x
+
+Hint: Use the `+revert` option to automatically clean up and revert free variables
+'AxiomLeanCurriculumV1.practice_p030_a4' depends on axioms: [propext]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumV1IsolatedFrozen.lean:1304:65: error: No goals to be solved
+'AxiomLeanCurriculumV1.practice_p030_a5' does not depend on any axioms
+Try this:
+  [apply] exact Nat.add_zero x
+'AxiomLeanCurriculumV1.practice_p030_a6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomLeanCurriculumV1.practice_p031_a0' does not depend on any axioms
+'AxiomLeanCurriculumV1.practice_p031_a1' depends on axioms: [propext]
+'AxiomLeanCurriculumV1.practice_p031_a2' depends on axioms: [propext, Classical.choice, Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumV1IsolatedFrozen.lean:1334:55: warning: Unused tactic linter: `intros` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'AxiomLeanCurriculumV1.practice_p031_a3' depends on axioms: [sorryAx]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumV1IsolatedFrozen.lean:1340:55: error: Expected type must not contain free variables
+  (x, y).2 = y
+
+Hint: Use the `+revert` option to automatically clean up and revert free variables
+'AxiomLeanCurriculumV1.practice_p031_a4' depends on axioms: [propext]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumV1IsolatedFrozen.lean:1346:65: error: No goals to be solved
+'AxiomLeanCurriculumV1.practice_p031_a5' does not depend on any axioms
+Try this:
+  [apply] exact Nat.add_zero y
+'AxiomLeanCurriculumV1.practice_p031_a6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomLeanCurriculumV1.practice_p032_a0' does not depend on any axioms
+'AxiomLeanCurriculumV1.practice_p032_a1' depends on axioms: [propext]
+'AxiomLeanCurriculumV1.practice_p032_a2' depends on axioms: [sorryAx]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumV1IsolatedFrozen.lean:1376:70: error: omega could not prove the goal:
+No usable constraints found. You may need to unfold definitions so `omega` can see linear arithmetic facts about `Nat` and `Int`, which may also involve multiplication, division, and modular remainder by constants.
+'AxiomLeanCurriculumV1.practice_p032_a3' depends on axioms: [sorryAx]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumV1IsolatedFrozen.lean:1382:62: error: Expected type must not contain free variables
+  (x, b).2 = b
+
+Hint: Use the `+revert` option to automatically clean up and revert free variables
+'AxiomLeanCurriculumV1.practice_p032_a4' depends on axioms: [propext]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumV1IsolatedFrozen.lean:1388:72: error: No goals to be solved
+'AxiomLeanCurriculumV1.practice_p032_a5' does not depend on any axioms
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumV1IsolatedFrozen.lean:1394:62: error: found a proof, but the corresponding tactic failed:
+  (expose_names; exact Bool.and_or_inj_right rfl rfl)
+
+It may be possible to correct this proof by adding type annotations, explicitly specifying implicit arguments, or eliminating unnecessary function abstractions.
+'AxiomLeanCurriculumV1.practice_p032_a6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomLeanCurriculumV1.practice_p033_a0' depends on axioms: [sorryAx]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumV1IsolatedFrozen.lean:1406:59: error: Tactic `rfl` failed: The left-hand side
+  p
+is not definitionally equal to the right-hand side
+  q
+
+p q : Prop
+hp : p
+⊢ p ∨ q
+'AxiomLeanCurriculumV1.practice_p033_a1' depends on axioms: [sorryAx]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumV1IsolatedFrozen.lean:1412:59: error: `simp` made no progress
+'AxiomLeanCurriculumV1.practice_p033_a2' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumV1IsolatedFrozen.lean:1418:67: error: omega could not prove the goal:
+No usable constraints found. You may need to unfold definitions so `omega` can see linear arithmetic facts about `Nat` and `Int`, which may also involve multiplication, division, and modular remainder by constants.
+'AxiomLeanCurriculumV1.practice_p033_a3' depends on axioms: [sorryAx]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumV1IsolatedFrozen.lean:1424:59: error: Expected type must not contain free variables
+  p ∨ q
+
+Hint: Use the `+revert` option to automatically clean up and revert free variables
+'AxiomLeanCurriculumV1.practice_p033_a4' depends on axioms: [propext]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumV1IsolatedFrozen.lean:1430:69: error: No goals to be solved
+'AxiomLeanCurriculumV1.practice_p033_a5' does not depend on any axioms
+Try this:
+  [apply] exact Or.symm (Or.inr hp)
+'AxiomLeanCurriculumV1.practice_p033_a6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomLeanCurriculumV1.practice_p034_a0' depends on axioms: [sorryAx]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumV1IsolatedFrozen.lean:1448:59: error: Tactic `rfl` failed: The left-hand side
+  p
+is not definitionally equal to the right-hand side
+  q
+
+p q : Prop
+hq : q
+⊢ p ∨ q
+'AxiomLeanCurriculumV1.practice_p034_a1' depends on axioms: [sorryAx]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumV1IsolatedFrozen.lean:1454:59: error: `simp` made no progress
+'AxiomLeanCurriculumV1.practice_p034_a2' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumV1IsolatedFrozen.lean:1460:67: error: omega could not prove the goal:
+No usable constraints found. You may need to unfold definitions so `omega` can see linear arithmetic facts about `Nat` and `Int`, which may also involve multiplication, division, and modular remainder by constants.
+'AxiomLeanCurriculumV1.practice_p034_a3' depends on axioms: [sorryAx]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumV1IsolatedFrozen.lean:1466:59: error: Expected type must not contain free variables
+  p ∨ q
+
+Hint: Use the `+revert` option to automatically clean up and revert free variables
+'AxiomLeanCurriculumV1.practice_p034_a4' depends on axioms: [propext]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumV1IsolatedFrozen.lean:1472:69: error: No goals to be solved
+'AxiomLeanCurriculumV1.practice_p034_a5' does not depend on any axioms
+Try this:
+  [apply] exact Or.inr hq
+'AxiomLeanCurriculumV1.practice_p034_a6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomLeanCurriculumV1.practice_p035_a0' depends on axioms: [sorryAx]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumV1IsolatedFrozen.lean:1490:56: error: Tactic `rfl` failed: Expected the goal to be a binary relation
+
+Hint: Reflexivity tactics can only be used on goals of the form `x ~ x` or `R x x`
+
+p q : Prop
+⊢ p → p ∨ q
+'AxiomLeanCurriculumV1.practice_p035_a1' depends on axioms: [sorryAx]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumV1IsolatedFrozen.lean:1496:56: error: `simp` made no progress
+'AxiomLeanCurriculumV1.practice_p035_a2' depends on axioms: [sorryAx]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumV1IsolatedFrozen.lean:1502:64: error: omega could not prove the goal:
+No usable constraints found. You may need to unfold definitions so `omega` can see linear arithmetic facts about `Nat` and `Int`, which may also involve multiplication, division, and modular remainder by constants.
+'AxiomLeanCurriculumV1.practice_p035_a3' depends on axioms: [sorryAx]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumV1IsolatedFrozen.lean:1508:56: error: Expected type must not contain free variables
+  p → p ∨ q
+
+Hint: Use the `+revert` option to automatically clean up and revert free variables
+'AxiomLeanCurriculumV1.practice_p035_a4' depends on axioms: [propext]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumV1IsolatedFrozen.lean:1514:66: error: No goals to be solved
+'AxiomLeanCurriculumV1.practice_p035_a5' does not depend on any axioms
+Try this:
+  [apply] exact fun a => Or.symm (Or.inr a)
+'AxiomLeanCurriculumV1.practice_p035_a6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomLeanCurriculumV1.practice_p036_a0' depends on axioms: [sorryAx]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumV1IsolatedFrozen.lean:1532:79: error: Tactic `rfl` failed: The left-hand side
+  a
+is not definitionally equal to the right-hand side
+  b
+
+a b : ℕ
+h : a.succ = b.succ
+⊢ a = b
+'AxiomLeanCurriculumV1.practice_p036_a1' depends on axioms: [sorryAx]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumV1IsolatedFrozen.lean:1538:79: error: `simp` made no progress
+'AxiomLeanCurriculumV1.practice_p036_a2' depends on axioms: [propext, Classical.choice, Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumV1IsolatedFrozen.lean:1544:79: warning: Unused tactic linter: `intros` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'AxiomLeanCurriculumV1.practice_p036_a3' depends on axioms: [sorryAx]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumV1IsolatedFrozen.lean:1550:79: error: Expected type must not contain free variables
+  a = b
+
+Hint: Use the `+revert` option to automatically clean up and revert free variables
+'AxiomLeanCurriculumV1.practice_p036_a4' depends on axioms: [propext]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumV1IsolatedFrozen.lean:1556:89: error: No goals to be solved
+'AxiomLeanCurriculumV1.practice_p036_a5' depends on axioms: [propext]
+Try this:
+  [apply] exact Nat.succ_inj.mp h
+'AxiomLeanCurriculumV1.practice_p036_a6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomLeanCurriculumV1.practice_p037_a0' depends on axioms: [sorryAx]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumV1IsolatedFrozen.lean:1574:77: error: Tactic `rfl` failed: Expected the goal to be a binary relation
+
+Hint: Reflexivity tactics can only be used on goals of the form `x ~ x` or `R x x`
+
+a b : ℕ
+⊢ a.succ ≤ b.succ → a ≤ b
+'AxiomLeanCurriculumV1.practice_p037_a1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomLeanCurriculumV1.practice_p037_a2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomLeanCurriculumV1.practice_p037_a3' depends on axioms: [sorryAx]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumV1IsolatedFrozen.lean:1592:77: error: Expected type must not contain free variables
+  a.succ ≤ b.succ → a ≤ b
+
+Hint: Use the `+revert` option to automatically clean up and revert free variables
+'AxiomLeanCurriculumV1.practice_p037_a4' depends on axioms: [propext, Classical.choice, Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumV1IsolatedFrozen.lean:1598:87: error: No goals to be solved
+'AxiomLeanCurriculumV1.practice_p037_a5' does not depend on any axioms
+Try this:
+  [apply] exact fun a_1 => Nat.le_of_lt_succ a_1
+'AxiomLeanCurriculumV1.practice_p037_a6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomLeanCurriculumV1.practice_p038_a0' depends on axioms: [sorryAx]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumV1IsolatedFrozen.lean:1616:60: error: Tactic `rfl` failed: Expected the goal to be a binary relation
+
+Hint: Reflexivity tactics can only be used on goals of the form `x ~ x` or `R x x`
+
+a : ℕ
+⊢ a.succ ≠ 0
+'AxiomLeanCurriculumV1.practice_p038_a1' depends on axioms: [propext]
+'AxiomLeanCurriculumV1.practice_p038_a2' depends on axioms: [propext, Classical.choice, Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumV1IsolatedFrozen.lean:1628:60: warning: Unused tactic linter: `intros` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'AxiomLeanCurriculumV1.practice_p038_a3' depends on axioms: [sorryAx]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumV1IsolatedFrozen.lean:1634:60: error: Expected type must not contain free variables
+  a.succ ≠ 0
+
+Hint: Use the `+revert` option to automatically clean up and revert free variables
+'AxiomLeanCurriculumV1.practice_p038_a4' depends on axioms: [propext]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumV1IsolatedFrozen.lean:1640:70: error: No goals to be solved
+'AxiomLeanCurriculumV1.practice_p038_a5' depends on axioms: [propext]
+Try this:
+  [apply] exact Ne.symm (Nat.zero_ne_add_one a)
+'AxiomLeanCurriculumV1.practice_p038_a6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomLeanCurriculumV1.practice_p039_a0' depends on axioms: [sorryAx]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumV1IsolatedFrozen.lean:1658:71: error: Tactic `rfl` failed: The left-hand side
+  s
+is not definitionally equal to the right-hand side
+  x
+
+x : ℕ
+s t : Set ℕ
+h : x ∈ s ∩ t
+⊢ x ∈ s
+'AxiomLeanCurriculumV1.practice_p039_a1' depends on axioms: [sorryAx]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumV1IsolatedFrozen.lean:1664:71: error: `simp` made no progress
+'AxiomLeanCurriculumV1.practice_p039_a2' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumV1IsolatedFrozen.lean:1670:79: error: omega could not prove the goal:
+No usable constraints found. You may need to unfold definitions so `omega` can see linear arithmetic facts about `Nat` and `Int`, which may also involve multiplication, division, and modular remainder by constants.
+'AxiomLeanCurriculumV1.practice_p039_a3' depends on axioms: [sorryAx]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumV1IsolatedFrozen.lean:1676:71: error: Expected type must not contain free variables
+  x ∈ s
+
+Hint: Use the `+revert` option to automatically clean up and revert free variables
+'AxiomLeanCurriculumV1.practice_p039_a4' depends on axioms: [propext]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumV1IsolatedFrozen.lean:1682:81: error: No goals to be solved
+'AxiomLeanCurriculumV1.practice_p039_a5' does not depend on any axioms
+Try this:
+  [apply] exact Set.mem_of_mem_inter_left h
+'AxiomLeanCurriculumV1.practice_p039_a6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomLeanCurriculumV1.practice_p040_a0' depends on axioms: [sorryAx]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumV1IsolatedFrozen.lean:1700:71: error: Tactic `rfl` failed: The left-hand side
+  s ∪ t
+is not definitionally equal to the right-hand side
+  x
+
+x : ℕ
+s t : Set ℕ
+h : x ∈ s
+⊢ x ∈ s ∪ t
+'AxiomLeanCurriculumV1.practice_p040_a1' depends on axioms: [propext, sorryAx]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumV1IsolatedFrozen.lean:1706:68: error: unsolved goals
+x : ℕ
+s t : Set ℕ
+h : x ∈ s
+⊢ x ∈ s ∨ x ∈ t
+'AxiomLeanCurriculumV1.practice_p040_a2' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumV1IsolatedFrozen.lean:1712:79: error: omega could not prove the goal:
+No usable constraints found. You may need to unfold definitions so `omega` can see linear arithmetic facts about `Nat` and `Int`, which may also involve multiplication, division, and modular remainder by constants.
+'AxiomLeanCurriculumV1.practice_p040_a3' depends on axioms: [sorryAx]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumV1IsolatedFrozen.lean:1718:71: error: Expected type must not contain free variables
+  x ∈ s ∪ t
+
+Hint: Use the `+revert` option to automatically clean up and revert free variables
+'AxiomLeanCurriculumV1.practice_p040_a4' depends on axioms: [propext]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumV1IsolatedFrozen.lean:1724:81: error: No goals to be solved
+'AxiomLeanCurriculumV1.practice_p040_a5' does not depend on any axioms
+Try this:
+  [apply] exact Set.mem_union_left t h
+'AxiomLeanCurriculumV1.practice_p040_a6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomLeanCurriculumV1.practice_p041_a0' does not depend on any axioms
+'AxiomLeanCurriculumV1.practice_p041_a1' depends on axioms: [propext]
+'AxiomLeanCurriculumV1.practice_p041_a2' depends on axioms: [sorryAx]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumV1IsolatedFrozen.lean:1754:67: error: omega could not prove the goal:
+No usable constraints found. You may need to unfold definitions so `omega` can see linear arithmetic facts about `Nat` and `Int`, which may also involve multiplication, division, and modular remainder by constants.
+'AxiomLeanCurriculumV1.practice_p041_a3' depends on axioms: [sorryAx]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumV1IsolatedFrozen.lean:1760:59: error: Expected type must not contain free variables
+  x ∈ {x}
+
+Hint: Use the `+revert` option to automatically clean up and revert free variables
+'AxiomLeanCurriculumV1.practice_p041_a4' depends on axioms: [propext]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumV1IsolatedFrozen.lean:1766:69: error: No goals to be solved
+'AxiomLeanCurriculumV1.practice_p041_a5' does not depend on any axioms
+Try this:
+  [apply] exact Set.mem_singleton x
+'AxiomLeanCurriculumV1.practice_p041_a6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomLeanCurriculumV1.practice_p042_a0' depends on axioms: [sorryAx]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumV1IsolatedFrozen.lean:1784:76: error: Tactic `rfl` failed: The left-hand side
+  f
+is not definitionally equal to the right-hand side
+  g
+
+f g : ℕ → ℕ
+h : ∀ (x : ℕ), f x = g x
+⊢ f = g
+'AxiomLeanCurriculumV1.practice_p042_a1' depends on axioms: [sorryAx]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumV1IsolatedFrozen.lean:1790:76: error: `simp` made no progress
+'AxiomLeanCurriculumV1.practice_p042_a2' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumV1IsolatedFrozen.lean:1796:84: error: omega could not prove the goal:
+No usable constraints found. You may need to unfold definitions so `omega` can see linear arithmetic facts about `Nat` and `Int`, which may also involve multiplication, division, and modular remainder by constants.
+'AxiomLeanCurriculumV1.practice_p042_a3' depends on axioms: [sorryAx]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumV1IsolatedFrozen.lean:1802:76: error: Expected type must not contain free variables
+  f = g
+
+Hint: Use the `+revert` option to automatically clean up and revert free variables
+'AxiomLeanCurriculumV1.practice_p042_a4' depends on axioms: [sorryAx]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumV1IsolatedFrozen.lean:1808:76: error: simp_all made no progress
+'AxiomLeanCurriculumV1.practice_p042_a5' depends on axioms: [propext, Quot.sound]
+Try this:
+  [apply] exact (Set.eqOn_univ f g).mp fun ⦃x⦄ a => h x
+'AxiomLeanCurriculumV1.practice_p042_a6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomLeanCurriculumV1.practice_p043_a0' does not depend on any axioms
+'AxiomLeanCurriculumV1.practice_p043_a1' depends on axioms: [propext]
+'AxiomLeanCurriculumV1.practice_p043_a2' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumV1IsolatedFrozen.lean:1838:76: error: omega could not prove the goal:
+No usable constraints found. You may need to unfold definitions so `omega` can see linear arithmetic facts about `Nat` and `Int`, which may also involve multiplication, division, and modular remainder by constants.
+'AxiomLeanCurriculumV1.practice_p043_a3' depends on axioms: [sorryAx]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumV1IsolatedFrozen.lean:1844:68: error: Expected type must not contain free variables
+  (fun x => f x) = f
+
+Hint: Use the `+revert` option to automatically clean up and revert free variables
+'AxiomLeanCurriculumV1.practice_p043_a4' depends on axioms: [propext]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumV1IsolatedFrozen.lean:1850:78: error: No goals to be solved
+'AxiomLeanCurriculumV1.practice_p043_a5' depends on axioms: [propext, Quot.sound]
+Try this:
+  [apply] exact List.map_inj.mp rfl
+'AxiomLeanCurriculumV1.practice_p043_a6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomLeanCurriculumV1.practice_p044_a0' does not depend on any axioms
+'AxiomLeanCurriculumV1.practice_p044_a1' depends on axioms: [propext]
+'AxiomLeanCurriculumV1.practice_p044_a2' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumV1IsolatedFrozen.lean:1880:81: error: omega could not prove the goal:
+No usable constraints found. You may need to unfold definitions so `omega` can see linear arithmetic facts about `Nat` and `Int`, which may also involve multiplication, division, and modular remainder by constants.
+'AxiomLeanCurriculumV1.practice_p044_a3' depends on axioms: [sorryAx]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumV1IsolatedFrozen.lean:1886:73: error: Expected type must not contain free variables
+  (fun x => f (id x)) = f
+
+Hint: Use the `+revert` option to automatically clean up and revert free variables
+'AxiomLeanCurriculumV1.practice_p044_a4' depends on axioms: [propext]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumV1IsolatedFrozen.lean:1892:83: error: No goals to be solved
+'AxiomLeanCurriculumV1.practice_p044_a5' depends on axioms: [propext, Quot.sound]
+Try this:
+  [apply] exact List.map_inj.mp rfl
+'AxiomLeanCurriculumV1.practice_p044_a6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomLeanCurriculumV1.practice_p045_a0' depends on axioms: [sorryAx]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumV1IsolatedFrozen.lean:1910:65: error: Tactic `rfl` failed: The left-hand side
+  a * (b + c)
+is not definitionally equal to the right-hand side
+  a * b + a * c
+
+a b c : ℤ
+⊢ a * (b + c) = a * b + a * c
+'AxiomLeanCurriculumV1.practice_p045_a1' depends on axioms: [sorryAx]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumV1IsolatedFrozen.lean:1916:65: error: `simp` made no progress
+'AxiomLeanCurriculumV1.practice_p045_a2' depends on axioms: [sorryAx]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumV1IsolatedFrozen.lean:1922:73: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  d + e - f ≥ 1
+where
+ d := a * b
+ e := a * c
+ f := a * (b + c)
+'AxiomLeanCurriculumV1.practice_p045_a3' depends on axioms: [sorryAx]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumV1IsolatedFrozen.lean:1928:65: error: Expected type must not contain free variables
+  a * (b + c) = a * b + a * c
+
+Hint: Use the `+revert` option to automatically clean up and revert free variables
+'AxiomLeanCurriculumV1.practice_p045_a4' depends on axioms: [sorryAx]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumV1IsolatedFrozen.lean:1934:65: error: simp_all made no progress
+'AxiomLeanCurriculumV1.practice_p045_a5' depends on axioms: [propext]
+Try this:
+  [apply] exact Int.mul_add a b c
+'AxiomLeanCurriculumV1.practice_p045_a6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomLeanCurriculumV1.practice_p046_a0' depends on axioms: [propext, sorryAx]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumV1IsolatedFrozen.lean:1952:69: error: Tactic `rfl` failed: The left-hand side
+  (a + b) ^ 2
+is not definitionally equal to the right-hand side
+  a ^ 2 + 2 * a * b + b ^ 2
+
+a b : ℤ
+⊢ (a + b) ^ 2 = a ^ 2 + 2 * a * b + b ^ 2
+'AxiomLeanCurriculumV1.practice_p046_a1' depends on axioms: [propext, sorryAx]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumV1IsolatedFrozen.lean:1958:69: error: `simp` made no progress
+'AxiomLeanCurriculumV1.practice_p046_a2' depends on axioms: [propext, sorryAx]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumV1IsolatedFrozen.lean:1964:77: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  c + d + e - f ≥ 1
+where
+ c := a ^ 2
+ d := 2 * a * b
+ e := b ^ 2
+ f := (a + b) ^ 2
+'AxiomLeanCurriculumV1.practice_p046_a3' depends on axioms: [propext, sorryAx]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumV1IsolatedFrozen.lean:1970:69: error: Expected type must not contain free variables
+  (a + b) ^ 2 = a ^ 2 + 2 * a * b + b ^ 2
+
+Hint: Use the `+revert` option to automatically clean up and revert free variables
+'AxiomLeanCurriculumV1.practice_p046_a4' depends on axioms: [propext, sorryAx]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumV1IsolatedFrozen.lean:1976:69: error: simp_all made no progress
+'AxiomLeanCurriculumV1.practice_p046_a5' depends on axioms: [propext]
+Try this:
+  [apply] exact add_pow_two a b
+'AxiomLeanCurriculumV1.practice_p046_a6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomLeanCurriculumV1.practice_p047_a0' depends on axioms: [sorryAx]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumV1IsolatedFrozen.lean:1994:55: error: Tactic `rfl` failed: The left-hand side
+  a * b
+is not definitionally equal to the right-hand side
+  b * a
+
+a b : ℕ
+⊢ a * b = b * a
+'AxiomLeanCurriculumV1.practice_p047_a1' depends on axioms: [sorryAx]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumV1IsolatedFrozen.lean:2000:55: error: `simp` made no progress
+'AxiomLeanCurriculumV1.practice_p047_a2' depends on axioms: [sorryAx]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumV1IsolatedFrozen.lean:2006:63: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  d ≥ 0
+  c ≥ 0
+  c - d ≥ 1
+where
+ c := ↑b * ↑a
+ d := ↑a * ↑b
+'AxiomLeanCurriculumV1.practice_p047_a3' depends on axioms: [sorryAx]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumV1IsolatedFrozen.lean:2012:55: error: Expected type must not contain free variables
+  a * b = b * a
+
+Hint: Use the `+revert` option to automatically clean up and revert free variables
+'AxiomLeanCurriculumV1.practice_p047_a4' depends on axioms: [sorryAx]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumV1IsolatedFrozen.lean:2018:55: error: simp_all made no progress
+'AxiomLeanCurriculumV1.practice_p047_a5' does not depend on any axioms
+Try this:
+  [apply] exact Nat.mul_comm a b
+'AxiomLeanCurriculumV1.practice_p047_a6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomLeanCurriculumV1.practice_p048_a0' depends on axioms: [sorryAx]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumV1IsolatedFrozen.lean:2036:48: error: Tactic `rfl` failed: Expected the goal to be a binary relation
+
+Hint: Reflexivity tactics can only be used on goals of the form `x ~ x` or `R x x`
+
+p : Prop
+⊢ p
+'AxiomLeanCurriculumV1.practice_p048_a1' depends on axioms: [sorryAx]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumV1IsolatedFrozen.lean:2042:48: error: `simp` made no progress
+'AxiomLeanCurriculumV1.practice_p048_a2' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumV1IsolatedFrozen.lean:2048:56: error: omega could not prove the goal:
+No usable constraints found. You may need to unfold definitions so `omega` can see linear arithmetic facts about `Nat` and `Int`, which may also involve multiplication, division, and modular remainder by constants.
+'AxiomLeanCurriculumV1.practice_p048_a3' depends on axioms: [sorryAx]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumV1IsolatedFrozen.lean:2054:48: error: Expected type must not contain free variables
+  p
+
+Hint: Use the `+revert` option to automatically clean up and revert free variables
+'AxiomLeanCurriculumV1.practice_p048_a4' depends on axioms: [sorryAx]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumV1IsolatedFrozen.lean:2060:48: error: simp_all made no progress
+'AxiomLeanCurriculumV1.practice_p048_a5' depends on axioms: [sorryAx]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumV1IsolatedFrozen.lean:2066:48: error: `exact?` could not close the goal. Try `apply?` to see partial suggestions.
+'AxiomLeanCurriculumV1.practice_p048_a6' depends on axioms: [sorryAx]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumV1IsolatedFrozen.lean:2072:48: error: `grind` has failed, use `+verbose` to obtain diagnostic information
+'AxiomLeanCurriculumV1.practice_p049_a0' depends on axioms: [sorryAx]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumV1IsolatedFrozen.lean:2078:51: error: Tactic `rfl` failed: The left-hand side
+  a
+is not definitionally equal to the right-hand side
+  b
+
+a b : ℕ
+⊢ a = b
+'AxiomLeanCurriculumV1.practice_p049_a1' depends on axioms: [sorryAx]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumV1IsolatedFrozen.lean:2084:51: error: `simp` made no progress
+'AxiomLeanCurriculumV1.practice_p049_a2' depends on axioms: [sorryAx]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumV1IsolatedFrozen.lean:2090:59: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  d ≥ 0
+  c ≥ 0
+  c - d ≥ 1
+where
+ c := ↑b
+ d := ↑a
+'AxiomLeanCurriculumV1.practice_p049_a3' depends on axioms: [sorryAx]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumV1IsolatedFrozen.lean:2096:51: error: Expected type must not contain free variables
+  a = b
+
+Hint: Use the `+revert` option to automatically clean up and revert free variables
+'AxiomLeanCurriculumV1.practice_p049_a4' depends on axioms: [sorryAx]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumV1IsolatedFrozen.lean:2102:51: error: simp_all made no progress
+'AxiomLeanCurriculumV1.practice_p049_a5' depends on axioms: [sorryAx]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumV1IsolatedFrozen.lean:2108:51: error: `exact?` could not close the goal. Try `apply?` to see partial suggestions.
+'AxiomLeanCurriculumV1.practice_p049_a6' depends on axioms: [sorryAx]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumV1IsolatedFrozen.lean:2114:51: error: `grind` has failed, use `+verbose` to obtain diagnostic information
+'AxiomLeanCurriculumV1.practice_p050_a0' depends on axioms: [sorryAx]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumV1IsolatedFrozen.lean:2120:57: error: Tactic `rfl` failed: The left-hand side
+  f
+is not definitionally equal to the right-hand side
+  g
+
+f g : ℕ → ℕ
+⊢ f = g
+'AxiomLeanCurriculumV1.practice_p050_a1' depends on axioms: [sorryAx]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumV1IsolatedFrozen.lean:2126:57: error: `simp` made no progress
+'AxiomLeanCurriculumV1.practice_p050_a2' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumV1IsolatedFrozen.lean:2132:65: error: omega could not prove the goal:
+No usable constraints found. You may need to unfold definitions so `omega` can see linear arithmetic facts about `Nat` and `Int`, which may also involve multiplication, division, and modular remainder by constants.
+'AxiomLeanCurriculumV1.practice_p050_a3' depends on axioms: [sorryAx]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumV1IsolatedFrozen.lean:2138:57: error: Expected type must not contain free variables
+  f = g
+
+Hint: Use the `+revert` option to automatically clean up and revert free variables
+'AxiomLeanCurriculumV1.practice_p050_a4' depends on axioms: [sorryAx]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumV1IsolatedFrozen.lean:2144:57: error: simp_all made no progress
+'AxiomLeanCurriculumV1.practice_p050_a5' depends on axioms: [sorryAx]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumV1IsolatedFrozen.lean:2150:57: error: `exact?` could not close the goal. Try `apply?` to see partial suggestions.
+'AxiomLeanCurriculumV1.practice_p050_a6' depends on axioms: [sorryAx]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumV1IsolatedFrozen.lean:2156:57: error: `grind` has failed, use `+verbose` to obtain diagnostic information
+'AxiomLeanCurriculumV1.practice_p051_a0' depends on axioms: [sorryAx]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumV1IsolatedFrozen.lean:2162:51: error: Tactic `rfl` failed: The left-hand side
+  a + 1
+is not definitionally equal to the right-hand side
+  a
+
+a : ℕ
+⊢ a + 1 = a
+'AxiomLeanCurriculumV1.practice_p051_a1' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumV1IsolatedFrozen.lean:2168:48: error: unsolved goals
+a : ℕ
+⊢ False
+'AxiomLeanCurriculumV1.practice_p051_a2' depends on axioms: [sorryAx]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumV1IsolatedFrozen.lean:2174:59: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  b ≥ 0
+where
+ b := ↑a
+'AxiomLeanCurriculumV1.practice_p051_a3' depends on axioms: [sorryAx]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumV1IsolatedFrozen.lean:2180:51: error: Expected type must not contain free variables
+  a + 1 = a
+
+Hint: Use the `+revert` option to automatically clean up and revert free variables
+'AxiomLeanCurriculumV1.practice_p051_a4' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumV1IsolatedFrozen.lean:2186:61: error: omega could not prove the goal:
+No usable constraints found. You may need to unfold definitions so `omega` can see linear arithmetic facts about `Nat` and `Int`, which may also involve multiplication, division, and modular remainder by constants.
+'AxiomLeanCurriculumV1.practice_p051_a5' depends on axioms: [sorryAx]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumV1IsolatedFrozen.lean:2192:51: error: `exact?` could not close the goal. Try `apply?` to see partial suggestions.
+'AxiomLeanCurriculumV1.practice_p051_a6' depends on axioms: [sorryAx]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumV1IsolatedFrozen.lean:2198:51: error: `grind` has failed, use `+verbose` to obtain diagnostic information
+'AxiomLeanCurriculumV1.practice_p052_a0' depends on axioms: [sorryAx]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumV1IsolatedFrozen.lean:2204:61: error: Tactic `rfl` failed: The left-hand side
+  b
+is not definitionally equal to the right-hand side
+  a
+
+a b : ℕ
+h : a < b
+⊢ b < a
+'AxiomLeanCurriculumV1.practice_p052_a1' depends on axioms: [sorryAx]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumV1IsolatedFrozen.lean:2210:61: error: `simp` made no progress
+'AxiomLeanCurriculumV1.practice_p052_a2' depends on axioms: [sorryAx]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumV1IsolatedFrozen.lean:2216:69: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  d ≥ 0
+  c ≥ 0
+  c - d ≥ 1
+where
+ c := ↑b
+ d := ↑a
+'AxiomLeanCurriculumV1.practice_p052_a3' depends on axioms: [sorryAx]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumV1IsolatedFrozen.lean:2222:61: error: Expected type must not contain free variables
+  b < a
+
+Hint: Use the `+revert` option to automatically clean up and revert free variables
+'AxiomLeanCurriculumV1.practice_p052_a4' depends on axioms: [sorryAx]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumV1IsolatedFrozen.lean:2228:61: error: simp_all made no progress
+'AxiomLeanCurriculumV1.practice_p052_a5' depends on axioms: [sorryAx]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumV1IsolatedFrozen.lean:2234:61: error: `exact?` could not close the goal. Try `apply?` to see partial suggestions.
+'AxiomLeanCurriculumV1.practice_p052_a6' depends on axioms: [sorryAx]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumV1IsolatedFrozen.lean:2240:61: error: `grind` has failed, use `+verbose` to obtain diagnostic information
+'AxiomLeanCurriculumV1.practice_p053_a0' depends on axioms: [sorryAx]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumV1IsolatedFrozen.lean:2246:57: error: Tactic `rfl` failed: Expected the goal to be a binary relation
+
+Hint: Reflexivity tactics can only be used on goals of the form `x ~ x` or `R x x`
+
+p q : Prop
+hp : p
+⊢ q
+'AxiomLeanCurriculumV1.practice_p053_a1' depends on axioms: [sorryAx]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumV1IsolatedFrozen.lean:2252:57: error: `simp` made no progress
+'AxiomLeanCurriculumV1.practice_p053_a2' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumV1IsolatedFrozen.lean:2258:65: error: omega could not prove the goal:
+No usable constraints found. You may need to unfold definitions so `omega` can see linear arithmetic facts about `Nat` and `Int`, which may also involve multiplication, division, and modular remainder by constants.
+'AxiomLeanCurriculumV1.practice_p053_a3' depends on axioms: [sorryAx]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumV1IsolatedFrozen.lean:2264:57: error: Expected type must not contain free variables
+  q
+
+Hint: Use the `+revert` option to automatically clean up and revert free variables
+'AxiomLeanCurriculumV1.practice_p053_a4' depends on axioms: [sorryAx]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumV1IsolatedFrozen.lean:2270:57: error: simp_all made no progress
+'AxiomLeanCurriculumV1.practice_p053_a5' depends on axioms: [sorryAx]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumV1IsolatedFrozen.lean:2276:57: error: `exact?` could not close the goal. Try `apply?` to see partial suggestions.
+'AxiomLeanCurriculumV1.practice_p053_a6' depends on axioms: [sorryAx]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/AxiomLeanCurriculumV1IsolatedFrozen.lean:2282:57: error: `grind` has failed, use `+verbose` to obtain diagnostic information
+real 40.85
+user 13.34
+sys 6.20

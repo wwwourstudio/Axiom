@@ -1,0 +1,2770 @@
+{
+  "schema": "axiom.lean.practice.native-matrix.v1",
+  "scope": "Original elementary practice diagnostic, not Yang–Mills and not general Lean coverage.",
+  "toolchain": "Lean4.37.0-rc2 commit97c12b4b3a30da846df0acb6ea9bedffa21428ea / Mathlib 0c200c9b54fe785fbaeea52be8f47c60245788bc",
+  "actions": [
+    "rfl",
+    "simp",
+    "intros; omega",
+    "decide",
+    "simp_all; omega",
+    "exact?",
+    "grind"
+  ],
+  "rows": [
+    {
+      "id": "p000",
+      "family": "nat-linear",
+      "split": "train",
+      "goal": "theorem practice_p000 (a b : Nat) (h : a ≤ b) : a+2 ≤ b+2",
+      "origin": "original elementary practice; not original Yang-Mills mathematics",
+      "tests": [
+        {
+          "action": 0,
+          "label": "rfl",
+          "name": "AxiomLeanCurriculumV1.practice_p000_a0",
+          "line": 6
+        },
+        {
+          "action": 1,
+          "label": "simp",
+          "name": "AxiomLeanCurriculumV1.practice_p000_a1",
+          "line": 9
+        },
+        {
+          "action": 2,
+          "label": "intros; omega",
+          "name": "AxiomLeanCurriculumV1.practice_p000_a2",
+          "line": 12
+        },
+        {
+          "action": 3,
+          "label": "decide",
+          "name": "AxiomLeanCurriculumV1.practice_p000_a3",
+          "line": 15
+        },
+        {
+          "action": 4,
+          "label": "simp_all; omega",
+          "name": "AxiomLeanCurriculumV1.practice_p000_a4",
+          "line": 18
+        },
+        {
+          "action": 5,
+          "label": "exact?",
+          "name": "AxiomLeanCurriculumV1.practice_p000_a5",
+          "line": 21
+        },
+        {
+          "action": 6,
+          "label": "grind",
+          "name": "AxiomLeanCurriculumV1.practice_p000_a6",
+          "line": 24
+        }
+      ]
+    },
+    {
+      "id": "p001",
+      "family": "nat-linear",
+      "split": "train",
+      "goal": "theorem practice_p001 (a b : Nat) (h : a < b) : a+1 ≤ b",
+      "origin": "original elementary practice; not original Yang-Mills mathematics",
+      "tests": [
+        {
+          "action": 0,
+          "label": "rfl",
+          "name": "AxiomLeanCurriculumV1.practice_p001_a0",
+          "line": 27
+        },
+        {
+          "action": 1,
+          "label": "simp",
+          "name": "AxiomLeanCurriculumV1.practice_p001_a1",
+          "line": 30
+        },
+        {
+          "action": 2,
+          "label": "intros; omega",
+          "name": "AxiomLeanCurriculumV1.practice_p001_a2",
+          "line": 33
+        },
+        {
+          "action": 3,
+          "label": "decide",
+          "name": "AxiomLeanCurriculumV1.practice_p001_a3",
+          "line": 36
+        },
+        {
+          "action": 4,
+          "label": "simp_all; omega",
+          "name": "AxiomLeanCurriculumV1.practice_p001_a4",
+          "line": 39
+        },
+        {
+          "action": 5,
+          "label": "exact?",
+          "name": "AxiomLeanCurriculumV1.practice_p001_a5",
+          "line": 42
+        },
+        {
+          "action": 6,
+          "label": "grind",
+          "name": "AxiomLeanCurriculumV1.practice_p001_a6",
+          "line": 45
+        }
+      ]
+    },
+    {
+      "id": "p002",
+      "family": "nat-linear",
+      "split": "train",
+      "goal": "theorem practice_p002 (a b : Nat) (h : a ≥ b+4) : b < a",
+      "origin": "original elementary practice; not original Yang-Mills mathematics",
+      "tests": [
+        {
+          "action": 0,
+          "label": "rfl",
+          "name": "AxiomLeanCurriculumV1.practice_p002_a0",
+          "line": 48
+        },
+        {
+          "action": 1,
+          "label": "simp",
+          "name": "AxiomLeanCurriculumV1.practice_p002_a1",
+          "line": 51
+        },
+        {
+          "action": 2,
+          "label": "intros; omega",
+          "name": "AxiomLeanCurriculumV1.practice_p002_a2",
+          "line": 54
+        },
+        {
+          "action": 3,
+          "label": "decide",
+          "name": "AxiomLeanCurriculumV1.practice_p002_a3",
+          "line": 57
+        },
+        {
+          "action": 4,
+          "label": "simp_all; omega",
+          "name": "AxiomLeanCurriculumV1.practice_p002_a4",
+          "line": 60
+        },
+        {
+          "action": 5,
+          "label": "exact?",
+          "name": "AxiomLeanCurriculumV1.practice_p002_a5",
+          "line": 63
+        },
+        {
+          "action": 6,
+          "label": "grind",
+          "name": "AxiomLeanCurriculumV1.practice_p002_a6",
+          "line": 66
+        }
+      ]
+    },
+    {
+      "id": "p003",
+      "family": "and-intro",
+      "split": "train",
+      "goal": "theorem practice_p003 (p q : Prop) (hp : p) (hq : q) : p ∧ q",
+      "origin": "original elementary practice; not original Yang-Mills mathematics",
+      "tests": [
+        {
+          "action": 0,
+          "label": "rfl",
+          "name": "AxiomLeanCurriculumV1.practice_p003_a0",
+          "line": 69
+        },
+        {
+          "action": 1,
+          "label": "simp",
+          "name": "AxiomLeanCurriculumV1.practice_p003_a1",
+          "line": 72
+        },
+        {
+          "action": 2,
+          "label": "intros; omega",
+          "name": "AxiomLeanCurriculumV1.practice_p003_a2",
+          "line": 75
+        },
+        {
+          "action": 3,
+          "label": "decide",
+          "name": "AxiomLeanCurriculumV1.practice_p003_a3",
+          "line": 78
+        },
+        {
+          "action": 4,
+          "label": "simp_all; omega",
+          "name": "AxiomLeanCurriculumV1.practice_p003_a4",
+          "line": 81
+        },
+        {
+          "action": 5,
+          "label": "exact?",
+          "name": "AxiomLeanCurriculumV1.practice_p003_a5",
+          "line": 84
+        },
+        {
+          "action": 6,
+          "label": "grind",
+          "name": "AxiomLeanCurriculumV1.practice_p003_a6",
+          "line": 87
+        }
+      ]
+    },
+    {
+      "id": "p004",
+      "family": "and-intro",
+      "split": "train",
+      "goal": "theorem practice_p004 (p q r : Prop) (hp:p) (hq:q) (hr:r) : (p∧q)∧r",
+      "origin": "original elementary practice; not original Yang-Mills mathematics",
+      "tests": [
+        {
+          "action": 0,
+          "label": "rfl",
+          "name": "AxiomLeanCurriculumV1.practice_p004_a0",
+          "line": 90
+        },
+        {
+          "action": 1,
+          "label": "simp",
+          "name": "AxiomLeanCurriculumV1.practice_p004_a1",
+          "line": 93
+        },
+        {
+          "action": 2,
+          "label": "intros; omega",
+          "name": "AxiomLeanCurriculumV1.practice_p004_a2",
+          "line": 96
+        },
+        {
+          "action": 3,
+          "label": "decide",
+          "name": "AxiomLeanCurriculumV1.practice_p004_a3",
+          "line": 99
+        },
+        {
+          "action": 4,
+          "label": "simp_all; omega",
+          "name": "AxiomLeanCurriculumV1.practice_p004_a4",
+          "line": 102
+        },
+        {
+          "action": 5,
+          "label": "exact?",
+          "name": "AxiomLeanCurriculumV1.practice_p004_a5",
+          "line": 105
+        },
+        {
+          "action": 6,
+          "label": "grind",
+          "name": "AxiomLeanCurriculumV1.practice_p004_a6",
+          "line": 108
+        }
+      ]
+    },
+    {
+      "id": "p005",
+      "family": "and-intro",
+      "split": "train",
+      "goal": "theorem practice_p005 (p q : Prop) : p → q → p ∧ q",
+      "origin": "original elementary practice; not original Yang-Mills mathematics",
+      "tests": [
+        {
+          "action": 0,
+          "label": "rfl",
+          "name": "AxiomLeanCurriculumV1.practice_p005_a0",
+          "line": 111
+        },
+        {
+          "action": 1,
+          "label": "simp",
+          "name": "AxiomLeanCurriculumV1.practice_p005_a1",
+          "line": 114
+        },
+        {
+          "action": 2,
+          "label": "intros; omega",
+          "name": "AxiomLeanCurriculumV1.practice_p005_a2",
+          "line": 117
+        },
+        {
+          "action": 3,
+          "label": "decide",
+          "name": "AxiomLeanCurriculumV1.practice_p005_a3",
+          "line": 120
+        },
+        {
+          "action": 4,
+          "label": "simp_all; omega",
+          "name": "AxiomLeanCurriculumV1.practice_p005_a4",
+          "line": 123
+        },
+        {
+          "action": 5,
+          "label": "exact?",
+          "name": "AxiomLeanCurriculumV1.practice_p005_a5",
+          "line": 126
+        },
+        {
+          "action": 6,
+          "label": "grind",
+          "name": "AxiomLeanCurriculumV1.practice_p005_a6",
+          "line": 129
+        }
+      ]
+    },
+    {
+      "id": "p006",
+      "family": "boolean-eval",
+      "split": "train",
+      "goal": "theorem practice_p006 : Bool.not false = true",
+      "origin": "original elementary practice; not original Yang-Mills mathematics",
+      "tests": [
+        {
+          "action": 0,
+          "label": "rfl",
+          "name": "AxiomLeanCurriculumV1.practice_p006_a0",
+          "line": 132
+        },
+        {
+          "action": 1,
+          "label": "simp",
+          "name": "AxiomLeanCurriculumV1.practice_p006_a1",
+          "line": 135
+        },
+        {
+          "action": 2,
+          "label": "intros; omega",
+          "name": "AxiomLeanCurriculumV1.practice_p006_a2",
+          "line": 138
+        },
+        {
+          "action": 3,
+          "label": "decide",
+          "name": "AxiomLeanCurriculumV1.practice_p006_a3",
+          "line": 141
+        },
+        {
+          "action": 4,
+          "label": "simp_all; omega",
+          "name": "AxiomLeanCurriculumV1.practice_p006_a4",
+          "line": 144
+        },
+        {
+          "action": 5,
+          "label": "exact?",
+          "name": "AxiomLeanCurriculumV1.practice_p006_a5",
+          "line": 147
+        },
+        {
+          "action": 6,
+          "label": "grind",
+          "name": "AxiomLeanCurriculumV1.practice_p006_a6",
+          "line": 150
+        }
+      ]
+    },
+    {
+      "id": "p007",
+      "family": "boolean-eval",
+      "split": "train",
+      "goal": "theorem practice_p007 : (true && false) = false",
+      "origin": "original elementary practice; not original Yang-Mills mathematics",
+      "tests": [
+        {
+          "action": 0,
+          "label": "rfl",
+          "name": "AxiomLeanCurriculumV1.practice_p007_a0",
+          "line": 153
+        },
+        {
+          "action": 1,
+          "label": "simp",
+          "name": "AxiomLeanCurriculumV1.practice_p007_a1",
+          "line": 156
+        },
+        {
+          "action": 2,
+          "label": "intros; omega",
+          "name": "AxiomLeanCurriculumV1.practice_p007_a2",
+          "line": 159
+        },
+        {
+          "action": 3,
+          "label": "decide",
+          "name": "AxiomLeanCurriculumV1.practice_p007_a3",
+          "line": 162
+        },
+        {
+          "action": 4,
+          "label": "simp_all; omega",
+          "name": "AxiomLeanCurriculumV1.practice_p007_a4",
+          "line": 165
+        },
+        {
+          "action": 5,
+          "label": "exact?",
+          "name": "AxiomLeanCurriculumV1.practice_p007_a5",
+          "line": 168
+        },
+        {
+          "action": 6,
+          "label": "grind",
+          "name": "AxiomLeanCurriculumV1.practice_p007_a6",
+          "line": 171
+        }
+      ]
+    },
+    {
+      "id": "p008",
+      "family": "boolean-eval",
+      "split": "train",
+      "goal": "theorem practice_p008 : (false || true) = true",
+      "origin": "original elementary practice; not original Yang-Mills mathematics",
+      "tests": [
+        {
+          "action": 0,
+          "label": "rfl",
+          "name": "AxiomLeanCurriculumV1.practice_p008_a0",
+          "line": 174
+        },
+        {
+          "action": 1,
+          "label": "simp",
+          "name": "AxiomLeanCurriculumV1.practice_p008_a1",
+          "line": 177
+        },
+        {
+          "action": 2,
+          "label": "intros; omega",
+          "name": "AxiomLeanCurriculumV1.practice_p008_a2",
+          "line": 180
+        },
+        {
+          "action": 3,
+          "label": "decide",
+          "name": "AxiomLeanCurriculumV1.practice_p008_a3",
+          "line": 183
+        },
+        {
+          "action": 4,
+          "label": "simp_all; omega",
+          "name": "AxiomLeanCurriculumV1.practice_p008_a4",
+          "line": 186
+        },
+        {
+          "action": 5,
+          "label": "exact?",
+          "name": "AxiomLeanCurriculumV1.practice_p008_a5",
+          "line": 189
+        },
+        {
+          "action": 6,
+          "label": "grind",
+          "name": "AxiomLeanCurriculumV1.practice_p008_a6",
+          "line": 192
+        }
+      ]
+    },
+    {
+      "id": "p009",
+      "family": "list-empty",
+      "split": "train",
+      "goal": "theorem practice_p009 (xs : List Nat) : [] ++ xs = xs",
+      "origin": "original elementary practice; not original Yang-Mills mathematics",
+      "tests": [
+        {
+          "action": 0,
+          "label": "rfl",
+          "name": "AxiomLeanCurriculumV1.practice_p009_a0",
+          "line": 195
+        },
+        {
+          "action": 1,
+          "label": "simp",
+          "name": "AxiomLeanCurriculumV1.practice_p009_a1",
+          "line": 198
+        },
+        {
+          "action": 2,
+          "label": "intros; omega",
+          "name": "AxiomLeanCurriculumV1.practice_p009_a2",
+          "line": 201
+        },
+        {
+          "action": 3,
+          "label": "decide",
+          "name": "AxiomLeanCurriculumV1.practice_p009_a3",
+          "line": 204
+        },
+        {
+          "action": 4,
+          "label": "simp_all; omega",
+          "name": "AxiomLeanCurriculumV1.practice_p009_a4",
+          "line": 207
+        },
+        {
+          "action": 5,
+          "label": "exact?",
+          "name": "AxiomLeanCurriculumV1.practice_p009_a5",
+          "line": 210
+        },
+        {
+          "action": 6,
+          "label": "grind",
+          "name": "AxiomLeanCurriculumV1.practice_p009_a6",
+          "line": 213
+        }
+      ]
+    },
+    {
+      "id": "p010",
+      "family": "list-empty",
+      "split": "train",
+      "goal": "theorem practice_p010 (xs : List Nat) : xs ++ [] = xs",
+      "origin": "original elementary practice; not original Yang-Mills mathematics",
+      "tests": [
+        {
+          "action": 0,
+          "label": "rfl",
+          "name": "AxiomLeanCurriculumV1.practice_p010_a0",
+          "line": 216
+        },
+        {
+          "action": 1,
+          "label": "simp",
+          "name": "AxiomLeanCurriculumV1.practice_p010_a1",
+          "line": 219
+        },
+        {
+          "action": 2,
+          "label": "intros; omega",
+          "name": "AxiomLeanCurriculumV1.practice_p010_a2",
+          "line": 222
+        },
+        {
+          "action": 3,
+          "label": "decide",
+          "name": "AxiomLeanCurriculumV1.practice_p010_a3",
+          "line": 225
+        },
+        {
+          "action": 4,
+          "label": "simp_all; omega",
+          "name": "AxiomLeanCurriculumV1.practice_p010_a4",
+          "line": 228
+        },
+        {
+          "action": 5,
+          "label": "exact?",
+          "name": "AxiomLeanCurriculumV1.practice_p010_a5",
+          "line": 231
+        },
+        {
+          "action": 6,
+          "label": "grind",
+          "name": "AxiomLeanCurriculumV1.practice_p010_a6",
+          "line": 234
+        }
+      ]
+    },
+    {
+      "id": "p011",
+      "family": "list-empty",
+      "split": "train",
+      "goal": "theorem practice_p011 (x : Nat) (xs : List Nat) : (x :: xs).length = xs.length + 1",
+      "origin": "original elementary practice; not original Yang-Mills mathematics",
+      "tests": [
+        {
+          "action": 0,
+          "label": "rfl",
+          "name": "AxiomLeanCurriculumV1.practice_p011_a0",
+          "line": 237
+        },
+        {
+          "action": 1,
+          "label": "simp",
+          "name": "AxiomLeanCurriculumV1.practice_p011_a1",
+          "line": 240
+        },
+        {
+          "action": 2,
+          "label": "intros; omega",
+          "name": "AxiomLeanCurriculumV1.practice_p011_a2",
+          "line": 243
+        },
+        {
+          "action": 3,
+          "label": "decide",
+          "name": "AxiomLeanCurriculumV1.practice_p011_a3",
+          "line": 246
+        },
+        {
+          "action": 4,
+          "label": "simp_all; omega",
+          "name": "AxiomLeanCurriculumV1.practice_p011_a4",
+          "line": 249
+        },
+        {
+          "action": 5,
+          "label": "exact?",
+          "name": "AxiomLeanCurriculumV1.practice_p011_a5",
+          "line": 252
+        },
+        {
+          "action": 6,
+          "label": "grind",
+          "name": "AxiomLeanCurriculumV1.practice_p011_a6",
+          "line": 255
+        }
+      ]
+    },
+    {
+      "id": "p012",
+      "family": "option-map",
+      "split": "train",
+      "goal": "theorem practice_p012 (f : Nat → Nat) : Option.map f none = none",
+      "origin": "original elementary practice; not original Yang-Mills mathematics",
+      "tests": [
+        {
+          "action": 0,
+          "label": "rfl",
+          "name": "AxiomLeanCurriculumV1.practice_p012_a0",
+          "line": 258
+        },
+        {
+          "action": 1,
+          "label": "simp",
+          "name": "AxiomLeanCurriculumV1.practice_p012_a1",
+          "line": 261
+        },
+        {
+          "action": 2,
+          "label": "intros; omega",
+          "name": "AxiomLeanCurriculumV1.practice_p012_a2",
+          "line": 264
+        },
+        {
+          "action": 3,
+          "label": "decide",
+          "name": "AxiomLeanCurriculumV1.practice_p012_a3",
+          "line": 267
+        },
+        {
+          "action": 4,
+          "label": "simp_all; omega",
+          "name": "AxiomLeanCurriculumV1.practice_p012_a4",
+          "line": 270
+        },
+        {
+          "action": 5,
+          "label": "exact?",
+          "name": "AxiomLeanCurriculumV1.practice_p012_a5",
+          "line": 273
+        },
+        {
+          "action": 6,
+          "label": "grind",
+          "name": "AxiomLeanCurriculumV1.practice_p012_a6",
+          "line": 276
+        }
+      ]
+    },
+    {
+      "id": "p013",
+      "family": "option-map",
+      "split": "train",
+      "goal": "theorem practice_p013 (x : Nat) : Option.getD (some x) 0 = x",
+      "origin": "original elementary practice; not original Yang-Mills mathematics",
+      "tests": [
+        {
+          "action": 0,
+          "label": "rfl",
+          "name": "AxiomLeanCurriculumV1.practice_p013_a0",
+          "line": 279
+        },
+        {
+          "action": 1,
+          "label": "simp",
+          "name": "AxiomLeanCurriculumV1.practice_p013_a1",
+          "line": 282
+        },
+        {
+          "action": 2,
+          "label": "intros; omega",
+          "name": "AxiomLeanCurriculumV1.practice_p013_a2",
+          "line": 285
+        },
+        {
+          "action": 3,
+          "label": "decide",
+          "name": "AxiomLeanCurriculumV1.practice_p013_a3",
+          "line": 288
+        },
+        {
+          "action": 4,
+          "label": "simp_all; omega",
+          "name": "AxiomLeanCurriculumV1.practice_p013_a4",
+          "line": 291
+        },
+        {
+          "action": 5,
+          "label": "exact?",
+          "name": "AxiomLeanCurriculumV1.practice_p013_a5",
+          "line": 294
+        },
+        {
+          "action": 6,
+          "label": "grind",
+          "name": "AxiomLeanCurriculumV1.practice_p013_a6",
+          "line": 297
+        }
+      ]
+    },
+    {
+      "id": "p014",
+      "family": "option-map",
+      "split": "train",
+      "goal": "theorem practice_p014 (f : Nat → Nat) (x : Nat) : Option.map f (some x) = some (f x)",
+      "origin": "original elementary practice; not original Yang-Mills mathematics",
+      "tests": [
+        {
+          "action": 0,
+          "label": "rfl",
+          "name": "AxiomLeanCurriculumV1.practice_p014_a0",
+          "line": 300
+        },
+        {
+          "action": 1,
+          "label": "simp",
+          "name": "AxiomLeanCurriculumV1.practice_p014_a1",
+          "line": 303
+        },
+        {
+          "action": 2,
+          "label": "intros; omega",
+          "name": "AxiomLeanCurriculumV1.practice_p014_a2",
+          "line": 306
+        },
+        {
+          "action": 3,
+          "label": "decide",
+          "name": "AxiomLeanCurriculumV1.practice_p014_a3",
+          "line": 309
+        },
+        {
+          "action": 4,
+          "label": "simp_all; omega",
+          "name": "AxiomLeanCurriculumV1.practice_p014_a4",
+          "line": 312
+        },
+        {
+          "action": 5,
+          "label": "exact?",
+          "name": "AxiomLeanCurriculumV1.practice_p014_a5",
+          "line": 315
+        },
+        {
+          "action": 6,
+          "label": "grind",
+          "name": "AxiomLeanCurriculumV1.practice_p014_a6",
+          "line": 318
+        }
+      ]
+    },
+    {
+      "id": "p015",
+      "family": "equality-rewrite",
+      "split": "train",
+      "goal": "theorem practice_p015 (a b c : Nat) (h : a = b) : a+c = b+c",
+      "origin": "original elementary practice; not original Yang-Mills mathematics",
+      "tests": [
+        {
+          "action": 0,
+          "label": "rfl",
+          "name": "AxiomLeanCurriculumV1.practice_p015_a0",
+          "line": 321
+        },
+        {
+          "action": 1,
+          "label": "simp",
+          "name": "AxiomLeanCurriculumV1.practice_p015_a1",
+          "line": 324
+        },
+        {
+          "action": 2,
+          "label": "intros; omega",
+          "name": "AxiomLeanCurriculumV1.practice_p015_a2",
+          "line": 327
+        },
+        {
+          "action": 3,
+          "label": "decide",
+          "name": "AxiomLeanCurriculumV1.practice_p015_a3",
+          "line": 330
+        },
+        {
+          "action": 4,
+          "label": "simp_all; omega",
+          "name": "AxiomLeanCurriculumV1.practice_p015_a4",
+          "line": 333
+        },
+        {
+          "action": 5,
+          "label": "exact?",
+          "name": "AxiomLeanCurriculumV1.practice_p015_a5",
+          "line": 336
+        },
+        {
+          "action": 6,
+          "label": "grind",
+          "name": "AxiomLeanCurriculumV1.practice_p015_a6",
+          "line": 339
+        }
+      ]
+    },
+    {
+      "id": "p016",
+      "family": "equality-rewrite",
+      "split": "train",
+      "goal": "theorem practice_p016 (a b c : Nat) (h₁ : a=b) (h₂ : b=c) : a=c",
+      "origin": "original elementary practice; not original Yang-Mills mathematics",
+      "tests": [
+        {
+          "action": 0,
+          "label": "rfl",
+          "name": "AxiomLeanCurriculumV1.practice_p016_a0",
+          "line": 342
+        },
+        {
+          "action": 1,
+          "label": "simp",
+          "name": "AxiomLeanCurriculumV1.practice_p016_a1",
+          "line": 345
+        },
+        {
+          "action": 2,
+          "label": "intros; omega",
+          "name": "AxiomLeanCurriculumV1.practice_p016_a2",
+          "line": 348
+        },
+        {
+          "action": 3,
+          "label": "decide",
+          "name": "AxiomLeanCurriculumV1.practice_p016_a3",
+          "line": 351
+        },
+        {
+          "action": 4,
+          "label": "simp_all; omega",
+          "name": "AxiomLeanCurriculumV1.practice_p016_a4",
+          "line": 354
+        },
+        {
+          "action": 5,
+          "label": "exact?",
+          "name": "AxiomLeanCurriculumV1.practice_p016_a5",
+          "line": 357
+        },
+        {
+          "action": 6,
+          "label": "grind",
+          "name": "AxiomLeanCurriculumV1.practice_p016_a6",
+          "line": 360
+        }
+      ]
+    },
+    {
+      "id": "p017",
+      "family": "equality-rewrite",
+      "split": "train",
+      "goal": "theorem practice_p017 (f : Nat → Nat) (x y : Nat) (h : x=y) : f x = f y",
+      "origin": "original elementary practice; not original Yang-Mills mathematics",
+      "tests": [
+        {
+          "action": 0,
+          "label": "rfl",
+          "name": "AxiomLeanCurriculumV1.practice_p017_a0",
+          "line": 363
+        },
+        {
+          "action": 1,
+          "label": "simp",
+          "name": "AxiomLeanCurriculumV1.practice_p017_a1",
+          "line": 366
+        },
+        {
+          "action": 2,
+          "label": "intros; omega",
+          "name": "AxiomLeanCurriculumV1.practice_p017_a2",
+          "line": 369
+        },
+        {
+          "action": 3,
+          "label": "decide",
+          "name": "AxiomLeanCurriculumV1.practice_p017_a3",
+          "line": 372
+        },
+        {
+          "action": 4,
+          "label": "simp_all; omega",
+          "name": "AxiomLeanCurriculumV1.practice_p017_a4",
+          "line": 375
+        },
+        {
+          "action": 5,
+          "label": "exact?",
+          "name": "AxiomLeanCurriculumV1.practice_p017_a5",
+          "line": 378
+        },
+        {
+          "action": 6,
+          "label": "grind",
+          "name": "AxiomLeanCurriculumV1.practice_p017_a6",
+          "line": 381
+        }
+      ]
+    },
+    {
+      "id": "p018",
+      "family": "int-bound",
+      "split": "train",
+      "goal": "theorem practice_p018 (a b : Int) (h : a+5 ≤ b) : a < b",
+      "origin": "original elementary practice; not original Yang-Mills mathematics",
+      "tests": [
+        {
+          "action": 0,
+          "label": "rfl",
+          "name": "AxiomLeanCurriculumV1.practice_p018_a0",
+          "line": 384
+        },
+        {
+          "action": 1,
+          "label": "simp",
+          "name": "AxiomLeanCurriculumV1.practice_p018_a1",
+          "line": 387
+        },
+        {
+          "action": 2,
+          "label": "intros; omega",
+          "name": "AxiomLeanCurriculumV1.practice_p018_a2",
+          "line": 390
+        },
+        {
+          "action": 3,
+          "label": "decide",
+          "name": "AxiomLeanCurriculumV1.practice_p018_a3",
+          "line": 393
+        },
+        {
+          "action": 4,
+          "label": "simp_all; omega",
+          "name": "AxiomLeanCurriculumV1.practice_p018_a4",
+          "line": 396
+        },
+        {
+          "action": 5,
+          "label": "exact?",
+          "name": "AxiomLeanCurriculumV1.practice_p018_a5",
+          "line": 399
+        },
+        {
+          "action": 6,
+          "label": "grind",
+          "name": "AxiomLeanCurriculumV1.practice_p018_a6",
+          "line": 402
+        }
+      ]
+    },
+    {
+      "id": "p019",
+      "family": "int-bound",
+      "split": "train",
+      "goal": "theorem practice_p019 (a b : Int) (h : a≤b) : -b≤-a",
+      "origin": "original elementary practice; not original Yang-Mills mathematics",
+      "tests": [
+        {
+          "action": 0,
+          "label": "rfl",
+          "name": "AxiomLeanCurriculumV1.practice_p019_a0",
+          "line": 405
+        },
+        {
+          "action": 1,
+          "label": "simp",
+          "name": "AxiomLeanCurriculumV1.practice_p019_a1",
+          "line": 408
+        },
+        {
+          "action": 2,
+          "label": "intros; omega",
+          "name": "AxiomLeanCurriculumV1.practice_p019_a2",
+          "line": 411
+        },
+        {
+          "action": 3,
+          "label": "decide",
+          "name": "AxiomLeanCurriculumV1.practice_p019_a3",
+          "line": 414
+        },
+        {
+          "action": 4,
+          "label": "simp_all; omega",
+          "name": "AxiomLeanCurriculumV1.practice_p019_a4",
+          "line": 417
+        },
+        {
+          "action": 5,
+          "label": "exact?",
+          "name": "AxiomLeanCurriculumV1.practice_p019_a5",
+          "line": 420
+        },
+        {
+          "action": 6,
+          "label": "grind",
+          "name": "AxiomLeanCurriculumV1.practice_p019_a6",
+          "line": 423
+        }
+      ]
+    },
+    {
+      "id": "p020",
+      "family": "int-bound",
+      "split": "train",
+      "goal": "theorem practice_p020 (a b : Int) (h₁:a≤b) (h₂:b≤a) : a=b",
+      "origin": "original elementary practice; not original Yang-Mills mathematics",
+      "tests": [
+        {
+          "action": 0,
+          "label": "rfl",
+          "name": "AxiomLeanCurriculumV1.practice_p020_a0",
+          "line": 426
+        },
+        {
+          "action": 1,
+          "label": "simp",
+          "name": "AxiomLeanCurriculumV1.practice_p020_a1",
+          "line": 429
+        },
+        {
+          "action": 2,
+          "label": "intros; omega",
+          "name": "AxiomLeanCurriculumV1.practice_p020_a2",
+          "line": 432
+        },
+        {
+          "action": 3,
+          "label": "decide",
+          "name": "AxiomLeanCurriculumV1.practice_p020_a3",
+          "line": 435
+        },
+        {
+          "action": 4,
+          "label": "simp_all; omega",
+          "name": "AxiomLeanCurriculumV1.practice_p020_a4",
+          "line": 438
+        },
+        {
+          "action": 5,
+          "label": "exact?",
+          "name": "AxiomLeanCurriculumV1.practice_p020_a5",
+          "line": 441
+        },
+        {
+          "action": 6,
+          "label": "grind",
+          "name": "AxiomLeanCurriculumV1.practice_p020_a6",
+          "line": 444
+        }
+      ]
+    },
+    {
+      "id": "p021",
+      "family": "literal-decision",
+      "split": "train",
+      "goal": "theorem practice_p021 : (7:Nat) < 12",
+      "origin": "original elementary practice; not original Yang-Mills mathematics",
+      "tests": [
+        {
+          "action": 0,
+          "label": "rfl",
+          "name": "AxiomLeanCurriculumV1.practice_p021_a0",
+          "line": 447
+        },
+        {
+          "action": 1,
+          "label": "simp",
+          "name": "AxiomLeanCurriculumV1.practice_p021_a1",
+          "line": 450
+        },
+        {
+          "action": 2,
+          "label": "intros; omega",
+          "name": "AxiomLeanCurriculumV1.practice_p021_a2",
+          "line": 453
+        },
+        {
+          "action": 3,
+          "label": "decide",
+          "name": "AxiomLeanCurriculumV1.practice_p021_a3",
+          "line": 456
+        },
+        {
+          "action": 4,
+          "label": "simp_all; omega",
+          "name": "AxiomLeanCurriculumV1.practice_p021_a4",
+          "line": 459
+        },
+        {
+          "action": 5,
+          "label": "exact?",
+          "name": "AxiomLeanCurriculumV1.practice_p021_a5",
+          "line": 462
+        },
+        {
+          "action": 6,
+          "label": "grind",
+          "name": "AxiomLeanCurriculumV1.practice_p021_a6",
+          "line": 465
+        }
+      ]
+    },
+    {
+      "id": "p022",
+      "family": "literal-decision",
+      "split": "train",
+      "goal": "theorem practice_p022 : (3:Int) + 8 = 11",
+      "origin": "original elementary practice; not original Yang-Mills mathematics",
+      "tests": [
+        {
+          "action": 0,
+          "label": "rfl",
+          "name": "AxiomLeanCurriculumV1.practice_p022_a0",
+          "line": 468
+        },
+        {
+          "action": 1,
+          "label": "simp",
+          "name": "AxiomLeanCurriculumV1.practice_p022_a1",
+          "line": 471
+        },
+        {
+          "action": 2,
+          "label": "intros; omega",
+          "name": "AxiomLeanCurriculumV1.practice_p022_a2",
+          "line": 474
+        },
+        {
+          "action": 3,
+          "label": "decide",
+          "name": "AxiomLeanCurriculumV1.practice_p022_a3",
+          "line": 477
+        },
+        {
+          "action": 4,
+          "label": "simp_all; omega",
+          "name": "AxiomLeanCurriculumV1.practice_p022_a4",
+          "line": 480
+        },
+        {
+          "action": 5,
+          "label": "exact?",
+          "name": "AxiomLeanCurriculumV1.practice_p022_a5",
+          "line": 483
+        },
+        {
+          "action": 6,
+          "label": "grind",
+          "name": "AxiomLeanCurriculumV1.practice_p022_a6",
+          "line": 486
+        }
+      ]
+    },
+    {
+      "id": "p023",
+      "family": "literal-decision",
+      "split": "train",
+      "goal": "theorem practice_p023 : (7:Nat) % 3 = 1",
+      "origin": "original elementary practice; not original Yang-Mills mathematics",
+      "tests": [
+        {
+          "action": 0,
+          "label": "rfl",
+          "name": "AxiomLeanCurriculumV1.practice_p023_a0",
+          "line": 489
+        },
+        {
+          "action": 1,
+          "label": "simp",
+          "name": "AxiomLeanCurriculumV1.practice_p023_a1",
+          "line": 492
+        },
+        {
+          "action": 2,
+          "label": "intros; omega",
+          "name": "AxiomLeanCurriculumV1.practice_p023_a2",
+          "line": 495
+        },
+        {
+          "action": 3,
+          "label": "decide",
+          "name": "AxiomLeanCurriculumV1.practice_p023_a3",
+          "line": 498
+        },
+        {
+          "action": 4,
+          "label": "simp_all; omega",
+          "name": "AxiomLeanCurriculumV1.practice_p023_a4",
+          "line": 501
+        },
+        {
+          "action": 5,
+          "label": "exact?",
+          "name": "AxiomLeanCurriculumV1.practice_p023_a5",
+          "line": 504
+        },
+        {
+          "action": 6,
+          "label": "grind",
+          "name": "AxiomLeanCurriculumV1.practice_p023_a6",
+          "line": 507
+        }
+      ]
+    },
+    {
+      "id": "p024",
+      "family": "and-elimination",
+      "split": "dev",
+      "goal": "theorem practice_p024 (p q : Prop) (h:p∧q) : p",
+      "origin": "original elementary practice; not original Yang-Mills mathematics",
+      "tests": [
+        {
+          "action": 0,
+          "label": "rfl",
+          "name": "AxiomLeanCurriculumV1.practice_p024_a0",
+          "line": 510
+        },
+        {
+          "action": 1,
+          "label": "simp",
+          "name": "AxiomLeanCurriculumV1.practice_p024_a1",
+          "line": 513
+        },
+        {
+          "action": 2,
+          "label": "intros; omega",
+          "name": "AxiomLeanCurriculumV1.practice_p024_a2",
+          "line": 516
+        },
+        {
+          "action": 3,
+          "label": "decide",
+          "name": "AxiomLeanCurriculumV1.practice_p024_a3",
+          "line": 519
+        },
+        {
+          "action": 4,
+          "label": "simp_all; omega",
+          "name": "AxiomLeanCurriculumV1.practice_p024_a4",
+          "line": 522
+        },
+        {
+          "action": 5,
+          "label": "exact?",
+          "name": "AxiomLeanCurriculumV1.practice_p024_a5",
+          "line": 525
+        },
+        {
+          "action": 6,
+          "label": "grind",
+          "name": "AxiomLeanCurriculumV1.practice_p024_a6",
+          "line": 528
+        }
+      ]
+    },
+    {
+      "id": "p025",
+      "family": "and-elimination",
+      "split": "dev",
+      "goal": "theorem practice_p025 (p q : Prop) (h:p∧q) : q",
+      "origin": "original elementary practice; not original Yang-Mills mathematics",
+      "tests": [
+        {
+          "action": 0,
+          "label": "rfl",
+          "name": "AxiomLeanCurriculumV1.practice_p025_a0",
+          "line": 531
+        },
+        {
+          "action": 1,
+          "label": "simp",
+          "name": "AxiomLeanCurriculumV1.practice_p025_a1",
+          "line": 534
+        },
+        {
+          "action": 2,
+          "label": "intros; omega",
+          "name": "AxiomLeanCurriculumV1.practice_p025_a2",
+          "line": 537
+        },
+        {
+          "action": 3,
+          "label": "decide",
+          "name": "AxiomLeanCurriculumV1.practice_p025_a3",
+          "line": 540
+        },
+        {
+          "action": 4,
+          "label": "simp_all; omega",
+          "name": "AxiomLeanCurriculumV1.practice_p025_a4",
+          "line": 543
+        },
+        {
+          "action": 5,
+          "label": "exact?",
+          "name": "AxiomLeanCurriculumV1.practice_p025_a5",
+          "line": 546
+        },
+        {
+          "action": 6,
+          "label": "grind",
+          "name": "AxiomLeanCurriculumV1.practice_p025_a6",
+          "line": 549
+        }
+      ]
+    },
+    {
+      "id": "p026",
+      "family": "and-elimination",
+      "split": "dev",
+      "goal": "theorem practice_p026 (p q r : Prop) (h:p∧q∧r) : r",
+      "origin": "original elementary practice; not original Yang-Mills mathematics",
+      "tests": [
+        {
+          "action": 0,
+          "label": "rfl",
+          "name": "AxiomLeanCurriculumV1.practice_p026_a0",
+          "line": 552
+        },
+        {
+          "action": 1,
+          "label": "simp",
+          "name": "AxiomLeanCurriculumV1.practice_p026_a1",
+          "line": 555
+        },
+        {
+          "action": 2,
+          "label": "intros; omega",
+          "name": "AxiomLeanCurriculumV1.practice_p026_a2",
+          "line": 558
+        },
+        {
+          "action": 3,
+          "label": "decide",
+          "name": "AxiomLeanCurriculumV1.practice_p026_a3",
+          "line": 561
+        },
+        {
+          "action": 4,
+          "label": "simp_all; omega",
+          "name": "AxiomLeanCurriculumV1.practice_p026_a4",
+          "line": 564
+        },
+        {
+          "action": 5,
+          "label": "exact?",
+          "name": "AxiomLeanCurriculumV1.practice_p026_a5",
+          "line": 567
+        },
+        {
+          "action": 6,
+          "label": "grind",
+          "name": "AxiomLeanCurriculumV1.practice_p026_a6",
+          "line": 570
+        }
+      ]
+    },
+    {
+      "id": "p027",
+      "family": "nat-subtraction",
+      "split": "dev",
+      "goal": "theorem practice_p027 (a b : Nat) (h : b≤a) : a-b+b=a",
+      "origin": "original elementary practice; not original Yang-Mills mathematics",
+      "tests": [
+        {
+          "action": 0,
+          "label": "rfl",
+          "name": "AxiomLeanCurriculumV1.practice_p027_a0",
+          "line": 573
+        },
+        {
+          "action": 1,
+          "label": "simp",
+          "name": "AxiomLeanCurriculumV1.practice_p027_a1",
+          "line": 576
+        },
+        {
+          "action": 2,
+          "label": "intros; omega",
+          "name": "AxiomLeanCurriculumV1.practice_p027_a2",
+          "line": 579
+        },
+        {
+          "action": 3,
+          "label": "decide",
+          "name": "AxiomLeanCurriculumV1.practice_p027_a3",
+          "line": 582
+        },
+        {
+          "action": 4,
+          "label": "simp_all; omega",
+          "name": "AxiomLeanCurriculumV1.practice_p027_a4",
+          "line": 585
+        },
+        {
+          "action": 5,
+          "label": "exact?",
+          "name": "AxiomLeanCurriculumV1.practice_p027_a5",
+          "line": 588
+        },
+        {
+          "action": 6,
+          "label": "grind",
+          "name": "AxiomLeanCurriculumV1.practice_p027_a6",
+          "line": 591
+        }
+      ]
+    },
+    {
+      "id": "p028",
+      "family": "nat-subtraction",
+      "split": "dev",
+      "goal": "theorem practice_p028 (a b : Nat) (h : a≤b) : a-b=0",
+      "origin": "original elementary practice; not original Yang-Mills mathematics",
+      "tests": [
+        {
+          "action": 0,
+          "label": "rfl",
+          "name": "AxiomLeanCurriculumV1.practice_p028_a0",
+          "line": 594
+        },
+        {
+          "action": 1,
+          "label": "simp",
+          "name": "AxiomLeanCurriculumV1.practice_p028_a1",
+          "line": 597
+        },
+        {
+          "action": 2,
+          "label": "intros; omega",
+          "name": "AxiomLeanCurriculumV1.practice_p028_a2",
+          "line": 600
+        },
+        {
+          "action": 3,
+          "label": "decide",
+          "name": "AxiomLeanCurriculumV1.practice_p028_a3",
+          "line": 603
+        },
+        {
+          "action": 4,
+          "label": "simp_all; omega",
+          "name": "AxiomLeanCurriculumV1.practice_p028_a4",
+          "line": 606
+        },
+        {
+          "action": 5,
+          "label": "exact?",
+          "name": "AxiomLeanCurriculumV1.practice_p028_a5",
+          "line": 609
+        },
+        {
+          "action": 6,
+          "label": "grind",
+          "name": "AxiomLeanCurriculumV1.practice_p028_a6",
+          "line": 612
+        }
+      ]
+    },
+    {
+      "id": "p029",
+      "family": "nat-subtraction",
+      "split": "dev",
+      "goal": "theorem practice_p029 (a b : Nat) (h : a+3=b) : b-a=3",
+      "origin": "original elementary practice; not original Yang-Mills mathematics",
+      "tests": [
+        {
+          "action": 0,
+          "label": "rfl",
+          "name": "AxiomLeanCurriculumV1.practice_p029_a0",
+          "line": 615
+        },
+        {
+          "action": 1,
+          "label": "simp",
+          "name": "AxiomLeanCurriculumV1.practice_p029_a1",
+          "line": 618
+        },
+        {
+          "action": 2,
+          "label": "intros; omega",
+          "name": "AxiomLeanCurriculumV1.practice_p029_a2",
+          "line": 621
+        },
+        {
+          "action": 3,
+          "label": "decide",
+          "name": "AxiomLeanCurriculumV1.practice_p029_a3",
+          "line": 624
+        },
+        {
+          "action": 4,
+          "label": "simp_all; omega",
+          "name": "AxiomLeanCurriculumV1.practice_p029_a4",
+          "line": 627
+        },
+        {
+          "action": 5,
+          "label": "exact?",
+          "name": "AxiomLeanCurriculumV1.practice_p029_a5",
+          "line": 630
+        },
+        {
+          "action": 6,
+          "label": "grind",
+          "name": "AxiomLeanCurriculumV1.practice_p029_a6",
+          "line": 633
+        }
+      ]
+    },
+    {
+      "id": "p030",
+      "family": "product-projections",
+      "split": "dev",
+      "goal": "theorem practice_p030 (x y:Nat) : (x,y).1=x",
+      "origin": "original elementary practice; not original Yang-Mills mathematics",
+      "tests": [
+        {
+          "action": 0,
+          "label": "rfl",
+          "name": "AxiomLeanCurriculumV1.practice_p030_a0",
+          "line": 636
+        },
+        {
+          "action": 1,
+          "label": "simp",
+          "name": "AxiomLeanCurriculumV1.practice_p030_a1",
+          "line": 639
+        },
+        {
+          "action": 2,
+          "label": "intros; omega",
+          "name": "AxiomLeanCurriculumV1.practice_p030_a2",
+          "line": 642
+        },
+        {
+          "action": 3,
+          "label": "decide",
+          "name": "AxiomLeanCurriculumV1.practice_p030_a3",
+          "line": 645
+        },
+        {
+          "action": 4,
+          "label": "simp_all; omega",
+          "name": "AxiomLeanCurriculumV1.practice_p030_a4",
+          "line": 648
+        },
+        {
+          "action": 5,
+          "label": "exact?",
+          "name": "AxiomLeanCurriculumV1.practice_p030_a5",
+          "line": 651
+        },
+        {
+          "action": 6,
+          "label": "grind",
+          "name": "AxiomLeanCurriculumV1.practice_p030_a6",
+          "line": 654
+        }
+      ]
+    },
+    {
+      "id": "p031",
+      "family": "product-projections",
+      "split": "dev",
+      "goal": "theorem practice_p031 (x y:Nat) : (x,y).2=y",
+      "origin": "original elementary practice; not original Yang-Mills mathematics",
+      "tests": [
+        {
+          "action": 0,
+          "label": "rfl",
+          "name": "AxiomLeanCurriculumV1.practice_p031_a0",
+          "line": 657
+        },
+        {
+          "action": 1,
+          "label": "simp",
+          "name": "AxiomLeanCurriculumV1.practice_p031_a1",
+          "line": 660
+        },
+        {
+          "action": 2,
+          "label": "intros; omega",
+          "name": "AxiomLeanCurriculumV1.practice_p031_a2",
+          "line": 663
+        },
+        {
+          "action": 3,
+          "label": "decide",
+          "name": "AxiomLeanCurriculumV1.practice_p031_a3",
+          "line": 666
+        },
+        {
+          "action": 4,
+          "label": "simp_all; omega",
+          "name": "AxiomLeanCurriculumV1.practice_p031_a4",
+          "line": 669
+        },
+        {
+          "action": 5,
+          "label": "exact?",
+          "name": "AxiomLeanCurriculumV1.practice_p031_a5",
+          "line": 672
+        },
+        {
+          "action": 6,
+          "label": "grind",
+          "name": "AxiomLeanCurriculumV1.practice_p031_a6",
+          "line": 675
+        }
+      ]
+    },
+    {
+      "id": "p032",
+      "family": "product-projections",
+      "split": "dev",
+      "goal": "theorem practice_p032 (x:Nat) (b:Bool) : (x,b).2=b",
+      "origin": "original elementary practice; not original Yang-Mills mathematics",
+      "tests": [
+        {
+          "action": 0,
+          "label": "rfl",
+          "name": "AxiomLeanCurriculumV1.practice_p032_a0",
+          "line": 678
+        },
+        {
+          "action": 1,
+          "label": "simp",
+          "name": "AxiomLeanCurriculumV1.practice_p032_a1",
+          "line": 681
+        },
+        {
+          "action": 2,
+          "label": "intros; omega",
+          "name": "AxiomLeanCurriculumV1.practice_p032_a2",
+          "line": 684
+        },
+        {
+          "action": 3,
+          "label": "decide",
+          "name": "AxiomLeanCurriculumV1.practice_p032_a3",
+          "line": 687
+        },
+        {
+          "action": 4,
+          "label": "simp_all; omega",
+          "name": "AxiomLeanCurriculumV1.practice_p032_a4",
+          "line": 690
+        },
+        {
+          "action": 5,
+          "label": "exact?",
+          "name": "AxiomLeanCurriculumV1.practice_p032_a5",
+          "line": 693
+        },
+        {
+          "action": 6,
+          "label": "grind",
+          "name": "AxiomLeanCurriculumV1.practice_p032_a6",
+          "line": 696
+        }
+      ]
+    },
+    {
+      "id": "p033",
+      "family": "disjunction",
+      "split": "heldout",
+      "goal": "theorem practice_p033 (p q : Prop) (hp:p) : p∨q",
+      "origin": "original elementary practice; not original Yang-Mills mathematics",
+      "tests": [
+        {
+          "action": 0,
+          "label": "rfl",
+          "name": "AxiomLeanCurriculumV1.practice_p033_a0",
+          "line": 699
+        },
+        {
+          "action": 1,
+          "label": "simp",
+          "name": "AxiomLeanCurriculumV1.practice_p033_a1",
+          "line": 702
+        },
+        {
+          "action": 2,
+          "label": "intros; omega",
+          "name": "AxiomLeanCurriculumV1.practice_p033_a2",
+          "line": 705
+        },
+        {
+          "action": 3,
+          "label": "decide",
+          "name": "AxiomLeanCurriculumV1.practice_p033_a3",
+          "line": 708
+        },
+        {
+          "action": 4,
+          "label": "simp_all; omega",
+          "name": "AxiomLeanCurriculumV1.practice_p033_a4",
+          "line": 711
+        },
+        {
+          "action": 5,
+          "label": "exact?",
+          "name": "AxiomLeanCurriculumV1.practice_p033_a5",
+          "line": 714
+        },
+        {
+          "action": 6,
+          "label": "grind",
+          "name": "AxiomLeanCurriculumV1.practice_p033_a6",
+          "line": 717
+        }
+      ]
+    },
+    {
+      "id": "p034",
+      "family": "disjunction",
+      "split": "heldout",
+      "goal": "theorem practice_p034 (p q : Prop) (hq:q) : p∨q",
+      "origin": "original elementary practice; not original Yang-Mills mathematics",
+      "tests": [
+        {
+          "action": 0,
+          "label": "rfl",
+          "name": "AxiomLeanCurriculumV1.practice_p034_a0",
+          "line": 720
+        },
+        {
+          "action": 1,
+          "label": "simp",
+          "name": "AxiomLeanCurriculumV1.practice_p034_a1",
+          "line": 723
+        },
+        {
+          "action": 2,
+          "label": "intros; omega",
+          "name": "AxiomLeanCurriculumV1.practice_p034_a2",
+          "line": 726
+        },
+        {
+          "action": 3,
+          "label": "decide",
+          "name": "AxiomLeanCurriculumV1.practice_p034_a3",
+          "line": 729
+        },
+        {
+          "action": 4,
+          "label": "simp_all; omega",
+          "name": "AxiomLeanCurriculumV1.practice_p034_a4",
+          "line": 732
+        },
+        {
+          "action": 5,
+          "label": "exact?",
+          "name": "AxiomLeanCurriculumV1.practice_p034_a5",
+          "line": 735
+        },
+        {
+          "action": 6,
+          "label": "grind",
+          "name": "AxiomLeanCurriculumV1.practice_p034_a6",
+          "line": 738
+        }
+      ]
+    },
+    {
+      "id": "p035",
+      "family": "disjunction",
+      "split": "heldout",
+      "goal": "theorem practice_p035 (p q : Prop) : p → p∨q",
+      "origin": "original elementary practice; not original Yang-Mills mathematics",
+      "tests": [
+        {
+          "action": 0,
+          "label": "rfl",
+          "name": "AxiomLeanCurriculumV1.practice_p035_a0",
+          "line": 741
+        },
+        {
+          "action": 1,
+          "label": "simp",
+          "name": "AxiomLeanCurriculumV1.practice_p035_a1",
+          "line": 744
+        },
+        {
+          "action": 2,
+          "label": "intros; omega",
+          "name": "AxiomLeanCurriculumV1.practice_p035_a2",
+          "line": 747
+        },
+        {
+          "action": 3,
+          "label": "decide",
+          "name": "AxiomLeanCurriculumV1.practice_p035_a3",
+          "line": 750
+        },
+        {
+          "action": 4,
+          "label": "simp_all; omega",
+          "name": "AxiomLeanCurriculumV1.practice_p035_a4",
+          "line": 753
+        },
+        {
+          "action": 5,
+          "label": "exact?",
+          "name": "AxiomLeanCurriculumV1.practice_p035_a5",
+          "line": 756
+        },
+        {
+          "action": 6,
+          "label": "grind",
+          "name": "AxiomLeanCurriculumV1.practice_p035_a6",
+          "line": 759
+        }
+      ]
+    },
+    {
+      "id": "p036",
+      "family": "nat-successor",
+      "split": "heldout",
+      "goal": "theorem practice_p036 (a b : Nat) (h : Nat.succ a=Nat.succ b) : a=b",
+      "origin": "original elementary practice; not original Yang-Mills mathematics",
+      "tests": [
+        {
+          "action": 0,
+          "label": "rfl",
+          "name": "AxiomLeanCurriculumV1.practice_p036_a0",
+          "line": 762
+        },
+        {
+          "action": 1,
+          "label": "simp",
+          "name": "AxiomLeanCurriculumV1.practice_p036_a1",
+          "line": 765
+        },
+        {
+          "action": 2,
+          "label": "intros; omega",
+          "name": "AxiomLeanCurriculumV1.practice_p036_a2",
+          "line": 768
+        },
+        {
+          "action": 3,
+          "label": "decide",
+          "name": "AxiomLeanCurriculumV1.practice_p036_a3",
+          "line": 771
+        },
+        {
+          "action": 4,
+          "label": "simp_all; omega",
+          "name": "AxiomLeanCurriculumV1.practice_p036_a4",
+          "line": 774
+        },
+        {
+          "action": 5,
+          "label": "exact?",
+          "name": "AxiomLeanCurriculumV1.practice_p036_a5",
+          "line": 777
+        },
+        {
+          "action": 6,
+          "label": "grind",
+          "name": "AxiomLeanCurriculumV1.practice_p036_a6",
+          "line": 780
+        }
+      ]
+    },
+    {
+      "id": "p037",
+      "family": "nat-successor",
+      "split": "heldout",
+      "goal": "theorem practice_p037 (a b : Nat) : Nat.succ a ≤ Nat.succ b → a≤b",
+      "origin": "original elementary practice; not original Yang-Mills mathematics",
+      "tests": [
+        {
+          "action": 0,
+          "label": "rfl",
+          "name": "AxiomLeanCurriculumV1.practice_p037_a0",
+          "line": 783
+        },
+        {
+          "action": 1,
+          "label": "simp",
+          "name": "AxiomLeanCurriculumV1.practice_p037_a1",
+          "line": 786
+        },
+        {
+          "action": 2,
+          "label": "intros; omega",
+          "name": "AxiomLeanCurriculumV1.practice_p037_a2",
+          "line": 789
+        },
+        {
+          "action": 3,
+          "label": "decide",
+          "name": "AxiomLeanCurriculumV1.practice_p037_a3",
+          "line": 792
+        },
+        {
+          "action": 4,
+          "label": "simp_all; omega",
+          "name": "AxiomLeanCurriculumV1.practice_p037_a4",
+          "line": 795
+        },
+        {
+          "action": 5,
+          "label": "exact?",
+          "name": "AxiomLeanCurriculumV1.practice_p037_a5",
+          "line": 798
+        },
+        {
+          "action": 6,
+          "label": "grind",
+          "name": "AxiomLeanCurriculumV1.practice_p037_a6",
+          "line": 801
+        }
+      ]
+    },
+    {
+      "id": "p038",
+      "family": "nat-successor",
+      "split": "heldout",
+      "goal": "theorem practice_p038 (a : Nat) : Nat.succ a ≠ 0",
+      "origin": "original elementary practice; not original Yang-Mills mathematics",
+      "tests": [
+        {
+          "action": 0,
+          "label": "rfl",
+          "name": "AxiomLeanCurriculumV1.practice_p038_a0",
+          "line": 804
+        },
+        {
+          "action": 1,
+          "label": "simp",
+          "name": "AxiomLeanCurriculumV1.practice_p038_a1",
+          "line": 807
+        },
+        {
+          "action": 2,
+          "label": "intros; omega",
+          "name": "AxiomLeanCurriculumV1.practice_p038_a2",
+          "line": 810
+        },
+        {
+          "action": 3,
+          "label": "decide",
+          "name": "AxiomLeanCurriculumV1.practice_p038_a3",
+          "line": 813
+        },
+        {
+          "action": 4,
+          "label": "simp_all; omega",
+          "name": "AxiomLeanCurriculumV1.practice_p038_a4",
+          "line": 816
+        },
+        {
+          "action": 5,
+          "label": "exact?",
+          "name": "AxiomLeanCurriculumV1.practice_p038_a5",
+          "line": 819
+        },
+        {
+          "action": 6,
+          "label": "grind",
+          "name": "AxiomLeanCurriculumV1.practice_p038_a6",
+          "line": 822
+        }
+      ]
+    },
+    {
+      "id": "p039",
+      "family": "set-membership",
+      "split": "heldout",
+      "goal": "theorem practice_p039 (x:Nat) (s t:Set Nat) (h:x∈s∩t) : x∈s",
+      "origin": "original elementary practice; not original Yang-Mills mathematics",
+      "tests": [
+        {
+          "action": 0,
+          "label": "rfl",
+          "name": "AxiomLeanCurriculumV1.practice_p039_a0",
+          "line": 825
+        },
+        {
+          "action": 1,
+          "label": "simp",
+          "name": "AxiomLeanCurriculumV1.practice_p039_a1",
+          "line": 828
+        },
+        {
+          "action": 2,
+          "label": "intros; omega",
+          "name": "AxiomLeanCurriculumV1.practice_p039_a2",
+          "line": 831
+        },
+        {
+          "action": 3,
+          "label": "decide",
+          "name": "AxiomLeanCurriculumV1.practice_p039_a3",
+          "line": 834
+        },
+        {
+          "action": 4,
+          "label": "simp_all; omega",
+          "name": "AxiomLeanCurriculumV1.practice_p039_a4",
+          "line": 837
+        },
+        {
+          "action": 5,
+          "label": "exact?",
+          "name": "AxiomLeanCurriculumV1.practice_p039_a5",
+          "line": 840
+        },
+        {
+          "action": 6,
+          "label": "grind",
+          "name": "AxiomLeanCurriculumV1.practice_p039_a6",
+          "line": 843
+        }
+      ]
+    },
+    {
+      "id": "p040",
+      "family": "set-membership",
+      "split": "heldout",
+      "goal": "theorem practice_p040 (x:Nat) (s t:Set Nat) (h:x∈s) : x∈s∪t",
+      "origin": "original elementary practice; not original Yang-Mills mathematics",
+      "tests": [
+        {
+          "action": 0,
+          "label": "rfl",
+          "name": "AxiomLeanCurriculumV1.practice_p040_a0",
+          "line": 846
+        },
+        {
+          "action": 1,
+          "label": "simp",
+          "name": "AxiomLeanCurriculumV1.practice_p040_a1",
+          "line": 849
+        },
+        {
+          "action": 2,
+          "label": "intros; omega",
+          "name": "AxiomLeanCurriculumV1.practice_p040_a2",
+          "line": 852
+        },
+        {
+          "action": 3,
+          "label": "decide",
+          "name": "AxiomLeanCurriculumV1.practice_p040_a3",
+          "line": 855
+        },
+        {
+          "action": 4,
+          "label": "simp_all; omega",
+          "name": "AxiomLeanCurriculumV1.practice_p040_a4",
+          "line": 858
+        },
+        {
+          "action": 5,
+          "label": "exact?",
+          "name": "AxiomLeanCurriculumV1.practice_p040_a5",
+          "line": 861
+        },
+        {
+          "action": 6,
+          "label": "grind",
+          "name": "AxiomLeanCurriculumV1.practice_p040_a6",
+          "line": 864
+        }
+      ]
+    },
+    {
+      "id": "p041",
+      "family": "set-membership",
+      "split": "heldout",
+      "goal": "theorem practice_p041 (x:Nat) : x∈({x}:Set Nat)",
+      "origin": "original elementary practice; not original Yang-Mills mathematics",
+      "tests": [
+        {
+          "action": 0,
+          "label": "rfl",
+          "name": "AxiomLeanCurriculumV1.practice_p041_a0",
+          "line": 867
+        },
+        {
+          "action": 1,
+          "label": "simp",
+          "name": "AxiomLeanCurriculumV1.practice_p041_a1",
+          "line": 870
+        },
+        {
+          "action": 2,
+          "label": "intros; omega",
+          "name": "AxiomLeanCurriculumV1.practice_p041_a2",
+          "line": 873
+        },
+        {
+          "action": 3,
+          "label": "decide",
+          "name": "AxiomLeanCurriculumV1.practice_p041_a3",
+          "line": 876
+        },
+        {
+          "action": 4,
+          "label": "simp_all; omega",
+          "name": "AxiomLeanCurriculumV1.practice_p041_a4",
+          "line": 879
+        },
+        {
+          "action": 5,
+          "label": "exact?",
+          "name": "AxiomLeanCurriculumV1.practice_p041_a5",
+          "line": 882
+        },
+        {
+          "action": 6,
+          "label": "grind",
+          "name": "AxiomLeanCurriculumV1.practice_p041_a6",
+          "line": 885
+        }
+      ]
+    },
+    {
+      "id": "p042",
+      "family": "function-ext",
+      "split": "heldout",
+      "goal": "theorem practice_p042 (f g : Nat → Nat) (h : ∀ x, f x=g x) : f=g",
+      "origin": "original elementary practice; not original Yang-Mills mathematics",
+      "tests": [
+        {
+          "action": 0,
+          "label": "rfl",
+          "name": "AxiomLeanCurriculumV1.practice_p042_a0",
+          "line": 888
+        },
+        {
+          "action": 1,
+          "label": "simp",
+          "name": "AxiomLeanCurriculumV1.practice_p042_a1",
+          "line": 891
+        },
+        {
+          "action": 2,
+          "label": "intros; omega",
+          "name": "AxiomLeanCurriculumV1.practice_p042_a2",
+          "line": 894
+        },
+        {
+          "action": 3,
+          "label": "decide",
+          "name": "AxiomLeanCurriculumV1.practice_p042_a3",
+          "line": 897
+        },
+        {
+          "action": 4,
+          "label": "simp_all; omega",
+          "name": "AxiomLeanCurriculumV1.practice_p042_a4",
+          "line": 900
+        },
+        {
+          "action": 5,
+          "label": "exact?",
+          "name": "AxiomLeanCurriculumV1.practice_p042_a5",
+          "line": 903
+        },
+        {
+          "action": 6,
+          "label": "grind",
+          "name": "AxiomLeanCurriculumV1.practice_p042_a6",
+          "line": 906
+        }
+      ]
+    },
+    {
+      "id": "p043",
+      "family": "function-ext",
+      "split": "heldout",
+      "goal": "theorem practice_p043 (f : Nat → Nat) : (fun x => f x)=f",
+      "origin": "original elementary practice; not original Yang-Mills mathematics",
+      "tests": [
+        {
+          "action": 0,
+          "label": "rfl",
+          "name": "AxiomLeanCurriculumV1.practice_p043_a0",
+          "line": 909
+        },
+        {
+          "action": 1,
+          "label": "simp",
+          "name": "AxiomLeanCurriculumV1.practice_p043_a1",
+          "line": 912
+        },
+        {
+          "action": 2,
+          "label": "intros; omega",
+          "name": "AxiomLeanCurriculumV1.practice_p043_a2",
+          "line": 915
+        },
+        {
+          "action": 3,
+          "label": "decide",
+          "name": "AxiomLeanCurriculumV1.practice_p043_a3",
+          "line": 918
+        },
+        {
+          "action": 4,
+          "label": "simp_all; omega",
+          "name": "AxiomLeanCurriculumV1.practice_p043_a4",
+          "line": 921
+        },
+        {
+          "action": 5,
+          "label": "exact?",
+          "name": "AxiomLeanCurriculumV1.practice_p043_a5",
+          "line": 924
+        },
+        {
+          "action": 6,
+          "label": "grind",
+          "name": "AxiomLeanCurriculumV1.practice_p043_a6",
+          "line": 927
+        }
+      ]
+    },
+    {
+      "id": "p044",
+      "family": "function-ext",
+      "split": "heldout",
+      "goal": "theorem practice_p044 (f : Nat → Nat) : (fun x => f (id x))=f",
+      "origin": "original elementary practice; not original Yang-Mills mathematics",
+      "tests": [
+        {
+          "action": 0,
+          "label": "rfl",
+          "name": "AxiomLeanCurriculumV1.practice_p044_a0",
+          "line": 930
+        },
+        {
+          "action": 1,
+          "label": "simp",
+          "name": "AxiomLeanCurriculumV1.practice_p044_a1",
+          "line": 933
+        },
+        {
+          "action": 2,
+          "label": "intros; omega",
+          "name": "AxiomLeanCurriculumV1.practice_p044_a2",
+          "line": 936
+        },
+        {
+          "action": 3,
+          "label": "decide",
+          "name": "AxiomLeanCurriculumV1.practice_p044_a3",
+          "line": 939
+        },
+        {
+          "action": 4,
+          "label": "simp_all; omega",
+          "name": "AxiomLeanCurriculumV1.practice_p044_a4",
+          "line": 942
+        },
+        {
+          "action": 5,
+          "label": "exact?",
+          "name": "AxiomLeanCurriculumV1.practice_p044_a5",
+          "line": 945
+        },
+        {
+          "action": 6,
+          "label": "grind",
+          "name": "AxiomLeanCurriculumV1.practice_p044_a6",
+          "line": 948
+        }
+      ]
+    },
+    {
+      "id": "p045",
+      "family": "ring-distribution",
+      "split": "heldout",
+      "goal": "theorem practice_p045 (a b c : Int) : a*(b+c)=a*b+a*c",
+      "origin": "original elementary practice; not original Yang-Mills mathematics",
+      "tests": [
+        {
+          "action": 0,
+          "label": "rfl",
+          "name": "AxiomLeanCurriculumV1.practice_p045_a0",
+          "line": 951
+        },
+        {
+          "action": 1,
+          "label": "simp",
+          "name": "AxiomLeanCurriculumV1.practice_p045_a1",
+          "line": 954
+        },
+        {
+          "action": 2,
+          "label": "intros; omega",
+          "name": "AxiomLeanCurriculumV1.practice_p045_a2",
+          "line": 957
+        },
+        {
+          "action": 3,
+          "label": "decide",
+          "name": "AxiomLeanCurriculumV1.practice_p045_a3",
+          "line": 960
+        },
+        {
+          "action": 4,
+          "label": "simp_all; omega",
+          "name": "AxiomLeanCurriculumV1.practice_p045_a4",
+          "line": 963
+        },
+        {
+          "action": 5,
+          "label": "exact?",
+          "name": "AxiomLeanCurriculumV1.practice_p045_a5",
+          "line": 966
+        },
+        {
+          "action": 6,
+          "label": "grind",
+          "name": "AxiomLeanCurriculumV1.practice_p045_a6",
+          "line": 969
+        }
+      ]
+    },
+    {
+      "id": "p046",
+      "family": "ring-distribution",
+      "split": "heldout",
+      "goal": "theorem practice_p046 (a b : Int) : (a+b)^2=a^2+2*a*b+b^2",
+      "origin": "original elementary practice; not original Yang-Mills mathematics",
+      "tests": [
+        {
+          "action": 0,
+          "label": "rfl",
+          "name": "AxiomLeanCurriculumV1.practice_p046_a0",
+          "line": 972
+        },
+        {
+          "action": 1,
+          "label": "simp",
+          "name": "AxiomLeanCurriculumV1.practice_p046_a1",
+          "line": 975
+        },
+        {
+          "action": 2,
+          "label": "intros; omega",
+          "name": "AxiomLeanCurriculumV1.practice_p046_a2",
+          "line": 978
+        },
+        {
+          "action": 3,
+          "label": "decide",
+          "name": "AxiomLeanCurriculumV1.practice_p046_a3",
+          "line": 981
+        },
+        {
+          "action": 4,
+          "label": "simp_all; omega",
+          "name": "AxiomLeanCurriculumV1.practice_p046_a4",
+          "line": 984
+        },
+        {
+          "action": 5,
+          "label": "exact?",
+          "name": "AxiomLeanCurriculumV1.practice_p046_a5",
+          "line": 987
+        },
+        {
+          "action": 6,
+          "label": "grind",
+          "name": "AxiomLeanCurriculumV1.practice_p046_a6",
+          "line": 990
+        }
+      ]
+    },
+    {
+      "id": "p047",
+      "family": "ring-distribution",
+      "split": "heldout",
+      "goal": "theorem practice_p047 (a b : Nat) : a*b=b*a",
+      "origin": "original elementary practice; not original Yang-Mills mathematics",
+      "tests": [
+        {
+          "action": 0,
+          "label": "rfl",
+          "name": "AxiomLeanCurriculumV1.practice_p047_a0",
+          "line": 993
+        },
+        {
+          "action": 1,
+          "label": "simp",
+          "name": "AxiomLeanCurriculumV1.practice_p047_a1",
+          "line": 996
+        },
+        {
+          "action": 2,
+          "label": "intros; omega",
+          "name": "AxiomLeanCurriculumV1.practice_p047_a2",
+          "line": 999
+        },
+        {
+          "action": 3,
+          "label": "decide",
+          "name": "AxiomLeanCurriculumV1.practice_p047_a3",
+          "line": 1002
+        },
+        {
+          "action": 4,
+          "label": "simp_all; omega",
+          "name": "AxiomLeanCurriculumV1.practice_p047_a4",
+          "line": 1005
+        },
+        {
+          "action": 5,
+          "label": "exact?",
+          "name": "AxiomLeanCurriculumV1.practice_p047_a5",
+          "line": 1008
+        },
+        {
+          "action": 6,
+          "label": "grind",
+          "name": "AxiomLeanCurriculumV1.practice_p047_a6",
+          "line": 1011
+        }
+      ]
+    },
+    {
+      "id": "p048",
+      "family": "unproved-proposition",
+      "split": "negative-control",
+      "goal": "theorem practice_p048 (p : Prop) : p",
+      "origin": "original elementary practice; not original Yang-Mills mathematics",
+      "tests": [
+        {
+          "action": 0,
+          "label": "rfl",
+          "name": "AxiomLeanCurriculumV1.practice_p048_a0",
+          "line": 1014
+        },
+        {
+          "action": 1,
+          "label": "simp",
+          "name": "AxiomLeanCurriculumV1.practice_p048_a1",
+          "line": 1017
+        },
+        {
+          "action": 2,
+          "label": "intros; omega",
+          "name": "AxiomLeanCurriculumV1.practice_p048_a2",
+          "line": 1020
+        },
+        {
+          "action": 3,
+          "label": "decide",
+          "name": "AxiomLeanCurriculumV1.practice_p048_a3",
+          "line": 1023
+        },
+        {
+          "action": 4,
+          "label": "simp_all; omega",
+          "name": "AxiomLeanCurriculumV1.practice_p048_a4",
+          "line": 1026
+        },
+        {
+          "action": 5,
+          "label": "exact?",
+          "name": "AxiomLeanCurriculumV1.practice_p048_a5",
+          "line": 1029
+        },
+        {
+          "action": 6,
+          "label": "grind",
+          "name": "AxiomLeanCurriculumV1.practice_p048_a6",
+          "line": 1032
+        }
+      ]
+    },
+    {
+      "id": "p049",
+      "family": "unproved-proposition",
+      "split": "negative-control",
+      "goal": "theorem practice_p049 (a b : Nat) : a=b",
+      "origin": "original elementary practice; not original Yang-Mills mathematics",
+      "tests": [
+        {
+          "action": 0,
+          "label": "rfl",
+          "name": "AxiomLeanCurriculumV1.practice_p049_a0",
+          "line": 1035
+        },
+        {
+          "action": 1,
+          "label": "simp",
+          "name": "AxiomLeanCurriculumV1.practice_p049_a1",
+          "line": 1038
+        },
+        {
+          "action": 2,
+          "label": "intros; omega",
+          "name": "AxiomLeanCurriculumV1.practice_p049_a2",
+          "line": 1041
+        },
+        {
+          "action": 3,
+          "label": "decide",
+          "name": "AxiomLeanCurriculumV1.practice_p049_a3",
+          "line": 1044
+        },
+        {
+          "action": 4,
+          "label": "simp_all; omega",
+          "name": "AxiomLeanCurriculumV1.practice_p049_a4",
+          "line": 1047
+        },
+        {
+          "action": 5,
+          "label": "exact?",
+          "name": "AxiomLeanCurriculumV1.practice_p049_a5",
+          "line": 1050
+        },
+        {
+          "action": 6,
+          "label": "grind",
+          "name": "AxiomLeanCurriculumV1.practice_p049_a6",
+          "line": 1053
+        }
+      ]
+    },
+    {
+      "id": "p050",
+      "family": "unproved-proposition",
+      "split": "negative-control",
+      "goal": "theorem practice_p050 (f g : Nat → Nat) : f=g",
+      "origin": "original elementary practice; not original Yang-Mills mathematics",
+      "tests": [
+        {
+          "action": 0,
+          "label": "rfl",
+          "name": "AxiomLeanCurriculumV1.practice_p050_a0",
+          "line": 1056
+        },
+        {
+          "action": 1,
+          "label": "simp",
+          "name": "AxiomLeanCurriculumV1.practice_p050_a1",
+          "line": 1059
+        },
+        {
+          "action": 2,
+          "label": "intros; omega",
+          "name": "AxiomLeanCurriculumV1.practice_p050_a2",
+          "line": 1062
+        },
+        {
+          "action": 3,
+          "label": "decide",
+          "name": "AxiomLeanCurriculumV1.practice_p050_a3",
+          "line": 1065
+        },
+        {
+          "action": 4,
+          "label": "simp_all; omega",
+          "name": "AxiomLeanCurriculumV1.practice_p050_a4",
+          "line": 1068
+        },
+        {
+          "action": 5,
+          "label": "exact?",
+          "name": "AxiomLeanCurriculumV1.practice_p050_a5",
+          "line": 1071
+        },
+        {
+          "action": 6,
+          "label": "grind",
+          "name": "AxiomLeanCurriculumV1.practice_p050_a6",
+          "line": 1074
+        }
+      ]
+    },
+    {
+      "id": "p051",
+      "family": "conditional-false",
+      "split": "negative-control",
+      "goal": "theorem practice_p051 (a : Nat) : a+1=a",
+      "origin": "original elementary practice; not original Yang-Mills mathematics",
+      "tests": [
+        {
+          "action": 0,
+          "label": "rfl",
+          "name": "AxiomLeanCurriculumV1.practice_p051_a0",
+          "line": 1077
+        },
+        {
+          "action": 1,
+          "label": "simp",
+          "name": "AxiomLeanCurriculumV1.practice_p051_a1",
+          "line": 1080
+        },
+        {
+          "action": 2,
+          "label": "intros; omega",
+          "name": "AxiomLeanCurriculumV1.practice_p051_a2",
+          "line": 1083
+        },
+        {
+          "action": 3,
+          "label": "decide",
+          "name": "AxiomLeanCurriculumV1.practice_p051_a3",
+          "line": 1086
+        },
+        {
+          "action": 4,
+          "label": "simp_all; omega",
+          "name": "AxiomLeanCurriculumV1.practice_p051_a4",
+          "line": 1089
+        },
+        {
+          "action": 5,
+          "label": "exact?",
+          "name": "AxiomLeanCurriculumV1.practice_p051_a5",
+          "line": 1092
+        },
+        {
+          "action": 6,
+          "label": "grind",
+          "name": "AxiomLeanCurriculumV1.practice_p051_a6",
+          "line": 1095
+        }
+      ]
+    },
+    {
+      "id": "p052",
+      "family": "conditional-false",
+      "split": "negative-control",
+      "goal": "theorem practice_p052 (a b : Nat) (h : a<b) : b<a",
+      "origin": "original elementary practice; not original Yang-Mills mathematics",
+      "tests": [
+        {
+          "action": 0,
+          "label": "rfl",
+          "name": "AxiomLeanCurriculumV1.practice_p052_a0",
+          "line": 1098
+        },
+        {
+          "action": 1,
+          "label": "simp",
+          "name": "AxiomLeanCurriculumV1.practice_p052_a1",
+          "line": 1101
+        },
+        {
+          "action": 2,
+          "label": "intros; omega",
+          "name": "AxiomLeanCurriculumV1.practice_p052_a2",
+          "line": 1104
+        },
+        {
+          "action": 3,
+          "label": "decide",
+          "name": "AxiomLeanCurriculumV1.practice_p052_a3",
+          "line": 1107
+        },
+        {
+          "action": 4,
+          "label": "simp_all; omega",
+          "name": "AxiomLeanCurriculumV1.practice_p052_a4",
+          "line": 1110
+        },
+        {
+          "action": 5,
+          "label": "exact?",
+          "name": "AxiomLeanCurriculumV1.practice_p052_a5",
+          "line": 1113
+        },
+        {
+          "action": 6,
+          "label": "grind",
+          "name": "AxiomLeanCurriculumV1.practice_p052_a6",
+          "line": 1116
+        }
+      ]
+    },
+    {
+      "id": "p053",
+      "family": "conditional-false",
+      "split": "negative-control",
+      "goal": "theorem practice_p053 (p q : Prop) (hp:p) : q",
+      "origin": "original elementary practice; not original Yang-Mills mathematics",
+      "tests": [
+        {
+          "action": 0,
+          "label": "rfl",
+          "name": "AxiomLeanCurriculumV1.practice_p053_a0",
+          "line": 1119
+        },
+        {
+          "action": 1,
+          "label": "simp",
+          "name": "AxiomLeanCurriculumV1.practice_p053_a1",
+          "line": 1122
+        },
+        {
+          "action": 2,
+          "label": "intros; omega",
+          "name": "AxiomLeanCurriculumV1.practice_p053_a2",
+          "line": 1125
+        },
+        {
+          "action": 3,
+          "label": "decide",
+          "name": "AxiomLeanCurriculumV1.practice_p053_a3",
+          "line": 1128
+        },
+        {
+          "action": 4,
+          "label": "simp_all; omega",
+          "name": "AxiomLeanCurriculumV1.practice_p053_a4",
+          "line": 1131
+        },
+        {
+          "action": 5,
+          "label": "exact?",
+          "name": "AxiomLeanCurriculumV1.practice_p053_a5",
+          "line": 1134
+        },
+        {
+          "action": 6,
+          "label": "grind",
+          "name": "AxiomLeanCurriculumV1.practice_p053_a6",
+          "line": 1137
+        }
+      ]
+    }
+  ]
+}

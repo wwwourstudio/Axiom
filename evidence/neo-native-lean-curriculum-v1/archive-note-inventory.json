@@ -1,0 +1,4960 @@
+{
+  "schema": "axiom.lean.archive.source-inventory.v1",
+  "rootCommit": "06c165ff4bef89a9b5311a8da4cb3032010d1bda",
+  "rootBlob": "42cf8793b987d762dee11554f686afcc7cfce521",
+  "nativeLogBlob": "99127d761ee7a99075255e6b38b2dd440cf01451",
+  "auditCount": 494,
+  "uniqueCount": 492,
+  "entries": [
+    {
+      "name": "NeoYMSpectralCurriculum.one_mode_eventual_rate",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "NeoYMSpectralCurriculum.one_mode_rate",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "NeoYMSpectralCurriculum.finite_power_mixture_rate",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "NeoYMSpectralCurriculum.finite_power_mixture_envelope",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "NeoYMSpectralCurriculum.finite_power_mixture_iff",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "NeoYMSpectralCurriculum.finite_energy_covariance_iff",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapFull.ctl_C01_class_sum",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapFull.ctl_C02_neo17",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapFull.ctl_C03_intermediate",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapFull.ctl_C04_resolvent_scalar",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapFull.ctl_C05_mass_subtraction",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapFull.ctl_C06_band_energy",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapFull.ctl_C07_paid_decrement",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapFull.ctl_C08_one_step",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapFull.ctl_C09_two_step",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapFull.ctl_C10_outgoing_transfer",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapFull.intermediate_source_branch",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapFull.conditional_positive_band_mass",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapFull.conditional_positive_band_energy",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapFull.conditional_shell_margin",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapFull.conditional_shell_recurrence",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapFull.conditional_product_profile",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapFull.form_lower_bound_limit",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapFull.conditional_limit_form_gap",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapFull.continuum_open_labels_count",
+      "axioms": [],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapFull.source_open_labels_count",
+      "axioms": [],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapFull.source_blocked_labels_count",
+      "axioms": [],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M001.YangMillsFrontier.transfer_uniform_bound",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M001.YangMillsFrontier.continuum_coercivity_of_verified_inputs",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M001.YangMillsFrontier.positive_energy_of_nonzero_excitation",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M002.lesson_rule_0",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M002.lesson_rule_1",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M003.neo_corrected_retake",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M004.NeoYMExamStrict.exam_cut_complement_invariance",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M004.NeoYMExamStrict.exam_exp_positivity",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M004.NeoYMExamStrict.exam_scaled_gap_positive",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M004.NeoYMExamStrict.exam_variance_translation",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M004.NeoYMExamStrict.exam_exponential_contraction",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M004.NeoYMExamStrict.exam_transfer_semigroup",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M004.NeoYMExamStrict.exam_generator_dominance",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M004.NeoYMExamStrict.exam_sector_norm_coercivity",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M004.NeoYMExamStrict.exam_perturbation_margin",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M004.NeoYMExamStrict.exam_two_step_loss",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M004.NeoYMExamStrict.exam_reversible_balance",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M004.NeoYMExamStrict.exam_scaled_time_order",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M005.NeoYMExamStrict.exam_cut_complement_invariance",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M005.NeoYMExamStrict.exam_exp_positivity",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M005.NeoYMExamStrict.exam_scaled_gap_positive",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M005.NeoYMExamStrict.exam_variance_translation",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M005.NeoYMExamStrict.exam_exponential_contraction",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M005.NeoYMExamStrict.exam_transfer_semigroup",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M005.NeoYMExamStrict.exam_generator_dominance",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M005.NeoYMExamStrict.exam_sector_norm_coercivity",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M005.NeoYMExamStrict.exam_perturbation_margin",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M005.NeoYMExamStrict.exam_two_step_loss",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M005.NeoYMExamStrict.exam_reversible_balance",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M005.NeoYMExamStrict.exam_scaled_time_order",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M006.neo_generator_retake",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M007.generator_rule_0",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M007.generator_rule_1",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M008.neo_exp_retake",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M009.NeoYMMillionLessonRules.rule_0_0",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M009.NeoYMMillionLessonRules.rule_0_1",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M009.NeoYMMillionLessonRules.rule_1_0",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M009.NeoYMMillionLessonRules.rule_1_1",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M009.NeoYMMillionLessonRules.rule_2_0",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M009.NeoYMMillionLessonRules.rule_2_1",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M009.NeoYMMillionLessonRules.rule_3_0",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M009.NeoYMMillionLessonRules.rule_3_1",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M010.lesson_rule_0",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M010.lesson_rule_1",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M011.neo_final_retake",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M012.lesson_rule_0",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M012.lesson_rule_1",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M013.neo_final_retake",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M014.lesson_rule_0",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M014.lesson_rule_1",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M015.neo_corrected_retake",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M016.neo_sector_retake",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M017.sector_rule_0",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M017.sector_rule_1",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M018.semigroup_rule_0",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M018.semigroup_rule_1",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M019.neo_semigroup_retake",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M025.NeoWilsonRowMoment.weighted_cut_square",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M025.NeoWilsonRowMoment.tilted_bad_probability_le",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M025.NeoWilsonRowMoment.positive_escape_constant",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M027.WilsonMillion.teacher_dispatch_20070",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M028.WilsonMillion.teacher_dispatch_20071",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M029.WilsonMillion.teacher_dispatch_20072",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M030.WilsonMillion.pilot_practice_0_0",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M030.WilsonMillion.pilot_practice_0_1",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M030.WilsonMillion.pilot_practice_1_0",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M030.WilsonMillion.pilot_practice_1_1",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M030.WilsonMillion.pilot_practice_2_0",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M030.WilsonMillion.pilot_practice_2_1",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M030.WilsonMillion.pilot_practice_3_0",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M030.WilsonMillion.pilot_practice_3_1",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M030.WilsonMillion.pilot_practice_4_0",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M030.WilsonMillion.pilot_practice_4_1",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M030.WilsonMillion.pilot_practice_5_0",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M030.WilsonMillion.pilot_practice_5_1",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M030.WilsonMillion.pilot_practice_6_0",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M030.WilsonMillion.pilot_practice_6_1",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M030.WilsonMillion.pilot_practice_7_0",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M030.WilsonMillion.pilot_practice_7_1",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M030.WilsonMillion.pilot_practice_8_0",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M030.WilsonMillion.pilot_practice_8_1",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M030.WilsonMillion.pilot_practice_9_0",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M030.WilsonMillion.pilot_practice_9_1",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M030.WilsonMillion.pilot_practice_10_0",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M030.WilsonMillion.pilot_practice_10_1",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M030.WilsonMillion.pilot_practice_11_0",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M030.WilsonMillion.pilot_practice_11_1",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M030.WilsonMillion.pilot_practice_12_0",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M030.WilsonMillion.pilot_practice_12_1",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M030.WilsonMillion.pilot_practice_13_0",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M030.WilsonMillion.pilot_practice_13_1",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M030.WilsonMillion.pilot_practice_14_0",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M030.WilsonMillion.pilot_practice_14_1",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M030.WilsonMillion.pilot_practice_15_0",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M030.WilsonMillion.pilot_practice_15_1",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M030.WilsonMillion.pilot_practice_16_0",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M030.WilsonMillion.pilot_practice_16_1",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M030.WilsonMillion.pilot_practice_17_0",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M030.WilsonMillion.pilot_practice_17_1",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M030.WilsonMillion.pilot_cal_0_act_0",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M030.WilsonMillion.pilot_cal_1_act_2",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M030.WilsonMillion.pilot_cal_2_act_6",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M030.WilsonMillion.pilot_cal_3_act_8",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M030.WilsonMillion.pilot_cal_4_act_14",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M030.WilsonMillion.pilot_cal_5_act_17",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M032.neo_conductance_team_2",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M035.NeoYMConductanceRepair.neo_complement_half",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M035.NeoYMConductanceRepair.neo_product_nonnegative",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M035.NeoYMConductanceRepair.neo_monotone_half",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M035.NeoYMConductanceRepair.neo_half_reassociate",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M035.NeoYMConductanceRepair.neo_flow_chain",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M036.NeoYMObstructionAtoms.neo_threshold_eventual",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M037.NeoYMTenMillion.dep_convergence",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M037.NeoYMTenMillion.dep_threshold",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M037.NeoYMTenMillion.dep_witness",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M037.NeoYMTenMillion.neo_assembly_finalist_8",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M038.NeoYMTwoMillion.neo_threshold_eventual_team_1",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M038.NeoYMTwoMillion.neo_threshold_eventual_team_2",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M038.NeoYMTwoMillion.neo_threshold_eventual_team_3",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M038.NeoYMTwoMillion.neo_threshold_eventual_team_4",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M038.NeoYMTwoMillion.neo_eventual_witness_team_7",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M039.NeoYMVolumeObstruction.neo_positive_each",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M039.NeoYMVolumeObstruction.neo_vanishing_ratio",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M039.NeoYMVolumeObstruction.neo_ratio_formula",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M040.NeoYMVolumeRetake.neo_positive_each",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M040.NeoYMVolumeRetake.neo_vanishing_ratio",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M040.NeoYMVolumeRetake.neo_ratio_formula",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M045.NeoYMSpectralCurriculum.one_mode_eventual_rate",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M045.NeoYMSpectralCurriculum.one_mode_rate",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M045.NeoYMSpectralCurriculum.finite_power_mixture_rate",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M045.NeoYMSpectralCurriculum.finite_power_mixture_envelope",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M045.NeoYMSpectralCurriculum.finite_power_mixture_iff",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M045.NeoYMSpectralCurriculum.finite_energy_covariance_iff",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M046.YangMillsGapRoutes.route_kinetic_domination",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M046.YangMillsGapRoutes.route_relative_form",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M046.YangMillsGapRoutes.route_vacuum_shift",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M046.YangMillsGapRoutes.route_sector_decomposition",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M046.YangMillsGapRoutes.positive_perturbation_can_close_gap",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M047.YangMillsToyChain.weight_nonneg",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M047.YangMillsToyChain.edge_bound",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M047.YangMillsToyChain.row_bound",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M047.YangMillsToyChain.chain_with_credit",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M047.YangMillsToyChain.uniform_cutoff_form",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M048.YangMillsToyGapCertificate.young_first",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M048.YangMillsToyGapCertificate.young_tail",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M048.YangMillsToyGapCertificate.first_row",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M048.YangMillsToyGapCertificate.second_row",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M048.YangMillsToyGapCertificate.third_row",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M048.YangMillsToyGapCertificate.later_rows",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M048.YangMillsToyGapCertificate.vacuum_trial",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M048.YangMillsToyGapCertificate.exact_candidate",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M048.YangMillsToyGapCertificate.candidate_exceeds_three",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M049.NeoYMAssemblyInstances.sq_step",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M049.NeoYMAssemblyInstances.mul_step",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M049.NeoYMAssemblyInstances.join_step",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M049.NeoYMAssemblyInstances.neo_assembled_dependency_search",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M049.NeoYMAssemblyInstances.neo_assembled_guided_search",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M049.NeoYMAssemblyInstances.neo_assembled_rewriting",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M049.NeoYMAssemblyInstances.neo_assembled_positivity_search",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M049.NeoYMAssemblyInstances.neo_assembled_nonlinear",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M049.NeoYMAssemblyInstances.neo_assembled_automation",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M050.NeoYMJoinInstances.neo_join_nonlinear",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M050.NeoYMJoinInstances.neo_join_normalization",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M050.NeoYMJoinInstances.neo_join_rewriting",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M050.NeoYMJoinInstances.neo_join_retrieval",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M051.NeoYMSpectralFork.neo_ordered_retry_retrieval",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M051.NeoYMSpectralFork.neo_square_nonnegative_retrieval",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M051.NeoYMSpectralFork.neo_multiply_bound_retrieval",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M051.NeoYMSpectralFork.neo_multiply_bound_algebra_retry",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M051.NeoYMSpectralFork.neo_weighted_join_retrieval",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M052.NeoYMSpectralInstances.neo_eigenvector_action_simplification",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M052.NeoYMSpectralInstances.neo_eigenvector_action_automation",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M052.NeoYMSpectralInstances.neo_unit_eigenvector_simplification",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M052.NeoYMSpectralInstances.neo_unit_eigenvector_automation",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M052.NeoYMSpectralInstances.neo_orthogonal_pair_automation",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M052.NeoYMSpectralInstances.neo_coordinate_cancel_algebra",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M053.NeoYMVerifiedInstances.verified_eigenvector_action",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M053.NeoYMVerifiedInstances.verified_unit_eigenvector",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M053.NeoYMVerifiedInstances.verified_orthogonal_pair",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M053.NeoYMVerifiedInstances.verified_coordinate_cancel",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M053.NeoYMVerifiedInstances.verified_sorted_spectrum",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M053.NeoYMVerifiedInstances.sq_step",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M053.NeoYMVerifiedInstances.mul_step",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M053.NeoYMVerifiedInstances.join_step",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M053.NeoYMVerifiedInstances.verified_weighted_upper",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M054.YangMillsToyChain.weight_nonneg",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M054.YangMillsToyChain.edge_bound",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M054.YangMillsToyChain.row_bound",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M054.YangMillsToyChain.chain_with_credit",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M054.YangMillsToyChain.uniform_cutoff_form",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M054.YangMillsToySpectralBridge.cancel_coordinate",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M054.YangMillsToySpectralBridge.coefficient_nonzero",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M054.YangMillsToySpectralBridge.weighted_upper",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M054.YangMillsToySpectralBridge.lower_second_eigenvalue",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M054.YangMillsToySpectralBridge.bound_ground_from_trial",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M054.YangMillsToySpectralBridge.conditional_finite_gap",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M054.YangMillsToyComplete.trial_zero",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M054.YangMillsToyComplete.trial_one",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M054.YangMillsToyComplete.trial_tail",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M054.YangMillsToyComplete.trial_norm",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M054.YangMillsToyComplete.trial_energy",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M054.YangMillsToyComplete.finite_chain_gap_from_spectral_data",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M055.YangMillsToySpectralBridge.cancel_coordinate",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M055.YangMillsToySpectralBridge.coefficient_nonzero",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M055.YangMillsToySpectralBridge.weighted_upper",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M055.YangMillsToySpectralBridge.lower_second_eigenvalue",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M055.YangMillsToySpectralBridge.bound_ground_from_trial",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M055.YangMillsToySpectralBridge.conditional_finite_gap",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M057.DualMillion.native_gate_gate_0_20000001",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M057.DualMillion.native_gate_gate_0_20050000",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M057.DualMillion.native_gate_gate_1_20050001",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M057.DualMillion.native_gate_gate_1_20100000",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M057.DualMillion.native_gate_gate_2_20100001",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M057.DualMillion.native_gate_gate_2_20150000",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M057.DualMillion.native_gate_gate_3_20150001",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M057.DualMillion.native_gate_gate_3_20200000",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M057.DualMillion.native_gate_gate_4_20200001",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M057.DualMillion.native_gate_gate_4_20250000",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M057.DualMillion.native_gate_gate_5_20250001",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M057.DualMillion.native_gate_gate_5_20300000",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M057.DualMillion.native_gate_gate_6_20300001",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M057.DualMillion.native_gate_gate_6_20350000",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M057.DualMillion.native_gate_gate_7_20350001",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M057.DualMillion.native_gate_gate_7_20400000",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M057.DualMillion.native_gate_gate_8_20400001",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M057.DualMillion.native_gate_gate_8_20450000",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M057.DualMillion.native_gate_gate_9_20450001",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M057.DualMillion.native_gate_gate_9_20500000",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M057.DualMillion.native_gate_gate_10_20500001",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M057.DualMillion.native_gate_gate_10_20550000",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M057.DualMillion.native_gate_gate_11_20550001",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M057.DualMillion.native_gate_gate_11_20600000",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M057.DualMillion.native_gate_gate_12_20600001",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M057.DualMillion.native_gate_gate_12_20650000",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M057.DualMillion.native_gate_gate_13_20650001",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M057.DualMillion.native_gate_gate_13_20700000",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M057.DualMillion.native_gate_gate_14_20700001",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M057.DualMillion.native_gate_gate_14_20750000",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M057.DualMillion.native_gate_gate_15_20750001",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M057.DualMillion.native_gate_gate_15_20800000",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M057.DualMillion.native_gate_gate_16_20800001",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M057.DualMillion.native_gate_gate_16_20850000",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M057.DualMillion.native_gate_gate_17_20850001",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M057.DualMillion.native_gate_gate_17_20900000",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M057.DualMillion.native_gate_gate_18_20900001",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M057.DualMillion.native_gate_gate_18_20950000",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M057.DualMillion.native_gate_gate_19_20950001",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M057.DualMillion.native_gate_gate_19_21000000",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.TransferLinked.YMTransfer.finite_mediator_bound",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.TransferLinked.YMTransfer.r2_energy_bound",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M061.YMTransfer.Influence.likelihood_envelope",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M061.YMTransfer.Influence.likelihood_ratio_tv_bound",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M061.YMTransfer.Influence.block_weighted_elimination",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M061.YMTransfer.Influence.two_projection_variance",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M061.YMTransfer.Influence.min_sq_le_product",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M062.YMTransfer.Decomposition.triple_square",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M062.YMTransfer.Decomposition.coarse_bridge_from_edges",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M062.YMTransfer.Decomposition.partition_coarse_bridge",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M062.YMTransfer.Decomposition.decomposition_gap",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M063.YMTransfer.Training.reciprocal_floor",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M063.YMTransfer.Training.restricted_mass_floor",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M063.YMTransfer.Training.zero_loading",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M063.YMTransfer.Training.ratio_payload_bound",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M063.YMTransfer.Training.edge_weight_budget",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.M063.YMTransfer.Training.weighted_midpoint_budget",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.TransferLinked.YMTransfer.overlap_mediator_exists",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.TransferLinked.YMTransfer.finite_overlap_comparison",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.SU2MatrixBridge.su2_norm_source",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.SU2MatrixBridge.su2_mem",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.SU2MatrixBridge.M05_basis",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.SU2MatrixBridge.M06_lift",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.SU2MatrixBridge.M00_candidate_range",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.SU2MatrixBridge.held_i_sq",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.SU2MatrixBridge.held_j_sq",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.SU2MatrixBridge.held_ij",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.SU2MatrixBridge.held_ji",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.ConstructedDomain.period_ge_four",
+      "axioms": [
+        "propext"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.ConstructedDomain.period_even",
+      "axioms": [
+        "propext"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.ConstructedDomain.next_temporal_time",
+      "axioms": [
+        "propext"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.ConstructedDomain.next_spatial_time",
+      "axioms": [
+        "propext"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.ConstructedDomain.spatialNext_other",
+      "axioms": [
+        "propext"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.ConstructedDomain.spatialNext_at_value",
+      "axioms": [
+        "propext"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.ConstructedDomain.spatialNext_commute",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.ConstructedDomain.next_mixed_commute",
+      "axioms": [
+        "propext"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.ConstructedDomain.next_distinct_commute",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.ConstructedDomain.plaquette_closed",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.ConstructedDomain.outgoing_direction_distinct",
+      "axioms": [
+        "propext"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.ConstructedDomain.contains_first_iff",
+      "axioms": [
+        "propext"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.ConstructedDomain.contains_second_iff",
+      "axioms": [
+        "propext"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.ConstructedDomain.next_spatial_other_coordinate",
+      "axioms": [
+        "propext"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.ConstructedDomain.next_non_temporal_time",
+      "axioms": [
+        "propext"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.ConstructedDomain.raw_four_distinct_given_steps",
+      "axioms": [
+        "propext"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.ConstructedDomain.contains_direction",
+      "axioms": [
+        "propext"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.ConstructedDomain.moved_same_time",
+      "axioms": [
+        "propext"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.ConstructedDomain.moved_same_coordinate",
+      "axioms": [
+        "propext"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.ConstructedDomain.anchor_unique_distinct_direction",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.ConstructedDomain.directionRank_injective",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.ConstructedDomain.pair_match",
+      "axioms": [
+        "propext"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.ConstructedDomain.canonical_shared_distinct_direction_unique",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.ConstructedDomain.contains_swap_iff",
+      "axioms": [
+        "propext"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.ConstructedDomain.spatial_next_no_fixed",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.ConstructedDomain.next_no_fixed",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.ConstructedDomain.raw_four_distinct",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.ConstructedDomain.canonical_order_either",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.ConstructedDomain.spatial_two_step_no_fixed",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.ConstructedDomain.next_distinct_no_two_return",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.ConstructedDomain.next_temporal_twice_nonfixed",
+      "axioms": [
+        "propext"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.ConstructedDomain.next_two_step_no_return",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.ConstructedDomain.same_direction_distinct_anchor",
+      "axioms": [],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.ConstructedDomain.two_choice_distinct_pair",
+      "axioms": [],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.ConstructedDomain.first_axis_opposite_anchors",
+      "axioms": [
+        "propext"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.ConstructedDomain.second_axis_opposite_anchors",
+      "axioms": [
+        "propext"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.ConstructedDomain.canonical_opposite_anchor_extraction",
+      "axioms": [
+        "propext"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.ConstructedDomain.spatial_next_own_coordinate_nonfixed",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.ConstructedDomain.next_temporal_ne_spatial",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.ConstructedDomain.next_spatial_ne_of_ne",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.ConstructedDomain.next_direction_injective",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.ConstructedDomain.opposite_same_orientation_unique",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.ConstructedDomain.opposite_reversed_orientation_impossible",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.ConstructedDomain.opposite_anchor_pair_unique",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.ConstructedDomain.canonical_shared_same_direction_unique",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.ConstructedDomain.canonical_shared_raw_link_unique",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "AxiomWilsonStationaryCandidate.su2_subset_unit_box",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "AxiomWilsonStationaryCandidate.su2_set_compact",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "AxiomWilsonStationaryCandidate.det_one_preimage_closed",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "AxiomWilsonStationaryCandidate.det_mker_eq_preimage",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "_private._stdin.0.AxiomWilsonStationaryCandidate.su2_ambient_unitary_closed",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "AxiomWilsonStationaryCandidate.su2_set_closed",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "AxiomWilsonStationaryCandidate.su2_entry_norm_le_one",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "AxiomWilsonStationaryCandidate.su2_unit_box_compact",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "AxiomWilsonStationaryCandidate.su2_subset_unit_box",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "AxiomWilsonStationaryCandidate.su2_set_compact",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "AxiomWilsonStationaryCandidate.su2_compactSpace",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "AxiomWilsonStationaryCandidate.su2_continuous_star",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "AxiomWilsonStationaryCandidate.su2_continuous_inv",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "AxiomWilsonStationaryCandidate.su2_topological_group",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "AxiomWilsonStationaryCandidate.Omega",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "AxiomWilsonStationaryCandidate.su2_trace_defect_bounded",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.ConstructedDomain.finiteTimePeriod",
+      "axioms": [
+        "propext"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.ConstructedDomain.FiniteRawLink",
+      "axioms": [
+        "propext"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.ConstructedDomain.finiteDirectionToRaw",
+      "axioms": [],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.ConstructedDomain.finiteTimeNext",
+      "axioms": [
+        "propext"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.ConstructedDomain.finiteNext",
+      "axioms": [
+        "propext"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.ConstructedDomain.finitePlaquette",
+      "axioms": [
+        "propext"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.ConstructedDomain.finitePlaquetteHolonomy",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.ConstructedDomain.finiteDirectionRank",
+      "axioms": [],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.ConstructedDomain.finitePlaquetteDefect",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.ConstructedDomain.finiteWilsonAction",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.ConstructedDomain.finitePlaquetteHolonomy_continuous",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.ConstructedDomain.finitePlaquetteDefect_continuous",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.ConstructedDomain.finiteWilsonAction_continuous",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.ConstructedDomain.finiteWilsonWeight",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.ConstructedDomain.finiteWilsonWeight_continuous",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.ConstructedDomain.finiteWilsonWeight_measurable",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.ConstructedDomain.finiteWilsonWeight_pos",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.ConstructedDomain.finiteWilsonWeight_lt_top",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.ConstructedDomain.finitePlaquetteDefect_nonneg",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.ConstructedDomain.finiteWilsonAction_nonneg",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.ConstructedDomain.finiteWilsonWeight_le_one",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "AxiomWilsonStationaryCandidate.su2NormalizedHaar",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "AxiomWilsonStationaryCandidate.su2NormalizedHaar_univ",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "AxiomWilsonStationaryCandidate.finiteProductHaar",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "AxiomWilsonStationaryCandidate.finiteProductHaar_univ",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "AxiomWilsonStationaryCandidate.finiteWilsonZ",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "AxiomWilsonStationaryCandidate.finiteWilsonZ_pos",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "AxiomWilsonStationaryCandidate.finiteWilsonZ_le_one",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "AxiomWilsonStationaryCandidate.finiteWilsonZ_lt_top",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "AxiomWilsonStationaryCandidate.finiteWilsonMeasure",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "AxiomWilsonStationaryCandidate.finiteWilsonMeasure_univ",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "AxiomWilsonStationaryCandidate.finiteWilsonMeasure_probability",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "AxiomWilsonStationaryCandidate.finiteWilsonAction_le_two_sum",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "AxiomWilsonStationaryCandidate.finiteWilsonWeightFloor_pos",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "AxiomWilsonStationaryCandidate.finiteWilsonWeight_ge_floor",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "AxiomWilsonStationaryCandidate.finiteWilsonZ_ge_floor",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "AxiomWilsonStationaryCandidate.finiteWilsonMeasure_lower",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "AxiomWilsonStationaryCandidate.finiteWilsonMeasure_upper",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "AxiomWilsonStationaryCandidate.finiteSU2C01_verified",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "AxiomWilsonStationaryCandidate.finiteNext_distinct_commute",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "AxiomWilsonStationaryCandidate.finitePlaquetteHolonomy_gauge",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "AxiomWilsonStationaryCandidate.finitePlaquetteDefect_gauge",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "AxiomWilsonStationaryCandidate.finiteWilsonAction_gauge",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "AxiomWilsonStationaryCandidate.finiteWilsonWeight_gauge",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "AxiomWilsonStationaryCandidate.su2NormalizedHaar_right_map_univ",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "AxiomWilsonStationaryCandidate.su2NormalizedHaar_right_invariant",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "AxiomWilsonStationaryCandidate.finiteProductHaar_gauge_preserving",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "AxiomWilsonStationaryCandidate.finiteWilsonMeasure_gauge_preserving",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "AxiomWilsonStationaryCandidate.finiteSU2C02_verified",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "AxiomWilsonStationaryCandidate.finiteSU2VerifiedContinuumPrefix_verified",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "AxiomWilsonStationaryCandidate.legacyConditionalBindFiniteSU2FirstTwo_c01",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "AxiomWilsonStationaryCandidate.legacyConditionalBindFiniteSU2FirstTwo_c02",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.ConstructedDomain.finiteTimeReflectLink_involutive",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.ConstructedDomain.finiteTimeReflectLink_reverse_next",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.ConstructedDomain.finiteTimeNext_val_cases",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.ConstructedDomain.finiteTimeReflectSite_val",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.ConstructedDomain.finiteTimeReflectSite_involutive",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.ConstructedDomain.finiteTimeReflectSite_reverse_next",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.ConstructedDomain.finiteReflectRawLink_involutive",
+      "axioms": [
+        "propext"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.ConstructedDomain.finiteReflectSignedLink_source",
+      "axioms": [
+        "propext"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.ConstructedDomain.finiteReflectSignedLink_target",
+      "axioms": [
+        "propext"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.ConstructedDomain.finiteSiteRawReflection_involutive",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.ConstructedDomain.finiteLinkRawReflection_involutive",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.ConstructedDomain.finiteReflectConfiguration_involutive",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.ConstructedDomain.finiteReflectConfiguration_signedValue",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.ConstructedDomain.finitePathHolonomy_reflect",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.ConstructedDomain.finitePlaquetteHolonomy_reflect_path",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.ConstructedDomain.finiteSiteConfigurationReflection_involutive",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.ConstructedDomain.finiteLinkConfigurationReflection_involutive",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.ConstructedDomain.finitePlaquetteHolonomy_reflect_spatial",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.ConstructedDomain.finitePlaquetteHolonomy_reflect_mixed",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.ConstructedDomain.finiteSU2_trace_re_inv",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.ConstructedDomain.finiteSU2_trace_conj",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.ConstructedDomain.finiteReflectOrigin_involutive",
+      "axioms": [
+        "propext"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.ConstructedDomain.finiteReflectMixedAnchor_involutive",
+      "axioms": [
+        "propext"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.ConstructedDomain.finitePlaquetteDefect_reflect_mixed",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.ConstructedDomain.finitePlaquetteDefect_reflect_spatial",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.ConstructedDomain.finitePlaquetteDefect_reflect_pair_sum",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.ConstructedDomain.finiteWilsonAction_reflect",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.ConstructedDomain.finiteSiteWilsonAction_reflect",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.ConstructedDomain.finiteWilsonWeight_reflect",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.ConstructedDomain.finiteSiteWilsonWeight_reflect",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.ConstructedDomain.finiteTimePeriod_eq_two_half",
+      "axioms": [
+        "propext"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.ConstructedDomain.finiteSiteHalfPeriod_pos",
+      "axioms": [
+        "propext"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.ConstructedDomain.finiteSiteLinkSide_fixed_iff",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.ConstructedDomain.finiteSiteLinkSide_reflect",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.ConstructedDomain.finiteSitePlaquetteAnchor_reflectSide",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.ConstructedDomain.finiteTimeNext_site_pos_upper",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.ConstructedDomain.finiteTimeNext_site_neg_endpoint",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.ConstructedDomain.finiteSiteSpatialEndpoint_side",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.ConstructedDomain.finiteSiteRawLink_fixed_of_side",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.ConstructedDomain.finiteSitePlaquette_supported",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.ConstructedDomain.finiteSitePlaquetteAnchor_involutive",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.ConstructedDomain.finitePlaquetteDefect_site_reanchor",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.ConstructedDomain.finiteWilsonAction_site_three_parts",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.ConstructedDomain.finiteSiteActionPart_reflect",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.ConstructedDomain.finiteWilsonAction_site_split",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.ConstructedDomain.finitePlaquetteDefect_congr_raw",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "MassGapArchive.ConstructedDomain.finiteSiteActionPart_supported",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "AxiomWilsonStationaryCandidate.su2NormalizedHaar_inv_univ",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "AxiomWilsonStationaryCandidate.su2NormalizedHaar_inv_invariant",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "AxiomWilsonStationaryCandidate.su2NormalizedHaar_inv_preserving",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "AxiomWilsonStationaryCandidate.finiteSiteRawPermutation_haar_preserving",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "AxiomWilsonStationaryCandidate.finiteTemporalInversion_haar_preserving",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "AxiomWilsonStationaryCandidate.finiteSiteReflection_haar_preserving",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "AxiomWilsonStationaryCandidate.finiteSiteWilsonMeasure_reflection_preserving",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "AxiomWilsonStationaryCandidate.finiteSiteNegativeIndex_side",
+      "axioms": [
+        "propext"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "AxiomWilsonStationaryCandidate.finiteSiteCoordinates_fixed_apply",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "AxiomWilsonStationaryCandidate.finiteSiteCoordinates_positive_apply",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "AxiomWilsonStationaryCandidate.finiteSiteCoordinates_negative_apply",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "AxiomWilsonStationaryCandidate.finiteSiteCoordinates_haar_preserving",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "AxiomWilsonStationaryCandidate.finiteSitePositiveIndex_side",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "AxiomWilsonStationaryCandidate.finiteSiteMirror_of_positive",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "AxiomWilsonStationaryCandidate.finiteSiteMirror_of_negative",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "AxiomWilsonStationaryCandidate.finiteSiteMirrorPositive_side",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "AxiomWilsonStationaryCandidate.finiteSiteMirrorNegative_side",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "AxiomWilsonStationaryCandidate.siteFold_haar_preserving",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "AxiomWilsonStationaryCandidate.haar_site_reflection_square",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "AxiomWilsonStationaryCandidate.siteHalfWeight_factor",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "AxiomWilsonStationaryCandidate.finiteWilsonMeasure_site_reflection_positive",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "AxiomWilsonStationaryCandidate.finiteSU2C03Site_verified",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "AxiomWilsonStationaryCandidate.finiteLinkWilsonMeasure_reflection_preserving",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "AxiomWilsonStationaryCandidate.finiteWilsonAction_time_slices",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "AxiomWilsonStationaryCandidate.transferKernel_symm",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "AxiomWilsonStationaryCandidate.transferKernel_bounds",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "AxiomWilsonStationaryCandidate.transferKernel_gauge",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "AxiomWilsonStationaryCandidate.finiteWilsonZ_eq_transfer_trace",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "AxiomWilsonStationaryCandidate.transferOperator_selfAdjoint",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    },
+    {
+      "name": "AxiomWilsonStationaryCandidate.transferOperator_norm_le_one",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "scope": "native full-root axiom audit, not model-created; obligations remain conditional where statement is conditional",
+      "standardOnly": true
+    }
+  ],
+  "exactWholeRegisteredActionExamples": [
+    {
+      "n": "continuum_open_labels_count",
+      "line": 650,
+      "last": 650,
+      "statement": "theorem continuum_open_labels_count : continuumLedgerOpenIDs.length = 33 ",
+      "tactic": "decide",
+      "qualifiedName": "MassGapFull.continuum_open_labels_count",
+      "axioms": [],
+      "sourceOnly": true,
+      "standaloneReplay": false
+    },
+    {
+      "n": "source_open_labels_count",
+      "line": 651,
+      "last": 651,
+      "statement": "theorem source_open_labels_count : sourceGraphOpenIDs.length = 7 ",
+      "tactic": "decide",
+      "qualifiedName": "MassGapFull.source_open_labels_count",
+      "axioms": [],
+      "sourceOnly": true,
+      "standaloneReplay": false
+    },
+    {
+      "n": "source_blocked_labels_count",
+      "line": 652,
+      "last": 653,
+      "statement": "theorem source_blocked_labels_count : sourceGraphBlockedApplicationIDs.length = 14 ",
+      "tactic": "decide",
+      "qualifiedName": "MassGapFull.source_blocked_labels_count",
+      "axioms": [],
+      "sourceOnly": true,
+      "standaloneReplay": false
+    },
+    {
+      "n": "neo_eigenvector_action_simplification",
+      "line": 4924,
+      "last": 4925,
+      "statement": "theorem neo_eigenvector_action_simplification : T (hT.eigenvectorBasis hn i) = (hT.eigenvalues hn i : ℝ) • hT.eigenvectorBasis hn i ",
+      "tactic": "simp",
+      "qualifiedName": "MassGapArchive.M052.NeoYMSpectralInstances.neo_eigenvector_action_simplification",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "sourceOnly": true,
+      "standaloneReplay": false
+    },
+    {
+      "n": "neo_unit_eigenvector_simplification",
+      "line": 4946,
+      "last": 4947,
+      "statement": "theorem neo_unit_eigenvector_simplification : ‖hT.eigenvectorBasis hn i‖ = 1 ",
+      "tactic": "simp",
+      "qualifiedName": "MassGapArchive.M052.NeoYMSpectralInstances.neo_unit_eigenvector_simplification",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "sourceOnly": true,
+      "standaloneReplay": false
+    },
+    {
+      "n": "finiteSitePositiveIndex_side",
+      "line": 8928,
+      "last": 8929,
+      "statement": "theorem finiteSitePositiveIndex_side (k : Fin 3 → Nat) (t : Nat) (l : FiniteSitePositiveIndex k t) : finiteSiteLinkSide k t l.1.1 = .positive ",
+      "tactic": "grind",
+      "qualifiedName": "AxiomWilsonStationaryCandidate.finiteSitePositiveIndex_side",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "sourceOnly": true,
+      "standaloneReplay": false
+    }
+  ],
+  "recentAttemptEvidence": [
+    {
+      "family": "C12-rawSigma-split",
+      "name": "AxiomFiniteNeutralSourceTyping.rawSigma_le_of_rawRestrict_measurable",
+      "action": "grind",
+      "actualScript": "grind [measurable_iff_comap_le, rawSigma]",
+      "outcome": "accepted_with_explicit_verified_premises_and_hm_hypothesis",
+      "bareActionLabel": null,
+      "sourceBlob": "b4fef8e2e6e526d9eaf9bb4e918d07020a09a959",
+      "logBlob": "730b0460e4112a2ca954e78bf9f3191aabbeedb4",
+      "receiptBlob": "987d37f712995d2714822f15412628b5bb0b92fb"
+    },
+    {
+      "family": "C12-rawSigma-split",
+      "name": "AxiomFiniteNeutralSourceTyping.rawRestrict_measurable",
+      "action": "grind",
+      "actualScript": "grind [measurable_pi_iff]",
+      "outcome": "failed_with_residual_and_sorryAx",
+      "bareActionLabel": null,
+      "sourceBlob": "f4c2da5900f06bce9318939dfb3b88450aee2afc",
+      "logBlob": "c818ea61a544dcad2783ae730fb872948849cbc1",
+      "receiptBlob": "987d37f712995d2714822f15412628b5bb0b92fb"
+    },
+    {
+      "family": "C04-transferKernel-continuity",
+      "name": "AxiomWilsonStationaryCandidate.transferKernel_continuous",
+      "action": "grind",
+      "outcome": "failed_due_to_invalid_grind_premise_patterns_not_mathematical_refutation",
+      "bareActionLabel": null,
+      "logBlob": "9a954b64b6d8b8b4e4b89c171e21f783bffdd3ac",
+      "readmeBlob": "e3c6b0c235ed9b9c9f0ead04ca9e94466d98b3c5"
+    }
+  ],
+  "registryNote": "Only complete source-context exactly literal tactics matched to individual printed native axiom audit. Parameterized grinder actions are distinct from bare action registry, and conditional statements do not prove premises. No archive cases in independent practice splits."
+}

@@ -1,0 +1,575 @@
+{
+  "schema": "axiom.lean.curriculum.frozen-baseline-independent.v1",
+  "source": "exact archived Neo mathematical head feature and score implementation, independent JS replay not additional training",
+  "headBlob": "64933740e41a6f9dc5083a2a36360c62eb3176a2",
+  "receiptSHA256": "d6d49848c573438edfbc6aaf28c2e3c6011b17ad170bfb3416c423596ee7c299",
+  "matrixBlob": "64d8364ad438763747d9b9ddcf5fd559f65cc310",
+  "rows": [
+    {
+      "id": "p000",
+      "split": "train",
+      "family": "nat-linear",
+      "action": 6,
+      "tactic": "grind",
+      "accepted": true,
+      "grindAccepted": true,
+      "exactAccepted": true
+    },
+    {
+      "id": "p001",
+      "split": "train",
+      "family": "nat-linear",
+      "action": 6,
+      "tactic": "grind",
+      "accepted": true,
+      "grindAccepted": true,
+      "exactAccepted": true
+    },
+    {
+      "id": "p002",
+      "split": "train",
+      "family": "nat-linear",
+      "action": 6,
+      "tactic": "grind",
+      "accepted": true,
+      "grindAccepted": true,
+      "exactAccepted": true
+    },
+    {
+      "id": "p003",
+      "split": "train",
+      "family": "and-intro",
+      "action": 6,
+      "tactic": "grind",
+      "accepted": true,
+      "grindAccepted": true,
+      "exactAccepted": true
+    },
+    {
+      "id": "p004",
+      "split": "train",
+      "family": "and-intro",
+      "action": 6,
+      "tactic": "grind",
+      "accepted": true,
+      "grindAccepted": true,
+      "exactAccepted": false
+    },
+    {
+      "id": "p005",
+      "split": "train",
+      "family": "and-intro",
+      "action": 6,
+      "tactic": "grind",
+      "accepted": true,
+      "grindAccepted": true,
+      "exactAccepted": true
+    },
+    {
+      "id": "p006",
+      "split": "train",
+      "family": "boolean-eval",
+      "action": 6,
+      "tactic": "grind",
+      "accepted": true,
+      "grindAccepted": true,
+      "exactAccepted": true
+    },
+    {
+      "id": "p007",
+      "split": "train",
+      "family": "boolean-eval",
+      "action": 6,
+      "tactic": "grind",
+      "accepted": true,
+      "grindAccepted": true,
+      "exactAccepted": true
+    },
+    {
+      "id": "p008",
+      "split": "train",
+      "family": "boolean-eval",
+      "action": 6,
+      "tactic": "grind",
+      "accepted": true,
+      "grindAccepted": true,
+      "exactAccepted": true
+    },
+    {
+      "id": "p009",
+      "split": "train",
+      "family": "list-empty",
+      "action": 6,
+      "tactic": "grind",
+      "accepted": true,
+      "grindAccepted": true,
+      "exactAccepted": true
+    },
+    {
+      "id": "p010",
+      "split": "train",
+      "family": "list-empty",
+      "action": 6,
+      "tactic": "grind",
+      "accepted": true,
+      "grindAccepted": true,
+      "exactAccepted": true
+    },
+    {
+      "id": "p011",
+      "split": "train",
+      "family": "list-empty",
+      "action": 6,
+      "tactic": "grind",
+      "accepted": true,
+      "grindAccepted": true,
+      "exactAccepted": true
+    },
+    {
+      "id": "p012",
+      "split": "train",
+      "family": "option-map",
+      "action": 6,
+      "tactic": "grind",
+      "accepted": true,
+      "grindAccepted": true,
+      "exactAccepted": true
+    },
+    {
+      "id": "p013",
+      "split": "train",
+      "family": "option-map",
+      "action": 6,
+      "tactic": "grind",
+      "accepted": true,
+      "grindAccepted": true,
+      "exactAccepted": true
+    },
+    {
+      "id": "p014",
+      "split": "train",
+      "family": "option-map",
+      "action": 6,
+      "tactic": "grind",
+      "accepted": true,
+      "grindAccepted": true,
+      "exactAccepted": true
+    },
+    {
+      "id": "p015",
+      "split": "train",
+      "family": "equality-rewrite",
+      "action": 6,
+      "tactic": "grind",
+      "accepted": true,
+      "grindAccepted": true,
+      "exactAccepted": true
+    },
+    {
+      "id": "p016",
+      "split": "train",
+      "family": "equality-rewrite",
+      "action": 6,
+      "tactic": "grind",
+      "accepted": true,
+      "grindAccepted": true,
+      "exactAccepted": false
+    },
+    {
+      "id": "p017",
+      "split": "train",
+      "family": "equality-rewrite",
+      "action": 6,
+      "tactic": "grind",
+      "accepted": true,
+      "grindAccepted": true,
+      "exactAccepted": true
+    },
+    {
+      "id": "p018",
+      "split": "train",
+      "family": "int-bound",
+      "action": 6,
+      "tactic": "grind",
+      "accepted": true,
+      "grindAccepted": true,
+      "exactAccepted": false
+    },
+    {
+      "id": "p019",
+      "split": "train",
+      "family": "int-bound",
+      "action": 6,
+      "tactic": "grind",
+      "accepted": true,
+      "grindAccepted": true,
+      "exactAccepted": true
+    },
+    {
+      "id": "p020",
+      "split": "train",
+      "family": "int-bound",
+      "action": 6,
+      "tactic": "grind",
+      "accepted": true,
+      "grindAccepted": true,
+      "exactAccepted": true
+    },
+    {
+      "id": "p021",
+      "split": "train",
+      "family": "literal-decision",
+      "action": 6,
+      "tactic": "grind",
+      "accepted": true,
+      "grindAccepted": true,
+      "exactAccepted": true
+    },
+    {
+      "id": "p022",
+      "split": "train",
+      "family": "literal-decision",
+      "action": 6,
+      "tactic": "grind",
+      "accepted": true,
+      "grindAccepted": true,
+      "exactAccepted": true
+    },
+    {
+      "id": "p023",
+      "split": "train",
+      "family": "literal-decision",
+      "action": 6,
+      "tactic": "grind",
+      "accepted": true,
+      "grindAccepted": true,
+      "exactAccepted": true
+    },
+    {
+      "id": "p024",
+      "split": "dev",
+      "family": "and-elimination",
+      "action": 6,
+      "tactic": "grind",
+      "accepted": true,
+      "grindAccepted": true,
+      "exactAccepted": true
+    },
+    {
+      "id": "p025",
+      "split": "dev",
+      "family": "and-elimination",
+      "action": 6,
+      "tactic": "grind",
+      "accepted": true,
+      "grindAccepted": true,
+      "exactAccepted": true
+    },
+    {
+      "id": "p026",
+      "split": "dev",
+      "family": "and-elimination",
+      "action": 6,
+      "tactic": "grind",
+      "accepted": true,
+      "grindAccepted": true,
+      "exactAccepted": false
+    },
+    {
+      "id": "p027",
+      "split": "dev",
+      "family": "nat-subtraction",
+      "action": 6,
+      "tactic": "grind",
+      "accepted": true,
+      "grindAccepted": true,
+      "exactAccepted": true
+    },
+    {
+      "id": "p028",
+      "split": "dev",
+      "family": "nat-subtraction",
+      "action": 6,
+      "tactic": "grind",
+      "accepted": true,
+      "grindAccepted": true,
+      "exactAccepted": true
+    },
+    {
+      "id": "p029",
+      "split": "dev",
+      "family": "nat-subtraction",
+      "action": 6,
+      "tactic": "grind",
+      "accepted": true,
+      "grindAccepted": true,
+      "exactAccepted": true
+    },
+    {
+      "id": "p030",
+      "split": "dev",
+      "family": "product-projections",
+      "action": 6,
+      "tactic": "grind",
+      "accepted": true,
+      "grindAccepted": true,
+      "exactAccepted": true
+    },
+    {
+      "id": "p031",
+      "split": "dev",
+      "family": "product-projections",
+      "action": 6,
+      "tactic": "grind",
+      "accepted": true,
+      "grindAccepted": true,
+      "exactAccepted": true
+    },
+    {
+      "id": "p032",
+      "split": "dev",
+      "family": "product-projections",
+      "action": 6,
+      "tactic": "grind",
+      "accepted": true,
+      "grindAccepted": true,
+      "exactAccepted": false
+    },
+    {
+      "id": "p033",
+      "split": "heldout",
+      "family": "disjunction",
+      "action": 6,
+      "tactic": "grind",
+      "accepted": true,
+      "grindAccepted": true,
+      "exactAccepted": true
+    },
+    {
+      "id": "p034",
+      "split": "heldout",
+      "family": "disjunction",
+      "action": 6,
+      "tactic": "grind",
+      "accepted": true,
+      "grindAccepted": true,
+      "exactAccepted": true
+    },
+    {
+      "id": "p035",
+      "split": "heldout",
+      "family": "disjunction",
+      "action": 6,
+      "tactic": "grind",
+      "accepted": true,
+      "grindAccepted": true,
+      "exactAccepted": true
+    },
+    {
+      "id": "p036",
+      "split": "heldout",
+      "family": "nat-successor",
+      "action": 6,
+      "tactic": "grind",
+      "accepted": true,
+      "grindAccepted": true,
+      "exactAccepted": true
+    },
+    {
+      "id": "p037",
+      "split": "heldout",
+      "family": "nat-successor",
+      "action": 6,
+      "tactic": "grind",
+      "accepted": true,
+      "grindAccepted": true,
+      "exactAccepted": true
+    },
+    {
+      "id": "p038",
+      "split": "heldout",
+      "family": "nat-successor",
+      "action": 6,
+      "tactic": "grind",
+      "accepted": true,
+      "grindAccepted": true,
+      "exactAccepted": true
+    },
+    {
+      "id": "p039",
+      "split": "heldout",
+      "family": "set-membership",
+      "action": 6,
+      "tactic": "grind",
+      "accepted": true,
+      "grindAccepted": true,
+      "exactAccepted": true
+    },
+    {
+      "id": "p040",
+      "split": "heldout",
+      "family": "set-membership",
+      "action": 6,
+      "tactic": "grind",
+      "accepted": true,
+      "grindAccepted": true,
+      "exactAccepted": true
+    },
+    {
+      "id": "p041",
+      "split": "heldout",
+      "family": "set-membership",
+      "action": 6,
+      "tactic": "grind",
+      "accepted": true,
+      "grindAccepted": true,
+      "exactAccepted": true
+    },
+    {
+      "id": "p042",
+      "split": "heldout",
+      "family": "function-ext",
+      "action": 6,
+      "tactic": "grind",
+      "accepted": true,
+      "grindAccepted": true,
+      "exactAccepted": true
+    },
+    {
+      "id": "p043",
+      "split": "heldout",
+      "family": "function-ext",
+      "action": 6,
+      "tactic": "grind",
+      "accepted": true,
+      "grindAccepted": true,
+      "exactAccepted": true
+    },
+    {
+      "id": "p044",
+      "split": "heldout",
+      "family": "function-ext",
+      "action": 6,
+      "tactic": "grind",
+      "accepted": true,
+      "grindAccepted": true,
+      "exactAccepted": true
+    },
+    {
+      "id": "p045",
+      "split": "heldout",
+      "family": "ring-distribution",
+      "action": 6,
+      "tactic": "grind",
+      "accepted": true,
+      "grindAccepted": true,
+      "exactAccepted": true
+    },
+    {
+      "id": "p046",
+      "split": "heldout",
+      "family": "ring-distribution",
+      "action": 6,
+      "tactic": "grind",
+      "accepted": true,
+      "grindAccepted": true,
+      "exactAccepted": true
+    },
+    {
+      "id": "p047",
+      "split": "heldout",
+      "family": "ring-distribution",
+      "action": 6,
+      "tactic": "grind",
+      "accepted": true,
+      "grindAccepted": true,
+      "exactAccepted": true
+    },
+    {
+      "id": "p048",
+      "split": "negative-control",
+      "family": "unproved-proposition",
+      "action": 6,
+      "tactic": "grind",
+      "accepted": false,
+      "grindAccepted": false,
+      "exactAccepted": false
+    },
+    {
+      "id": "p049",
+      "split": "negative-control",
+      "family": "unproved-proposition",
+      "action": 6,
+      "tactic": "grind",
+      "accepted": false,
+      "grindAccepted": false,
+      "exactAccepted": false
+    },
+    {
+      "id": "p050",
+      "split": "negative-control",
+      "family": "unproved-proposition",
+      "action": 6,
+      "tactic": "grind",
+      "accepted": false,
+      "grindAccepted": false,
+      "exactAccepted": false
+    },
+    {
+      "id": "p051",
+      "split": "negative-control",
+      "family": "conditional-false",
+      "action": 6,
+      "tactic": "grind",
+      "accepted": false,
+      "grindAccepted": false,
+      "exactAccepted": false
+    },
+    {
+      "id": "p052",
+      "split": "negative-control",
+      "family": "conditional-false",
+      "action": 6,
+      "tactic": "grind",
+      "accepted": false,
+      "grindAccepted": false,
+      "exactAccepted": false
+    },
+    {
+      "id": "p053",
+      "split": "negative-control",
+      "family": "conditional-false",
+      "action": 6,
+      "tactic": "grind",
+      "accepted": false,
+      "grindAccepted": false,
+      "exactAccepted": false
+    }
+  ],
+  "summary": {
+    "train": {
+      "n": 24,
+      "baseAccepted": 24,
+      "grindAccepted": 24,
+      "exactAccepted": 21
+    },
+    "dev": {
+      "n": 9,
+      "baseAccepted": 9,
+      "grindAccepted": 9,
+      "exactAccepted": 7
+    },
+    "heldout": {
+      "n": 15,
+      "baseAccepted": 15,
+      "grindAccepted": 15,
+      "exactAccepted": 15
+    },
+    "negative-control": {
+      "n": 6,
+      "baseAccepted": 0,
+      "grindAccepted": 0,
+      "exactAccepted": 0
+    }
+  }
+}

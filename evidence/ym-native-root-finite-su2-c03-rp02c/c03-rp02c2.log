@@ -1,0 +1,61 @@
+MassGapArchive.ConstructedDomain.RawLink (k : Fin 3 → ℕ) : Type
+MassGapArchive.ConstructedDomain.plaquette (k : Fin 3 → ℕ) (x : Origin k) (d e : Direction) :
+  d ≠ e → List (RawLink k × Bool)
+'MassGapArchive.ConstructedDomain.period_ge_four' depends on axioms: [propext]
+'MassGapArchive.ConstructedDomain.period_even' depends on axioms: [propext]
+'MassGapArchive.ConstructedDomain.next_temporal_time' depends on axioms: [propext]
+'MassGapArchive.ConstructedDomain.next_spatial_time' depends on axioms: [propext]
+'MassGapArchive.ConstructedDomain.finiteTimeReflectLink_involutive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MassGapArchive.ConstructedDomain.finiteTimeReflectLink_reverse_next' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MassGapArchive.ConstructedDomain.finiteTimeNext_val_cases' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGapArchive.ConstructedDomain.finiteTimeReflectSite_val' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGapArchive.ConstructedDomain.finiteTimeReflectSite_involutive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MassGapArchive.ConstructedDomain.finiteTimeReflectSite_reverse_next' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MassGapArchive.ConstructedDomain.finiteReflectRawLink_involutive' depends on axioms: [propext]
+'MassGapArchive.ConstructedDomain.finiteReflectSignedLink_source' depends on axioms: [propext]
+'MassGapArchive.ConstructedDomain.finiteReflectSignedLink_target' depends on axioms: [propext]
+'MassGapArchive.ConstructedDomain.finiteSiteRawReflection_involutive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MassGapArchive.ConstructedDomain.finiteLinkRawReflection_involutive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MassGapArchive.ConstructedDomain.finiteReflectConfiguration_involutive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MassGapArchive.ConstructedDomain.finiteReflectConfiguration_signedValue' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MassGapArchive.ConstructedDomain.finitePathHolonomy_reflect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGapArchive.ConstructedDomain.finitePlaquetteHolonomy_reflect_path' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MassGapArchive.ConstructedDomain.finiteSiteConfigurationReflection_involutive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MassGapArchive.ConstructedDomain.finiteLinkConfigurationReflection_involutive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MassGapArchive.ConstructedDomain.finitePlaquetteHolonomy_reflect_spatial' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MassGapArchive.ConstructedDomain.finitePlaquetteHolonomy_reflect_mixed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C03RP02c2.lean:334:2: error: `dsimp` made no progress
+'MassGapArchive.ConstructedDomain.finiteSU2_trace_re_inv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGapArchive.ConstructedDomain.finiteSU2_trace_conj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGapArchive.ConstructedDomain.finiteReflectOrigin_involutive' depends on axioms: [propext]
+'MassGapArchive.ConstructedDomain.finiteReflectMixedAnchor_involutive' depends on axioms: [propext]
+'MassGapArchive.ConstructedDomain.rp02cLocalDefect_reflect_mixed' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,23 @@
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C03NeoRawInverseLeaf2Pointwise.lean:8:36: error: redundant parameter `hf`, `grind` uses local hypotheses automatically
+tactic execution of Lean.Parser.Tactic.grind took 134ms
+'AxiomWilsonStationaryCandidate.finiteSiteMirrorMaps_right_raw' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+cumulative profiling times:
+	attribute application 0.462ms
+	congr simp thm 1.9ms
+	declTypeLinter 30.4ms
+	elaboration 14.9ms
+	fix level params 0.099ms
+	instantiate metavars 0.153ms
+	let-to-have transformation 0.383ms
+	process pre-definitions 6.88ms
+	share common exprs 0.58ms
+	simp 31.3ms
+	tactic execution 138ms
+	type checking 2.75ms
+	typeclass inference 39ms
+real 37.83
+user 1.36
+sys 6.56

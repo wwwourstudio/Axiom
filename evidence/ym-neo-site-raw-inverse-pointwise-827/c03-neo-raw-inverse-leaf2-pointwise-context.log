@@ -1,0 +1,32 @@
+grind took 118ms
+'AxiomWilsonStationaryCandidate.finiteSiteMirrorMaps_right_raw' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+cumulative profiling times:
+	attribute application 0.154ms
+	congr simp thm 0.909ms
+	declTypeLinter 17.5ms
+	elaboration 3.56ms
+	fix level params 0.0203ms
+	grind 118ms
+	grind ac 0.0192ms
+	grind cutsat 1.89ms
+	grind ematch 3.5ms
+	grind linarith 0.00371ms
+	grind mark subsingleton 10.4ms
+	grind ring 1.17ms
+	grind simp 33.3ms
+	instantiate metavars 0.195ms
+	let-to-have transformation 0.292ms
+	process pre-definitions 2.55ms
+	share common exprs 0.215ms
+	simp 8.38ms
+	sym canon 15.4ms
+	sym typeclass inference 85.2ms
+	tactic execution 48ms
+	tacticAnalysis 11.7ms
+	type checking 6.22ms
+	typeclass inference 10.1ms
+real 28.02
+user 1.64
+sys 5.38

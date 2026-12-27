@@ -1,0 +1,608 @@
+typeclass inference of SecondCountableTopology took 134ms
+'AxiomWilsonStationaryCandidate.transferStep_aestronglyMeasurable_try000' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+elaboration took 117ms
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C04NeoContinuityRankedDistinct.lean:30:9: error: invalid `grind` theorem, failed to find a usable pattern using different modifiers
+'AxiomWilsonStationaryCandidate.transferStep_aestronglyMeasurable_try001' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C04NeoContinuityRankedDistinct.lean:37:9: error: invalid `grind` theorem, failed to find a usable pattern using different modifiers
+'AxiomWilsonStationaryCandidate.transferStep_aestronglyMeasurable_try002' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+elaboration took 138ms
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C04NeoContinuityRankedDistinct.lean:44:2: error: `grind` has failed, use `+verbose` to obtain diagnostic information
+'AxiomWilsonStationaryCandidate.transferStep_aestronglyMeasurable_try003' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C04NeoContinuityRankedDistinct.lean:51:2: error: `grind` has failed, use `+verbose` to obtain diagnostic information
+'AxiomWilsonStationaryCandidate.transferStep_aestronglyMeasurable_try004' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C04NeoContinuityRankedDistinct.lean:58:31: warning: This simp argument is unused:
+  stepWeight_section_continuous
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [stepWeight_integrable, Integrable.aestronglyMeasurable]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'AxiomWilsonStationaryCandidate.transferStep_aestronglyMeasurable_try005' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+elaboration took 162ms
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C04NeoContinuityRankedDistinct.lean:64:181: error: unsolved goals
+k : Fin 3 → ℕ
+β : ℝ
+⊢ ∀ (a b : Omega k), AEStronglyMeasurable (fun a_1 => stepWeight k β a a_1 b) (temporalHaar k)
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C04NeoContinuityRankedDistinct.lean:65:8: warning: This simp argument is unused:
+  stepWeight_integrable
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [stepWeight_section_continuous]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C04NeoContinuityRankedDistinct.lean:65:31: warning: This simp argument is unused:
+  stepWeight_section_continuous
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [stepWeight_integrable]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'AxiomWilsonStationaryCandidate.transferStep_aestronglyMeasurable_try006' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AxiomWilsonStationaryCandidate.transferStep_aestronglyMeasurable_try007' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+elaboration took 129ms
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C04NeoContinuityRankedDistinct.lean:78:181: error: unsolved goals
+k : Fin 3 → ℕ
+β : ℝ
+⊢ ∀ (a b : Omega k), AEStronglyMeasurable (fun a_1 => stepWeight k β a a_1 b) (temporalHaar k)
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C04NeoContinuityRankedDistinct.lean:79:8: warning: This simp argument is unused:
+  stepWeight_section_continuous
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Integrable.aestronglyMeasurable]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C04NeoContinuityRankedDistinct.lean:79:39: warning: This simp argument is unused:
+  Integrable.aestronglyMeasurable
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [stepWeight_section_continuous]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'AxiomWilsonStationaryCandidate.transferStep_aestronglyMeasurable_try008' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C04NeoContinuityRankedDistinct.lean:85:181: error: unsolved goals
+k : Fin 3 → ℕ
+β : ℝ
+⊢ ∀ (a b : Omega k), AEStronglyMeasurable (fun a_1 => stepWeight k β a a_1 b) (temporalHaar k)
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C04NeoContinuityRankedDistinct.lean:86:8: warning: This simp argument is unused:
+  stepWeight_integrable
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'AxiomWilsonStationaryCandidate.transferStep_aestronglyMeasurable_try009' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C04NeoContinuityRankedDistinct.lean:92:181: error: unsolved goals
+k : Fin 3 → ℕ
+β : ℝ
+⊢ ∀ (a b : Omega k), AEStronglyMeasurable (fun a_1 => stepWeight k β a a_1 b) (temporalHaar k)
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C04NeoContinuityRankedDistinct.lean:93:8: warning: This simp argument is unused:
+  stepWeight_section_continuous
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'AxiomWilsonStationaryCandidate.transferStep_aestronglyMeasurable_try010' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+elaboration took 112ms
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C04NeoContinuityRankedDistinct.lean:99:181: error: unsolved goals
+k : Fin 3 → ℕ
+β : ℝ
+⊢ ∀ (a b : Omega k), AEStronglyMeasurable (fun a_1 => stepWeight k β a a_1 b) (temporalHaar k)
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C04NeoContinuityRankedDistinct.lean:100:8: warning: This simp argument is unused:
+  Integrable.aestronglyMeasurable
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'AxiomWilsonStationaryCandidate.transferStep_aestronglyMeasurable_try011' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C04NeoContinuityRankedDistinct.lean:106:181: error: unsolved goals
+k : Fin 3 → ℕ
+β : ℝ
+⊢ ∀ (a b : Omega k), AEStronglyMeasurable (fun a_1 => stepWeight k β a a_1 b) (temporalHaar k)
+'AxiomWilsonStationaryCandidate.transferStep_aestronglyMeasurable_try012' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C04NeoContinuityRankedDistinct.lean:114:2: error: Tactic `rfl` failed: Expected the goal to be a binary relation
+
+Hint: Reflexivity tactics can only be used on goals of the form `x ~ x` or `R x x`
+
+k : Fin 3 → ℕ
+β : ℝ
+⊢ ∀ (x : Omega k × Omega k), AEStronglyMeasurable (fun a => stepWeight k β x.1 a x.2) (temporalHaar k)
+'AxiomWilsonStationaryCandidate.transferStep_aestronglyMeasurable_try013' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C04NeoContinuityRankedDistinct.lean:121:2: error: Expected type must not contain free variables
+  ∀ (x : Omega k × Omega k), AEStronglyMeasurable (fun a => stepWeight k β x.1 a x.2) (temporalHaar k)
+
+Hint: Use the `+revert` option to automatically clean up and revert free variables
+'AxiomWilsonStationaryCandidate.transferStep_aestronglyMeasurable_try014' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C04NeoContinuityRankedDistinct.lean:128:12: error: omega could not prove the goal:
+No usable constraints found. You may need to unfold definitions so `omega` can see linear arithmetic facts about `Nat` and `Int`, which may also involve multiplication, division, and modular remainder by constants.
+'AxiomWilsonStationaryCandidate.transferStep_aestronglyMeasurable_try015' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C04NeoContinuityRankedDistinct.lean:135:10: error: omega could not prove the goal:
+No usable constraints found. You may need to unfold definitions so `omega` can see linear arithmetic facts about `Nat` and `Int`, which may also involve multiplication, division, and modular remainder by constants.
+'AxiomWilsonStationaryCandidate.transferStep_aestronglyMeasurable_try016' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+elaboration took 22s
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C04NeoContinuityRankedDistinct.lean:142:2: error: `exact?` could not close the goal. Try `apply?` to see partial suggestions.
+lazy discriminator import initialization took 20.5s
+librarySearch took 792ms
+elaboration took 138ms
+'AxiomWilsonStationaryCandidate.transferStep_aeNorm_le_one_try000' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+elaboration took 413ms
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C04NeoContinuityRankedDistinct.lean:149:2: error: `grind` has failed, use `+verbose` to obtain diagnostic information
+grind took 151ms
+'AxiomWilsonStationaryCandidate.transferStep_aeNorm_le_one_try001' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C04NeoContinuityRankedDistinct.lean:156:2: error: `grind` has failed, use `+verbose` to obtain diagnostic information
+'AxiomWilsonStationaryCandidate.transferStep_aeNorm_le_one_try002' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C04NeoContinuityRankedDistinct.lean:163:2: error: `grind` has failed, use `+verbose` to obtain diagnostic information
+'AxiomWilsonStationaryCandidate.transferStep_aeNorm_le_one_try003' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C04NeoContinuityRankedDistinct.lean:170:2: error: `grind` has failed, use `+verbose` to obtain diagnostic information
+'AxiomWilsonStationaryCandidate.transferStep_aeNorm_le_one_try004' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C04NeoContinuityRankedDistinct.lean:177:2: error: `grind` has failed, use `+verbose` to obtain diagnostic information
+'AxiomWilsonStationaryCandidate.transferStep_aeNorm_le_one_try005' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C04NeoContinuityRankedDistinct.lean:184:2: error: `grind` has failed, use `+verbose` to obtain diagnostic information
+'AxiomWilsonStationaryCandidate.transferStep_aeNorm_le_one_try006' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C04NeoContinuityRankedDistinct.lean:191:2: error: `grind` has failed, use `+verbose` to obtain diagnostic information
+'AxiomWilsonStationaryCandidate.transferStep_aeNorm_le_one_try007' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+elaboration took 313ms
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C04NeoContinuityRankedDistinct.lean:197:192: error: unsolved goals
+k : Fin 3 → ℕ
+β : ℝ
+hβ : 0 ≤ β
+⊢ ∀ (a b : Omega k), ∀ᵐ (a_1 : TemporalSlice k) ∂temporalHaar k, |stepWeight k β a a_1 b| ≤ 1
+simp took 119ms
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C04NeoContinuityRankedDistinct.lean:198:8: warning: This simp argument is unused:
+  stepWeight_bounds
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [transferFloor_pos, Filter.Eventually.of_forall]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C04NeoContinuityRankedDistinct.lean:198:27: warning: This simp argument is unused:
+  transferFloor_pos
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [stepWeight_bounds, Filter.Eventually.of_forall]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C04NeoContinuityRankedDistinct.lean:198:46: warning: This simp argument is unused:
+  Filter.Eventually.of_forall
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [stepWeight_bounds, transferFloor_pos]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'AxiomWilsonStationaryCandidate.transferStep_aeNorm_le_one_try008' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C04NeoContinuityRankedDistinct.lean:204:192: error: unsolved goals
+k : Fin 3 → ℕ
+β : ℝ
+hβ : 0 ≤ β
+⊢ ∀ (a b : Omega k), ∀ᵐ (a_1 : TemporalSlice k) ∂temporalHaar k, |stepWeight k β a a_1 b| ≤ 1
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C04NeoContinuityRankedDistinct.lean:205:8: warning: This simp argument is unused:
+  stepWeight_bounds
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [transferFloor_pos]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C04NeoContinuityRankedDistinct.lean:205:27: warning: This simp argument is unused:
+  transferFloor_pos
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [stepWeight_bounds]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'AxiomWilsonStationaryCandidate.transferStep_aeNorm_le_one_try009' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+elaboration took 168ms
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C04NeoContinuityRankedDistinct.lean:211:192: error: unsolved goals
+k : Fin 3 → ℕ
+β : ℝ
+hβ : 0 ≤ β
+⊢ ∀ (a b : Omega k), ∀ᵐ (a_1 : TemporalSlice k) ∂temporalHaar k, |stepWeight k β a a_1 b| ≤ 1
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C04NeoContinuityRankedDistinct.lean:212:8: warning: This simp argument is unused:
+  stepWeight_bounds
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Filter.Eventually.of_forall]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C04NeoContinuityRankedDistinct.lean:212:27: warning: This simp argument is unused:
+  Filter.Eventually.of_forall
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [stepWeight_bounds]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'AxiomWilsonStationaryCandidate.transferStep_aeNorm_le_one_try010' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+elaboration took 139ms
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C04NeoContinuityRankedDistinct.lean:218:192: error: unsolved goals
+k : Fin 3 → ℕ
+β : ℝ
+hβ : 0 ≤ β
+⊢ ∀ (a b : Omega k), ∀ᵐ (a_1 : TemporalSlice k) ∂temporalHaar k, |stepWeight k β a a_1 b| ≤ 1
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C04NeoContinuityRankedDistinct.lean:219:8: warning: This simp argument is unused:
+  transferFloor_pos
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Filter.Eventually.of_forall]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C04NeoContinuityRankedDistinct.lean:219:27: warning: This simp argument is unused:
+  Filter.Eventually.of_forall
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [transferFloor_pos]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'AxiomWilsonStationaryCandidate.transferStep_aeNorm_le_one_try011' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C04NeoContinuityRankedDistinct.lean:225:192: error: unsolved goals
+k : Fin 3 → ℕ
+β : ℝ
+hβ : 0 ≤ β
+⊢ ∀ (a b : Omega k), ∀ᵐ (a_1 : TemporalSlice k) ∂temporalHaar k, |stepWeight k β a a_1 b| ≤ 1
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C04NeoContinuityRankedDistinct.lean:226:8: warning: This simp argument is unused:
+  stepWeight_bounds
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'AxiomWilsonStationaryCandidate.transferStep_aeNorm_le_one_try012' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C04NeoContinuityRankedDistinct.lean:232:192: error: unsolved goals
+k : Fin 3 → ℕ
+β : ℝ
+hβ : 0 ≤ β
+⊢ ∀ (a b : Omega k), ∀ᵐ (a_1 : TemporalSlice k) ∂temporalHaar k, |stepWeight k β a a_1 b| ≤ 1
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C04NeoContinuityRankedDistinct.lean:233:8: warning: This simp argument is unused:
+  transferFloor_pos
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'AxiomWilsonStationaryCandidate.transferStep_aeNorm_le_one_try013' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+elaboration took 141ms
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C04NeoContinuityRankedDistinct.lean:239:192: error: unsolved goals
+k : Fin 3 → ℕ
+β : ℝ
+hβ : 0 ≤ β
+⊢ ∀ (a b : Omega k), ∀ᵐ (a_1 : TemporalSlice k) ∂temporalHaar k, |stepWeight k β a a_1 b| ≤ 1
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C04NeoContinuityRankedDistinct.lean:240:8: warning: This simp argument is unused:
+  Filter.Eventually.of_forall
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'AxiomWilsonStationaryCandidate.transferStep_aeNorm_le_one_try014' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C04NeoContinuityRankedDistinct.lean:246:192: error: unsolved goals
+k : Fin 3 → ℕ
+β : ℝ
+hβ : 0 ≤ β
+⊢ ∀ (a b : Omega k), ∀ᵐ (a_1 : TemporalSlice k) ∂temporalHaar k, |stepWeight k β a a_1 b| ≤ 1
+'AxiomWilsonStationaryCandidate.transferStep_aeNorm_le_one_try015' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+elaboration took 2.36s
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C04NeoContinuityRankedDistinct.lean:254:2: error: `exact?` could not close the goal. Try `apply?` to see partial suggestions.
+librarySearch took 1.97s
+'AxiomWilsonStationaryCandidate.transferStep_aeNorm_le_one_try016' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C04NeoContinuityRankedDistinct.lean:261:2: error: Expected type must not contain free variables
+  ∀ (x : Omega k × Omega k), ∀ᵐ (a : TemporalSlice k) ∂temporalHaar k, ‖stepWeight k β x.1 a x.2‖ ≤ 1
+
+Hint: Use the `+revert` option to automatically clean up and revert free variables
+'AxiomWilsonStationaryCandidate.transferStep_aeNorm_le_one_try017' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C04NeoContinuityRankedDistinct.lean:268:10: error: omega could not prove the goal:
+No usable constraints found. You may need to unfold definitions so `omega` can see linear arithmetic facts about `Nat` and `Int`, which may also involve multiplication, division, and modular remainder by constants.
+'AxiomWilsonStationaryCandidate.transferStep_aeNorm_le_one_try018' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C04NeoContinuityRankedDistinct.lean:275:12: error: omega could not prove the goal:
+No usable constraints found. You may need to unfold definitions so `omega` can see linear arithmetic facts about `Nat` and `Int`, which may also involve multiplication, division, and modular remainder by constants.
+'AxiomWilsonStationaryCandidate.transferStep_aeNorm_le_one_try019' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C04NeoContinuityRankedDistinct.lean:282:2: error: Tactic `rfl` failed: Expected the goal to be a binary relation
+
+Hint: Reflexivity tactics can only be used on goals of the form `x ~ x` or `R x x`
+
+k : Fin 3 → ℕ
+β : ℝ
+hβ : 0 ≤ β
+⊢ ∀ (x : Omega k × Omega k), ∀ᵐ (a : TemporalSlice k) ∂temporalHaar k, ‖stepWeight k β x.1 a x.2‖ ≤ 1
+'AxiomWilsonStationaryCandidate.transferStep_bound_integrable_try000' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C04NeoContinuityRankedDistinct.lean:289:2: error: `grind` has failed, use `+verbose` to obtain diagnostic information
+'AxiomWilsonStationaryCandidate.transferStep_bound_integrable_try001' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+elaboration took 3.76s
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C04NeoContinuityRankedDistinct.lean:296:2: error: (deterministic) timeout at `isDefEq`, maximum number of heartbeats (100000) has been reached
+
+Note: Use `set_option maxHeartbeats <num>` to set the limit.
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+librarySearch took 3.75s
+'AxiomWilsonStationaryCandidate.transferStep_bound_integrable_try002' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 458ms
+simp took 422ms
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C04NeoContinuityRankedDistinct.lean:303:8: warning: This simp argument is unused:
+  integrable_const
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'AxiomWilsonStationaryCandidate.transferStep_bound_integrable_try003' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AxiomWilsonStationaryCandidate.transferStep_bound_integrable_try004' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C04NeoContinuityRankedDistinct.lean:317:12: error: No goals to be solved
+'AxiomWilsonStationaryCandidate.transferStep_bound_integrable_try005' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C04NeoContinuityRankedDistinct.lean:324:10: error: omega could not prove the goal:
+No usable constraints found. You may need to unfold definitions so `omega` can see linear arithmetic facts about `Nat` and `Int`, which may also involve multiplication, division, and modular remainder by constants.
+'AxiomWilsonStationaryCandidate.transferStep_bound_integrable_try006' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C04NeoContinuityRankedDistinct.lean:331:2: error: Tactic `rfl` failed: The left-hand side
+  fun x => 1
+is not definitionally equal to the right-hand side
+  temporalHaar k
+
+k : Fin 3 → ℕ
+⊢ Integrable (fun x => 1) (temporalHaar k)
+'AxiomWilsonStationaryCandidate.transferStep_bound_integrable_try007' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C04NeoContinuityRankedDistinct.lean:338:2: error: Expected type must not contain free variables
+  Integrable (fun x => 1) (temporalHaar k)
+
+Hint: Use the `+revert` option to automatically clean up and revert free variables
+'AxiomWilsonStationaryCandidate.transferStep_aeContinuous_try000' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C04NeoContinuityRankedDistinct.lean:345:2: error: `grind` has failed, use `+verbose` to obtain diagnostic information
+'AxiomWilsonStationaryCandidate.transferStep_aeContinuous_try001' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C04NeoContinuityRankedDistinct.lean:352:2: error: `grind` has failed, use `+verbose` to obtain diagnostic information
+'AxiomWilsonStationaryCandidate.transferStep_aeContinuous_try002' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C04NeoContinuityRankedDistinct.lean:359:2: error: `grind` has failed, use `+verbose` to obtain diagnostic information
+'AxiomWilsonStationaryCandidate.transferStep_aeContinuous_try003' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C04NeoContinuityRankedDistinct.lean:366:2: error: `simp` made no progress
+'AxiomWilsonStationaryCandidate.transferStep_aeContinuous_try004' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C04NeoContinuityRankedDistinct.lean:373:2: error: `simp` made no progress
+'AxiomWilsonStationaryCandidate.transferStep_aeContinuous_try005' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C04NeoContinuityRankedDistinct.lean:380:2: error: `simp` made no progress
+'AxiomWilsonStationaryCandidate.transferStep_aeContinuous_try006' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C04NeoContinuityRankedDistinct.lean:387:2: error: `simp` made no progress
+'AxiomWilsonStationaryCandidate.transferStep_aeContinuous_try007' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C04NeoContinuityRankedDistinct.lean:394:2: error: `simp` made no progress
+'AxiomWilsonStationaryCandidate.transferStep_aeContinuous_try008' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C04NeoContinuityRankedDistinct.lean:401:2: error: `simp` made no progress
+'AxiomWilsonStationaryCandidate.transferStep_aeContinuous_try009' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C04NeoContinuityRankedDistinct.lean:408:2: error: `simp` made no progress
+'AxiomWilsonStationaryCandidate.transferStep_aeContinuous_try010' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C04NeoContinuityRankedDistinct.lean:415:2: error: `simp` made no progress
+'AxiomWilsonStationaryCandidate.transferStep_aeContinuous_try011' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C04NeoContinuityRankedDistinct.lean:422:2: error: Expected type must not contain free variables
+  ∀ᵐ (a : TemporalSlice k) ∂temporalHaar k, Continuous fun x => stepWeight k β x.1 a x.2
+
+Hint: Use the `+revert` option to automatically clean up and revert free variables
+'AxiomWilsonStationaryCandidate.transferStep_aeContinuous_try012' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C04NeoContinuityRankedDistinct.lean:429:10: error: omega could not prove the goal:
+No usable constraints found. You may need to unfold definitions so `omega` can see linear arithmetic facts about `Nat` and `Int`, which may also involve multiplication, division, and modular remainder by constants.
+'AxiomWilsonStationaryCandidate.transferStep_aeContinuous_try013' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C04NeoContinuityRankedDistinct.lean:436:2: error: Tactic `rfl` failed: The left-hand side
+  fun a => Continuous fun x => stepWeight k β x.1 a x.2
+is not definitionally equal to the right-hand side
+  ae (temporalHaar k)
+
+k : Fin 3 → ℕ
+β : ℝ
+⊢ ∀ᵐ (a : TemporalSlice k) ∂temporalHaar k, Continuous fun x => stepWeight k β x.1 a x.2
+'AxiomWilsonStationaryCandidate.transferStep_aeContinuous_try014' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C04NeoContinuityRankedDistinct.lean:443:2: error: simp_all made no progress
+'AxiomWilsonStationaryCandidate.transferStep_aeContinuous_try015' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+elaboration took 1.53s
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C04NeoContinuityRankedDistinct.lean:450:2: error: `exact?` could not close the goal. Try `apply?` to see partial suggestions.
+librarySearch took 1.2s
+cumulative profiling times:
+	attribute application 10.6ms
+	build module discriminator tree 4.37ms
+	compilation (IR) 10.4ms
+	compilation (LCNF base) 124ms
+	compilation (LCNF impure) 21.9ms
+	compilation (LCNF mono) 44.9ms
+	congr simp thm 10.7ms
+	declTypeLinter 47.1ms
+	do element elaborator 86.2ms
+	elaboration 34.3s
+	fix level params 1.54ms
+	grind 324ms
+	grind ac 0.515ms
+	grind cutsat 1.81ms
+	grind ematch 8.44ms
+	grind linarith 1.1ms
+	grind mark subsingleton 5.65ms
+	grind ring 0.978ms
+	grind simp 19.4ms
+	instantiate metavars 0.695ms
+	interpretation 6.57ms
+	lazy discriminator import initialization 20.5s
+	lazy discriminator local search 0.265ms
+	let-to-have transformation 1.34ms
+	librarySearch 7.7s
+	linting 264ms
+	module linting 13.7ms
+	parsing 139ms
+	process pre-definitions 70.6ms
+	share common exprs 9.36ms
+	simp 1.21s
+	stateful linting 13.6ms
+	sym canon 47.3ms
+	sym typeclass inference 196ms
+	tactic execution 317ms
+	tacticAnalysis 30.7ms
+	type checking 87.1ms
+	typeclass inference 2.85s
+real 73.11
+user 17.51
+sys 10.96

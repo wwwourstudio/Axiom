@@ -3264,32 +3264,32 @@
     }
   },
   "finiteSU2NativeBinding": {
-    "scope": "Actual finite SU2 C01/C02, site reflection positivity, generic orientation-reversing reflection Haar and finite Wilson measure invariance including link, exact time-slice Wilson action and temporal integrations, actual gauge-invariant symmetric strictly positive pointwise kernel and bounded self-adjoint L² integral operator norm≤1 native verified. Operator PSD/compactness/normalized vacuum/strict gap and link-plane reflection positivity not established; full C03/C04/C12 and continuum unresolved. New transfer and link invariance proof supplied by owner, not Neo or newly discovered mathematics.",
-    "baseRootGitBlob": "bee39ce1426c90389cb53f8cc5f0aeca7937f6a0",
-    "rootGitBlob": "42cf8793b987d762dee11554f686afcc7cfce521",
-    "rootSHA256": "de8433175028e0e39027d4e29354e2898cf6e033abda811134a0ff2089d90145",
-    "rootBytes": 580561,
-    "rootLines": 9825,
+    "scope": "Actual finite SU2 C01/C02, site reflection positivity, generic orientation-reversing reflection Haar and finite Wilson measure invariance including link, exact time-slice Wilson action and temporal integrations, actual gauge-invariant symmetric strictly positive pointwise kernel and bounded self-adjoint L² integral operator norm≤1 native verified. Operator PSD/compactness/normalized vacuum/strict gap and link-plane reflection positivity not established; full C03/C04/C12 and continuum unresolved. New transfer and link invariance proof supplied by owner, not Neo or newly discovered mathematics. Two additional finite transfer-kernel continuity prerequisites (actual AE measurability and constant-one integrability) are native-verified via saved Neo ranked simp alternatives and verified-premise registration. Full kernel continuity, compactness, PSD, vacuum, gap and C12 remain unresolved.",
+    "baseRootGitBlob": "42cf8793b987d762dee11554f686afcc7cfce521",
+    "rootGitBlob": "f0b073dbe5afb78eb55cca0fbd6242ecf78e1b4e",
+    "rootSHA256": "7405bbb2dee6c6b71af541cdfda0b0874695b434d010d71121f67bfc831a2fb5",
+    "rootBytes": 581993,
+    "rootLines": 9854,
     "nativeLean": "4.37.0-rc2 (arm64-apple-darwin24.6.0)",
     "leanCommit": "97c12b4b3a30da846df0acb6ea9bedffa21428ea",
     "mathlibCommit": "0c200c9b54fe785fbaeea52be8f47c60245788bc",
     "nativeExit": 0,
     "nativeErrors": 0,
     "nativeWarnings": 0,
-    "finalArchiveTheoremsAxiomAudited": 933,
+    "finalArchiveTheoremsAxiomAudited": 945,
     "allowedAxioms": [
       "propext",
       "Classical.choice",
       "Quot.sound"
     ],
     "nativeLog": {
-      "path": "evidence/ym-native-owner-supplied-transfer-933/full-native-owner-c04-additive.log",
-      "gitBlob": "99127d761ee7a99075255e6b38b2dd440cf01451",
-      "sha256": "b8b8591708ec58a8d0f127466c4d8c5ed21fc7882b8bc48985b9284d483afd47",
+      "path": "evidence/ym-neo-c04-continuity-distinct-945/YangMillsNeoC04TwoAdditiveCandidate.log",
+      "gitBlob": "af935aa9787735234d5fc583ea23a61c4c54699f",
+      "sha256": "f25b6f723ea61e3102961502bf183df29f0f0b4f9b4530af2809acabd2db7a58",
       "exitReceipt": 0
     },
-    "newExplicitTheorems": 46,
-    "newDefinitions": 14,
+    "newExplicitTheorems": 2,
+    "newDefinitions": 0,
     "actualPhysicalProofsClosed": 0,
     "nodes": [
       {
@@ -4033,9 +4033,61 @@
         "status": "blocked_native_analytic_candidate",
         "deps": [
           "FIN-C04.TM02",
-          "FIN-C04.TM03.positive"
+          "FIN-C04.TM03.positive",
+          "FIN-C04.TM04.kernel.continuity"
         ],
         "claim": "Actual compactness, operator spectral trace binding, simple strictly positive physical vacuum, normalization and fixed-regulator spectral gap; known finite literature, no physical uniform estimate."
+      },
+      {
+        "id": "FIN-C04.TM04.kernel.continuity.measurable",
+        "status": "native_verified",
+        "deps": [
+          "FIN-C04.TM01"
+        ],
+        "claim": "Actual step-weight section AE strongly measurable in temporal Haar.",
+        "declarations": [
+          "AxiomWilsonStationaryCandidate.transferStep_aestronglyMeasurable"
+        ]
+      },
+      {
+        "id": "FIN-C04.TM04.kernel.continuity.norm",
+        "status": "open_native_analytic_candidate",
+        "deps": [
+          "FIN-C04.TM01"
+        ],
+        "claim": "Actual step-weight temporal Haar AE norm bound one; known pointwise positivity and stepWeight_bounds already native, exact binding not yet verified.",
+        "declarations": []
+      },
+      {
+        "id": "FIN-C04.TM04.kernel.continuity.dominator",
+        "status": "native_verified",
+        "deps": [
+          "FIN-C04.TM01"
+        ],
+        "claim": "Actual constant-one temporal Haar dominator integrable.",
+        "declarations": [
+          "AxiomWilsonStationaryCandidate.transferStep_bound_integrable"
+        ]
+      },
+      {
+        "id": "FIN-C04.TM04.kernel.continuity.parameter",
+        "status": "open_native_analytic_candidate",
+        "deps": [
+          "FIN-C04.TM01"
+        ],
+        "claim": "Actual AE continuity of step-weight with respect to spatial slice pair; known joint stepWeight_continuous already native, exact binding not yet verified.",
+        "declarations": []
+      },
+      {
+        "id": "FIN-C04.TM04.kernel.continuity",
+        "status": "blocked_native_analytic_candidate",
+        "deps": [
+          "FIN-C04.TM04.kernel.continuity.measurable",
+          "FIN-C04.TM04.kernel.continuity.norm",
+          "FIN-C04.TM04.kernel.continuity.dominator",
+          "FIN-C04.TM04.kernel.continuity.parameter"
+        ],
+        "claim": "Actual transferKernel_continuous via typed dominated continuity, exact proof remains open."
       }
     ],
     "failureDrivenGraph": {
@@ -4577,7 +4629,7 @@
       "modelSha256": "ceb9b50b5e59f14df5a2c7c6c96741db2e0eb4f3c65b4a7fef83a234d5e0be69",
       "scope": "Exact separate owner-root actual MLX GPU retain/request/omit inference on reduced proof-led 786-root site graph. It selected ready RP02d; no semantic edge/statement generation or proof. The simplified site-only C03 dependency in projection does not replace full canonical site+link C03 graph."
     },
-    "newAbbreviations": 3,
+    "newAbbreviations": 0,
     "failureDrivenRP02dSite": {
       "scope": "Historical assistant-authored mathematical proof attempts dispatched before owner STOP; all integrated exact native accepted in-flight leaves; no Neo-authorship claim or new proof after STOP.",
       "events": [
@@ -4803,6 +4855,32 @@
       "nativeAudit": 933,
       "explicitTheorems": 46,
       "scope": "Actual link measure invariance and finite kernel/unnormalized selfadjoint L² operator; PSD/compactness/vacuum/gap/link positivity open."
-    }
+    },
+    "previousOwnerTransferRoot": {
+      "commit": "06c165ff4bef89a9b5311a8da4cb3032010d1bda",
+      "rootGitBlob": "42cf8793b987d762dee11554f686afcc7cfce521",
+      "rootSHA256": "de8433175028e0e39027d4e29354e2898cf6e033abda811134a0ff2089d90145",
+      "finalArchiveTheoremsAxiomAudited": 933,
+      "nativeLog": {
+        "path": "evidence/ym-native-owner-supplied-transfer-933/full-native-owner-c04-additive.log",
+        "gitBlob": "99127d761ee7a99075255e6b38b2dd440cf01451",
+        "sha256": "b8b8591708ec58a8d0f127466c4d8c5ed21fc7882b8bc48985b9284d483afd47",
+        "exitReceipt": 0
+      }
+    },
+    "actualNeoTransferContinuityReplay": {
+      "device": "Device(gpu, 0)",
+      "receiptGitBlob": "40cfd11e6f11eae9d91dbf121ae4b533b3e0f197",
+      "receiptSHA256": "f2ab2adf847601b2d99253f5a0d5aeee4dd3b679c7465810af1c98bf3e4c36c8",
+      "nativeAttempts": 65,
+      "acceptedAttempts": 4,
+      "acceptedDistinctTheorems": 2,
+      "canonicalBlockBlob": "60330cb1aa3c313dbf0a14e3d595fa16054906ce",
+      "scope": "Four top grind proposals rejected; 61 unique saved action/verified-premise variants had four accepted attempts, two distinct leaf proofs. Exact two proofs standalone reverified then full canonical audit 945 declarations (+10 scoped local plumbing, +2 actual theorems). No training or full C04 proof."
+    },
+    "additionalReadyNativeLeaves": [
+      "FIN-C04.TM04.kernel.continuity.norm",
+      "FIN-C04.TM04.kernel.continuity.parameter"
+    ]
   }
 }

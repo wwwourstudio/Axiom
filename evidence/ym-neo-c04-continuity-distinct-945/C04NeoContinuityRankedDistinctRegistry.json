@@ -1,0 +1,636 @@
+[
+  {
+    "id": "transferStep_aestronglyMeasurable",
+    "attempt": "transferStep_aestronglyMeasurable_try000",
+    "tactic": "grind [stepWeight_section_continuous, Integrable.aestronglyMeasurable]",
+    "modelLabel": "grind",
+    "modelScore": 4.61902008714586,
+    "attachedVerifiedPremises": [
+      "stepWeight_section_continuous",
+      "Integrable.aestronglyMeasurable"
+    ],
+    "goal": "theorem transferStep_aestronglyMeasurable_try000 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) : \u2200 (x : Omega k \u00d7 Omega k), AEStronglyMeasurable (fun a => stepWeight k \u03b2 x.1 a x.2) (temporalHaar k)"
+  },
+  {
+    "id": "transferStep_aestronglyMeasurable",
+    "attempt": "transferStep_aestronglyMeasurable_try001",
+    "tactic": "grind [stepWeight_section_continuous]",
+    "modelLabel": "grind",
+    "modelScore": 4.61902008714586,
+    "attachedVerifiedPremises": [
+      "stepWeight_section_continuous"
+    ],
+    "goal": "theorem transferStep_aestronglyMeasurable_try001 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) : \u2200 (x : Omega k \u00d7 Omega k), AEStronglyMeasurable (fun a => stepWeight k \u03b2 x.1 a x.2) (temporalHaar k)"
+  },
+  {
+    "id": "transferStep_aestronglyMeasurable",
+    "attempt": "transferStep_aestronglyMeasurable_try002",
+    "tactic": "grind [Integrable.aestronglyMeasurable]",
+    "modelLabel": "grind",
+    "modelScore": 4.61902008714586,
+    "attachedVerifiedPremises": [
+      "Integrable.aestronglyMeasurable"
+    ],
+    "goal": "theorem transferStep_aestronglyMeasurable_try002 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) : \u2200 (x : Omega k \u00d7 Omega k), AEStronglyMeasurable (fun a => stepWeight k \u03b2 x.1 a x.2) (temporalHaar k)"
+  },
+  {
+    "id": "transferStep_aestronglyMeasurable",
+    "attempt": "transferStep_aestronglyMeasurable_try003",
+    "tactic": "grind",
+    "modelLabel": "grind",
+    "modelScore": 4.61902008714586,
+    "attachedVerifiedPremises": [],
+    "goal": "theorem transferStep_aestronglyMeasurable_try003 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) : \u2200 (x : Omega k \u00d7 Omega k), AEStronglyMeasurable (fun a => stepWeight k \u03b2 x.1 a x.2) (temporalHaar k)"
+  },
+  {
+    "id": "transferStep_aestronglyMeasurable",
+    "attempt": "transferStep_aestronglyMeasurable_try004",
+    "tactic": "simp [stepWeight_integrable, stepWeight_section_continuous, Integrable.aestronglyMeasurable]",
+    "modelLabel": "simp",
+    "modelScore": -1.0578241002761128,
+    "attachedVerifiedPremises": [
+      "stepWeight_integrable",
+      "stepWeight_section_continuous",
+      "Integrable.aestronglyMeasurable"
+    ],
+    "goal": "theorem transferStep_aestronglyMeasurable_try004 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) : \u2200 (x : Omega k \u00d7 Omega k), AEStronglyMeasurable (fun a => stepWeight k \u03b2 x.1 a x.2) (temporalHaar k)"
+  },
+  {
+    "id": "transferStep_aestronglyMeasurable",
+    "attempt": "transferStep_aestronglyMeasurable_try005",
+    "tactic": "simp [stepWeight_integrable, stepWeight_section_continuous]",
+    "modelLabel": "simp",
+    "modelScore": -1.0578241002761128,
+    "attachedVerifiedPremises": [
+      "stepWeight_integrable",
+      "stepWeight_section_continuous"
+    ],
+    "goal": "theorem transferStep_aestronglyMeasurable_try005 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) : \u2200 (x : Omega k \u00d7 Omega k), AEStronglyMeasurable (fun a => stepWeight k \u03b2 x.1 a x.2) (temporalHaar k)"
+  },
+  {
+    "id": "transferStep_aestronglyMeasurable",
+    "attempt": "transferStep_aestronglyMeasurable_try006",
+    "tactic": "simp [stepWeight_integrable, Integrable.aestronglyMeasurable]",
+    "modelLabel": "simp",
+    "modelScore": -1.0578241002761128,
+    "attachedVerifiedPremises": [
+      "stepWeight_integrable",
+      "Integrable.aestronglyMeasurable"
+    ],
+    "goal": "theorem transferStep_aestronglyMeasurable_try006 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) : \u2200 (x : Omega k \u00d7 Omega k), AEStronglyMeasurable (fun a => stepWeight k \u03b2 x.1 a x.2) (temporalHaar k)"
+  },
+  {
+    "id": "transferStep_aestronglyMeasurable",
+    "attempt": "transferStep_aestronglyMeasurable_try007",
+    "tactic": "simp [stepWeight_section_continuous, Integrable.aestronglyMeasurable]",
+    "modelLabel": "simp",
+    "modelScore": -1.0578241002761128,
+    "attachedVerifiedPremises": [
+      "stepWeight_section_continuous",
+      "Integrable.aestronglyMeasurable"
+    ],
+    "goal": "theorem transferStep_aestronglyMeasurable_try007 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) : \u2200 (x : Omega k \u00d7 Omega k), AEStronglyMeasurable (fun a => stepWeight k \u03b2 x.1 a x.2) (temporalHaar k)"
+  },
+  {
+    "id": "transferStep_aestronglyMeasurable",
+    "attempt": "transferStep_aestronglyMeasurable_try008",
+    "tactic": "simp [stepWeight_integrable]",
+    "modelLabel": "simp",
+    "modelScore": -1.0578241002761128,
+    "attachedVerifiedPremises": [
+      "stepWeight_integrable"
+    ],
+    "goal": "theorem transferStep_aestronglyMeasurable_try008 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) : \u2200 (x : Omega k \u00d7 Omega k), AEStronglyMeasurable (fun a => stepWeight k \u03b2 x.1 a x.2) (temporalHaar k)"
+  },
+  {
+    "id": "transferStep_aestronglyMeasurable",
+    "attempt": "transferStep_aestronglyMeasurable_try009",
+    "tactic": "simp [stepWeight_section_continuous]",
+    "modelLabel": "simp",
+    "modelScore": -1.0578241002761128,
+    "attachedVerifiedPremises": [
+      "stepWeight_section_continuous"
+    ],
+    "goal": "theorem transferStep_aestronglyMeasurable_try009 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) : \u2200 (x : Omega k \u00d7 Omega k), AEStronglyMeasurable (fun a => stepWeight k \u03b2 x.1 a x.2) (temporalHaar k)"
+  },
+  {
+    "id": "transferStep_aestronglyMeasurable",
+    "attempt": "transferStep_aestronglyMeasurable_try010",
+    "tactic": "simp [Integrable.aestronglyMeasurable]",
+    "modelLabel": "simp",
+    "modelScore": -1.0578241002761128,
+    "attachedVerifiedPremises": [
+      "Integrable.aestronglyMeasurable"
+    ],
+    "goal": "theorem transferStep_aestronglyMeasurable_try010 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) : \u2200 (x : Omega k \u00d7 Omega k), AEStronglyMeasurable (fun a => stepWeight k \u03b2 x.1 a x.2) (temporalHaar k)"
+  },
+  {
+    "id": "transferStep_aestronglyMeasurable",
+    "attempt": "transferStep_aestronglyMeasurable_try011",
+    "tactic": "simp",
+    "modelLabel": "simp",
+    "modelScore": -1.0578241002761128,
+    "attachedVerifiedPremises": [],
+    "goal": "theorem transferStep_aestronglyMeasurable_try011 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) : \u2200 (x : Omega k \u00d7 Omega k), AEStronglyMeasurable (fun a => stepWeight k \u03b2 x.1 a x.2) (temporalHaar k)"
+  },
+  {
+    "id": "transferStep_aestronglyMeasurable",
+    "attempt": "transferStep_aestronglyMeasurable_try012",
+    "tactic": "rfl",
+    "modelLabel": "rfl",
+    "modelScore": -1.2122754491799939,
+    "attachedVerifiedPremises": [],
+    "goal": "theorem transferStep_aestronglyMeasurable_try012 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) : \u2200 (x : Omega k \u00d7 Omega k), AEStronglyMeasurable (fun a => stepWeight k \u03b2 x.1 a x.2) (temporalHaar k)"
+  },
+  {
+    "id": "transferStep_aestronglyMeasurable",
+    "attempt": "transferStep_aestronglyMeasurable_try013",
+    "tactic": "decide",
+    "modelLabel": "decide",
+    "modelScore": -1.2253929450842396,
+    "attachedVerifiedPremises": [],
+    "goal": "theorem transferStep_aestronglyMeasurable_try013 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) : \u2200 (x : Omega k \u00d7 Omega k), AEStronglyMeasurable (fun a => stepWeight k \u03b2 x.1 a x.2) (temporalHaar k)"
+  },
+  {
+    "id": "transferStep_aestronglyMeasurable",
+    "attempt": "transferStep_aestronglyMeasurable_try014",
+    "tactic": "simp_all; omega",
+    "modelLabel": "simp_all; omega",
+    "modelScore": -1.2307496732130754,
+    "attachedVerifiedPremises": [],
+    "goal": "theorem transferStep_aestronglyMeasurable_try014 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) : \u2200 (x : Omega k \u00d7 Omega k), AEStronglyMeasurable (fun a => stepWeight k \u03b2 x.1 a x.2) (temporalHaar k)"
+  },
+  {
+    "id": "transferStep_aestronglyMeasurable",
+    "attempt": "transferStep_aestronglyMeasurable_try015",
+    "tactic": "intros; omega",
+    "modelLabel": "intros; omega",
+    "modelScore": -1.2511467738107414,
+    "attachedVerifiedPremises": [],
+    "goal": "theorem transferStep_aestronglyMeasurable_try015 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) : \u2200 (x : Omega k \u00d7 Omega k), AEStronglyMeasurable (fun a => stepWeight k \u03b2 x.1 a x.2) (temporalHaar k)"
+  },
+  {
+    "id": "transferStep_aestronglyMeasurable",
+    "attempt": "transferStep_aestronglyMeasurable_try016",
+    "tactic": "exact?",
+    "modelLabel": "exact?",
+    "modelScore": -1.5746963413402917,
+    "attachedVerifiedPremises": [],
+    "goal": "theorem transferStep_aestronglyMeasurable_try016 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) : \u2200 (x : Omega k \u00d7 Omega k), AEStronglyMeasurable (fun a => stepWeight k \u03b2 x.1 a x.2) (temporalHaar k)"
+  },
+  {
+    "id": "transferStep_aeNorm_le_one",
+    "attempt": "transferStep_aeNorm_le_one_try000",
+    "tactic": "grind [stepWeight_bounds, transferFloor_pos]",
+    "modelLabel": "grind",
+    "modelScore": 4.858664900007891,
+    "attachedVerifiedPremises": [
+      "stepWeight_bounds",
+      "transferFloor_pos"
+    ],
+    "goal": "theorem transferStep_aeNorm_le_one_try000 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) (h\u03b2 : 0 \u2264 \u03b2) : \u2200 (x : Omega k \u00d7 Omega k), \u2200\u1d50 (a : TemporalSlice k) \u2202temporalHaar k, \u2016stepWeight k \u03b2 x.1 a x.2\u2016 \u2264 (1 : \u211d)"
+  },
+  {
+    "id": "transferStep_aeNorm_le_one",
+    "attempt": "transferStep_aeNorm_le_one_try001",
+    "tactic": "grind [stepWeight_bounds, Filter.Eventually.of_forall]",
+    "modelLabel": "grind",
+    "modelScore": 4.858664900007891,
+    "attachedVerifiedPremises": [
+      "stepWeight_bounds",
+      "Filter.Eventually.of_forall"
+    ],
+    "goal": "theorem transferStep_aeNorm_le_one_try001 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) (h\u03b2 : 0 \u2264 \u03b2) : \u2200 (x : Omega k \u00d7 Omega k), \u2200\u1d50 (a : TemporalSlice k) \u2202temporalHaar k, \u2016stepWeight k \u03b2 x.1 a x.2\u2016 \u2264 (1 : \u211d)"
+  },
+  {
+    "id": "transferStep_aeNorm_le_one",
+    "attempt": "transferStep_aeNorm_le_one_try002",
+    "tactic": "grind [transferFloor_pos, Filter.Eventually.of_forall]",
+    "modelLabel": "grind",
+    "modelScore": 4.858664900007891,
+    "attachedVerifiedPremises": [
+      "transferFloor_pos",
+      "Filter.Eventually.of_forall"
+    ],
+    "goal": "theorem transferStep_aeNorm_le_one_try002 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) (h\u03b2 : 0 \u2264 \u03b2) : \u2200 (x : Omega k \u00d7 Omega k), \u2200\u1d50 (a : TemporalSlice k) \u2202temporalHaar k, \u2016stepWeight k \u03b2 x.1 a x.2\u2016 \u2264 (1 : \u211d)"
+  },
+  {
+    "id": "transferStep_aeNorm_le_one",
+    "attempt": "transferStep_aeNorm_le_one_try003",
+    "tactic": "grind [stepWeight_bounds]",
+    "modelLabel": "grind",
+    "modelScore": 4.858664900007891,
+    "attachedVerifiedPremises": [
+      "stepWeight_bounds"
+    ],
+    "goal": "theorem transferStep_aeNorm_le_one_try003 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) (h\u03b2 : 0 \u2264 \u03b2) : \u2200 (x : Omega k \u00d7 Omega k), \u2200\u1d50 (a : TemporalSlice k) \u2202temporalHaar k, \u2016stepWeight k \u03b2 x.1 a x.2\u2016 \u2264 (1 : \u211d)"
+  },
+  {
+    "id": "transferStep_aeNorm_le_one",
+    "attempt": "transferStep_aeNorm_le_one_try004",
+    "tactic": "grind [transferFloor_pos]",
+    "modelLabel": "grind",
+    "modelScore": 4.858664900007891,
+    "attachedVerifiedPremises": [
+      "transferFloor_pos"
+    ],
+    "goal": "theorem transferStep_aeNorm_le_one_try004 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) (h\u03b2 : 0 \u2264 \u03b2) : \u2200 (x : Omega k \u00d7 Omega k), \u2200\u1d50 (a : TemporalSlice k) \u2202temporalHaar k, \u2016stepWeight k \u03b2 x.1 a x.2\u2016 \u2264 (1 : \u211d)"
+  },
+  {
+    "id": "transferStep_aeNorm_le_one",
+    "attempt": "transferStep_aeNorm_le_one_try005",
+    "tactic": "grind [Filter.Eventually.of_forall]",
+    "modelLabel": "grind",
+    "modelScore": 4.858664900007891,
+    "attachedVerifiedPremises": [
+      "Filter.Eventually.of_forall"
+    ],
+    "goal": "theorem transferStep_aeNorm_le_one_try005 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) (h\u03b2 : 0 \u2264 \u03b2) : \u2200 (x : Omega k \u00d7 Omega k), \u2200\u1d50 (a : TemporalSlice k) \u2202temporalHaar k, \u2016stepWeight k \u03b2 x.1 a x.2\u2016 \u2264 (1 : \u211d)"
+  },
+  {
+    "id": "transferStep_aeNorm_le_one",
+    "attempt": "transferStep_aeNorm_le_one_try006",
+    "tactic": "grind",
+    "modelLabel": "grind",
+    "modelScore": 4.858664900007891,
+    "attachedVerifiedPremises": [],
+    "goal": "theorem transferStep_aeNorm_le_one_try006 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) (h\u03b2 : 0 \u2264 \u03b2) : \u2200 (x : Omega k \u00d7 Omega k), \u2200\u1d50 (a : TemporalSlice k) \u2202temporalHaar k, \u2016stepWeight k \u03b2 x.1 a x.2\u2016 \u2264 (1 : \u211d)"
+  },
+  {
+    "id": "transferStep_aeNorm_le_one",
+    "attempt": "transferStep_aeNorm_le_one_try007",
+    "tactic": "simp [stepWeight_bounds, transferFloor_pos, Filter.Eventually.of_forall]",
+    "modelLabel": "simp",
+    "modelScore": -1.1009704682963692,
+    "attachedVerifiedPremises": [
+      "stepWeight_bounds",
+      "transferFloor_pos",
+      "Filter.Eventually.of_forall"
+    ],
+    "goal": "theorem transferStep_aeNorm_le_one_try007 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) (h\u03b2 : 0 \u2264 \u03b2) : \u2200 (x : Omega k \u00d7 Omega k), \u2200\u1d50 (a : TemporalSlice k) \u2202temporalHaar k, \u2016stepWeight k \u03b2 x.1 a x.2\u2016 \u2264 (1 : \u211d)"
+  },
+  {
+    "id": "transferStep_aeNorm_le_one",
+    "attempt": "transferStep_aeNorm_le_one_try008",
+    "tactic": "simp [stepWeight_bounds, transferFloor_pos]",
+    "modelLabel": "simp",
+    "modelScore": -1.1009704682963692,
+    "attachedVerifiedPremises": [
+      "stepWeight_bounds",
+      "transferFloor_pos"
+    ],
+    "goal": "theorem transferStep_aeNorm_le_one_try008 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) (h\u03b2 : 0 \u2264 \u03b2) : \u2200 (x : Omega k \u00d7 Omega k), \u2200\u1d50 (a : TemporalSlice k) \u2202temporalHaar k, \u2016stepWeight k \u03b2 x.1 a x.2\u2016 \u2264 (1 : \u211d)"
+  },
+  {
+    "id": "transferStep_aeNorm_le_one",
+    "attempt": "transferStep_aeNorm_le_one_try009",
+    "tactic": "simp [stepWeight_bounds, Filter.Eventually.of_forall]",
+    "modelLabel": "simp",
+    "modelScore": -1.1009704682963692,
+    "attachedVerifiedPremises": [
+      "stepWeight_bounds",
+      "Filter.Eventually.of_forall"
+    ],
+    "goal": "theorem transferStep_aeNorm_le_one_try009 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) (h\u03b2 : 0 \u2264 \u03b2) : \u2200 (x : Omega k \u00d7 Omega k), \u2200\u1d50 (a : TemporalSlice k) \u2202temporalHaar k, \u2016stepWeight k \u03b2 x.1 a x.2\u2016 \u2264 (1 : \u211d)"
+  },
+  {
+    "id": "transferStep_aeNorm_le_one",
+    "attempt": "transferStep_aeNorm_le_one_try010",
+    "tactic": "simp [transferFloor_pos, Filter.Eventually.of_forall]",
+    "modelLabel": "simp",
+    "modelScore": -1.1009704682963692,
+    "attachedVerifiedPremises": [
+      "transferFloor_pos",
+      "Filter.Eventually.of_forall"
+    ],
+    "goal": "theorem transferStep_aeNorm_le_one_try010 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) (h\u03b2 : 0 \u2264 \u03b2) : \u2200 (x : Omega k \u00d7 Omega k), \u2200\u1d50 (a : TemporalSlice k) \u2202temporalHaar k, \u2016stepWeight k \u03b2 x.1 a x.2\u2016 \u2264 (1 : \u211d)"
+  },
+  {
+    "id": "transferStep_aeNorm_le_one",
+    "attempt": "transferStep_aeNorm_le_one_try011",
+    "tactic": "simp [stepWeight_bounds]",
+    "modelLabel": "simp",
+    "modelScore": -1.1009704682963692,
+    "attachedVerifiedPremises": [
+      "stepWeight_bounds"
+    ],
+    "goal": "theorem transferStep_aeNorm_le_one_try011 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) (h\u03b2 : 0 \u2264 \u03b2) : \u2200 (x : Omega k \u00d7 Omega k), \u2200\u1d50 (a : TemporalSlice k) \u2202temporalHaar k, \u2016stepWeight k \u03b2 x.1 a x.2\u2016 \u2264 (1 : \u211d)"
+  },
+  {
+    "id": "transferStep_aeNorm_le_one",
+    "attempt": "transferStep_aeNorm_le_one_try012",
+    "tactic": "simp [transferFloor_pos]",
+    "modelLabel": "simp",
+    "modelScore": -1.1009704682963692,
+    "attachedVerifiedPremises": [
+      "transferFloor_pos"
+    ],
+    "goal": "theorem transferStep_aeNorm_le_one_try012 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) (h\u03b2 : 0 \u2264 \u03b2) : \u2200 (x : Omega k \u00d7 Omega k), \u2200\u1d50 (a : TemporalSlice k) \u2202temporalHaar k, \u2016stepWeight k \u03b2 x.1 a x.2\u2016 \u2264 (1 : \u211d)"
+  },
+  {
+    "id": "transferStep_aeNorm_le_one",
+    "attempt": "transferStep_aeNorm_le_one_try013",
+    "tactic": "simp [Filter.Eventually.of_forall]",
+    "modelLabel": "simp",
+    "modelScore": -1.1009704682963692,
+    "attachedVerifiedPremises": [
+      "Filter.Eventually.of_forall"
+    ],
+    "goal": "theorem transferStep_aeNorm_le_one_try013 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) (h\u03b2 : 0 \u2264 \u03b2) : \u2200 (x : Omega k \u00d7 Omega k), \u2200\u1d50 (a : TemporalSlice k) \u2202temporalHaar k, \u2016stepWeight k \u03b2 x.1 a x.2\u2016 \u2264 (1 : \u211d)"
+  },
+  {
+    "id": "transferStep_aeNorm_le_one",
+    "attempt": "transferStep_aeNorm_le_one_try014",
+    "tactic": "simp",
+    "modelLabel": "simp",
+    "modelScore": -1.1009704682963692,
+    "attachedVerifiedPremises": [],
+    "goal": "theorem transferStep_aeNorm_le_one_try014 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) (h\u03b2 : 0 \u2264 \u03b2) : \u2200 (x : Omega k \u00d7 Omega k), \u2200\u1d50 (a : TemporalSlice k) \u2202temporalHaar k, \u2016stepWeight k \u03b2 x.1 a x.2\u2016 \u2264 (1 : \u211d)"
+  },
+  {
+    "id": "transferStep_aeNorm_le_one",
+    "attempt": "transferStep_aeNorm_le_one_try015",
+    "tactic": "exact?",
+    "modelLabel": "exact?",
+    "modelScore": -1.1019630171536392,
+    "attachedVerifiedPremises": [],
+    "goal": "theorem transferStep_aeNorm_le_one_try015 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) (h\u03b2 : 0 \u2264 \u03b2) : \u2200 (x : Omega k \u00d7 Omega k), \u2200\u1d50 (a : TemporalSlice k) \u2202temporalHaar k, \u2016stepWeight k \u03b2 x.1 a x.2\u2016 \u2264 (1 : \u211d)"
+  },
+  {
+    "id": "transferStep_aeNorm_le_one",
+    "attempt": "transferStep_aeNorm_le_one_try016",
+    "tactic": "decide",
+    "modelLabel": "decide",
+    "modelScore": -1.1115889768585485,
+    "attachedVerifiedPremises": [],
+    "goal": "theorem transferStep_aeNorm_le_one_try016 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) (h\u03b2 : 0 \u2264 \u03b2) : \u2200 (x : Omega k \u00d7 Omega k), \u2200\u1d50 (a : TemporalSlice k) \u2202temporalHaar k, \u2016stepWeight k \u03b2 x.1 a x.2\u2016 \u2264 (1 : \u211d)"
+  },
+  {
+    "id": "transferStep_aeNorm_le_one",
+    "attempt": "transferStep_aeNorm_le_one_try017",
+    "tactic": "intros; omega",
+    "modelLabel": "intros; omega",
+    "modelScore": -1.1575759844378544,
+    "attachedVerifiedPremises": [],
+    "goal": "theorem transferStep_aeNorm_le_one_try017 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) (h\u03b2 : 0 \u2264 \u03b2) : \u2200 (x : Omega k \u00d7 Omega k), \u2200\u1d50 (a : TemporalSlice k) \u2202temporalHaar k, \u2016stepWeight k \u03b2 x.1 a x.2\u2016 \u2264 (1 : \u211d)"
+  },
+  {
+    "id": "transferStep_aeNorm_le_one",
+    "attempt": "transferStep_aeNorm_le_one_try018",
+    "tactic": "simp_all; omega",
+    "modelLabel": "simp_all; omega",
+    "modelScore": -1.165468973098971,
+    "attachedVerifiedPremises": [],
+    "goal": "theorem transferStep_aeNorm_le_one_try018 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) (h\u03b2 : 0 \u2264 \u03b2) : \u2200 (x : Omega k \u00d7 Omega k), \u2200\u1d50 (a : TemporalSlice k) \u2202temporalHaar k, \u2016stepWeight k \u03b2 x.1 a x.2\u2016 \u2264 (1 : \u211d)"
+  },
+  {
+    "id": "transferStep_aeNorm_le_one",
+    "attempt": "transferStep_aeNorm_le_one_try019",
+    "tactic": "rfl",
+    "modelLabel": "rfl",
+    "modelScore": -1.1755071978736613,
+    "attachedVerifiedPremises": [],
+    "goal": "theorem transferStep_aeNorm_le_one_try019 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) (h\u03b2 : 0 \u2264 \u03b2) : \u2200 (x : Omega k \u00d7 Omega k), \u2200\u1d50 (a : TemporalSlice k) \u2202temporalHaar k, \u2016stepWeight k \u03b2 x.1 a x.2\u2016 \u2264 (1 : \u211d)"
+  },
+  {
+    "id": "transferStep_bound_integrable",
+    "attempt": "transferStep_bound_integrable_try000",
+    "tactic": "grind",
+    "modelLabel": "grind",
+    "modelScore": 4.961015270209443,
+    "attachedVerifiedPremises": [],
+    "goal": "theorem transferStep_bound_integrable_try000 (k : Fin 3 \u2192 Nat) : Integrable (fun _ : TemporalSlice k => (1 : \u211d)) (temporalHaar k)"
+  },
+  {
+    "id": "transferStep_bound_integrable",
+    "attempt": "transferStep_bound_integrable_try001",
+    "tactic": "exact?",
+    "modelLabel": "exact?",
+    "modelScore": -1.0138271849632283,
+    "attachedVerifiedPremises": [],
+    "goal": "theorem transferStep_bound_integrable_try001 (k : Fin 3 \u2192 Nat) : Integrable (fun _ : TemporalSlice k => (1 : \u211d)) (temporalHaar k)"
+  },
+  {
+    "id": "transferStep_bound_integrable",
+    "attempt": "transferStep_bound_integrable_try002",
+    "tactic": "simp [integrable_const]",
+    "modelLabel": "simp",
+    "modelScore": -1.0857064517714892,
+    "attachedVerifiedPremises": [
+      "integrable_const"
+    ],
+    "goal": "theorem transferStep_bound_integrable_try002 (k : Fin 3 \u2192 Nat) : Integrable (fun _ : TemporalSlice k => (1 : \u211d)) (temporalHaar k)"
+  },
+  {
+    "id": "transferStep_bound_integrable",
+    "attempt": "transferStep_bound_integrable_try003",
+    "tactic": "simp",
+    "modelLabel": "simp",
+    "modelScore": -1.0857064517714892,
+    "attachedVerifiedPremises": [],
+    "goal": "theorem transferStep_bound_integrable_try003 (k : Fin 3 \u2192 Nat) : Integrable (fun _ : TemporalSlice k => (1 : \u211d)) (temporalHaar k)"
+  },
+  {
+    "id": "transferStep_bound_integrable",
+    "attempt": "transferStep_bound_integrable_try004",
+    "tactic": "simp_all; omega",
+    "modelLabel": "simp_all; omega",
+    "modelScore": -1.1287651291241574,
+    "attachedVerifiedPremises": [],
+    "goal": "theorem transferStep_bound_integrable_try004 (k : Fin 3 \u2192 Nat) : Integrable (fun _ : TemporalSlice k => (1 : \u211d)) (temporalHaar k)"
+  },
+  {
+    "id": "transferStep_bound_integrable",
+    "attempt": "transferStep_bound_integrable_try005",
+    "tactic": "intros; omega",
+    "modelLabel": "intros; omega",
+    "modelScore": -1.1348390877415344,
+    "attachedVerifiedPremises": [],
+    "goal": "theorem transferStep_bound_integrable_try005 (k : Fin 3 \u2192 Nat) : Integrable (fun _ : TemporalSlice k => (1 : \u211d)) (temporalHaar k)"
+  },
+  {
+    "id": "transferStep_bound_integrable",
+    "attempt": "transferStep_bound_integrable_try006",
+    "tactic": "rfl",
+    "modelLabel": "rfl",
+    "modelScore": -1.146303169965301,
+    "attachedVerifiedPremises": [],
+    "goal": "theorem transferStep_bound_integrable_try006 (k : Fin 3 \u2192 Nat) : Integrable (fun _ : TemporalSlice k => (1 : \u211d)) (temporalHaar k)"
+  },
+  {
+    "id": "transferStep_bound_integrable",
+    "attempt": "transferStep_bound_integrable_try007",
+    "tactic": "decide",
+    "modelLabel": "decide",
+    "modelScore": -1.2657103839187944,
+    "attachedVerifiedPremises": [],
+    "goal": "theorem transferStep_bound_integrable_try007 (k : Fin 3 \u2192 Nat) : Integrable (fun _ : TemporalSlice k => (1 : \u211d)) (temporalHaar k)"
+  },
+  {
+    "id": "transferStep_aeContinuous",
+    "attempt": "transferStep_aeContinuous_try000",
+    "tactic": "grind [Filter.Eventually.of_forall]",
+    "modelLabel": "grind",
+    "modelScore": 4.851382853974385,
+    "attachedVerifiedPremises": [
+      "Filter.Eventually.of_forall"
+    ],
+    "goal": "theorem transferStep_aeContinuous_try000 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) : \u2200\u1d50 (a : TemporalSlice k) \u2202temporalHaar k, Continuous fun x : Omega k \u00d7 Omega k => stepWeight k \u03b2 x.1 a x.2"
+  },
+  {
+    "id": "transferStep_aeContinuous",
+    "attempt": "transferStep_aeContinuous_try001",
+    "tactic": "grind [Continuous.comp]",
+    "modelLabel": "grind",
+    "modelScore": 4.851382853974385,
+    "attachedVerifiedPremises": [
+      "Continuous.comp"
+    ],
+    "goal": "theorem transferStep_aeContinuous_try001 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) : \u2200\u1d50 (a : TemporalSlice k) \u2202temporalHaar k, Continuous fun x : Omega k \u00d7 Omega k => stepWeight k \u03b2 x.1 a x.2"
+  },
+  {
+    "id": "transferStep_aeContinuous",
+    "attempt": "transferStep_aeContinuous_try002",
+    "tactic": "grind",
+    "modelLabel": "grind",
+    "modelScore": 4.851382853974385,
+    "attachedVerifiedPremises": [],
+    "goal": "theorem transferStep_aeContinuous_try002 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) : \u2200\u1d50 (a : TemporalSlice k) \u2202temporalHaar k, Continuous fun x : Omega k \u00d7 Omega k => stepWeight k \u03b2 x.1 a x.2"
+  },
+  {
+    "id": "transferStep_aeContinuous",
+    "attempt": "transferStep_aeContinuous_try003",
+    "tactic": "simp [stepWeight_continuous, Filter.Eventually.of_forall, Continuous.comp]",
+    "modelLabel": "simp",
+    "modelScore": -1.0911934478360121,
+    "attachedVerifiedPremises": [
+      "stepWeight_continuous",
+      "Filter.Eventually.of_forall",
+      "Continuous.comp"
+    ],
+    "goal": "theorem transferStep_aeContinuous_try003 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) : \u2200\u1d50 (a : TemporalSlice k) \u2202temporalHaar k, Continuous fun x : Omega k \u00d7 Omega k => stepWeight k \u03b2 x.1 a x.2"
+  },
+  {
+    "id": "transferStep_aeContinuous",
+    "attempt": "transferStep_aeContinuous_try004",
+    "tactic": "simp [stepWeight_continuous, Filter.Eventually.of_forall]",
+    "modelLabel": "simp",
+    "modelScore": -1.0911934478360121,
+    "attachedVerifiedPremises": [
+      "stepWeight_continuous",
+      "Filter.Eventually.of_forall"
+    ],
+    "goal": "theorem transferStep_aeContinuous_try004 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) : \u2200\u1d50 (a : TemporalSlice k) \u2202temporalHaar k, Continuous fun x : Omega k \u00d7 Omega k => stepWeight k \u03b2 x.1 a x.2"
+  },
+  {
+    "id": "transferStep_aeContinuous",
+    "attempt": "transferStep_aeContinuous_try005",
+    "tactic": "simp [stepWeight_continuous, Continuous.comp]",
+    "modelLabel": "simp",
+    "modelScore": -1.0911934478360121,
+    "attachedVerifiedPremises": [
+      "stepWeight_continuous",
+      "Continuous.comp"
+    ],
+    "goal": "theorem transferStep_aeContinuous_try005 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) : \u2200\u1d50 (a : TemporalSlice k) \u2202temporalHaar k, Continuous fun x : Omega k \u00d7 Omega k => stepWeight k \u03b2 x.1 a x.2"
+  },
+  {
+    "id": "transferStep_aeContinuous",
+    "attempt": "transferStep_aeContinuous_try006",
+    "tactic": "simp [Filter.Eventually.of_forall, Continuous.comp]",
+    "modelLabel": "simp",
+    "modelScore": -1.0911934478360121,
+    "attachedVerifiedPremises": [
+      "Filter.Eventually.of_forall",
+      "Continuous.comp"
+    ],
+    "goal": "theorem transferStep_aeContinuous_try006 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) : \u2200\u1d50 (a : TemporalSlice k) \u2202temporalHaar k, Continuous fun x : Omega k \u00d7 Omega k => stepWeight k \u03b2 x.1 a x.2"
+  },
+  {
+    "id": "transferStep_aeContinuous",
+    "attempt": "transferStep_aeContinuous_try007",
+    "tactic": "simp [stepWeight_continuous]",
+    "modelLabel": "simp",
+    "modelScore": -1.0911934478360121,
+    "attachedVerifiedPremises": [
+      "stepWeight_continuous"
+    ],
+    "goal": "theorem transferStep_aeContinuous_try007 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) : \u2200\u1d50 (a : TemporalSlice k) \u2202temporalHaar k, Continuous fun x : Omega k \u00d7 Omega k => stepWeight k \u03b2 x.1 a x.2"
+  },
+  {
+    "id": "transferStep_aeContinuous",
+    "attempt": "transferStep_aeContinuous_try008",
+    "tactic": "simp [Filter.Eventually.of_forall]",
+    "modelLabel": "simp",
+    "modelScore": -1.0911934478360121,
+    "attachedVerifiedPremises": [
+      "Filter.Eventually.of_forall"
+    ],
+    "goal": "theorem transferStep_aeContinuous_try008 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) : \u2200\u1d50 (a : TemporalSlice k) \u2202temporalHaar k, Continuous fun x : Omega k \u00d7 Omega k => stepWeight k \u03b2 x.1 a x.2"
+  },
+  {
+    "id": "transferStep_aeContinuous",
+    "attempt": "transferStep_aeContinuous_try009",
+    "tactic": "simp [Continuous.comp]",
+    "modelLabel": "simp",
+    "modelScore": -1.0911934478360121,
+    "attachedVerifiedPremises": [
+      "Continuous.comp"
+    ],
+    "goal": "theorem transferStep_aeContinuous_try009 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) : \u2200\u1d50 (a : TemporalSlice k) \u2202temporalHaar k, Continuous fun x : Omega k \u00d7 Omega k => stepWeight k \u03b2 x.1 a x.2"
+  },
+  {
+    "id": "transferStep_aeContinuous",
+    "attempt": "transferStep_aeContinuous_try010",
+    "tactic": "simp",
+    "modelLabel": "simp",
+    "modelScore": -1.0911934478360121,
+    "attachedVerifiedPremises": [],
+    "goal": "theorem transferStep_aeContinuous_try010 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) : \u2200\u1d50 (a : TemporalSlice k) \u2202temporalHaar k, Continuous fun x : Omega k \u00d7 Omega k => stepWeight k \u03b2 x.1 a x.2"
+  },
+  {
+    "id": "transferStep_aeContinuous",
+    "attempt": "transferStep_aeContinuous_try011",
+    "tactic": "decide",
+    "modelLabel": "decide",
+    "modelScore": -1.1101301666346362,
+    "attachedVerifiedPremises": [],
+    "goal": "theorem transferStep_aeContinuous_try011 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) : \u2200\u1d50 (a : TemporalSlice k) \u2202temporalHaar k, Continuous fun x : Omega k \u00d7 Omega k => stepWeight k \u03b2 x.1 a x.2"
+  },
+  {
+    "id": "transferStep_aeContinuous",
+    "attempt": "transferStep_aeContinuous_try012",
+    "tactic": "intros; omega",
+    "modelLabel": "intros; omega",
+    "modelScore": -1.1548736743370385,
+    "attachedVerifiedPremises": [],
+    "goal": "theorem transferStep_aeContinuous_try012 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) : \u2200\u1d50 (a : TemporalSlice k) \u2202temporalHaar k, Continuous fun x : Omega k \u00d7 Omega k => stepWeight k \u03b2 x.1 a x.2"
+  },
+  {
+    "id": "transferStep_aeContinuous",
+    "attempt": "transferStep_aeContinuous_try013",
+    "tactic": "rfl",
+    "modelLabel": "rfl",
+    "modelScore": -1.158201884957738,
+    "attachedVerifiedPremises": [],
+    "goal": "theorem transferStep_aeContinuous_try013 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) : \u2200\u1d50 (a : TemporalSlice k) \u2202temporalHaar k, Continuous fun x : Omega k \u00d7 Omega k => stepWeight k \u03b2 x.1 a x.2"
+  },
+  {
+    "id": "transferStep_aeContinuous",
+    "attempt": "transferStep_aeContinuous_try014",
+    "tactic": "simp_all; omega",
+    "modelLabel": "simp_all; omega",
+    "modelScore": -1.1616597000014925,
+    "attachedVerifiedPremises": [],
+    "goal": "theorem transferStep_aeContinuous_try014 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) : \u2200\u1d50 (a : TemporalSlice k) \u2202temporalHaar k, Continuous fun x : Omega k \u00d7 Omega k => stepWeight k \u03b2 x.1 a x.2"
+  },
+  {
+    "id": "transferStep_aeContinuous",
+    "attempt": "transferStep_aeContinuous_try015",
+    "tactic": "exact?",
+    "modelLabel": "exact?",
+    "modelScore": -1.178102579820963,
+    "attachedVerifiedPremises": [],
+    "goal": "theorem transferStep_aeContinuous_try015 (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) : \u2200\u1d50 (a : TemporalSlice k) \u2202temporalHaar k, Continuous fun x : Omega k \u00d7 Omega k => stepWeight k \u03b2 x.1 a x.2"
+  }
+]

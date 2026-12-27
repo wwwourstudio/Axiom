@@ -1,0 +1,404 @@
+{
+  "scope": "actual typed note triage; fixed caller supplied goals and native premises, not autonomous proof generation",
+  "canonicalAudit": 933,
+  "device": "Device(gpu, 0)",
+  "checkpointModelSHA": "ceb9b50b5e59f14df5a2c7c6c96741db2e0eb4f3c65b4a7fef83a234d5e0be69",
+  "neoHeadsSHA": "d6d49848c573438edfbc6aaf28c2e3c6011b17ad170bfb3416c423596ee7c299",
+  "notes": [
+    {
+      "id": "stepWeight_integrable",
+      "verified": true,
+      "dojoDecision": "retain",
+      "latent": [
+        0.45313990116119385,
+        0.7279546856880188,
+        0.053495943546295166,
+        0.5463376045227051
+      ]
+    },
+    {
+      "id": "stepWeight_section_continuous",
+      "verified": true,
+      "dojoDecision": "retain",
+      "latent": [
+        0.45313990116119385,
+        0.7279546856880188,
+        0.053495943546295166,
+        0.5463376045227051
+      ]
+    },
+    {
+      "id": "Integrable.aestronglyMeasurable",
+      "verified": true,
+      "dojoDecision": "retain",
+      "latent": [
+        0.45313990116119385,
+        0.7279546856880188,
+        0.053495943546295166,
+        0.5463376045227051
+      ]
+    },
+    {
+      "id": "transferStep_aestronglyMeasurable",
+      "verified": false,
+      "dojoDecision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.03106267750263214,
+        0.528281569480896
+      ]
+    },
+    {
+      "id": "stepWeight_bounds",
+      "verified": true,
+      "dojoDecision": "retain",
+      "latent": [
+        0.45313990116119385,
+        0.7279546856880188,
+        0.053495943546295166,
+        0.5463376045227051
+      ]
+    },
+    {
+      "id": "transferFloor_pos",
+      "verified": true,
+      "dojoDecision": "retain",
+      "latent": [
+        0.45313990116119385,
+        0.7279546856880188,
+        0.053495943546295166,
+        0.5463376045227051
+      ]
+    },
+    {
+      "id": "Filter.Eventually.of_forall",
+      "verified": true,
+      "dojoDecision": "retain",
+      "latent": [
+        0.45313990116119385,
+        0.7279546856880188,
+        0.053495943546295166,
+        0.5463376045227051
+      ]
+    },
+    {
+      "id": "transferStep_aeNorm_le_one",
+      "verified": false,
+      "dojoDecision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.03106267750263214,
+        0.528281569480896
+      ]
+    },
+    {
+      "id": "integrable_const",
+      "verified": true,
+      "dojoDecision": "retain",
+      "latent": [
+        0.45313990116119385,
+        0.7279546856880188,
+        0.053495943546295166,
+        0.5463376045227051
+      ]
+    },
+    {
+      "id": "transferStep_bound_integrable",
+      "verified": false,
+      "dojoDecision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.03106267750263214,
+        0.528281569480896
+      ]
+    },
+    {
+      "id": "stepWeight_continuous",
+      "verified": true,
+      "dojoDecision": "retain",
+      "latent": [
+        0.45313990116119385,
+        0.7279546856880188,
+        0.053495943546295166,
+        0.5463376045227051
+      ]
+    },
+    {
+      "id": "Continuous.comp",
+      "verified": true,
+      "dojoDecision": "retain",
+      "latent": [
+        0.45313990116119385,
+        0.7279546856880188,
+        0.053495943546295166,
+        0.5463376045227051
+      ]
+    },
+    {
+      "id": "transferStep_aeContinuous",
+      "verified": false,
+      "dojoDecision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.03106267750263214,
+        0.528281569480896
+      ]
+    },
+    {
+      "id": "measurable_pi_iff",
+      "verified": true,
+      "dojoDecision": "retain",
+      "latent": [
+        0.45313990116119385,
+        0.7279546856880188,
+        0.053495943546295166,
+        0.5463376045227051
+      ]
+    },
+    {
+      "id": "rawRestrict_coordinate_measurable",
+      "verified": true,
+      "dojoDecision": "retain",
+      "latent": [
+        0.45313990116119385,
+        0.7279546856880188,
+        0.053495943546295166,
+        0.5463376045227051
+      ]
+    },
+    {
+      "id": "rawRestrict_measurable",
+      "verified": false,
+      "dojoDecision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.03106267750263214,
+        0.528281569480896
+      ]
+    }
+  ],
+  "actualNeoProposals": [
+    {
+      "id": "transferStep_aestronglyMeasurable",
+      "goal": "theorem transferStep_aestronglyMeasurable (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) : \u2200 (x : Omega k \u00d7 Omega k), AEStronglyMeasurable (fun a => stepWeight k \u03b2 x.1 a x.2) (temporalHaar k)",
+      "proposal": {
+        "status": "proposal",
+        "tactic": "grind",
+        "verified": false
+      },
+      "rankedSavedActions": [
+        [
+          "grind",
+          4.61902008714586
+        ],
+        [
+          "simp",
+          -1.0578241002761128
+        ],
+        [
+          "rfl",
+          -1.2122754491799939
+        ],
+        [
+          "decide",
+          -1.2253929450842396
+        ],
+        [
+          "simp_all; omega",
+          -1.2307496732130754
+        ],
+        [
+          "intros; omega",
+          -1.2511467738107414
+        ],
+        [
+          "exact?",
+          -1.5746963413402917
+        ]
+      ],
+      "deterministicVerifiedPremises": [
+        "stepWeight_integrable",
+        "stepWeight_section_continuous",
+        "Integrable.aestronglyMeasurable"
+      ]
+    },
+    {
+      "id": "transferStep_aeNorm_le_one",
+      "goal": "theorem transferStep_aeNorm_le_one (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) (h\u03b2 : 0 \u2264 \u03b2) : \u2200 (x : Omega k \u00d7 Omega k), \u2200\u1d50 (a : TemporalSlice k) \u2202temporalHaar k, \u2016stepWeight k \u03b2 x.1 a x.2\u2016 \u2264 (1 : \u211d)",
+      "proposal": {
+        "status": "proposal",
+        "tactic": "grind",
+        "verified": false
+      },
+      "rankedSavedActions": [
+        [
+          "grind",
+          4.858664900007891
+        ],
+        [
+          "simp",
+          -1.1009704682963692
+        ],
+        [
+          "exact?",
+          -1.1019630171536392
+        ],
+        [
+          "decide",
+          -1.1115889768585485
+        ],
+        [
+          "intros; omega",
+          -1.1575759844378544
+        ],
+        [
+          "simp_all; omega",
+          -1.165468973098971
+        ],
+        [
+          "rfl",
+          -1.1755071978736613
+        ]
+      ],
+      "deterministicVerifiedPremises": [
+        "stepWeight_bounds",
+        "transferFloor_pos",
+        "Filter.Eventually.of_forall"
+      ]
+    },
+    {
+      "id": "transferStep_bound_integrable",
+      "goal": "theorem transferStep_bound_integrable (k : Fin 3 \u2192 Nat) : Integrable (fun _ : TemporalSlice k => (1 : \u211d)) (temporalHaar k)",
+      "proposal": {
+        "status": "proposal",
+        "tactic": "grind",
+        "verified": false
+      },
+      "rankedSavedActions": [
+        [
+          "grind",
+          4.961015270209443
+        ],
+        [
+          "exact?",
+          -1.0138271849632283
+        ],
+        [
+          "simp",
+          -1.0857064517714892
+        ],
+        [
+          "simp_all; omega",
+          -1.1287651291241574
+        ],
+        [
+          "intros; omega",
+          -1.1348390877415344
+        ],
+        [
+          "rfl",
+          -1.146303169965301
+        ],
+        [
+          "decide",
+          -1.2657103839187944
+        ]
+      ],
+      "deterministicVerifiedPremises": [
+        "integrable_const"
+      ]
+    },
+    {
+      "id": "transferStep_aeContinuous",
+      "goal": "theorem transferStep_aeContinuous (k : Fin 3 \u2192 Nat) (\u03b2 : \u211d) : \u2200\u1d50 (a : TemporalSlice k) \u2202temporalHaar k, Continuous fun x : Omega k \u00d7 Omega k => stepWeight k \u03b2 x.1 a x.2",
+      "proposal": {
+        "status": "proposal",
+        "tactic": "grind",
+        "verified": false
+      },
+      "rankedSavedActions": [
+        [
+          "grind",
+          4.851382853974385
+        ],
+        [
+          "simp",
+          -1.0911934478360121
+        ],
+        [
+          "decide",
+          -1.1101301666346362
+        ],
+        [
+          "intros; omega",
+          -1.1548736743370385
+        ],
+        [
+          "rfl",
+          -1.158201884957738
+        ],
+        [
+          "simp_all; omega",
+          -1.1616597000014925
+        ],
+        [
+          "exact?",
+          -1.178102579820963
+        ]
+      ],
+      "deterministicVerifiedPremises": [
+        "stepWeight_continuous",
+        "Filter.Eventually.of_forall",
+        "Continuous.comp"
+      ]
+    },
+    {
+      "id": "rawRestrict_measurable",
+      "goal": "theorem rawRestrict_measurable (k : Fin 3 \u2192 Nat) (t : Nat) (E : Finset (FiniteRawLink k t)) : Measurable (fun u : Config k t => fun l : {l // l \u2208 E} => u l.1)",
+      "proposal": {
+        "status": "proposal",
+        "tactic": "grind",
+        "verified": false
+      },
+      "rankedSavedActions": [
+        [
+          "grind",
+          4.723253591574584
+        ],
+        [
+          "simp",
+          -1.0680545355095457
+        ],
+        [
+          "simp_all; omega",
+          -1.166105018709954
+        ],
+        [
+          "rfl",
+          -1.1786390171373737
+        ],
+        [
+          "intros; omega",
+          -1.1962320666274977
+        ],
+        [
+          "exact?",
+          -1.2977644655485587
+        ],
+        [
+          "decide",
+          -1.3848605619147634
+        ]
+      ],
+      "deterministicVerifiedPremises": [
+        "measurable_pi_iff",
+        "rawRestrict_coordinate_measurable"
+      ]
+    }
+  ]
+}

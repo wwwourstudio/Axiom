@@ -1,0 +1,68 @@
+{
+  "protocol_sha256": "b2555c334deb44899979748782d262b903715a4c48b2bcc816b909e32db6b59f",
+  "source_sha256": "d80119d799bdd2967fa044def32ee4d334ceda7c106f4595446bc8ed89f1250a",
+  "prior_source_sha256": "a961876d1c4b5062743307f5956fe002545eded2b0995af12e782ded60116bfb",
+  "weights_sha256": "be8fea0a8ec0722eb0966fe9e9ade4b211854b1bc40add8557e37fea9f522299",
+  "font_sha256": {
+    "/usr/share/fonts/truetype/artifacts/lato/Lato_700Bold.ttf": "d7f0b7f2570f2f28b504da1181b4d71b1420b10be2c4fd690927f1c8ee3b19c3",
+    "/usr/share/fonts/truetype/artifacts/lato/Lato_400Regular.ttf": "e82542aed8293f49fc83c4aaea566b1f6b4fc7a9ab5da11e6fb9bc0973b5324b",
+    "/usr/share/fonts/truetype/dejavu/DejaVuSerif-Bold.ttf": "aac3f559445d23f0f567a243f91f3f6ad6cb4b5cafa1521a3479fffe0637f0bd",
+    "/usr/share/fonts/truetype/dejavu/DejaVuSerif.ttf": "8cb29f7db250ebb2551a6ce2c1e0bfd5a0eb520e9e233370db0493e82e1f36f7",
+    "/usr/share/fonts/truetype/liberation/LiberationMono-Bold.ttf": "ddce09ee3483b2d5faf61f0baba8592e76e0ac6dd4ab36683e5334c288bf5eef",
+    "/usr/share/fonts/truetype/liberation/LiberationMono-Regular.ttf": "5883330d94debd992952cd8f0571b225f478c2d797d3f36c7521b0a5c9bde0f2"
+  },
+  "summary": {
+    "old_oracle": {
+      "pass_count": 14,
+      "mean_score": 0.9428601524505679,
+      "n": 36
+    },
+    "old_model": {
+      "pass_count": 14,
+      "mean_score": 0.9390757281612251,
+      "n": 36
+    },
+    "new_oracle": {
+      "pass_count": 32,
+      "mean_score": 0.9809876543209877,
+      "n": 36
+    },
+    "new_model": {
+      "pass_count": 32,
+      "mean_score": 0.9809876543209877,
+      "n": 36
+    },
+    "new_gated": {
+      "pass_count": 32,
+      "mean_score": 0.8888888888888888,
+      "n": 36
+    }
+  },
+  "per_target": {
+    "cover": {
+      "old_oracle": 0,
+      "old_model": 0,
+      "new_oracle": 12,
+      "new_model": 12,
+      "new_gated": 12
+    },
+    "logo": {
+      "old_oracle": 12,
+      "old_model": 12,
+      "new_oracle": 12,
+      "new_model": 12,
+      "new_gated": 12
+    },
+    "overlay": {
+      "old_oracle": 2,
+      "old_model": 2,
+      "new_oracle": 8,
+      "new_model": 8,
+      "new_gated": 8
+    }
+  },
+  "actual_renders": 576,
+  "contact_sha256": "2698d76aa8abfa4bda2fb0c19c80d4b6e0cd843fb02be5bd38247fc4d5a53225",
+  "new_training": false,
+  "release_gate": false
+}

@@ -1,0 +1,100 @@
+{
+  "author": "Uncle Ted.",
+  "scope": "Second fresh synthetic holdout; stronger overlay subtitle ink and exact plate; no new training",
+  "seed": 271220312,
+  "titles": [
+    "MOUNTAIN WEATHER REPORT",
+    "A NIGHT OF SMALL INVENTIONS",
+    "THE LANTERN MAKERS TABLE",
+    "OLD TOWN WEEKEND MARKET",
+    "WINTER STUDY CIRCLE",
+    "LEMON TREES AND ROAD MAPS",
+    "HARBOUR LIGHTS AFTER DARK",
+    "A QUIET ROOM FOR BIG QUESTIONS",
+    "THE CLOCK SHOP CHRONICLE",
+    "GARDEN GATE STORIES",
+    "PRACTICAL IDEAS FOR TOMORROW",
+    "ORBITAL READING SOCIETY"
+  ],
+  "palettes": [
+    [
+      221,
+      118,
+      96
+    ],
+    [
+      71,
+      183,
+      154
+    ],
+    [
+      95,
+      132,
+      224
+    ],
+    [
+      242,
+      193,
+      77
+    ],
+    [
+      200,
+      136,
+      199
+    ],
+    [
+      104,
+      177,
+      212
+    ],
+    [
+      161,
+      194,
+      92
+    ],
+    [
+      231,
+      224,
+      176
+    ],
+    [
+      124,
+      91,
+      174
+    ],
+    [
+      215,
+      85,
+      123
+    ],
+    [
+      158,
+      145,
+      121
+    ],
+    [
+      53,
+      156,
+      163
+    ]
+  ],
+  "fonts": [
+    "Lato",
+    "DejaVuSerif",
+    "LiberationMono"
+  ],
+  "subtitle": "Original community session",
+  "targets": [
+    "cover",
+    "logo",
+    "overlay"
+  ],
+  "candidates_per_brief": 8,
+  "constraints": "retain v1 visibility margin contrast hierarchy title pixel height decor collision center alpha; additional full-title fidelity check for cover/overlay; no truncation",
+  "comparison": "old grammar same fresh briefs, frozen learned scorer, strongest exact checker, and revised grammar plus same frozen scorer; gated selection reported separately, not learned capability",
+  "selection": "all scores computed from frozen v1 weights, no training; exact oracle picks among independently rendered candidates; if ungated fails no model promotion",
+  "contact": "First two per target, fixed old oracle/new model/new exact oracle",
+  "no_real_data": true,
+  "no_external_provider": true,
+  "no_deployment": true
+}

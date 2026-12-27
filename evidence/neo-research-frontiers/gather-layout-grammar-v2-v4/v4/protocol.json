@@ -1,0 +1,100 @@
+{
+  "author": "Uncle Ted.",
+  "scope": "Third disjoint synthetic design corpus; actual measured heading ink fit and opaque footer plate; no new training",
+  "seed": 271220313,
+  "titles": [
+    "THE MORNING PAPER COLLECTIVE",
+    "CANDLELIGHT CRAFT CONVERSATIONS",
+    "MEADOW SCIENCE AND SMALL THINGS",
+    "PEACH BLOSSOM STREET FAIR",
+    "INDIGO AFTER THE RAIN",
+    "NIGHT TRAIN STORY CIRCLE",
+    "THE LONELY LIGHTHOUSE READING",
+    "QUESTION TIME AT THE WORKBENCH",
+    "WINDWARD TOWN CREATIVE MARKET",
+    "AUTUMN BIRDS AND BOOKS",
+    "TINY GARDENS ON TALL BUILDINGS",
+    "METEOR SHOWERS AND MAPS"
+  ],
+  "palettes": [
+    [
+      209,
+      121,
+      78
+    ],
+    [
+      73,
+      131,
+      163
+    ],
+    [
+      189,
+      204,
+      112
+    ],
+    [
+      235,
+      171,
+      187
+    ],
+    [
+      125,
+      109,
+      233
+    ],
+    [
+      32,
+      158,
+      167
+    ],
+    [
+      184,
+      163,
+      137
+    ],
+    [
+      241,
+      212,
+      103
+    ],
+    [
+      108,
+      169,
+      137
+    ],
+    [
+      210,
+      107,
+      105
+    ],
+    [
+      226,
+      229,
+      178
+    ],
+    [
+      147,
+      124,
+      187
+    ]
+  ],
+  "fonts": [
+    "Lato",
+    "DejaVuSerif",
+    "LiberationMono"
+  ],
+  "subtitle": "Original community session",
+  "targets": [
+    "cover",
+    "logo",
+    "overlay"
+  ],
+  "candidates_per_brief": 8,
+  "constraints": "retain v1 visibility margin contrast hierarchy title pixel height decor collision center alpha; additional full-title fidelity check for cover/overlay; no truncation",
+  "comparison": "old grammar same fresh briefs, frozen learned scorer, strongest exact checker, and revised grammar plus same frozen scorer; gated selection reported separately, not learned capability",
+  "selection": "all scores computed from frozen v1 weights, no training; exact oracle picks among independently rendered candidates; if ungated fails no model promotion",
+  "contact": "First two per target, fixed old oracle/new model/new exact oracle",
+  "no_real_data": true,
+  "no_external_provider": true,
+  "no_deployment": true
+}

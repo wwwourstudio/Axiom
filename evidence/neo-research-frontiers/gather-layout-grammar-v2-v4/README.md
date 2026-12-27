@@ -1,0 +1,12 @@
+# Gather original typed layout grammar repair — v2–v4
+Author: Uncle Ted.
+
+Each successive protocol was fixed before its own raster run; 36 distinct synthetic original briefs per cohort, 8 old and 8 new scene candidates (576 actual rendered images/cohort). 1,728 total, no external data/provider/model or training, no deployment. Replay each subfolder with the exact v1 train.py and candidate-weights.npz from c0477313; scripts expect the sibling v1 directory beside their local working folder, or copy their individual protocol/evaluate.py into a sibling folder first. All three use the same frozen 33,089 scalar MLP and original independent pixel-mask geometry score. Font checksums and inputs retained inside readout.json.gz. Full text fidelity is an additional hard gate (old overlay cuts title at 20 chars). Human-authored scene grammar is not model-designed. Frozen score only ranks deterministic candidates; exact checker chooses best hard-pass then score. Gated score for unqualified briefs is zero, not an estimated quality.
+
+| Independent cohort | Old exact hard | New exact | Frozen scorer | New score exact | New score learned |
+|---|---:|---:|---:|---:|---:|
+| v2 | 14/36 | 32/36 | 32/36 | .98098765 | .98098765 |
+| v3 | 13/36 | 35/36 | 35/36 | .99963370 | .99957265 |
+| v4 | 12/36 | 36/36 | 36/36 | .99993895 | .99990842 |
+
+v2 full wrapping/title hierarchy and opaque edge plate fixed cover composition but four mono overlays failed actual contrast (small subtitle ink had no qualifying strong pixels). v3 strengthened subtitle ink, leaving one overlay title/subtitle height ratio 8/7. v4 actual measured heading ink fit tries word boundaries and chooses only measured ink>=9 px, per-line font ink >=7, within footer. Cover and logo pass all 12 each in every revised cohort. The v4 fixed first-two-per-target contact sheet was visually inspected; cover hierarchy stronger, logos simple, footer legible but not sophisticated art. Exact evaluator remains stronger; no learned release, no free-text generation, no visual reference processing, no general scene/photo capability. Low-res 256x144/192x192 synthetic gate protects central 80% of width and 70% of height (pixel rows15:115); the actual Gather 1280x720 overlay has its own stricter 10% edge safe area, so this does not qualify shipping an overlay. Actual Gather renderer must be separately tested at full resolution and preserve selected style, owner scope, user manual image/title, explicit Use. 

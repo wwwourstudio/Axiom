@@ -1,0 +1,12 @@
+theorem AxiomFiniteNeutralSourceTyping.rawRestrict_coordinate_measurable : ∀ (k : Fin 3 → ℕ) (t : ℕ)
+  (E : Finset (MassGapArchive.ConstructedDomain.FiniteRawLink k t)) (l : ↥E),
+  Measurable fun (u : AxiomFiniteNeutralSourceTyping.Config k t) =>
+    u (↑l : MassGapArchive.ConstructedDomain.FiniteRawLink k t) :=
+fun (k : Fin 3 → ℕ) (t : ℕ) (E : Finset (MassGapArchive.ConstructedDomain.FiniteRawLink k t)) (l : ↥E) =>
+  measurable_pi_apply (↑l : MassGapArchive.ConstructedDomain.FiniteRawLink k t)
+theorem AxiomFiniteNeutralSourceTyping.rawRestrict_measurable : ∀ (k : Fin 3 → ℕ) (t : ℕ)
+  (E : Finset (MassGapArchive.ConstructedDomain.FiniteRawLink k t)),
+  Measurable fun (u : AxiomFiniteNeutralSourceTyping.Config k t) (l : ↥E) =>
+    u (↑l : MassGapArchive.ConstructedDomain.FiniteRawLink k t) :=
+fun (k : Fin 3 → ℕ) (t : ℕ) (E : Finset (MassGapArchive.ConstructedDomain.FiniteRawLink k t)) =>
+  measurable_pi_iff.mpr fun (a : ↥E) => AxiomFiniteNeutralSourceTyping.rawRestrict_coordinate_measurable k t E a

@@ -3264,12 +3264,12 @@
     }
   },
   "finiteSU2NativeBinding": {
-    "scope": "Actual finite SU2 C01/C02, site reflection positivity, generic orientation-reversing reflection Haar and finite Wilson measure invariance including link, exact time-slice Wilson action and temporal integrations, actual gauge-invariant symmetric strictly positive pointwise kernel and bounded self-adjoint L² integral operator norm≤1 native verified. Operator PSD/compactness/normalized vacuum/strict gap and link-plane reflection positivity not established; full C03/C04/C12 and continuum unresolved. New transfer and link invariance proof supplied by owner, not Neo or newly discovered mathematics. Two additional finite transfer-kernel continuity prerequisites (actual AE measurability and constant-one integrability) are native-verified via saved Neo ranked simp alternatives and verified-premise registration. Full kernel continuity, compactness, PSD, vacuum, gap and C12 remain unresolved.",
-    "baseRootGitBlob": "42cf8793b987d762dee11554f686afcc7cfce521",
-    "rootGitBlob": "f0b073dbe5afb78eb55cca0fbd6242ecf78e1b4e",
-    "rootSHA256": "7405bbb2dee6c6b71af541cdfda0b0874695b434d010d71121f67bfc831a2fb5",
-    "rootBytes": 581993,
-    "rootLines": 9854,
+    "scope": "Actual finite SU2 C01/C02, site reflection positivity, generic orientation-reversing reflection Haar and finite Wilson measure invariance including link, exact time-slice Wilson action and temporal integrations, actual gauge-invariant symmetric strictly positive pointwise kernel and bounded self-adjoint L² integral operator norm≤1 native verified. Operator PSD/compactness/normalized vacuum/strict gap and link-plane reflection positivity not established; full C03/C04/C12 and continuum unresolved. New transfer and link invariance proof supplied by owner, not Neo or newly discovered mathematics. Two additional finite transfer-kernel continuity prerequisites (actual AE measurability and constant-one integrability) are native-verified via saved Neo ranked simp alternatives and verified-premise registration. Full kernel continuity, compactness, PSD, vacuum, gap and C12 remain unresolved. Actual finite raw coordinate sigma typing now native: Config, mu (the actual finite Wilson measure), rawSigma comap and four explicitly audited theorem proofs in AxiomFiniteNeutralSourceTyping. Existing terminal macro covers 945 prior archive/stationary declarations and excludes the new namespace; no 949 terminal claim. No conditional expectation or physical C12 proof.",
+    "baseRootGitBlob": "f0b073dbe5afb78eb55cca0fbd6242ecf78e1b4e",
+    "rootGitBlob": "3588d7812a536d3e3670a8e9c59ae90aa64c7fee",
+    "rootSHA256": "43c8e3f8f438914aa602e207d04b0f8190372da71df62afe766b5b680c4f44fa",
+    "rootBytes": 584816,
+    "rootLines": 9899,
     "nativeLean": "4.37.0-rc2 (arm64-apple-darwin24.6.0)",
     "leanCommit": "97c12b4b3a30da846df0acb6ea9bedffa21428ea",
     "mathlibCommit": "0c200c9b54fe785fbaeea52be8f47c60245788bc",
@@ -3283,13 +3283,13 @@
       "Quot.sound"
     ],
     "nativeLog": {
-      "path": "evidence/ym-neo-c04-continuity-distinct-945/YangMillsNeoC04TwoAdditiveCandidate.log",
-      "gitBlob": "af935aa9787735234d5fc583ea23a61c4c54699f",
-      "sha256": "f25b6f723ea61e3102961502bf183df29f0f0b4f9b4530af2809acabd2db7a58",
+      "path": "evidence/ym-neo-finite-rawSigma-canonical-945plus4/YangMillsNeoRawSigmaAdditiveCandidate.log",
+      "gitBlob": "c4770cbca45833b9d69075b84943a65556a86f97",
+      "sha256": "338ef3da94f8b56fd2cdea2b3e56727bd3ef2b7213d722315441cb3e2f30a50d",
       "exitReceipt": 0
     },
-    "newExplicitTheorems": 2,
-    "newDefinitions": 0,
+    "newExplicitTheorems": 4,
+    "newDefinitions": 2,
     "actualPhysicalProofsClosed": 0,
     "nodes": [
       {
@@ -4088,6 +4088,72 @@
           "FIN-C04.TM04.kernel.continuity.parameter"
         ],
         "claim": "Actual transferKernel_continuous via typed dominated continuity, exact proof remains open."
+      },
+      {
+        "id": "FIN-C12.typing.rawConfig",
+        "status": "native_verified",
+        "deps": [
+          "FIN-C01"
+        ],
+        "claim": "Exact finite periodic raw configuration, actual finite Wilson measure alias, selected raw-coordinate sigma comap; definitions not stationary/infinite-limit claims.",
+        "declarations": [
+          "AxiomFiniteNeutralSourceTyping.Config",
+          "AxiomFiniteNeutralSourceTyping.mu",
+          "AxiomFiniteNeutralSourceTyping.rawSigma"
+        ]
+      },
+      {
+        "id": "FIN-C12.typing.rawCoordinate",
+        "status": "native_verified",
+        "deps": [
+          "FIN-C12.typing.rawConfig"
+        ],
+        "claim": "Actual selected raw coordinate measurable.",
+        "declarations": [
+          "AxiomFiniteNeutralSourceTyping.rawRestrict_coordinate_measurable"
+        ]
+      },
+      {
+        "id": "FIN-C12.typing.rawRestrict",
+        "status": "native_verified",
+        "deps": [
+          "FIN-C12.typing.rawCoordinate"
+        ],
+        "claim": "Actual selected raw coordinate restriction measurable.",
+        "declarations": [
+          "AxiomFiniteNeutralSourceTyping.rawRestrict_measurable"
+        ]
+      },
+      {
+        "id": "FIN-C12.typing.rawSigma",
+        "status": "native_verified",
+        "deps": [
+          "FIN-C12.typing.rawConfig",
+          "FIN-C12.typing.rawRestrict"
+        ],
+        "claim": "Actual selected raw sigma algebra below ambient product sigma; conditional binding and final inclusion native.",
+        "declarations": [
+          "AxiomFiniteNeutralSourceTyping.rawSigma_le_of_rawRestrict_measurable",
+          "AxiomFiniteNeutralSourceTyping.rawSigma_le"
+        ]
+      },
+      {
+        "id": "FIN-C12.typing.condExpValidity",
+        "status": "open_native_analytic_candidate",
+        "deps": [
+          "FIN-C12.typing.rawSigma"
+        ],
+        "claim": "Actual conditional expectation validity still needs sigma finite trim, integrability, proper geometry and source normalization; no project or condExp definitions canonical yet.",
+        "declarations": []
+      },
+      {
+        "id": "FIN-C12.typing.physicalSource",
+        "status": "blocked_native_analytic_candidate",
+        "deps": [
+          "FIN-C12.typing.condExpValidity"
+        ],
+        "claim": "Actual canonical local neutral source and physical alltime stationary source-relative bound, volume/cutoff/continuum matching remain open; finite sigma inclusion is only infrastructure.",
+        "declarations": []
       }
     ],
     "failureDrivenGraph": {
@@ -4629,7 +4695,7 @@
       "modelSha256": "ceb9b50b5e59f14df5a2c7c6c96741db2e0eb4f3c65b4a7fef83a234d5e0be69",
       "scope": "Exact separate owner-root actual MLX GPU retain/request/omit inference on reduced proof-led 786-root site graph. It selected ready RP02d; no semantic edge/statement generation or proof. The simplified site-only C03 dependency in projection does not replace full canonical site+link C03 graph."
     },
-    "newAbbreviations": 0,
+    "newAbbreviations": 1,
     "failureDrivenRP02dSite": {
       "scope": "Historical assistant-authored mathematical proof attempts dispatched before owner STOP; all integrated exact native accepted in-flight leaves; no Neo-authorship claim or new proof after STOP.",
       "events": [
@@ -4881,6 +4947,32 @@
     "additionalReadyNativeLeaves": [
       "FIN-C04.TM04.kernel.continuity.norm",
       "FIN-C04.TM04.kernel.continuity.parameter"
-    ]
+    ],
+    "previousNeoTransferContinuityRoot": {
+      "commit": "85a3aed258530bd9bc3b19c8a123c7f4f92672fc",
+      "rootGitBlob": "f0b073dbe5afb78eb55cca0fbd6242ecf78e1b4e",
+      "rootSHA256": "7405bbb2dee6c6b71af541cdfda0b0874695b434d010d71121f67bfc831a2fb5",
+      "finalArchiveTheoremsAxiomAudited": 945,
+      "nativeLog": {
+        "path": "evidence/ym-neo-c04-continuity-distinct-945/YangMillsNeoC04TwoAdditiveCandidate.log",
+        "gitBlob": "af935aa9787735234d5fc583ea23a61c4c54699f",
+        "sha256": "f25b6f723ea61e3102961502bf183df29f0f0b4f9b4530af2809acabd2db7a58",
+        "exitReceipt": 0
+      }
+    },
+    "additionalExplicitTheoremAxiomAudited": 4,
+    "actualNeoFiniteRawTypingReplay": {
+      "rootAuditScope": "945 terminal existing namespace checks; four new explicit checks",
+      "blockBlob": "d9cff79dc3a2b101a8cf5f8e533f44cfb8b05e42",
+      "blockSHA256": "ca35d4f52d78424b3c527e15734a925c5d40008d036e8657cc1c1a09564f9ca2",
+      "source": "Actual saved model conditional binding, retained premise native retrieval and beta-reduced native #print proof terms. Failed default printer serialization preserved; exact additive source reviewed independently.",
+      "acceptedFour": [
+        "rawRestrict_coordinate_measurable",
+        "rawRestrict_measurable",
+        "rawSigma_le_of_rawRestrict_measurable",
+        "rawSigma_le"
+      ],
+      "physicalClaim": false
+    }
   }
 }

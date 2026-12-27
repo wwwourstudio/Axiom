@@ -1,0 +1,72 @@
+theorem AxiomFiniteNeutralSourceTyping.rawRestrict_coordinate_measurable : ∀
+  (k : Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → Nat) (t : Nat)
+  (E : Finset (MassGapArchive.ConstructedDomain.FiniteRawLink k t)) (l : ↥E),
+  @Measurable (AxiomFiniteNeutralSourceTyping.Config k t) AxiomWilsonStationaryCandidate.SU2
+    (@MeasurableSpace.pi (MassGapArchive.ConstructedDomain.FiniteRawLink k t)
+      (fun a => AxiomWilsonStationaryCandidate.SU2) fun a =>
+      AxiomFiniteNeutralSourceTyping.instMeasurableSpaceSU2_c12NeoRawSigmaAcceptedPrerequisites)
+    AxiomFiniteNeutralSourceTyping.instMeasurableSpaceSU2_c12NeoRawSigmaAcceptedPrerequisites fun u =>
+    u
+      (@Subtype.val (MassGapArchive.ConstructedDomain.FiniteRawLink k t)
+        (fun l =>
+          @Membership.mem (MassGapArchive.ConstructedDomain.FiniteRawLink k t)
+            (Finset (MassGapArchive.ConstructedDomain.FiniteRawLink k t))
+            (@SetLike.instMembership (Finset (MassGapArchive.ConstructedDomain.FiniteRawLink k t))
+              (MassGapArchive.ConstructedDomain.FiniteRawLink k t)
+              (@Finset.instSetLike (MassGapArchive.ConstructedDomain.FiniteRawLink k t)))
+            E l)
+        l) :=
+fun k t E l =>
+  @measurable_pi_apply (MassGapArchive.ConstructedDomain.FiniteRawLink k t)
+    (fun a => AxiomWilsonStationaryCandidate.SU2)
+    (fun a => AxiomFiniteNeutralSourceTyping.instMeasurableSpaceSU2_c12NeoRawSigmaAcceptedPrerequisites)
+    (@Subtype.val (MassGapArchive.ConstructedDomain.FiniteRawLink k t)
+      (fun l =>
+        @Membership.mem (MassGapArchive.ConstructedDomain.FiniteRawLink k t)
+          (Finset (MassGapArchive.ConstructedDomain.FiniteRawLink k t))
+          (@SetLike.instMembership (Finset (MassGapArchive.ConstructedDomain.FiniteRawLink k t))
+            (MassGapArchive.ConstructedDomain.FiniteRawLink k t)
+            (@Finset.instSetLike (MassGapArchive.ConstructedDomain.FiniteRawLink k t)))
+          E l)
+      l)
+theorem AxiomFiniteNeutralSourceTyping.rawRestrict_measurable : ∀
+  (k : Fin (@OfNat.ofNat Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → Nat) (t : Nat)
+  (E : Finset (MassGapArchive.ConstructedDomain.FiniteRawLink k t)),
+  @Measurable (AxiomFiniteNeutralSourceTyping.Config k t) (↥E → AxiomWilsonStationaryCandidate.SU2)
+    (@MeasurableSpace.pi (MassGapArchive.ConstructedDomain.FiniteRawLink k t)
+      (fun a => AxiomWilsonStationaryCandidate.SU2) fun a =>
+      AxiomFiniteNeutralSourceTyping.instMeasurableSpaceSU2_c12NeoRawSigmaAcceptedPrerequisites_1)
+    (@MeasurableSpace.pi (↥E) (fun l => AxiomWilsonStationaryCandidate.SU2) fun a =>
+      AxiomFiniteNeutralSourceTyping.instMeasurableSpaceSU2_c12NeoRawSigmaAcceptedPrerequisites_1)
+    fun u l =>
+    u
+      (@Subtype.val (MassGapArchive.ConstructedDomain.FiniteRawLink k t)
+        (fun l =>
+          @Membership.mem (MassGapArchive.ConstructedDomain.FiniteRawLink k t)
+            (Finset (MassGapArchive.ConstructedDomain.FiniteRawLink k t))
+            (@SetLike.instMembership (Finset (MassGapArchive.ConstructedDomain.FiniteRawLink k t))
+              (MassGapArchive.ConstructedDomain.FiniteRawLink k t)
+              (@Finset.instSetLike (MassGapArchive.ConstructedDomain.FiniteRawLink k t)))
+            E l)
+        l) :=
+fun k t E =>
+  (@fun {α δ} {X} [inst : MeasurableSpace α] [inst_1 : (a : δ) → MeasurableSpace (X a)] {g} =>
+      @Iff.mpr (@Measurable α ((a : δ) → X a) inst (@MeasurableSpace.pi δ X inst_1) g)
+        (∀ (a : δ), @Measurable α (X a) inst (inst_1 a) fun x => g x a) (@measurable_pi_iff α δ X inst inst_1 g))
+    (AxiomFiniteNeutralSourceTyping.Config k t) (↥E) (fun a => AxiomWilsonStationaryCandidate.SU2)
+    (@MeasurableSpace.pi (MassGapArchive.ConstructedDomain.FiniteRawLink k t)
+      (fun a => AxiomWilsonStationaryCandidate.SU2) fun a =>
+      AxiomFiniteNeutralSourceTyping.instMeasurableSpaceSU2_c12NeoRawSigmaAcceptedPrerequisites_1)
+    (fun a => AxiomFiniteNeutralSourceTyping.instMeasurableSpaceSU2_c12NeoRawSigmaAcceptedPrerequisites_1)
+    (fun u l =>
+      u
+        (@Subtype.val (MassGapArchive.ConstructedDomain.FiniteRawLink k t)
+          (fun l =>
+            @Membership.mem (MassGapArchive.ConstructedDomain.FiniteRawLink k t)
+              (Finset (MassGapArchive.ConstructedDomain.FiniteRawLink k t))
+              (@SetLike.instMembership (Finset (MassGapArchive.ConstructedDomain.FiniteRawLink k t))
+                (MassGapArchive.ConstructedDomain.FiniteRawLink k t)
+                (@Finset.instSetLike (MassGapArchive.ConstructedDomain.FiniteRawLink k t)))
+              E l)
+          l))
+    fun a => AxiomFiniteNeutralSourceTyping.rawRestrict_coordinate_measurable k t E a

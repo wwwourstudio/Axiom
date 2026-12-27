@@ -1,0 +1,33 @@
+'AxiomFiniteNeutralSourceTyping.rawRestrict_coordinate_measurable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AxiomFiniteNeutralSourceTyping.rawRestrict_measurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomFiniteNeutralSourceTyping.rawSigma_le_of_rawRestrict_measurable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AxiomFiniteNeutralSourceTyping.rawSigma_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+cumulative profiling times:
+	attribute application 0.00904ms
+	congr simp thm 0.412ms
+	declTypeLinter 0.798ms
+	elaboration 2.24ms
+	fix level params 0.0107ms
+	grind 36ms
+	grind ac 0.00304ms
+	grind cutsat 1.16ms
+	grind ematch 2.17ms
+	grind linarith 0.000833ms
+	grind mark subsingleton 0.763ms
+	grind ring 0.342ms
+	grind simp 1.58ms
+	instantiate metavars 0.0497ms
+	let-to-have transformation 0.0106ms
+	process pre-definitions 0.0788ms
+	share common exprs 0.061ms
+	simp 5.64ms
+	sym canon 6.86ms
+	sym typeclass inference 29.4ms
+	tactic execution 17.6ms
+	tacticAnalysis 2ms
+	type checking 1.43ms
+	typeclass inference 5.97ms

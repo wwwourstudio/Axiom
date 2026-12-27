@@ -1,0 +1,7 @@
+import C12NeoRawSigmaAcceptedPrerequisites
+set_option pp.explicit true in
+set_option pp.coercions true in
+#print AxiomFiniteNeutralSourceTyping.rawRestrict_coordinate_measurable
+set_option pp.explicit true in
+set_option pp.coercions true in
+#print AxiomFiniteNeutralSourceTyping.rawRestrict_measurable

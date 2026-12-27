@@ -1,0 +1,285 @@
+MassGapArchive.ConstructedDomain.RawLink (k : Fin 3 → ℕ) : Type
+MassGapArchive.ConstructedDomain.plaquette (k : Fin 3 → ℕ) (x : Origin k) (d e : Direction) :
+  d ≠ e → List (RawLink k × Bool)
+'MassGapArchive.ConstructedDomain.period_ge_four' depends on axioms: [propext]
+'MassGapArchive.ConstructedDomain.period_even' depends on axioms: [propext]
+'MassGapArchive.ConstructedDomain.next_temporal_time' depends on axioms: [propext]
+'MassGapArchive.ConstructedDomain.next_spatial_time' depends on axioms: [propext]
+'MassGapArchive.ConstructedDomain.spatialNext_other' depends on axioms: [propext]
+'MassGapArchive.ConstructedDomain.spatialNext_at_value' depends on axioms: [propext]
+'MassGapArchive.ConstructedDomain.spatialNext_commute' depends on axioms: [propext, Quot.sound]
+'MassGapArchive.ConstructedDomain.next_mixed_commute' depends on axioms: [propext]
+'MassGapArchive.ConstructedDomain.next_distinct_commute' depends on axioms: [propext, Quot.sound]
+'MassGapArchive.ConstructedDomain.plaquette_closed' depends on axioms: [propext, Quot.sound]
+'AxiomWilsonStationaryCandidate.su2_subset_unit_box' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomWilsonStationaryCandidate.su2_set_compact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomWilsonStationaryCandidate.det_one_preimage_closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomWilsonStationaryCandidate.det_mker_eq_preimage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.C03NeoMirrorIndexContext.0.AxiomWilsonStationaryCandidate.su2_ambient_unitary_closed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AxiomWilsonStationaryCandidate.su2_set_closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomWilsonStationaryCandidate.su2_entry_norm_le_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomWilsonStationaryCandidate.su2_unit_box_compact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomWilsonStationaryCandidate.su2_subset_unit_box' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomWilsonStationaryCandidate.su2_set_compact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomWilsonStationaryCandidate.su2_compactSpace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomWilsonStationaryCandidate.su2_continuous_star' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomWilsonStationaryCandidate.su2_continuous_inv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomWilsonStationaryCandidate.su2_topological_group' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomWilsonStationaryCandidate.Omega' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomWilsonStationaryCandidate.su2_trace_defect_bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGapArchive.ConstructedDomain.finiteTimePeriod' depends on axioms: [propext]
+'MassGapArchive.ConstructedDomain.FiniteRawLink' depends on axioms: [propext]
+'MassGapArchive.ConstructedDomain.finiteDirectionToRaw' does not depend on any axioms
+'MassGapArchive.ConstructedDomain.finiteTimeNext' depends on axioms: [propext]
+'MassGapArchive.ConstructedDomain.finiteNext' depends on axioms: [propext]
+'MassGapArchive.ConstructedDomain.finitePlaquette' depends on axioms: [propext]
+'MassGapArchive.ConstructedDomain.finitePlaquetteHolonomy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGapArchive.ConstructedDomain.finiteDirectionRank' does not depend on any axioms
+'MassGapArchive.ConstructedDomain.finitePlaquetteDefect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGapArchive.ConstructedDomain.finiteWilsonAction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGapArchive.ConstructedDomain.finitePlaquetteHolonomy_continuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MassGapArchive.ConstructedDomain.finitePlaquetteDefect_continuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MassGapArchive.ConstructedDomain.finiteWilsonAction_continuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MassGapArchive.ConstructedDomain.finiteWilsonWeight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGapArchive.ConstructedDomain.finiteWilsonWeight_continuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MassGapArchive.ConstructedDomain.finiteWilsonWeight_measurable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MassGapArchive.ConstructedDomain.finiteWilsonWeight_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGapArchive.ConstructedDomain.finiteWilsonWeight_lt_top' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGapArchive.ConstructedDomain.finitePlaquetteDefect_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MassGapArchive.ConstructedDomain.finiteWilsonAction_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGapArchive.ConstructedDomain.finiteWilsonWeight_le_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomWilsonStationaryCandidate.su2NormalizedHaar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomWilsonStationaryCandidate.su2NormalizedHaar_univ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomWilsonStationaryCandidate.finiteProductHaar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomWilsonStationaryCandidate.finiteProductHaar_univ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomWilsonStationaryCandidate.finiteWilsonZ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomWilsonStationaryCandidate.finiteWilsonZ_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomWilsonStationaryCandidate.finiteWilsonZ_le_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomWilsonStationaryCandidate.finiteWilsonZ_lt_top' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomWilsonStationaryCandidate.finiteWilsonMeasure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomWilsonStationaryCandidate.finiteWilsonMeasure_univ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomWilsonStationaryCandidate.finiteWilsonMeasure_probability' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AxiomWilsonStationaryCandidate.finiteWilsonAction_le_two_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AxiomWilsonStationaryCandidate.finiteWilsonWeightFloor_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomWilsonStationaryCandidate.finiteWilsonWeight_ge_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomWilsonStationaryCandidate.finiteWilsonZ_ge_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomWilsonStationaryCandidate.finiteWilsonMeasure_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomWilsonStationaryCandidate.finiteWilsonMeasure_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomWilsonStationaryCandidate.finiteSU2C01_verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomWilsonStationaryCandidate.finiteNext_distinct_commute' depends on axioms: [propext, Quot.sound]
+'AxiomWilsonStationaryCandidate.finitePlaquetteHolonomy_gauge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AxiomWilsonStationaryCandidate.finitePlaquetteDefect_gauge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomWilsonStationaryCandidate.finiteWilsonAction_gauge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomWilsonStationaryCandidate.finiteWilsonWeight_gauge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomWilsonStationaryCandidate.su2NormalizedHaar_right_invariant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AxiomWilsonStationaryCandidate.finiteProductHaar_gauge_preserving' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AxiomWilsonStationaryCandidate.finiteWilsonMeasure_gauge_preserving' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AxiomWilsonStationaryCandidate.finiteSU2C02_verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomWilsonStationaryCandidate.finiteSU2VerifiedContinuumPrefix_verified' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AxiomWilsonStationaryCandidate.su2NormalizedHaar_inv_univ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomWilsonStationaryCandidate.su2NormalizedHaar_inv_invariant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AxiomWilsonStationaryCandidate.su2NormalizedHaar_inv_preserving' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MassGapArchive.ConstructedDomain.finiteTimeReflectLink_involutive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MassGapArchive.ConstructedDomain.finiteTimeReflectLink_reverse_next' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MassGapArchive.ConstructedDomain.finiteTimeNext_val_cases' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGapArchive.ConstructedDomain.finiteTimeReflectSite_val' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGapArchive.ConstructedDomain.finiteTimeReflectSite_involutive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MassGapArchive.ConstructedDomain.finiteTimeReflectSite_reverse_next' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MassGapArchive.ConstructedDomain.finiteReflectRawLink_involutive' depends on axioms: [propext]
+'MassGapArchive.ConstructedDomain.finiteReflectSignedLink_source' depends on axioms: [propext]
+'MassGapArchive.ConstructedDomain.finiteReflectSignedLink_target' depends on axioms: [propext]
+'MassGapArchive.ConstructedDomain.finiteSiteRawReflection_involutive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MassGapArchive.ConstructedDomain.finiteLinkRawReflection_involutive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MassGapArchive.ConstructedDomain.finiteReflectConfiguration_involutive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MassGapArchive.ConstructedDomain.finiteReflectConfiguration_signedValue' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MassGapArchive.ConstructedDomain.finitePathHolonomy_reflect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGapArchive.ConstructedDomain.finitePlaquetteHolonomy_reflect_path' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MassGapArchive.ConstructedDomain.finiteSiteConfigurationReflection_involutive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MassGapArchive.ConstructedDomain.finiteLinkConfigurationReflection_involutive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MassGapArchive.ConstructedDomain.finitePlaquetteHolonomy_reflect_spatial' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MassGapArchive.ConstructedDomain.finitePlaquetteHolonomy_reflect_mixed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MassGapArchive.ConstructedDomain.finiteSU2_trace_re_inv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGapArchive.ConstructedDomain.finiteSU2_trace_conj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGapArchive.ConstructedDomain.finiteReflectOrigin_involutive' depends on axioms: [propext]
+'MassGapArchive.ConstructedDomain.finiteReflectMixedAnchor_involutive' depends on axioms: [propext]
+'MassGapArchive.ConstructedDomain.finitePlaquetteDefect_reflect_mixed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MassGapArchive.ConstructedDomain.finitePlaquetteDefect_reflect_spatial' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MassGapArchive.ConstructedDomain.finitePlaquetteDefect_reflect_pair_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MassGapArchive.ConstructedDomain.finiteWilsonAction_reflect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGapArchive.ConstructedDomain.finiteSiteWilsonAction_reflect' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MassGapArchive.ConstructedDomain.finiteWilsonWeight_reflect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGapArchive.ConstructedDomain.finiteSiteWilsonWeight_reflect' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MassGapArchive.ConstructedDomain.finiteTimePeriod_eq_two_half' depends on axioms: [propext]
+'MassGapArchive.ConstructedDomain.finiteSiteHalfPeriod_pos' depends on axioms: [propext]
+'MassGapArchive.ConstructedDomain.finiteSiteLinkSide_fixed_iff' depends on axioms: [propext, Quot.sound]
+'MassGapArchive.ConstructedDomain.finiteSiteLinkSide_reflect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGapArchive.ConstructedDomain.finiteSitePlaquetteAnchor_reflectSide' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MassGapArchive.ConstructedDomain.finiteTimeNext_site_pos_upper' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MassGapArchive.ConstructedDomain.finiteTimeNext_site_neg_endpoint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MassGapArchive.ConstructedDomain.finiteSiteSpatialEndpoint_side' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MassGapArchive.ConstructedDomain.finiteSiteRawLink_fixed_of_side' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MassGapArchive.ConstructedDomain.finiteSitePlaquette_supported' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MassGapArchive.ConstructedDomain.finiteSitePlaquetteAnchor_involutive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MassGapArchive.ConstructedDomain.finitePlaquetteDefect_site_reanchor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MassGapArchive.ConstructedDomain.finiteWilsonAction_site_three_parts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MassGapArchive.ConstructedDomain.finiteSiteActionPart_reflect' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MassGapArchive.ConstructedDomain.finiteWilsonAction_site_split' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MassGapArchive.ConstructedDomain.finitePlaquetteDefect_congr_raw' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MassGapArchive.ConstructedDomain.finiteSiteActionPart_supported' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AxiomWilsonStationaryCandidate.finiteSiteRawPermutation_haar_preserving' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AxiomWilsonStationaryCandidate.finiteTemporalInversion_haar_preserving' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AxiomWilsonStationaryCandidate.finiteSiteReflection_haar_preserving' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AxiomWilsonStationaryCandidate.finiteSiteWilsonMeasure_reflection_preserving' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AxiomWilsonStationaryCandidate.finiteSiteNegativeIndex_side' depends on axioms: [propext]
+'AxiomWilsonStationaryCandidate.finiteSiteCoordinates_fixed_apply' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AxiomWilsonStationaryCandidate.finiteSiteCoordinates_positive_apply' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AxiomWilsonStationaryCandidate.finiteSiteCoordinates_negative_apply' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AxiomWilsonStationaryCandidate.finiteSiteCoordinates_haar_preserving' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AxiomWilsonStationaryCandidate.finiteSitePositiveIndex_side' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomWilsonStationaryCandidate.finiteSiteMirror_of_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomWilsonStationaryCandidate.finiteSiteMirror_of_negative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomWilsonStationaryCandidate.finiteSiteMirrorPositive_side' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AxiomWilsonStationaryCandidate.finiteSiteMirrorNegative_side' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+cumulative profiling times:
+	attribute application 0.0427ms
+	congr simp thm 0.271ms
+	declTypeLinter 0.642ms
+	elaboration 0.756ms
+	fix level params 0.0282ms
+	grind 21.7ms
+	grind ac 0.00667ms
+	grind cutsat 0.0592ms
+	grind ematch 0.626ms
+	grind linarith 0.00317ms
+	grind mark subsingleton 1.8ms
+	grind ring 0.0128ms
+	grind simp 4.31ms
+	instantiate metavars 0.11ms
+	interpretation 0.0295ms
+	let-to-have transformation 0.0287ms
+	process pre-definitions 0.292ms
+	share common exprs 0.13ms
+	simp 10.6ms
+	sym canon 2.1ms
+	sym typeclass inference 11.4ms
+	tactic execution 22.1ms
+	tacticAnalysis 0.57ms
+	type checking 1.74ms
+	typeclass inference 0.08ms
+real 30.01
+user 6.35
+sys 4.33

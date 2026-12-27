@@ -1,0 +1,17 @@
+AxiomWilsonStationaryCandidate.finiteSiteMirrorPositive_side (k : Fin 3 → ℕ) (t : ℕ) (l : FiniteSitePositiveIndex k t) :
+  finiteSiteLinkSide k t (finiteReflectRawLink k t (finiteTimeReflectSite t) ↑↑l) = FiniteSiteLinkSide.negative
+AxiomWilsonStationaryCandidate.finiteSiteMirrorNegative_side (k : Fin 3 → ℕ) (t : ℕ) (l : FiniteSiteNegativeIndex k t) :
+  finiteSiteLinkSide k t (finiteReflectRawLink k t (finiteTimeReflectSite t) ↑↑l) = FiniteSiteLinkSide.positive
+MassGapArchive.ConstructedDomain.finiteSiteRawReflection_involutive (k : Fin 3 → ℕ) (t : ℕ) :
+  Function.Involutive (finiteReflectRawLink k t (finiteTimeReflectSite t))
+Subtype.map.{u_1, u_2} {α : Sort u_1} {β : Sort u_2} {p : α → Prop} {q : β → Prop} (f : α → β)
+  (h : ∀ (a : α), p a → q (f a)) : Subtype p → Subtype q
+Subtype.ext.{u} {α : Sort u} {p : α → Prop} {a1 a2 : { x // p x }} : ↑a1 = ↑a2 → a1 = a2
+Equiv.subtypeEquiv.{u_1, u_4} {α : Sort u_1} {β : Sort u_4} {p : α → Prop} {q : β → Prop} (e : α ≃ β)
+  (h : ∀ (a : α), p a ↔ q (e a)) : { a // p a } ≃ { b // q b }
+Equiv.subtypeSubtypeEquivSubtype.{u_8} {α : Type u_8} {p q : α → Prop} (h : ∀ {x : α}, q x → p x) :
+  { x // q ↑x } ≃ Subtype q
+Function.Involutive.toPerm.{u_1} {α : Sort u_1} (f : α → α) (h : Function.Involutive f) : Equiv.Perm α
+real 22.46
+user 1.00
+sys 3.50

@@ -8023,4 +8023,68 @@ theorem finiteSU2BindFirstTwo_c02 (p : MassGapFull.ContinuumStatements) :
 end
 end AxiomWilsonStationaryCandidate
 
+
+/-! FIN-C03.RP01 Native finite temporal reflection geometry only.
+This proves no measure invariance, half-support factorization or reflection positivity. -/
+namespace MassGapArchive.ConstructedDomain
+/-- Exact site-plane reflection j ↦ -j (mod the actual even temporal period). -/
+def finiteTimeReflectSite (t : Nat) (x : FiniteTime t) : FiniteTime t :=
+  ⟨if x.val = 0 then 0 else finiteTimePeriod t - x.val, by
+    have hx := x.isLt
+    by_cases h : x.val = 0
+    · simp [h]; omega
+    · simp [h]; omega⟩
+theorem finiteTimeReflectSite_involutive (t : Nat) :
+    Function.Involutive (finiteTimeReflectSite t) := by
+  intro x
+  apply Fin.ext
+  have hx := x.isLt
+  by_cases h : x.val = 0
+  · simp [finiteTimeReflectSite, h]
+  · have hp : 0 < finiteTimePeriod t - x.val := by omega
+    simp [finiteTimeReflectSite, h, Nat.ne_of_gt hp]
+    omega
+/-- Actual finite step coordinate formula, separating its wrapping case. -/
+theorem finiteTimeNext_val_cases (t : Nat) (x : FiniteTime t) :
+    (finiteTimeNext t x).val =
+      if x.val + 1 = finiteTimePeriod t then 0 else x.val + 1 := by
+  change (x.val + 1) % finiteTimePeriod t = _
+  have hx := x.isLt
+  by_cases h : x.val + 1 = finiteTimePeriod t
+  · simp [h]
+  · have ht : x.val + 1 < finiteTimePeriod t := by omega
+    simp [h, Nat.mod_eq_of_lt ht]
+theorem finiteTimeReflectSite_val (t : Nat) (x : FiniteTime t) :
+    (finiteTimeReflectSite t x).val =
+      if x.val = 0 then 0 else finiteTimePeriod t - x.val := rfl
+/-- Positive time step becomes a negative time step under actual site reflection. -/
+theorem finiteTimeReflectSite_reverse_next (t : Nat) (x : FiniteTime t) :
+    finiteTimeNext t (finiteTimeReflectSite t (finiteTimeNext t x)) =
+      finiteTimeReflectSite t x := by
+  apply Fin.ext
+  have hx := x.isLt
+  have hN := period_ge_four (fun _ => t) 0
+  change 4 ≤ finiteTimePeriod t at hN
+  simp only [finiteTimeNext_val_cases, finiteTimeReflectSite_val]
+  split_ifs <;> first | contradiction | omega
+/-- The adjacent link-plane reflection j ↦ 1−j modulo the same temporal period. -/
+def finiteTimeReflectLink (t : Nat) (x : FiniteTime t) : FiniteTime t :=
+  finiteTimeNext t (finiteTimeReflectSite t x)
+theorem finiteTimeReflectLink_involutive (t : Nat) :
+    Function.Involutive (finiteTimeReflectLink t) := by
+  intro x
+  exact (finiteTimeReflectSite_reverse_next t (finiteTimeReflectSite t x)).trans
+    (finiteTimeReflectSite_involutive t x)
+theorem finiteTimeReflectLink_reverse_next (t : Nat) (x : FiniteTime t) :
+    finiteTimeNext t (finiteTimeReflectLink t (finiteTimeNext t x)) =
+      finiteTimeReflectLink t x := by
+  exact congrArg (finiteTimeNext t) (finiteTimeReflectSite_reverse_next t x)
+#print axioms finiteTimeReflectLink_involutive
+#print axioms finiteTimeReflectLink_reverse_next
+#print axioms finiteTimeNext_val_cases
+#print axioms finiteTimeReflectSite_val
+#print axioms finiteTimeReflectSite_involutive
+#print axioms finiteTimeReflectSite_reverse_next
+end MassGapArchive.ConstructedDomain
+
 #massgapAuditAll

@@ -682,7 +682,12 @@
         "statement": "Appropriate time-link and time-site reflection quadratic forms are nonnegative on physical positive-time cylinders.",
         "dependenciesText": "Wilson reflection-positive discretization; actual boundary/reflection compatibility",
         "ledgerStatus": "I at stated discretization",
-        "hasOpenComponent": false
+        "hasOpenComponent": false,
+        "actualFiniteSU2Binding": {
+          "status": "open_native_RP01_only",
+          "node": "FIN-C03",
+          "scope": "Both site/link finite temporal reflection involution and step reversal verified; exact raw reflection and half-support law/positivity unresolved, analytical candidate separate."
+        }
       },
       {
         "id": "C04",
@@ -3242,33 +3247,32 @@
     }
   },
   "finiteSU2NativeBinding": {
-    "scope": "Current complete native root: actual finite dyadic-periodic SU(2) C01 and C02 normalized measure and gauge invariance. Fixed concrete first-two ledger bindings, later fields unchanged. Original generic ledger remains historical conditional API. C03 reflection positivity, C04 transfer and alltime/physical/continuum remain open.",
-    "baseRootGitBlob": "5c820ca9d454cd7a2af258f4f3de5b59cf57d62c",
-    "rootGitBlob": "6e2b509fdb7a2542bc49dd14aea35bed691020da",
-    "rootSHA256": "485704f7a1cc807f9de01f6c2f5c4f2266f5fd727a472adc16293fb863f4a522",
-    "rootBytes": 483890,
-    "rootLines": 8027,
+    "scope": "Complete native root with actual finite dyadic-periodic SU(2) C01 and C02 fixed concrete ledger bindings, plus exact C03 RP01 site/link temporal reflection geometry. C03 reflection positivity itself, C04 transfer, stationary/physical/continuum unresolved.",
+    "baseRootGitBlob": "6e2b509fdb7a2542bc49dd14aea35bed691020da",
+    "rootGitBlob": "113102769a011d09b558b665b66060f3d394c24b",
+    "rootSHA256": "46411d999e72f8fd61d145df4c8becd335efceb0419a7551a8795fdbb2535a47",
+    "rootBytes": 486885,
+    "rootLines": 8091,
     "nativeLean": "4.37.0-rc2 (arm64-apple-darwin24.6.0)",
     "leanCommit": "97c12b4b3a30da846df0acb6ea9bedffa21428ea",
     "mathlibCommit": "0c200c9b54fe785fbaeea52be8f47c60245788bc",
     "nativeExit": 0,
     "nativeErrors": 0,
     "nativeWarnings": 0,
-    "finalArchiveTheoremsAxiomAudited": 672,
+    "finalArchiveTheoremsAxiomAudited": 692,
     "allowedAxioms": [
       "propext",
       "Classical.choice",
       "Quot.sound"
     ],
     "nativeLog": {
-      "path": "evidence/ym-native-root-finite-su2-c02/full-native.log",
-      "gitBlob": "4005f7a1a464ef5a5f3e4b5f5b0b3a2bd0591302",
-      "sha256": "82add60f562a58c5ed28c8b580ef88bc3978bf9dd0bc1e05659f621c2ebeb38c",
-      "exitReceipt": 0,
-      "priorInterruptedLogIdentical": true
+      "path": "evidence/ym-native-root-finite-su2-c03-rp01/full-native.log",
+      "gitBlob": "2df0fe9d5af712f3254ae275483918d3bddb85be",
+      "sha256": "8cf5fd3bb90f71f3cc1615c91b8f26bc3410a107c303131d1ab3fd2f70e9eacd",
+      "exitReceipt": 0
     },
-    "newExplicitTheorems": 12,
-    "newDefinitions": 3,
+    "newExplicitTheorems": 6,
+    "newDefinitions": 2,
     "actualPhysicalProofsClosed": 0,
     "nodes": [
       {
@@ -3440,12 +3444,148 @@
         "claim": "Fix historical first-two ledger propositions to actual finite SU2 predicates and prove each; all later fields unchanged, not continuum acceptance."
       },
       {
-        "id": "FIN-C03",
-        "status": "open",
+        "id": "FIN-C03.RP01.a",
+        "status": "native_verified",
         "deps": [
           "FIN-C02"
         ],
-        "claim": "Next actual mathematical obligation: genuine reflection positivity for the finite time-site/time-link reflected quadratic forms on positive-time cylinders with exact finite Wilson law, not scalar exercise. No qualified proof yet."
+        "declarations": [
+          "MassGapArchive.ConstructedDomain.finiteTimeReflectSite_involutive"
+        ],
+        "claim": "Actual finite dyadic time-site reflection j→−j mod N is involutive."
+      },
+      {
+        "id": "FIN-C03.RP01.b",
+        "status": "native_verified",
+        "deps": [
+          "FIN-C03.RP01.a"
+        ],
+        "declarations": [
+          "MassGapArchive.ConstructedDomain.finiteTimeNext_val_cases",
+          "MassGapArchive.ConstructedDomain.finiteTimeReflectSite_val"
+        ],
+        "claim": "Actual cyclic step's wrapping/nonwrapping coordinate formula, site reflection exact coordinate formula."
+      },
+      {
+        "id": "FIN-C03.RP01.c",
+        "status": "native_verified",
+        "deps": [
+          "FIN-C03.RP01.b"
+        ],
+        "declarations": [
+          "MassGapArchive.ConstructedDomain.finiteTimeReflectSite_reverse_next"
+        ],
+        "claim": "Reflection reverses temporal successor exactly, including wrap and zero."
+      },
+      {
+        "id": "FIN-C03.RP01",
+        "status": "native_verified",
+        "deps": [
+          "FIN-C03.RP01.c"
+        ],
+        "declarations": [
+          "MassGapArchive.ConstructedDomain.finiteTimeReflectLink_involutive",
+          "MassGapArchive.ConstructedDomain.finiteTimeReflectLink_reverse_next"
+        ],
+        "claim": "Actual adjacent link-plane reflection j→1−j mod N is involutive and reverses step; site/link complete time-coordinate RP01 only."
+      },
+      {
+        "id": "FIN-C03.RP02",
+        "status": "open_native_analytic_candidate",
+        "deps": [
+          "FIN-C03.RP01",
+          "FIN-C02"
+        ],
+        "claim": "Actual raw signed-link reflection, exact holonomy trace reversal, Haar inversion/permutation and action invariance."
+      },
+      {
+        "id": "FIN-C03.RP03",
+        "status": "open_native_analytic_candidate",
+        "deps": [
+          "FIN-C01",
+          "FIN-C03.RP01"
+        ],
+        "claim": "Reindex actual finite raw product Haar into spatial slices and temporal marked layers; exact Wilson density bond product."
+      },
+      {
+        "id": "FIN-C03.RP04",
+        "status": "blocked_native_analytic_candidate",
+        "deps": [
+          "FIN-C03.RP02",
+          "FIN-C03.RP03"
+        ],
+        "claim": "Site-positive half and fixed boundary partition, actual reflected product integral equals conditional square."
+      },
+      {
+        "id": "FIN-C03.RP05",
+        "status": "open_native_analytic_candidate",
+        "deps": [
+          "FIN-C01"
+        ],
+        "claim": "Real normalized coordinate matrix-entry trace/dot identity and actual fixed norm E."
+      },
+      {
+        "id": "FIN-C03.RP06",
+        "status": "blocked_native_analytic_candidate",
+        "deps": [
+          "FIN-C03.RP05"
+        ],
+        "claim": "Uniform exponential power-word expansion and nonnegative finite sums, exact coefficients and uniform tail."
+      },
+      {
+        "id": "FIN-C03.RP07",
+        "status": "blocked_native_analytic_candidate",
+        "deps": [
+          "FIN-C02",
+          "FIN-C03.RP05",
+          "FIN-C03.RP06"
+        ],
+        "claim": "Actual temporal-link gauge averaging and separated real feature kernel."
+      },
+      {
+        "id": "FIN-C03.RP08",
+        "status": "blocked_native_analytic_candidate",
+        "deps": [
+          "FIN-C03.RP01",
+          "FIN-C03.RP02",
+          "FIN-C03.RP03"
+        ],
+        "claim": "Link-half geometry, precisely omitted crossing temporal layers, actual integrated crossing kernels and Fubini identity."
+      },
+      {
+        "id": "FIN-C03.RP09",
+        "status": "blocked_native_analytic_candidate",
+        "deps": [
+          "FIN-C03.RP07",
+          "FIN-C03.RP08"
+        ],
+        "claim": "Double feature squares and uniform limit divided by finite actual partition."
+      },
+      {
+        "id": "FIN-C03.RP10",
+        "status": "blocked_native_analytic_candidate",
+        "deps": [
+          "FIN-C03.RP04",
+          "FIN-C03.RP09"
+        ],
+        "claim": "Actual typed site/link reflection positivity for bounded complex positive-half observables, link half excludes crossing links."
+      },
+      {
+        "id": "FIN-C03.RP11",
+        "status": "blocked_optional_native",
+        "deps": [
+          "FIN-C03.RP02",
+          "FIN-C03.RP10"
+        ],
+        "claim": "Optional L2 extension, reflection isometry/density."
+      },
+      {
+        "id": "FIN-C03",
+        "status": "blocked_native_analytic_candidate",
+        "deps": [
+          "FIN-C03.RP10"
+        ],
+        "claim": "Actual finite site/link reflection positivity; exact analytic candidate source but no native RP04/RP09/RP10 proof, not closed."
       },
       {
         "id": "FIN-C04",
@@ -3453,7 +3593,7 @@
         "deps": [
           "FIN-C03"
         ],
-        "claim": "Actual physical finite-lattice transfer construction and vacuum."
+        "claim": "RP12: actual physical finite-lattice transfer operator and vacuum, independent further construction."
       }
     ],
     "failureDrivenGraph": {
@@ -3532,6 +3672,83 @@
       "nativeLogSHA256": "32a0764b0ff3a64156d8073523091e7296dc08c724675beffa8dbd2812c6011e"
     },
     "priorScopedFailureCandidate": "4ff3e0574718b21f7f031381c9b07588aa074f14",
-    "nextReady": "FIN-C03"
+    "nextReady": "FIN-C03.RP02",
+    "C03ReflectionCandidate": {
+      "source": "def3401bf0d50c02f3704b1e42e7afa8954c9227/evidence/ym-independent-dependency-graphs/FINITE-SU2-REFLECTION-POSITIVITY-C03-CANDIDATE.md",
+      "scope": "Independent analytical candidate pending native proof encoding. Only RP01 time coordinate verified; no actual C03 closure. Link positive observables must exclude two crossing temporal layers; crossing-link raw beta=0 counterexample remains explicit.",
+      "readyNativeMathematical": [
+        "FIN-C03.RP02",
+        "FIN-C03.RP03",
+        "FIN-C03.RP05"
+      ]
+    },
+    "failureDrivenRP01": {
+      "scope": "First exact C03 leaf manually selected from analytic RP01, no learned Dojo dispatch.",
+      "events": [
+        {
+          "node": "FIN-C03.RP01.c",
+          "attempt": 1,
+          "exit": 1,
+          "sourceSHA256": "2fc817c86a2bc4d445a4cedc7ecdd600893d7bdd784326223c8b31efe0054218",
+          "logSHA256": "59d2b4c7d9d2fdcee7414c15224278aaafcb5207d57c0fad58536e603d53517d",
+          "firstError": "C03SiteLeaf.lean:56:6 omega unresolved nested modulo branch after x=0; 1 % N term not simplified.",
+          "accepted": [
+            "FIN-C03.RP01.a"
+          ],
+          "next": "Atomize actual wrapping/nonwrapping coordinate values."
+        },
+        {
+          "node": "FIN-C03.RP01.b",
+          "attempt": 1,
+          "exit": 0,
+          "sourceSHA256": "ca75637e43ec0d2c39f288fdd2660e1f363b22fcb353f8c2e69c623a4d9a9139",
+          "logSHA256": "aaeeabc8e673e4d18d69c48892a140ac35ae22c346f9f212df11841c10055e49"
+        },
+        {
+          "node": "FIN-C03.RP01.c",
+          "attempt": 2,
+          "exit": 1,
+          "sourceSHA256": "7e65d7a2422bf141fecd36c99ab1bb31b4d6f7f8136b4575766ef6f9a76d078a",
+          "logSHA256": "8d307356574486218e6a29376efcee0cd3447a6fd82ac84f3a0e37245b4ec37d",
+          "firstError": "C03SiteJoinLeaf.lean:56:16 omega could not prove one split-if branch.",
+          "next": "Trace only exact unresolved branch."
+        },
+        {
+          "node": "FIN-C03.RP01.c",
+          "attempt": "trace",
+          "exit": 1,
+          "sourceSHA256": "149f440225011d9f135e14aa794bf6f4b9a077141defaafa70450dcdeec3ca87",
+          "logSHA256": "f60abaa6add7d5920a1ff930c77cb5911acd0055da3e50fe4e1f503b273c06b0",
+          "diagnostic": "Unsolved branch includes h✝² : False, goal 0+1=N−x; use contradiction rather than arithmetic."
+        },
+        {
+          "node": "FIN-C03.RP01",
+          "attempt": "join",
+          "exit": 0,
+          "sourceSHA256": "2a758d147b3501030fd0577de72366b10ddd3e466dda1672b9d0fae235bfdfb6",
+          "logSHA256": "5a0608cb3d7e968aa51641454bbf6a9b28675ddfe91af63265711c45a186a929",
+          "approvedAxiomsOnly": true,
+          "next": "Complete-root audit."
+        },
+        {
+          "node": "FIN-C03.RP01",
+          "attempt": "complete_root",
+          "exit": 0,
+          "sourceSHA256": "46411d999e72f8fd61d145df4c8becd335efceb0419a7551a8795fdbb2535a47",
+          "logSHA256": "8cf5fd3bb90f71f3cc1615c91b8f26bc3410a107c303131d1ab3fd2f70e9eacd",
+          "finalArchiveTheoremsAxiomAudited": 692,
+          "warnings": 0,
+          "errors": 0,
+          "sorryAx": 0
+        }
+      ]
+    },
+    "previousC02Root": {
+      "commit": "09ae829a2b75a572a26f6c91759693be54340786",
+      "gitBlob": "6e2b509fdb7a2542bc49dd14aea35bed691020da",
+      "sha256": "485704f7a1cc807f9de01f6c2f5c4f2266f5fd727a472adc16293fb863f4a522",
+      "finalAuditCount": 672,
+      "nativeLogSHA256": "82add60f562a58c5ed28c8b580ef88bc3978bf9dd0bc1e05659f621c2ebeb38c"
+    }
   }
 }

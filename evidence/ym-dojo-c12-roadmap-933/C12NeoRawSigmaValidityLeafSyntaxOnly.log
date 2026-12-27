@@ -1,0 +1,26 @@
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoRawSigmaValidityLeafSyntaxOnly.lean:12:2: error: `grind` has failed, use `+verbose` to obtain diagnostic information
+'AxiomFiniteNeutralSourceTyping.rawSigma_le' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+cumulative profiling times:
+	attribute application 0.0173ms
+	congr simp thm 0.699ms
+	declTypeLinter 2.14ms
+	elaboration 2.58ms
+	fix level params 0.0107ms
+	grind 43ms
+	grind ac 0.494ms
+	grind cutsat 0.74ms
+	grind ematch 0.865ms
+	grind linarith 0.000916ms
+	grind mark subsingleton 0.579ms
+	grind ring 0.459ms
+	grind simp 1.41ms
+	instantiate metavars 0.00475ms
+	let-to-have transformation 0.00779ms
+	process pre-definitions 0.234ms
+	share common exprs 0.0526ms
+	simp 14.3ms
+	sym canon 11.7ms
+	sym typeclass inference 50.1ms
+	tactic execution 46.5ms
+	type checking 0.345ms
+	typeclass inference 10.1ms

@@ -1,0 +1,45 @@
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoRawSigmaValidityLeafVerbose.lean:12:2: error: `grind` failed
+case grind
+k : Fin 3 → ℕ
+t : ℕ
+E : Finset (FiniteRawLink k t)
+h : ¬rawSigma k t E ≤ MeasurableSpace.pi
+⊢ False
+[grind] Goal diagnostics
+  [facts] Asserted facts
+    [prop] ¬rawSigma k t E ≤ MeasurableSpace.pi
+  [eqc] False propositions
+    [prop] rawSigma k t E ≤ MeasurableSpace.pi
+  [ematch] E-matching patterns
+    [thm] measurable_pi_iff: [@Measurable #5 _ #2 _ #0]
+    [thm] measurable_iff_comap_le: [@Measurable #4 #3 #2 #1 #0]
+    [thm] Subtype.coe_le_coe: [@LE.le (@Subtype #4 #2) _ #1 #0]
+  [cutsat] Assignment satisfying linear constraints
+    [assign] t := 1
+    [assign] finiteTimePeriod t := 4
+'AxiomFiniteNeutralSourceTyping.rawSigma_le' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+cumulative profiling times:
+	attribute application 0.0131ms
+	congr simp thm 0.687ms
+	declTypeLinter 1.35ms
+	elaboration 2.35ms
+	fix level params 0.0152ms
+	grind 42ms
+	grind ac 0.00263ms
+	grind cutsat 0.726ms
+	grind ematch 0.979ms
+	grind linarith 0.000958ms
+	grind mark subsingleton 0.576ms
+	grind ring 0.256ms
+	grind simp 1.15ms
+	instantiate metavars 0.00367ms
+	interpretation 0.0485ms
+	let-to-have transformation 0.00679ms
+	process pre-definitions 0.263ms
+	share common exprs 0.0508ms
+	simp 9.75ms
+	sym canon 10.5ms
+	sym typeclass inference 54.1ms
+	tactic execution 47.8ms
+	type checking 0.17ms
+	typeclass inference 8.25ms

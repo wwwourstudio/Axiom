@@ -1,0 +1,264 @@
+{
+  "question": "How do we get to C12?",
+  "device": "Device(gpu, 0)",
+  "canonicalCurrentAudit": 933,
+  "nativeProofVerifiedBeforePublication": true,
+  "ledgerSourceBlob": "c4da71f3da2263f39e07f6cc645a26c40f6bbd97",
+  "notes": [
+    {
+      "id": "C01",
+      "verified": true,
+      "statement": "Finite compact-link Wilson partition function Z is finite and positive; normalized measure exists relative to product Haar.",
+      "dependenciesText": "compact G, continuous finite action",
+      "status": "I",
+      "actualOpenComponent": false,
+      "dojoDecision": "retain",
+      "latent": [
+        0.45313990116119385,
+        0.7279546856880188,
+        0.053495943546295166,
+        0.5463376045227051
+      ]
+    },
+    {
+      "id": "C02",
+      "verified": true,
+      "statement": "Exact lattice gauge transformation on links preserves Haar and all plaquette trace factors, hence the law.",
+      "dependenciesText": "C01",
+      "status": "I",
+      "actualOpenComponent": false,
+      "dojoDecision": "retain",
+      "latent": [
+        0.45313990116119385,
+        0.7279546856880188,
+        0.053495943546295166,
+        0.5463376045227051
+      ]
+    },
+    {
+      "id": "C03",
+      "verified": false,
+      "statement": "Appropriate time-link and time-site reflection quadratic forms are nonnegative on physical positive-time cylinders.",
+      "dependenciesText": "Wilson reflection-positive discretization; actual boundary/reflection compatibility",
+      "status": "I at stated discretization",
+      "actualOpenComponent": false,
+      "scope": "Site positivity and link measure preservation native; link positivity open",
+      "dojoDecision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.03106267750263214,
+        0.528281569480896
+      ]
+    },
+    {
+      "id": "C04",
+      "verified": false,
+      "statement": "Normalized symmetric positive transfer on the physical fixed-volume space has the specified stationary top singlet state; its time step is a.",
+      "dependenciesText": "C01–03, strict kernel positivity and spectral construction",
+      "status": "I, fixed cutoff",
+      "actualOpenComponent": false,
+      "scope": "Actual bounded selfadjoint operator, gauge kernel and trace integral native; compactness, PSD, vacuum/gap open",
+      "dojoDecision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.03106267750263214,
+        0.528281569480896
+      ]
+    },
+    {
+      "id": "C05",
+      "verified": false,
+      "statement": "At fixed cutoff, a consistent subsequence of increasing boxes has a local weak limit on the countably indexed product of compact link spaces.",
+      "dependenciesText": "C01, compactness/projection consistency",
+      "status": "I",
+      "actualOpenComponent": false,
+      "dojoDecision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.03106267750263214,
+        0.528281569480896
+      ]
+    },
+    {
+      "id": "C06",
+      "verified": false,
+      "statement": "Local weak limit preserves cylinder reflection positivity, gauge symmetry and supported inherited translations.",
+      "dependenciesText": "C02–03,C05; continuous local tests",
+      "status": "C",
+      "actualOpenComponent": false,
+      "dojoDecision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.03106267750263214,
+        0.528281569480896
+      ]
+    },
+    {
+      "id": "C07",
+      "verified": false,
+      "statement": "Select a cutoff stationary state family whose spatial limit is translation invariant and boundary independent on all declared observables.",
+      "dependenciesText": "C04–06",
+      "status": "O; subsequential compactness does not prove uniqueness",
+      "actualOpenComponent": true,
+      "dojoDecision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.03106267750263214,
+        0.528281569480896
+      ]
+    },
+    {
+      "id": "C08",
+      "verified": false,
+      "statement": "Exact blocking pushforward, source measures, gauge equivariance and retained/complement spaces are identified at every scale.",
+      "dependenciesText": "C02–04; actual block maps",
+      "status": "I/C for exact pushforward; O for physical matching identifications",
+      "actualOpenComponent": true,
+      "dojoDecision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.03106267750263214,
+        0.528281569480896
+      ]
+    },
+    {
+      "id": "C09",
+      "verified": false,
+      "statement": "Derive uniform one-step relevant/marginal/stable coordinate estimates from actual pushed-forward Wilson interactions; sum all multiscale exceptional histories with uniform constants.",
+      "dependenciesText": "C08; H.13/H.19",
+      "status": "O",
+      "actualOpenComponent": true,
+      "dojoDecision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.03106267750263214,
+        0.528281569480896
+      ]
+    },
+    {
+      "id": "C10",
+      "verified": false,
+      "statement": "Prove chosen gauge-invariant relevant/marginal coordinates exhaustive and remaining interactions contract.",
+      "dependenciesText": "C09; H.23",
+      "status": "O",
+      "actualOpenComponent": true,
+      "dojoDecision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.03106267750263214,
+        0.528281569480896
+      ]
+    },
+    {
+      "id": "C11",
+      "verified": false,
+      "statement": "Tune and match an RG family with a single physical calibration, universal asymptotically free coefficients and controlled remainders across horizons.",
+      "dependenciesText": "C09–10; I.33, J.33, K.43",
+      "status": "O",
+      "actualOpenComponent": true,
+      "dojoDecision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.03106267750263214,
+        0.528281569480896
+      ]
+    },
+    {
+      "id": "C12",
+      "verified": false,
+      "statement": "Prove terminal physical form gap, discarded-sector coercivity and reverse-transfer losses leaving a common strictly positive margin.",
+      "dependenciesText": "C11; H.33–35; J.33 plus either J.10/J.18 or J.23/J.27",
+      "status": "O; local raw-loop result does not fill this",
+      "actualOpenComponent": true,
+      "dojoDecision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.03106267750263214,
+        0.528281569480896
+      ]
+    },
+    {
+      "id": "C03_site",
+      "verified": true,
+      "scope": "844 native site positivity",
+      "dojoDecision": "retain",
+      "latent": [
+        0.45313990116119385,
+        0.7279546856880188,
+        0.053495943546295166,
+        0.5463376045227051
+      ]
+    },
+    {
+      "id": "C03_link_invariance",
+      "verified": true,
+      "scope": "933 native owner-supplied link measure preservation",
+      "dojoDecision": "retain",
+      "latent": [
+        0.45313990116119385,
+        0.7279546856880188,
+        0.053495943546295166,
+        0.5463376045227051
+      ]
+    },
+    {
+      "id": "C04_selfadjoint_transfer",
+      "verified": true,
+      "scope": "933 native owner-supplied bounded selfadjoint operator and cyclic kernel trace integral; not PSD or vacuum",
+      "dojoDecision": "retain",
+      "latent": [
+        0.45313990116119385,
+        0.7279546856880188,
+        0.053495943546295166,
+        0.5463376045227051
+      ]
+    },
+    {
+      "id": "published_finite_lattice",
+      "verified": true,
+      "scope": "Published mathematical results, not native full interface",
+      "dojoDecision": "retain",
+      "latent": [
+        0.45313990116119385,
+        0.7279546856880188,
+        0.053495943546295166,
+        0.5463376045227051
+      ]
+    },
+    {
+      "id": "v78_two_link_result",
+      "verified": true,
+      "scope": "Actual prior analytic two-link result; not uniform continuum",
+      "dojoDecision": "retain",
+      "latent": [
+        0.45313990116119385,
+        0.7279546856880188,
+        0.053495943546295166,
+        0.5463376045227051
+      ]
+    },
+    {
+      "id": "v78_large_component_estimate",
+      "verified": false,
+      "scope": "Genuinely open source-relative larger-component energy-fiber approximation or radial attenuation",
+      "dojoDecision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.03106267750263214,
+        0.528281569480896
+      ]
+    }
+  ],
+  "scope": "Existing typed note selector only returns retain/request/omit; question recorded exactly, no generated roadmap or ranking attributed to model beyond actual choices. Existing ledger dependency text carried unchanged."
+}

@@ -1,0 +1,23 @@
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12FiniteNeutralSourceTypingV2.lean:140:33: error: Application type mismatch: The argument
+  hs
+has type
+  s ≤ inferInstance
+but is expected to have type
+  ?m.13 hs ≤ MeasurableSpace.pi
+in the application
+  (mu k t β).trim hs
+'AxiomFiniteNeutralSourceTyping.neutralSource' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomFiniteNeutralSourceTyping.oldSource' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomFiniteNeutralSourceTyping.survivingJ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomFiniteNeutralSourceTyping.componentEnergy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomFiniteNeutralSourceTyping.energyFiberResidual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomFiniteNeutralSourceTyping.finiteRelativeFiberTarget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomFiniteNeutralSourceTyping.finiteComponentGeometry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomFiniteNeutralSourceTyping.finiteSigmaValid' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'AxiomFiniteNeutralSourceTyping.finiteSourceValidity' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+real 32.63
+user 1.28
+sys 4.71

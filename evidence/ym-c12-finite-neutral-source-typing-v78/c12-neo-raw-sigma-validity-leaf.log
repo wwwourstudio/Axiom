@@ -1,0 +1,20 @@
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoRawSigmaValidityLeaf.lean:6:6: error(lean.dependsOnNoncomputable): failed to compile definition, consider marking it as 'noncomputable' because it depends on 'instCommCStarAlgebraComplex', which is 'noncomputable'
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12NeoRawSigmaValidityLeaf.lean:11:28: error: invalid `grind` theorem, failed to find a usable pattern using different modifiers
+'AxiomFiniteNeutralSourceTyping.rawSigma_le' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+cumulative profiling times:
+	attribute application 0.0223ms
+	congr simp thm 0.529ms
+	declTypeLinter 1.58ms
+	elaboration 5.78ms
+	fix level params 0.0114ms
+	instantiate metavars 0.00558ms
+	let-to-have transformation 0.00817ms
+	process pre-definitions 0.118ms
+	share common exprs 0.0524ms
+	simp 10.8ms
+	tactic execution 49.2ms
+	type checking 0.326ms
+	typeclass inference 3.55ms
+real 26.00
+user 1.06
+sys 4.03

@@ -1,0 +1,23 @@
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12FiniteNeutralSourceTypingV3.lean:141:53: error: Application type mismatch: The argument
+  mu k t β
+has type
+  @Measure (Config k t) MeasurableSpace.pi
+but is expected to have type
+  @Measure (Config k t) inferInstance
+in the application
+  (mu k t β).trim
+'AxiomFiniteNeutralSourceTyping.neutralSource' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomFiniteNeutralSourceTyping.oldSource' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomFiniteNeutralSourceTyping.survivingJ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomFiniteNeutralSourceTyping.componentEnergy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomFiniteNeutralSourceTyping.energyFiberResidual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomFiniteNeutralSourceTyping.finiteRelativeFiberTarget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomFiniteNeutralSourceTyping.finiteComponentGeometry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomFiniteNeutralSourceTyping.finiteSigmaValid' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'AxiomFiniteNeutralSourceTyping.finiteSourceValidity' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+real 30.31
+user 1.37
+sys 4.79

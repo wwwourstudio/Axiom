@@ -1,0 +1,14 @@
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12FiniteNeutralSourceTyping.lean:26:0: warning: Definition `AxiomFiniteNeutralSourceTyping.rawSigma` of class type is semireducible. Most type class instances should be instance-reducible, so consider marking this
+definition with `@[instance_reducible]`. If it is intentionally semireducible, this warning can be disabled with `set_option warn.classDefReducibility false`.
+/Users/nathandelle/NeoRuntime/ym-root-integrator/C12FiniteNeutralSourceTyping.lean:95:0: warning: Definition `AxiomFiniteNeutralSourceTyping.energyFiberSigma` of class type is semireducible. Most type class instances should be instance-reducible, so consider marking this
+definition with `@[instance_reducible]`. If it is intentionally semireducible, this warning can be disabled with `set_option warn.classDefReducibility false`.
+'AxiomFiniteNeutralSourceTyping.neutralSource' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomFiniteNeutralSourceTyping.oldSource' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomFiniteNeutralSourceTyping.survivingJ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomFiniteNeutralSourceTyping.componentEnergy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomFiniteNeutralSourceTyping.energyFiberResidual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomFiniteNeutralSourceTyping.finiteRelativeFiberTarget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AxiomFiniteNeutralSourceTyping.finiteSourceValidity' depends on axioms: [propext, Classical.choice, Quot.sound]
+real 19.20
+user 1.14
+sys 3.07

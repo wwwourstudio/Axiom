@@ -1,0 +1,85 @@
+{
+  "canonicalAudit": 844,
+  "device": "Device(gpu, 0)",
+  "notes": [
+    {
+      "id": "rawSigma_def",
+      "verified": true,
+      "scope": "typechecked definition only",
+      "sha256": "8eb6813ecca2651b6184a9fb6946effaa39eff3c541555ef82c546d5a6aaab65",
+      "dojoDecision": "retain",
+      "latent": [
+        0.45313990116119385,
+        0.7279546856880188,
+        0.053495943546295166,
+        0.5463376045227051
+      ]
+    },
+    {
+      "id": "rawSigma_le",
+      "verified": false,
+      "goal": "theorem rawSigma_le (k : Fin 3 → Nat) (t : Nat) (E : Finset (FiniteRawLink k t)) : rawSigma k t E ≤ (inferInstance : MeasurableSpace (Config k t))",
+      "premises": [
+        "measurable_pi_iff",
+        "measurable_pi_apply",
+        "measurable_iff_comap_le"
+      ],
+      "context": "AxiomFiniteNeutralSourceTyping; open MassGapArchive.ConstructedDomain; local MeasurableSpace SU2 := borel SU2; local BorelSpace SU2 := ⟨rfl⟩",
+      "dojoDecision": "request",
+      "latent": [
+        0.47274166345596313,
+        0.2114519476890564,
+        0.03106267750263214,
+        0.528281569480896
+      ]
+    }
+  ],
+  "actualNeoProposals": [
+    {
+      "id": "rawSigma_le",
+      "goal": "theorem rawSigma_le (k : Fin 3 → Nat) (t : Nat) (E : Finset (FiniteRawLink k t)) : rawSigma k t E ≤ (inferInstance : MeasurableSpace (Config k t))",
+      "proposal": {
+        "status": "proposal",
+        "tactic": "grind",
+        "verified": false
+      },
+      "rankedSavedActions": [
+        [
+          "grind",
+          4.711978741594266
+        ],
+        [
+          "simp",
+          -1.051861462635078
+        ],
+        [
+          "simp_all; omega",
+          -1.1560293032789781
+        ],
+        [
+          "rfl",
+          -1.1645404396532744
+        ],
+        [
+          "intros; omega",
+          -1.171755613415317
+        ],
+        [
+          "exact?",
+          -1.2803280266877797
+        ],
+        [
+          "decide",
+          -1.393855867949321
+        ]
+      ],
+      "deterministicVerifiedPremises": [
+        "measurable_pi_iff",
+        "measurable_pi_apply",
+        "measurable_iff_comap_le"
+      ],
+      "context": "AxiomFiniteNeutralSourceTyping; open MassGapArchive.ConstructedDomain; local MeasurableSpace SU2 := borel SU2; local BorelSpace SU2 := ⟨rfl⟩"
+    }
+  ],
+  "scope": "finite source typing validity, not physical continuum estimate; exact model-selected action only"
+}

@@ -39,3 +39,12 @@ for(const invalid of [
 ])assert.throws(()=>compileGeneralDojo(scope(['custom-observatory']),invalid))
 assert.throws(()=>compileGeneralDojo(scope(['unknown'])))
 console.log('PASS',checks,'valid mixed/custom graph fixtures plus invalid registry, cycle, dependency removal, and endpoint qualification checks')
+const signed={kind:'website',requested:['gallery'],installed:[],reviewIntent:true,excluded:['payments'],uncertain:['booking']}
+let graph=compileGeneralDojo(signed);assert(graph.nodes.some(n=>n.id==='pending:booking'&&n.dependsOn[0]==='intent:ask:booking'));assert(!graph.capabilities.includes('booking'))
+graph=compileGeneralDojo({...signed,requested:['gallery','booking'],uncertain:[],answers:[{id:'booking',decision:'include'}]})
+assert(graph.nodes.find(n=>n.id==='intent:include:booking').label.includes('owner answered yes'))
+for(const n of graph.nodes.filter(n=>n.id==='feature:booking'||n.id.startsWith('feature:booking:')))assert(n.dependsOn.includes('intent:include:booking'))
+assert(planCapabilityRemoval(signed,'booking').allowed)
+assert(compileGeneralDojo({...signed,requested:['store'],uncertain:[]}).nodes.some(n=>n.id==='intent:exclude:payments'&&n.state==='owner-input'))
+assert.throws(()=>compileGeneralDojo({...signed,answers:[{id:'booking',decision:'include'}]}))
+console.log('PASS signed question parent, exact owner answer, exclusion conflict and dependency protection')

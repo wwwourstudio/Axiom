@@ -1,0 +1,42 @@
+name: Uncle Ted native Lean
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/uncle-ted-native-lean.yml'
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - name: Install pinned Lean
+        run: |
+          curl --proto '=https' --tlsv1.2 -fsSL https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh | sh -s -- -y --default-toolchain leanprover/lean4:v4.37.0-rc2
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+      - name: Prepare pinned Mathlib
+        run: |
+          git clone https://github.com/leanprover-community/mathlib4.git mathlib
+          cd mathlib
+          git checkout 0c200c9b54fe785fbaeea52be8f47c60245788bc
+          lake exe cache get
+      - name: Verify reviewed Uncle Ted source
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd mathlib
+          curl -fsSL https://raw.githubusercontent.com/wwwourstudio/YangMills/fd54cd3f93da820a43f448882924b15314561cf5/UncleTed.lean -o UncleTed.lean
+          sha256sum UncleTed.lean
+          lean --version
+          timeout 300 lake env lean UncleTed.lean 2>&1 | tee uncle-ted.log
+          python3 - <<'PY'
+          import re
+          from pathlib import Path
+          log = Path("uncle-ted.log").read_text()
+          assert "sorryAx" not in log and "declaration uses 'sorry'" not in log
+          for name in ("casimir_floor", "local_interaction_bound", "physical_gap", "restrict_gap"):
+              match = re.search(r"'" + re.escape("UncleTed." + name) + r"' (?:depends on axioms: \[([^\]]*)\]|does not depend on any axioms)", log)
+              assert match, name
+              assert set((match.group(1) or "").replace(" ", "").split(",")) - {"", "propext", "Classical.choice", "Quot.sound"} == set(), name
+          PY
